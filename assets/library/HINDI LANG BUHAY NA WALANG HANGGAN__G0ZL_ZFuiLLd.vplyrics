@@ -1,0 +1,129 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HINDI LANG BUHAY NA WALANG HANGGAN",
+    "lines": [
+      "Hindi Lang Buhay Na Walang Hanggan",
+      "",
+      "Ama mula ng makilala Ka",
+      "Namalas ang Iyong gawa't ganda",
+      "Buhay walang hanggan tila nalasap na",
+      "Sa kat'wirang aming naunawa",
+      "",
+      "Pangako Mo'y sadyang anong rikit",
+      "Pagibig Mo'y di nga malilirip",
+      "Hindi masasayod ng puso at isip",
+      "Sa'Yo Ama'y wala nang hihigit",
+      "",
+      "Aming nababatid matapos magtiis",
+      "Walang sukat ligayang papalit",
+      "",
+      "Hindi lang buhay na walang hanggan sa amin ay laan",
+      "Hindi lang ligaya aliw na di mapaparam",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal'walhatian Mo ay makamtan",
+      "",
+      "Anong sukat aming ibibigay",
+      "Ibayad man aming mga buhay",
+      "Anong ipapalit, anong ipapantay",
+      "Sa kal'walhatiang sami'y naghihintay",
+      "",
+      "Hindi lang buhay na walang hanggan sa amin ay laan",
+      "Hindi lang ligaya aliw na di mapaparam ",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal'walhatian Mo ay makamtan",
+      "",
+      "Sa tulong Mo Ama aming malalasap ",
+      "Tamis ng pangako ng 'Yong pagliligtas",
+      "",
+      "Hindi lang buhay na walang hanggan sa amin ay laan",
+      "Hindi lang ligaya aliw na di mapaparam",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal'walhatian Mo ay makamtan",
+      "",
+      "Hindi man marapat Iyong kinalugdan ",
+      "Kal'walhatian Mo ay makamtan",
+      "Kal'walhatian Mo'y makakamtan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "HINDI LANG BUHAY NA WALANG HANGGAN",
+    "fileName": "Hindi Lang Buhay Na Walang Hanggan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "Pre-Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 17,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:08:15.916Z"
+}

@@ -1,0 +1,134 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG BAYANG HINIRANG (CHOIR)",
+    "lines": [
+      "ANG BAYANG HINIRANG",
+      " ",
+      "",
+      "Walang hanggang pasasalamatan",
+      "Pagkat kami'y Iyong iningatan",
+      "Buong taon ang nagdaan",
+      "Kami ay kinaawaan",
+      "",
+      "I",
+      "Bayan Mo sa silangan",
+      "Hanggang kalunuran",
+      "Narito't nagpipisan",
+      "Sa ngalan Mo'y tumatawag",
+      "Nagmula pa sa ibang dako",
+      "Ngayo'y nagsama-sama",
+      " ",
+      "Walang hanggang pasasalamatan",
+      "Pagkat kami'y Iyong iningatan",
+      "Buong taon ang nagdaan",
+      "Kami ay kinaawaan",
+      "",
+      "Pupurihi't pasasalamatan",
+      "Buong galak naming aawitan",
+      "Hanggang wakas nitong buhay",
+      "Hanggang sa magpakailanman",
+      "",
+      "",
+      "Ang Bayan Mo dukha man at hinamak",
+      "Iyo ngang kinalugdan",
+      "",
+      "Walang hanggang pasasalamatan",
+      "Pagkat kami'y Iyong iningatan",
+      "Buong taon ang nagdaan",
+      "Kami ay kinaawaan",
+      "",
+      "Pupurihi't pasasalamatan",
+      "Buong galak naming aawitan",
+      "Hanggang wakas nitong buhay",
+      "Hanggang sa magpakailanman",
+      "",
+      " ",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ANG BAYANG HINIRANG (CHOIR)",
+    "fileName": "Ang Bayang Hinirang.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG BAYANG HINIRANG"
+      },
+      {
+        "line": 10,
+        "text": "I"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:04:08.519Z"
+}

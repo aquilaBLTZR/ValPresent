@@ -1,0 +1,168 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAY BUTI MO PANGINOON",
+    "lines": [
+      "KAY BUTI MO, PANGINOON",
+      "",
+      "Kay buti Mo, Panginoon",
+      "Ang Iyong kagandahang-loob ay magpakailan man",
+      "",
+      "Itong aking diwa ay nanglulupaypay",
+      "Ama'y dumaraing abutin itong kamay",
+      "Lakas ko'y nasa Iyo, pag-asa sa buhay",
+      "Dinggin Mo, O Dios itong panambitan",
+      "",
+      "Buhayin Mo ako dahil sa 'Yong ngalan",
+      "Hirap nitong puso sana ay lunasan",
+      "Kung wala mang taong lumilingap sa aking kaliitan",
+      "Kanlungan ko'y Ikaw Ama, ligaya sa kalungkutan",
+      "",
+      "Panginoon, Ika'y aking awit",
+      "Sa tuwi-tuwina'y laman n'yaring dibdib",
+      "Lungkot napapawi sa puso ko't isip",
+      "Dahil sa kat'wiran sa pagkatao ko'y Iyong iniukit",
+      "",
+      "Ang Iyong kagandahang-loob ay magpakailan man",
+      "Kabutihan Mo Ama'y 'di matutumbasan",
+      "Ang Iyong kagandahang-loob ay magpakailan man",
+      "Pangalan Mo'y matibay na moog, aking kaligtasan",
+      "",
+      "Ang Iyong kagandahang-loob ay magpakailan man",
+      "Kabutihan Mo Ama'y 'di matutumbasan",
+      "Ang Iyong kagandahang-loob ay magpakailan man",
+      "Dahil dito Ika'y pinasasalamatan",
+      "",
+      "Pupurihin, sasambahin",
+      "Habang ako'y nabubuhay",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAY BUTI MO PANGINOON",
+    "fileName": "Kay Buti Mo, Panginoon.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 17,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAY BUTI MO, PANGINOON"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 8,
+        "text": "Ama'y dumaraing abutin itong kamay"
+      },
+      {
+        "line": 9,
+        "text": "Lakas ko'y nasa Iyo, pag-asa sa buhay"
+      },
+      {
+        "line": 12,
+        "text": "Buhayin Mo ako dahil sa 'Yong ngalan"
+      },
+      {
+        "line": 15,
+        "text": "Kanlungan ko'y Ikaw Ama, ligaya sa kalungkutan"
+      },
+      {
+        "line": 18,
+        "text": "Panginoon, Ika'y aking awit"
+      },
+      {
+        "line": 19,
+        "text": "Sa tuwi-tuwina'y laman n'yaring dibdib"
+      },
+      {
+        "line": 20,
+        "text": "Lungkot napapawi sa puso ko't isip"
+      },
+      {
+        "line": 21,
+        "text": "Dahil sa kat'wiran sa pagkatao ko'y Iyong iniukit"
+      },
+      {
+        "line": 25,
+        "text": "Kabutihan Mo Ama'y 'di matutumbasan"
+      },
+      {
+        "line": 27,
+        "text": "Pangalan Mo'y matibay na moog, aking kaligtasan"
+      },
+      {
+        "line": 30,
+        "text": "Kabutihan Mo Ama'y 'di matutumbasan"
+      },
+      {
+        "line": 32,
+        "text": "Dahil dito Ika'y pinasasalamatan"
+      },
+      {
+        "line": 36,
+        "text": "Habang ako'y nabubuhay"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:43:55.942Z"
+}

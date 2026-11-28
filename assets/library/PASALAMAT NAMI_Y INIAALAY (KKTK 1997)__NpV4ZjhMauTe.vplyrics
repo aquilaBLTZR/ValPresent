@@ -1,0 +1,233 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NAMI'Y INIAALAY (KKTK 1997)",
+    "lines": [
+      "KABATAAN 97",
+      "Comp. by: Bong Rueda",
+      "Sept. 1997",
+      "",
+      "\t",
+      "Panginoon dinggin Mo ang pagpuri",
+      "Ang awit na ito'y alay sa 'Yo",
+      "",
+      "Aming mga puso ngayo'y nagkaisa",
+      "Sa pagdakila sa pangalan Mo",
+      "",
+      "Kung kaya't buong pusong iniaalay",
+      "Sampu ng lakas, nami't mga buhay",
+      "",
+      "'Di namin matumbasan",
+      "Ang Iyong pagmamahal",
+      "Tanging alay ay mapasalamatan",
+      "",
+      "",
+      "Kabataan nami'y iniaalay",
+      "Hanggang wakas nitong aming buhay",
+      "'Di namin matumbasan ang Iyong pagmamahal",
+      "Laan lamang sa 'Yo Ama puso namin at kalul'wa",
+      "Magpakailanman",
+      "",
+      "",
+      "Mula nang tanggapin mga aral Mo",
+      "Nabago nang lubos itong puso",
+      "",
+      "Aming mga diwa ngayo'y nagkaisa",
+      "Sa pagluwalhati sa pangalan Mo",
+      "",
+      "Kung kaya't taos pusong iniaalay",
+      "Ang bawat isa'y may pagsambang tunay",
+      "",
+      "Hanggang sa walang hanggan",
+      "Doon sa bayang banal",
+      "Paglilingkuran naming mga hirang",
+      "",
+      "",
+      "Kabataan nami'y iniaalay",
+      "Hanggang wakas nitong aming buhay",
+      "'Di namin matumbasan ang Iyong pagmamahal",
+      "Laan lamang sa 'Yo Ama puso namin at kalul'wa",
+      "Magpakailanman",
+      "",
+      "",
+      "Aawitan Ka ng may kagalakan",
+      "Sasambahin sa katotohanan",
+      "",
+      "",
+      "ahhh'.",
+      "ahhh'.",
+      "",
+      "",
+      "Kabataan nami'y iniaalay",
+      "Hanggang wakas nitong aming buhay",
+      "'Di namin matumbasan ang Iyong pagmamahal",
+      "Laan lamang sa 'Yo Ama puso namin at kalul'wa",
+      "Magpakailanman",
+      "",
+      "",
+      "Magpakailan man",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PASALAMAT NAMI'Y INIAALAY (KKTK 1997)",
+    "fileName": "Pasalamat Nami'y Iniaalay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 55,
+        "text": "INTERLUDE",
+        "type": "section heading"
+      },
+      {
+        "line": 60,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 68,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KABATAAN 97"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 7,
+        "text": "Ang awit na ito'y alay sa 'Yo"
+      },
+      {
+        "line": 9,
+        "text": "Aming mga puso ngayo'y nagkaisa"
+      },
+      {
+        "line": 12,
+        "text": "Kung kaya't buong pusong iniaalay"
+      },
+      {
+        "line": 13,
+        "text": "Sampu ng lakas, nami't mga buhay"
+      },
+      {
+        "line": 15,
+        "text": "'Di namin matumbasan"
+      },
+      {
+        "line": 21,
+        "text": "Kabataan nami'y iniaalay"
+      },
+      {
+        "line": 23,
+        "text": "'Di namin matumbasan ang Iyong pagmamahal"
+      },
+      {
+        "line": 24,
+        "text": "Laan lamang sa 'Yo Ama puso namin at kalul'wa"
+      },
+      {
+        "line": 31,
+        "text": "Aming mga diwa ngayo'y nagkaisa"
+      },
+      {
+        "line": 34,
+        "text": "Kung kaya't taos pusong iniaalay"
+      },
+      {
+        "line": 35,
+        "text": "Ang bawat isa'y may pagsambang tunay"
+      },
+      {
+        "line": 43,
+        "text": "Kabataan nami'y iniaalay"
+      },
+      {
+        "line": 45,
+        "text": "'Di namin matumbasan ang Iyong pagmamahal"
+      },
+      {
+        "line": 46,
+        "text": "Laan lamang sa 'Yo Ama puso namin at kalul'wa"
+      },
+      {
+        "line": 56,
+        "text": "ahhh'."
+      },
+      {
+        "line": 57,
+        "text": "ahhh'."
+      },
+      {
+        "line": 61,
+        "text": "Kabataan nami'y iniaalay"
+      },
+      {
+        "line": 63,
+        "text": "'Di namin matumbasan ang Iyong pagmamahal"
+      },
+      {
+        "line": 64,
+        "text": "Laan lamang sa 'Yo Ama puso namin at kalul'wa"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:18.024Z"
+}

@@ -1,0 +1,150 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGKAISA TAYO",
+    "lines": [
+      "MAGKAISA TAYO",
+      "",
+      "Lumalapit sa 'Yo'y nagsusumamo",
+      "Sana'y dinggin ang hibik ng puso",
+      "Tanging sa 'Yo lamang Ama ang buhay ko't kaluluwa",
+      "Ang nais ko'y makapiling Ka",
+      "",
+      "Magkaisa tayo sa ating paglilingkod",
+      "Kapit kamay, kapit bisig 'di dapat mapagod",
+      "Pag-ibig ang sa atin ay nagbubuklod",
+      "Hanggang kasakdalan ay ating maabot",
+      "",
+      "Nagtatapat 'di ko kayang mag-isa",
+      "Tulungan Mo sa mga binabata",
+      "Kat'wiran Mo ang sandata",
+      "Kalasag ko sa tuwina",
+      "Ang aral Mo ay ibabandila",
+      "",
+      "Magkaisa tayo sa ating paglilingkod",
+      "Kapit kamay, kapit bisig 'di dapat mapagod",
+      "Pag-ibig ang sa atin ay nagbubuklod",
+      "Hanggang kasakdalan ay ating maabot",
+      "",
+      "At doon sa paraiso ako'y ipagsama Mo",
+      "Pawiin ang lungkot nitong puso",
+      "",
+      "Magkaisa tayo sa ating paglilingkod",
+      "Kapit kamay, kapit bisig 'di dapat mapagod",
+      "Pag-ibig ang sa atin ay nagbubuklod",
+      "Hanggang kasakdalan ay ating maabot",
+      "",
+      "Hanggang kasakdalan ay ating maabot",
+      "Magkaisa tayo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGKAISA TAYO",
+    "fileName": "Magkaisa Tayo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGKAISA TAYO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Lumalapit sa 'Yo'y nagsusumamo"
+      },
+      {
+        "line": 4,
+        "text": "Sana'y dinggin ang hibik ng puso"
+      },
+      {
+        "line": 5,
+        "text": "Tanging sa 'Yo lamang Ama ang buhay ko't kaluluwa"
+      },
+      {
+        "line": 6,
+        "text": "Ang nais ko'y makapiling Ka"
+      },
+      {
+        "line": 14,
+        "text": "Nagtatapat 'di ko kayang mag-isa"
+      },
+      {
+        "line": 16,
+        "text": "Kat'wiran Mo ang sandata"
+      },
+      {
+        "line": 27,
+        "text": "At doon sa paraiso ako'y ipagsama Mo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:48:12.273Z"
+}

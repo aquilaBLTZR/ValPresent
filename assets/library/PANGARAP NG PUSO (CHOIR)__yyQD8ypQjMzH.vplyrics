@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGARAP NG PUSO (CHOIR)",
+    "lines": [
+      "PANGARAP NG PUSO",
+      "",
+      "",
+      "Sa bawat araw nitong aming buhay",
+      "Mayroong pangarap ",
+      "na ibig makamtan",
+      "Ang laging laman ng aming dasal",
+      "Sana kami ay makapagtagumpay",
+      "",
+      "KORO:",
+      "Buhay walang hanggan",
+      "Pangarap ng puso",
+      "Doo'y mapapawi lahat ng siphayo",
+      "Sa piling ng Ama ni Hesus ",
+      "Kong kasuyo",
+      "Doon ang ligaga'y ",
+      "Hindi maglalaho",
+      "",
+      "II",
+      "Kapag dumarating ",
+      "Ang mga pagsubok",
+      "At itong dibdib ay ",
+      "Parang dinudurog",
+      "Ang alaala ko'y si Hesus na irog",
+      "Di magpapabaya sa Kanyang ",
+      "mga lingkod",
+      "",
+      "KORO:",
+      "Buhay walang hanggan",
+      "Pangarap ng puso",
+      "Doo'y mapapawi lahat ng siphayo",
+      "Sa piling ng Ama ni Hesus ",
+      "Kong kasuyo",
+      "Doon ang ligaga'y ",
+      "Hindi maglalaho",
+      "",
+      "Bayang banal mararating",
+      "Dios Ama'y makakapiling",
+      "Pangarap ko ay kakamtin",
+      "Sa tulong ni Hesus kong giliw",
+      "Magwawakas itong panimdim",
+      "",
+      "KORO:",
+      "Buhay walang hanggan",
+      "Pangarap ng puso",
+      "Doo'y mapapawi lahat ng siphayo",
+      "Sa piling ng Ama ni Hesus ",
+      "Kong kasuyo",
+      "Doon ang ligaga'y ",
+      "Hindi maglalaho",
+      "",
+      "Makakamtan.... ",
+      "ang pangarap ng.... puso",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PANGARAP NG PUSO (CHOIR)",
+    "fileName": "Pangarap_Ng_Puso_Lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 37,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PANGARAP NG PUSO"
+      },
+      {
+        "line": 10,
+        "text": "KORO:"
+      },
+      {
+        "line": 19,
+        "text": "II"
+      },
+      {
+        "line": 28,
+        "text": "KORO:"
+      },
+      {
+        "line": 44,
+        "text": "KORO:"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:56.075Z"
+}

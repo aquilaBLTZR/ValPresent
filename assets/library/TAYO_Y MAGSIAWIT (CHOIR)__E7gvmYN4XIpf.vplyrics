@@ -1,0 +1,147 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAYO'Y MAGSIAWIT (CHOIR)",
+    "lines": [
+      "TAYO'Y MAGSIAWIT",
+      " ",
+      "Tayo'y magsiawit, oh buong kapatiran",
+      "At magpasalamat sa Diyos na Maylalang",
+      "Tayo ay magpuri ng buong kagalakan",
+      "At maglingkod sa Diyos hanggang sa kawakasan",
+      "",
+      " ",
+      "Ang araw ng pasasalamat ay sumapit na",
+      "Ang bawat puso'y may galak naghahandog sa Ama",
+      "Ng alay papuri sa Kanyang kadakilaan",
+      "At magpapasalamat nang walang hanggan",
+      "",
+      "II.",
+      "Sa paglipas ng mga araw sa ating buhay",
+      "Magpaparangal sa Diyos na Ama sa ati'y lumalang",
+      "Laging Pupurihin ang Kanyang kaluwalhatian",
+      "Pararangalan Ka, Ama ng 'Yong Bayan",
+      "",
+      "Tayo'y magsiawit, oh buong kapatiran",
+      "At magpasalamat sa Diyos na Maylalang",
+      "Tayo ay magpuri ng buong kagalakan",
+      "At maglingkod sa Diyos hanggang sa kawakasan ",
+      "",
+      "III.",
+      "Ang tanging nalalamang maibabayad sa t'wina",
+      "Magpasalamat, umawit ng may buong sigla",
+      "Hanggang kawakasan kami ay tatalima",
+      "At magtatapat sa aral at utos N'ya",
+      "",
+      "Tayo'y magsiawit, oh buong kapatiran",
+      "At magpasalamat sa Diyos na Maylalang",
+      "Tayo ay magpuri ng buong kagalakan",
+      "At maglingkod sa Diyos hanggang sa kawakasan",
+      "",
+      "Doon sa bayang kalangitan",
+      "Ay hindi lilipas ang kagalakan",
+      "",
+      "Tayo'y magsiawit, oh buong kapatiran",
+      "At magpasalamat sa Diyos na Maylalang",
+      "Tayo ay magpuri ng buong kagalakan",
+      "At maglingkod sa Diyos hanggang sa kawakasan",
+      "",
+      "Tayo'y magsiawit, oh buong kapatiran",
+      "At magpasalamat sa Diyos na Maylalang",
+      "Tayo ay magpuri ng buong kagalakan",
+      "At maglingkod sa Diyos hanggang sa kawakasan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "TAYO'Y MAGSIAWIT (CHOIR)",
+    "fileName": "Tayo'y Magsiawit.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "BRIDGE: ",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TAYO'Y MAGSIAWIT"
+      },
+      {
+        "line": 15,
+        "text": "II."
+      },
+      {
+        "line": 27,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:18:53.873Z"
+}

@@ -1,0 +1,239 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABUD KALUGURAN (CHOIR)",
+    "lines": [
+      "KABUD KALUGURAN",
+      "(TANGING MINAMAHAL)",
+      "",
+      "I.",
+      "Atin ku king bie ku kabud kaluguran",
+      "(Sa buhay ko ay may tanging minamahal)",
+      "Lalapu king pusu, igit kenupaman",
+      "(Nag-uumapaw sa puso ko, higit kanino pa man)",
+      "Ya ing luguran ku at kanakung suywan",
+      "(Siyang aking mamahalin at paglilingkuran)",
+      "Pangakung matibe anggang kamatayan",
+      "(Pangakong matibay hanggang kawakasan)",
+      "",
+      "II.",
+      "Ing tapat kung pusu makasadya Kea",
+      "(Ang tapat kung puso nakahanda sa Kanya)",
+      "King busal ning sakit at pamibabata",
+      "(Sa gitna ng hirap at pagbabata)",
+      "Ing eku arapat ing gumulut Kea",
+      "(Di ko magagawa ang tumalikod sa Kanya)",
+      "Angga king mapatlud ing kakung inawa",
+      "(Hanggang sa mapatid ang aking hininga)",
+      "",
+      "",
+      "Ing kaluguran ku, I Hesus a banal",
+      "(Ang minamahal ko si Hesus na banal)",
+      "Ya ing suluge ning kakung kabiyayan",
+      "(Siya ang ilaw ng aking kabuhayan)",
+      "King masakit kung bie Ya ing kapanayan",
+      "(Sa buhay kong aba Siya ang aking pag-asa)",
+      "Patnube ning pusu King karalumduman",
+      "(Patnubay ng puso sa Kadiliman)",
+      "",
+      "III.",
+      "At nung datang yaman iting kamatayan",
+      "(At kung dumating man itong kamatayan)",
+      "At ing kawakasan ning metung sikluban",
+      "(At ang kawakasan ng sansinukob)",
+      "O Hesus ing tune kung kapanaligan",
+      "(O Hesus tunay kong pagtitiwala)",
+      "Iyabe muku king kekang kayarian",
+      "(Isama mo ako sa Iyong kaharian)",
+      "",
+      "Ing kaluguran ku, I Hesus a banal",
+      "(Ang minamahal ko si Hesus na banal)",
+      "Ya ing suluge ning kakung kabiyayan",
+      "(Siya ang ilaw ng aking kabuhayan)",
+      "King masakit kung bie yaing kapanayan",
+      "(Sa buhay kong aba Siya ang aking pag-asa)",
+      "Patnube ning pusu King karalumduman",
+      "(Patnubay ng puso sa Kadiliman)",
+      "",
+      "Patnube ning pusu King karalumduman",
+      "(Patnubay ng puso sa Kadiliman)",
+      "",
+      "Kabud kaluguran",
+      "(Tanging minamahal)",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KABUD KALUGURAN (CHOIR)",
+    "fileName": "Kabud kaluguran.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 25,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 55,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KABUD KALUGURAN"
+      },
+      {
+        "line": 2,
+        "text": "(TANGING MINAMAHAL)"
+      },
+      {
+        "line": 4,
+        "text": "I."
+      },
+      {
+        "line": 6,
+        "text": "(Sa buhay ko ay may tanging minamahal)"
+      },
+      {
+        "line": 8,
+        "text": "(Nag-uumapaw sa puso ko, higit kanino pa man)"
+      },
+      {
+        "line": 10,
+        "text": "(Siyang aking mamahalin at paglilingkuran)"
+      },
+      {
+        "line": 12,
+        "text": "(Pangakong matibay hanggang kawakasan)"
+      },
+      {
+        "line": 14,
+        "text": "II."
+      },
+      {
+        "line": 16,
+        "text": "(Ang tapat kung puso nakahanda sa Kanya)"
+      },
+      {
+        "line": 18,
+        "text": "(Sa gitna ng hirap at pagbabata)"
+      },
+      {
+        "line": 20,
+        "text": "(Di ko magagawa ang tumalikod sa Kanya)"
+      },
+      {
+        "line": 22,
+        "text": "(Hanggang sa mapatid ang aking hininga)"
+      },
+      {
+        "line": 27,
+        "text": "(Ang minamahal ko si Hesus na banal)"
+      },
+      {
+        "line": 29,
+        "text": "(Siya ang ilaw ng aking kabuhayan)"
+      },
+      {
+        "line": 31,
+        "text": "(Sa buhay kong aba Siya ang aking pag-asa)"
+      },
+      {
+        "line": 33,
+        "text": "(Patnubay ng puso sa Kadiliman)"
+      },
+      {
+        "line": 35,
+        "text": "III."
+      },
+      {
+        "line": 37,
+        "text": "(At kung dumating man itong kamatayan)"
+      },
+      {
+        "line": 39,
+        "text": "(At ang kawakasan ng sansinukob)"
+      },
+      {
+        "line": 41,
+        "text": "(O Hesus tunay kong pagtitiwala)"
+      },
+      {
+        "line": 43,
+        "text": "(Isama mo ako sa Iyong kaharian)"
+      },
+      {
+        "line": 47,
+        "text": "(Ang minamahal ko si Hesus na banal)"
+      },
+      {
+        "line": 49,
+        "text": "(Siya ang ilaw ng aking kabuhayan)"
+      },
+      {
+        "line": 51,
+        "text": "(Sa buhay kong aba Siya ang aking pag-asa)"
+      },
+      {
+        "line": 53,
+        "text": "(Patnubay ng puso sa Kadiliman)"
+      },
+      {
+        "line": 57,
+        "text": "(Patnubay ng puso sa Kadiliman)"
+      },
+      {
+        "line": 60,
+        "text": "(Tanging minamahal)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:09:31.384Z"
+}

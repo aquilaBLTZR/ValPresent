@@ -1,0 +1,132 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMING AMANG BANAL",
+    "lines": [
+      "AMING AMANG BANAL",
+      "",
+      "Panginoon salamat sa Iyo",
+      "Handog na nagmula sa 'ming puso",
+      "Aming iaalay ang buhay pati kalakasan",
+      "Dahil sa 'Yong mga kabutihan",
+      "",
+      "Kahit hinamak sa sanlibutan",
+      "Iyong pinili at kinalugdan",
+      "Nilinis Mo ang madlang sala at kinaawaan",
+      "Kami'y binigyan ng kabuluhan",
+      "",
+      "Aming Amang banal salamat sa Iyo",
+      "Wagas mula sa ubod ng aming mga puso",
+      "Tanging alay nami'y tapat na pagsuyo",
+      "Pagkat hindi magmamaliw mga paglingap Mo",
+      "Hanggang kalangitan Ika'y aawitan",
+      "Magpakailan pa man ng 'Yong buong bayan",
+      "",
+      "Kaya naman ngayo'y nag-aalay",
+      "Ng awit na wagas, madalisay",
+      "Walang hanggan Kang pupurihin hanggang kalangitan",
+      "Doon sa bayan na Iyong laan",
+      "",
+      "Aming Amang banal salamat sa Iyo",
+      "Wagas mula sa ubod ng aming mga puso",
+      "Tanging alay nami'y tapat na pagsuyo",
+      "Pagkat hindi magmamaliw mga paglingap Mo",
+      "Hanggang kalangitan Ika'y aawitan",
+      "Magpakailan pa man ng 'Yong buong bayan",
+      "",
+      "Ngayo'y nahahanda puso at kaluluwa",
+      "Tanging sa 'Yo lamang aming Ama",
+      "",
+      "Aming Amang banal salamat sa Iyo",
+      "Wagas mula sa ubod ng aming mga puso",
+      "Tanging alay nami'y tapat na pagsuyo",
+      "Pagkat hindi magmamaliw mga paglingap Mo",
+      "Hanggang kalangitan Ika'y aawitan",
+      "",
+      "Magpakailan pa man, kailanman",
+      "Papupurihan Ka hanggang kalangitan",
+      "Magpakailanman",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AMING AMANG BANAL",
+    "fileName": "Aming Amang Banal.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMING AMANG BANAL"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:16.637Z"
+}

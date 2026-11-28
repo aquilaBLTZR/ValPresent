@@ -1,0 +1,146 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG MMC (TG)",
+    "lines": [
+      "Awit ng MMC",
+      "",
+      "",
+      "Kapag nalulungkot at nag-iisa",
+      "Hanap-hanap namin ang pag-kanta",
+      "Kapag puso'y natitigib ng pangamba\t",
+      "Ito'y napapawi ng awit sa Kanya",
+      "",
+      "Kaya't ibig nami'y sumasama",
+      "Sa pag-awit sa'ting Dios Ama",
+      "Malayo, malapit saan man magpunta",
+      "Awit ng papuri lagi naming dala",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig naming ang munting bahagi",
+      "Hanggang sa pagtanda",
+      "Hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "",
+      "Hindi baling kami'y walang pera",
+      "Basta't mayro'n lang sanang gitara",
+      "Lungkot nami'y idadaan sa pagkanta",
+      "Hanggang kalangitan magkakasama",
+      "",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig naming ang munting bahagi",
+      "Hanggang sa pagkanta",
+      "Hanggang buhok ay pumuti",
+      "Kami ay await ng may ngiti",
+      "",
+      "",
+      "",
+      "ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda",
+      "Hanggang buhok ay pumuti",
+      "Kami ay await ng may ngiti",
+      "(ng may ngiti. . .)",
+      "(ng may ngiti. . .)",
+      "(ng may ngiti. . .)",
+      "pag-awit sa Ama aming Ligaya",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG MMC (TG)",
+    "fileName": "Awit ng MMC.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 40,
+        "text": "(ng may ngiti. . .)"
+      },
+      {
+        "line": 41,
+        "text": "(ng may ngiti. . .)"
+      },
+      {
+        "line": 42,
+        "text": "(ng may ngiti. . .)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Kapag puso'y natitigib ng pangamba\t"
+      },
+      {
+        "line": 7,
+        "text": "Ito'y napapawi ng awit sa Kanya"
+      },
+      {
+        "line": 9,
+        "text": "Kaya't ibig nami'y sumasama"
+      },
+      {
+        "line": 10,
+        "text": "Sa pag-awit sa'ting Dios Ama"
+      },
+      {
+        "line": 21,
+        "text": "Hindi baling kami'y walang pera"
+      },
+      {
+        "line": 22,
+        "text": "Basta't mayro'n lang sanang gitara"
+      },
+      {
+        "line": 23,
+        "text": "Lungkot nami'y idadaan sa pagkanta"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:15.103Z"
+}

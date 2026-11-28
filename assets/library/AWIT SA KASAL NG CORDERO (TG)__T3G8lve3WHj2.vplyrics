@@ -1,0 +1,149 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT SA KASAL NG CORDERO (TG)",
+    "lines": [
+      "Awit sa Kasal ng Kordero",
+      "",
+      "I.",
+      "Pinisan kami sa silanganan",
+      "Upang dakilain ang 'Yong pangalan",
+      "Iglesia kami na 'Yong hinirang",
+      "Upang ihayag ang 'Yong kadakilaan",
+      "",
+      "",
+      "Ngayo'y nahahanda na makipag-isang dibdib",
+      "Sa Iyo, oh Hesus naming ginigiliw",
+      "Sandali na pinakahihintay namin",
+      "Makapiling Ka sa Bayan ng tuwa't aliw",
+      "",
+      "II.",
+      "Kami'y nagtiis ng dusa't hirap",
+      "Upang aming kamtin ang pinapangarap",
+      "Ngayon ang oras na hinihintay",
+      "At sasa Iyo kaming walang hanggan",
+      "",
+      "Ngayo'y nahahanda na makipag-isang dibdib",
+      "Sa Iyo, oh Hesus naming ginigiliw",
+      "Sandali na pinakahihintay namin",
+      "Makapiling Ka sa Bayan ng tuwa't aliw",
+      "",
+      "Ngayo'y nahahanda na makipag-isang dibdib",
+      "Sa Iyo, oh Hesus naming ginigiliw",
+      "Sandali na pinakahihintay namin",
+      "Makapiling Ka sa Bayan ng tuwa't aliw",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT SA KASAL NG CORDERO (TG)",
+    "fileName": "Awit Sa Kasal ng Kordero.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I."
+      },
+      {
+        "line": 16,
+        "text": "II."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Upang dakilain ang 'Yong pangalan"
+      },
+      {
+        "line": 7,
+        "text": "Upang ihayag ang 'Yong kadakilaan"
+      },
+      {
+        "line": 11,
+        "text": "Ngayo'y nahahanda na makipag-isang dibdib"
+      },
+      {
+        "line": 14,
+        "text": "Makapiling Ka sa Bayan ng tuwa't aliw"
+      },
+      {
+        "line": 17,
+        "text": "Kami'y nagtiis ng dusa't hirap"
+      },
+      {
+        "line": 23,
+        "text": "Ngayo'y nahahanda na makipag-isang dibdib"
+      },
+      {
+        "line": 26,
+        "text": "Makapiling Ka sa Bayan ng tuwa't aliw"
+      },
+      {
+        "line": 29,
+        "text": "Ngayo'y nahahanda na makipag-isang dibdib"
+      },
+      {
+        "line": 32,
+        "text": "Makapiling Ka sa Bayan ng tuwa't aliw"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:42.091Z"
+}

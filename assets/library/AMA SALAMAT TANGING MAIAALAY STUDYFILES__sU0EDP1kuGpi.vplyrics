@@ -1,0 +1,204 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT TANGING MAIAALAY STUDYFILES",
+    "lines": [
+      "AMA SALAMAT",
+      "(TANGING MAIAALAY)",
+      "",
+      "Nagagalak ang puso may pananalig sa Iyo",
+      "Sa isip, diwa Ikaw ang nagpupuno",
+      "Mga hiwaga't turo lahat nanggagaling sa'Yo",
+      "Panlaban sa tuwing mayro'ng gumugugulo",
+      "",
+      "Kahit kami ay usigin, ",
+      "Libong dusa man ang dumating",
+      "Sa awa Mo'y kakayanin tagumpay ay kakamtin",
+      "",
+      "Ama salamat, tanging maiaalay",
+      "Salamat Ika'y laging gumagabay",
+      "Salamat at Ikaw ang aming Panginoon",
+      "Salamat at Iyong hinirang",
+      "",
+      "Kat'wiran na kay lalim",
+      "Isang liwanag sa dilim",
+      "Sa amin ay kayamanang 'di maihahambing",
+      "",
+      "Ang himig at dalangin",
+      "Sana kami'y Iyong dinggin",
+      "Sa paraiso Ikaw ay makapiling",
+      "",
+      "Kahit kami ay usigin, ",
+      "Libong dusa man ang dumating",
+      "Sa awa Mo'y kakayanin tagumpay ay kakamtin",
+      "",
+      "Ama salamat, tanging maiaalay",
+      "Salamat Ika'y laging gumagabay",
+      "Salamat at Ikaw ang aming Panginoon",
+      "Salamat at Iyong hinirang",
+      "",
+      "",
+      "Kahit kami ay usigin, ",
+      "Libong dusa man ang dumating",
+      "Sa awa Mo'y kakayanin tagumpay ay kakamtin",
+      "",
+      "Ama salamat, tanging maiaalay",
+      "Salamat Ika'y laging gumagabay",
+      "Salamat at Ikaw ang aming Panginoon",
+      "Salamat at Iyong hinirang",
+      "",
+      "Ama salamat, tanging maiaalay",
+      "Salamat Ika'y laging gumagabay",
+      "Salamat at Ikaw ang aming Panginoon",
+      "Salamat at Iyong hinirang",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "AMA SALAMAT TANGING MAIAALAY STUDYFILES",
+    "fileName": "Copy of Ama Salamat (Tanging Maiaalay).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "Instrumental",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 52,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMA SALAMAT"
+      },
+      {
+        "line": 2,
+        "text": "(TANGING MAIAALAY)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Mga hiwaga't turo lahat nanggagaling sa'Yo"
+      },
+      {
+        "line": 7,
+        "text": "Panlaban sa tuwing mayro'ng gumugugulo"
+      },
+      {
+        "line": 12,
+        "text": "Sa awa Mo'y kakayanin tagumpay ay kakamtin"
+      },
+      {
+        "line": 16,
+        "text": "Salamat Ika'y laging gumagabay"
+      },
+      {
+        "line": 20,
+        "text": "Kat'wiran na kay lalim"
+      },
+      {
+        "line": 22,
+        "text": "Sa amin ay kayamanang 'di maihahambing"
+      },
+      {
+        "line": 25,
+        "text": "Sana kami'y Iyong dinggin"
+      },
+      {
+        "line": 31,
+        "text": "Sa awa Mo'y kakayanin tagumpay ay kakamtin"
+      },
+      {
+        "line": 35,
+        "text": "Salamat Ika'y laging gumagabay"
+      },
+      {
+        "line": 44,
+        "text": "Sa awa Mo'y kakayanin tagumpay ay kakamtin"
+      },
+      {
+        "line": 48,
+        "text": "Salamat Ika'y laging gumagabay"
+      },
+      {
+        "line": 54,
+        "text": "Salamat Ika'y laging gumagabay"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:04:01.454Z"
+}

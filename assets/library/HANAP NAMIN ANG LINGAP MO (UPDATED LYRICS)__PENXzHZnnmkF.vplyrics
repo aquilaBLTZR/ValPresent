@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANAP NAMIN ANG LINGAP MO (UPDATED LYRICS)",
+    "lines": [
+      "HANAP NAMIN ANG LINGAP MO",
+      "",
+      "",
+      "Puso namin Ama sa 'Yo'y binubuksan",
+      "Humihinging lunas sa 'ming mga kasalanan",
+      "Hugasan Mo ang lahat ng karumihan",
+      "Sa ngalan ng Iyong Anak kami ay pakinggan",
+      "",
+      "Hindi mangingimi na lumapit sa 'Yo",
+      "Hindi mahihiya na sambitin Pangalan Mo",
+      "Pagkat saan pa ba kami patutungo",
+      "Sapat ang awa na nagmumula sa dulang Mo",
+      "",
+      "Hanap namin ang lingap Mo sa araw-araw",
+      "Umaasang hirap nami'y malulunasan",
+      "Magtitiis kami tulungan lamang",
+      "Pangako Mong buhay laging inaasam-asam",
+      "",
+      "Tulungan Mo kami na makapagtapat",
+      "Sa aming tungkulin na sa 'Yo ay tinanggap",
+      "Nawa'y manatili kung pa'no Mo tinawag",
+      "Sa piling Mo ligaya ay aming malalasap",
+      "",
+      "Hanap namin ang lingap Mo sa araw-araw",
+      "Umaasang hirap nami'y malulunasan",
+      "Magtitiis kami tulungan lamang",
+      "Pangako Mong buhay laging inaasam-asam",
+      "",
+      "Inaasam...",
+      "",
+      "Hanap namin ang lingap Mo sa araw-araw",
+      "Umaasang hirap nami'y malulunasan",
+      "Magtitiis kami tulungan lamang",
+      "Pangako Mong buhay laging inaasam-asam",
+      "",
+      "Pangako Mong buhay laging inaasam",
+      "Makamtan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HANAP NAMIN ANG LINGAP MO (UPDATED LYRICS)",
+    "fileName": "Hanap Namin Ang Lingap Mo - updated.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HANAP NAMIN ANG LINGAP MO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:36:36.650Z"
+}

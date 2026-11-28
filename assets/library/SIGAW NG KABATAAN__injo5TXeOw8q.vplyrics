@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SIGAW NG KABATAAN",
+    "lines": [
+      "Sigaw Ng Kabataan",
+      "",
+      "I",
+      "Kabataang lingkod ng Dios",
+      "Minamasdan ay si Hesus",
+      "Sisikaping maging lubos",
+      "Na tuparin  Kanyang utos",
+      "",
+      "II",
+      "Maglilingkod kaming may galak",
+      "Palaging magpapasalamat",
+      "Samasama sa pagtupad",
+      "Upang sa Dios maging dapat",
+      "",
+      "Koro:",
+      "Ito  ang sigaw ng Kabataan",
+      "Ang Dios ang aming Paglilingkuran",
+      "Tanglaw na tangan ng Kabataan",
+      "Ay magliliwanag sa Sanglibutan",
+      "",
+      "",
+      "Kabataang sangkap ng Katawan",
+      "Kabataang nagtutulungan",
+      "Kabataang kinaawaan",
+      "May pagaasa, sa buhay na walang hanggan",
+      "",
+      "III",
+      "Sa Pagibig ay pinagbuklod",
+      "Sa kapatiran ay maglilingkod",
+      "Hinding hindi mapapagod",
+      "upang ang Dios  Mapalugod",
+      "",
+      "Repeat Koro:",
+      "",
+      "Lumalapit,  purihin ka Ama",
+      "Nagkaisang puso pasalamatan Ka",
+      "itatanyag namin ang 'Yong karangalan",
+      "Hanggang doon sa walang Hanggan",
+      "",
+      "Repeat Koro:",
+      "",
+      "Backup Coda:",
+      "Susunod palagi kay Kristo",
+      "pagkat Siya ang ating Pangulo",
+      "Ihahayag sa lahat ng tao",
+      "Kabataan kaming Cristiano",
+      "",
+      "",
+      "Ito Ang Sigaw Ng Kabataan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SIGAW NG KABATAAN",
+    "fileName": "Sigaw ng Kabataan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 35,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "Coda: ",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 27,
+        "text": "III"
+      },
+      {
+        "line": 33,
+        "text": "Repeat Koro:"
+      },
+      {
+        "line": 41,
+        "text": "Repeat Koro:"
+      },
+      {
+        "line": 43,
+        "text": "Backup Coda:"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:53:31.387Z"
+}

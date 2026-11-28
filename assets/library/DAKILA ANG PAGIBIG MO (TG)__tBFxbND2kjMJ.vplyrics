@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILA ANG PAGIBIG MO (TG)",
+    "lines": [
+      "DAKILA ANG PAG-IBIG MO",
+      "",
+      "",
+      "Pagibig Mong wagas sa amin ay bigay",
+      "Pag-asa ng mundong walang kabuluhan",
+      "Buhay Nya'y inalay sala ay pinasan",
+      "Upang aming kamtin buhay walang hanggan",
+      "",
+      "",
+      "Kami'y hinirang Mo't Iyong kinalugdan",
+      "Kahit minsan Ika'y aming nasasaktan",
+      "Nadaramang paglingap 'di mapapantayan",
+      "Ang awa Mo't habag aming kaligtasan",
+      "",
+      "Pasasalamat ay inaalay lamang sa 'Yo",
+      "Pagkat inibig na tunay abang alipin Mo",
+      "Tanging pag-asa ng buhay tapat Mong pangako",
+      "Pagpupuri sa tuwina ligaya ng puso",
+      "Pagkat sa piling ni Hesus hirap naglalaho",
+      "Ang masilayan Ka Ama pangarap ng puso",
+      "",
+      "",
+      "Dalisay Mong aral sa amin ay gabay",
+      "Panlaban sa tukso't mga kalayawan",
+      "Ikaw ang S'yang kalakasa't aming buhay",
+      "Dakila ang pag-ibig Mo't kabutihan",
+      "",
+      "Pasasalamat ay inaalay lamang sa 'Yo",
+      "Pagkat inibig na tunay abang alipin Mo",
+      "Tanging pag-asa ng buhay tapat Mong pangako",
+      "Pagpupuri sa tuwina ligaya ng puso",
+      "Pagkat sa piling ni Hesus hirap naglalaho",
+      "Ang masilayan Ka Ama pangarap ng puso",
+      "",
+      "Hindi nais yaman nitong mundo",
+      "Hangad namin ay ang pag-ibig Mo",
+      "Nang aming marating paraiso",
+      "Paraiso",
+      "",
+      "Pasasalamat ay inaalay lamang sa 'Yo",
+      "Pagkat inibig na tunay abang alipin Mo",
+      "Tanging pag-asa ng buhay tapat Mong pangako",
+      "Pagpupuri sa tuwina ligaya ng puso",
+      "Pagkat sa piling ni Hesus hirap naglalaho",
+      "",
+      "Ang masilayan Ka Ama",
+      "Ang masilayan Ka Ama ",
+      "Ang masilayan Ka Ama",
+      "",
+      "Pangarap ng puso",
+      "Pangarap ng puso"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DAKILA ANG PAGIBIG MO (TG)",
+    "fileName": "Dakila Ang Pag-ibig Mo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Chorus",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DAKILA ANG PAG-IBIG MO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Buhay Nya'y inalay sala ay pinasan"
+      },
+      {
+        "line": 10,
+        "text": "Kami'y hinirang Mo't Iyong kinalugdan"
+      },
+      {
+        "line": 11,
+        "text": "Kahit minsan Ika'y aming nasasaktan"
+      },
+      {
+        "line": 12,
+        "text": "Nadaramang paglingap 'di mapapantayan"
+      },
+      {
+        "line": 13,
+        "text": "Ang awa Mo't habag aming kaligtasan"
+      },
+      {
+        "line": 16,
+        "text": "Pasasalamat ay inaalay lamang sa 'Yo"
+      },
+      {
+        "line": 25,
+        "text": "Panlaban sa tukso't mga kalayawan"
+      },
+      {
+        "line": 26,
+        "text": "Ikaw ang S'yang kalakasa't aming buhay"
+      },
+      {
+        "line": 27,
+        "text": "Dakila ang pag-ibig Mo't kabutihan"
+      },
+      {
+        "line": 30,
+        "text": "Pasasalamat ay inaalay lamang sa 'Yo"
+      },
+      {
+        "line": 44,
+        "text": "Pasasalamat ay inaalay lamang sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:33:19.821Z"
+}

@@ -1,0 +1,148 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARIYAN PA RIN",
+    "lines": [
+      "NARIYAN KA RIN",
+      "",
+      "Ang puso ko'y umaasa",
+      "Tayo'y muling magkikita",
+      "May araw na mawawala ",
+      "Ang luha sa'king mata",
+      "Pagka't ako'y nangulila",
+      "Ng araw na lumisan ka",
+      "NGUNIT nagtitiwala",
+      "Sa pagibig ng Dios Ama ",
+      "",
+      "Lagi akong magsisikap",
+      "Makagawang buong sipag",
+      "Matapos ang aking takbo",
+      "AT makapagwakas",
+      "Pangarap ko na makita",
+      "Si Hesus na nililiyag",
+      "Na S'yang iyong itinurong",
+      "Lalakarang dating landas",
+      "",
+      "Alaalang nagbabalik ",
+      "Pangangaral mo sa'min",
+      "Wala kaming magagawa",
+      "Kung si Hesus di kapiling",
+      "Kaya't bilin mong palagi",
+      "Utos Niya'y aming sundin",
+      "Na kung ikay mawawala",
+      "Siya'y laging nariyan pa rin ",
+      "",
+      "Masakit man sa'king puso",
+      "Ang biglaan mong paglisan",
+      "Pagasay 'di nawawala",
+      "Ika'y nagpapahinga lang",
+      "Muli nating itutuloy ",
+      "Ang paggawang nasimulan",
+      "Kung ako'y papalarin",
+      "Na Kaniyang kaawaan ",
+      "",
+      "Alaalang nagbabalik ",
+      "Pangangaral mo sa'min",
+      "Wala kaming magagawa",
+      "Kung si Hesus di kapiling",
+      "Kaya't bilin mong palagi",
+      "Utos Niya'y aming sundin",
+      "Na kung ikay mawawala",
+      "Siya'y laging nariyan pa rin ",
+      "",
+      "Masakit man sa'king puso",
+      "Ang biglaan mong paglisan",
+      "Pagasay 'di nawawala",
+      "Ika'y nagpapahinga lang",
+      "Muli nating itutuloy ",
+      "Ang paggawang nasimulan",
+      "Kung ako'y papalarin",
+      "Na Kaniyang kaawaan ",
+      "",
+      "",
+      "Kung dumating na ang araw",
+      "Na ako na ang papanaw",
+      "ANG DALANGIN KO SA AMA",
+      "Para sa'king maiiwan",
+      "Aral ng Dios na dalisay",
+      "Ang palaging panghawakan",
+      "Kung lahat man ay mawala",
+      "S'ya'y palaging nariyan lang."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "NARIYAN PA RIN",
+    "fileName": "Nariyan Pa Rin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CODA:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 40,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 16
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "NARIYAN KA RIN"
+      },
+      {
+        "line": 45,
+        "text": "ANG DALANGIN KO SA AMA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:14.596Z"
+}

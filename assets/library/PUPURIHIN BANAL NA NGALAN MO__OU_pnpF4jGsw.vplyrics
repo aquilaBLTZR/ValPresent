@@ -1,0 +1,154 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PUPURIHIN BANAL NA NGALAN MO",
+    "lines": [
+      "PUPURIHIN BANAL NA NGALAN MO",
+      "I",
+      "Nilimot Mo aking kasalanan",
+      "Pinatawad mga pagkukulang",
+      "Dukha man ako ay tinawag",
+      "Hindi pinagkait Iyong habag",
+      "",
+      "II",
+      "Pinawi Mo mga kalumbayan",
+      "Kinilala aking kaliitan",
+      "Hindi man ako karapat-dapat",
+      "Nguni't inari Mong ganap",
+      "",
+      "KORO",
+      "Pupurihin banal na ngalan Mo",
+      "Nangangakong maglilingkod sa`Yo",
+      "Ang magtiis ligaya ng puso",
+      "Ninanasa buhay sa piling Mo",
+      "",
+      "III",
+      "Maging alipin Mo'y karangalan",
+      "Usigin man ito'y kagalakan",
+      "Ang tawag nila sa'kin ay hamak",
+      "Ngunit tinuring Mong anak",
+      "",
+      "KORO",
+      "Pupurihin banal na ngalan Mo",
+      "Nangangakong maglilingkod sa`Yo",
+      "Ang magtiis ligaya ng puso",
+      "Ninanasa buhay sa piling Mo",
+      "",
+      "TULAY",
+      "Hindi maitutumbas aking mga pagtitiis",
+      "Sa gantingpalang makakamit",
+      "",
+      "KORO",
+      "Pupurihin banal na ngalan Mo",
+      "Nangangakong maglilingkod sa`Yo",
+      "Ang magtiis ligaya ng puso",
+      "Ninanasa buhay sa piling Mo",
+      "",
+      "Ninanasa buhay sa piling Mo",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PUPURIHIN BANAL NA NGALAN MO",
+    "fileName": "Pupurihin Banal na Ngalan Mo.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PUPURIHIN BANAL NA NGALAN MO"
+      },
+      {
+        "line": 2,
+        "text": "I"
+      },
+      {
+        "line": 8,
+        "text": "II"
+      },
+      {
+        "line": 14,
+        "text": "KORO"
+      },
+      {
+        "line": 20,
+        "text": "III"
+      },
+      {
+        "line": 26,
+        "text": "KORO"
+      },
+      {
+        "line": 32,
+        "text": "TULAY"
+      },
+      {
+        "line": 36,
+        "text": "KORO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 12,
+        "text": "Nguni't inari Mong ganap"
+      },
+      {
+        "line": 21,
+        "text": "Maging alipin Mo'y karangalan"
+      },
+      {
+        "line": 22,
+        "text": "Usigin man ito'y kagalakan"
+      },
+      {
+        "line": 23,
+        "text": "Ang tawag nila sa'kin ay hamak"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:37.054Z"
+}

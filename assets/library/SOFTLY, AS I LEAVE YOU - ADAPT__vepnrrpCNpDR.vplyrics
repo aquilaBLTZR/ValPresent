@@ -1,0 +1,75 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SOFTLY, AS I LEAVE YOU - ADAPT",
+    "lines": [
+      "SPBB April 3-5, 2020",
+      "Awit ng Sambahayan",
+      "Song No. 2",
+      "",
+      "Softly, As I Leave You (adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Ama, aming pakiusap",
+      "Sa araw nitong aming pagpapasalamat",
+      "Kaawan Mo ang bayan Mong hinirang",
+      "Ligalig ngayon laganap sa sanlibutan",
+      "Ang tiwala after all the years",
+      "'Di nagbabago awa at lingap Amang dakila",
+      "",
+      "(Ama, aming pakiusap",
+      "Sa araw nitong aming pagpapasalamat)",
+      "Ang tiwala after all the years",
+      "'Di nagbabago awa at lingap Amang dakila",
+      "Pagasa namin ang Iyong awa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "SOFTLY, AS I LEAVE YOU - ADAPT",
+    "fileName": "Softly, As I Leave You - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:56.824Z"
+}

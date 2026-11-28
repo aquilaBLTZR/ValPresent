@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LET US CELEBRATE",
+    "lines": [
+      "LET US CELEBRATE THIS GOOD DAY",
+      "",
+      "Let us celebrate this good day with gladness in our soul",
+      "Let all the church rejoice and glorify the Lord",
+      "This day so special we sing a new song",
+      "Give thanks to our God forevermore",
+      "",
+      "Let us tell the world of His love and kindness",
+      "For we are sactified by His holy words",
+      "He filled our hearts with love and purified our souls",
+      "Now we are united in His church we are called",
+      "",
+      "Come before the Lord with a joyful singing ",
+      "We are blessed by His grace and the love He brings ",
+      "Let's offer unto Him our wisdom, strength and love ",
+      "Serve the Lord proclaiming all His works to all men",
+      "",
+      "Let us celebrate this good day with gladess in our soul",
+      "Let all the church rejoice and glorify the Lord",
+      "This day so special we sing a new song",
+      "Give thanks to our God forevermore",
+      "",
+      "Let us keep faith always strong and burning ",
+      "All the times of our lives fight the coming plights",
+      "Prepare a spirit clean, a soul that's well and just",
+      "Christ is our foundation all our works be steadfast",
+      "",
+      "Let us celebrate this good day with gladess in our soul",
+      "Let all the church rejoice and glorify the Lord",
+      "This day so special we sing a new song",
+      "Give thanks to our God forevermore",
+      "",
+      "Be ready and cast all our fears",
+      "For the coming of Christ is near",
+      "Is near",
+      "",
+      "Let us celebrate this good day with gladess in our soul",
+      "Let all the church rejoice and glorify the Lord",
+      "This day so special we sing a new song",
+      "Give thanks to our God forevermore",
+      "",
+      "Give thanks to our God forevermore",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LET US CELEBRATE ",
+    "fileName": "Let Us Celebrate.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 16,
+        "text": "Let's offer unto Him our wisdom, strength and love "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:47:32.194Z"
+}

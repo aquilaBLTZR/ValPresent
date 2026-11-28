@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BANGON, LUMIWANAG (MMTK ASOF SK)",
+    "lines": [
+      "BANGON, LUMIWANAG",
+      "",
+      "Ang buong sanlibuta’y binalot ng dilim",
+      "Puso’y pikit sa pag-ibig tulog na mahimbing",
+      "Ngunit mula sa silangan ay ating natanaw",
+      "Liwanag ng tala sa bukang liwayway",
+      "",
+      "Bangon! Gising! Lumiwanag, magningning",
+      "Ilaw sundan natin, ang Dios ay purihin",
+      "Bangon! Gising! Lumiwanag, magningning",
+      "Ipakita ang pag-ibig, aral isabuhay natin",
+      "",
+      "Tayong bayan nararapat mulat sa kat’wiran",
+      "Gumawa ng mabuti sa buong sanlibutan",
+      "Liwanag na ating dala magsisilbing ilaw",
+      "Upang tayong anak Niya sa mundo’y maging tanglaw",
+      "",
+      "Bangon! Gising! Lumiwanag, magningning",
+      "Ilaw sundan natin, ang Dios ay purihin",
+      "",
+      "Bangon",
+      "",
+      "Bangon! Gising! Lumiwanag, magningning",
+      "Ilaw sundan natin, ang Dios ay purihin",
+      "Bangon! Gising! Lumiwanag, magningning",
+      "Ipakita ang pag-ibig, aral isabuhay natin",
+      "Ipakita ang pag-ibig, aral isabuhay natin",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "BANGON, LUMIWANAG (MMTK ASOF SK)",
+    "fileName": "Bangon Lumiwanag.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Stanza 1",
+        "type": "section heading"
+      },
+      {
+        "line": 9,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "Stanza 2",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "<<Instrumental>>",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "BANGON, LUMIWANAG"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:05:01.507Z"
+}

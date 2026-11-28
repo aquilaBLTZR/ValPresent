@@ -1,0 +1,193 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PUPURIHIN KA NG WALANG HANGGAN (TG)",
+    "lines": [
+      "PUPURIHIN KA NANG WALANG HANGGAN",
+      "",
+      "I",
+      "Sa t'wing sasapit ang araw naming hinihintay",
+      "Nagagalak ang puso at ngayo'y nag-aalay",
+      "Ng awit ng pagpupuri sa 'Yo Amang banal",
+      "Pagibig na wagas sa puso ay bumubukal",
+      "",
+      "II",
+      "Sa bawa't sandali ay aming nararamdaman",
+      "Mga paglingap Mo sa mi'y di matutumbasan",
+      "'Pagkat hindi magmamaliw ang 'Yong katapatan",
+      "Laging pakaiibigin, pasasalamatan",
+      "",
+      "Ikaw ang aming Dios magpakailan pa man",
+      "Ang laging pupurihi't paglilingkuran",
+      "Marapat sambahin at pasalamatan",
+      "'Pagkat walang hanggan ang 'Yong kabutihan",
+      "Magpakailan-kailan man ay aawitan",
+      "Hanggang sa Bayan Mo do'n sa kalangitan",
+      "",
+      "III",
+      "Kahit ano pa mang hirap aming pagdaanan",
+      "Pagpipilitan na tupdin banal Mong katwiran",
+      "Hanggang langit na Bayan Mo ay aming makamtan",
+      "Mananatili sa tungkulin na sinumpaan",
+      "",
+      "Ikaw ang aming Dios magpakailan pa man",
+      "Ang laging pupurihi't paglilingkuran",
+      "Marapat sambahin at pasalamatan",
+      "'Pagkat walang hanggan ang 'Yong kabutihan",
+      "Magpakailan-kailan man ay aawitan",
+      "Hanggang sa Bayan Mo do'n sa kalangitan",
+      "",
+      "Tanging Ikaw lang Oh Amang banal",
+      "Ang Siyang aming pinakamamahal",
+      "",
+      "Ikaw ang aming Dios magpakailan pa man",
+      "Ang laging pupurihi't paglilingkuran",
+      "Marapat sambahin at pasalamatan",
+      "'Pagkat walang hanggan ang 'Yong kabutihan",
+      "Magpakailan-kailan man ay aawitan",
+      "Hanggang sa Bayan Mo do'n sa kalangitan",
+      "",
+      "Pupurihin Ka nang walang hanggan."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PUPURIHIN KA NG WALANG HANGGAN (TG)",
+    "fileName": "Pupurihin Ka ng Walang Hanggan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "BRIDGE:",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "CODA:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PUPURIHIN KA NANG WALANG HANGGAN"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 23,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Sa t'wing sasapit ang araw naming hinihintay"
+      },
+      {
+        "line": 5,
+        "text": "Nagagalak ang puso at ngayo'y nag-aalay"
+      },
+      {
+        "line": 6,
+        "text": "Ng awit ng pagpupuri sa 'Yo Amang banal"
+      },
+      {
+        "line": 10,
+        "text": "Sa bawa't sandali ay aming nararamdaman"
+      },
+      {
+        "line": 11,
+        "text": "Mga paglingap Mo sa mi'y di matutumbasan"
+      },
+      {
+        "line": 12,
+        "text": "'Pagkat hindi magmamaliw ang 'Yong katapatan"
+      },
+      {
+        "line": 17,
+        "text": "Ang laging pupurihi't paglilingkuran"
+      },
+      {
+        "line": 19,
+        "text": "'Pagkat walang hanggan ang 'Yong kabutihan"
+      },
+      {
+        "line": 31,
+        "text": "Ang laging pupurihi't paglilingkuran"
+      },
+      {
+        "line": 33,
+        "text": "'Pagkat walang hanggan ang 'Yong kabutihan"
+      },
+      {
+        "line": 43,
+        "text": "Ang laging pupurihi't paglilingkuran"
+      },
+      {
+        "line": 45,
+        "text": "'Pagkat walang hanggan ang 'Yong kabutihan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:40.316Z"
+}

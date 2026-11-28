@@ -1,0 +1,161 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAHIL SA'YO (ASOP 2004)",
+    "lines": [
+      "DAHIL SA 'YO",
+      "",
+      "Ako'y umaawit sa 'Yo",
+      "Tungkuling ibinigay Mo",
+      "Mga papuring awit alay ko sa 'Yo",
+      "Tanging para sa 'Yo",
+      "",
+      "Salamat Oh Ama sa bigay Mong pag-asa",
+      "Nalayo ako sa panganib at pangamba",
+      "Dahil sa 'Yo nabubuhay ako",
+      "Dahil sa 'Yo",
+      "",
+      "Alay ko sa 'Yo buong buhay ko",
+      "Upang sa pagbabalik Mo",
+      "Maging marapat sa Banal na Ngalan Mo",
+      "Makamtan ang 'Yong pangako",
+      "",
+      "Salamat O Ama sa bigay Mong pag-asa",
+      "Nalayo ako sa panganib at pangamba",
+      "Dahil sa 'Yo nabubuhay ako",
+      "Dahil sa 'Yo",
+      "",
+      "Hanggang langit Ika'y aawitan",
+      "Magpakailanman",
+      "",
+      "Salamat O Ama sa bigay Mong pag-asa",
+      "Nalayo ako sa panganib at pangamba",
+      "Dahil sa 'Yo nabubuhay ako",
+      "Dahil sa 'Yo",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DAHIL SA'YO (ASOP 2004)",
+    "fileName": "Dahil Sa 'Yo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "DAHIL SA 'YO"
+      },
+      {
+        "line": 3,
+        "text": "Ako'y umaawit sa 'Yo"
+      },
+      {
+        "line": 5,
+        "text": "Mga papuring awit alay ko sa 'Yo"
+      },
+      {
+        "line": 6,
+        "text": "Tanging para sa 'Yo"
+      },
+      {
+        "line": 11,
+        "text": "Dahil sa 'Yo nabubuhay ako"
+      },
+      {
+        "line": 12,
+        "text": "Dahil sa 'Yo"
+      },
+      {
+        "line": 14,
+        "text": "Alay ko sa 'Yo buong buhay ko"
+      },
+      {
+        "line": 17,
+        "text": "Makamtan ang 'Yong pangako"
+      },
+      {
+        "line": 22,
+        "text": "Dahil sa 'Yo nabubuhay ako"
+      },
+      {
+        "line": 23,
+        "text": "Dahil sa 'Yo"
+      },
+      {
+        "line": 26,
+        "text": "Hanggang langit Ika'y aawitan"
+      },
+      {
+        "line": 32,
+        "text": "Dahil sa 'Yo nabubuhay ako"
+      },
+      {
+        "line": 33,
+        "text": "Dahil sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:33:17.136Z"
+}

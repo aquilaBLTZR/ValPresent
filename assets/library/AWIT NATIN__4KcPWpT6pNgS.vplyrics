@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NATIN",
+    "lines": [
+      "AWIT NATIN",
+      "Composed by Bro. Daniel Razon",
+      "",
+      "Verse1",
+      "Itinuro sa amin na pag-iibigan",
+      "Ang pagmamahal sa kapatiran",
+      "Aming masusunod Iyong kautusan",
+      "Kung kami sa t'wina ay magtutulungan",
+      "",
+      "Verse2",
+      "Ama ay tanggapin aming nakayanan",
+      "Sa kat’wiran Mo’y maging kasangkapan",
+      "Sa buhay na ito’y pagpahingahin man",
+      "May pag-asa doon sa buhay walang hanggan",
+      "",
+      "Aming aawitin ang hibik at dalangin",
+      "Ama’y payapain ang aming damdamin",
+      "Hirap at panimdim inihahabilin",
+      "Puso't isip ay Iyong hipuin",
+      "",
+      "Verse3",
+      "Ang aming tiwala, papahirin ang luha",
+      "Lungkot, pagdaramdam doo’y mawawala",
+      "Ang pag-asang taglay kapag nanghihina",
+      "Ikaw aming Ama’y ‘di magpapabaya",
+      "",
+      "Aming aawitin ang hibik at dalangin",
+      "Ama’y payapain ang aming damdamin",
+      "Hirap at panimdim inihahabilin",
+      "Puso't isip ay Iyong hipuin",
+      "",
+      "",
+      "Aming aawitin ang hibik at dalangin",
+      "Ama’y payapain ang aming damdamin",
+      "Hirap at panimdim inihahabilin",
+      "Puso't isip ay Iyong hipuin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NATIN",
+    "fileName": "Awit Natin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Instrumental",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "Chorus",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NATIN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:32:01.550Z"
+}

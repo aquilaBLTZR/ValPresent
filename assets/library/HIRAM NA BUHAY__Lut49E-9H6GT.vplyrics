@@ -1,0 +1,117 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIRAM NA BUHAY",
+    "lines": [
+      "Hiram na Buhay",
+      "",
+      "Ang buhay kong ito'y hiram lamang sa Maykapal",
+      "Ang bukas ko ngayo'y nasa Kanyang mga kamay",
+      "Hindi nararapat sayangin",
+      "Ng bawat nilalang sa daigdig",
+      "",
+      "Minsan lamang ibibigay ang buhay",
+      "Iisa lamang, hindi matututulan",
+      "Ang maglingkod sa Maykapal",
+      "May ganting buhay na walang hanggan",
+      "Higit sa yaman na inaasam",
+      "",
+      "Ang buhay sa mundo parang kamay ng orasan",
+      "Minsa'y tumatakbo paglipas ay namamatay",
+      "Ang bukas mo'y iyong tayahin",
+      "Araw sa buhay mo'y dumarating",
+      "",
+      "Minsan lamang ibibigay ang buhay",
+      "Iisa lamang, hindi matututulan",
+      "Ang maglingkod sa Maykapal",
+      "May ganting buhay na walang hanggan",
+      "Higit sa yaman na inaasam",
+      "",
+      "Habang may panahon",
+      "Sa buhay na iyong tinataglay",
+      "",
+      "Minsan lamang ibibigay ang buhay",
+      "Iisa lamang, hindi matututulan",
+      "Ang maglingkod sa Maykapal",
+      "May ganting buhay na walang hanggan",
+      "",
+      "Higit sa yaman na",
+      "Higit sa yaman sa mundo",
+      "Higit sa yaman na inaasam"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HIRAM NA BUHAY",
+    "fileName": "Hiram na Buhay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:38:13.611Z"
+}

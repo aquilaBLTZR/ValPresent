@@ -1,0 +1,249 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT NA HATID",
+    "lines": [
+      "SALAMAT NA HATID",
+      "",
+      "Ama salamat sa kabutihan Mo't pag-iingat sa amin",
+      "Ama salamat kami'y nilingap Mo",
+      "Sagot Ka sa dalangin",
+      "Awa ay 'di ipinagkait",
+      "Pag-ibig Mong taglay walang hihigit",
+      "Tanging handog lyong tanggapin sa langit",
+      "Salamat na hatid",
+      "",
+      "Iyong lbinigay pag-asang tunay",
+      "Pinakahihintay na tagumpay",
+      "Aral bumubuhay, nagsisilbing gabay",
+      "Sa tuwina ay umaakay",
+      "",
+      "Tumitindi ang hirap na nadarama",
+      "Bumibigat suliranin at problema",
+      "Ngunit nad'yan Ka, Sinta",
+      "Kailan may 'di nagpapabaya",
+      "",
+      "Ama salamat sa kabutihan Mo't pag-iingat sa amin",
+      "Ama salamat kami'y nilingap Mo",
+      "Sagot Ka sa dalangin",
+      "Awa ay 'di ipinagkait",
+      "Pag-ibig Mong taglay walang hihigit",
+      "Tanging handog lyong tanggapin sa langit",
+      "Salamat na hatid",
+      "",
+      "Ang panambitan lyong samahan",
+      "Pakikibaka't paninindigan",
+      "lpaglalaban banaI Mong kat'wiran",
+      "Pagsisigawan sa sanlibutan",
+      "",
+      "Tumitindi ang hirap na nadarama",
+      "Bumibigat suliranin at problema",
+      "Ngunit nad'yan Ka, Sinta",
+      "Kailan may 'di nagpapabaya",
+      "",
+      "Ama salamat sa kabutihan Mo't pag-iingat sa amin",
+      "Ama salamat kami'y nilingap Mo",
+      "Sagot Ka sa dalangin",
+      "Awa ay 'di ipinagkait",
+      "Pag-ibig Mong taglay walang hihigit",
+      "Tanging handog lyong tanggapin sa langit",
+      "Salamat na hatid",
+      "",
+      "Alleluyah",
+      "Alleluyah",
+      "Alleluyah",
+      "Alleluyah",
+      "",
+      "Ama salamat sa kabutihan Mo't pag-iingat sa amin",
+      "Ama salamat kami'y nilingap Mo",
+      "Sagot Ka sa dalangin",
+      "Awa ay 'di ipinagkait",
+      "Pag-ibig Mong taglay walang hihigit",
+      "Tanging handog lyong tanggapin sa langit",
+      "Salamat na hatid",
+      "",
+      "Ama salamat sa kabutihan Mo't pag-iingat sa amin",
+      "Ama salamat kami'y nilingap Mo",
+      "Sagot Ka sa dalangin",
+      "Awa ay 'di ipinagkait",
+      "Pag-ibig Mong taglay walang hihigit",
+      "Tanging handog lyong tanggapin sa langit",
+      "Salamat na hatid",
+      "",
+      "Salamat Ama",
+      "Salamat Ama",
+      "Salamat Ama",
+      "Salamat Ama",
+      "Salamat Ama",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SALAMAT NA HATID",
+    "fileName": "Salamat na Hatid.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 17,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 52,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 58,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 67,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 76,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SALAMAT NA HATID"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Ama salamat sa kabutihan Mo't pag-iingat sa amin"
+      },
+      {
+        "line": 5,
+        "text": "Ama salamat kami'y nilingap Mo"
+      },
+      {
+        "line": 7,
+        "text": "Awa ay 'di ipinagkait"
+      },
+      {
+        "line": 21,
+        "text": "Kailan may 'di nagpapabaya"
+      },
+      {
+        "line": 24,
+        "text": "Ama salamat sa kabutihan Mo't pag-iingat sa amin"
+      },
+      {
+        "line": 25,
+        "text": "Ama salamat kami'y nilingap Mo"
+      },
+      {
+        "line": 27,
+        "text": "Awa ay 'di ipinagkait"
+      },
+      {
+        "line": 41,
+        "text": "Kailan may 'di nagpapabaya"
+      },
+      {
+        "line": 44,
+        "text": "Ama salamat sa kabutihan Mo't pag-iingat sa amin"
+      },
+      {
+        "line": 45,
+        "text": "Ama salamat kami'y nilingap Mo"
+      },
+      {
+        "line": 47,
+        "text": "Awa ay 'di ipinagkait"
+      },
+      {
+        "line": 59,
+        "text": "Ama salamat sa kabutihan Mo't pag-iingat sa amin"
+      },
+      {
+        "line": 60,
+        "text": "Ama salamat kami'y nilingap Mo"
+      },
+      {
+        "line": 62,
+        "text": "Awa ay 'di ipinagkait"
+      },
+      {
+        "line": 68,
+        "text": "Ama salamat sa kabutihan Mo't pag-iingat sa amin"
+      },
+      {
+        "line": 69,
+        "text": "Ama salamat kami'y nilingap Mo"
+      },
+      {
+        "line": 71,
+        "text": "Awa ay 'di ipinagkait"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:52:35.692Z"
+}

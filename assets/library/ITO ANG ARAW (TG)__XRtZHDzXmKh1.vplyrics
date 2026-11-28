@@ -1,0 +1,210 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ITO ANG ARAW (TG)",
+    "lines": [
+      "ITO ANG ARAW",
+      "",
+      "Ito ang araw na nagpapasalamat na muli ",
+      "Sa pag-iingat Mo kami ay nagpupuri ",
+      "Pagkat ligaya na ng aming puso",
+      "Ang magpasalamat sa 'Yo",
+      "",
+      "Halina kapatiran ating paghandaan",
+      "Huwag kalilimutang tayo ay magsimpan",
+      "Kahit laging dumarating sa 'tin ang kahirapan",
+      "Pasalamat nati'y h'wag mahadlangan",
+      "",
+      "Haing pasasalamat ay pagtalagahan ",
+      "Ating iharap naman ang ating katawan",
+      "Isang haing buhay, banal na kaayaaya",
+      "Na ating katampatang pagsamba     ",
+      "",
+      "Panginoon itong aming hain marapatin ",
+      "Ang alay  sa Iyo",
+      "Ang awit na ito",
+      "Tanging sa 'Yo",
+      "",
+      "Habang nabubuhay magaalay",
+      "Sa 'Yong kabutihan ",
+      "Aming namamalayan",
+      "pagibig Mo sa ami'y tunay",
+      "Magpakailanma'y magpupugay",
+      "Sa 'Yong karangalan ",
+      "Sa 'Yo'y maninilbihan ",
+      "Hanggang kalangitan pasasalamatan",
+      "",
+      "Ang aming nakayanan Iyong pagdamutan",
+      "Tanging nalalaman ng aming kaliitan",
+      "Sa 'Yo'y aming ilalaan buhay at kalakasan",
+      "Sampu na ng tangkilik at yaman",
+      "",
+      "Panginoon itong aming hain marapatin ",
+      "Ang alay  sa Iyo",
+      "Ang awit na ito",
+      "Tanging sa 'Yo",
+      "",
+      "Habang nabubuhay magaalay",
+      "Sa 'Yong kabutihan ",
+      "Aming namamalayan",
+      "pagibig Mo sa ami'y tunay",
+      "Magpakailanma'y magpupugay",
+      "Sa 'Yong karangalan ",
+      "Sa 'Yo'y maninilbihan ",
+      "Hanggang kalangitan pasasalamatan",
+      "",
+      "Sana ay samahan ",
+      "Kami'y patnubayan",
+      "Magpakailanman sa 'Yo lamang",
+      "Sa 'Yo lamang",
+      "",
+      "Habang nabubuhay magaalay",
+      "Sa 'Yong kabutihan ",
+      "Aming namamalayan",
+      "pagibig Mo sa ami'y tunay",
+      "Magpakailanma'y magpupugay",
+      "Sa 'Yong karangalan ",
+      "Sa 'Yo'y maninilbihan ",
+      "Hanggang kalangitan pasasalamatan",
+      "",
+      "Ito ang araw na nagpapasalamat na muli ",
+      "Sa pag-iingat Mo kami ay nagpupuri ",
+      "Pagkat ligaya na ng aming puso",
+      "Ang magpasalamat sa 'Yo",
+      "Nagpapasalamat",
+      "",
+      "Ito ang araw na nagpapasalamat na muli",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ITO ANG ARAW (TG)",
+    "fileName": "Ito Ang Araw.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ITO ANG ARAW"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 11,
+        "text": "Pasalamat nati'y h'wag mahadlangan"
+      },
+      {
+        "line": 21,
+        "text": "Tanging sa 'Yo"
+      },
+      {
+        "line": 24,
+        "text": "Sa 'Yong kabutihan "
+      },
+      {
+        "line": 26,
+        "text": "pagibig Mo sa ami'y tunay"
+      },
+      {
+        "line": 27,
+        "text": "Magpakailanma'y magpupugay"
+      },
+      {
+        "line": 28,
+        "text": "Sa 'Yong karangalan "
+      },
+      {
+        "line": 29,
+        "text": "Sa 'Yo'y maninilbihan "
+      },
+      {
+        "line": 34,
+        "text": "Sa 'Yo'y aming ilalaan buhay at kalakasan"
+      },
+      {
+        "line": 40,
+        "text": "Tanging sa 'Yo"
+      },
+      {
+        "line": 43,
+        "text": "Sa 'Yong kabutihan "
+      },
+      {
+        "line": 45,
+        "text": "pagibig Mo sa ami'y tunay"
+      },
+      {
+        "line": 46,
+        "text": "Magpakailanma'y magpupugay"
+      },
+      {
+        "line": 47,
+        "text": "Sa 'Yong karangalan "
+      },
+      {
+        "line": 48,
+        "text": "Sa 'Yo'y maninilbihan "
+      },
+      {
+        "line": 57,
+        "text": "Sa 'Yong kabutihan "
+      },
+      {
+        "line": 59,
+        "text": "pagibig Mo sa ami'y tunay"
+      },
+      {
+        "line": 60,
+        "text": "Magpakailanma'y magpupugay"
+      },
+      {
+        "line": 61,
+        "text": "Sa 'Yong karangalan "
+      },
+      {
+        "line": 62,
+        "text": "Sa 'Yo'y maninilbihan "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:42:03.112Z"
+}

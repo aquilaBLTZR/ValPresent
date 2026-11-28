@@ -1,0 +1,132 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GRATEFUL ARE WE TO YOU",
+    "lines": [
+      "Grateful are we to You",
+      "",
+      "You have made our eyes see",
+      "And lift our spirits free",
+      "We praise You endlessly",
+      "Until eternity",
+      "",
+      "Unto You now we sing",
+      "Making our praises ring",
+      "Glory, honor oh King",
+      "With our whole hearts we bring",
+      "",
+      "We praise You O Lord",
+      "Now Your glory we proclaim",
+      "We serve You O God",
+      "Worshiping Your Holy Name",
+      "You sanctified our souls",
+      "and gave our lives meaning",
+      "Grateful are we to You",
+      "for this very being",
+      "",
+      "Your name we Glorify",
+      "And raise our voices high",
+      "Worthy unto your eyes",
+      "Your love we realize",
+      "",
+      "Now and forevermore",
+      "We thank You and adore",
+      "Your love is our strong chord",
+      "Safe in Your hands O Lord",
+      "",
+      "We praise You O Lord",
+      "Now Your glory we proclaim",
+      "We serve You O God",
+      "Worshiping Your Holy Name",
+      "You sanctified our souls",
+      "and gave our lives meaning",
+      "Grateful are we to You",
+      "for this very being",
+      "",
+      "To you our lives and all that we have",
+      "We offer our hearts and unceasing love",
+      "We thank You now and forever O God",
+      "",
+      "We praise You O Lord",
+      "Now Your glory we proclaim",
+      "We serve You O God",
+      "Worshiping Your Holy Name",
+      "You sanctified our souls",
+      "and gave our lives meaning",
+      "Grateful are we to You",
+      "for this very being",
+      "",
+      "Grateful are we to You ",
+      "O Lord our God"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "GRATEFUL ARE WE TO YOU",
+    "fileName": "Grateful Are We To You.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:36:10.877Z"
+}

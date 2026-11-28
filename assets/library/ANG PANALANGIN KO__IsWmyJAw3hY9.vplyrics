@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PANALANGIN KO",
+    "lines": [
+      "ANG PANALANGIN KO",
+      "",
+      "Ikaw ang giliw ko",
+      "Hesus, Ikaw ang S'yang kalasag ko",
+      "Ikaw ang mahal ko",
+      "Sana'y makapiling sa paraiso",
+      "Aking kinukumpisal ang mga mali ko",
+      "Ang mga kasalana'y linisin Mo",
+      "",
+      "'Di masabi ng labi",
+      "Ang lahat ng daing ng aking puso",
+      "Mga hibik at mga kahilingan ay 'di ko masabi sa 'Yo",
+      "Ngunit alam kong alam Mo",
+      "Na kahit hindi ko sabihin ito",
+      "Ikaw ang nakakakita sa puso ko",
+      "Oh Ama'y patawarin ang abang lingkod Mo",
+      "",
+      "Ikaw ang ligaya",
+      "Sa mga kalungkuta'y lunasan Mo",
+      "Ako nga'y tulungan",
+      "Bigyan ng lakas sa mga laban ko",
+      "Panginoon, Ikaw ang nasa ng puso",
+      "Sana sa langit Mo'y makasama ko",
+      "",
+      "'Di masabi ng labi",
+      "Ang lahat ng daing ng aking puso",
+      "Mga hibik at mga kahilingan ay 'di ko masabi sa 'Yo",
+      "Ngunit alam kong alam Mo",
+      "Na kahit hindi ko sabihin ito",
+      "Ikaw ang nakakakita sa puso ko",
+      "Oh Ama'y patawarin ang abang lingkod Mo",
+      "",
+      "'Di masabi ng labi",
+      "Ang lahat ng daing ng aking puso",
+      "Mga hibik at mga kahilingan ay 'di ko masabi sa 'Yo",
+      "Ngunit alam kong alam Mo",
+      "Na kahit hindi ko sabihin ito",
+      "Ikaw ang nakakakita sa puso ko",
+      "Oh Ama'y patawarin...",
+      "Ang abang lingkod Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ANG PANALANGIN KO",
+    "fileName": "Ang Panalangin Ko.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG PANALANGIN KO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Hesus, Ikaw ang S'yang kalasag ko"
+      },
+      {
+        "line": 6,
+        "text": "Sana'y makapiling sa paraiso"
+      },
+      {
+        "line": 8,
+        "text": "Ang mga kasalana'y linisin Mo"
+      },
+      {
+        "line": 11,
+        "text": "'Di masabi ng labi"
+      },
+      {
+        "line": 13,
+        "text": "Mga hibik at mga kahilingan ay 'di ko masabi sa 'Yo"
+      },
+      {
+        "line": 17,
+        "text": "Oh Ama'y patawarin ang abang lingkod Mo"
+      },
+      {
+        "line": 20,
+        "text": "Sa mga kalungkuta'y lunasan Mo"
+      },
+      {
+        "line": 21,
+        "text": "Ako nga'y tulungan"
+      },
+      {
+        "line": 24,
+        "text": "Sana sa langit Mo'y makasama ko"
+      },
+      {
+        "line": 27,
+        "text": "'Di masabi ng labi"
+      },
+      {
+        "line": 29,
+        "text": "Mga hibik at mga kahilingan ay 'di ko masabi sa 'Yo"
+      },
+      {
+        "line": 33,
+        "text": "Oh Ama'y patawarin ang abang lingkod Mo"
+      },
+      {
+        "line": 36,
+        "text": "'Di masabi ng labi"
+      },
+      {
+        "line": 38,
+        "text": "Mga hibik at mga kahilingan ay 'di ko masabi sa 'Yo"
+      },
+      {
+        "line": 42,
+        "text": "Oh Ama'y patawarin..."
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:31:35.248Z"
+}

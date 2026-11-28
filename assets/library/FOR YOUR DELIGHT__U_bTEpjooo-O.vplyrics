@@ -1,0 +1,144 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "FOR YOUR DELIGHT",
+    "lines": [
+      "For Your Delight",
+      "",
+      "I",
+      "Some people who see me do the things You said",
+      "They laugh and utter \"You are out of your head!\"",
+      "They say I'm a phony, foolish, and odd,",
+      "Proclaim me as prime evil, a devil from the start",
+      "But any less, I couldn't care",
+      "",
+      "II",
+      "Some people who hear me say the things You said",
+      "They laugh and utter, \"You are really misled!\"",
+      "They say that in hell will burn this soul of mine,",
+      "I'm a blasphemer at heart, and biblically blind",
+      "",
+      "But through it all I smile and walk in ways upright",
+      "Though hated and unjustly criticized",
+      "",
+      "They may reject me, revile me, I don't care",
+      "They may deride me, deny me, I don't care",
+      "I'll do what I have to do, my praises only for You",
+      "For Your delight, I know it's true",
+      "",
+      "",
+      "People may hit me with words so awfully cruel",
+      "They may regard me as nothing but a fool",
+      "But even so I'm happy, for what I keep in mind,",
+      "\"The servant's not above his lord,\" said the Lord divine",
+      "And with His mercy I'll be fine",
+      "",
+      "They may reject me, revile me, I don't care",
+      "They may deride me, deny me, I don't care",
+      "I'll do what I have to do, my praises only for You",
+      "For Your delight, I know it's true",
+      "",
+      "",
+      "Yes, what to say or do, I'm glad I learned in life ",
+      "Anything that's the Lord's delight",
+      "",
+      "Speaking O Lord for Your delight",
+      "Working O Lord for Your delight ",
+      "Dancing O Lord for Your delight ",
+      "Singing O Lord for Your delight",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "FOR YOUR DELIGHT",
+    "fileName": "For Your Delight.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 19,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "(Interlude)",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 10,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 22,
+        "text": "I'll do what I have to do, my praises only for You"
+      },
+      {
+        "line": 37,
+        "text": "I'll do what I have to do, my praises only for You"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:34:01.181Z"
+}

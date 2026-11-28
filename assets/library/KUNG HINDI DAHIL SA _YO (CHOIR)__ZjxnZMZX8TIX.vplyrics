@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KUNG HINDI DAHIL SA 'YO (CHOIR)",
+    "lines": [
+      "KUNG HINDI DAHIL SA 'YO",
+      "",
+      "Nang Ikaw ay aking makilala",
+      "Nabago ang lahat sa aking buhay",
+      "Ang pagibig Mo ay naramdaman",
+      "Kasama kong lagi bawat araw",
+      "",
+      "Hinango sa mga kasalanan",
+      "Puso ko'y tinamnan ng kat'wiran",
+      "Napawi ang aking mga kalungkutan",
+      "Lahat ng 'yan Ikaw ang dahilan",
+      "",
+      "Kung hindi dahil sa 'Yong kabutihan",
+      "Kung hindi dahil sa 'Yong pagmamahal",
+      "Kung hindi dahil sa 'Yo Ama",
+      "Ang buhay ko'y walang saysay",
+      "",
+      "Hinango sa mga kasalanan",
+      "Puso ko'y tinamnan ng kat'wiran",
+      "Napawi ang aking mga kalungkutan",
+      "Lahat ng 'yan Ikaw ang dahilan",
+      "",
+      "Kung hindi dahil sa 'Yong kabutihan",
+      "Kung hindi dahil sa 'Yong pagmamahal",
+      "Kung hindi dahil sa 'Yo Ama",
+      "Ang buhay ko'y walang saysay",
+      "",
+      "Ang mundo'y hindi mundo kung 'di dahil sa 'Yo",
+      "Ako'y hindi naging ako kung 'di dahil sa 'Yo",
+      "",
+      "Kung hindi dahil sa 'Yong kabutihan",
+      "Kung hindi dahil sa 'Yong pagmamahal",
+      "Kung hindi dahil sa 'Yo Ama",
+      "Ang buhay ko'y walang saysay",
+      "",
+      "Ang buhay ko'y",
+      "Ang buhay ko'y",
+      "Ang buhay ko'y dahil sa 'Yo",
+      "Ang buhay ko'y dahil sa 'Yo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KUNG HINDI DAHIL SA 'YO (CHOIR)",
+    "fileName": "Kung Hindi Dahil Sa 'Yo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 36,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "KUNG HINDI DAHIL SA 'YO"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:10:10.607Z"
+}

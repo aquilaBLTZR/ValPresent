@@ -1,0 +1,130 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HESUS KONG LIYAG",
+    "lines": [
+      "HESUS KONG LIYAG",
+      "",
+      "Sa bawat araw na nagdaraan",
+      "Puso'y nangangamba sa nararamdaman",
+      "Bigat ng suliranin aking nararanasan",
+      "Natatakot baka hindi makayanan",
+      "",
+      "Minsa'y nalulugmok nitong sala",
+      "Kahinaang taglay ako'y nadadala",
+      "Ngunit tanging pag-asa ang tulong Mo at awa",
+      "Sa buhay ko'y inaasam Iyong magagawa",
+      "",
+      "Tulungan Mong ituwid itong lakad",
+      "Sa utos Mo ako'y makatupad",
+      "Wala naman akong ibang hinahangad",
+      "Kundi makasama Ka, O Hesus kong liyag",
+      "O Hesus kong liyag",
+      "",
+      "Nagpapasalamat sa 'Yo, Oh Dios",
+      "Inari Mo ako, inibig ng lubos",
+      "Kahit sa 'Yo'y nagkulang 'di Mo pinabayaan",
+      "Pagpapala't paglingap Mo'y nararamdaman",
+      "",
+      "Tulungan Mong ituwid itong lakad",
+      "Sa utos Mo ako'y makatupad",
+      "Wala naman akong ibang hinahangad",
+      "Kundi makasama Ka, Oh Hesus kong liyag",
+      "",
+      "Wala akong magagawa kung mawawala Ka",
+      "Ang buhay ko'y walang saysay kung nagiisa",
+      "Nangangako sa 'Yo Ama",
+      "Sumpa ko ay tatalima",
+      "Kahit libong hirap mababata",
+      "",
+      "Tulungan Mong ituwid itong lakad",
+      "Sa utos Mo ako'y makatupad",
+      "Wala naman akong ibang hinahangad",
+      "Kundi makasama Ka, Oh Hesus kong liyag",
+      "",
+      "Sa buhay na wala hanggan",
+      "Oh Dios",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HESUS KONG LIYAG",
+    "fileName": "Hesus Kong Liyag.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HESUS KONG LIYAG"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:23.246Z"
+}

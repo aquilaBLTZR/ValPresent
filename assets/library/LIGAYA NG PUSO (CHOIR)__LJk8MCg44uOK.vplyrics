@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LIGAYA NG PUSO (CHOIR)",
+    "lines": [
+      "LIGAYA NG PUSO",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at samabahin ang 'Yong pangalan ",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Naritong muli't nagpapasalamat",
+      "Kaming alibughang Iyong tinawag",
+      "Himig ng papuri aming aawitin ",
+      "Ihahandog sa 'Yo Amang giliw",
+      "",
+      "Mayroong ngiti sa aming mga labi ",
+      "Kahit nagtitiis ng pighati ",
+      "Nadaramang  hirap ay dagling napapawi ",
+      "Sa Dios Ama ay luluwalhati",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at samabahin ang 'Yong pangalan ",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Mayroong ngiti sa aming mga labi ",
+      "Kahit nagtitiis ng pighati ",
+      "Nadaramang  hirap ay dagling napapawi ",
+      "Sa Dios Ama ay luluwalhati",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at samabahin ang 'Yong pangalan ",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at samabahin ang 'Yong pangalan ",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Hanggang sa walang hanggan",
+      "Sa walang hanggan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "LIGAYA NG PUSO (CHOIR)",
+    "fileName": "Ligaya ng puso.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LIGAYA NG PUSO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:10:36.066Z"
+}

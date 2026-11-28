@@ -1,0 +1,80 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "VOLTES 5 - ADAPT",
+    "lines": [
+      "Sana ngayon kami ay malaki na",
+      "Upang makatulong sa Iglesia",
+      "Kami ay mag-aaral ng katwiran ni Kristo",
+      "At kami ay manghuhuli ng mga tao",
+      "",
+      "Mga taong masasama at bisyoso",
+      "Igapos sa evangelio",
+      "Kampon ng kadiliman",
+      "",
+      "Sundalo ni San Miguel",
+      "Siya ang Heneral namin",
+      "Sa aming  pakikibaka",
+      "Siya ang nangunguna",
+      "",
+      "Hindi kami mabibigo",
+      "Sa tulong ni Kristo",
+      "",
+      "(REPEAT ALL3x)",
+      " "
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "VOLTES 5 - ADAPT",
+    "fileName": "Voltes 5 - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 18,
+        "text": "(REPEAT ALL3x)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:16.886Z"
+}

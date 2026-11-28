@@ -1,0 +1,166 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT O AMA, SALAMAT",
+    "lines": [
+      "SALAMAT O AMA, AMA SALAMAT",
+      "",
+      "1",
+      "Sumapit na ang araw ng pasasalamat",
+      "ang puso'y nahahanda't nagagalak",
+      "Nag-aalay ng awiting pagpapasalamat",
+      "Hain nami'y marapatin Mo sa kaitaasan",
+      "",
+      "Damdami'y hindi maipaliwanag",
+      "Sa t'wina ang nasa'y papurihan Ka",
+      "Purihin Ka",
+      "",
+      "Salamat O Ama, Ama salamat (3x)",
+      "Sa Iyo, O",
+      "(repeat)",
+      "",
+      "2",
+      "O anong ligaya nagsama-sama't nagkaisa",
+      "Naghahandog, umaawit, sumasamba",
+      "Kahit karamihan ay hamak ang kalagayan",
+      "Di ipinagkait ang awa Mo't kabutihan",
+      "Salamat O Ama, Ama salamat (3x)",
+      "Sa Iyo, O",
+      "(repeat)",
+      "",
+      "2",
+      "O anong ligaya nagsama-sama't nagkaisa",
+      "Naghahandog, umaawit, sumasamba",
+      "Kahit karamihan ay hamak ang kalagayan",
+      "Di ipinagkait ang awa Mo't kabutihan",
+      "Salamat O Ama, Ama salamat (3x)",
+      "Sa Iyo, O",
+      "(repeat)",
+      "",
+      "2",
+      "O anong ligaya nagsama-sama't nagkaisa",
+      "Naghahandog, umaawit, sumasamba",
+      "Kahit karamihan ay hamak ang kalagayan",
+      "Di ipinagkait ang awa Mo't kabutihan",
+      "",
+      "Tanggapin Mo ang nakayanan",
+      "Ingatan Mo hanggang kawakasan",
+      "Salamat O Ama, Ama salamat (3x)",
+      "Sa Iyo, O",
+      "(repeat)",
+      "",
+      "2",
+      "O anong ligaya nagsama-sama't nagkaisa",
+      "Naghahandog, umaawit, sumasamba",
+      "Kahit karamihan ay hamak ang kalagayan",
+      "Di ipinagkait ang awa Mo't kabutihan",
+      "",
+      "Salamat sa Iyo (3x)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SALAMAT O AMA, SALAMAT",
+    "fileName": "Salamat O Ama, Salamat.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 24,
+        "text": "(REPEAT REFRAIN)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      },
+      {
+        "line": 25,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      },
+      {
+        "line": 30,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SALAMAT O AMA, AMA SALAMAT"
+      },
+      {
+        "line": 3,
+        "text": "1"
+      },
+      {
+        "line": 17,
+        "text": "(repeat)"
+      },
+      {
+        "line": 19,
+        "text": "2"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:52:41.921Z"
+}

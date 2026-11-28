@@ -1,0 +1,94 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LINGAPIN MO AMA",
+    "lines": [
+      "LINGAPIN MO AMA",
+      "",
+      "Ligaya ng Puso",
+      "Awitan ang kasuyo",
+      "Nangangako hanggang wakas",
+      "Alipin Mo, aking Liyag",
+      "",
+      "O Amang mapagmahal",
+      "Pawiin ang lumbay",
+      "Dalangin kong makatahan",
+      "Sa Bayang hinihintay",
+      "",
+      "Ngunit nangangamba",
+      "Sa 'king pagiisa",
+      "Lagi Mong ingatan",
+      "Nang ako'y magtagumpay",
+      "",
+      "Ang samo, O Bathala",
+      "Limutin ang sala",
+      "Lingkod Mong maralita",
+      "Iyong dinggin Ama",
+      "",
+      "(repeat 2x)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LINGAPIN MO AMA",
+    "fileName": "Lingapin Mo Ama.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "REFRAIN",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LINGAPIN MO AMA"
+      },
+      {
+        "line": 24,
+        "text": "(repeat 2x)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:47:44.524Z"
+}

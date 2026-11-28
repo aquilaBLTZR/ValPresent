@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PINAGBUKLOD NG MUSIKANG MULA SA DIOS",
+    "lines": [
+      "PINAGBUKLOD NG KAT'WIRANG MULA SA DIOS",
+      "",
+      "Tinig N'yang kay tamis ",
+      "nang aming marinig ",
+      "Binihag N'ya ang puso ",
+      "namin at isip",
+      "Sa tawag N'yang matimyas, ",
+      "damdamin ay naantig",
+      "Kami'y tumalima, buong puso at isip",
+      "",
+      "Kami'y natuto na umawit",
+      "Magpuri sa kanyang palagi",
+      "Bagong awit himig, ",
+      "ngayo'y namumutawi",
+      "Sa 'ming  mga labi",
+      "",
+      "Pinagbuklod ng kat'wirang ",
+      "mula sa Dios",
+      "Kakayahang kaloob, ",
+      "ipaglilingkod ng lubos",
+      "Hanggang langit ",
+      "awitan nating may lugod",
+      "Purihin nati't sambahin ",
+      "ang ating buhay na Dios",
+      "        ",
+      "Awit na papuri ang nais na awitin",
+      "Mula ng makilala Ka at tanggapin",
+      "Himig ng katuwiran ang nais na marinig",
+      "Nitong kaluluwang sa tinig Mo'y nananabik",
+      "",
+      "Kailanma'y purihin natin S'ya",
+      "Ngalan Nya'y awitan tuwina",
+      "",
+      "Pinagbuklod ng kat'wirang ",
+      "mula sa Dios",
+      "Kakayahang kaloob, ",
+      "ipaglilingkod ng lubos",
+      "Hanggang langit ",
+      "awitan nating may lugod",
+      "Purihin nati't sambahin",
+      "(Purihin nati't sambahin)  ",
+      "Purihin nati't sambahin",
+      "Ang ating buhay na Dios.",
+      "Ang ating buhay na Dios",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PINAGBUKLOD NG MUSIKANG MULA SA DIOS",
+    "fileName": "Pinagbuklod ng  Katwirang mula sa Dios.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 41,
+        "text": "(Purihin nati't sambahin)  "
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 17,
+        "text": "Pinagbuklod ng kat'wirang "
+      },
+      {
+        "line": 34,
+        "text": "Pinagbuklod ng kat'wirang "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:15:27.714Z"
+}

@@ -1,0 +1,165 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAPAGKAT NAWALA KA SA AWIT (CHOIR)",
+    "lines": [
+      "SAPAGKAT NAWALA KA SA AWIT",
+      "",
+      "Sa t'wing aking naririnig awit sa mundong ito",
+      "Nasasabi ng puso kong ito",
+      "Tao ay umaawit sa lahat ng panahon",
+      "Ngunit bakit 'di pansin himig ng Panginoon",
+      "",
+      "Karamihan ng awit ay likhang tao",
+      "'Di nila iniukol sa Iyo",
+      "Pagkat wala Ka sa kanilang puso",
+      "Panginoon nilimot ang banal na himig Mo",
+      "",
+      "Sapagkat nawala Ka sa kanilang awit",
+      "Himig Mo'y hindi nila naging himig",
+      "Awit na naririto walang ala-ala sa 'Yo",
+      "Sapagkat nilimot Ka, O Hesus ko",
+      "",
+      "Sapagkat nawala Ka sa kanilang awit",
+      "'Di nila inibig ang Iyong tinig",
+      "Daigdig mapapawi ngunit mababatid",
+      "Himig Mo'y aking iniibig",
+      "",
+      "Pagkat ang himig Mo kung bibigyang pansin",
+      "Nagbibigay kulay sa buhay na nahihimbing",
+      "",
+      "Sapagkat nawala Ka sa kanilang awit",
+      "Himig Mo'y hindi nila naging himig",
+      "Awit na naririto walang ala-ala sa 'Yo",
+      "Sapagkat nilimot Ka, O Hesus ko",
+      "",
+      "Sapagkat nawala Ka sa kanilang awit",
+      "'Di nila inibig ang Iyong tinig",
+      "Daigdig mapapawi ngunit mababatid",
+      "Himig Mo'y aking iniibig",
+      "",
+      "O Dios Ikaw ang aking pag-ibig",
+      "Pag-ibig",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "SAPAGKAT NAWALA KA SA AWIT (CHOIR)",
+    "fileName": "Sapagkat Nawala Ka Sa Awit.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SAPAGKAT NAWALA KA SA AWIT"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Sa t'wing aking naririnig awit sa mundong ito"
+      },
+      {
+        "line": 6,
+        "text": "Ngunit bakit 'di pansin himig ng Panginoon"
+      },
+      {
+        "line": 9,
+        "text": "'Di nila iniukol sa Iyo"
+      },
+      {
+        "line": 15,
+        "text": "Himig Mo'y hindi nila naging himig"
+      },
+      {
+        "line": 16,
+        "text": "Awit na naririto walang ala-ala sa 'Yo"
+      },
+      {
+        "line": 20,
+        "text": "'Di nila inibig ang Iyong tinig"
+      },
+      {
+        "line": 22,
+        "text": "Himig Mo'y aking iniibig"
+      },
+      {
+        "line": 30,
+        "text": "Himig Mo'y hindi nila naging himig"
+      },
+      {
+        "line": 31,
+        "text": "Awit na naririto walang ala-ala sa 'Yo"
+      },
+      {
+        "line": 35,
+        "text": "'Di nila inibig ang Iyong tinig"
+      },
+      {
+        "line": 37,
+        "text": "Himig Mo'y aking iniibig"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:16:42.503Z"
+}

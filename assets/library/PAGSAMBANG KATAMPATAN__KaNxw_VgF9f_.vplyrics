@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGSAMBANG KATAMPATAN",
+    "lines": [
+      "PAGSAMBANG KATAMPATAN",
+      "",
+      "",
+      "Purihin Ka Ama ng aming kalu'lwa",
+      "Luwalhati sa ngalan Mong walang hangga",
+      "Kapangyarihan Mo ay walang kapara",
+      "Pagibig Mong wagas nadarama",
+      "",
+      "Tunay na pagsamba sa'Yo'y ilalaan",
+      "Lahat ng sandali ay paglilingkuran",
+      "Mabubuting gawa Ika'y aalayan",
+      "Siyang pagsamba na katampatan",
+      "",
+      "Banal, banal, banal, marangal Mong ngalan",
+      "Pasasalamat ay hanggang kalangitan",
+      "At sa paraiso laging aawitan",
+      "Pagpupuri ay magpakailanman",
+      "",
+      "Ang pagawit na s'yang aming katungkulan",
+      "Gawaing nagmula pa sa walang hanggan",
+      "Buhay nami't lakas dito ilalaan",
+      "Kal'walhatian Mo ay makamtan",
+      "",
+      "Banal, banal, banal, marangal Mong ngalan",
+      "Pasasalamat ay hanggang kalangitan",
+      "At sa paraiso laging aawitan",
+      "Pagpupuri ay magpakailanman",
+      "",
+      "Aleluya, Aleluya, Aleluya purihin ang Ama",
+      "",
+      "Banal, banal, banal, marangal Mong ngalan",
+      "Pasasalamat ay hanggang kalangitan",
+      "At sa paraiso laging aawitan",
+      "Pagpupuri ay magpakailanman",
+      "Pagpupuri ay magpakailanman",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PAGSAMBANG KATAMPATAN",
+    "fileName": "Pagsambang Katampatan.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAGSAMBANG KATAMPATAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:36.231Z"
+}

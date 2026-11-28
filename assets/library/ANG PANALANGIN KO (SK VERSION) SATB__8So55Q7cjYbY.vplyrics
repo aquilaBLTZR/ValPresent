@@ -1,0 +1,87 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PANALANGIN KO (SK VERSION) SATB",
+    "lines": [
+      "Ikaw ang giliw ko",
+      "Hesus, Ikaw ang S’yang kalasag ko",
+      "Ikaw ang mahal ko",
+      "Sana’y makapiling sa paraiso",
+      "Aking kinukumpisal ang mga mali ko",
+      "Ang mga kasalana’y linisin Mo",
+      "",
+      "‘Di masabi ng labi",
+      "Ang lahat ng hibik ng aking puso",
+      "Mga hibik at mga kahilingan ay ‘di ko masabi sa ‘Yo",
+      "Ngunit alam kong alam Mo",
+      "Na kahit hindi ko sabihin ito",
+      "Ikaw ang nakakakita sa puso ko",
+      "O Ama’y patawarin ang abang lingkod Mo",
+      "",
+      "Ikaw ang ligaya",
+      "Sa mga kalungkuta’y lunasan Mo",
+      "Ako nga’y tulungan",
+      "Bigyang lakas sa mga laban ko",
+      "Panginoon, Ikaw ang nasa ng puso",
+      "Sana sa langit Mo’y makasama ko",
+      "",
+      "‘Di masabi ng labi",
+      "Ang lahat ng hibik ng aking puso",
+      "Mga hibik at mga kahilingan ay ‘di ko masabi sa ‘Yo",
+      "Ngunit alam kong alam Mo",
+      "Na kahit hindi ko sabihin ito",
+      "Ikaw ang nakakakita sa puso ko",
+      "O Ama’y patawarin ang abang lingkod Mo",
+      "",
+      "O Ama’y patawarin ang abang lingkod Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ANG PANALANGIN KO (SK VERSION) SATB",
+    "fileName": "Ang Panalangin ko - Lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:04:19.572Z"
+}

@@ -1,0 +1,177 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NAMIN ALAY SA 'YO (KKTK2000) TG",
+    "lines": [
+      "Pasalamat Namin Alay Sayo",
+      "",
+      "Oh aming Ama",
+      "Kami ay nagagalak na tunay",
+      "Pagka't binago't",
+      "Binigyang kulay ang aming buhay",
+      "Inalis Mo sa sanlibutan",
+      "At madlang kalayawan",
+      "At binago kaming lubusan",
+      "\t",
+      "Dating pagkatao'y",
+      "Binihis Mo ng Iyong Kat'wiran",
+      "Nilimot Mo at",
+      "Nilinis Mo ang Madlang kasalanan",
+      "Kaya't umaawit sa 'Yo ",
+      "ng papuring alay",
+      "At walang hanggang",
+      "Pag-ibig na tunay",
+      "",
+      "Oh anong ligaya",
+      "Na aming mga puso",
+      "Pagkat ito ang araw Ng pag-aalay sa 'Yo",
+      "Ipagdiriwang ng kapatiran pasalamat na handog",
+      "Pasalamat naming alay sa 'Yo",
+      "",
+      "",
+      "Kami'y nangangakong maglingkod",
+      "Hanggang kawakasan",
+      "Lakas at buhay",
+      "At ang kaalaman sa Iyo ilalaan",
+      "Pakakasangkapan sa 'Yo",
+      "Ng walang alinlangan",
+      "Hanggang sa sapitin",
+      "Ang walang hanggan",
+      "",
+      "Oh anong ligaya",
+      "Na aming mga puso",
+      "Pagkat ito ang araw Ng pag-aalay sa 'Yo",
+      "Ipagdiriwang ng kapatiran pasalamat na handog",
+      "Pasalamat naming alay sa 'Yo",
+      "",
+      "Sana sa piling Mo'y wag mawalay",
+      "Suma Iyo nang magpakailanman",
+      "",
+      "Oh anong ligaya",
+      "Na aming mga puso",
+      "Pagkat ito ang araw Ng pag-aalay sa 'Yo",
+      "Ipagdiriwang ng kapatiran pasalamat na handog",
+      "Pasalamat naming alay sa 'Yo",
+      "",
+      "Pasalamat namin",
+      "Pasalamat namin ",
+      "alay sa 'Yo",
+      "alay sa 'Yo",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PASALAMAT NAMIN ALAY SA 'YO (KKTK2000) TG",
+    "fileName": "Pasalamat Namin Alay Sa 'Yo.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Pagka't binago't"
+      },
+      {
+        "line": 11,
+        "text": "Dating pagkatao'y"
+      },
+      {
+        "line": 12,
+        "text": "Binihis Mo ng Iyong Kat'wiran"
+      },
+      {
+        "line": 15,
+        "text": "Kaya't umaawit sa 'Yo "
+      },
+      {
+        "line": 22,
+        "text": "Pagkat ito ang araw Ng pag-aalay sa 'Yo"
+      },
+      {
+        "line": 24,
+        "text": "Pasalamat naming alay sa 'Yo"
+      },
+      {
+        "line": 27,
+        "text": "Kami'y nangangakong maglingkod"
+      },
+      {
+        "line": 31,
+        "text": "Pakakasangkapan sa 'Yo"
+      },
+      {
+        "line": 38,
+        "text": "Pagkat ito ang araw Ng pag-aalay sa 'Yo"
+      },
+      {
+        "line": 40,
+        "text": "Pasalamat naming alay sa 'Yo"
+      },
+      {
+        "line": 42,
+        "text": "Sana sa piling Mo'y wag mawalay"
+      },
+      {
+        "line": 47,
+        "text": "Pagkat ito ang araw Ng pag-aalay sa 'Yo"
+      },
+      {
+        "line": 49,
+        "text": "Pasalamat naming alay sa 'Yo"
+      },
+      {
+        "line": 53,
+        "text": "alay sa 'Yo"
+      },
+      {
+        "line": 54,
+        "text": "alay sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:21.088Z"
+}

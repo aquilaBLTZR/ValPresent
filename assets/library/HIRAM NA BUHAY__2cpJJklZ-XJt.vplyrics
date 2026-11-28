@@ -1,0 +1,161 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIRAM NA BUHAY",
+    "lines": [
+      "A New Meaning",
+      "",
+      " ",
+      "I",
+      "When life gets so difficult and lonely",
+      "The path is filled with fear and everything's unclear",
+      "We never have to worry 'cause we have Jesus our dear",
+      " ",
+      "II",
+      "When tears run down our eyes when skies are gray",
+      "We kneel down and pray and comfort comes our way",
+      "We never have to worry 'cause we have Jesus our dear",
+      "",
+      "Every day, we see the wonders of Your blessings",
+      "And feel the warmth of Your eternal love",
+      "Our hearts are filled with gladness and thanksgiving",
+      "'cause You are our God",
+      "",
+      "You are the God and our guiding light",
+      "You are our everything, the reason for our being",
+      "Your grace abounds to us in all our lives",
+      "So we will praise Your Name ",
+      "Because You gave our lives a new meaning",
+      " ",
+      "III",
+      "At times, when we are down and feel so weak",
+      "Your Spirit filled our lives and gave us strength we need",
+      "We never have to worry 'cause we have Jesus our dear",
+      "",
+      "Every day, we see the wonders of Your blessings",
+      "And feel the warmth of Your eternal love",
+      "Our hearts are filled with gladness and thanksgiving",
+      "'cause You are our God",
+      "",
+      "You are the God and our guiding light",
+      "You are our everything, the reason for our being",
+      "Your grace abounds to us in all our lives",
+      "So we will praise Your Name ",
+      "Because You gave our lives a new meaning",
+      " ",
+      "We thank You Lord for Your eternal love",
+      "Because You 're our Lord",
+      "And our Great God",
+      "",
+      "",
+      "You are the God and our guiding light",
+      "You are our everything, the reason for our being",
+      "Your grace abounds to us in all our lives",
+      "So we will praise Your Name ",
+      "Because You gave our lives a new meaning",
+      "",
+      "",
+      "So we will praise Your Name ",
+      "Because You gave our lives a new meaning",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HIRAM NA BUHAY",
+    "fileName": "A New Meaning.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "Refrain:",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "Refrain:",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 59,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 27,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:30:31.195Z"
+}

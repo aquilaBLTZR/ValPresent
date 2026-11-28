@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE LIVING GOD",
+    "lines": [
+      "THE LIVING GOD",
+      "Blessed be Thy name oh Lord, our Father in heaven",
+      "Glory, honour, power and praises  to the King",
+      "Praise be the Holy One, Thou hath given Thy Son",
+      "Jesus Christ our Saviour redeemed us by His blood",
+      "",
+      "Praise Thee O Lord,",
+      "Praise Thee O Holy One",
+      "Thou art worthy to be thanked and praised forevermore",
+      "Thy name be worshiped and be adored",
+      "",
+      "He is the King of kings;",
+      "He is the Lord of lords",
+      "Thou art the living God now and forevermore",
+      "Throughout eternity great is Thy Majesty",
+      "Thou shall forever reign,",
+      "Thy righteous ways prevail",
+      "",
+      "Praise Thee O Lord,",
+      "Praise Thee O Holy One",
+      "Thou art worthy to be thanked and praised forevermore",
+      "Thy name be worshiped and be adored",
+      "",
+      "Now that the end is near",
+      "We hear Your message clear",
+      "Let the Church now rejoice",
+      "Give thanks with one great voice",
+      "",
+      "Praise Thee O Lord,",
+      "Praise Thee O Holy One",
+      "Thou art worthy to be thanked and praised forevermore",
+      "Thy name be worshiped and be adored",
+      "Thou art the living God forevermore",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "THE LIVING GOD",
+    "fileName": "THE LIVING GOD.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "THE LIVING GOD"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:19:11.380Z"
+}

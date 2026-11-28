@@ -1,0 +1,181 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IPAKIKIPAGLABAN (TG)",
+    "lines": [
+      "IPAKIKIPAGLABAN",
+      "",
+      "1",
+      "Mula sa kasamaan Iyong tinawag",
+      "Binigyang halaga yaring kaliitan",
+      "Kahit kami'y hindi karapat-dapat",
+      "Iyong ginalang, kinaawaan",
+      "2",
+      "Nakamtan ang dakilang tungkulin",
+      "Sakdal, mabuting kaloob Mo sa amin",
+      "Laging iingatan at 'di lilimutin",
+      "Kasangkapanin abang alipin",
+      "",
+      "KORO",
+      "Magdanas man ng hirap at sakit",
+      "Buhay ma't ligaya ang kapalit",
+      "Sa tulong Mo kami'y magpipilit",
+      "Buhay walang hanggan ay makamit",
+      "3",
+      "Dakilang kagalakang nararamdaman",
+      "Biyayang 'di masayod ng kaisipan",
+      "'Pagkat sa'ming mababang kalagayan",
+      "Iyong inibig, pinagtiwalaan",
+      "",
+      "KORO",
+      "Magdanas man ng hirap at sakit",
+      "Buhay ma't ligaya ang kapalit",
+      "Sa tulong Mo kami'y magpipilit",
+      "Buhay walang hanggan ay makamit",
+      "",
+      "Salamat sa 'Yo, O Kataastaasan",
+      "Pagtitiwala Mo'y ipakikipaglaban",
+      "",
+      "KORO",
+      "Magdanas man ng hirap at sakit",
+      "Buhay ma't ligaya ang kapalit",
+      "Sa tulong Mo kami'y magpipilit",
+      "Buhay walang hanggan ay makamit",
+      "",
+      "Buhay walang hanggan ay makamit",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "IPAKIKIPAGLABAN (TG)",
+    "fileName": "Ipakikipaglaban.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 31,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "IPAKIKIPAGLABAN"
+      },
+      {
+        "line": 3,
+        "text": "1"
+      },
+      {
+        "line": 8,
+        "text": "2"
+      },
+      {
+        "line": 14,
+        "text": "KORO"
+      },
+      {
+        "line": 19,
+        "text": "3"
+      },
+      {
+        "line": 25,
+        "text": "KORO"
+      },
+      {
+        "line": 35,
+        "text": "KORO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Kahit kami'y hindi karapat-dapat"
+      },
+      {
+        "line": 11,
+        "text": "Laging iingatan at 'di lilimutin"
+      },
+      {
+        "line": 16,
+        "text": "Buhay ma't ligaya ang kapalit"
+      },
+      {
+        "line": 17,
+        "text": "Sa tulong Mo kami'y magpipilit"
+      },
+      {
+        "line": 21,
+        "text": "Biyayang 'di masayod ng kaisipan"
+      },
+      {
+        "line": 22,
+        "text": "'Pagkat sa'ming mababang kalagayan"
+      },
+      {
+        "line": 27,
+        "text": "Buhay ma't ligaya ang kapalit"
+      },
+      {
+        "line": 28,
+        "text": "Sa tulong Mo kami'y magpipilit"
+      },
+      {
+        "line": 32,
+        "text": "Salamat sa 'Yo, O Kataastaasan"
+      },
+      {
+        "line": 33,
+        "text": "Pagtitiwala Mo'y ipakikipaglaban"
+      },
+      {
+        "line": 37,
+        "text": "Buhay ma't ligaya ang kapalit"
+      },
+      {
+        "line": 38,
+        "text": "Sa tulong Mo kami'y magpipilit"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:41:45.866Z"
+}

@@ -1,0 +1,226 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAHIT NA",
+    "lines": [
+      "KAHIT NA",
+      "",
+      "Kahit na magtiis ng dusa at lumbay",
+      "Kahit ang buhay ko'y bawii't pumanaw",
+      "Kahit na maglaho pati kaibigan",
+      "Pag-asa'y may Dios Amang papatnubay",
+      "",
+      "Kahit na usigin at alimurahin",
+      "Kahit na sino pa sa aki'y magtakwil",
+      "Huwag lamang sanang sa 'kin ay bawiin",
+      "Espiritung buhay, aliw sa panimdim",
+      "",
+      "Buhay ko'y ipaglilingkod sa 'Yo Ama",
+      "Hanggang wakas pangako ko'y magbabata",
+      "Ang samo ko at dalangin h'wag iiwan",
+      "Ang awa at kalinga Mo'y aking kailangan",
+      "",
+      "Kahit na usigin at alimurahin",
+      "Kahit na sino pa sa aki'y magtakwil",
+      "Huwag lamang sanang sa 'kin ay bawiin",
+      "Espiritung buhay, aliw sa panimdim",
+      "",
+      "Buhay ko'y ipaglilingkod sa 'Yo Ama",
+      "Hanggang wakas pangako ko'y magbabata",
+      "Ang samo ko at dalangin h'wag iiwan",
+      "Ang awa at kalinga Mo'y aking kailangan",
+      "",
+      "Kamay ko'y abutin Mo, oh Ama",
+      "Ibangon Mo kapag ako'y nadarapa",
+      "",
+      "Buhay ko'y ipaglilingkod sa 'Yo Ama",
+      "Hanggang wakas pangako ko'y magbabata",
+      "Ang samo ko at dalangin h'wag iiwan",
+      "Ang awa at kalinga Mo'y aking kailangan",
+      "",
+      "Buhay ko'y ipaglilingkod sa 'Yo Ama",
+      "Hanggang wakas pangako ko'y magbabata",
+      "Ang samo ko at dalangin h'wag iiwan",
+      "Ang awa at kalinga Mo'y aking kailangan",
+      "",
+      "Ang samo ko at dalangin h'wag iiwan",
+      "Ang awa at kalinga Mo'y aking kailangan",
+      "",
+      "Ang awa at kalinga Mo'y aking kailangan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAHIT NA",
+    "fileName": "Kahit Na.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "(INSTRUMENTAL)",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAHIT NA"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Kahit ang buhay ko'y bawii't pumanaw"
+      },
+      {
+        "line": 6,
+        "text": "Pag-asa'y may Dios Amang papatnubay"
+      },
+      {
+        "line": 9,
+        "text": "Kahit na sino pa sa aki'y magtakwil"
+      },
+      {
+        "line": 10,
+        "text": "Huwag lamang sanang sa 'kin ay bawiin"
+      },
+      {
+        "line": 13,
+        "text": "Buhay ko'y ipaglilingkod sa 'Yo Ama"
+      },
+      {
+        "line": 14,
+        "text": "Hanggang wakas pangako ko'y magbabata"
+      },
+      {
+        "line": 15,
+        "text": "Ang samo ko at dalangin h'wag iiwan"
+      },
+      {
+        "line": 16,
+        "text": "Ang awa at kalinga Mo'y aking kailangan"
+      },
+      {
+        "line": 20,
+        "text": "Kahit na sino pa sa aki'y magtakwil"
+      },
+      {
+        "line": 21,
+        "text": "Huwag lamang sanang sa 'kin ay bawiin"
+      },
+      {
+        "line": 24,
+        "text": "Buhay ko'y ipaglilingkod sa 'Yo Ama"
+      },
+      {
+        "line": 25,
+        "text": "Hanggang wakas pangako ko'y magbabata"
+      },
+      {
+        "line": 26,
+        "text": "Ang samo ko at dalangin h'wag iiwan"
+      },
+      {
+        "line": 27,
+        "text": "Ang awa at kalinga Mo'y aking kailangan"
+      },
+      {
+        "line": 30,
+        "text": "Kamay ko'y abutin Mo, oh Ama"
+      },
+      {
+        "line": 31,
+        "text": "Ibangon Mo kapag ako'y nadarapa"
+      },
+      {
+        "line": 33,
+        "text": "Buhay ko'y ipaglilingkod sa 'Yo Ama"
+      },
+      {
+        "line": 34,
+        "text": "Hanggang wakas pangako ko'y magbabata"
+      },
+      {
+        "line": 35,
+        "text": "Ang samo ko at dalangin h'wag iiwan"
+      },
+      {
+        "line": 36,
+        "text": "Ang awa at kalinga Mo'y aking kailangan"
+      },
+      {
+        "line": 38,
+        "text": "Buhay ko'y ipaglilingkod sa 'Yo Ama"
+      },
+      {
+        "line": 39,
+        "text": "Hanggang wakas pangako ko'y magbabata"
+      },
+      {
+        "line": 40,
+        "text": "Ang samo ko at dalangin h'wag iiwan"
+      },
+      {
+        "line": 41,
+        "text": "Ang awa at kalinga Mo'y aking kailangan"
+      },
+      {
+        "line": 43,
+        "text": "Ang samo ko at dalangin h'wag iiwan"
+      },
+      {
+        "line": 44,
+        "text": "Ang awa at kalinga Mo'y aking kailangan"
+      },
+      {
+        "line": 46,
+        "text": "Ang awa at kalinga Mo'y aking kailangan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:42:48.510Z"
+}

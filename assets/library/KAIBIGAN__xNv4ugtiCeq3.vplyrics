@@ -1,0 +1,187 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAIBIGAN",
+    "lines": [
+      "KAIBIGAN",
+      "",
+      "",
+      "I.",
+      "Kung kailangan mo ng kaibigan",
+      "Narito kami't sa 'yo'y naghihintay",
+      "Hinding-hindi ka namin iiwanan",
+      "Hanggang kamataya'y ipaglalaban",
+      "",
+      "KORO",
+      "Marami na tayong pinagdaanan",
+      "Pagod, puyat, sakit ng kalooban",
+      "'Di mabilang araw na nag-iiyakan",
+      "Sa ibabaw ng lahat katuwaan",
+      "",
+      "II.",
+      "Higit sa kapatid ang aming turingan",
+      "Tunay na kaibigan, tapat ang samahan",
+      "Kapag nagkikita ayaw maghiwalay",
+      "Laging inaabot ng madaling araw",
+      "",
+      "III.",
+      "Isa ang dahilan at nagkasama",
+      "Layon ng pusong maglingkod sa Dios Ama",
+      "Matibay na buklod ng pagkakaisa",
+      "Buong kagalakang susunod sa Kanya",
+      "",
+      "KORO",
+      "Marami na tayong pinagdaanan",
+      "Pagod, puyat, sakit ng kalooban",
+      "'Di mabilang araw na nag-iiyakan",
+      "Sa ibabaw ng lahat katuwaan",
+      "",
+      "Walang iwanan hanggang kamatayan",
+      "Walang bibitaw kahit mahirapan",
+      "Walang iwanan hanggang kamatayan",
+      "Walang bibitaw kahit mahirapan",
+      "Tulung-tulong sa 'ting pagdadalahan",
+      "Pasaning mabigat t'yak na gagaan",
+      "",
+      "KORO",
+      "Marami na tayong pinagdaanan",
+      "Pagod, puyat, sakit ng kalooban",
+      "'Di mabilang araw na nag-iiyakan",
+      "Sa ibabaw ng lahat katuwaan",
+      "",
+      "",
+      "Tulung-tulong sa 'ting pagdadalahan",
+      "Pasaning mabigat t'yak na gagaan",
+      "(Walang iwanan hanggang kamatayan)",
+      "Walang bibitaw kahit mahirapan",
+      "Walang iwanan hanggang kamatayan",
+      "Walang bibitaw kahit mahirapan",
+      "oohh",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KAIBIGAN",
+    "fileName": "Kaibigan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 34,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAIBIGAN"
+      },
+      {
+        "line": 4,
+        "text": "I."
+      },
+      {
+        "line": 10,
+        "text": "KORO"
+      },
+      {
+        "line": 16,
+        "text": "II."
+      },
+      {
+        "line": 22,
+        "text": "III."
+      },
+      {
+        "line": 28,
+        "text": "KORO"
+      },
+      {
+        "line": 42,
+        "text": "KORO"
+      },
+      {
+        "line": 51,
+        "text": "(Walang iwanan hanggang kamatayan)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Narito kami't sa 'yo'y naghihintay"
+      },
+      {
+        "line": 8,
+        "text": "Hanggang kamataya'y ipaglalaban"
+      },
+      {
+        "line": 13,
+        "text": "'Di mabilang araw na nag-iiyakan"
+      },
+      {
+        "line": 31,
+        "text": "'Di mabilang araw na nag-iiyakan"
+      },
+      {
+        "line": 39,
+        "text": "Tulung-tulong sa 'ting pagdadalahan"
+      },
+      {
+        "line": 40,
+        "text": "Pasaning mabigat t'yak na gagaan"
+      },
+      {
+        "line": 45,
+        "text": "'Di mabilang araw na nag-iiyakan"
+      },
+      {
+        "line": 49,
+        "text": "Tulung-tulong sa 'ting pagdadalahan"
+      },
+      {
+        "line": 50,
+        "text": "Pasaning mabigat t'yak na gagaan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:09:34.616Z"
+}

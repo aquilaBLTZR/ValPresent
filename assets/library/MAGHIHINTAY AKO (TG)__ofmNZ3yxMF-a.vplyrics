@@ -1,0 +1,162 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGHIHINTAY AKO (TG)",
+    "lines": [
+      "MAGHIHINTAY AKO",
+      "",
+      "Maghihintay ako",
+      "Habang nabubuhay",
+      "Laging laman ng puso ko",
+      "Makita ang pagbabalik Mo",
+      "",
+      "At kung sakali man",
+      "Ako ay papanaw",
+      "Pag-asa ko pa ri'y Ikaw",
+      "Bubuhayin sa huling araw",
+      "",
+      "Maghihintay ako sa 'Yo",
+      "Hinding-hindi magbabago",
+      "Magunaw man itong mundo",
+      "Pag-ibig ko'y sa 'Yo",
+      "",
+      "Mahihintay t'wina",
+      "Laging maghahanda",
+      "Upang tayo ay magkita",
+      "Sa piling ng Ama",
+      "",
+      "At kung sakali man",
+      "Ako ay papanaw",
+      "Pag-asa ko pa ri'y Ikaw",
+      "Bubuhayin sa huling araw",
+      "",
+      "Maghihintay ako sa 'Yo",
+      "Hinding-hindi magbabago",
+      "Magunaw man itong mundo",
+      "Pag-ibig ko'y sa 'Yo",
+      "",
+      "Mahihintay t'wina",
+      "Laging maghahanda",
+      "Upang tayo ay magkita",
+      "Sa piling ng Ama",
+      "",
+      "Mahihintay t'wina",
+      "Laging maghahanda",
+      "Upang tayo ay magkita",
+      "Sa piling ng Ama",
+      "",
+      "Maghihintay sa 'Yo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGHIHINTAY AKO (TG)",
+    "fileName": "Maghihintay Ako.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGHIHINTAY AKO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 10,
+        "text": "Pag-asa ko pa ri'y Ikaw"
+      },
+      {
+        "line": 14,
+        "text": "Maghihintay ako sa 'Yo"
+      },
+      {
+        "line": 17,
+        "text": "Pag-ibig ko'y sa 'Yo"
+      },
+      {
+        "line": 19,
+        "text": "Mahihintay t'wina"
+      },
+      {
+        "line": 26,
+        "text": "Pag-asa ko pa ri'y Ikaw"
+      },
+      {
+        "line": 30,
+        "text": "Maghihintay ako sa 'Yo"
+      },
+      {
+        "line": 33,
+        "text": "Pag-ibig ko'y sa 'Yo"
+      },
+      {
+        "line": 35,
+        "text": "Mahihintay t'wina"
+      },
+      {
+        "line": 40,
+        "text": "Mahihintay t'wina"
+      },
+      {
+        "line": 46,
+        "text": "Maghihintay sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:48:09.446Z"
+}

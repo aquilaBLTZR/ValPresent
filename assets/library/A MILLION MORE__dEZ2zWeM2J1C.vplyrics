@@ -1,0 +1,131 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A MILLION MORE",
+    "lines": [
+      "A Million More",
+      "",
+      "How blessed am I, O Lord ",
+      "for the secrets You’ve  revealed",
+      "How grateful  am I O Lord ",
+      "for the mysteries unconcealed",
+      "Though I’m worthless and You're Great, ",
+      "You entrusted me Your Faith",
+      "Unspeakable joy fills my heart ",
+      "from Your mercy and grace ",
+      "",
+      "A million thanks my Lord ",
+      "from my heart I will express ",
+      "But I feel it’s not enough, ",
+      "You deserve the very best",
+      "I'll forever adore ",
+      "these wondrous works of Yours ",
+      "A million thanks my Lord ",
+      "and then a million more ",
+      "",
+      "How much more will I be praising You",
+      "How much more will I sing",
+      "If I reach the life You promised Lord",
+      "Where sadness is nothing",
+      "How much more will I be thanking You?",
+      "When no amount will do ",
+      "I will give a million thanks",
+      "and a million more ",
+      "My Lord...",
+      "",
+      "A million thanks my Lord ",
+      "from my heart I will express ",
+      "But I feel it’s not enough, ",
+      "You deserve the very best",
+      "I'll forever adore ",
+      "these wondrous works of Yours ",
+      "A million thanks my Lord ",
+      "and then a million more ",
+      "",
+      "A million thanks my Lord ",
+      "from my heart I will express ",
+      "But I feel it’s not enough, ",
+      "You deserve the very best",
+      "I'll forever adore ",
+      "these wondrous works of Yours ",
+      "A million thanks my Lord ",
+      "and then a million more ",
+      "",
+      "A million thanks my Lord ",
+      "until forever more",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "A MILLION MORE",
+    "fileName": "A Million More.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "Chorus ",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Chorus ",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Chorus ",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:30:28.183Z"
+}

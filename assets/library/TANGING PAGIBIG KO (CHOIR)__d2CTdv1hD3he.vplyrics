@@ -1,0 +1,154 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING PAGIBIG KO (CHOIR)",
+    "lines": [
+      "TANGING PAG-IBIG KO (revised)",
+      "",
+      "Ilaw ka't pag-asa nitong aking buhay",
+      "S'yang pinagmulan ng pag-ibig na tunay",
+      "Patnubayan Mo sa landas n'yaring buhay",
+      "",
+      "Lagi Kang laman ng puso ko't isipan",
+      "Sa araw-araw ay Ikaw ang kanlungan",
+      "Ang pagsamo ko'y laging Mong iingatan",
+      "",
+      "Ikaw ang tanging pag-ibig ko",
+      "Sa puso kong itong natutong magmahal",
+      "Tanging Ikaw ang patnubay",
+      "Sa landas tungo sa buhay walang hanggan",
+      "",
+      "Sana'y 'Yong samahan hanggang kawakasan",
+      "Sa pagtahak ko sa landas ng kat'wiran",
+      "Pag-alalay Mo ay aking kailangan",
+      "",
+      "Pangako sa 'Yo ay hindi magbabago",
+      "Sa aking tungkulin ay 'di maglilo",
+      "H'wag Mong iiwan ang abang alipin Mo",
+      "",
+      "Ikaw ang tanging pag-ibig ko",
+      "Sa puso kong itong natutong magmahal",
+      "Tanging Ikaw ang patnubay",
+      "Sa landas tungo sa buhay walang hanggan",
+      "",
+      "Ikaw ang tanging pag-ibig ko",
+      "Sa puso kong itong natutong magmahal",
+      "Tanging Ikaw ang patnubay",
+      "Sa landas tungo sa buhay walang hanggan",
+      "",
+      "Tanging Ikaw ang patnubay",
+      "Sa landas tungo sa buhay walang hanggan",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "TANGING PAGIBIG KO (CHOIR)",
+    "fileName": "Tanging Pagibig Ko.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Ilaw ka't pag-asa nitong aking buhay"
+      },
+      {
+        "line": 4,
+        "text": "S'yang pinagmulan ng pag-ibig na tunay"
+      },
+      {
+        "line": 5,
+        "text": "Patnubayan Mo sa landas n'yaring buhay"
+      },
+      {
+        "line": 7,
+        "text": "Lagi Kang laman ng puso ko't isipan"
+      },
+      {
+        "line": 9,
+        "text": "Ang pagsamo ko'y laging Mong iingatan"
+      },
+      {
+        "line": 17,
+        "text": "Sana'y 'Yong samahan hanggang kawakasan"
+      },
+      {
+        "line": 18,
+        "text": "Sa pagtahak ko sa landas ng kat'wiran"
+      },
+      {
+        "line": 21,
+        "text": "Pangako sa 'Yo ay hindi magbabago"
+      },
+      {
+        "line": 23,
+        "text": "H'wag Mong iiwan ang abang alipin Mo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:16:51.507Z"
+}

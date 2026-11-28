@@ -1,0 +1,201 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING IKAW (SAN MAN NAROON)",
+    "lines": [
+      "TANGING IKAW",
+      "(San Man Naroon)",
+      "Comp. by: Bong Rueda",
+      "Nov. 2000",
+      "",
+      "I.",
+      "Dinggin Mo, Panginoon alay na papuri",
+      "Alay sa Iyo wagas na pagluwalhati",
+      "Buhay ko't pag-ibig, sampu ng tangkilik",
+      "Ay laan lamang sa 'Yo hanggang sumalangit",
+      "",
+      "II.",
+      "Sana ay samahan sa'n man makarating",
+      "Puso ko'y ingatan sa pagtahak nitong landasin",
+      "H'wag sanang mawalay sa Iyong piling",
+      "Hanggang kawakasan Ika'y sasambahin",
+      "",
+      "Tanging Ikaw aking Ama ang S'yang pag-asa",
+      "Sa puso ko't kaluluwa ang aking nadarama",
+      "Ang buhay ko'y laan lamang sa 'Yo",
+      "San man naroon hindi magbabago",
+      "",
+      "III.",
+      "Pagsamo't dalangin Siya'y aming kamtin",
+      "Ang Bayang pangarap sana'y sapitin",
+      "Sakaling pumanaw papaging dapatin",
+      "Sa muling pagkabuhay Ika'y makapiling",
+      "",
+      "Huwag Mong babayaan sa Iyo'y mawalay",
+      "Hanggang kawakasan maglilingkod sa 'Yo lamang",
+      "Tanging Ikaw aking Ama ang S'yang pag-asa",
+      "Sa puso ko't kaluluwa ang aking nadarama",
+      "Ang buhay ko'y laan lamang sa 'Yo",
+      "San man naroon hindi magbabago",
+      "",
+      "III.",
+      "Pagsamo't dalangin Siya'y aming kamtin",
+      "Ang Bayang pangarap sana'y sapitin",
+      "Sakaling pumanaw papaging dapatin",
+      "Sa muling pagkabuhay Ika'y makapiling",
+      "",
+      "",
+      "San man naroon (3x)",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TANGING IKAW (SAN MAN NAROON)",
+    "fileName": "Tanging Ikaw (San Man Naroon).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 18,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 33,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TANGING IKAW"
+      },
+      {
+        "line": 2,
+        "text": "(San Man Naroon)"
+      },
+      {
+        "line": 6,
+        "text": "I."
+      },
+      {
+        "line": 12,
+        "text": "II."
+      },
+      {
+        "line": 24,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 9,
+        "text": "Buhay ko't pag-ibig, sampu ng tangkilik"
+      },
+      {
+        "line": 10,
+        "text": "Ay laan lamang sa 'Yo hanggang sumalangit"
+      },
+      {
+        "line": 13,
+        "text": "Sana ay samahan sa'n man makarating"
+      },
+      {
+        "line": 14,
+        "text": "Puso ko'y ingatan sa pagtahak nitong landasin"
+      },
+      {
+        "line": 15,
+        "text": "H'wag sanang mawalay sa Iyong piling"
+      },
+      {
+        "line": 16,
+        "text": "Hanggang kawakasan Ika'y sasambahin"
+      },
+      {
+        "line": 19,
+        "text": "Tanging Ikaw aking Ama ang S'yang pag-asa"
+      },
+      {
+        "line": 20,
+        "text": "Sa puso ko't kaluluwa ang aking nadarama"
+      },
+      {
+        "line": 21,
+        "text": "Ang buhay ko'y laan lamang sa 'Yo"
+      },
+      {
+        "line": 25,
+        "text": "Pagsamo't dalangin Siya'y aming kamtin"
+      },
+      {
+        "line": 26,
+        "text": "Ang Bayang pangarap sana'y sapitin"
+      },
+      {
+        "line": 28,
+        "text": "Sa muling pagkabuhay Ika'y makapiling"
+      },
+      {
+        "line": 31,
+        "text": "Huwag Mong babayaan sa Iyo'y mawalay"
+      },
+      {
+        "line": 32,
+        "text": "Hanggang kawakasan maglilingkod sa 'Yo lamang"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:54:25.003Z"
+}

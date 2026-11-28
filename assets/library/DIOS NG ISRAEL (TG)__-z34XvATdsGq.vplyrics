@@ -1,0 +1,125 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS NG ISRAEL (TG)",
+    "lines": [
+      "DIOS NG ISRAEL",
+      "",
+      "Laging Ikaw Ama ang papapurihan ",
+      "Kalian pa man sasambahin ang kadakilaan",
+      "",
+      "O Dios ng Israel",
+      "Aming Dios sa Silanganan",
+      "Hanggang kalunuran",
+      "Ang Iyong pagliligtas",
+      "Magpapasalamat sa Iyong kaluwalhatian",
+      "Sampu ng 'Yong kabutihang ",
+      "Hindi magwawakas",
+      "\t",
+      "Walang kapantay pagmamahal",
+      "Mo sa amin, Amang banal",
+      "Inari Mo’t kinalugdan",
+      "Ang aming kaliitan",
+      "",
+      "Aming aawitan",
+      "Ang Iyong banal na ngalan",
+      "Hanggang kalangitan",
+      "Sa magpakailanman",
+      "Aming sasambahin",
+      "Ang Iyong kadakilaan",
+      "Habang kami’y nabubuhay",
+      "Hanggang kawakasan",
+      "",
+      "Walang kapantay pagmamahal",
+      "Mo sa amin, Amang banal",
+      "Inari Mo’t kinalugdan",
+      "Ang aming kaliitan",
+      "",
+      "O Dios ng Israel",
+      "Aming Dios sa Silanganan",
+      "Hanggang kalunuran",
+      "Ang Iyong pagliligtas",
+      "Magpapasalamat sa Iyong kaluwalhatian",
+      "Sampu ng 'Yong kabutihang ",
+      "Hindi magwawaka",
+      "",
+      "O Dios ng Israel Aming Dios",
+      "Magpakailanman",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DIOS NG ISRAEL (TG)",
+    "fileName": "Dios ng Israel -updated.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DIOS NG ISRAEL"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:45.801Z"
+}

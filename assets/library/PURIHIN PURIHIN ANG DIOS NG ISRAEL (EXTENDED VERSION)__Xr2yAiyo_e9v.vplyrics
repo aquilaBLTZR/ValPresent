@@ -1,0 +1,130 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN PURIHIN ANG DIOS NG ISRAEL (EXTENDED VERSION)",
+    "lines": [
+      "Purihin Purihin Ang Dios Ng Israel (extended version)",
+      "",
+      "Ah",
+      "Purihin! Purihin natin Sya!",
+      "Purihin Purihin! Purihin natin Sya!",
+      "(Purihin Purihin)",
+      "Purihin Purihin! Purihin natin Sya!",
+      "(Purihin Purihin)",
+      "Purihin Purihin! Purihin natin Sya!",
+      "",
+      "Ating Purihin, Purihin",
+      "(Purihin! Purihin natin Sya!)",
+      "Purihin Purihin!",
+      "(Purihin! Purihin! Purihin natin Sya!)",
+      "",
+      "Purihin Purihin natin Sya!",
+      "Purihin Sya!",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan Oo",
+      "",
+      "Pagpupuring alay sa Kanya ay awitin",
+      "Sa tuwi-tuwina ay ating sambahin",
+      "'Pagkat Sya'y marapat na ating pag-alayan",
+      "Ng buhay at ng kalakasan",
+      "Sya'y dakila't makapangyarihan",
+      "Ang Dios magpakailanman",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan Oo",
+      "",
+      "Tayo na't magdiwang ng haing pasalamat",
+      "Sya'y luwalhatiin ng pusong may galak",
+      "Awit ng papuri sa Kanya ay awitin",
+      "Tuwina Sya ay dakilain",
+      "Sya'y sandigan at maaasahan",
+      "Ang Dios magpakailanman",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan ",
+      "",
+      "Aleluya, Aleluya, Aleluya, Aleluya,",
+      "Aleluya, Aleluya, Aleluya, Aleluya,",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan",
+      "",
+      "Aleluya, Amen",
+      "Aleluya, Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PURIHIN PURIHIN ANG DIOS NG ISRAEL (EXTENDED VERSION)",
+    "fileName": "Purihin Purihin Ang Dios Ng Israel (extended version).txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 6,
+        "text": "(Purihin Purihin)"
+      },
+      {
+        "line": 8,
+        "text": "(Purihin Purihin)"
+      },
+      {
+        "line": 12,
+        "text": "(Purihin! Purihin natin Sya!)"
+      },
+      {
+        "line": 14,
+        "text": "(Purihin! Purihin! Purihin natin Sya!)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:16.748Z"
+}

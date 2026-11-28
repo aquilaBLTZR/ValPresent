@@ -1,0 +1,132 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TOGETHER FOREVER - ADAPT",
+    "lines": [
+      "TOGETHER FOREVER (YOU AND I)",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Oh Dios",
+      "Dinggin Mo ang alay na pasasalamat",
+      "Panata ng puso magpahanggang wakas",
+      "Alay sa 'Yo Amang wagas",
+      "",
+      "II",
+      "Oh Dios",
+      "Pag-ibig sa Iyo'y aawit-awitin",
+      "Igaganti taos na pagmamahal din",
+      "Ang awit ko'y Iyong dinggin",
+      "  ",
+      "KORO:",
+      "Ang samo",
+      "Ingatan ang puso",
+      "Huwag pabayaang malayo",
+      "Panata'y 'di maglalaho",
+      "Sa Iyo puso ko",
+      "",
+      "II",
+      "Oh Dios",
+      "Pag-ibig sa Iyo'y aawit-awitin",
+      "Igaganti taos na pagmamahal din",
+      "Ang awit ko'y Iyong dinggin",
+      "",
+      "KORO:",
+      "Ang samo",
+      "Ingatan ang puso",
+      "Huwag pabayaang malayo",
+      "Panata'y 'di maglalaho",
+      "Sa Iyo ang puso",
+      "",
+      "KORO:",
+      "Ang samo",
+      "Ingatan ang puso",
+      "Huwag pabayaang malayo",
+      "Panata'y 'di maglalaho",
+      "Sa Iyo ang puso ko",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "TOGETHER FOREVER - ADAPT",
+    "fileName": "Together Forever adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TOGETHER FOREVER (YOU AND I)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 17,
+        "text": "KORO:"
+      },
+      {
+        "line": 24,
+        "text": "II"
+      },
+      {
+        "line": 30,
+        "text": "KORO:"
+      },
+      {
+        "line": 37,
+        "text": "KORO:"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:02:57.093Z"
+}

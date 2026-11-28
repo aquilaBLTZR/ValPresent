@@ -1,0 +1,82 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SOMETHING STUPID - ADAPT",
+    "lines": [
+      "",
+      "SOMETHING STUPID",
+      "",
+      "Mahal na Panginoon ngayon kam’y nagpupuri’t umaawit sa Iyo ",
+      "Kaming mga alipin Mo na laging umaasang maililigtas Mo",
+      "",
+      "Kasalanang nagagawa—  sana'y laging ipagpatawad Mo",
+      "Sa awa’t tulong Mo ay Ikaw ang tanging pagasa, purihin Ka.",
+      "",
+      "Dalangin namin t'wina lakad namin samahan sana'y alalayan",
+      "Makapanatili sa aral Mong humawak na lubos sa  katuwiran ",
+      "",
+      "Ang layon ng kami’y sambit naming lagi ang Iyong ngalang banal",
+      "nawa'y makapanatili at sapitin namin buhay na walang hanggan ",
+      "",
+      "Salamat Ama sa pagtawag Mo, hinirang Mo kaming alipin Mo",
+      "Hesus na dakila pasasalamat namin nawa'y dinggin Mo",
+      "",
+      "",
+      "Ang pagsamo, Oh dinggin Mo ang pagsamo ",
+      "Oh dinggin Mo ang pagsamo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "SOMETHING STUPID - ADAPT",
+    "fileName": "Something Stupid - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "SOMETHING STUPID"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:59.696Z"
+}

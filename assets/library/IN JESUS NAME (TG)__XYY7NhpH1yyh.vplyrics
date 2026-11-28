@@ -1,0 +1,156 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IN JESUS NAME (TG)",
+    "lines": [
+      " IN JESUS' NAME",
+      "",
+      "Father in heaven we praise You",
+      "For giving us the breath of life",
+      "You brought us up in righteousness",
+      "And in our hearts You've shone Your light",
+      "",
+      "Great is thy faithfulness, O God",
+      "Your Spirit shall lead us through life",
+      "And we were saved by Jesus Christ",
+      "You gave us hope, we realized",
+      "",
+      "We worship You, O  Lord ",
+      "Now and forever more",
+      "You are God of wisdom",
+      "Your love sees through us all",
+      "Holy is Thy name, O God ",
+      "You are Lord of all",
+      "God of grace and Lord of love",
+      "You are all adored",
+      "",
+      "Great is thy faithfulness,  O God",
+      "Your Spirit shall lead us through life",
+      "And we were saved by Jesus Christ",
+      "You gave us hope, we realized",
+      "",
+      "We worship You, O Lord ",
+      "Now and forever more",
+      "You are God of wisdom",
+      "Your love sees through us all",
+      "Holy is Thy name, O God ",
+      "You are Lord of all",
+      "God of grace and Lord of love",
+      "You are all adored",
+      "",
+      "Glory honor and power",
+      "You shall forever rule and reign",
+      "This earth and heaven will vanish away",
+      "But Your holy Word will remains",
+      "",
+      "",
+      "We worship You, O Lord ",
+      "Now and forever more",
+      "You are God of wisdom",
+      "Your love sees through us all",
+      "Holy is Thy name, O God ",
+      "You are Lord of all",
+      "God of grace and Lord of love",
+      "You are all adored",
+      "",
+      "Ev'ry knee shall bow down ",
+      "To the King who sits on the throne",
+      "We love You, we praise You,",
+      "We thank You, Lord ",
+      "In Jesus' Name",
+      "We thank You, Lord",
+      "Amen",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "IN JESUS NAME (TG)",
+    "fileName": "In Jesus' Name.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": " IN JESUS' NAME"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:39:21.904Z"
+}

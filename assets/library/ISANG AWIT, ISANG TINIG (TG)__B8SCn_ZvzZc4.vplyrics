@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ISANG AWIT, ISANG TINIG (TG)",
+    "lines": [
+      "",
+      "ISANG AWIT, ISANG TINIG (Naming Kabataan)",
+      "",
+      "Isang awit, isang tinig naming kabataan",
+      "Isang puso, isang diwa magpakailan pa man",
+      "Ang dunong at lakas ay pasusukuban",
+      "Alay sa ‘Yo naming kabataan",
+      "",
+      "I.",
+      "Tayo na mga tinawagan",
+      "Umawit ng buong kagalakan",
+      "Tinig ng pagsasaya at pagtatagumpay",
+      "Sa Dios na S’yang may tangan ng buhay",
+      "",
+      "II.",
+      "Magbuklod ng puso’t isipan",
+      "At ang Dios Siyang papurihan",
+      "Tayo ay magkaisa at magsama-sama",
+      "Pasasalamat alay sa Ama",
+      "",
+      "ICHORUS",
+      "Isang awit, isang tinig naming kabataan",
+      "Isang puso, isang diwa magpakailan pa man",
+      "Ang dunong at lakas ay pasusukuban",
+      "Alay sa ‘Yo naming kabataan",
+      "",
+      "III.",
+      "Magtiis hanggang kawakasan",
+      "Upang kamtin buhay walang hanggan",
+      "Sapagka’t malapit na itong kawakasan",
+      "Buhay, lakas ay alay sa Kan’ya",
+      "",
+      "Isang awit, isang tinig naming kabataan",
+      "Isang puso, isang diwa magpakailan pa man",
+      "Ang dunong at lakas ay pasusukuban",
+      "Alay sa ‘Yo naming kabataan",
+      "",
+      "Pangako namin ay paglilingkuran",
+      "Hanggang sa bayang walang hanggan, walang hanggan",
+      "",
+      "Isang awit, isang tinig naming kabataan",
+      "Isang puso, isang diwa magpakailan pa man",
+      "Ang dunong at lakas ay pasusukuban",
+      "Alay sa ‘Yo naming kabataan",
+      "Alay sa ‘Yo naming mga hirang",
+      "Alay sa ‘Yo naming kabataan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ISANG AWIT, ISANG TINIG (TG)",
+    "fileName": "Isang Awit, Isang Tinig (Naming Kabataan).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "BRIDGE: ",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 10,
+        "text": "I."
+      },
+      {
+        "line": 16,
+        "text": "II."
+      },
+      {
+        "line": 22,
+        "text": "ICHORUS"
+      },
+      {
+        "line": 28,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:41:52.380Z"
+}

@@ -1,0 +1,134 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGIBIG AY ALAY",
+    "lines": [
+      "PAG-IBIG KO AY ALAY",
+      "",
+      "O Ama nalalaman Mo ",
+      "Ang nasa ng puso ko",
+      "Ibig kong Ika'y awitan",
+      "Dinggin Mo ang pagsamo",
+      "",
+      "Nais kong Ika'y paglingkuran",
+      "Dakilain ang 'Yong pangalan",
+      "Magpakailan-kailanman",
+      "Tanging sa 'Yo lamang",
+      "",
+      "Pag-ibig ko ay alay sa Iyo lamang",
+      "Ang lahat ay aking gagawin",
+      "Sa 'Yong nagbibigay lakas sa akin",
+      "Hinding-hindi ako maglililo",
+      "Pangako ko't sumpa sa 'Yo",
+      "",
+      "Paano kung mawawala Ka",
+      "Saan ako patutungo",
+      "Gabay Mo'y aking kailangan",
+      "Sa madlang siphayo",
+      "",
+      "Anumang hirap at sakit",
+      "'Di ako mangangamba",
+      "Sa piling Mo'y ligaya",
+      "Aking nadarama",
+      "",
+      "Pag-ibig ko ay alay sa Iyo lamang",
+      "Ang lahat ay aking gagawin",
+      "Sa 'Yong nagbibigay lakas sa akin",
+      "Hinding-hindi ako maglililo",
+      "Pangako ko't sumpa sa 'Yo",
+      "",
+      "Ang lahat ay makakaya",
+      "Sa tulong Mo'y walang 'di magagawa",
+      "Tiwala ko'y tanging sa 'Yo lamang",
+      "Hanggang sapitin ang walang hanggan",
+      "",
+      "Pag-ibig ko ay alay sa Iyo lamang",
+      "Ang lahat ay aking gagawin",
+      "Sa 'Yong nagbibigay lakas sa akin",
+      "Hinding-hindi ako maglililo",
+      "Pangako ko't sumpa sa 'Yo",
+      "",
+      "Pagpapasalamat sa 'Yo, Ama'y iniaalay",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAGIBIG AY ALAY",
+    "fileName": "Pagibig ay Alay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAG-IBIG KO AY ALAY"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:42.912Z"
+}

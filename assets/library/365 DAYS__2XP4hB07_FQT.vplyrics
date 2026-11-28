@@ -1,0 +1,169 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "365 DAYS",
+    "lines": [
+      "",
+      "Lord, I pray",
+      "To teach me the way",
+      "On how to count my days",
+      "",
+      "And as I grow",
+      "Please let me know",
+      "The path where I should go",
+      "",
+      "",
+      "Almighty Lord  I’m grateful to see",
+      "Seconds of love, minutes of mercy",
+      "",
+      "Father God, I know You’re near",
+      "Hearing my words and counting my tears",
+      "365 days, I'm thankful to Thee",
+      "",
+      "Day and night",
+      "You are my Light",
+      "Shining so bright",
+      "",
+      "A warm hug in winter",
+      "A cool breeze in summer",
+      "You’re a loving Father",
+      "",
+      "",
+      "Almighty Lord  I’m grateful to see",
+      "Hours of love, Days of Your Mercy",
+      "Father God, I know You’re near",
+      "Hearing my words and counting my tears",
+      "365 days, I'm thankful to Thee",
+      "",
+      "",
+      "",
+      "I am so blessed",
+      "You give me the best",
+      "More than My requests",
+      "",
+      "Every good thing",
+      "that You bring",
+      "Makes me want to sing",
+      "",
+      "",
+      "",
+      "Almighty Lord  I’m grateful to see",
+      "Weeks of love, Months of Your Mercy",
+      "Father God, I know You’re near",
+      "Hearing my words and counting my tears",
+      "365 days , I'm thankful to The",
+      "",
+      "365 days a Year , I’m thankful to Thee",
+      "Until eternity, I'm thankful to Thee"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "365 DAYS",
+    "fileName": "365 days lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "i",
+        "type": "Roman-numeral verse label"
+      },
+      {
+        "line": 8,
+        "text": "ii",
+        "type": "Roman-numeral verse label"
+      },
+      {
+        "line": 13,
+        "text": "Chorus 1",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "iii",
+        "type": "Roman-numeral verse label"
+      },
+      {
+        "line": 27,
+        "text": "iv",
+        "type": "Roman-numeral verse label"
+      },
+      {
+        "line": 32,
+        "text": "Chorus 2",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "INSTRUMENTAL",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "v",
+        "type": "Roman-numeral verse label"
+      },
+      {
+        "line": 48,
+        "text": "vi",
+        "type": "Roman-numeral verse label"
+      },
+      {
+        "line": 54,
+        "text": "Chorus 3",
+        "type": "section heading"
+      },
+      {
+        "line": 62,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "Title: 365 Days"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:30:21.263Z"
+}

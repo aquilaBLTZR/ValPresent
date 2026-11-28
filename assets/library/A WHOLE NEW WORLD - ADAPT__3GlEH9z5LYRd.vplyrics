@@ -1,0 +1,153 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A WHOLE NEW WORLD - ADAPT",
+    "lines": [
+      "A WHOLE NEW WORLD",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "God can show us the world",
+      "Shining, shimmering, splendid",
+      "A new heaven and new earth",
+      "Where true happiness abide",
+      "",
+      "He can open our eyes",
+      "To perceive the great wonder",
+      "That somehow, somewhere, one day",
+      "We will be in Paradise",
+      "",
+      "A whole new world",
+      "A new fantastic world to come",
+      "No one to tell us, \"No\"",
+      "Or where to go",
+      "Or may hurt our feelings",
+      "",
+      "A whole new world",
+      "A dazzling place I never knew",
+      "But when I'm way up there",
+      "It's crystal clear",
+      "That now I'm in a whole new world with you",
+      "(Now I'm in a whole new world with you)",
+      "",
+      "Unbelievable sights",
+      "Indescribable feeling",
+      "Singing, praising, adoring",
+      "Our merciful Father",
+      "",
+      "A whole new world",
+      "(don't you dare close your eyes)",
+      "Most incredible things to see",
+      "(hold your breath, it gets better)",
+      "I'm like a shooting star",
+      "I've come so far",
+      "We will not go back where we used to be",
+      "",
+      "A whole new world",
+      "(every turn, a surprise)",
+      "With new horizons to pursue",
+      "(every moment, a marvel)",
+      "It's in the great somewhere",
+      "There's time to share",
+      "Let me share this whole new world with you",
+      "",
+      "A whole new world",
+      "(a whole new world)",
+      "That's where we'll be",
+      "(that's where we'll be)",
+      "Prepared by God",
+      "(a wondrous place)",
+      "For you and me",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "A WHOLE NEW WORLD - ADAPT",
+    "fileName": "A Whole New world - adatp.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "A WHOLE NEW WORLD"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 26,
+        "text": "(Now I'm in a whole new world with you)"
+      },
+      {
+        "line": 34,
+        "text": "(don't you dare close your eyes)"
+      },
+      {
+        "line": 36,
+        "text": "(hold your breath, it gets better)"
+      },
+      {
+        "line": 42,
+        "text": "(every turn, a surprise)"
+      },
+      {
+        "line": 44,
+        "text": "(every moment, a marvel)"
+      },
+      {
+        "line": 50,
+        "text": "(a whole new world)"
+      },
+      {
+        "line": 52,
+        "text": "(that's where we'll be)"
+      },
+      {
+        "line": 54,
+        "text": "(a wondrous place)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:04.852Z"
+}

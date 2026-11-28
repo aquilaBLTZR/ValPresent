@@ -1,0 +1,81 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAY SA DAKILANG TUMAWAG (CHOIR)",
+    "lines": [
+      "ALAY SA DAKILANG TUMAWAG",
+      "",
+      "Kami ngayo'y aawit ng may kagalakan Hanggang doon sa langit ay papupurihan Magpakailanman…",
+      "",
+      "Kami ngayo'y naririto umaawit sa 'Yo Nagagalak ang puso at kami'y tinawag Mo Upang Ika'y paglingkuran ng buong puso Hanggang sapitin ang Bayang paraiso",
+      "",
+      "Nadarama'y buong galak na hindi magwawakas 'Pagkat kami'y hinirang Mo't Iyong iniligtas Ika'y papupurihan ng pagibig na tunay Pasasalamat ay aming iaalay",
+      "",
+      "Salamat kami'y Iyong tinawag Salamat sa awa Mo't habag Kami'y Bayang hirang mula sa silangan Maglilingkod sa 'Yong walang hanggan",
+      "",
+      "Sa'Yong pagibig na wagas kami ay nagagalak 'Pagkat kami'y nilingap Mo't inibig ng tapat Kaya't kami naghahandog ng pasasalamat Walang hanggang buhay aming makakamtan",
+      "",
+      "Salamat kami'y Iyong tinawag Salamat sa awa Mo't habag Kami'y Bayang hirang mula sa silangan Maglilingkod sa'Yong walang hanggan",
+      "",
+      "Aleluia, Aleluia Magpakailanman",
+      "",
+      "Salamat kami'y Iyong tinawag Salamat sa awa Mo't habag Kami'y Bayang hirang mula sa silangan Maglilingkod sa'Yong walang hanggan",
+      "",
+      "Hanggang sa bayan Mong kalangitan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ALAY SA DAKILANG TUMAWAG (CHOIR)",
+    "fileName": "Alay sa Dakilang Tumawag.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ALAY SA DAKILANG TUMAWAG"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:53.693Z"
+}

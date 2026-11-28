@@ -1,0 +1,132 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMANG IROG, IKA_Y AMING SINISINTA (MMTK ASOF SK)",
+    "lines": [
+      "Amang Irog! Ika'y aming Sinisinta",
+      "(LBMR Division) ",
+      "",
+      "Koro 1",
+      " Sa t'wing nagdiriwang, kaming tinawagan ",
+      "Pinupuri ng labi ay Ikaw lamang ",
+      "Salamat sa dakila Mong pagmamahal ",
+      "Na nagturo pa'no kami mag-ibigan (mag-ibigan)",
+      "",
+      "Koro 2",
+      "Amang Irog! Ika'y aming Sinisinta ",
+      "Sa 'Yong piling, ligaya'y walang kapara ",
+      "Magpupuri, maubos man ang hininga ",
+      "Maghirap man ay maligaya (maligaya)",
+      "",
+      "Sa pangako Mo, kami'y umaasa (umaasa)",
+      "'Di lilimutin, 'di magpapabaya (di magpapabaya)",
+      "Aming Mahal, nagbigay pagasa ",
+      "At inibig, kaya puso'y kay saya ",
+      "",
+      "Koro 1",
+      "Sa t'wing nagdiriwang, kaming tinawagan ",
+      "Pinupuri ng labi ay Ikaw lamang ",
+      "Salamat sa dakila Mong pagmamahal",
+      "Na nagturo pa'no kami magiibigan",
+      "",
+      "Mamalagi, Pagibig sa paggawa (sa paggawa)",
+      "Nang makamtan buhay, pagpapala (pagpapala)",
+      "Dalangin ay laging sa piling Mo",
+      "At sapitin bayang paraiso",
+      "",
+      "Koro 2",
+      "Amang Irog! Ika'y aming Sinisinta",
+      "Sa 'Yong piling, ligaya'y walang kapara",
+      "Magpupuri, maubos man ang hininga",
+      "Maghirap man kami ay maligaya",
+      "",
+      "Lalala . . . ",
+      "",
+      "Koro Modulation 1",
+      "Sa t'wing nagdiriwang, kaming tinawagan",
+      "Pinupuri ng labi ay Ikaw lamang",
+      "Salamat sa dakila Mong pagmamahal",
+      "Na nagturo pa'no kami magiibigan",
+      "",
+      "Koro 2",
+      "Amang Irog! Ika'y aming Sinisinta",
+      "Sa 'Yong piling, ligaya'y walang kapara ",
+      "Magpupuri, maubos man ang hininga",
+      "Maghirap man kami ay maligaya ",
+      "",
+      "Sa piling Mo, kami ay maligaya",
+      "Amang Irog! Ika'y aming... Sinisinta",
+      "",
+      "Amang Irog, Ika'y Aming Sinisinta!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "AMANG IROG, IKA_Y AMING SINISINTA (MMTK ASOF SK)",
+    "fileName": "Amang Irog, Ika'y Aming Sinisinta.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "Verse 1: ",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Verse 2",
+        "type": "section heading"
+      },
+      {
+        "line": 54,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "(LBMR Division) "
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:04:04.708Z"
+}

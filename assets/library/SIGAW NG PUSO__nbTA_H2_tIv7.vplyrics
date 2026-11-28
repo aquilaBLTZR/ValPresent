@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SIGAW NG PUSO",
+    "lines": [
+      "SIGAW NG PUSO",
+      "(Kuya's 61st song, August 10, 2020)",
+      "",
+      "Hipuin Mo, Panginoon ang puso kong nagdaramdam",
+      "Ikaw Ama ang may alam kung ako ma'y nasasaktan",
+      "Sa gitna ng mga luha at hirap ng kalooban",
+      "Pagasa ko at  tiwala, Ika'y Dios na mapagmahal",
+      "",
+      "Alaala sa tuwina ang alam Mo'y 'di ko alam",
+      "Ang isip Mo ay mas higit kaysa aking kaisipan",
+      "Ang nakikita Mo'y di ko nababanaagan",
+      "At Ikaw ang may hawak ng buhay at kalakasan",
+      "",
+      "Sinisigaw ng puso ko purihin Ka, aming Ama",
+      "Sa Iyo ako nanghahawak sa hirap man o ginhawa",
+      "Tulungan Mo lamang ako, lahat aking mababata",
+      "Mananatiling lingkod Mo hanggang sa walang hangga",
+      "",
+      "Hiling ko lang Panginoon, h'wag Mo akong iiwanan",
+      "Dahil 'di ko makakaya kung ako ay magisa lamang",
+      "Ang awa Mo, aking Ama, ang higit kong kailangan",
+      "Upang ako ay mahango sa labis na kalungkutan",
+      "",
+      "Sinisigaw ng puso ko purihin Ka, aming Ama",
+      "Sa Iyo ako nanghahawak sa hirap man o ginhawa",
+      "Tulungan Mo lamang ako, lahat aking mababata",
+      "Mananatiling lingkod Mo hanggang sa walang hangga",
+      "",
+      "Sinisigaw ng puso ko purihin Ka, aming Ama",
+      "Sa Iyo ako nanghahawak sa hirap man o ginhawa",
+      "Tulungan Mo lamang ako, lahat aking mababata",
+      "Mananatiling lingkod Mo hanggang sa walang hangga",
+      "",
+      "Mananatiling lingkod Mo hanggang sa walang hangga"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SIGAW NG PUSO",
+    "fileName": "SIGAW NG PUSO.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SIGAW NG PUSO"
+      },
+      {
+        "line": 2,
+        "text": "(Kuya's 61st song, August 10, 2020)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:53:42.344Z"
+}

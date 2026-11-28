@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN ANG DIOS",
+    "lines": [
+      "PURIHIN ANG DIOS",
+      "",
+      "Purihin ang Diois, purihin ang Dios",
+      "Purihin ang Dios, magpakailan pa man",
+      "",
+      "Ikaw ay dapat purihin",
+      "At sa tuwina'y pasalamatan",
+      "Iyo ang lahat ng bagay",
+      "Sampu ng kalwalhatian",
+      "",
+      "Kami ay Iyong hinirang",
+      "Magmula dito sa silangan",
+      "Hanggang sa kalunuran",
+      "Ay pinisan ang 'Yong bayan",
+      "",
+      "Purihin ang Dios, purihin ang Dios",
+      "Purihin ang Dios, magpakailan pa man",
+      "Purihin ang Dios, purihin ang Dios",
+      "Purihin ang Dios, Aleluyah",
+      "",
+      "Walang hanggang aawitan",
+      "Ang Iyong marangal na Ngalan",
+      "Ika'y pasasalamatan",
+      "Sa 'Yong paraisong Bayan",
+      "",
+      "Hinding-hindi kukupas",
+      "Ang pag-ibig at katapatan",
+      "Pinasasalamatan",
+      "Sa lahat Mong kabutihan",
+      "",
+      "Purihin ang Dios, purihin ang Dios",
+      "Purihin ang Dios, magpakailan pa man",
+      "Purihin ang Dios, purihin ang Dios",
+      "Purihin ang Dios, Aleluyah",
+      "",
+      "Aleluyah, Amen",
+      "Aleluyah, Amen",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PURIHIN ANG DIOS",
+    "fileName": "Purihin ang Dios.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PURIHIN ANG DIOS"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:15:52.282Z"
+}

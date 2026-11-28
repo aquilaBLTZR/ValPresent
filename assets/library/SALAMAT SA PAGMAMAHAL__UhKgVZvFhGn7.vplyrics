@@ -1,0 +1,134 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT SA PAGMAMAHAL",
+    "lines": [
+      "SALAMAT SA PAGMAMAHAL",
+      "Composed: Oct 21, 2018",
+      "",
+      "1",
+      "Narito ang alay ko sa ‘Yo Ama",
+      "Pakinggan Mo ang puso kong sumasamba",
+      "Salamat sa paglingap Mo at pagsinta",
+      "Naawa Ka sa tulad kong isang aba",
+      "",
+      "2",
+      "Kahit na ang buhay ko ay ‘di sapat",
+      "Itumbas sa paghihirap ng Iyong Anak",
+      "Pangako ko’y maglilingkod hanggang wakas",
+      "Tulungan Mo na tuwina’y maging tapat",
+      "",
+      "Ama salamat sa Iyong pagmamahal",
+      "Di ko malirip",
+      "Pagibig Mong walang hanggan",
+      "Dahil sa amin Anak Mo ay ibinigay",
+      "Nagkapagasa sa pangako Mong buhay ",
+      "",
+      "3",
+      "Ang samo ko aking Ama’y patawarin",
+      "Ang handog ko sa ‘Yo’y paging dapatin",
+      "Ang dungis ng puso ko ay ‘Yong linisin",
+      "Espiritu sa akin ay h‘wag bawiin",
+      "",
+      "Ama salamat sa Iyong pagmamahal",
+      "Di ko malirip",
+      "Pagibig Mong walang hanggan",
+      "Dahil sa amin Anak Mo ay ibinigay",
+      "Nagkapagasa sa pangako Mong buhay ",
+      "",
+      "Ama salamat sa Iyong pagmamahal",
+      "Di ko malirip",
+      "Pagibig Mong walang hanggan",
+      "Dahil sa amin Anak Mo ay ibinigay",
+      "Nagkapagasa sa pangako Mong buhay ",
+      "",
+      "Ama salamat sa Iyong pagmamahal"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SALAMAT SA PAGMAMAHAL",
+    "fileName": "SALAMAT SA PAGMAMAHAL - song 1.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SALAMAT SA PAGMAMAHAL"
+      },
+      {
+        "line": 4,
+        "text": "1"
+      },
+      {
+        "line": 10,
+        "text": "2"
+      },
+      {
+        "line": 23,
+        "text": "3"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:53:03.421Z"
+}

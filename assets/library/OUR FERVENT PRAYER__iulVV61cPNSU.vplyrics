@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OUR FERVENT PRAYER",
+    "lines": [
+      "OUR FERVENT PRAYER",
+      "",
+      "Lord our God please give us refuge",
+      "Free our souls from every evil",
+      "Grant us Your grace and Your mercy",
+      "And let us abide by Your will",
+      "",
+      "Pardon us in our short comings",
+      "And help us endure temptations",
+      "Shower us with love and kindness",
+      "Cleanse our souls from all transgressions",
+      "",
+      "We offer You our lives, O Lord",
+      "We'll praise You 'til eternity",
+      "And forevermore we will sing",
+      "And be gracious eternally",
+      "",
+      "Give ear to our fervent prayers",
+      "Let our voices rise upon You",
+      "In our distress, Lord give us strength",
+      "To conquer all guiles of the foe",
+      "",
+      "We offer You our lives, O Lord",
+      "We'll praise You 'til eternity",
+      "And forevermore we will sing",
+      "And be gracious eternally",
+      "",
+      "For Yours is the kingdom, and the power",
+      "And the glory forever",
+      "",
+      "We offer You our lives, O Lord",
+      "We'll praise You 'til eternity",
+      "And forevermore we will sing",
+      "And be gracious eternally",
+      "",
+      "And be gracious",
+      "And be gracious",
+      "And be gracious eternally",
+      "Amen",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "OUR FERVENT PRAYER",
+    "fileName": "Our Fervent Prayer.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "OUR FERVENT PRAYER"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 15,
+        "text": "We'll praise You 'til eternity"
+      },
+      {
+        "line": 26,
+        "text": "We'll praise You 'til eternity"
+      },
+      {
+        "line": 36,
+        "text": "We'll praise You 'til eternity"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:49:32.421Z"
+}

@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG HANGGAN KITANG SASAMBAHIN",
+    "lines": [
+      "WALANG HANGGAN KITANG SASAMBAHIN",
+      "",
+      "I",
+      "May mga sandaling hindi ",
+      "mapalagay",
+      "May mga bagabag sa ",
+      "'king kalooban ",
+      "Naghahanap ang puso ",
+      "mga kasagutan",
+      "Kung bakit madalas na ",
+      "Kita'y nasasaktan",
+      "",
+      "II",
+      "Mata'y lumuluha, puso'y nagdaramdam",
+      "Dahil sa sala ko, Ikaw ay nasugatan",
+      "Naghahangad sa t'winang ",
+      "Ikaw ay mahandugan",
+      "ng haing pasalamat, ",
+      "papuring walang hanggan",
+      "",
+      "KORO",
+      "Dinggin Mo aking Ama ang panalangin",
+      "Pagluwalhating handog ay tanggapin",
+      "At kung sa paraiso,",
+      "Ikaw ay makapiling",
+      "Walang hanggan Kitang sasambahin",
+      "",
+      "Ngayon ko nauunawaan",
+      "Ang lawak ng ",
+      "Iyong pagmamahal",
+      "Lahat ng biyaya't kabutihan",
+      "Ganting pagibig ko'y walang hanggan",
+      "walang hanggan",
+      "",
+      "KORO",
+      "Dinggin Mo aking Ama ang panalangin",
+      "Pagluwalhating handog ay tanggapin",
+      "At kung sa paraiso, Ikaw ay makapiling",
+      "Walang hanggan Kitang sasambahin",
+      "",
+      "KORO",
+      "Oh, Dinggin Mo, aking Ama, ang panalangin",
+      "Pagluwalhating handog  ay tanggapin",
+      "At kung sa paraiso,  Ikaw ay makapiling",
+      "Walang hanggan Kitang sasambahin",
+      "",
+      "At kung sa paraiso, Ikaw ay makapiling",
+      "Walang hanggan Kitang sasambahin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "WALANG HANGGAN KITANG SASAMBAHIN",
+    "fileName": "Walang Hanggan Kitang Sasambahin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 28,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "WALANG HANGGAN KITANG SASAMBAHIN"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 13,
+        "text": "II"
+      },
+      {
+        "line": 21,
+        "text": "KORO"
+      },
+      {
+        "line": 36,
+        "text": "KORO"
+      },
+      {
+        "line": 42,
+        "text": "KORO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:55:53.413Z"
+}

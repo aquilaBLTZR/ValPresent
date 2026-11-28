@@ -1,0 +1,189 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAHIL MAYRONG NGAYON",
+    "lines": [
+      "",
+      "DAHIL MAYROONG NGAYON",
+      "",
+      "I",
+      "UMAGANG KAY GANDA MAYRO'NG NGITI PAGKAT KAPILING KA",
+      "BAWAT SAGLIT NITONG NGAYON HATID AY PAGIBIG AT PAGASA",
+      "MAY LUHA MAN NG HIRAP AT LUMBAY DAMDAMIN KO'Y MAYRO'NG SAYA",
+      "",
+      "II",
+      "ANG BIGAY MONG NGAYON MAYRO'NG NINGNING ANG BAWAT SANDALI",
+      "KAT'WIRAN MO'Y NAMAMASDAN DITO SA PUSO KO'Y NAGHAHARI",
+      "PASALAMAT IHAHANDOG MULI, PAGLINGAP MO'Y INAASAM LAGI",
+      "",
+      "DAHIL MAYRO'NG NGAYON T'WINA AY PUPURIHIN KA",
+      "ANG BUHAY KONG HIRAM INIAALAY SA 'YO AMA",
+      "PAGIBIG MONG SAKDAL WAGAS KAPILING HABANG PANAHON",
+      "DAHIL BUKAS AT KAILANMAN, SI KRISTO ANG AKING NGAYON",
+      "",
+      "III",
+      "PANAHONG NAGDAAN NAGKULANG MAN ABANG ALIPIN MO",
+      "TIWALA KO'Y MAYRO'NG NGAYON  SAPAT KAILANMAN SA TULAD KO",
+      "UMAASA PAGDATING NG ARAW IHAHATID SA 'YONG PARAISO",
+      "",
+      "DAHIL MAYRO'NG NGAYON T'WINA AY PUPURIHIN KA",
+      "ANG BUHAY KONG HIRAM INIAALAY SA 'YO AMA",
+      "PAGIBIG MONG SAKDAL WAGAS KAPILING HABANG PANAHON",
+      "DAHIL BUKAS AT KAILANMAN, SI KRISTO ANG AKING NGAYON",
+      "",
+      "",
+      "PANGINOON DINADAKILA KA",
+      "HANGGANG LANGIT AY AAWITAN KA",
+      "",
+      "DAHIL MAYRO'NG NGAYON T'WINA AY PUPURIHIN KA",
+      "ANG BUHAY KONG HIRAM INIAALAY SA 'YO AMA",
+      "PAGIBIG MONG SAKDAL WAGAS KAPILING HABANG PANAHON",
+      "DAHIL BUKAS AT KAILANMAN, SI KRISTO ANG AKING NGAYON",
+      "",
+      "",
+      "SI KRISTO ANG AKING NGAYON",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DAHIL MAYRONG NGAYON",
+    "fileName": "Dahil Mayrong Ngayon.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "DAHIL MAYROONG NGAYON"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 20,
+        "text": "III"
+      },
+      {
+        "line": 33,
+        "text": "PANGINOON DINADAKILA KA"
+      },
+      {
+        "line": 34,
+        "text": "HANGGANG LANGIT AY AAWITAN KA"
+      },
+      {
+        "line": 43,
+        "text": "SI KRISTO ANG AKING NGAYON"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "UMAGANG KAY GANDA MAYRO'NG NGITI PAGKAT KAPILING KA"
+      },
+      {
+        "line": 7,
+        "text": "MAY LUHA MAN NG HIRAP AT LUMBAY DAMDAMIN KO'Y MAYRO'NG SAYA"
+      },
+      {
+        "line": 10,
+        "text": "ANG BIGAY MONG NGAYON MAYRO'NG NINGNING ANG BAWAT SANDALI"
+      },
+      {
+        "line": 11,
+        "text": "KAT'WIRAN MO'Y NAMAMASDAN DITO SA PUSO KO'Y NAGHAHARI"
+      },
+      {
+        "line": 12,
+        "text": "PASALAMAT IHAHANDOG MULI, PAGLINGAP MO'Y INAASAM LAGI"
+      },
+      {
+        "line": 15,
+        "text": "DAHIL MAYRO'NG NGAYON T'WINA AY PUPURIHIN KA"
+      },
+      {
+        "line": 22,
+        "text": "TIWALA KO'Y MAYRO'NG NGAYON  SAPAT KAILANMAN SA TULAD KO"
+      },
+      {
+        "line": 23,
+        "text": "UMAASA PAGDATING NG ARAW IHAHATID SA 'YONG PARAISO"
+      },
+      {
+        "line": 26,
+        "text": "DAHIL MAYRO'NG NGAYON T'WINA AY PUPURIHIN KA"
+      },
+      {
+        "line": 37,
+        "text": "DAHIL MAYRO'NG NGAYON T'WINA AY PUPURIHIN KA"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:33:14.252Z"
+}

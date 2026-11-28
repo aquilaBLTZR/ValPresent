@@ -1,0 +1,116 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGARAP NG PUSO (TG)",
+    "lines": [
+      "PANGARAP NG PUSO",
+      "",
+      "",
+      "Sa bawat araw nitong aking buhay",
+      "Mayroong pangarap ",
+      "na ibig makamtan",
+      "Ang laging laman ng aking dasal",
+      "Sana ako ay makapagtagumpay",
+      "",
+      "Buhay walang hanggan",
+      "pangarap ng puso",
+      "Doo'y mapapawi lahat ng siphayo",
+      "Sa piling ng Ama't ",
+      "ni Hesus kong kasuyo",
+      "Doon ang ligaga'y ",
+      "hindi maglalaho",
+      "",
+      "Kapag dumarating ",
+      "ang mga pagsubok",
+      "At itong dibdib ay ",
+      "parang dinudurog",
+      "Ang alaala ko'y si Hesus na irog",
+      "'Di magpapabaya sa Kanyang ",
+      "mga lingkod",
+      "",
+      "Buhay walang hanggan",
+      "pangarap ng puso",
+      "Doo'y mapapawi lahat ng siphayo",
+      "Sa piling ng Ama't ",
+      "ni Hesus kong kasuyo",
+      "Doon ang ligaga'y ",
+      "hindi maglalaho",
+      "",
+      "Bayang banal mararating",
+      "Dios Ama'y makakapiling",
+      "Pangarap ko ay kakamtin",
+      "Sa tulong ni Hesus kong giliw",
+      "Magwawakas itong panimdim",
+      "",
+      "Buhay walang hanggan",
+      "pangarap ng puso",
+      "Doo'y mapapawi lahat ng siphayo",
+      "Sa piling ng Ama't ",
+      "ni Hesus kong kasuyo",
+      "Doon ang ligaga'y ",
+      "hindi maglalaho",
+      "",
+      "Makakamtan ang pangarap ng puso",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PANGARAP NG PUSO (TG)",
+    "fileName": "Pangarap ng Puso.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 48,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PANGARAP NG PUSO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:50:04.141Z"
+}

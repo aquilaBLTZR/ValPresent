@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAILAN",
+    "lines": [
+      "KAILAN",
+      "",
+      "Kabataan, dinggin mo ang panawagan",
+      "Puso't isip ay bulagin sa kasamaan",
+      "Ang bagay ng sanlibuta'y napaparam",
+      "Karangalan dito'y walang kabuluhan",
+      "",
+      "Ang iyong lakas, ang iyong buhay sa Dios Ama'y ialay",
+      "Habang ikaw ay bata pa maglingkod sa Maylalang",
+      "Tahakin ang landas ng katotohanan",
+      "Sama-samang kakamtin bayang banal",
+      "",
+      "Wala na ngang kailangang hanapin pa",
+      "Maliban sa pag-ibig ng Dios Ama",
+      "Ang ligaya sa piling N'ya'y ibang-iba",
+      "Laging sapat ang Kan'yang mga biyaya",
+      "",
+      "Ang iyong lakas, ang iyong buhay sa Dios Ama'y ialay",
+      "Habang ikaw ay bata pa maglingkod sa Maylalang",
+      "Tahakin ang landas ng katotohanan",
+      "Sama-samang kakamtin bayang banal",
+      "",
+      "Kailan ka pa tatalikod sa iyong layaw",
+      "Kung huli na't wala na ang kaluguran",
+      "Ngayon na nga panahon ng kaligtasan",
+      "Abutin mo nakaunat N'yang kamay",
+      "",
+      "Ang iyong lakas, ang iyong buhay sa Dios Ama'y ialay",
+      "Habang ikaw ay bata pa maglingkod sa Maylalang",
+      "Tahakin ang landas ng katotohanan",
+      "Sama-samang kakamtin bayang banal",
+      "",
+      "Sama-samang kakamtin bayang banal",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KAILAN",
+    "fileName": "Kailan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 33,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAILAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Puso't isip ay bulagin sa kasamaan"
+      },
+      {
+        "line": 5,
+        "text": "Ang bagay ng sanlibuta'y napaparam"
+      },
+      {
+        "line": 6,
+        "text": "Karangalan dito'y walang kabuluhan"
+      },
+      {
+        "line": 8,
+        "text": "Ang iyong lakas, ang iyong buhay sa Dios Ama'y ialay"
+      },
+      {
+        "line": 15,
+        "text": "Ang ligaya sa piling N'ya'y ibang-iba"
+      },
+      {
+        "line": 18,
+        "text": "Ang iyong lakas, ang iyong buhay sa Dios Ama'y ialay"
+      },
+      {
+        "line": 24,
+        "text": "Kung huli na't wala na ang kaluguran"
+      },
+      {
+        "line": 26,
+        "text": "Abutin mo nakaunat N'yang kamay"
+      },
+      {
+        "line": 28,
+        "text": "Ang iyong lakas, ang iyong buhay sa Dios Ama'y ialay"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:09:39.238Z"
+}

@@ -1,0 +1,260 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAMI'Y IYONG NASUMPUNGAN (TG)",
+    "lines": [
+      "KAMI'Y IYONG NASUMPUNGAN",
+      "",
+      "Salamat, O Ama't",
+      "Kami'y Iyong nasumpungan",
+      "Isang bayang dati'y",
+      "di tinawag sa 'Yong Ngalan,",
+      "Ngunit kay palad namin",
+      "at kami'y kinalugdan",
+      "Ngayon ay may pag-asa",
+      "sa buhay walang hanggan",
+      "",
+      "Ikaw Ama ang S'yang unang",
+      "umibig sa amin",
+      "Nilinis ang aming sala",
+      "mula ng tawagin",
+      "Kaya't aming Panginoon",
+      "Ika'y pupurihin",
+      "Dahil sa pangakong buhay",
+      "na aming kakamtin",
+      "",
+      "Ang buhay na ito ngayon",
+      "ay may kabuluhan",
+      "Mula ng bigyan ng pansin",
+      "yaring kaliitan",
+      "Kaming mga alipin Mo",
+      "sa 'Yo ay pinisan",
+      "Nang makamtan ang pag-asa",
+      "sa 'Yong kaharian",
+      "",
+      "Salamat, O Ama't",
+      "Kami'y Iyong nasumpungan",
+      "Isang bayang dati'y",
+      "di tinawag sa 'Yong Ngalan,",
+      "Ngunit kay palad namin",
+      "at kami'y kinalugdan",
+      "Ngayon ay may pag-asa",
+      "sa buhay walang hanggan",
+      "",
+      "Pagsisikapan naming",
+      "manatiling sa Iyo",
+      "Hanggang wakas ng buhay",
+      "ay hindi magbabago",
+      "Magpapasalamat kami",
+      "hanggang paraiso",
+      "Walang hanggang sasambahin",
+      "banal na Ngalan Mo",
+      "",
+      "Salamat, O Ama't",
+      "Kami'y Iyong nasumpungan",
+      "Isang bayang dati'y",
+      "di tinawag sa 'Yong Ngalan,",
+      "Ngunit kay palad namin",
+      "at kami'y kinalugdan",
+      "Ngayon ay may pag-asa",
+      "sa buhay walang hanggan",
+      "",
+      "Tanging Ikaw lamang Ama",
+      "ang aming sandigan",
+      "Tungo sa pangarap",
+      "na buhay walang hanggan",
+      "",
+      "Salamat, O Ama't",
+      "Kami'y Iyong nasumpungan",
+      "Isang bayang dati'y",
+      "di tinawag sa 'Yong Ngalan,",
+      "Ngunit kay palad namin",
+      "at kami'y kinalugdan",
+      "Ngayon ay may pag-asa",
+      "Ngayon ay may pag-asa",
+      "",
+      "Ika'y makakasama",
+      "Sa buhay walang hanggan",
+      "Sa buhay walang na hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAMI'Y IYONG NASUMPUNGAN (TG)",
+    "fileName": "Kami'y Iyong Nasumpungan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 65,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAMI'Y IYONG NASUMPUNGAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Salamat, O Ama't"
+      },
+      {
+        "line": 5,
+        "text": "Kami'y Iyong nasumpungan"
+      },
+      {
+        "line": 6,
+        "text": "Isang bayang dati'y"
+      },
+      {
+        "line": 7,
+        "text": "di tinawag sa 'Yong Ngalan,"
+      },
+      {
+        "line": 9,
+        "text": "at kami'y kinalugdan"
+      },
+      {
+        "line": 13,
+        "text": "Ikaw Ama ang S'yang unang"
+      },
+      {
+        "line": 17,
+        "text": "Kaya't aming Panginoon"
+      },
+      {
+        "line": 18,
+        "text": "Ika'y pupurihin"
+      },
+      {
+        "line": 27,
+        "text": "sa 'Yo ay pinisan"
+      },
+      {
+        "line": 29,
+        "text": "sa 'Yong kaharian"
+      },
+      {
+        "line": 32,
+        "text": "Salamat, O Ama't"
+      },
+      {
+        "line": 33,
+        "text": "Kami'y Iyong nasumpungan"
+      },
+      {
+        "line": 34,
+        "text": "Isang bayang dati'y"
+      },
+      {
+        "line": 35,
+        "text": "di tinawag sa 'Yong Ngalan,"
+      },
+      {
+        "line": 37,
+        "text": "at kami'y kinalugdan"
+      },
+      {
+        "line": 51,
+        "text": "Salamat, O Ama't"
+      },
+      {
+        "line": 52,
+        "text": "Kami'y Iyong nasumpungan"
+      },
+      {
+        "line": 53,
+        "text": "Isang bayang dati'y"
+      },
+      {
+        "line": 54,
+        "text": "di tinawag sa 'Yong Ngalan,"
+      },
+      {
+        "line": 56,
+        "text": "at kami'y kinalugdan"
+      },
+      {
+        "line": 66,
+        "text": "Salamat, O Ama't"
+      },
+      {
+        "line": 67,
+        "text": "Kami'y Iyong nasumpungan"
+      },
+      {
+        "line": 68,
+        "text": "Isang bayang dati'y"
+      },
+      {
+        "line": 69,
+        "text": "di tinawag sa 'Yong Ngalan,"
+      },
+      {
+        "line": 71,
+        "text": "at kami'y kinalugdan"
+      },
+      {
+        "line": 75,
+        "text": "Ika'y makakasama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:43:17.825Z"
+}

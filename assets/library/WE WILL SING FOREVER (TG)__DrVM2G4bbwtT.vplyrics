@@ -1,0 +1,161 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WE WILL SING FOREVER (TG)",
+    "lines": [
+      "WE WILL SING FOREVER",
+      "",
+      "We will sing forever a song of praise",
+      "For things You have done with Your righteous ways",
+      "We worship Your Name throughout all our days",
+      "Endlessly singing a song of praise",
+      "",
+      "I",
+      "We have gathered to offer You praises",
+      "In a cordial song we raise our voices",
+      "To give thanks, honor for all Your kindness",
+      "Glory to Your holy Name and greatness",
+      "",
+      "II",
+      "With our faithful love we'll sing forever",
+      "In a song of joy we thank Your power",
+      "Throughout the ages Your words fail never",
+      "Lord God You have made our lives be brighter",
+      "",
+      "We will sing forever a song of praise",
+      "For things You have done with Your righteous ways",
+      "We worship Your Name throughout all our days",
+      "Endlessly singing a song of praise",
+      "",
+      "III",
+      "Now we come unto You with thanksgiving",
+      "With our good deeds and our humble beings",
+      "You've set our hearts free, gave our lives meaning",
+      "Now we are one with Your grace unceasing",
+      "",
+      "We will sing forever a song of praise",
+      "For things You have done with Your righteous ways",
+      "We worship Your Name throughout all our days",
+      "Endlessly singing a song of praise",
+      "",
+      "Brigde:",
+      "Glory O Father great things You have done",
+      "You brought us to life and gave us Your Son",
+      "Our spirits rejoice united as one",
+      "Declaring Your majesty to all men",
+      "",
+      "We will sing forever a song of praise",
+      "For things You have done with Your righteous ways",
+      "We worship Your Name throughout all our days",
+      "Endlessly singing a song of praise",
+      "",
+      "We will sing forever a song of praise",
+      "For things You have done with Your righteous ways",
+      "We worship Your Name throughout all our days",
+      "Endlessly singing a song of praise",
+      "",
+      "Endlessly singing... ",
+      "A song of praise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "WE WILL SING FOREVER (TG)",
+    "fileName": "We Will Sing Forever.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "WE WILL SING FOREVER"
+      },
+      {
+        "line": 9,
+        "text": "I"
+      },
+      {
+        "line": 15,
+        "text": "II"
+      },
+      {
+        "line": 27,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 16,
+        "text": "With our faithful love we'll sing forever"
+      },
+      {
+        "line": 30,
+        "text": "You've set our hearts free, gave our lives meaning"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:57:37.197Z"
+}

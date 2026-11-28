@@ -1,0 +1,177 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SUMAYAW, GUMALAW, HUMIYAW, SUMIGAW",
+    "lines": [
+      "SUMAYAW, GUMALAW, HUMIYAW, SUMIGAW",
+      "",
+      "Ngayo'y nagpisan Iyong bayan nag-aawitan",
+      "Pagkat kami'y hinirang at kinaawaan",
+      "'Di lilimutin ang gawain, 'di lilisanin",
+      "Pagsubok man ay dumating",
+      "Sa awa't tulong Mo lahat ay haharapin",
+      "",
+      "Nagpapasalamat, nagpaparangal",
+      "Kaming naghahangad ng Iyong paglingap",
+      "Sana ay marapatin Mo ang pag-aalay",
+      "Naming nagbuklod ng puso't isipan",
+      "'Di maaawat ang kagalakan",
+      "Tanging sa 'Yo ang kapurihan",
+      "",
+      "'Di maglililo, hindi magbabago",
+      "Panata ito, magunaw man buong mundo",
+      "Kami'y Iyong-iyo",
+      "Maninindigan, walang alinlangan, ipaglalaban",
+      "Ang aral Mo at katwiran",
+      "Upang walang hanggang buhay ay makamtan",
+      "",
+      "Nagpapasalamat, nagpaparangal",
+      "Kaming naghahangad ng Iyong paglingap",
+      "Sana ay marapatin Mo ang pag-aalay",
+      "Naming nagbuklod ng puso't isipan",
+      "'Di maaawat ang kagalakan",
+      "Tanging sa 'Yo ang kapurihan",
+      "",
+      "",
+      "Sumiyaw, gumalaw, humiyaw, sumigaw",
+      "(Purihin ang Panginoon )",
+      "Sumiyaw, gumalaw, humiyaw, sumigaw",
+      "(Umaawit ng may kagalakan )",
+      "Sumiyaw, gumalaw, humiyaw, sumigaw",
+      "(Sama-samang handugan )",
+      "Sumiyaw, gumalaw, humiyaw, sumigaw",
+      "    ",
+      "Sama-sama sa kahirapan at hinagpis",
+      "Mga pagtitiis tayo'y magsaya",
+      "Sumiyaw, gumalaw",
+      "Humiyaw, sumigaw",
+      "",
+      "Nagpapasalamat, nagpaparangal",
+      "Kaming naghahangad ng Iyong paglingap",
+      "Sana ay marapatin Mo ang pag-aalay",
+      "Naming nagbuklod ng puso't isipan",
+      "'Di maaawat ang kagalakan",
+      "Tanging sa 'Yo ang kapurihan",
+      "",
+      "Ang kapurihan",
+      "(Nagpapasalamat, nagpapasalamat)",
+      "Ang kapurihan",
+      "(Nagpapasalamat, nagpapasalamat)",
+      "Ang kapurihan",
+      "(Nagpapasalamat, nagpapasalamat)",
+      "Ang kapurihan",
+      "(Nagpapasalamat, nagpapasalamat)",
+      "Ang kapurihan",
+      "Nagpapasalamat",
+      "",
+      "        "
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SUMAYAW, GUMALAW, HUMIYAW, SUMIGAW",
+    "fileName": "Sumayaw, Gumalaw, Humiyaw, Sumigaw.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 55,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SUMAYAW, GUMALAW, HUMIYAW, SUMIGAW"
+      },
+      {
+        "line": 35,
+        "text": "(Purihin ang Panginoon )"
+      },
+      {
+        "line": 37,
+        "text": "(Umaawit ng may kagalakan )"
+      },
+      {
+        "line": 39,
+        "text": "(Sama-samang handugan )"
+      },
+      {
+        "line": 57,
+        "text": "(Nagpapasalamat, nagpapasalamat)"
+      },
+      {
+        "line": 59,
+        "text": "(Nagpapasalamat, nagpapasalamat)"
+      },
+      {
+        "line": 61,
+        "text": "(Nagpapasalamat, nagpapasalamat)"
+      },
+      {
+        "line": 63,
+        "text": "(Nagpapasalamat, nagpapasalamat)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:54:13.342Z"
+}

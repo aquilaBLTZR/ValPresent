@@ -1,0 +1,174 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LIGAYA'Y MAGLINGAKOD (TG)",
+    "lines": [
+      "LIGAYA'Y MAGLINGKOD ",
+      "",
+      "",
+      "Sa bawat nagdaang araw sa'ming buhay",
+      "Nadarama'y pag-ibig Mong dalisay",
+      "Kami ma'y nakararanas ng hirap",
+      "Ikaw ang S'yang palagi nang karamay",
+      "Kaya sa 'Yo Ama'y nagpapasalamat",
+      "",
+      "Ang mga paglingap Mo'y laging nararamdaman",
+      "Pag-asa ay Ikaw at ligaya'y maglingkod sa 'Yo",
+      "Ang hiling namin Ama sana ay tulungan Mo",
+      "Nang makasama sa Iyo sa paraiso Mo",
+      "",
+      "Tunay ngang puso namin ay nagagalak",
+      "Dahil Ikaw ay aming nakilala",
+      "Kami ma'y itinuturing na hamak",
+      "Sa'Yong paningin kami'y taong mahalaga",
+      "Kaya naman sa 'Yo'y nagpapasalamat",
+      "",
+      "Ang mga paglingap Mo'y laging nararamdaman",
+      "Pag-asa ay Ikaw at ligaya'y maglingkod sa 'Yo",
+      "Ang hiling namin Ama sana ay tulungan Mo",
+      "Nang makasama sa Iyo sa paraiso Mo",
+      "",
+      "H'wag na sanang mawalay pa sa'Yo",
+      "Sa piling Mo",
+      "",
+      "Ang mga paglingap Mo'y laging nararamdaman",
+      "Pag-asa ay Ikaw at ligaya'y maglingkod sa 'Yo",
+      "Ang hiling namin Ama sana ay tulungan Mo",
+      "Nang makasama sa Iyo sa paraiso Mo",
+      "",
+      "Sa paraiso Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LIGAYA'Y MAGLINGAKOD (TG)",
+    "fileName": "Ligaya'y Maglingkod.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "LIGAYA'Y MAGLINGKOD "
+      },
+      {
+        "line": 4,
+        "text": "Sa bawat nagdaang araw sa'ming buhay"
+      },
+      {
+        "line": 5,
+        "text": "Nadarama'y pag-ibig Mong dalisay"
+      },
+      {
+        "line": 8,
+        "text": "Kaya sa 'Yo Ama'y nagpapasalamat"
+      },
+      {
+        "line": 11,
+        "text": "Ang mga paglingap Mo'y laging nararamdaman"
+      },
+      {
+        "line": 12,
+        "text": "Pag-asa ay Ikaw at ligaya'y maglingkod sa 'Yo"
+      },
+      {
+        "line": 18,
+        "text": "Kami ma'y itinuturing na hamak"
+      },
+      {
+        "line": 19,
+        "text": "Sa'Yong paningin kami'y taong mahalaga"
+      },
+      {
+        "line": 20,
+        "text": "Kaya naman sa 'Yo'y nagpapasalamat"
+      },
+      {
+        "line": 23,
+        "text": "Ang mga paglingap Mo'y laging nararamdaman"
+      },
+      {
+        "line": 24,
+        "text": "Pag-asa ay Ikaw at ligaya'y maglingkod sa 'Yo"
+      },
+      {
+        "line": 29,
+        "text": "H'wag na sanang mawalay pa sa'Yo"
+      },
+      {
+        "line": 33,
+        "text": "Ang mga paglingap Mo'y laging nararamdaman"
+      },
+      {
+        "line": 34,
+        "text": "Pag-asa ay Ikaw at ligaya'y maglingkod sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:47:38.440Z"
+}

@@ -1,0 +1,258 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAYO NA PORTUGUESE",
+    "lines": [
+      "Venham e!",
+      "",
+      "Venham e / vamos todos juntos cantar",
+      "Venham pra / Sua majestade proclamar",
+      "Venham e / vamos todos juntos cantar",
+      "(Venham pra / Sua majestade proclamar)",
+      "",
+      "REFR'O.",
+      "Venham e / vamos todos juntos cantar",
+      "Sua majestade n's vamos proclamar",
+      "Pois Sua bondade / ' para todo sempre",
+      "Merecedor Ele ' de / ser louvado",
+      "",
+      "Ser louvado (Ser louvado)",
+      "Ser louvado (Ser louvado)",
+      "",
+      "I.",
+      "Vamos dar louvores / e a''o de gra'as",
+      "Com toda alegria / juntos a cantar",
+      "N'o nos esque'amos / de oferecer louvores",
+      "Ao misericordioso Pai",
+      "",
+      "REFR'O.",
+      "Venham e / vamos todos juntos cantar",
+      "Sua majestade n's vamos proclamar",
+      "Pois Sua bondade / ' para todo sempre",
+      "Merecedor Ele ' de / ser louvado",
+      "",
+      "Ser louvado (Ser louvado)",
+      "Ser louvado (Ser louvado)",
+      "",
+      "II.",
+      "Com as dificuldades / n'o nos importamos",
+      "Nossa esperan'a / nunca perderemos",
+      "Se Tu est's conosco / n's tudo podemos",
+      "Tuas ben''os alcan'aremos",
+      "",
+      "REFR'O.",
+      "Venham e / vamos todos juntos cantar",
+      "Sua majestade n's vamos proclamar",
+      "Pois Sua bondade / ' para todo sempre",
+      "Merecedor Ele ' de / ser louvado",
+      "",
+      "PONTE.",
+      "Oh....",
+      "Aleluia (Aleluia)",
+      "Venham e!",
+      "Com alegria, louvaremos",
+      "Sua majestade n's vamos proclamar",
+      "Pois Sua bondade / ' para todo sempre",
+      "Merecedor Ele ' de...",
+      "Deus merece ser louvado",
+      "",
+      "REFR'O.",
+      "Venham e / vamos todos juntos cantar",
+      "Sua majestade n's vamos proclamar",
+      "Pois Sua bondade / ' para todo sempre",
+      "Merecedor Ele ' de / ser louvado",
+      "",
+      "Pois Sua bondade / ' para todo sempre",
+      "Merecedor Ele ' de...",
+      "Ser louvado",
+      "Ser louvado",
+      "Ser louvado",
+      "Venham e Deus seja louvado"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "TAYO NA PORTUGUESE",
+    "fileName": "Venham e! - Tayo Na Portuguese.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO.",
+        "type": "section heading"
+      },
+      {
+        "line": 61,
+        "text": "CODA.",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 7,
+        "text": "(Venham pra / Sua majestade proclamar)"
+      },
+      {
+        "line": 18,
+        "text": "I."
+      },
+      {
+        "line": 33,
+        "text": "II."
+      },
+      {
+        "line": 45,
+        "text": "PONTE."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 9,
+        "text": "REFR'O."
+      },
+      {
+        "line": 11,
+        "text": "Sua majestade n's vamos proclamar"
+      },
+      {
+        "line": 12,
+        "text": "Pois Sua bondade / ' para todo sempre"
+      },
+      {
+        "line": 13,
+        "text": "Merecedor Ele ' de / ser louvado"
+      },
+      {
+        "line": 19,
+        "text": "Vamos dar louvores / e a''o de gra'as"
+      },
+      {
+        "line": 21,
+        "text": "N'o nos esque'amos / de oferecer louvores"
+      },
+      {
+        "line": 24,
+        "text": "REFR'O."
+      },
+      {
+        "line": 26,
+        "text": "Sua majestade n's vamos proclamar"
+      },
+      {
+        "line": 27,
+        "text": "Pois Sua bondade / ' para todo sempre"
+      },
+      {
+        "line": 28,
+        "text": "Merecedor Ele ' de / ser louvado"
+      },
+      {
+        "line": 34,
+        "text": "Com as dificuldades / n'o nos importamos"
+      },
+      {
+        "line": 35,
+        "text": "Nossa esperan'a / nunca perderemos"
+      },
+      {
+        "line": 36,
+        "text": "Se Tu est's conosco / n's tudo podemos"
+      },
+      {
+        "line": 37,
+        "text": "Tuas ben''os alcan'aremos"
+      },
+      {
+        "line": 39,
+        "text": "REFR'O."
+      },
+      {
+        "line": 41,
+        "text": "Sua majestade n's vamos proclamar"
+      },
+      {
+        "line": 42,
+        "text": "Pois Sua bondade / ' para todo sempre"
+      },
+      {
+        "line": 43,
+        "text": "Merecedor Ele ' de / ser louvado"
+      },
+      {
+        "line": 50,
+        "text": "Sua majestade n's vamos proclamar"
+      },
+      {
+        "line": 51,
+        "text": "Pois Sua bondade / ' para todo sempre"
+      },
+      {
+        "line": 52,
+        "text": "Merecedor Ele ' de..."
+      },
+      {
+        "line": 55,
+        "text": "REFR'O."
+      },
+      {
+        "line": 57,
+        "text": "Sua majestade n's vamos proclamar"
+      },
+      {
+        "line": 58,
+        "text": "Pois Sua bondade / ' para todo sempre"
+      },
+      {
+        "line": 59,
+        "text": "Merecedor Ele ' de / ser louvado"
+      },
+      {
+        "line": 62,
+        "text": "Pois Sua bondade / ' para todo sempre"
+      },
+      {
+        "line": 63,
+        "text": "Merecedor Ele ' de..."
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:17:01.979Z"
+}

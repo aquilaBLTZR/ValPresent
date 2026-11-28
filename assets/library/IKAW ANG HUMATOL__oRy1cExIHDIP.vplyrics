@@ -1,0 +1,154 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG HUMATOL",
+    "lines": [
+      "IKAW ANG HUMATOL",
+      "Comp. by: Bong Rueda",
+      "Nov. 1994",
+      "",
+      "",
+      "I.",
+      "Sa panahong ating kinabubuhayan",
+      "Samu't-saring usap-usapang napapakinggan",
+      "Sabi rito't, sabi don, iba't-ibang kuro",
+      "Magkakaibang panig 'di magkasundo",
+      "",
+      "* Ngunit nasa 'yo ang pagpapasya",
+      "Piliin ang ganang kaaya-aya",
+      "",
+      "Ikaw ang humatol sa 'yong naririnig",
+      "Sa 'yong nakikita ikaw ang mag-isip",
+      "** Iyong pakanasain ang lalong mabuti",
+      "*** Ang katotohana'y iyong hanapin",
+      "",
+      "II.",
+      "Ang pang-unawa'y ating gamitin",
+      "Wala namang mawawala kung ating subukin",
+      "Ang lahat ng mga bagay kung ating pag-aralan",
+      "Para sa 'tin din namang ang ating gagawin",
+      "(REPEAT * AND CHORUS)",
+      "(REPEAT ** AND ***)",
+      "",
+      "Ikaw ang humatol",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "IKAW ANG HUMATOL",
+    "fileName": "Ikaw Ang Humatol.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "IKAW ANG HUMATOL"
+      },
+      {
+        "line": 6,
+        "text": "I."
+      },
+      {
+        "line": 21,
+        "text": "II."
+      },
+      {
+        "line": 26,
+        "text": "(REPEAT * AND CHORUS)"
+      },
+      {
+        "line": 27,
+        "text": "(REPEAT ** AND ***)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 8,
+        "text": "Samu't-saring usap-usapang napapakinggan"
+      },
+      {
+        "line": 9,
+        "text": "Sabi rito't, sabi don, iba't-ibang kuro"
+      },
+      {
+        "line": 10,
+        "text": "Magkakaibang panig 'di magkasundo"
+      },
+      {
+        "line": 12,
+        "text": "* Ngunit nasa 'yo ang pagpapasya"
+      },
+      {
+        "line": 16,
+        "text": "Ikaw ang humatol sa 'yong naririnig"
+      },
+      {
+        "line": 17,
+        "text": "Sa 'yong nakikita ikaw ang mag-isip"
+      },
+      {
+        "line": 19,
+        "text": "*** Ang katotohana'y iyong hanapin"
+      },
+      {
+        "line": 22,
+        "text": "Ang pang-unawa'y ating gamitin"
+      },
+      {
+        "line": 25,
+        "text": "Para sa 'tin din namang ang ating gagawin"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:38:52.190Z"
+}

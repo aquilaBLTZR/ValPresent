@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE REDEEMER",
+    "lines": [
+      "THE REDEEMER",
+      "",
+      "",
+      "",
+      "Great is the Lord how glorious is His name",
+      "The heavens are telling the wonders of His works",
+      "Let all His creation proclaim His kindness",
+      "To glorify His majesty",
+      "We sing a song of praise",
+      "Alelluiah, alelluiah",
+      "How greatful are we for all that He has done",
+      "Alelluiah, alelluiah",
+      "",
+      "He is our God the mighty King The everlasting Father",
+      "Throughout the ages we'll proclaim the glory of His name",
+      "",
+      "Alelluiah, alelluiah",
+      "",
+      "He shall judge for He shall judge The living and the dead",
+      "He shall judge the living and the dead",
+      "He shall judge the living and the dead",
+      "",
+      "And all those who died in faith shall be ressurected",
+      "then all the rightoues will be exhaulted",
+      "and God will conquer all",
+      "Let every tounge confess the He is Lord the King of Kings",
+      "And God of Gods forever and ever",
+      "His righteousness prevails and He shall reign",
+      "Great is the Lord, great is the Lord",
+      "",
+      "Great is the Lord how glorious is His name",
+      "The heavens are telling the wonders of His works",
+      "Let all His creation proclaim His kindness",
+      "To glorify His majesty",
+      "We sing a song of praise",
+      "",
+      "Alelluiah, alelluiah",
+      "",
+      "How greatful are we for all that He has done",
+      "",
+      "Alelluiah, alelluiah",
+      "He is our God the mighty King The everlasting Father",
+      "Throughout the ages we'll proclaim the glory of His name",
+      "alelluiah,alelluiah",
+      "",
+      "Amen, Amen",
+      "alelluiah",
+      "",
+      "Amen, Amen",
+      "alelluiah",
+      "",
+      "Amen (6x)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "THE REDEEMER",
+    "fileName": "The Redeemer.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "THE REDEEMER"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:19:21.296Z"
+}

@@ -1,0 +1,230 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGTATAGUMPAY (TG)",
+    "lines": [
+      "AWIT NG PAGTATAGUMPAY",
+      "Composed by: Bro Bong Rueda",
+      "REVISED 2012",
+      "",
+      "ARAW NA ITO NGAYO'Y IPAGDIWANG",
+      "ANG DIOS AMA AY PASALAMATAN",
+      "AT UMAWIT NG BUONG KAGALAKAN",
+      "SA ATING DIOS MAGPAKAILANMAN",
+      "",
+      "OH MAGSAYA TAYO'Y MAGDIWANG",
+      "MAGPARANGAL SA'TING LUMALANG",
+      "PAGKAT NAGTATAGUMPAY ANG IGLESIANG BAYAN",
+      "LABAN SA KASAMAAN",
+      "PANGAKONG MAGPAKAILANMAN",
+      "",
+      "I",
+      "NGAYON AY NAGDIRIWANG NG PASASALAMAT",
+      "ANG DIOS PAPUPURIHAN MAY SIGLA ANG LAHAT",
+      "WALANG HANGGANG AAWIT NG PAPURING ALAY",
+      "HANGGANG SA BAGONG LANGIT NA WALANG HANGGANG BUHAY",
+      "",
+      "ANG DIYOS AY ATING SALIGAN",
+      "NGALAN NYA'Y MOOG NA TANGGULAN",
+      "HANGGANG WALANG HANGGAN",
+      "LULUWALHATIIN ANG KADAKILAAN",
+      "",
+      "ANG DIYOS AY ATING SALIGAN",
+      "NGALAN NYA'Y MOOG NA TANGGULAN",
+      "HANGGANG WALANG HANGGAN",
+      "LULUWALHATIIN ANG KADAKILAAN",
+      "",
+      "",
+      "II",
+      "IGLESIA AY SANDIGAN SA LANDAS NG BUHAY",
+      "TUNGO SA PARAISONG PINAKAHIHINTAY",
+      "ANG DIOS ANG S'YANG PATNUBAY NG IGLESIANG TUNAY",
+      "KALAKIP ANG PANGAKO NA WALANG HANGGANG BUHAY",
+      "",
+      "ANG DIYOS AY ATING SALIGAN",
+      "NGALAN NYA'Y MOOG NA TANGGULAN",
+      "HANGGANG WALANG HANGGAN",
+      "LULUWALHATIIN ANG KADAKILAAN",
+      "",
+      "ANG DIYOS AY ATING SALIGAN",
+      "NGALAN NYA'Y MOOG NA TANGGULAN",
+      "HANGGANG WALANG HANGGAN",
+      "LULUWALHATIIN ANG KADAKILAAN",
+      "",
+      "",
+      "",
+      "PAGKAT NAGTATAGUMPAY ANG IGLESIANG BAYAN",
+      "LABAN SA KASAMAAN ",
+      "PANGAKONG MAGPAKAILANMAN...",
+      " ",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG PAGTATAGUMPAY (TG)",
+    "fileName": "Awit ng Pagtatagumpay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "REFRAIN:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 29,
+        "text": "REPEAT CHORUS:",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 4
+      },
+      {
+        "line": 37,
+        "text": "REPEAT REFRAIN:",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 4
+      },
+      {
+        "line": 38,
+        "text": "REPEAT CHORUS:",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 4
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NG PAGTATAGUMPAY"
+      },
+      {
+        "line": 3,
+        "text": "REVISED 2012"
+      },
+      {
+        "line": 5,
+        "text": "ARAW NA ITO NGAYO'Y IPAGDIWANG"
+      },
+      {
+        "line": 6,
+        "text": "ANG DIOS AMA AY PASALAMATAN"
+      },
+      {
+        "line": 7,
+        "text": "AT UMAWIT NG BUONG KAGALAKAN"
+      },
+      {
+        "line": 8,
+        "text": "SA ATING DIOS MAGPAKAILANMAN"
+      },
+      {
+        "line": 11,
+        "text": "OH MAGSAYA TAYO'Y MAGDIWANG"
+      },
+      {
+        "line": 12,
+        "text": "MAGPARANGAL SA'TING LUMALANG"
+      },
+      {
+        "line": 13,
+        "text": "PAGKAT NAGTATAGUMPAY ANG IGLESIANG BAYAN"
+      },
+      {
+        "line": 14,
+        "text": "LABAN SA KASAMAAN"
+      },
+      {
+        "line": 15,
+        "text": "PANGAKONG MAGPAKAILANMAN"
+      },
+      {
+        "line": 17,
+        "text": "I"
+      },
+      {
+        "line": 18,
+        "text": "NGAYON AY NAGDIRIWANG NG PASASALAMAT"
+      },
+      {
+        "line": 24,
+        "text": "ANG DIYOS AY ATING SALIGAN"
+      },
+      {
+        "line": 25,
+        "text": "NGALAN NYA'Y MOOG NA TANGGULAN"
+      },
+      {
+        "line": 26,
+        "text": "HANGGANG WALANG HANGGAN"
+      },
+      {
+        "line": 27,
+        "text": "LULUWALHATIIN ANG KADAKILAAN"
+      },
+      {
+        "line": 31,
+        "text": "II"
+      },
+      {
+        "line": 33,
+        "text": "TUNGO SA PARAISONG PINAKAHIHINTAY"
+      },
+      {
+        "line": 41,
+        "text": "PAGKAT NAGTATAGUMPAY ANG IGLESIANG BAYAN"
+      },
+      {
+        "line": 42,
+        "text": "LABAN SA KASAMAAN "
+      },
+      {
+        "line": 43,
+        "text": "PANGAKONG MAGPAKAILANMAN..."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:32:37.995Z"
+}

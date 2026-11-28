@@ -1,0 +1,181 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGLAYAG KAPATIRAN - STUDYFILES",
+    "lines": [
+      "MAGLAYAG, KAPATIRAN",
+      "",
+      "Hayo na kapatiran, ",
+      "Tayo na't maglayag! (Maglayag) ",
+      "Hayo na kapatiran,",
+      "Tayo na't maglayag! (Maglayag) ",
+      "",
+      "INTRO (CHANT):",
+      "Tayo na't maglayag, mga tinawagan",
+      "Sama samang ihayag ang Katotohanan...",
+      "",
+      "Maglayag! Mamalakaya! (8x) ",
+      "",
+      "1st Stanza",
+      "Halina Oh, mga tinawagan",
+      "Dinggin tawag ng Maylalang",
+      "Tupdin ang hula't kalooban",
+      "Maglayag Bayan ng Katotohanan",
+      "",
+      "",
+      "2nd Stanza",
+      "Isakbat ang baluti ng katuwiran",
+      "Harapin ang malawak na dagat",
+      "Gabi't araw laging papalaot",
+      "Kaluluwang uhaw ay maabot. ",
+      "",
+      "Unang araw, hayo na't maglakbay,",
+      "Mamalakaya't Dios ating gabay! ",
+      "",
+      "Tayo na! Kapatiran",
+      "Tara na't tayo ay maglayag",
+      "Gugulin natin ang lakas",
+      "Sa tungkulin at pamamahayag",
+      "Magmanggagawa at makipasan",
+      "Sa pangangaral sa Sanlibutan!",
+      "",
+      "Maglayag! Mamalakaya",
+      "",
+      "3rd Stanza",
+      "May unos ma't hanging maligalig",
+      "Susuunging may tibay sa dibdib;",
+      "Sa Dios tayo ay laging manalig,",
+      "Alon ng pangamba'y madadaig. ",
+      "Ngayon ang araw, hayo na't maglakbay,",
+      "Mamalakaya't Dios ating gabay! ",
+      "",
+      "Tayo na! Kapatiran",
+      "Tara na't tayo ay maglayag",
+      "Gugulin natin ang lakas",
+      "Sa tungkulin at pamamahayag",
+      "Magmanggagawa at makipasan",
+      "Sa pangangaral sa Sanlibutan! ",
+      "Ang sarili'y tanggihan,",
+      "At tumugon sa panawagan,",
+      "Tanggapin ang katungkulan",
+      "Maglingkod hanggang kawakasan",
+      "",
+      "Ha! Ha! Ha! Ha!",
+      "",
+      "Last Chorus",
+      "Tayo na! (Tayo na) Kapatiran (kapatiran)",
+      "Tara na't tayo ay maglayag (tayo ay maglayag)",
+      "Gugulin natin (gugulin natin) ang lakas(ang lakas)",
+      "Sa tungkulin at pamamahayag",
+      "Magmanggagawa at makipasan",
+      "Sa pangangaral sa Sanlibutan",
+      "",
+      "Mamalakaya sa sanlibutan",
+      "Mamalakaya sa sanlibutan... ha!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MAGLAYAG KAPATIRAN - STUDYFILES",
+    "fileName": "Maglayag Kapatiran.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "SOLO:",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "PRECHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS 1",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "PRECHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS 2",
+        "type": "section heading"
+      },
+      {
+        "line": 58,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGLAYAG, KAPATIRAN"
+      },
+      {
+        "line": 9,
+        "text": "INTRO (CHANT):"
+      },
+      {
+        "line": 15,
+        "text": "1st Stanza"
+      },
+      {
+        "line": 22,
+        "text": "2nd Stanza"
+      },
+      {
+        "line": 42,
+        "text": "3rd Stanza"
+      },
+      {
+        "line": 66,
+        "text": "Last Chorus"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:11:10.434Z"
+}

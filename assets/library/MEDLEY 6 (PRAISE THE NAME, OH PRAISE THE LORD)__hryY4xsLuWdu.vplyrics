@@ -1,0 +1,234 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MEDLEY 6 (PRAISE THE NAME, OH PRAISE THE LORD)",
+    "lines": [
+      "MEDLEY 6",
+      "",
+      "Hallelujah, Amen",
+      "Praise ye the Lord",
+      "Praise ye the Lord",
+      "Praise ye the Lord",
+      "Amen",
+      "Amen",
+      "",
+      "PRAISE THE NAME",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "Let us proclaim salvation to all men",
+      "And make His word known",
+      "and be heard across the land",
+      "His wondrous works endureth",
+      "In all the things He has done",
+      "So give thanks and praise to the One",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "(Give thanks, O give thanks)",
+      "",
+      "Forevermore",
+      "",
+      "O PRAISE THE LORD ALL YE NATIONS",
+      "",
+      "O Praise the Lord all ye nations",
+      "Praise ye, all ye people",
+      "For the merciful kindness is great towards us",
+      "And truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "I.",
+      "O come let us sing unto the Lord",
+      "Let us make a joyful noise to the rock of our Salvation",
+      "Let us come before His presence with thanksgiving",
+      "And make a joyful noise unto Him with Psalms",
+      "For the Lord is a great God",
+      "And a great King above all gods",
+      "",
+      "O Praise the Lord all ye nations",
+      "Praise ye, all ye people",
+      "For the merciful kindness is great towards us",
+      "And truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "II.",
+      "Let the people praise Thee, oh God",
+      "Let all the people praise Thee",
+      "O let the nations be glad and sing for joy",
+      "For thou shalt judge the people righteously",
+      "And govern the nations upon earth",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "",
+      "O Praise the Lord all ye nations",
+      "Praise ye, all ye people",
+      "For the merciful kindness is great towards us",
+      "And truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "Praise ye, praise ye the Lord",
+      "O give thanks unto the Lord for He is good",
+      "For His mercy endureth forever, forever",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "O Praise the Lord all ye nations",
+      "Praise ye, all ye people",
+      "For the merciful kindness is great towards us",
+      "And truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "(Praise the name of the Lord our God)",
+      "With whole heart and gladness ",
+      "With whole heart and gladness ",
+      "Let us sing to the Lord",
+      "And give thanks ",
+      "And give thanks",
+      "And give thanks forevermore",
+      "Forevermore",
+      "Praise the Lord all ye nations"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MEDLEY 6 (PRAISE THE NAME, OH PRAISE THE LORD)",
+    "fileName": "Medley 6.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 59,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 75,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 82,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 87,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 96,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 103,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MEDLEY 6"
+      },
+      {
+        "line": 11,
+        "text": "PRAISE THE NAME"
+      },
+      {
+        "line": 38,
+        "text": "(Give thanks, O give thanks)"
+      },
+      {
+        "line": 51,
+        "text": "I."
+      },
+      {
+        "line": 66,
+        "text": "II."
+      },
+      {
+        "line": 104,
+        "text": "(Praise the name of the Lord our God)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:13:43.528Z"
+}

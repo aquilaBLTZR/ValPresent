@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "YOUR SERVANT'S PRAYER",
+    "lines": [
+      "Your Servant's Prayer",
+      "",
+      "My Lord You gave me chance",
+      "Despite my imperfections",
+      "I bend my knees before You",
+      "Forgive me my transgressions",
+      "",
+      "You've taught me how to trust",
+      "In all the words You say",
+      "You said You'll never leave me",
+      "and never will forsake me",
+      "",
+      "You are the God of my salvation",
+      "You are the God I trust and lean on",
+      "",
+      "Create in me, O God, a pure and clean heart",
+      "and renew within me a spirit right and just ",
+      "Then my lips shall sing aloud",
+      "All of my praises",
+      "for all of Your righteousness ",
+      "'Coz You're my only God",
+      "",
+      "Your love is unconditional",
+      "You keep me safe from harm",
+      "Keep me to Your fold ",
+      "In Your teachings I will hold",
+      "",
+      "You've shown the right direction",
+      "Your words are guide to perfection",
+      "A faithful servant I'll be",
+      "I seek Your grace and mercy",
+      "",
+      "You are the God of my salvation",
+      "You are the God I trust and lean on",
+      " ",
+      "Create in me, O God, a pure and clean heart",
+      "and renew within me a spirit right and just ",
+      "Then my lips shall sing aloud",
+      "All of my praises",
+      "for all of Your righteousness ",
+      "'Coz You're my only God",
+      "",
+      "No words can ever say how much You give Your love",
+      "You gave us Christ and He redeemed our sins",
+      "And in return I promise that I will serve You Lord ",
+      "Please keep me in Your love",
+      "Your will be done...",
+      "",
+      "Create in me, O God, a pure and clean heart",
+      "and renew within me a spirit right and just ",
+      "Then my lips shall sing aloud",
+      "All of my praises",
+      "for all of Your righteousness ",
+      "'Coz You're my only God",
+      " ",
+      "Back-up: (Create in me, Oh God, a pure and clean heart",
+      "and renew within me a spirit right and just)",
+      "Then my lips shall sing aloud",
+      "All of my praises",
+      "for all of Your righteousness ",
+      "'Coz You're my only God",
+      " ",
+      "All of my praises",
+      "for all of Your righteousness ",
+      "'Coz You're my only God",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "YOUR SERVANT'S PRAYER",
+    "fileName": "Your Servant's Prayer.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Stanza I",
+        "type": "section heading"
+      },
+      {
+        "line": 9,
+        "text": "Stanza II",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "Refrain:",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Stanza III",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Stanza IV",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "Refrain:",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 58,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 73,
+        "text": "Ending:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:57:51.977Z"
+}

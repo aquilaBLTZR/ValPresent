@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PERHAPS LOVE - ADAPT",
+    "lines": [
+      "PERHAPS LOVE",
+      "(Adaptation)",
+      "",
+      "May hiling, sana'y pakinggan Mo",
+      "Sumasamo sa 'Yo",
+      "Kami sana ay isama Mo",
+      "Sa  'Yong Paraiso",
+      "Sa bawat sandali Ama",
+      "Kami'y ingatan Mo",
+      "Sa maraming layaw, mga tukso",
+      "",
+      "Ang lakas nami'y mga buhay",
+      "At ang kapatiran",
+      "Ay dalangin sa Iyo",
+      "Amang Makapagtagumpay",
+      "Hawakan Mo kami upang",
+      "Sa  'Yo'y di mawalay",
+      "Ang paglingkuran Ka'y kaluguran",
+      "",
+      "Batid Mo, Oh aming Ama",
+      "Aming nadarama",
+      "Lunasan Mo bawat hibik",
+      "Aming dinadala",
+      "Sagka't kaming tinawag Mo",
+      "Di kayang mag-isa",
+      "Patnubay Mo'y kalasag",
+      "Sa aming pag-iisa",
+      "",
+      "Ang lakas nami'y mga buhay",
+      "At ang kapatiran",
+      "Ay dalangin sa Iyo",
+      "Amang Makapagtagumpay",
+      "Hawakan Mo kami upang",
+      "Sa  'Yo'y di mawalay",
+      "Ang paglingkuran Ka'y kaluguran",
+      "",
+      "Ang paglingkuran  Ka'y kaluguran",
+      "Ang paglingkuran  Ka'y kaluguran",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "PERHAPS LOVE - ADAPT",
+    "fileName": "Perhaps Love - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PERHAPS LOVE"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:37.532Z"
+}

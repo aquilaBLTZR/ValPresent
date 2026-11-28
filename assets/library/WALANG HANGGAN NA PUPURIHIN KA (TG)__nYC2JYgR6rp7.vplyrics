@@ -1,0 +1,131 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG HANGGAN NA PUPURIHIN KA (TG)",
+    "lines": [
+      "WALANG HANGGAN NA PUPURIHIN KA",
+      "",
+      "Ikaw ang nagturo ng landasin",
+      "Mula nang 'Yong kami'y Iyong tawagin",
+      "Itong kaliita'y binigyan ng pansin",
+      "Nilinis ang puso namin at damdamin",
+      "",
+      "Sapat ang awa Mo't kabutihan",
+      "Walang hanggan ang 'Yong katapatan",
+      "Kami'y nilinis Mo sa 'ming karumihan",
+      "Ngayon, O Dios, aming pasasalamatan",
+      "",
+      "Salamat sa 'Yo Dios na dakila",
+      "Kami'y binigyan Mo ng pag-asa",
+      "Nilinis Mo sa lusak ng sala",
+      "Pag-ibig Mo'y wagas aming Ama",
+      "",
+      "Kahit magdanas ng libong hirap",
+      "Sapat ang awa Mo at paglingap",
+      "Sa piling Mo, Ama, kami'y naging ganap",
+      "Ang masilayan Ka'y lagi nang pangarap",
+      "",
+      "Sa buhay na ito ay kailangan",
+      "Mga kat'wiran Mo't kahabagan",
+      "Kami'y binigyan ng buhay walang hanggan",
+      "Sa bayan Mong banal do'n sa kalangitan",
+      "",
+      "Salamat sa 'Yo Dios na dakila",
+      "Kami'y binigyan Mo ng pag-asa",
+      "Nilinis Mo sa lusak ng sala",
+      "Pag-ibig Mo'y wagas aming Ama",
+      "",
+      "Magpakailan man ay pupurihin",
+      "Hanggang kasakdala'y aming kamtin",
+      "",
+      "Salamat sa 'Yo Dios na dakila",
+      "Kami'y binigyan Mo ng pag-asa",
+      "Nilinis Mo sa lusak ng sala",
+      "Pag-ibig Mo'y wagas aming Ama",
+      "",
+      "Walang hanggan na pupurihin Ka",
+      "Pupurihin Ka",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "WALANG HANGGAN NA PUPURIHIN KA (TG)",
+    "fileName": "Walang Hanggan na Pupurihin Ka.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "WALANG HANGGAN NA PUPURIHIN KA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:55:58.591Z"
+}

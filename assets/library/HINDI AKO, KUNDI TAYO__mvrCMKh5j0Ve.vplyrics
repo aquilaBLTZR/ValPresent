@@ -1,0 +1,147 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HINDI AKO, KUNDI TAYO",
+    "lines": [
+      "HINDI AKO, KUNDI TAYO",
+      "Composed by Bro. Daniel Razon",
+      "",
+      "I",
+      "H’wag mong isiping ika’y nag-iisa",
+      "H’wag mong isiping wala kang kasama",
+      "H’wag mong isiping hindi makakaya",
+      "‘Pagka’t ang Dios tutulungan ka",
+      "",
+      "II",
+      "‘Di lang ikaw ang lumuluha",
+      "‘Di lang ikaw ang nagbabata",
+      "‘Di lang ikaw ang may problema",
+      "Tayong lahat nakikipagbaka",
+      "",
+      "(Kapatid) Hindi ako, kundi tayo",
+      "(Kapatid) Tulong-tulong sa ating pagtakbo",
+      "(Kapatid) Hinding-hindi tayo susuko...",
+      "Kasama si Kristo...",
+      "Kaya natin ‘to!",
+      "",
+      "III",
+      "Mabigat man ang ‘yong pinapasan",
+      "Mahirap man pinagdaraanan",
+      "Mga ito ay malalampasan",
+      "‘Pagka’t mayroong Dios na maaasahan",
+      "",
+      "(Kapatid) Hindi ako, kundi tayo",
+      "(Kapatid) Tulong-tulong sa ating pagtakbo",
+      "(Kapatid) Hinding-hindi tayo susuko...",
+      "Kasama si Kristo...",
+      "Kaya natin ‘to!",
+      "",
+      "Hindi ako, kundi tayo",
+      "(Kapatid) Tulong-tulong sa ating pagtakbo",
+      "(Kapatid) Hinding-hindi tayo susuko...",
+      "Kasama si Kristo...",
+      "Kaya natin...",
+      "",
+      "Hindi ako, kundi tayo",
+      "(Kapatid) Tulong-tulong sa ating pagtakbo",
+      "(Kapatid) Hinding-hindi tayo susuko...",
+      "Kasama si Kristo...",
+      "Kaya natin ‘to!",
+      "",
+      "Kapatid, magkaisa",
+      "Kapatid, magsama-sama",
+      "Tayong lahat maglingkod ng masaya!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HINDI AKO, KUNDI TAYO",
+    "fileName": "Hindi Ako Kundi Tayo .txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HINDI AKO, KUNDI TAYO"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 10,
+        "text": "II"
+      },
+      {
+        "line": 23,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:44.741Z"
+}

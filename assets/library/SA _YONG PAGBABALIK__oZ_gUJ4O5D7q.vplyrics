@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA 'YONG PAGBABALIK",
+    "lines": [
+      "SA IYONG PAGBABALIK",
+      "November 22, 2018",
+      "",
+      "Matulin na lumilipas",
+      "Lumalapit na ang oras ",
+      "Lalo kaming nananabik",
+      "Naghihintay sa pagbalik",
+      "",
+      "Pangarap na makita Ka",
+      "Alam naming malapit na",
+      "Ang aming pagasa ",
+      "Sa paghahari Mo ",
+      "Ay makakasama",
+      "",
+      "Nagagalak, nagsasaya",
+      "Kami ngayo’y sumasamba",
+      "Buong pusong nagpupuri",
+      "Sa Iyo. O aming Ama ",
+      "",
+      "Dalangin namin ay dinggin ",
+      "Pasalamat ay tanggapin",
+      "Walang hanggang iaalay",
+      "Sa Iyo aming ginigiliw",
+      "",
+      "Ang hula Mo’y nagaganap",
+      "Ang bayan Mo’y natatatag ",
+      "Pangako Mo’y natutupad",
+      "Kaalama’y lalaganap",
+      " ",
+      "Ang aral ay mahahayag ",
+      "Bago sumapit ang wakas ",
+      "Tatawaging anak",
+      "Silang sa Iyo ay mapagpasalamat",
+      "",
+      "Nagagalak, nagsasaya",
+      "Kami ngayo’y sumasamba",
+      "Buong pusong nagpupuri",
+      "Sa Iyo. O aming Ama ",
+      "",
+      "Dalangin namin ay dinggin ",
+      "Pasalamat ay tanggapin",
+      "Walang hanggang iaalay",
+      "Sa Iyo aming ginigiliw",
+      "",
+      "Nagagalak, nagsasaya",
+      "Kami ngayo’y sumasamba",
+      "Buong pusong nagpupuri",
+      "Sa Iyo. O aming Ama ",
+      "",
+      "Dalangin namin ay dinggin ",
+      "Pasalamat ay tanggapin",
+      "Walang hanggang iaalay",
+      "Sa Iyo aming ginigiliw",
+      "",
+      "Walang hanggang iaalay",
+      "Sa Iyo aming ginigiliw"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SA 'YONG PAGBABALIK",
+    "fileName": "SA IYONG PAGBABALIK - song 3.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SA IYONG PAGBABALIK"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:50:55.620Z"
+}

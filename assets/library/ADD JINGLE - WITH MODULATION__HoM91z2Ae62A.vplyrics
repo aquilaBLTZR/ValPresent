@@ -1,0 +1,124 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ADD JINGLE - WITH MODULATION",
+    "lines": [
+      "ANG DATING DAAN",
+      "",
+      "Minsan ay nagtatanong",
+      "Ng kahulugan ng buhay",
+      "Sa bawat landas, daang tinatahak",
+      "Diwa ay naglalakbay",
+      "Naghahanap ng kat'wiran",
+      "Kapayapaan aking hinahanap",
+      "Akin nang nakita ang landas ng buhay",
+      "Kay Kristo Hesus na minamahal",
+      "",
+      "Sa bawat landas na ating lalakaran",
+      "Ipagtanong natin daan ng kat'wiran",
+      "Kung saan natin masusumpungan",
+      "Ang tunay na kapahingahan",
+      "",
+      "Aral na sakdal tunay na madalisay",
+      "Sa kasulatan mapapatunayan",
+      "Kung saan natin masusumpungan",
+      "Ang Dating Daan katotohanan",
+      "",
+      "Sa bawat landas na ating lalakaran",
+      "Ipagtanong natin daan ng kat'wiran",
+      "Kung saan natin masusumpungan",
+      "Ang tunay na kapahingahan",
+      "",
+      "Aral na sakdal tunay na madalisay",
+      "Sa kasulatan mapapatunayan",
+      "Kung saan natin masusumpungan",
+      "Ang Dating Daan katotohanan",
+      "",
+      "",
+      "Ang Dating Daan katotohanan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ADD JINGLE - WITH MODULATION",
+    "fileName": "ADD Jingle.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG DATING DAAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 7,
+        "text": "Naghahanap ng kat'wiran"
+      },
+      {
+        "line": 14,
+        "text": "Ipagtanong natin daan ng kat'wiran"
+      },
+      {
+        "line": 25,
+        "text": "Ipagtanong natin daan ng kat'wiran"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:03:37.739Z"
+}

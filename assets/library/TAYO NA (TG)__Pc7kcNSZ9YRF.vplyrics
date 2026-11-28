@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAYO NA (TG)",
+    "lines": [
+      "TAYO NA",
+      "",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kanyang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Tayo nang magpuri at magpasalamat",
+      "Sama-samang tinig na nagagalak",
+      "Huwag natin limutin mag-alay ng awitin",
+      "Sa ating Amang mahabagin",
+      "",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kanyang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Maging ang hirap ay hindi alintana",
+      "Pag-asa sa puso'y hindi mawawala",
+      "Kapag Ika'y kasama lahat magagawa",
+      "Kakamtin ang 'Yong pagpapala",
+      "",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kanyang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Pap-para-pap-pa...",
+      "",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kanyang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kanyang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Pagka't walang hanggan ang Kanyang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Papurihan (8x)",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TAYO NA (TG)",
+    "fileName": "Tayo Na.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TAYO NA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:54:42.835Z"
+}

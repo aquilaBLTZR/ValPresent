@@ -1,0 +1,89 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A CERTAIN SMILE - ADAPT",
+    "lines": [
+      "A CERTAIN SMILE",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Isang araw may nadama Sa puso ko’y sumilang",
+      "ang isang pagsinta",
+      "Ang pananaw",
+      "sa buhay nag-iba",
+      "Nawala ang mga",
+      "pangamba",
+      "",
+      "Ako ngayo’y",
+      "may pag-asa",
+      "Pagka’t mayroong hinihintay akong ligaya",
+      "Ngiti sa ‘king",
+      "puso ay lalagi magpawalang hangga",
+      "Pagka’t may Kristong buhay ko’t ligaya",
+      "",
+      "Pasasalamat aking hain Sa dakilang Amang nagmamahal sa akin",
+      "At sa hinaharap",
+      "pangako ko’y",
+      "hindi magmamaliw",
+      "Ang pag-ibig ko sa ‘Yo",
+      "Anak Mong giliw"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "A CERTAIN SMILE - ADAPT",
+    "fileName": "A Certain Smile - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "A CERTAIN SMILE"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:57:58.951Z"
+}

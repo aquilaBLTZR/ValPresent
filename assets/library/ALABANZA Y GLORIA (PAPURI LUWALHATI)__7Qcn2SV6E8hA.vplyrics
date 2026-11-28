@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALABANZA Y GLORIA (PAPURI LUWALHATI)",
+    "lines": [
+      "ALABANZA Y GLORIA",
+      "",
+      "Coro:",
+      "Alabanza y gloria ",
+      "Te ofrecemos, Se'or ",
+      "Alabanza y gloria ",
+      "desde el fondo de este coraz'n ",
+      "Hasta llegar a Tu reino ",
+      "Te alabamos, adoramos ",
+      "Cantaremos por siempre ",
+      "Hasta la eternidad ",
+      "",
+      "(Repite)",
+      "",
+      "I.",
+      "Nos vamos a cantar ",
+      "Tu grandeza, oh Dios ",
+      "Y declararemos Tu bondad ",
+      "en todo el mundo ",
+      "Te daremos gracias ",
+      "Nosotros, Tus siervos ",
+      "Por Tu salvaci'n que sentimos ",
+      "y por Tu cuidado ",
+      "",
+      "Estribillo: ",
+      "La vida eterna es nuestra esperanza ",
+      "Continuamente ofrecemos ",
+      "Acciones de gracias ",
+      "",
+      "(Coro)",
+      "",
+      "II.",
+      "Te serviremos ",
+      "con gran alegr'a ",
+      "Tu gran nombre lo adoramos ",
+      "y lo honraremos ",
+      "Te alabaremos ",
+      "ahora y siempre ",
+      "Se regocijar' Tu pueblo ",
+      "Cantar' Tu gloria ",
+      "",
+      "(Estribillo, Coro)",
+      "",
+      "Puente:",
+      "No nos olvidamos de darte gracias ",
+      "Hasta que lleguemos a Tu reino ",
+      "Te alabamos' ",
+      "",
+      "(Coro)",
+      "",
+      "Cantaremos por siempre ",
+      "hasta la eternidad ",
+      "Alabanza y gloria ",
+      "Te ofrecemos, Se'or"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ALABANZA Y GLORIA (PAPURI LUWALHATI)",
+    "fileName": "Alabanza lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 51,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ALABANZA Y GLORIA"
+      },
+      {
+        "line": 13,
+        "text": "(Repite)"
+      },
+      {
+        "line": 15,
+        "text": "I."
+      },
+      {
+        "line": 30,
+        "text": "(Coro)"
+      },
+      {
+        "line": 32,
+        "text": "II."
+      },
+      {
+        "line": 42,
+        "text": "(Estribillo, Coro)"
+      },
+      {
+        "line": 49,
+        "text": "(Coro)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Te ofrecemos, Se'or "
+      },
+      {
+        "line": 7,
+        "text": "desde el fondo de este coraz'n "
+      },
+      {
+        "line": 22,
+        "text": "Por Tu salvaci'n que sentimos "
+      },
+      {
+        "line": 34,
+        "text": "con gran alegr'a "
+      },
+      {
+        "line": 39,
+        "text": "Se regocijar' Tu pueblo "
+      },
+      {
+        "line": 40,
+        "text": "Cantar' Tu gloria "
+      },
+      {
+        "line": 47,
+        "text": "Te alabamos' "
+      },
+      {
+        "line": 55,
+        "text": "Te ofrecemos, Se'or"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:03:44.952Z"
+}

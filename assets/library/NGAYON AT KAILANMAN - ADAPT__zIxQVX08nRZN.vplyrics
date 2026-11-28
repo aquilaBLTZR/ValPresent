@@ -1,0 +1,150 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NGAYON AT KAILANMAN - ADAPT",
+    "lines": [
+      "NGAYON AT KAILANMAN",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Hindi magwawakas",
+      "Dalisay na pagibig mo ay lalaging wagas",
+      "Sa tulong Mo'y magagawang palaging magtapat",
+      "Maghirap ma'y magbabata pagasa ko'y kasama Ka tuwina",
+      "",
+      "Oh Hesus kong sinisinta (Pagasa ko'y kasama Ka)",
+      "Ligaya kong walang hangga (Na laging kasama Ka)",
+      "Lingap Mo't kalinga (tuwi-tuwina)",
+      "",
+      "II",
+      "Dahil lamang sa 'Yo",
+      "Kaya ako'y nagbabata sa dusa't siphayo",
+      "Upang sa bawa't araw ay makasunod sa 'Yo",
+      "Ang krus na aking pinasan maihangga sa libingan hirang",
+      "",
+      "Pagka't Ika'y aking mahal",
+      "Nang higit sa kaninoman",
+      "Higit sa 'king buhay (kailanman)",
+      "",
+      "Sa bawa't araw ang pagibig Mo'y nadarama",
+      "Kahit saan ako naroroon Ka",
+      "(Hu... pag-ibig Mo'y saan ako'y naroroon Ka)",
+      "Bawa't panganib at lahat ng aking pangamba",
+      "Nilulunasan mo t'wina (Hu... hu...)",
+      "",
+      "IV",
+      "Tanging ganti sa 'Yo",
+      "Ang pagpapasalamat ay 'di lilimutin ko",
+      "Magpahanggang kawakasa'y ihahandog sa 'Yo",
+      "Pupurihi't sasambahin ang dakilang pangalan Mo Dios ko",
+      "",
+      "Sa Paraiso Mong bayan",
+      "Ika'y aming aawitan",
+      "Magpakailan pa man",
+      "",
+      "Sa bawa't araw ang pagibig Mo'y nadarama",
+      "Kahit saan ako naroroon Ka",
+      "(Hu... pag-ibig Mo'y saan ako'y naroroon Ka)",
+      "Bawa't panganib at lahat ng aking pangamba",
+      "Nilulunasan mo t'wina (Hu... hu...)",
+      "",
+      "Ang pagpaparangal",
+      "Hindi mapaparam",
+      "Magpakailan pa man,,"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "NGAYON AT KAILANMAN - ADAPT",
+    "fileName": "Ngayon at Kailanman - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "NGAYON AT KAILANMAN"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 15,
+        "text": "II"
+      },
+      {
+        "line": 28,
+        "text": "(Hu... pag-ibig Mo'y saan ako'y naroroon Ka)"
+      },
+      {
+        "line": 32,
+        "text": "IV"
+      },
+      {
+        "line": 45,
+        "text": "(Hu... pag-ibig Mo'y saan ako'y naroroon Ka)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:19.882Z"
+}

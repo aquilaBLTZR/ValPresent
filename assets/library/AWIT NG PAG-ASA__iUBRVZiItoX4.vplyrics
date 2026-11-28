@@ -1,0 +1,168 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-ASA",
+    "lines": [
+      "AWIT NG PAG-ASA",
+      "",
+      "Sa 'king mga pag-iisa, sa pagbubulay sa t'wina",
+      "Ay aking naaalala, kabutihan Mo, oh Ama",
+      "Pumapatak aking luha, pagka't sa'Yo'y nahihiya",
+      "Di man ako nararapat, ako'y Iyong tinatanggap",
+      "",
+      "",
+      "Wala ngang maitutumbas, pag-ibig Mong sakdal, wagas",
+      "Naririto itong puso, iniaalay sa 'Yong ganap",
+      "Ama sana'y linisin Mo, tanggapin ang alay sa'Yo",
+      "Pagpupuring walang hanggan ang tanging nakayanan ko",
+      "",
+      "Pagpapasalamat tanging maihahandog sa'Yo",
+      "Abang alipin sana ay lingapin Mo",
+      "Sa paglilingkod samahan, ang pagsamo ko",
+      "Upang maging dapat minimithing paraiso",
+      "",
+      "Mahirap man itong buhay, pagsubok ma'y dumaratal",
+      "Kung minsan man ay kay bigat, nitong aking kalooban",
+      "Pagkat Ika'y naririyan, alalay sa kahinaan",
+      "Pag-asa ng aking puso, tagumpay ay makakamtan",
+      "",
+      "Wala ngang maitutumbas, pag-ibig Mong sakdal, wagas",
+      "Naririto itong puso, iniaalay sa 'Yong ganap",
+      "Ama sana'y linisin Mo, tanggapin ang alay sa'Yo",
+      "Pagpupuring walang hanggan ang tanging nakayanan ko",
+      "",
+      "Pagpapasalamat tanging maihahandog sa'Yo",
+      "Abang alipin sana ay lingapin Mo",
+      "Sa paglilingkod samahan, ang pagsamo ko",
+      "Upang maging dapat minimithing paraiso",
+      "",
+      "Upang maging dapat minimithing paraiso",
+      " ",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG PAG-ASA",
+    "fileName": "Awit ng Pagasa +.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NG PAG-ASA"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Sa 'king mga pag-iisa, sa pagbubulay sa t'wina"
+      },
+      {
+        "line": 5,
+        "text": "Pumapatak aking luha, pagka't sa'Yo'y nahihiya"
+      },
+      {
+        "line": 6,
+        "text": "Di man ako nararapat, ako'y Iyong tinatanggap"
+      },
+      {
+        "line": 11,
+        "text": "Naririto itong puso, iniaalay sa 'Yong ganap"
+      },
+      {
+        "line": 12,
+        "text": "Ama sana'y linisin Mo, tanggapin ang alay sa'Yo"
+      },
+      {
+        "line": 16,
+        "text": "Pagpapasalamat tanging maihahandog sa'Yo"
+      },
+      {
+        "line": 21,
+        "text": "Mahirap man itong buhay, pagsubok ma'y dumaratal"
+      },
+      {
+        "line": 23,
+        "text": "Pagkat Ika'y naririyan, alalay sa kahinaan"
+      },
+      {
+        "line": 28,
+        "text": "Naririto itong puso, iniaalay sa 'Yong ganap"
+      },
+      {
+        "line": 29,
+        "text": "Ama sana'y linisin Mo, tanggapin ang alay sa'Yo"
+      },
+      {
+        "line": 33,
+        "text": "Pagpapasalamat tanging maihahandog sa'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:18.329Z"
+}

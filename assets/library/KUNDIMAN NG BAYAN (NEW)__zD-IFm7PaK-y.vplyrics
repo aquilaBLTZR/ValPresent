@@ -1,0 +1,165 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KUNDIMAN NG BAYAN (NEW)",
+    "lines": [
+      "KUNDIMAN NG BAYAN",
+      "Comp. by: Bong Rueda",
+      "Aug. 2000",
+      "",
+      "I.",
+      "Bayang hirang dito sa silangan",
+      "Nagpipisan sa 'Yong banal na ngalan",
+      "Nag-aalay ng dalangin",
+      "Tumatangis sa 'Yo'y dumaraing",
+      "",
+      "II.",
+      "(do 1st stanza chords)",
+      "Panambitan namin at hibik",
+      "Kaawaan kami at kupkupin",
+      "Pakiusap ay linisin",
+      "Ibisin Mo salang gumugupiling",
+      "",
+      "III.",
+      "Pagmasdan Mo ang luha sa aming puso",
+      "Pahirin Mo ng awa at pag-ibig Mo",
+      "At dulutan ng pag-asa",
+      "Bayan Mo na sa'Yo'y naghihintay",
+      "",
+      "IV.",
+      "Hesus kung kami'y sakaling pumanaw",
+      "Ay ilakip Mo sa muling pagkabuhay",
+      "* At doo'y makakapiling",
+      "Ang Ama na aming giliw",
+      "",
+      "Nahahandang magtiis ng hirap",
+      "Magpahanggang libing",
+      "Kung ito ang aming palad, Aming tatanggapin",
+      "",
+      "* At doo'y makakapiling",
+      "Ang Ama na aming giliw",
+      "",
+      "Nahahandang magtiis ng hirap",
+      "Magpahanggang libing",
+      "Kung ito ang aming palad, Aming tatanggapin",
+      "",
+      "",
+      "Kupkupin Mo kami'ng walang hanggang",
+      "Kupukupin Mo magpakailan pa man"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KUNDIMAN NG BAYAN (NEW)",
+    "fileName": "Kundiman ng Bayan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 30,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KUNDIMAN NG BAYAN"
+      },
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 11,
+        "text": "II."
+      },
+      {
+        "line": 12,
+        "text": "(do 1st stanza chords)"
+      },
+      {
+        "line": 18,
+        "text": "III."
+      },
+      {
+        "line": 24,
+        "text": "IV."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 7,
+        "text": "Nagpipisan sa 'Yong banal na ngalan"
+      },
+      {
+        "line": 9,
+        "text": "Tumatangis sa 'Yo'y dumaraing"
+      },
+      {
+        "line": 22,
+        "text": "Bayan Mo na sa'Yo'y naghihintay"
+      },
+      {
+        "line": 25,
+        "text": "Hesus kung kami'y sakaling pumanaw"
+      },
+      {
+        "line": 27,
+        "text": "* At doo'y makakapiling"
+      },
+      {
+        "line": 35,
+        "text": "* At doo'y makakapiling"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:10:07.062Z"
+}

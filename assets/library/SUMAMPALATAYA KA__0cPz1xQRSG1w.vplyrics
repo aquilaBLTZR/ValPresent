@@ -1,0 +1,161 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SUMAMPALATAYA KA",
+    "lines": [
+      "SUMAMPALATAYA KA By Bro. Sonny Catan",
+      "",
+      "DIOS KANG MAKAPANGYARIHAN SA LAHAT",
+      "NAGTAKDA NG SIMULA AT NG WAKAS",
+      "IKAW ANG MAY TANGAN NG AMING PALAD",
+      "BAWAT PANAHON IKAW ANG MAY HAWAK",
+      "",
+      "SA PANAHON NG PAGLUHA IKAW ANG LIGAYA",
+      "SA PANAHON NG BALISA IKAW ANG PA G-ASA",
+      "SA PANAHON NG PANGAMBA HINDI AKO NAG-IISA",
+      "PAGKAT SA LAHAT NG PANAHON NARIYAN KA",
+      "",
+      "IKAW ANG KAHAPON, NGAYON, HANGGANG SA DARATING",
+      "DIOS KANG WALANG WAKAS WALANG KAHAMBING",
+      "DIOS NG PAGMAMAHAL WALANG PAGLILILO",
+      "SUMAMPALATAYA KA SA ISANG KATULAD KO",
+      "",
+      "KAHIT  KAILAN IKAW AY ANG AKING SANDIGAN",
+      "KANLUNGAN KANG PALAGI NG AKING KALIITAN",
+      "ANG AWA MO’Y LAGING SAPAT DI MO AKO PINABAYAAN",
+      "WALANG PANAHON AKO’Y IYONG PINAGKULANG",
+      "",
+      "IKAW ANG KAHAPON, NGAYON, HANGGANG SA DARATING",
+      "DIOS KANG WALANG WAKAS WALANG KAHAMBING",
+      "DIOS NG PAGMAMAHAL WALANG PAGLILILO",
+      "SUMAMPALATAYA KA SA ISANG KATULAD KO",
+      "",
+      "SA TULAD KONG MAKASALANAN AY NAGTIWALA",
+      "SARILI KO’Y DI MAN DAPAT ‘YONG PAGPAPALA",
+      "NGUNIT  PAG-IBIG MO’Y WAGAS WALA ‘KONG MAITUTUMBAS",
+      "PASALAMAT LAMANG SA IYO’Y IAALAY",
+      "",
+      "IKAW ANG KAHAPON, NGAYON, HANGGANG SA DARATING",
+      "DIOS KANG WALANG WAKAS WALANG KAHAMBING",
+      "DIOS NG PAGMAMAHAL WALANG PAGLILILO",
+      "SUMAMPALATAYA KA SA ISANG KATULAD KO",
+      "",
+      "NANALIG KA SA ISANG KATULAD KO",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SUMAMPALATAYA KA",
+    "fileName": "Sumampalataya Ka.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Intro:",
+        "type": "section heading"
+      },
+      {
+        "line": 9,
+        "text": "Verse 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "Verse 2:",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Refrain:",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 4,
+        "text": "DIOS KANG MAKAPANGYARIHAN SA LAHAT"
+      },
+      {
+        "line": 18,
+        "text": "DIOS NG PAGMAMAHAL WALANG PAGLILILO"
+      },
+      {
+        "line": 25,
+        "text": "WALANG PANAHON AKO’Y IYONG PINAGKULANG"
+      },
+      {
+        "line": 30,
+        "text": "DIOS NG PAGMAMAHAL WALANG PAGLILILO"
+      },
+      {
+        "line": 37,
+        "text": "PASALAMAT LAMANG SA IYO’Y IAALAY"
+      },
+      {
+        "line": 42,
+        "text": "DIOS NG PAGMAMAHAL WALANG PAGLILILO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:54:08.240Z"
+}

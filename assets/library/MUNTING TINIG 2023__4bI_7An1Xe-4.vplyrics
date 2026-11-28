@@ -1,0 +1,173 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MUNTING TINIG 2023",
+    "lines": [
+      "MUNTING TINIG (SPBB 2023 version)",
+      "",
+      "Ah... Ah...",
+      "",
+      "INTRO CHORUS",
+      "Aming Pupurihin at pararangalan ",
+      "Ang Dios ay iibigin at paglilingkuran",
+      "Magpakailanman aawitan",
+      "",
+      "I.",
+      "Aming munting tinig ay inyong pakinggan",
+      "Kami’y samahan sa pagpuri",
+      "Sa Kaniyang Ngalan",
+      "Aming Aawitin na may kagalakan ",
+      "Sa Dios ilalaan pagl'walhati hanggang kalangitan",
+      "",
+      "Kahit anong hirap ay aming titiisin",
+      "Pinapangarap ng puso’y aming kakamtin",
+      "Hirap at suliranin matatapos din",
+      "Sa tulong ng Dios na mahabagin",
+      "Aleluyah!",
+      "",
+      "1ST CHORUS",
+      "Aming pupurihin at pararangalan",
+      "Ang Dios ay iibigin at paglilingkuran",
+      "Magpakailanman aawitan",
+      "Aming luluwalhatiin",
+      "At aming sasambahin",
+      "Banal N'yang Pangalan",
+      "Haleluiah! Haleluiah! Haleluiah!",
+      "Purihin S'ya",
+      "Haleluiah! Purihin S'ya",
+      "",
+      "Boses ay ‘di naman ganoon kaganda",
+      "Nasisintunado pa, ngunit kahit",
+      "Ganito’y anong saya",
+      "Awitin nami'y nagpapasigla, nagpapaalala tungkulin namin",
+      "T’winay magbigay tuwa!",
+      "",
+      "Kahit anong hirap ay aming titiisin",
+      "Pinapangarap ng puso’y aming kakamtin",
+      "Hirap at suliranin matatapos din",
+      "Sa tulong ng Dios na mahabagin",
+      "Aleluyah!",
+      "",
+      "Aming pupurihin at pararangalan",
+      "Ang Dios ay iibigin at paglilingkuran",
+      "Magpakailanman aawitan",
+      "Aming luluwalhatiin",
+      "At aming sasambahin",
+      "Banal N'yang Pangalan",
+      "",
+      "H’wag na sanang mawalay pa, sa piling ng Dios Ama",
+      "Ligaya na sundin ang kalooban N'ya (kalooban N'ya)",
+      "At tumalima!",
+      "",
+      "LAST CHORUS",
+      "Aleluyah!",
+      "Aming pupurihin at pararangalan",
+      "Ang Dios ay iibigin at paglilingkuran",
+      "Magpakailanman aawitan",
+      "Aming luluwalhatiin",
+      "At aming sasambahin",
+      "",
+      "Banal N'yang Pangalan",
+      "Haleluiah, purihin S'ya!",
+      "Sasambahin ang Banal N'yang pangalan!",
+      "Haleluiah!",
+      "Munting tinig, inyong pakinggan!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MUNTING TINIG 2023",
+    "fileName": "Munting Tinig.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Intro:",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "PRE-CHORUS 1",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 70,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 6,
+        "text": "INTRO CHORUS"
+      },
+      {
+        "line": 11,
+        "text": "I."
+      },
+      {
+        "line": 25,
+        "text": "1ST CHORUS"
+      },
+      {
+        "line": 62,
+        "text": "LAST CHORUS"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:07.076Z"
+}

@@ -1,0 +1,203 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "O PRAISE HIM",
+    "lines": [
+      "O PRAISE HIM",
+      "",
+      "SING THE GLORY OF THE LORD",
+      "BLESS HIS NAME FOREVERMORE",
+      "O BE JOYFUL AND BE GRATEFUL",
+      "SING HIS PRAISE WITH ONE ACCORD",
+      "",
+      "MAGNIFY HIS HOLOY NAME",
+      "FOR HIS WORKS ARE WITHOUT FLAME",
+      "GIVE HIM GLORY",
+      "HE'S ALMIGHT",
+      "LET HIS KINDNESS BE PROCLAIMED",
+      "",
+      "O PRAISE HIM  (2X)",
+      "THE LORD OUR GOD",
+      "BE THANKFUL (2X)",
+      "HALLELUJAH",
+      "",
+      "LORD OUR GOD WE TRUST IN YOU",
+      "WITH YOUR WORKS AND THINGS YOU DO",
+      "IN TRANSGRESSIONS AND DAMNATION",
+      "O YOUR WORDS FOREVER TRUE",
+      "",
+      "GIVE US STRENGTH GOD FATHER DEAR",
+      "SHINE YOUR LIGHT IN TIMES OF FEAR",
+      "POUR YOUR MERCY SET OUR HEARTS FREE",
+      "CLOTHE US WITH GARMENTS SO CLEAR",
+      "",
+      "O PRAISE HIM  (2X)",
+      "THE LORD OUR GOD",
+      "BE THANKFUL (2X)",
+      "HALLELUJAH",
+      "",
+      "LORD OUR GOD WE TRUST IN YOU",
+      "WITH YOUR WORKS AND THINGS YOU DO",
+      "IN TRANSGRESSIONS AND DAMNATION",
+      "O YOUR WORDS FOREVER TRUE",
+      "",
+      "GIVE US STRENGTH GOD FATHER DEAR",
+      "SHINE YOUR LIGHT IN TIMES OF FEAR",
+      "POUR YOUR MERCY SET OUR HEARTS FREE",
+      "CLOTHE US WITH GARMENTS SO CLEAR",
+      "",
+      "",
+      "HOLY, HOLY, HOLY LORD GOD ALMIGHT",
+      "WHICH WAS AND IS AND IS TO COME",
+      "",
+      "O PRAISE HIM  (2X)",
+      "THE LORD OUR GOD",
+      "BE THANKFUL (2X)",
+      "HALLELUJAH",
+      "",
+      "LORD OUR GOD WE TRUST IN YOU",
+      "WITH YOUR WORKS AND THINGS YOU DO",
+      "IN TRANSGRESSIONS AND DAMNATION",
+      "O YOUR WORDS FOREVER TRUE",
+      "",
+      "GIVE US STRENGTH GOD FATHER DEAR",
+      "SHINE YOUR LIGHT IN TIMES OF FEAR",
+      "POUR YOUR MERCY SET OUR HEARTS FREE",
+      "CLOTHE US WITH GARMENTS SO CLEAR",
+      "",
+      "",
+      "",
+      "AMEN"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "O PRAISE HIM",
+    "fileName": "O Praise Him.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 30,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 12
+      },
+      {
+        "line": 36,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 12
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "O PRAISE HIM"
+      },
+      {
+        "line": 4,
+        "text": "BLESS HIS NAME FOREVERMORE"
+      },
+      {
+        "line": 8,
+        "text": "MAGNIFY HIS HOLOY NAME"
+      },
+      {
+        "line": 10,
+        "text": "GIVE HIM GLORY"
+      },
+      {
+        "line": 11,
+        "text": "HE'S ALMIGHT"
+      },
+      {
+        "line": 12,
+        "text": "LET HIS KINDNESS BE PROCLAIMED"
+      },
+      {
+        "line": 15,
+        "text": "O PRAISE HIM  (2X)"
+      },
+      {
+        "line": 16,
+        "text": "THE LORD OUR GOD"
+      },
+      {
+        "line": 17,
+        "text": "BE THANKFUL (2X)"
+      },
+      {
+        "line": 18,
+        "text": "HALLELUJAH"
+      },
+      {
+        "line": 22,
+        "text": "IN TRANSGRESSIONS AND DAMNATION"
+      },
+      {
+        "line": 23,
+        "text": "O YOUR WORDS FOREVER TRUE"
+      },
+      {
+        "line": 40,
+        "text": "AMEN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:16.596Z"
+}

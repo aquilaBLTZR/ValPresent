@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILAN PA MAN (TIWALA NG PUSO AY IKAW)",
+    "lines": [
+      "MAGPAKAILAN PA MAN",
+      "",
+      "Kapag lungkot sa puso ay dumarating",
+      "At isip ay pinapasok ng panimdim",
+      "Nangangambang sa pagmulat at sa muli kong paggising",
+      "Baka Ika'y malayo na sa 'king piling",
+      "",
+      "'Di ko ibig na mabuhay ng wala Ka",
+      "Ikaw ang liwanag at tanglaw sa aking mata",
+      "",
+      "Landas ko ay magdidilim",
+      "Kung Ikaw ay wala sa 'kin",
+      "Ngayon at kailan man Ika'y ",
+      "sasambahin",
+      "",
+      "Magpakailan pa man",
+      "Tiwala ng puso ay Ikaw",
+      "Handa na magtiis",
+      "Basta't ako'y tulungan Mo lamang",
+      "Walang magagawa kapag Iyong iniwanan",
+      "'Pagkat Ikaw ang may hawak ng buhay at kapalaran",
+      "",
+      "'Di ko ibig na mabuhay ng wala Ka",
+      "Ikaw ang liwanag at tanglaw sa aking mata",
+      "",
+      "Landas ko ay magdidilim",
+      "Kung Ikaw ay wala sa 'kin",
+      "Ngayon at kailan man Ika'y ",
+      "sasambahin",
+      "",
+      "Magpakailan pa man",
+      "Tiwala ng puso ay Ikaw",
+      "Handa na magtiis",
+      "Basta't ako'y tulungan Mo lamang",
+      "Walang magagawa kapag Iyong iniwanan",
+      "'Pagkat Ikaw ang may hawak ng buhay at kapalaran",
+      "",
+      "Ama'y 'wag Mong itatakwil",
+      "Nang paraiso ay aking kamtin",
+      "",
+      "Magpakailan pa man",
+      "Tiwala ng puso ay Ikaw",
+      "Handa na magtiis",
+      "Basta't ako'y tulungan Mo lamang",
+      "Walang magagawa kapag Iyong iniwanan",
+      "'Pagkat Ikaw ang may hawak ng buhay at kapalaran",
+      "",
+      "'Pagkat Ikaw ang may hawak ng buhay at kapalaran"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGPAKAILAN PA MAN (TIWALA NG PUSO AY IKAW)",
+    "fileName": "Magpakailan Pa Man.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 52,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGPAKAILAN PA MAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:32.519Z"
+}

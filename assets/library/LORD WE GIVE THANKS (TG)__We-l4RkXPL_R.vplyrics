@@ -1,0 +1,121 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LORD WE GIVE THANKS (TG)",
+    "lines": [
+      "LORD, WE GIVE THANKS",
+      "Composed by Bro. Bong Rueda",
+      "",
+      "I",
+      "As time goes by, as the days come and go",
+      "Lord, You give us strength and courage to keep us going on",
+      "You took away our sorrows and eased us in our pains",
+      "You give us joy to face the lonely days",
+      "",
+      "Lord, we give thanks to You",
+      "Lord, we give You praise and honor",
+      "Use our hearts and souls forevermore",
+      "For the glory and honor of Your name",
+      "",
+      "II",
+      "When skies are gray, Lord, You stand by our side",
+      "Your unselfish love does teach us and make our eyes to see",
+      "Our Lord we feel Your presence when no one seems to care",
+      "You give us hope, O Lord, You’re always there",
+      "",
+      "Lord, we give thanks to You",
+      "Lord, we give You praise and honor",
+      "Use our hearts and souls forevermore",
+      "For the glory and honor of Your name",
+      "",
+      "Lord, we give thanks to You",
+      "Lord, we give You praise and honor",
+      "Use our hearts and souls forevermore",
+      "For the glory and honor of Your name",
+      "",
+      "For the glory and honor of Your name"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LORD WE GIVE THANKS (TG)",
+    "fileName": "Lord We Give Thanks - updated lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LORD, WE GIVE THANKS"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 16,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:47:56.319Z"
+}

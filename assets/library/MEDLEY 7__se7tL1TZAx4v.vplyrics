@@ -1,0 +1,264 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MEDLEY 7",
+    "lines": [
+      "WWBE MEDLEY # 7",
+      "",
+      "Iniaalay sa'Yo",
+      "Pasalamat at papuring awitin",
+      "Sa Iyo, Ama'y ihahandog",
+      "Buhay, lakas ipaglilingkod",
+      "Salamat sa'Yong kaloob na hindi namin masayod",
+      "",
+      "Sa Iyo, Ama'y ihahandog / sapagkat Ikaw, Ama",
+      "Buhay lakas ipaglilingkod/ ang aming pag-asa",
+      "",
+      "Salamat sa'Yong kaloob na hindi namin masayod/ kaawaan Mo kami tuwina",
+      "Salamat sa 'Yong kaloob, Ama",
+      "",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at sambahin ang 'Yong pangalan",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Naritong muli nagpapasalamat",
+      "Kaming alibughang Iyong tinawag",
+      "Himig ng papuri aming aawitin",
+      "Ihahandog sa Iyo, Amang giliw",
+      "",
+      "Mayroong ngiti sa aming mga labi",
+      "Kahit nagtitiis ng pighati",
+      "Nadaramang hirap ay dagling napapawi",
+      "Sa Dios Ama ay luluwalhati",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at sambahin ang 'Yong pangalan",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Mayroong ngiti sa aming mga labi",
+      "Kahit nagtitiis ng pighati",
+      "Nadaramang hirap ay dagling napapawi",
+      "Sa Dios Ama ay luluwalhati",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at sambahin ang 'Yong pangalan",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Ligaya ng puso ang Ika'y awitan",
+      "Purihin at sambahin ang 'Yong pangalan",
+      "Ang tinig ay iaalay",
+      "Sa 'Yo Amang aming mahal",
+      "Hanggang sa walang hanggan",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagkat walang hanggang ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "Pap-parap-papa!",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagkat walang hanggang ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Pagkat walang hanggang ang Kan'yang kabutihan",
+      "Marapat lamang nating S'yang papurihan",
+      "Aawitan Ka sa walang hanggan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MEDLEY 7",
+    "fileName": "Medley 7.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 16,
+        "text": "(INTERLUDE)",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 54,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 61,
+        "text": "CHORUS.",
+        "type": "section heading"
+      },
+      {
+        "line": 68,
+        "text": "CHORUS.",
+        "type": "section heading"
+      },
+      {
+        "line": 74,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Iniaalay sa'Yo"
+      },
+      {
+        "line": 6,
+        "text": "Sa Iyo, Ama'y ihahandog"
+      },
+      {
+        "line": 8,
+        "text": "Salamat sa'Yong kaloob na hindi namin masayod"
+      },
+      {
+        "line": 10,
+        "text": "Sa Iyo, Ama'y ihahandog / sapagkat Ikaw, Ama"
+      },
+      {
+        "line": 13,
+        "text": "Salamat sa'Yong kaloob na hindi namin masayod/ kaawaan Mo kami tuwina"
+      },
+      {
+        "line": 14,
+        "text": "Salamat sa 'Yong kaloob, Ama"
+      },
+      {
+        "line": 19,
+        "text": "Ligaya ng puso ang Ika'y awitan"
+      },
+      {
+        "line": 20,
+        "text": "Purihin at sambahin ang 'Yong pangalan"
+      },
+      {
+        "line": 22,
+        "text": "Sa 'Yo Amang aming mahal"
+      },
+      {
+        "line": 36,
+        "text": "Ligaya ng puso ang Ika'y awitan"
+      },
+      {
+        "line": 37,
+        "text": "Purihin at sambahin ang 'Yong pangalan"
+      },
+      {
+        "line": 39,
+        "text": "Sa 'Yo Amang aming mahal"
+      },
+      {
+        "line": 48,
+        "text": "Ligaya ng puso ang Ika'y awitan"
+      },
+      {
+        "line": 49,
+        "text": "Purihin at sambahin ang 'Yong pangalan"
+      },
+      {
+        "line": 51,
+        "text": "Sa 'Yo Amang aming mahal"
+      },
+      {
+        "line": 55,
+        "text": "Ligaya ng puso ang Ika'y awitan"
+      },
+      {
+        "line": 56,
+        "text": "Purihin at sambahin ang 'Yong pangalan"
+      },
+      {
+        "line": 58,
+        "text": "Sa 'Yo Amang aming mahal"
+      },
+      {
+        "line": 62,
+        "text": "Tayo na't sama-samang mag-awitan"
+      },
+      {
+        "line": 65,
+        "text": "Marapat lamang natin S'yang papurihan"
+      },
+      {
+        "line": 69,
+        "text": "Tayo na't sama-samang mag-awitan"
+      },
+      {
+        "line": 72,
+        "text": "Marapat lamang natin S'yang papurihan"
+      },
+      {
+        "line": 76,
+        "text": "Marapat lamang nating S'yang papurihan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:13:46.940Z"
+}

@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HINDI NA LULUHA PANG MULI (TG)",
+    "lines": [
+      "HINDI NA LULUHA PANG MULI",
+      "",
+      "I.",
+      "Sa buhay na ito aming nararamdaman",
+      "Ang hirap at sakit na di maiiwasan",
+      "Ang mga pagsubok na'ming nararanasan",
+      "Pasakit at lumbay taglay sa kalooban",
+      "",
+      "II.",
+      "Ngunit nang pagibig sa 'ming puso'y nadama",
+      "Kay Hesus kong liyag na S'yang tanging pagasa",
+      "Ang pangakong buhay pangarap sa tuwina",
+      "Aming makakamtan walang hanggang ligaya",
+      "",
+      "Mapayapa ang buhay sa bawat sandali",
+      "May galak at ngiti na 'di mapapawi",
+      "'Pagkat sa piling Mo ay wala nang pighati",
+      "At hindi na luluha pang muli",
+      "",
+      "III",
+      "Kung sakaling kami ay pumanaw sa mundo",
+      "Di ipagkakait buhay na mula sa'Yo",
+      "Upang aming kamtin buhay sa paraiso",
+      "'Pagkat sa piling Mo, ligaya'y matatamo",
+      "",
+      "Mapayapa ang buhay sa bawat sandali",
+      "May galak at ngiti na 'di mapapawi",
+      "'Pagkat sa piling Mo ay wala nang pighati",
+      "At hindi na luluha pang muli",
+      "",
+      "Salamat sa mga kabutihan",
+      "Sa pagibig Mong magpakailanman",
+      "",
+      "Mapayapa ang buhay sa bawat sandali",
+      "May galak at ngiti na 'di mapapawi",
+      "'Pagkat sa piling Mo ay wala nang pighati",
+      "At hindi na luluha ",
+      "",
+      "Hindi na luluha ",
+      "At hindi na luluha pang muli",
+      "Sa paraisong aming minimithi",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HINDI NA LULUHA PANG MULI (TG)",
+    "fileName": "Hindi na Luluha Pang Muli.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HINDI NA LULUHA PANG MULI"
+      },
+      {
+        "line": 3,
+        "text": "I."
+      },
+      {
+        "line": 9,
+        "text": "II."
+      },
+      {
+        "line": 21,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:38:07.174Z"
+}

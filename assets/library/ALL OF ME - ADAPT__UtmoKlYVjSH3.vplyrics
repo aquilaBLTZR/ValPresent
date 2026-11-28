@@ -1,0 +1,84 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALL OF ME - ADAPT",
+    "lines": [
+      "SPBB April 3-5, 2020",
+      "Awit ng Sambahayan",
+      "Song No. 1",
+      "",
+      "All of Me (adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Alay ko, oh Hesus, all of me",
+      "Susunod until eternity",
+      "Kailangan ang alalay Mo",
+      "Sa madlang kahinaan ko",
+      "",
+      "Aasa sa Iyong pagbabalik",
+      "Pupunan mapuputing damit",
+      "At doon sa bago Mong langit",
+      "Palagi nang aawit",
+      "",
+      "Salamat sa Iyong pagmamahal",
+      "Buhay Mo ang inialay",
+      "Mapunan ang pagkukulang",
+      "Ng gawa Mong madalisay",
+      "",
+      "Pangako ng puso kong aba",
+      "Susunod sa Iyong pagbabata",
+      "Hirap man ay masasalunga",
+      "Ikaw ang",
+      "Ikaw ang",
+      "Ikaw aking pagasa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "ALL OF ME - ADAPT",
+    "fileName": "All Of Me adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:10.215Z"
+}

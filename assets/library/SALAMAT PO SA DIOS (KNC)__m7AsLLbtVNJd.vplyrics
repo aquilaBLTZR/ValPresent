@@ -1,0 +1,136 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT PO SA DIOS (KNC)",
+    "lines": [
+      "SALAMAT PO SA DIOS",
+      "",
+      "I",
+      "Tuwing umaga",
+      "Manalangin na",
+      "Salamat, salamat po Dios",
+      "",
+      "II",
+      "Bago kumain",
+      "Alalahanin",
+      "Salamat, salamat po sa Dios",
+      "",
+      "Salitang 'pinaunawa",
+      "Kahit na kami ay bata",
+      "Nararanasan",
+      "Ang kabutihan",
+      "Ng Mabait na Dios",
+      "",
+      "Salamat po sa Dios",
+      "Inaawit na mula sa puso",
+      "Salamat po sa Dios",
+      "Araw, gabi, ito'y sinasabi",
+      "Salamat po sa Dios",
+      "Salamat po sa Dios",
+      "Salamat po sa Dios",
+      "",
+      "III",
+      "'Pag matutulog",
+      "Ay lumuhog",
+      "Salamat, salamat po sa Dios",
+      "",
+      "IV",
+      "Bawat biyayang",
+      "Tinatamasa",
+      "Salamat, salamat po sa Dios"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SALAMAT PO SA DIOS (KNC)",
+    "fileName": "Salamat-po-sa-Dios-Lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "PRE CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SALAMAT PO SA DIOS"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 8,
+        "text": "II"
+      },
+      {
+        "line": 29,
+        "text": "III"
+      },
+      {
+        "line": 34,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 14,
+        "text": "Salitang 'pinaunawa"
+      },
+      {
+        "line": 24,
+        "text": "Araw, gabi, ito'y sinasabi"
+      },
+      {
+        "line": 30,
+        "text": "'Pag matutulog"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:52:51.664Z"
+}

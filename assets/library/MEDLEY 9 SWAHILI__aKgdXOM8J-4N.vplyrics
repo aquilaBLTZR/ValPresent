@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MEDLEY 9 SWAHILI",
+    "lines": [
+      "MEDLEY 9 SWAHILI ",
+      "",
+      "",
+      "Sanctus Agnus Dei Sanctus Agnus Dei Gloria Patri et Fili et Spiritui Sancto Amen",
+      "KUIMARISHA ROHO KWA NIJIA YA MUZIKI",
+      "Kuimarisha roho kwa njia ya muziki (Enrich the Spirit by music)",
+      "Na sifa kwa Bwana (And praise the Lord)",
+      "Sifu Mungu (Praise God)",
+      "Kuimarisha roho kwa njia ya muziki (Enrich the Spirit by music)",
+      "Na sifa kwa Bwana (And praise the Lord)",
+      "Sifu Mungu (Praise God)",
+      "Mwimbieni Bwana wimbo mpya (Sing unto the Lord a new song)",
+      "O'Sifuni Mungu (Praise God)",
+      "Mwimbieni Bwana wimbo mpya (Sing unto the Lord a new song)",
+      "O'Sifuni Mungu (Praise God)",
+      "Mwimbieni Bwana kwa shukrani (Sing unto the Lord with thanksgiving)",
+      "Mwimbieni Bwana kwa shukrani (Sing unto the Lord with thanksgiving)",
+      "With Thanksgiving sing unto the Lord",
+      "Mwimbieni Bwana kwa shukrani (Sing unto the Lord with thanksgiving)",
+      "Mwimbieni Bwana kwa shukrani (Sing unto the Lord with thanksgiving)",
+      "With Thanksgiving sing unto the Lord",
+      "Aahhh...",
+      "Sifuni Mungu (Praise God)",
+      "Enrich the Spirit inspired by music With a song of praise straight from the heart To God eternal throughout the ages We unite in love never apart Thank the Lord for all His loving kindness With a song of praise Straight from the heart",
+      "Now is the time we lift our voice in praises Singing our love with a song of gladness Giving honor to glorify His greatness With one voice proclaiming His kindness",
+      "You have us hope and showed the right direction (Mwimbieni Bwana kwa",
+      "shukrani) Made our lives whole worthy of salvation (Sifu Mungu) Now our spirits delivered from transgression Filled our souls with songs of salvation (With songs of salvation)",
+      "Enrich the Spirit inspired by music With a song of praise straight from the heart To God eternal throughout the ages We unite in love never apart Thank the Lord for all His loving kindness With a song of praise Straight from the heart",
+      "WIth a song of praise Coming from the heart",
+      "Now the time has come that we will offer You praise In a joyful singing we will raise our voices And in all circumstances we stand in Your ways We thank Your faithful love and everlasting grace",
+      "In our hearts and souls we worship Your holy Name Wonderful are Your works,Your kindness we proclaim Joyful are we to You in our lives You have reigned By Your righteous ways Lord we'll never be ashamed",
+      "We sing out loud and shout Your Glory endlessly We proclaim Your Honor adore Your majesty O Father God in You we trust eternally We thank You forever until eternity",
+      "Hallelujah Amen, Hallelujah Rock of our salvation",
+      "Hallelujah, Amen, Hallelujah We praise Your holy name, Hallelujah Hallelujah Amen, Hallelujah Rock of our salvation Hallelujah",
+      "Father God we praise You Glory unto Your name We trust in Your power Your honor we proclaim",
+      "You're our strong foundation What foe have we to fear In times of temptation Your help and love is near",
+      "Hallelujah, Amen, Hallelujah We praise Your holy name, Hallelujah Hallelujah Amen, Hallelujah Rock of our salvation",
+      "Hallelujah Amen, Amen (Hallelujah, Amen, Hallelujah) Amen, Amen (We praise Your Holy Name,Hallelujah) Amen, Amen (Hallelujah Amen, Hallelujah) Rock of our salvation, Hallelujah",
+      "We will sing forever a song of praise Endlessly singing a song of praise",
+      "We have gathered to offer You praises In a cordial song we raise our voices To give thanks, honor for all Your kindness Glory to Your holy name and greatness",
+      "With our faithful love we’ll sing forever In a song of joy we thank Your power Throughout the ages Your words fail never Lord God You have made our lives be brighter",
+      "We will sing forever a song of praise For things You have done with Your righteous ways We worship Your Name throughout all our days Endlessly singing a song of praise",
+      "Now we are brought to life with You, our Christ our Lord",
+      "(Hallelujah, Amen) Our Spirits are now free from all things of this world",
+      "We sing out loud and shout Your Glory endlessly (Hallelujah Amen, Hallelujah) We proclaim Your honor adore Your Majesty Amen, Amen (Hallelujah Amen, Hallelujah) Rock of our salvation Hallelujah We will sing forever a song of praise (a song of praise) For things You have done with Your righteous ways",
+      "O Father God in You we trust eternally Endlessly singing (endlessly singing) A song of praise until eternity (We will sing forever a song of praise) Hallelujah Amen (Sing forever) Until eternity",
+      "Hallelujah Amen, Hallelujah Amen!",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MEDLEY 9 SWAHILI",
+    "fileName": "MEDLEY 9 swahili.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MEDLEY 9 SWAHILI "
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:13:57.641Z"
+}

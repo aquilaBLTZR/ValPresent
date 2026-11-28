@@ -1,0 +1,94 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG DAIGDIG KO’Y IKAW - ADAPT",
+    "lines": [
+      "ANG DAIGDIG KO’Y IKAW",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Wala nang ibang ligaya pa sa buhay",
+      "Kaibigan ko’y Ikaw kailan pa man",
+      "",
+      "Sana’y Iyong dinggin",
+      "Awit ng parangal",
+      "Papuri’y tanggapin",
+      "Oh Hesus kong banal",
+      "",
+      "Noong una pa ay aking nabatid",
+      "Ako’y nabubuhay sa Iyong pag-ibig",
+      "",
+      "Kahit may panimdim lalong napamahal",
+      "Sa puso kong aba",
+      "Pag-asa ay Ikaw",
+      "",
+      "Wala nang ibang ligaya pa sa buhay",
+      "Kaibigan ko’y Ikaw kailan pa man",
+      "Walang alinlangan kung ako may buhay",
+      "Hindi malilimot sa Iyo ay utang",
+      "",
+      "Wala nang ibang ligaya pa sa buhay",
+      "Kaibigan kong mahal kailan pa man",
+      "Kaibigan kong mahal kailan pa man",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "ANG DAIGDIG KO’Y IKAW - ADAPT",
+    "fileName": "Ang Daigdig Ko’y Ikaw - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG DAIGDIG KO’Y IKAW"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:21.480Z"
+}

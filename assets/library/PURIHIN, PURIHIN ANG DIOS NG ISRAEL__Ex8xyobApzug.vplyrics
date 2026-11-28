@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN, PURIHIN ANG DIOS NG ISRAEL",
+    "lines": [
+      " PURIHIN PURIHIN ANG DIOS NG ISRAEL",
+      "",
+      "Purihin, purihin",
+      "Ah Aleluya",
+      "Purihin, purihin",
+      "Ah Aleluya",
+      "Purihin, Purihin",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan",
+      "",
+      "Pagpupuring alay sa Kanya ay awitin",
+      "Sa tuwi-tuwina ay ating sambahin",
+      "'Pagkat Sya'y marapat na ating pag-alayan",
+      "Ng buhay at ng kalakasan",
+      "Sya'y dakila't makapangyarihan",
+      "Ang Dios magpakailanman",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan",
+      "",
+      "Tayo na't magdiwang ng haing pasalamat",
+      "Sya'y luwalhatiin ng pusong may galak",
+      "Awit ng papuri sa Kanya ay awitin",
+      "Tuwina Sya ay dakilain",
+      "Sya'y sandigan at maaasahan",
+      "Ang Dios magpakailanman",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan",
+      "",
+      "Aleluya, aleluya, aleluya, aleluya",
+      "Aleluya, aleluya, aleluya, aleluya",
+      "Aleluya",
+      "",
+      "Purihin, purihin ang Dios ng Israel magpakailanman",
+      "Purihin, purihin palaging sambahin",
+      "Habang nabubuhay",
+      "Hanggang sa walang hanggan",
+      "",
+      "Aleluya, Amen",
+      "Aleluya, Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PURIHIN, PURIHIN ANG DIOS NG ISRAEL",
+    "fileName": "Purihin Purihin ang Dios ng Israel.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 38,
+        "text": "Bridge:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:20.568Z"
+}

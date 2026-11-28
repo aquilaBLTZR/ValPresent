@@ -1,0 +1,129 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAY NGITI O LUHA MAN",
+    "lines": [
+      "May Ngiti O Luha Man",
+      "",
+      "Stanza1",
+      "Twina'y may ngiti sa  aking mga labi",
+      "Kabutihan Mo ay aking nababatid",
+      "Mga kaloob Mong hindi ko masabi",
+      "Pasasalamat sa Iyo'y walang patid",
+      "",
+      "Stanza2",
+      "At sa pagpatak ng aking mga luha",
+      "Aking nadarama paglingap Mo Ama",
+      "Sa laot ng lungkot, aliw Ka't ligaya",
+      "Ama salamat sa haplos ng Iyong awa",
+      "",
+      "Ikaw ang aking Dios, may ngiti o luha man",
+      "Ang pagibig Mo'y laging nararamdaman",
+      "Ikaw ang aking Dios na paglilingkuran",
+      "Magpapasalamat anumang maranasan",
+      "Ikaw ang nagbigay kulay sa aking buhay",
+      "Ikaw ang aking Dios magpakailan pa man",
+      "",
+      "Stanza3",
+      "Aking inaasam pagdating ng araw",
+      "Itong mga mata'y 'di na luluha pa",
+      "Sa paraiso Mong tunay ang ligaya",
+      "Sa piling si Hesus na aking sinta",
+      "",
+      "Ikaw ang aking Dios, may ngiti o luha man",
+      "Ang pagibig Mo'y laging nararamdaman",
+      "Ikaw ang aking Dios na paglilingkuran",
+      "Magpapasalamat anumang maranasan",
+      "Ikaw ang nagbigay kulay sa aking buhay",
+      "Ikaw ang aking Dios magpakailan pa man",
+      "",
+      "Ligaya sa puso'y umaapaw",
+      "Pinupuri ay Ikaw, Ikaw, Ikaw",
+      "",
+      "Ikaw ang aking Dios, may ngiti o luha man",
+      "Ang pagibig Mo'y laging nararamdaman",
+      "Ikaw ang aking Dios na paglilingkuran",
+      "Magpapasalamat anumang maranasan",
+      "Ikaw ang nagbigay kulay sa aking buhay",
+      "",
+      "Ikaw ang aking Dios magpakailan-kailanman",
+      "Ikaw ang aking Dios magpakailan-kailanman",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAY NGITI O LUHA MAN",
+    "fileName": "May Ngiti O Luha Man.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Bridge: ",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:48.434Z"
+}

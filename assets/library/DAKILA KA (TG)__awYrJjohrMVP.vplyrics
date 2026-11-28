@@ -1,0 +1,123 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILA KA (TG)",
+    "lines": [
+      "DAKILA KA",
+      "Nov 13, 2016",
+      "",
+      "Bawat bukang liwayway na aking nasilayan",
+      "Huni ng mga ibong tila nag-aawitan",
+      "Ang pagsikat ng araw at pagbuhos ng ulan",
+      "Nagpapatunay ng Iyong pagmamahal",
+      "",
+      "Muli't muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal na Ngalan Mo, dakila Ka, O Ama namin",
+      "",
+      "Kislap ng mga bituin na hindi ko mabilang",
+      "Nagsasabing Ikaw ay dakilang Manlalalang",
+      "Kung ako’y narito may buhay, kalakasan",
+      "Ito ay dahil sa Iyong kabutihan",
+      "",
+      "Muli't muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal na Ngalan Mo, dakila Ka",
+      "",
+      "Muli't muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal na Ngalan Mo, dakila Ka, O Ama namin",
+      "",
+      "Banal, banal, banal, banal ang Ngalan Mo",
+      "Ikaw ang ngayon at darating ",
+      "Dakila Ka, O Ama namin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DAKILA KA (TG)",
+    "fileName": "Dakila Ka.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "1.",
+        "type": "numbered verse label"
+      },
+      {
+        "line": 10,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 16,
+        "text": "2.",
+        "type": "numbered verse label"
+      },
+      {
+        "line": 22,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DAKILA KA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:22.652Z"
+}

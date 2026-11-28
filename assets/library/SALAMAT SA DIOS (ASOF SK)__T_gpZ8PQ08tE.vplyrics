@@ -1,0 +1,146 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT SA DIOS (ASOF SK)",
+    "lines": [
+      "SALAMAT SA DIOS",
+      "",
+      "I",
+      "Mayr’ong ngiti at kay saya kapag tayo’y magkakasama",
+      "Lumalakas, nagagalak kapag tungkuli’y nagaganap",
+      "May siglang nararamdaman, bigay ng Dios na Maylalang",
+      "Alam kong dama n’yo rin, sa puso’y nakatanim",
+      "",
+      "Salamat sa Dios sa tungkulin, sa pagkakataong makapaglingkod",
+      "Salamat sa Dios, tayo’y sa pag-ibig pinagbuklod",
+      "Salamat sa paggawa ng Dios, salamat sa Dios",
+      "",
+      " II",
+      "Nananabik, muli't muli sa pagkakatipo’y darating",
+      "Tuwina ay gagawin sa tulong at awa ng Dios pa rin",
+      "At kung Kaniyang loloobin, tayo’y magkikitang muli",
+      "Aawitin nang palagi, himig ng papuri",
+      "",
+      "Salamat sa Dios sa tungkulin, sa pagkakataong makapaglingkod",
+      "Salamat sa Dios, tayo’y sa pag-ibig pinagbuklod",
+      "Salamat sa paggawa ng Dios, salamat sa Dios",
+      "",
+      " II",
+      "Nananabik, muli't muli sa pagkakatipo’y darating",
+      "Tuwina ay gagawin sa tulong at awa ng Dios pa rin",
+      "At kung Kaniyang loloobin, tayo’y magkikitang muli",
+      "Aawitin nang palagi, himig ng papuri",
+      "",
+      "",
+      "Dumating man mga sakuna ",
+      "Pag-uusig o problema",
+      "Mananatiling nagkakaisa",
+      "Sa pagtuturo ng sugo N’ya",
+      "",
+      "Salamat sa Dios sa tungkulin, sa pagkakataong makapaglingkod",
+      "Salamat sa Dios, tayo’y sa pag-ibig pinagbuklod",
+      "Salamat sa paggawa ng Dios, salamat sa Dios",
+      "",
+      " II",
+      "Nananabik, muli't muli sa pagkakatipo’y darating",
+      "Tuwina ay gagawin sa tulong at awa ng Dios pa rin",
+      "At kung Kaniyang loloobin, tayo’y magkikitang muli",
+      "Aawitin nang palagi, himig ng papuri",
+      "",
+      "",
+      "Salamat sa Dios",
+      "Salamat sa Dios",
+      "Salamat sa Dios"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SALAMAT SA DIOS (ASOF SK)",
+    "fileName": "Salamat sa Dios (ASOF SK).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 20,
+        "text": "(Repeat Chorus)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      },
+      {
+        "line": 28,
+        "text": "(Repeat Chorus)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SALAMAT SA DIOS"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 14,
+        "text": " II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:52:56.723Z"
+}

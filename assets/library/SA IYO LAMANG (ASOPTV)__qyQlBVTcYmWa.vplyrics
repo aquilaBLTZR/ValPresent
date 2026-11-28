@@ -1,0 +1,194 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA IYO LAMANG (ASOPTV)",
+    "lines": [
+      "SA IYO LAMANG",
+      "",
+      "I",
+      "Dinggin Mo aking pagibig",
+      "Sa Iyo'y aking inaawit",
+      "Puso ko'y Iyong masdan",
+      "Ikaw ang siyang laman",
+      "",
+      "II",
+      "Himig ng puso ay alay",
+      "Sa Iyo Oh Dios aking buhay",
+      "At hindi magmamaliw",
+      "Ang 'Yong pagmamahal",
+      "",
+      "Oh Dios, Ika'y aawitan",
+      "Bawat ngayon at kailanman",
+      "Bawat himig at tinig",
+      "Na aking tinataglay",
+      "Oh Ama, sa Iyo lamang",
+      "",
+      "III",
+      "Sa Iyo tinitiwala",
+      "Buhay ko't aking magagawa",
+      "Puso ko'y Iyong hagkan",
+      "Sa magpakailanman",
+      "",
+      "Oh Dios, Ika'y aawitan",
+      "Bawat ngayon at kailanman",
+      "Bawat himig at tinig",
+      "Na aking tinataglay",
+      "Oh Ama, sa Iyo lamang",
+      "",
+      "At hindi magsasawa",
+      "Awit ko'y ipadama",
+      "Aking Dios, Ikaw ang tanging ligaya",
+      "",
+      "Oh Dios, Ika'y aawitan",
+      "Bawat ngayon at kailanman",
+      "Bawat himig at tinig",
+      "Na aking tinataglay",
+      "Oh Ama, sa Iyo lamang",
+      "",
+      "Oh Ama, sa Iyo lamang",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SA IYO LAMANG (ASOPTV)",
+    "fileName": "Sa Iyo Lamang (ASOPTV).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SA IYO LAMANG"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 22,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Sa Iyo'y aking inaawit"
+      },
+      {
+        "line": 6,
+        "text": "Puso ko'y Iyong masdan"
+      },
+      {
+        "line": 13,
+        "text": "Ang 'Yong pagmamahal"
+      },
+      {
+        "line": 16,
+        "text": "Oh Dios, Ika'y aawitan"
+      },
+      {
+        "line": 24,
+        "text": "Buhay ko't aking magagawa"
+      },
+      {
+        "line": 25,
+        "text": "Puso ko'y Iyong hagkan"
+      },
+      {
+        "line": 29,
+        "text": "Oh Dios, Ika'y aawitan"
+      },
+      {
+        "line": 37,
+        "text": "Awit ko'y ipadama"
+      },
+      {
+        "line": 41,
+        "text": "Oh Dios, Ika'y aawitan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:51:03.409Z"
+}

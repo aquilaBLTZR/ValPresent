@@ -1,0 +1,190 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAYO'Y MAGSIAWIT (TG)",
+    "lines": [
+      "TAYO'Y MAGSIAWIT",
+      "",
+      "Tayo'y magsiawit ",
+      "O buong kapatiran",
+      "At magpasalamat",
+      "Sa Dios na May lalang",
+      "Tayo ay magpuri ",
+      "ng buong kagalakan",
+      "At maglingkod sa Dios",
+      "Hanggang sa kawakasan",
+      "",
+      "Ang araw ng pasalamat ay sumapit na",
+      "Ang bawat puso'y may galak naghahandog sa Ama",
+      "Ng alay papuri sa Kan'yang kadakilaan",
+      "At magpapasalamat ng walang hanggan",
+      "",
+      "Sa paglipas ng mga araw sa ating buhay",
+      "Magpaparangal sa Dios na Ama sa ati'y lumalang",
+      "Laging pupurihin ang Kan'yang kaluwalhatian",
+      "Pararangalan Ka, Ama ng Iyong bayan",
+      "",
+      "Tayo'y magsiawit ",
+      "O buong kapatiran",
+      "At magpasalamat",
+      "Sa Dios na May lalang",
+      "Tayo ay magpuri ",
+      "ng buong kagalakan",
+      "At maglingkod sa Dios",
+      "Hanggang sa kawakasan",
+      "",
+      "Ang tanging nalalaman maiaalay sa tuwina",
+      "Magpasalamat, umawit na may buong sigla",
+      "Hanggang kawakasan kami ay tatalima",
+      "At magtatapat sa aral utos N'ya",
+      "",
+      "Tayo'y magsiawit ",
+      "O buong kapatiran",
+      "At magpasalamat",
+      "Sa Dios na May lalang",
+      "Tayo ay magpuri ",
+      "ng buong kagalakan",
+      "At maglingkod sa Dios",
+      "Hanggang sa kawakasan",
+      "",
+      "Doon sa bayang kalangitan",
+      "Ay hindi lilipas ang kagalakan",
+      "",
+      "Tayo'y magsiawit ",
+      "O buong kapatiran",
+      "At magpasalamat",
+      "Sa Dios na May lalang",
+      "Tayo ay magpuri ",
+      "ng buong kagalakan",
+      "At maglingkod sa Dios",
+      "Hanggang sa kawakasan",
+      "",
+      "Tayo'y magsiawit ",
+      "O buong kapatiran",
+      "At magpasalamat",
+      "Sa Dios na May lalang",
+      "Tayo ay magpuri ",
+      "ng buong kagalakan",
+      "At maglingkod sa Dios",
+      "Hanggang sa kawakasan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TAYO'Y MAGSIAWIT (TG)",
+    "fileName": "Tayo'y Magsiawit.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 52,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 62,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TAYO'Y MAGSIAWIT"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Tayo'y magsiawit "
+      },
+      {
+        "line": 14,
+        "text": "Ang bawat puso'y may galak naghahandog sa Ama"
+      },
+      {
+        "line": 19,
+        "text": "Magpaparangal sa Dios na Ama sa ati'y lumalang"
+      },
+      {
+        "line": 24,
+        "text": "Tayo'y magsiawit "
+      },
+      {
+        "line": 36,
+        "text": "At magtatapat sa aral utos N'ya"
+      },
+      {
+        "line": 39,
+        "text": "Tayo'y magsiawit "
+      },
+      {
+        "line": 53,
+        "text": "Tayo'y magsiawit "
+      },
+      {
+        "line": 63,
+        "text": "Tayo'y magsiawit "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:54:48.132Z"
+}

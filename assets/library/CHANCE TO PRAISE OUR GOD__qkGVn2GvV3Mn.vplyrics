@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "CHANCE TO PRAISE OUR GOD",
+    "lines": [
+      "CHANCE TO PRAISE OUR GOD",
+      "",
+      "1",
+      "Those days without You, God",
+      "No hope in darkness",
+      "But now You've given us a chance ",
+      "to serve Your Highness",
+      "",
+      "2",
+      "We're not ashamed",
+      "To live as a Christian",
+      "But giving thanks to You ",
+      "in all Your loving kindness",
+      "",
+      "Making the most of every opportunity",
+      "Thanking You, serving You",
+      "",
+      "We will praise the Lord ",
+      "all of our lives",
+      "We will sing praise to our God",
+      "As long as we live",
+      "As long as we live",
+      "Thanks be to God for His unspeakable gift",
+      "",
+      "3",
+      "For we understand",
+      "And we know",
+      "That every good and perfect gift ",
+      "is coming from above",
+      "",
+      "4",
+      "Thine is the kingdom",
+      "And the power",
+      "Glory to our God forever",
+      "",
+      "Making the most of every opportunity",
+      "Thanking You, serving You",
+      "",
+      "We will praise the Lord ",
+      "all of our lives",
+      "We will sing praise to our God",
+      "As long as we live",
+      "As long as we live",
+      "Thanks be to God for His unspeakable gift",
+      "",
+      "In good times, in hard times",
+      "We thank You, O Lord",
+      "For giving us a chance",
+      "To worship You our God",
+      "",
+      "We will praise the Lord ",
+      "all of our lives",
+      "We will sing praise to our God",
+      "As long as we live",
+      "As long as we live",
+      "",
+      "Thanks be to God ",
+      "Thanks be to God",
+      "Thanks be to God",
+      "For His unspeakable gift",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "CHANCE TO PRAISE OUR GOD",
+    "fileName": "Chance To Praise Our God.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 56,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "CHANCE TO PRAISE OUR GOD"
+      },
+      {
+        "line": 3,
+        "text": "1"
+      },
+      {
+        "line": 9,
+        "text": "2"
+      },
+      {
+        "line": 27,
+        "text": "3"
+      },
+      {
+        "line": 33,
+        "text": "4"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "But now You've given us a chance "
+      },
+      {
+        "line": 10,
+        "text": "We're not ashamed"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:58.230Z"
+}

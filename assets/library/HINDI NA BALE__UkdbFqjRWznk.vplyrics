@@ -1,0 +1,129 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HINDI NA BALE",
+    "lines": [
+      "DAHIL SA ‘YO",
+      "",
+      "I",
+      "Minsan nakadarama ang puso ko ng pangamba",
+      "At sa isip ay tila 'di ko na makakaya pa",
+      "Nguni’t lagi Kang nandyan sa ‘king tabi",
+      "Na pumapawi ng lahat ng aking mga pighati",
+      "",
+      "Hindi na bale, di na baleng masaktan",
+      "Di na baleng mahirapan, h’wag Mo lamang iiwan",
+      "Kahit na anomang danasin pa, basta’t Ikaw ang kasama",
+      "Lungkot man ay ligaya",
+      "",
+      "Minsan nadarapa puso’y tigib ng balisa",
+      "Sa sarili’y sinasalita makakaahon pa kaya",
+      "Ngunit tinig Mo’y dagling maririnig",
+      "Sinasabing bangon anak ika’y agad na tumindig",
+      " ",
+      "Hindi na bale, di na baleng masaktan",
+      "Di na baleng mahirapan, h’wag Mo lamang iiwan",
+      "Kahit na anomang danasin pa, basta’t Ikaw ang kasama",
+      "Lungkot man ay ligaya ",
+      "",
+      "Pagka’t Ikaw ang S’yang kalakasan",
+      "Pagasa ko at kailangan",
+      "Sa puso ko’y sinasamba Kita",
+      "Dahil sa ‘Yo nabubuhay Ama",
+      "",
+      "Wala na akong ibang hiling kundi Ika’y makapiling",
+      "Sa buhay na ito at darating",
+      "Ikaw ang lahat lahat sa akin",
+      "",
+      "Hin...di... na bale, di na baleng masaktan",
+      "Di na baleng mahirapan, h’wag Mo lamang iiwan",
+      "Kahit na anomang danasin pa, basta’t Ikaw ang kasama",
+      "Lungkot man ay ligaya",
+      "",
+      "Pagka’t Ikaw ang S’yang kalakasan",
+      "Pagasa ko at kailangan",
+      "Sa puso ko’y sinasamba Kita s",
+      "Dahil sa ‘Yo nabubuhay Ama",
+      "Dahil sa ‘Yo Ama.",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HINDI NA BALE",
+    "fileName": "HIndi na Bale.mp3.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "CHORUS ",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS ",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS ",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:59.182Z"
+}

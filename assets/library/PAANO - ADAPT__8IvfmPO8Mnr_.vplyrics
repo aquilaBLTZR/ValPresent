@@ -1,0 +1,131 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAANO - ADAPT",
+    "lines": [
+      "PAANO?",
+      "(Adaptation)",
+      "Lyrics by Bro. Boy Dimalanta",
+      "",
+      "I",
+      "Paano kung nag-iisa",
+      "Sa mundo ng walang sala",
+      "Buhay mapapariwara",
+      "Kung 'di Ka makakasama",
+      "",
+      "II",
+      "Sa tulong Mo Hesukristo",
+      "Maiiwasan ang tukso",
+      "Ika’y lakas ng buhay ko",
+      "Mababata kahit ano",
+      "",
+      "Sa madlang daluyong kabagabagan",
+      "Ikaw ang pag-asa Hesus kong kaibigan",
+      "Ako’y nananalig laging aalalayan",
+      "Sa 'king kahinaan",
+      "Oh kay daming bagay na dapat maiwasan",
+      "Sari-saring tukso’t mga kalayawan",
+      "Ngunit sa tulong Mo ako’y magtatagumpay",
+      "Hindi Mo pababayaan",
+      "",
+      "III",
+      "Sa lahat sanang gagawin",
+      "Ay lagi Mong papansinin",
+      "Upang huwag magupiling",
+      "Manatili sa tungkulin",
+      "",
+      "Sa madlang daluyong kabagabagan",
+      "Ikaw ang pag-asa Hesus kong kaibigan",
+      "Ako’y nananalig laging aalalayan",
+      "Sa 'king kahinaan",
+      "Oh kay daming bagay na dapat maiwasan",
+      "Sari-saring tukso’t mga kalayawan",
+      "Ngunit sa tulong Mo ako’y magtatagumpay",
+      "Hindi Mo pababayaan",
+      "",
+      "Oh Hesus ko ay ingatan",
+      "Hanggang kawakasan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "PAANO - ADAPT",
+    "fileName": "Paano - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 27,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:27.135Z"
+}

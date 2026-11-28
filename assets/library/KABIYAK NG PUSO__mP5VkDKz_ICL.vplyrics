@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABIYAK NG PUSO",
+    "lines": [
+      "KABIYAK NG PUSO",
+      "Composed by Sis. Emily Bautista",
+      "",
+      "Ikaw lamang ang tangi kong mahal",
+      "‘Pagka’t ika’y bigay sa ‘kin ng Maykapal",
+      "Umaapaw sa puso ko ang tuwa’t saya",
+      "Sa piling mo ay palagi nang nadarama",
+      "",
+      "Pagod nawawala kapag kasama ka",
+      "Makita lang ang ‘yong ngiti problema’y limot na",
+      "Ang araw ay sumisigla kapag kapiling ka",
+      "Kaya’t ‘di nanaisin pa sa ‘yo’y mawalay pa",
+      "",
+      "Marami mang pagsubok",
+      "(Ooh...) Na dumarating",
+      "Pangako sa iyo sinta’y",
+      "(Ooh...) hindi na bibitiw",
+      "Ang hirap at pighati ating makakayanan",
+      "Kabiyak ng puso ko tanging ikaw lamang",
+      "",
+      "Karamay ka sa lungkot at ligaya",
+      "Maghirap man tayong dal’wa ay ‘di magsasawa",
+      "Sa Iglesia ng Dios tayo’y pinag-isa",
+      "Magtatapat, maglilingkod ng magkasama",
+      "",
+      "Marami mang pagsubok na dumarating",
+      "Pangako sa iyo sinta’y hindi na bibitiw",
+      "Ang hirap at pighati ating makakayanan",
+      "Kabiyak ng puso ko tanging ikaw lamang",
+      "",
+      "Sana tayo’y laging samahan ng Maykapal",
+      "Upang pagsasama natin ay magtagal, ay magtagal...",
+      "",
+      "Marami mang pagsubok na dumarating",
+      "Pangako sa iyo sinta’y hindi na bibitiw",
+      "Ang hirap at pighati ating makakayanan",
+      "",
+      "Kabiyak ng puso ko",
+      "Kabiyak ng puso ko",
+      "Kabiyak ng puso ko",
+      "Tanging ikaw lamang",
+      "Ooh..."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KABIYAK NG PUSO",
+    "fileName": "Kabiyak ng Puso.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KABIYAK NG PUSO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:09:25.105Z"
+}

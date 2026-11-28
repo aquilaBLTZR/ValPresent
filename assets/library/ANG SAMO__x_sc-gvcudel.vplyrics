@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG SAMO",
+    "lines": [
+      "ANG SAMO",
+      "",
+      "",
+      "I.",
+      "Naaalala pa nang Ikaw ay marinig",
+      "Nilinis Mo mga kasalanan na nagawa",
+      "Binago Mo ako nang Ikaw ay tanggapin",
+      "Tinuruan Mong tumahak sa tamang landasin",
+      "",
+      "Salamat, oh Dios sa bawat araw na pagliligtas",
+      "Kinalinga Mo ako ng Iyong pagmamahal",
+      "Ang samo Ama sana ay samahan",
+      "Patnubayan Mo hanggang kawakasan",
+      "",
+      "II.",
+      "Kung Ikaw ay mawawala ako'y walang magagawa",
+      "Ikaw lamang ang sandigan at tangi kong kalakasan",
+      "Kalingain Mo sana sa aking kalumbayan",
+      "Ikaw ang S'yang nagbibigay lunas sa mga karamdaman",
+      "",
+      "Salamat, oh Dios sa bawat araw na pagliligtas",
+      "Kinalinga Mo ako ng Iyong pagmamahal",
+      "Ang samo Ama sana ay samahan",
+      "Patnubayan Mo hanggang kawakasan",
+      "",
+      "Salamat, oh Dios sa bawat araw na pagliligtas",
+      "Kinalinga Mo ako ng Iyong pagmamahal",
+      "Ang samo Ama sana ay samahan",
+      "",
+      "Patnubayan Mo ",
+      "",
+      "Patnubayan Mo",
+      "",
+      "Patnubayan Mo hanggang kawakasan",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ANG SAMO",
+    "fileName": "Ang Samo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG SAMO"
+      },
+      {
+        "line": 4,
+        "text": "I."
+      },
+      {
+        "line": 16,
+        "text": "II."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 17,
+        "text": "Kung Ikaw ay mawawala ako'y walang magagawa"
+      },
+      {
+        "line": 20,
+        "text": "Ikaw ang S'yang nagbibigay lunas sa mga karamdaman"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:31:42.349Z"
+}

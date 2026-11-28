@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGASA NG PUSO (CHOIR)",
+    "lines": [
+      "PAG-ASA NG PUSO",
+      "",
+      "",
+      "Sa 'Yo nadarama ang tunay na ligaya",
+      "Kahit nasasaktan pagkatao'y sugatan",
+      "Ikaw lang palagi laman nitong isipan",
+      "Sa bawat sandali 'di ako malilimutan",
+      "",
+      "Luha'y 'di mapigil, diwa nalulumbay",
+      "Ang pag-ibig Mo ang s'yang kaligayahan",
+      "Hindi magbabago sumpang binitiwan",
+      "Ipaglalaban ko hanggang kamatayan",
+      "",
+      "Tanging Ikaw pag-asa ng puso",
+      "Lakas at kalasag sa siphayo",
+      "Sa piling Mo'y hindi mabibigo",
+      "Hanggang langit Ikaw ang aking kasuyo",
+      "",
+      "Salamat, O Sinta, at laging nariyan Ka",
+      "Inaasam t'wina ang ating pagkikita",
+      "Matamis humimlay habang Ika'y hinihintay",
+      "Pag-ibig Mong tunay wala ngang papantay",
+      "",
+      "Ngunit kung mabuhay ang aking kapalaran",
+      "Dasal ko sana ay lagi akong samahan",
+      "Dahil Ikaw lamang tanging inaaahan",
+      "Sa 'ki'y uunawa, sa t'wina'y gagabay",
+      "",
+      "Tanging Ikaw pag-asa ng puso",
+      "Lakas at kalasag sa siphayo",
+      "Sa piling Mo'y hindi mabibigo",
+      "Hanggang langit Ikaw ang aking kasuyo",
+      "",
+      "Hirap ng kalooban",
+      "Dalangin ko'y lunasan",
+      "H'wag Mong pabayaan kailanman",
+      "",
+      "Tanging Ikaw pag-asa ng puso",
+      "Lakas at kalasag sa siphayo",
+      "Sa piling Mo'y hindi mabibigo",
+      "Hanggang langit Ikaw ang aking kasuyo",
+      "",
+      "Tanging Ikaw pag-asa ng puso",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PAGASA NG PUSO (CHOIR)",
+    "fileName": "Pag-asa ng Puso.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAG-ASA NG PUSO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:29.617Z"
+}

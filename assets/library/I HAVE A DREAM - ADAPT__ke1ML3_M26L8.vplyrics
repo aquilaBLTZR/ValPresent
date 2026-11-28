@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I HAVE A DREAM - ADAPT",
+    "lines": [
+      "I HAVE A DREAM (Adaptation)",
+      "",
+      "",
+      "I",
+      "Fiesta ng Dios ay sumapit",
+      "Buong lugod umaawit",
+      "",
+      "II",
+      "Aming INIAALAY sa",
+      "Amang Banal",
+      "ANG LAKAS AT BUHAY",
+      "PUSO’T kalul'wa",
+      "",
+      "III",
+      "Kami’y walang SUKAT",
+      "MAIGAGANTI sa Lumalang",
+      "Kundi aming puso",
+      "Iibig sa ‘Yo kailan pa man",
+      "",
+      "IV",
+      "Sasambahing",
+      "Walang maliw",
+      "Pangalan Mo’y pupurihin",
+      "",
+      "V",
+      "Pangako ko Hesukristo",
+      "‘Di na iibig pa",
+      "Sa kalayawan",
+      "Ang buong pag-asa Sa ‘Yo na lamang",
+      "",
+      "VI",
+      "Tanging Ikaw lamang",
+      "Ang mamahalin",
+      "Habang buhay kahit na maghirap",
+      "Tatalimahin",
+      "Hanggang wakas",
+      "Ang aral Mo, Oh Hesus ko",
+      "Ipiling Mo, sa Paraiso",
+      "",
+      "",
+      "I",
+      "Fiesta ng Dios ay sumapit",
+      "Buong lugod umaawit",
+      "",
+      "II",
+      "Aming INIAALAY sa",
+      "Amang Banal",
+      "ANG LAKAS AT BUHAY",
+      "PUSO’T kalul'wa",
+      "",
+      "III",
+      "Kami’y walang SUKAT",
+      "MAIGAGANTI sa Lumalang",
+      "Kundi aming puso",
+      "Iibig sa ‘Yo kailan pa man",
+      "",
+      "IV",
+      "Sasambahing",
+      "Walang maliw",
+      "Pangalan Mo’y pupurihin",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "I HAVE A DREAM - ADAPT",
+    "fileName": "I Have a dream - updated.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "INTRO",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 12,
+        "text": "ANG LAKAS AT BUHAY"
+      },
+      {
+        "line": 15,
+        "text": "III"
+      },
+      {
+        "line": 21,
+        "text": "IV"
+      },
+      {
+        "line": 26,
+        "text": "V"
+      },
+      {
+        "line": 32,
+        "text": "VI"
+      },
+      {
+        "line": 43,
+        "text": "I"
+      },
+      {
+        "line": 47,
+        "text": "II"
+      },
+      {
+        "line": 50,
+        "text": "ANG LAKAS AT BUHAY"
+      },
+      {
+        "line": 53,
+        "text": "III"
+      },
+      {
+        "line": 59,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:25.884Z"
+}

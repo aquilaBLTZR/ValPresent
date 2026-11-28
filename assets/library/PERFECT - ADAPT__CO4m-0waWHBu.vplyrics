@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PERFECT - ADAPT",
+    "lines": [
+      "Awit ng Sambahayan",
+      "April 2018 SPBB - Day 3",
+      "",
+      "PERFECT (adapt.)",
+      "",
+      "I",
+      "I found a love so dear",
+      "A God that can supply all of my needs",
+      "I found a faith beautiful and sweet",
+      "I never knew You were always waiting for me",
+      "",
+      "A sinner who's not worthy of Your love",
+      "Not knowing what it was",
+      "You made me understand in time",
+      "My Lord You took me home Your words the wealth I own ",
+      "And in Your arms my fears are gone",
+      "",
+      "Jesus I was groping in the dark but You lighted my heart",
+      "Giving me the chance to hear Your voice calling me home",
+      "When You said, \"You come to Me.\" I whispered deep within my heart",
+      "You're so great, my Lord and my God!",
+      "",
+      "II",
+      "Mayro'ng pagibig walang katulad",
+      "Natagpuan hindi ko man hinahanap",
+      "Mayro'ng nag-alay nang walang dungis N'yang buhay ",
+      "Pangpalubag sa madlang kasalanan",
+      "",
+      "Pasalamat di lilimutin",
+      "Aking aawitin",
+      "Pagpupuri n'yaring damdamin",
+      "Sana'y marapatin",
+      "O Hesus kong giliw",
+      "Iyong hamak na alipin",
+      "",
+      "Jesus I was groping in the dark but You lighted my heart",
+      "Giving me the chance to hear Your voice calling me home",
+      "When You said, \"You come to Me.\" I whispered deep within my heart",
+      "You're so great, my Lord and my God!",
+      "",
+      "",
+      "Jesus I was groping in the dark but You lighted my heart",
+      "Giving me the chance to hear Your voice calling me home",
+      "When You said, \"You come to Me.\" I whispered deep within my heart",
+      "You're so great, God of all gods",
+      "I am not worthy, my Lord and my God!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "PERFECT - ADAPT",
+    "fileName": "Perfect - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "REFRAIN 1",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "REFRAIN 2",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "INSTRUMENTAL",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 6,
+        "text": "I"
+      },
+      {
+        "line": 25,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:33.656Z"
+}

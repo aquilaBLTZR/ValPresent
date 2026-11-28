@@ -1,0 +1,176 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ENRICH THE SPIRIT (CHOIR)",
+    "lines": [
+      "ENRICH THE SPIRIT",
+      "ASOP THEME SONG 2006",
+      "",
+      "",
+      "Enrich the Spirit inspired by music",
+      "With a song of praise straight from the heart",
+      "To God eternal throughout the ages",
+      "We unite in love never apart",
+      "Thank the Lord for all His loving kindness",
+      "With a song of praise coming from the heart",
+      "",
+      "I",
+      "Now is the time we lift our voice in praises",
+      "Singing our love with a song of gladness",
+      "Giving honor to glorify His greatness",
+      "With one voice proclaiming His kindness",
+      "",
+      "II",
+      "You gave us hope and showed the right direction",
+      "Made our lives whole worthy to perfection",
+      "Now our spirits delivered from transgression",
+      "Filled our souls with songs of salvation",
+      "",
+      "Enrich the Spirit inspired by music",
+      "With a song of praise straight from the heart",
+      "To God eternal throughout the ages",
+      "We unite in love never apart",
+      "Thank the Lord for all His loving kindness",
+      "With a song of praise coming from the heart",
+      "",
+      "III",
+      "We thank You Lord for now you've set our hearts free",
+      "You've shined Your light showered us Your mercy",
+      "And through singing we praise Your name endlessly",
+      "We are Yours, O Lord God almighty",
+      "",
+      "Enrich the Spirit inspired by music",
+      "With a song of praise straight from the heart",
+      "To God eternal throughout the ages",
+      "We unite in love never apart",
+      "Thank the Lord for all His loving kindness",
+      "With a song of praise coming from the heart",
+      "",
+      "",
+      "Yours is the glory and the power",
+      "Thank You, O Lord",
+      "Now and forever",
+      "",
+      "Enrich the Spirit inspired by music",
+      "With a song of praise straight from the heart",
+      "To God eternal throughout the ages",
+      "We unite in love never apart",
+      "Thank the Lord for all His loving kindness",
+      "With a song of praise coming from the heart",
+      "",
+      "Enrich the Spirit inspired by music",
+      "With a song of praise straight from the heart",
+      "To God eternal throughout the ages",
+      "We unite in love never apart",
+      "Thank the Lord for all His loving kindness",
+      "With a song of praise coming from the heart",
+      "",
+      "Enrich the Spirit with a song of praise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ENRICH THE SPIRIT (CHOIR)",
+    "fileName": "Enrich the Spirit (2006 version).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 5,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 61,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 69,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ENRICH THE SPIRIT"
+      },
+      {
+        "line": 2,
+        "text": "ASOP THEME SONG 2006"
+      },
+      {
+        "line": 13,
+        "text": "I"
+      },
+      {
+        "line": 19,
+        "text": "II"
+      },
+      {
+        "line": 33,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:05:49.581Z"
+}

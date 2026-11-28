@@ -1,0 +1,83 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PSALM 23",
+    "lines": [
+      "The LORD is my shepherd;",
+      "I shall not want",
+      "He maketh me to lie down in green pastures:",
+      "He leadeth me beside the still waters.",
+      "He restoreth my soul:",
+      "He leadeth me in the paths of righteousness",
+      "For His name's sake",
+      "",
+      "Yea, though I walk through the valley ",
+      "of the shadow of death,",
+      "I will fear no evil: for thou art with me;",
+      "Thy rod and thy staff they comfort me",
+      "",
+      "Thou preparest a table before me ",
+      "in the presence of mine enemies:",
+      "Thou anointest my head with oil; ",
+      "my cup runneth over. ",
+      "",
+      "Surely goodness and mercy ",
+      "shall follow me all the days of my life: ",
+      "And I will dwell in the house of the LORD ",
+      "",
+      "Forever, ",
+      "Forever",
+      "",
+      "Amen",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PSALM 23",
+    "fileName": "Psalm 23.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:15:43.909Z"
+}

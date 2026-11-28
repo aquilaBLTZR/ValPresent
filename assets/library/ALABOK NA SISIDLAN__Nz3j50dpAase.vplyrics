@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALABOK NA SISIDLAN",
+    "lines": [
+      "Alabok Na Sisidlan",
+      "",
+      "I",
+      "Naririto alabok na sisidlan ",
+      "Narungisan, may bahid ng kasalanan ",
+      "Ngunit nilinis Mo aming karumihan ",
+      "Puso'y sinidlan ng 'Yong katwiran ",
+      "",
+      "II",
+      "Walang saysay, dukha ng sanlibutan'",
+      "Hinahamak dahil sa 'Yong Ngalan",
+      "Ngunit nilingap Mo sa 'Yong tahanan ",
+      "Sa pagibig ni Hesus binihisan ",
+      "",
+      "Dinggin Mo Iyong alabok na sisidlan ",
+      "Nagniningning dahil sa'Yong banal na katwiran",
+      "Tanging pasalamat sa 'Yo ang maiaalay ",
+      "Dahil inibig Mo aming kaliitan ",
+      "",
+      "III",
+      "Di man sing-kinang,  gintong sisidlan ",
+      "Pagdamutan Mo aming nakayanan",
+      "Pangako ay tanging Iyo lamang",
+      "Nawa'y tulungan Mo at samahan",
+      "",
+      "Dinggin Mo Iyong alabok na sisidlan ",
+      "Nagniningning dahil sa'Yong banal na katwiran",
+      "Tanging pasalamat sa 'Yo ang maiaalay ",
+      "Dahil inibig Mo aming kaliitan ",
+      "",
+      "Walang maitutumbas pagibig Mong wagas",
+      "Alay sa 'Yo pasasalamat na walang wakas",
+      "",
+      "Dinggin Mo Iyong alabok na sisidlan ",
+      "Nagniningning dahil sa'Yong banal na katwiran",
+      "Tanging pasalamat sa 'Yo ang maiaalay ",
+      "",
+      "Dahil nilinis Mo",
+      "Dahil nilingap Mo",
+      "Dahil inibig Mo alabok na sisidlan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ALABOK NA SISIDLAN",
+    "fileName": "Alabok na Sisidlan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 21,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 10,
+        "text": "Walang saysay, dukha ng sanlibutan'"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:30:41.175Z"
+}

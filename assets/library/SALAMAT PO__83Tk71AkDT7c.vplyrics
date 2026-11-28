@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT PO",
+    "lines": [
+      "",
+      "",
+      "SALAMAT PO",
+      "",
+      "1",
+      "Aming nadarama pag-ibig Mo, Ama sa tuwi-tuwina",
+      "Kahit nagkukulang Ika'y laging sapat sa'Yong mga anak",
+      "Ang tanging dahilan ng aming awitan dahil sa'Yong Ngalan",
+      "Bawat butil ng kat'wiran aming naunawaan Ikaw ang dahilan",
+      "(repeat)",
+      "",
+      "Salamat po, Panginoon na May likha",
+      "Nitong buhay at ng sandaigdigan",
+      "Salamat po, Dios sa ami'y ibinigay",
+      "Kat'wiran at liwanag naming taglay",
+      "",
+      "2",
+      "Aming pakiusap tulungan Mo kaming makapagtagumpay",
+      "Sa tindi ng sakit at tukso sa mundo nitong sanlibutan",
+      "Hawakan Mo, Ama aming mga buhay, puso't kaluluwa",
+      "Langit na pinapangarap, paraisong kay ganda ",
+      "Kay liga-ligaya",
+      "",
+      "Salamat po, Panginoon na May likha",
+      "Nitong buhay at ng sandaigdigan",
+      "Salamat po, Dios sa ami'y ibinigay",
+      "Kat'wiran at liwanag naming taglay",
+      "",
+      "",
+      "Salamat po, Panginoon na May likha",
+      "Nitong buhay at ng sandaigdigan",
+      "Salamat po, Panginoon buhay at tunay",
+      "Kami'y tunghan sa 'Yong kalangitan",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SALAMAT PO",
+    "fileName": "Salamat Po (REVISED LYRICS).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "SALAMAT PO"
+      },
+      {
+        "line": 5,
+        "text": "1"
+      },
+      {
+        "line": 10,
+        "text": "(repeat)"
+      },
+      {
+        "line": 18,
+        "text": "2"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:52:46.961Z"
+}

@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BANAL KA, O DIOS (TG)",
+    "lines": [
+      "BANAL KA, OH DIOS",
+      "",
+      "Magpakailan pa man aming papupurihan",
+      "At pararangalan ang banal Mong pangalan",
+      "Pagpapasalamat Ikaw ay aalayan",
+      "Pangako sa Iyo ng Iyong buong bayan",
+      "",
+      "Magpakailan pa man ay aming sasambahin",
+      "'Di magmamaliw at Ika'y darakilain",
+      "Aalayan namin ng awit at dalangin",
+      "At 'di magwawakas Ikaw ay pupurihin",
+      "",
+      "Banal Ka, O Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "'Di masusuklian ang Iyong kabutihan",
+      "At tinawag kami sa 'Yong katotohanan",
+      "Pag-ibig Mo sa 'min ay walang hangganan",
+      "Kaya't nararapat naming pasalamatan",
+      "",
+      "Banal Ka, O Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "Banal Ka, O Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "Panata naming bayang hinirang Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "BANAL KA, O DIOS (TG)",
+    "fileName": "Banal Ka, O Dios.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "BANAL KA, OH DIOS"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 9,
+        "text": "'Di magmamaliw at Ika'y darakilain"
+      },
+      {
+        "line": 11,
+        "text": "At 'di magwawakas Ikaw ay pupurihin"
+      },
+      {
+        "line": 19,
+        "text": "'Di masusuklian ang Iyong kabutihan"
+      },
+      {
+        "line": 20,
+        "text": "At tinawag kami sa 'Yong katotohanan"
+      },
+      {
+        "line": 21,
+        "text": "Pag-ibig Mo sa 'min ay walang hangganan"
+      },
+      {
+        "line": 22,
+        "text": "Kaya't nararapat naming pasalamatan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:50.672Z"
+}

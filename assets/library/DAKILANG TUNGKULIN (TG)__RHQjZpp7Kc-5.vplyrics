@@ -1,0 +1,143 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILANG TUNGKULIN (TG)",
+    "lines": [
+      "DAKILANG TUNGKULIN",
+      " ",
+      "Mula sa bawat sulok ng mundo",
+      "Nilingap Mo kami't pinisan sa Iyo",
+      "Nilinis ang isip, damdamin at puso",
+      "Pagkat kami'y hinirang para sa Iyo",
+      "",
+      "Dakilang tungkulin ay 'di lilimutin",
+      "Purihin Ka't laging sasambahin",
+      "Ika'y aalayan ng mga awitin",
+      "Pasasalamat namin ay dinggin",
+      "",
+      "Magpakailanman ay aming pupurihin",
+      "Ikaw Panginoon aming sasambahin",
+      "Hanggang sa langit ngalan Mo'y",
+      "Aming sasambitin lagi ",
+      "At magpakailanman ang pagpuri",
+      "",
+      "II",
+      "Mananatili sa aral Mong wagas",
+      "Maglilingkod sa 'Yo ng may galak",
+      "Magtatapat kami sa 'Yo",
+      "Hanggang wakas",
+      "Nang makamit ang pinapangarap",
+      "",
+      "Dakilang tungkulin ay 'di lilimutin",
+      "Purihin Ka't laging sasambahin",
+      "Ika'y aalayan ng mga awitin",
+      "Pasasalamat namin ay dinggin",
+      "",
+      "Magpakailanman ay aming pupurihin",
+      "Ikaw Panginoon aming sasambahin",
+      "Hanggang sa langit ngalan Mo'y",
+      "Aming sasambitin lagi ",
+      "At magpakailanman ang pagpuri",
+      "",
+      "Magpakailanman ay aming pupurihin",
+      "Ikaw Panginoon aming sasambahin",
+      "Hanggang sa langit ngalan Mo'y",
+      "Aming sasambitin lagi ",
+      "At magpakailanman ang pagpuri",
+      "",
+      "Hanggang sa langit ngalan Mo'y",
+      "Aming sasambitin lagi ",
+      "At magpakailanman ang pagpuri",
+      "Ang pagpupuri",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DAKILANG TUNGKULIN (TG)",
+    "fileName": "Dakilang Tungkulin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DAKILANG TUNGKULIN"
+      },
+      {
+        "line": 21,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:27.300Z"
+}

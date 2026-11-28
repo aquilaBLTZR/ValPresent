@@ -1,0 +1,81 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I WILL HOLD ON",
+    "lines": [
+      "I WILL HOLD ON",
+      "",
+      "Trials come my way Strange things as they may Still in Your arms I'll stay Rejoicing night and day",
+      "",
+      "Your love keeps me through I will never be blue My Lord, I will be true This I promise You",
+      "",
+      "I will praise Your name before Your fold No matter what it takes, O Lord Knowing that things work together for good I will hold on to Your word",
+      "",
+      "Longing for Your face In Your mighty place Please keep me in Your grace To endure this race",
+      "",
+      "I will praise Your name before Your fold No matter what it takes, O Lord Knowing that things work together for good I will hold on to Your word",
+      "",
+      "Almighty God, there's none like You Your counsel shall stand, Your will be done So I'll keep my faith forevermore, forevermore",
+      "",
+      "I will praise Your name before Your fold No matter what it takes, O Lord Knowing that things work together for good I will hold on to Your word",
+      "",
+      "In Jesus name, I will hold on In You my Lord I will hold on",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "I WILL HOLD ON",
+    "fileName": "I WILL HOLD ON.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "I WILL HOLD ON"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:38:37.319Z"
+}

@@ -1,0 +1,172 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAKIUSAP NG IYONG ALIPIN (YOUR SERVANT'S PLEA)",
+    "lines": [
+      "YOUR SERVANTS' PLEA",
+      "",
+      "Our Lord our Father God ",
+      "Through Jesus we plea",
+      "We pray that You forgive our sins",
+      "and make us free",
+      "We thank You Lord oru God",
+      "You showed us where to go",
+      "You guide us from above to places we don't know",
+      "",
+      "We praise You with a song unto eternity",
+      "We glorify Your name",
+      "In cordial symphony",
+      "We praise You Lord our God",
+      "We feel Your warmth and love",
+      "We fold our knees please hearken",
+      "To Your servants plea",
+      "",
+      "",
+      "(TAGALOG VERSION)",
+      "",
+      "1",
+      "Aming Panginoon kami'y Iyong dinggin",
+      "Linisin Mo kami sala'y patawarin",
+      "Kami'y inakay Mo sa tamang landasin",
+      "At 'Yong ginabayan san man makarating",
+      "",
+      "Aming pupurihin magpakailan pa man",
+      "Darakilain Ka't aming aawitan",
+      "Pag-ibig Mong wagas ay nararamdaman",
+      "Nagpapasalamat kaming walang hanggan",
+      "",
+      "2",
+      "Tulungan Mo kaming sugo ay damayan",
+      "Na nagbukas nitong puso at isipan",
+      "Upang kaligtasa'y kamtin nitong tanan",
+      "Ang tunay na daa'y aming malakaran",
+      "",
+      "Aming pupurihin magpakailan pa man",
+      "Darakilain Ka't aming aawitan",
+      "Pag-ibig Mong wagas ay nararamdaman",
+      "Nagpapasalamat kaming walang hanggan",
+      "",
+      "",
+      "For thine is the kingdom and power",
+      "And glory forever",
+      "",
+      "",
+      "We praise You with a song unto eternity",
+      "We glorify Your name",
+      "In cordial symphony",
+      "We praise You Lord our God",
+      "We feel Your warmth and love",
+      "We fold our knees please hearken",
+      "To Your servants plea",
+      "",
+      "",
+      "Ama Salamat po sa Ngalan ni Hesukristo",
+      "Amen",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAKIUSAP NG IYONG ALIPIN (YOUR SERVANT'S PLEA)",
+    "fileName": "Pakiusap ng Iyong Alipin (Your Servant's Plea).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 63,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "YOUR SERVANTS' PLEA"
+      },
+      {
+        "line": 21,
+        "text": "(TAGALOG VERSION)"
+      },
+      {
+        "line": 23,
+        "text": "1"
+      },
+      {
+        "line": 35,
+        "text": "2"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:58.364Z"
+}

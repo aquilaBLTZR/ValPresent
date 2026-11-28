@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MINSAN-MINSAN - ADAPT (NAAALALA MO PA KAYA)",
+    "lines": [
+      "NAALALA MO PA KAYA",
+      "(Adaptation Minsan-minsan)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Naalala mo pa kaya",
+      "Nang ikaw ay mangako",
+      "Sa bautismo'y sumumpang",
+      "Di maglalaho",
+      "",
+      "II",
+      "Ang mata ay luhaan",
+      "Si Hesus ang katipan",
+      "Tatalikod sa layaw",
+      "Magbabagong buhay",
+      "",
+      "KORO:",
+      "Maligaya S'ya nang tayo ay mangabautismuhan",
+      "At mangako ng paglilingkod habang nabubuhay",
+      "Ngunit S'ya sa atin ay mayroong mga pagdaramdam",
+      "Minsan-minsan sa ating madlang layaw",
+      "",
+      "III",
+      "Sa ating pasasalamat",
+      "Magtika nang lubusan",
+      "Upang Siya'y malugod",
+      "Pasalamat na alay",
+      "",
+      "KORO:",
+      "Maligaya S'ya nang tayo ay mangabautismuhan",
+      "At mangako ng paglilingkod habang nabubuhay",
+      "Ngunit S'ya sa atin ay mayroong mga pagdaramdam",
+      "Minsan-minsan sa ating madlang layaw"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "MINSAN-MINSAN - ADAPT (NAAALALA MO PA KAYA)",
+    "fileName": "Minsan-Minsan - adapt (Naaalala Mo Pa Kaya).txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "NAALALA MO PA KAYA"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Minsan-minsan)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 17,
+        "text": "KORO:"
+      },
+      {
+        "line": 23,
+        "text": "III"
+      },
+      {
+        "line": 29,
+        "text": "KORO:"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:04.555Z"
+}

@@ -1,0 +1,203 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "UMAAWIT SAYO KAMING KABATAAN",
+    "lines": [
+      "UMAAWIT SA'YO KAMING KABATAAN",
+      "",
+      "Buhat nang tawagin Mo kaming kabataan",
+      "Puso ay tinuruan sa gawang kabanalan\t",
+      "Kaluluwa'y hinango sa sanlibutan",
+      "Puso't isip namin ay binuksan",
+      "",
+      "Layaw ng buhay ay aming tinalikuran",
+      "Magbuhat nang maramdaman ang 'Yong kabutihan",
+      "Pag-ibig na wagas sa puso'y nataglay",
+      "Magbuhat nang Ika'y masumpungan",
+      "",
+      "Umaawit sa 'Yo kaming kabataan",
+      "Sumasambang tunay sa banal Mong ngalan",
+      "Dahil sa 'Yong mga pagmamahal",
+      "Tanging alay namin sa 'Yong mga kabutihan ",
+      "Papurihan Kang walang hanggan at pasalamatan",
+      "Magmula ngayon at magpakailanman",
+      "Ikaw lang ang paglilingkuran",
+      "",
+      "Kami ngayo'y nangangakong hanggang kawakasan",
+      "Buhay nami't kalasakasan sa 'Yo ilalaan",
+      "Tanging sa 'Yo lamang pakakasangkapan",
+      "Puso'y tunay walang alinlangan",
+      "",
+      "Umaawit sa 'Yo kaming kabataan",
+      "Sumasambang tunay sa banal Mong ngalan",
+      "Dahil sa 'Yong mga pagmamahal",
+      "Tanging alay namin sa 'Yong mga kabutihan ",
+      "Papurihan Kang walang hanggan at pasalamatan",
+      "Magmula ngayon at magpakailanman",
+      "Ikaw lang ang paglilingkuran",
+      "",
+      "Sana ay palagi Mo kaming sasamahan",
+      "Sa landas naming tinatahak sa sanlibutan",
+      "Pagkat umaamin kami sa kahinaan, kabiglaanan",
+      "at Kamangmangan",
+      "",
+      "Umaawit sa 'Yo kaming kabataan",
+      "Sumasambang tunay sa banal Mong ngalan",
+      "Dahil sa 'Yong mga pagmamahal",
+      "Tanging alay namin sa 'Yong mga kabutihan ",
+      "Papurihan Kang walang hanggan at pasalamatan",
+      "Magmula ngayon at magpakailanman",
+      "Ikaw lang ang paglilingkuran",
+      "",
+      "Ikaw lang ang paglilingkuran naming mga kabataan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "UMAAWIT SAYO KAMING KABATAAN",
+    "fileName": "Umaawit Sa 'Yo Kaming Kabataan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "UMAAWIT SA'YO KAMING KABATAAN"
+      },
+      {
+        "line": 5,
+        "text": "Kaluluwa'y hinango sa sanlibutan"
+      },
+      {
+        "line": 6,
+        "text": "Puso't isip namin ay binuksan"
+      },
+      {
+        "line": 9,
+        "text": "Magbuhat nang maramdaman ang 'Yong kabutihan"
+      },
+      {
+        "line": 10,
+        "text": "Pag-ibig na wagas sa puso'y nataglay"
+      },
+      {
+        "line": 14,
+        "text": "Umaawit sa 'Yo kaming kabataan"
+      },
+      {
+        "line": 16,
+        "text": "Dahil sa 'Yong mga pagmamahal"
+      },
+      {
+        "line": 17,
+        "text": "Tanging alay namin sa 'Yong mga kabutihan "
+      },
+      {
+        "line": 22,
+        "text": "Kami ngayo'y nangangakong hanggang kawakasan"
+      },
+      {
+        "line": 23,
+        "text": "Buhay nami't kalasakasan sa 'Yo ilalaan"
+      },
+      {
+        "line": 24,
+        "text": "Tanging sa 'Yo lamang pakakasangkapan"
+      },
+      {
+        "line": 25,
+        "text": "Puso'y tunay walang alinlangan"
+      },
+      {
+        "line": 28,
+        "text": "Umaawit sa 'Yo kaming kabataan"
+      },
+      {
+        "line": 30,
+        "text": "Dahil sa 'Yong mga pagmamahal"
+      },
+      {
+        "line": 31,
+        "text": "Tanging alay namin sa 'Yong mga kabutihan "
+      },
+      {
+        "line": 43,
+        "text": "Umaawit sa 'Yo kaming kabataan"
+      },
+      {
+        "line": 45,
+        "text": "Dahil sa 'Yong mga pagmamahal"
+      },
+      {
+        "line": 46,
+        "text": "Tanging alay namin sa 'Yong mga kabutihan "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:55:33.722Z"
+}

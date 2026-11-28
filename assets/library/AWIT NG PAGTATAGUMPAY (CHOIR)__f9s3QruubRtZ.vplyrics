@@ -1,0 +1,157 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGTATAGUMPAY (CHOIR)",
+    "lines": [
+      "AWIT NG PAGTATAGUMPAY",
+      "Composed by Bro. Bong Rueda",
+      "",
+      "I",
+      "Araw na ito ngayo’y ipagdiwang",
+      "Ang Dios Ama ay pasalamatan",
+      "At umawit nang buong kagalakan",
+      "Sa ating Dios magpakailanman",
+      "",
+      "Oh magsaya tayo’y magdiwang",
+      "Magparangal sa ‘ting Lumalang",
+      "‘Pagka’t nagtatagumpay ang Iglesiang bayan",
+      "Laban sa kasamaan",
+      "Pangakong magpakailanman",
+      "",
+      "II",
+      "Ngayon ay nagdiriwang ng pasasalamat",
+      "Ang Dios papupurihan may sigla ang lahat",
+      "Walang hanggang aawit ng papuring alay",
+      "Hanggang sa bagong langit na walang hanggang buhay",
+      "",
+      "Ang Dios ay ating saligan",
+      "Ngalan N’ya’y moog na tanggulan",
+      "Hanggang walang hanggan",
+      "Luluwalhatiin ang kadakilaan",
+      "",
+      "Oh magsaya tayo’y magdiwang",
+      "Magparangal sa ‘ting Lumalang",
+      "‘Pagka’t nagtatagumpay ang Iglesiang bayan",
+      "Laban sa kasamaan",
+      "Pangakong magpakailanman",
+      "",
+      "III",
+      "Iglesia ay sandigan sa landas ng buhay",
+      "Tungo sa Paraisong pinakahihintay",
+      "Ang Dios ang S’yang patnubay ng Iglesiang tunay",
+      "Kalakip ang pangako na walang hanggang buhay",
+      "",
+      "Ang Dios ay ating saligan",
+      "Ngalan N’ya’y moog na tanggulan",
+      "Hanggang walang hanggan",
+      "Luluwalhatiin ang kadakilaan",
+      "",
+      "Oh magsaya tayo’y magdiwang",
+      "Magparangal sa ‘ting Lumalang",
+      "‘Pagka’t nagtatagumpay ang Iglesiang bayan",
+      "Laban sa kasamaan",
+      "Pangakong magpakailanman",
+      "",
+      "‘Pagka’t nagtatagumpay ang Iglesiang bayan",
+      "Laban sa kasamaan",
+      "Pangakong magpakailanman",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "AWIT NG PAGTATAGUMPAY (CHOIR)",
+    "fileName": "Awit ng Pagtatagumpay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 10,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "REFRAIN:",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "REFRAIN:",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 55,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NG PAGTATAGUMPAY"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 17,
+        "text": "II"
+      },
+      {
+        "line": 36,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:04:47.804Z"
+}

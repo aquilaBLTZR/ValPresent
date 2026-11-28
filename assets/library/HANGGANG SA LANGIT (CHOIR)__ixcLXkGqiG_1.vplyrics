@@ -1,0 +1,144 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANGGANG SA LANGIT (CHOIR)",
+    "lines": [
+      "HANGGANG SA LANGIT",
+      "",
+      "I",
+      "Mga taong nagdaan parang kailan lang",
+      "Mula ng 'Yong hugasan ang mga kasalanan",
+      "Nang Iyong tawagin inalis sa dilim",
+      "Puso ay binago sa lusak ay hinango",
+      "",
+      "Kaya ngayo'y naririto lumalapit sa Iyo",
+      "Hiling namin sana'y dinggin ang nakayanan namin",
+      "",
+      "Handog nami'y awit pasasalamat sa Iyo",
+      "Buong buhay lakas ay aming ipaglilingkod",
+      "Ang pangako namin sa'Yo Ama hindi kalilimutan",
+      "Sa bawat saglit ng aming buhay",
+      "Hanggang sa bawiin Mo't pumanaw",
+      "Hanggang sa langit tinig nami'y para sa... Iyo",
+      "",
+      "II",
+      "Humihiling dumadaing kaming alipin",
+      "Hawakan Mo ng mahigpit ang mga kamay namin",
+      "Dagdagan ng lakas ng kalooban",
+      "Nang aming malampasan hirap at kalungkutan",
+      "",
+      "Kaya ngayo'y naririto lumalapit sa Iyo",
+      "Hiling namin sana'y dinggin ang nakayanan namin",
+      "",
+      "Handog nami'y awit pasasalamat sa Iyo",
+      "Buong buhay lakas ay aming ipaglilingkod",
+      "Ang pangako namin sa'Yo Ama hindi kalilimutan",
+      "Sa bawat saglit ng aming buhay",
+      "Hanggang sa bawiin Mo't pumanaw",
+      "Hanggang sa langit tinig nami'y para sa Iyo",
+      "",
+      "Handog nami'y awit pasasalamat sa Iyo",
+      "Buong buhay lakas ay aming ipaglilingkod",
+      "Ang pangako namin sa'Yo Ama hindi kalilimutan",
+      "Sa bawat saglit ng aming buhay",
+      "Hanggang sa bawiin Mo't pumanaw",
+      "Hanggang sa langit tinig nami'y para sa Iyo",
+      "",
+      "Hanggang sa Langit tinig nami'y para sa... Iyo",
+      "Hanggang sa Langit tinig nami'y para sa Iyo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "HANGGANG SA LANGIT (CHOIR)",
+    "fileName": "Hanggang sa Langit.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HANGGANG SA LANGIT"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 21,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:08:01.786Z"
+}
