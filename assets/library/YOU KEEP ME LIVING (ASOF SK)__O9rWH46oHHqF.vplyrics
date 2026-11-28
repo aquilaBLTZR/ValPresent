@@ -1,0 +1,177 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "YOU KEEP ME LIVING (ASOF SK)",
+    "lines": [
+      "YOU KEEP ME LIVING ",
+      "",
+      "",
+      "I",
+      "Between the night sky and the ground ",
+      "Once again, I have found ",
+      "Asleep, You kept me safe and sound",
+      "From many troubles all around",
+      "",
+      "",
+      "II",
+      "And when the sun lit up the sky ",
+      "You gave me strength, so here I stand ",
+      "You made me feel that I can do ",
+      "Everything because of You ",
+      "",
+      "",
+      "You keep me breathing, keep my whole being",
+      "And everyday to You, I offer my thanksgiving ",
+      "My heart is beating with love and meaning",
+      "I owe my life to You and everything, it’s true",
+      "You keep me living ",
+      "",
+      "",
+      "III",
+      "You can start and You can end ",
+      "You're the One who can extend ",
+      "The gift of life You gave to me ",
+      "A chance to see eternity",
+      "",
+      "",
+      "You keep me breathing, keep my whole being",
+      "And everyday to You, I offer my thanksgiving ",
+      "My heart is beating with love and meaning",
+      "I owe my life to You and everything, it’s true",
+      "You keep me living ",
+      "",
+      "",
+      "III",
+      "You can start and You can end ",
+      "You're the One who can extend ",
+      "The gift of life You gave to me ",
+      "A chance to see eternity",
+      "",
+      "",
+      "",
+      "",
+      "As I live, I live for You",
+      "And if I’ll die, I’ll die for You",
+      "For the author of life is You, ",
+      "You",
+      "",
+      "",
+      "You keep me breathing, keep my whole being",
+      "And everyday to You, I offer my thanksgiving ",
+      "My heart is beating with love and meaning",
+      "I owe my life to You and everything, it’s true",
+      "You keep me living ",
+      "",
+      "",
+      "III",
+      "You can start and You can end ",
+      "You're the One who can extend ",
+      "The gift of life You gave to me ",
+      "A chance to see eternity",
+      "",
+      "",
+      "",
+      "",
+      "Only You",
+      "And everyday to You, I offer my thanks giving",
+      "My heart is beating with love and meaning",
+      "I owe my life to You and everything, it’s true",
+      "You keep me living",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "YOU KEEP ME LIVING (ASOF SK)",
+    "fileName": "You Keep Me Living - asof sk.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 18,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 33,
+        "text": "Repeat Chorus",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 10
+      },
+      {
+        "line": 43,
+        "text": "Repeat Chorus  ",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 10
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "YOU KEEP ME LIVING "
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 26,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:57:45.926Z"
+}

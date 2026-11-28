@@ -1,0 +1,131 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "EVERYBODY LOVES A LOVER - ADAPT",
+    "lines": [
+      "EVERYBODY LOVES A LOVER",
+      "(Adaptation)",
+      "",
+      "",
+      "Pasalamat inaalay ",
+      "Sa 'Yo Ama ngayo'y nagpupugay",
+      "Kailanma'y aawitan lingkod Mo",
+      "Hanggang sa kawakasan",
+      "",
+      "Pagpapalang walang hanggan",
+      "Marapat na pasalamatan",
+      "Ika'y papupurihan",
+      "Naming mga lingkod Mo",
+      "",
+      "Salamat sa lahat Mong pagliligtas",
+      "At kami ay inibig Mong tunay na wagas",
+      "Di sapat na ibayad aming buhay",
+      "Tanggapin Mo pasalamat sa Iyo ay alay",
+      "",
+      "Pagpapalang walang hanggan",
+      "Marapat na pasalamatan",
+      "Ika'y papupurihan",
+      "Naming mga lingkod Mo",
+      "",
+      "Salamat sa lahat Mong pagliligtas",
+      "(Pasalamat inaalay )",
+      "At kami ay inibig Mong tunay na wagas",
+      "(Sa 'Yo Ama ngayo'y nagpupugay)",
+      "",
+      "Di sapat na ibayad aming buhay",
+      "(Kailanma'y aawitan lingkod Mo)",
+      "Tanggapin Mo pasalamat sa Iyo ay alay\u0003",
+      "(Hanggang sa kawakasan)",
+      "",
+      "Pagpapalang walang hanggan",
+      "Marapat na pasalamatan ",
+      "",
+      "Ika'y papupurihan",
+      "Naming mga lingkod Mo",
+      "",
+      "Ika'y papupurihan",
+      "Naming mga lingkod Mo",
+      "Naming mga lingkod Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "EVERYBODY LOVES A LOVER - ADAPT",
+    "fileName": "Everybody Loves a Lover - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 38,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "EVERYBODY LOVES A LOVER"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 26,
+        "text": "(Pasalamat inaalay )"
+      },
+      {
+        "line": 28,
+        "text": "(Sa 'Yo Ama ngayo'y nagpupugay)"
+      },
+      {
+        "line": 31,
+        "text": "(Kailanma'y aawitan lingkod Mo)"
+      },
+      {
+        "line": 33,
+        "text": "(Hanggang sa kawakasan)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:00.450Z"
+}

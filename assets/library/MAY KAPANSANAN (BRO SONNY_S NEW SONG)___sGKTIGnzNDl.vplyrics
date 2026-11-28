@@ -1,0 +1,137 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAY KAPANSANAN (BRO SONNY'S NEW SONG)",
+    "lines": [
+      "MAY KAPANSANAN",
+      "",
+      "           ",
+      "DATI MARAMING KATANUNGAN",
+      "BAKIT GANITO BAKIT GANYAN",
+      "TILA PINABAYAAN",
+      "HAMAK AKONG TINGNAN",
+      "LIPOS NG KAPINTASAN",
+      "SINISISI ANG DIOS SA AKIN AY LUMALANG",
+      "",
+      "NGUNIT NG MAUNAWA ANG DIOS NG KABUTIHAN",
+      "KALIGTASAN ANG IBIG NIYA SA SANGKATAUHAN",
+      "NA DI NAGTATANGI MAHIRAP O MAYAMAN",
+      "BULAG, PIPI MAGING BINGI PILAY O MAY KARAMDAMAN",
+      "",
+      "DUKHA MAN NG ISILANG AT MAY KAPANSANAN",
+      "NGUNIT PAG-IBIG NG DIYOS AKING NARARAMDAMAN",
+      "KAY PALAD KO AT NABILANG SA KINAAWAAN",
+      "UPANG MAGMANA NG BUHAY NA WALANG HANGGAN",
+      "",
+      "PURIHIN ANG DIYOS SA KANYANG KARUNUNGAN",
+      "NAKAAALAM LAHAT NG PARAAN NG KALIGTASAN",
+      "UPANG MAKARATING SA KANYANG KAHARIAN",
+      "MAKASAMA ANG ANAK AT ANG AMA NA MAKAPANGYARIHAN",
+      "",
+      "DUKHA MAN NG ISILANG AT MAY KAPANSANAN",
+      "NGUNIT PAG-IBIG NG DIYOS AKING NARARAMDAMAN",
+      "KAY PALAD KO AT NABILANG SA KINAAWAAN  ",
+      "UPANG MAGMANA NG BUHAY NA WALANG HANGGAN",
+      "KAY PALAD KO AT NABILANG SA KINAAWAAN",
+      "UPANG MAGMANA NG BUHAY NA WALANG HANGGAN"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAY KAPANSANAN (BRO SONNY'S NEW SONG)",
+    "fileName": "May Kapansanan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "PreChorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 17,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAY KAPANSANAN"
+      },
+      {
+        "line": 4,
+        "text": "DATI MARAMING KATANUNGAN"
+      },
+      {
+        "line": 5,
+        "text": "BAKIT GANITO BAKIT GANYAN"
+      },
+      {
+        "line": 6,
+        "text": "TILA PINABAYAAN"
+      },
+      {
+        "line": 7,
+        "text": "HAMAK AKONG TINGNAN"
+      },
+      {
+        "line": 8,
+        "text": "LIPOS NG KAPINTASAN"
+      },
+      {
+        "line": 26,
+        "text": "UPANG MAKARATING SA KANYANG KAHARIAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:45.241Z"
+}

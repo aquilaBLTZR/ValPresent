@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIS LOVE (CHOIR)",
+    "lines": [
+      "HIS LOVE",
+      "",
+      " ",
+      "1",
+      "As we walk in this land we’re seeking for the truth",
+      "And God is guiding us on our way",
+      "Is this life we see troubles in the way",
+      "But God is helping us everyday",
+      "Yes God is with us all the way",
+      " ",
+      "We lift our voices on high",
+      "And sing our praises to God",
+      "For His mercy",
+      "Is everlasting",
+      "And His love is forever",
+      "Oh His love is forever",
+      " ",
+      "2",
+      "As we wait day by day",
+      "We long to see his face",
+      "Hoping to be with Him forever",
+      "In this world we don’t belong",
+      "That’s why we’re waiting for Christ’s return",
+      "That day when God’s children will be saved",
+      "Oh that day when God’s children will be saved",
+      "We lift our voices on high",
+      "And sing our praises to God",
+      "For His mercy",
+      "Is everlasting",
+      "And His love is forever",
+      "Oh His love is forever",
+      " ",
+      "2",
+      "As we wait day by day",
+      "We long to see his face",
+      "Hoping to be with Him forever",
+      "In this world we don’t belong",
+      "That’s why we’re waiting for Christ’s return",
+      "That day when God’s children will be saved",
+      "Oh that day when God’s children will be saved",
+      " ",
+      "We praise You God for everything You’ve given us",
+      "We praise You everyday of our lives",
+      "And for the love that we feel",
+      "Each moment we have",
+      "For the hope that we’ll be",
+      "in Your kingdom",
+      "Forever"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "HIS LOVE (CHOIR)",
+    "fileName": "His Love.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 27,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 14
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HIS LOVE"
+      },
+      {
+        "line": 4,
+        "text": "1"
+      },
+      {
+        "line": 19,
+        "text": "2"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:08:27.859Z"
+}

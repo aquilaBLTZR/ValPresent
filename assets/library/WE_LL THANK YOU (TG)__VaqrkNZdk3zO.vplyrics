@@ -1,0 +1,163 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WE'LL THANK YOU (TG)",
+    "lines": [
+      "WE THANK YOU",
+      "",
+      "Now the time has come ",
+      "that we will offer You praise",
+      "In a joyful singing ",
+      "we will raise our voices",
+      "And in all circumstances ",
+      "we stand in Your ways",
+      "We thank Your faithful love ",
+      "and everlasting grace",
+      "",
+      "In our hearts and souls ",
+      "we worship Your holy name",
+      "Wonderful are Your works",
+      "Your kindness we proclaim.",
+      "Joyful are we to you ",
+      "in our lives You have reigned",
+      "By your righteous ways, Lord ",
+      "we'll never be ashamed",
+      "",
+      "We sing out loud ",
+      "and shout Your glory endlessly",
+      "We proclaim Your honor ",
+      "adore Your majesty",
+      "O Father God ",
+      "in You, we trust eternally",
+      "We thank You forever until eternity",
+      "",
+      "",
+      "With Your love our Lord ",
+      "we are now new creations",
+      "Blessed by Your wisdom",
+      "worthy to salvation.",
+      "Now our inner being ",
+      "will grow to perfection",
+      "We have triumphed ",
+      "from the bondage of transgressions",
+      "",
+      "Now we celebrate ",
+      "and magnify Your greatness,",
+      "We rejoice in singing ",
+      "with united voices",
+      "Grateful is our Spirits ",
+      "with Your loving kindness",
+      "And throughout all our days ",
+      "praises to You endless",
+      "",
+      "We sing out loud ",
+      "and shout Your glory endlessly",
+      "We proclaim Your honor ",
+      "adore Your majesty",
+      "O Father God ",
+      "in You, we trust eternally",
+      "We thank You forever until eternity",
+      "",
+      "Now we are brought to life ",
+      "with You, our Christ and Lord",
+      "Our Spirits are now free ",
+      "from all things of this world",
+      "",
+      "We sing out loud ",
+      "and shout Your glory endlessly",
+      "We proclaim Your honor ",
+      "adore Your majesty",
+      "O Father God ",
+      "in You, we trust eternally",
+      "We thank You forever until eternity",
+      "",
+      "We thank You forever until eternity",
+      "Until eternity",
+      "Until eternity"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "WE'LL THANK YOU (TG)",
+    "fileName": "We'll Thank You.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 58,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 64,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 73,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "WE THANK YOU"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 19,
+        "text": "we'll never be ashamed"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:57:40.351Z"
+}

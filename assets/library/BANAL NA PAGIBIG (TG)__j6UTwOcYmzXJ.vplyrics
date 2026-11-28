@@ -1,0 +1,153 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BANAL NA PAGIBIG (TG)",
+    "lines": [
+      "BANAL NA PAGIBIG",
+      "",
+      "Alam kong Ikaw ang makagagawa",
+      "Ako'y palakasin kapag nanghihina",
+      "Linisin sa 'king pagkakasala",
+      "Tukso'y matitiis kapag kapiling Ka",
+      "",
+      "KORO",
+      "Ang lakad ko Ama ay ituwid",
+      "Tulungang piliin banal na pagibig",
+      "Pagsuyo sa 'Yo'y h'wag maipagpalit",
+      "Mga kalayawan ialis sa dibdib",
+      "",
+      "",
+      "Ako ay natatakot baka isang araw",
+      "Puso'y maghanap ng ibang pagmamahal",
+      "Hawakang mahigpit  aking mga kamay",
+      "Huwag Mong pabayaang ako'y makabitaw",
+      "",
+      "KORO",
+      "Ang lakad ko Ama ay ituwid",
+      "Tulungang piliin banal na pagibig",
+      "Pagsuyo sa 'Yo'y h'wag maipagpalit",
+      "Mga kalayawan ialis sa dibdib",
+      "",
+      "KORO",
+      "Ang lakad ko Ama ay ituwid",
+      "Tulungang piliin banal na pagibig",
+      "Pagsuyo sa 'Yo'y h'wag maipagpalit",
+      "Mga kalayawan ialis sa dibdib",
+      "",
+      "KORO",
+      "Ang lakad ko Ama ay ituwid",
+      "Tulungang piliin banal na pagibig",
+      "Pagsuyo sa 'Yo'y h'wag maipagpalit",
+      "Mga kalayawan... ialis sa dibdib",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "BANAL NA PAGIBIG (TG)",
+    "fileName": "Banal na Pagibig.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "BANAL NA PAGIBIG"
+      },
+      {
+        "line": 8,
+        "text": "KORO"
+      },
+      {
+        "line": 20,
+        "text": "KORO"
+      },
+      {
+        "line": 26,
+        "text": "KORO"
+      },
+      {
+        "line": 32,
+        "text": "KORO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Ako'y palakasin kapag nanghihina"
+      },
+      {
+        "line": 5,
+        "text": "Linisin sa 'king pagkakasala"
+      },
+      {
+        "line": 6,
+        "text": "Tukso'y matitiis kapag kapiling Ka"
+      },
+      {
+        "line": 11,
+        "text": "Pagsuyo sa 'Yo'y h'wag maipagpalit"
+      },
+      {
+        "line": 16,
+        "text": "Puso'y maghanap ng ibang pagmamahal"
+      },
+      {
+        "line": 18,
+        "text": "Huwag Mong pabayaang ako'y makabitaw"
+      },
+      {
+        "line": 23,
+        "text": "Pagsuyo sa 'Yo'y h'wag maipagpalit"
+      },
+      {
+        "line": 29,
+        "text": "Pagsuyo sa 'Yo'y h'wag maipagpalit"
+      },
+      {
+        "line": 35,
+        "text": "Pagsuyo sa 'Yo'y h'wag maipagpalit"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:53.477Z"
+}

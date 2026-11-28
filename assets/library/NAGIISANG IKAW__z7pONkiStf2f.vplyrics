@@ -1,0 +1,176 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAGIISANG IKAW",
+    "lines": [
+      "NAG-IISANG IKAW",
+      "",
+      "Laging Ikaw ang hinahanap ko",
+      "Laging Ikaw ang tinatawag ko",
+      "Pagasa ko ay ang kalinga Mo",
+      "Sa piling Mo'y hindi ako mabibigo",
+      "",
+      "Ligaya ko kapag nalulumbay",
+      "Kat'wiran Mo sa 'ki'y umaakay",
+      "Kailan man ay hindi maliligaw",
+      "Kung Ikaw ang S'yang sa akin ay gagabay",
+      "",
+      "Salamat at laging nariyan Ka",
+      "Kasama ko sa 'king pag-iisa",
+      "Mahirap man itong buhay aking makakaya",
+      "Dahil sa 'Yong kabutihan, Oh Dios Ama",
+      "",
+      "'Pag lumuluha at nagdaramdam",
+      "'Pag may bigat itong kalooban",
+      "Pasan ko ay agad gumagaan",
+      "Dahil laging mayro'ng nag-iisang Ikaw",
+      "",
+      "Salamat at laging nariyan Ka",
+      "Kasama ko sa 'king pag-iisa",
+      "Mahirap man itong buhay aking makakaya",
+      "Dahil sa 'Yong kabutihan, Oh Dios Ama",
+      "",
+      "Huwag na huwag Mo akong iiwanan",
+      "Ako'y wala nang iba pang maasahan",
+      "",
+      "Salamat at laging nariyan Ka",
+      "Kasama ko sa 'king pag-iisa",
+      "Mahirap man itong buhay aking makakaya",
+      "Dahil sa 'Yong kabutihan, Oh Dios Ama",
+      "",
+      "Salamat at laging nariyan Ka",
+      "Kasama ko sa 'king pag-iisa",
+      "Mahirap man itong buhay aking makakaya",
+      "Dahil sa 'Yong kabutihan, Oh Dios Ama",
+      "",
+      "Dahil sa 'Yong kabutihan, Oh Dios Ama",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "NAGIISANG IKAW",
+    "fileName": "Nag-iisang Ikaw.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 28,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "NAG-IISANG IKAW"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Sa piling Mo'y hindi ako mabibigo"
+      },
+      {
+        "line": 9,
+        "text": "Kat'wiran Mo sa 'ki'y umaakay"
+      },
+      {
+        "line": 11,
+        "text": "Kung Ikaw ang S'yang sa akin ay gagabay"
+      },
+      {
+        "line": 14,
+        "text": "Kasama ko sa 'king pag-iisa"
+      },
+      {
+        "line": 16,
+        "text": "Dahil sa 'Yong kabutihan, Oh Dios Ama"
+      },
+      {
+        "line": 18,
+        "text": "'Pag lumuluha at nagdaramdam"
+      },
+      {
+        "line": 19,
+        "text": "'Pag may bigat itong kalooban"
+      },
+      {
+        "line": 24,
+        "text": "Kasama ko sa 'king pag-iisa"
+      },
+      {
+        "line": 26,
+        "text": "Dahil sa 'Yong kabutihan, Oh Dios Ama"
+      },
+      {
+        "line": 30,
+        "text": "Ako'y wala nang iba pang maasahan"
+      },
+      {
+        "line": 33,
+        "text": "Kasama ko sa 'king pag-iisa"
+      },
+      {
+        "line": 35,
+        "text": "Dahil sa 'Yong kabutihan, Oh Dios Ama"
+      },
+      {
+        "line": 38,
+        "text": "Kasama ko sa 'king pag-iisa"
+      },
+      {
+        "line": 40,
+        "text": "Dahil sa 'Yong kabutihan, Oh Dios Ama"
+      },
+      {
+        "line": 43,
+        "text": "Dahil sa 'Yong kabutihan, Oh Dios Ama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:49:02.925Z"
+}

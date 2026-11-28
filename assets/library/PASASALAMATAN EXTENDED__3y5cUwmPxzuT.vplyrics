@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASASALAMATAN EXTENDED",
+    "lines": [
+      "PASASALAMATAN",
+      "(Long Version)",
+      "",
+      "Pasasalamatan...",
+      "Namin nang walang hanggan",
+      "Pupurihin namin...",
+      "Ang dakila Mong ngalan",
+      "Ahhhh...",
+      "",
+      "Pasasalamatan namin nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag namin ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Papuring awit ay aalayan Ka, Ama",
+      "Buong kagalakan kaming sumasamba",
+      "Ihahandog sa Iyo ingay ng kagalakan",
+      "Ihahayag namin ang Iyong kabutihan",
+      "",
+      "Pasasalamatan namin nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag namin ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Sa bawat oras maglilingkod sa 'Yo Ama",
+      "(Pasasalamatan namin nang walang hanggan)",
+      "Lahat ng saglit ay papupurihan Ka",
+      "(Pupurihin namin ang dakila Mong ngalan)",
+      "Hindi sapat ibayad ang buhay at kalakasan",
+      "Tanging handog sa Iyo ay pasalamatan",
+      "",
+      "Pasasalamatan namin nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag namin ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Ahhhh'",
+      "Pasasalamatan' pasasalamatan'",
+      "(Pasasalamatan namin nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan)",
+      "Ihahayag namin ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Pasasalamatan namin nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag namin ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Walang hanggan... Amen",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PASASALAMATAN EXTENDED",
+    "fileName": "Pasasalamatan EXT.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PASASALAMATAN"
+      },
+      {
+        "line": 2,
+        "text": "(Long Version)"
+      },
+      {
+        "line": 27,
+        "text": "(Pasasalamatan namin nang walang hanggan)"
+      },
+      {
+        "line": 29,
+        "text": "(Pupurihin namin ang dakila Mong ngalan)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 26,
+        "text": "Sa bawat oras maglilingkod sa 'Yo Ama"
+      },
+      {
+        "line": 38,
+        "text": "Ahhhh'"
+      },
+      {
+        "line": 39,
+        "text": "Pasasalamatan' pasasalamatan'"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:15:17.538Z"
+}

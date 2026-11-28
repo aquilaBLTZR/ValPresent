@@ -1,0 +1,165 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABATAAN NAMIN ALAY SA 'YO (KKTK 1994)",
+    "lines": [
+      "KABATAAN '94",
+      "Comp. by: Bong Rueda",
+      "Sept. 1994",
+      "",
+      "I.",
+      "Kabataan sa 'Yo'y alay",
+      "Kalakasan nami't buhay",
+      "Magmula nang makilala Ka, oh Hesus",
+      "Buhay namin ay naging makulay",
+      "Dahilan sa Iyong pagkalinga",
+      "Buhay nami'y nagkar'on ng kabuluhan",
+      "",
+      "II.",
+      "Kapayapaan aming taglay",
+      "Kalakasan sa 'mi'y bigay",
+      "Magmula nang matutunan ang pagtalima",
+      "Sa 'ming puso aral ng Dios naukit",
+      "Magpahanggang wakas sumpa sa 'Yo",
+      "Sa tungkulin namin ay magtatapat",
+      "",
+      "Kabataan nami'y alay sa 'Yo",
+      "Salamat Ama sa pag-ibig Mo",
+      "Magsisikap na sundin ang loob Mo",
+      "Manatili ayon sa tawag Mo",
+      "",
+      "Ama kami nawa'y pakinggan Mo",
+      "Sumasamo kami sa ngalan Mo",
+      "Alalayan Mo kami sa pagtatapat",
+      "Sa tungkulin naming sinumpaan",
+      "Kabataan nami'y alay sa 'Yo",
+      "Salamat Ama sa pag-ibig Mo",
+      "Magsisikap na sundin ang loob Mo",
+      "Manatili ayon sa tawag Mo",
+      "",
+      "Ama kami nawa'y pakinggan Mo",
+      "Sumasamo kami sa ngalan Mo",
+      "Alalayan Mo kami sa pagtatapat",
+      "Sa tungkulin naming sinumpaan",
+      "",
+      "Sa 'Yo ang karangalan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KABATAAN NAMIN ALAY SA 'YO (KKTK 1994)",
+    "fileName": "Kabataan Nami'y Alay Sa'Yo (Manatili sa tawag Mo) KKTK 1994.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 31,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 13,
+        "text": "II."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "KABATAAN '94"
+      },
+      {
+        "line": 6,
+        "text": "Kabataan sa 'Yo'y alay"
+      },
+      {
+        "line": 7,
+        "text": "Kalakasan nami't buhay"
+      },
+      {
+        "line": 11,
+        "text": "Buhay nami'y nagkar'on ng kabuluhan"
+      },
+      {
+        "line": 15,
+        "text": "Kalakasan sa 'mi'y bigay"
+      },
+      {
+        "line": 17,
+        "text": "Sa 'ming puso aral ng Dios naukit"
+      },
+      {
+        "line": 18,
+        "text": "Magpahanggang wakas sumpa sa 'Yo"
+      },
+      {
+        "line": 22,
+        "text": "Kabataan nami'y alay sa 'Yo"
+      },
+      {
+        "line": 27,
+        "text": "Ama kami nawa'y pakinggan Mo"
+      },
+      {
+        "line": 34,
+        "text": "Sa 'Yo ang karangalan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:42:31.894Z"
+}

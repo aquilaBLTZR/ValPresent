@@ -1,0 +1,279 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LET US CELEBRATE (CHOIR)",
+    "lines": [
+      "LET US CELEBRATE - ASOP",
+      "",
+      "This day's so special, we sing a new song ",
+      "Give thanks to our God ",
+      "Forevermore (ah, forevermore)",
+      "Give thanks to God ",
+      "(Forevermore)",
+      "",
+      "This day!",
+      "(This day is so special)",
+      "Let's sing!",
+      "(Oh, let us sing new song)",
+      "This day!",
+      "(This day is so special)",
+      "Give thanks to the Lord",
+      "",
+      "This day!",
+      "(This day is so special)",
+      "Let's sing!",
+      "(Oh, let us sing new song)",
+      "This day!",
+      "(This day is so special)",
+      "Give thanks to the Lord God ",
+      "",
+      "Let us celebrate this good day with gladness in our soul (gladness in our soul)",
+      "Let all the church rejoice and glorify the Lord (let's glorify)",
+      "This day's so special, we sing a new song",
+      "(Ahh...)",
+      "Give thanks to our God (Forevermore)",
+      "",
+      "This day!",
+      "(This day is so special)",
+      "Let's sing!",
+      "(Oh, let us sing new song)",
+      "This day!",
+      "(This day is so special)",
+      "Give thanks to the Lord",
+      "",
+      "I.",
+      "Let us tell the world of His love and kindness",
+      "For we are sanctified by His holy words",
+      "He filled our hearts with love and purified our souls",
+      "Now we are united in His church we are called",
+      "",
+      "II.",
+      "Come before the Lord with a joyful singing ",
+      "We are blessed by His grace and the love He brings ",
+      "Let's offer unto Him our wisdom, strength and love ",
+      "Serve the Lord proclaiming all His works to all men (all His works to all men)",
+      "",
+      "Let us celebrate this good day with gladess in our soul (gladness in our soul)",
+      "Let all the church rejoice and glorify the Lord (let's glorify)",
+      "This day's so special, we sing a new song",
+      "(Ahh...)",
+      "Give thanks to our God (Forevermore)",
+      "",
+      "This day!",
+      "(This day is so special)",
+      "Let's sing!",
+      "(Oh, let us sing new song)",
+      "This day!",
+      "(This day is so special)",
+      "Give thanks to the Lord",
+      "",
+      "III.",
+      "Let us keep our faith (keep our faith) always strong and burning ",
+      "All the times of our lives fight the coming plights",
+      "Prepare a spirit clean, a soul that's well and just",
+      "Christ is our foundation all our works (all our works) be steadfast (be steadfast)",
+      "",
+      "Let us celebrate this good day with gladess in our soul (gladness in our soul)",
+      "Let all the church rejoice and glorify the Lord (let's glorify)",
+      "This day's so special, we sing a new song",
+      "(Ahh...)",
+      "Give thanks to our God",
+      "",
+      "Always give thanks and be ready and cast all our fears",
+      "For the coming of Christ is near (let's always give thanks) ",
+      "Sing unto the Lord",
+      "",
+      "Let us celebrate this good day with gladness in our soul",
+      "Let all the church rejoice and glorify the Lord",
+      "This day's so special, we sing a new song",
+      "Give thanks to our God ",
+      "(Forevermore)",
+      "",
+      "Oh, let us sing, always give thanks unto the Lord",
+      "Always give thanks ",
+      "Oh, sing new songs unto the Lord",
+      "Forever(more....)",
+      "Let us give thanks to the Lord and sing new songs",
+      "Oh, give thanks to the Lord and always sing new songs",
+      "Forever(more....)",
+      "",
+      "Give thanks to the Lord",
+      "Amen",
+      "Ahh!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "LET US CELEBRATE (CHOIR)",
+    "fileName": "Let Us Celebrate.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Intro:",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 74,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 81,
+        "text": "BRIDGE:",
+        "type": "section heading"
+      },
+      {
+        "line": 86,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 93,
+        "text": "REFRAIN:",
+        "type": "section heading"
+      },
+      {
+        "line": 102,
+        "text": "CODA:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LET US CELEBRATE - ASOP"
+      },
+      {
+        "line": 8,
+        "text": "(Forevermore)"
+      },
+      {
+        "line": 11,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 13,
+        "text": "(Oh, let us sing new song)"
+      },
+      {
+        "line": 15,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 19,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 21,
+        "text": "(Oh, let us sing new song)"
+      },
+      {
+        "line": 23,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 30,
+        "text": "(Ahh...)"
+      },
+      {
+        "line": 34,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 36,
+        "text": "(Oh, let us sing new song)"
+      },
+      {
+        "line": 38,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 41,
+        "text": "I."
+      },
+      {
+        "line": 47,
+        "text": "II."
+      },
+      {
+        "line": 57,
+        "text": "(Ahh...)"
+      },
+      {
+        "line": 61,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 63,
+        "text": "(Oh, let us sing new song)"
+      },
+      {
+        "line": 65,
+        "text": "(This day is so special)"
+      },
+      {
+        "line": 68,
+        "text": "III."
+      },
+      {
+        "line": 78,
+        "text": "(Ahh...)"
+      },
+      {
+        "line": 91,
+        "text": "(Forevermore)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:10:30.923Z"
+}

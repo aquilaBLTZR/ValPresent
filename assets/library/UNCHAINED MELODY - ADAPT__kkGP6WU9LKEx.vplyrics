@@ -1,0 +1,127 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "UNCHAINED MELODY - ADAPT",
+    "lines": [
+      "UNCHAINED MELODY",
+      "(Adaptation)",
+      "",
+      "I",
+      "Oh Hesus ng buhay",
+      "Ako’y nasasabik",
+      "Sa ‘Yong pagdating",
+      "",
+      "II",
+      "Pangarap ng puso",
+      "Kita’y makapiling",
+      "Aking giliw",
+      "",
+      "III",
+      "Tanging Ikaw",
+      "Ang pag-asa",
+      "Ng pusong may dusa",
+      "Pakiusap ko’y lagi Mong ingatan",
+      "Na manatili kailanman",
+      "Sa ‘king tungkulin",
+      "Tuwina’y samahan",
+      "Sa tulong Mo’y magtagumpay",
+      "",
+      "I",
+      "Oh Hesus ng buhay",
+      "Ako’y nasasabik",
+      "Sa ‘Yong pagdating",
+      "",
+      "II",
+      "Pangarap ng puso",
+      "Kita’y makapiling",
+      "Aking giliw",
+      "",
+      "Tanging Ikaw ang pag-asa",
+      "Ingatan Mo Sinta",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "UNCHAINED MELODY - ADAPT",
+    "fileName": "Unchained Melody - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 34,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "UNCHAINED MELODY"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 14,
+        "text": "III"
+      },
+      {
+        "line": 24,
+        "text": "I"
+      },
+      {
+        "line": 29,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:11.867Z"
+}

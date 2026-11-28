@@ -1,0 +1,233 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAMING MGA TINAWAG MO (TG)",
+    "lines": [
+      "KAMING KAWAN NG CORDERO",
+      "Comp. by: Bong Rueda",
+      "1998",
+      "",
+      "Kaming kawan ng Cordero ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "I.",
+      "Iyong dinggin ang pagpupuring alay",
+      "Handog namin ang aming buhay",
+      "Bawat isa ay may awit nitong pagpupugay",
+      "Papuri sa Dios na buhay",
+      "",
+      "II.",
+      "Ang bawat isa ay tunay na sumasamba",
+      "Sa 'Yo, oh Dios tunay na kilala",
+      "Aming mga puso't isip t'wina'y nahahanda",
+      "Sa gawang kabanalan maligaya",
+      "",
+      "Kaming kawan ng Cordero ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "III.",
+      "Tanging iaalay sa 'Yong kabutihan",
+      "Ang Maglingkod kaming hinirang",
+      "Mananatili sa Iyo hanggang kawakasan",
+      "Magpapasalamat nang walang hanggan",
+      "",
+      "Kaming kawan ng Cordero ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Pasasalamatan Ka, aming Ama",
+      "Aming iniaalay wagas na pagsamba",
+      "Walang maigaganti sa Iyong kabutihan",
+      "Kundi alayan Ka't paglingkuran",
+      "",
+      "Kaming kawan ng Cordero ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Kaming kawan ng Cordero ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Kaming kawan ng Cordero ngayo'y nagpaparangal",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAMING MGA TINAWAG MO (TG)",
+    "fileName": "Kaming Kawan ng Cordero (KNC).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 5,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 64,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAMING KAWAN NG CORDERO"
+      },
+      {
+        "line": 3,
+        "text": "1998"
+      },
+      {
+        "line": 12,
+        "text": "I."
+      },
+      {
+        "line": 18,
+        "text": "II."
+      },
+      {
+        "line": 31,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Kaming kawan ng Cordero ngayo'y nagpaparangal"
+      },
+      {
+        "line": 9,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 20,
+        "text": "Sa 'Yo, oh Dios tunay na kilala"
+      },
+      {
+        "line": 21,
+        "text": "Aming mga puso't isip t'wina'y nahahanda"
+      },
+      {
+        "line": 25,
+        "text": "Kaming kawan ng Cordero ngayo'y nagpaparangal"
+      },
+      {
+        "line": 28,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 32,
+        "text": "Tanging iaalay sa 'Yong kabutihan"
+      },
+      {
+        "line": 38,
+        "text": "Kaming kawan ng Cordero ngayo'y nagpaparangal"
+      },
+      {
+        "line": 41,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 48,
+        "text": "Kundi alayan Ka't paglingkuran"
+      },
+      {
+        "line": 51,
+        "text": "Kaming kawan ng Cordero ngayo'y nagpaparangal"
+      },
+      {
+        "line": 54,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 58,
+        "text": "Kaming kawan ng Cordero ngayo'y nagpaparangal"
+      },
+      {
+        "line": 61,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 65,
+        "text": "Kaming kawan ng Cordero ngayo'y nagpaparangal"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:43:36.734Z"
+}

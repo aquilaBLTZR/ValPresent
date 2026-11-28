@@ -1,0 +1,139 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AND I LOVE YOU SO - ADAPT (SA AKING PUSO)",
+    "lines": [
+      "SA AKING PUSO",
+      "(Adaptation of “And I Love You So”)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Sa aking puso",
+      "May natagong lihim",
+      "Balak sarilinin",
+      "Magpahanggang libing",
+      "",
+      "II",
+      "At ’di matahimik",
+      "Ang aking damdamin",
+      "Ang lihim ng puso’y",
+      "Aking sasabihin",
+      "",
+      "Ako ngayo’y may ipagtatapat",
+      "Sa ubod ng puso’y iniibig kong wagas",
+      "Si Hesus kong kanlungan ng palad",
+      "Sa lungkot ko’y lunas",
+      "",
+      "III",
+      "Ang aking pagsamba",
+      "Alay ko sa Kanya",
+      "Pati luha’t aliw",
+      "Ay dahil sa Kanya",
+      "",
+      "IV",
+      "Si Hesus ang mahal",
+      "Habang may hininga",
+      "Ligaya ng puso",
+      "Magpawalang hangga",
+      "",
+      "Ako ngayo’y may ipagtatapat",
+      "Sa ubod ng puso’y iniibig kong wagas",
+      "Si Hesus kong kanlungan ng palad",
+      "Sa lungkot ko’y lunas",
+      "",
+      "Ako ngayo’y may ipagtatapat",
+      "Sa ubod ng puso’y iniibig kong wagas",
+      "Si Hesus kong kanlungan ng palad",
+      "Sa lungkot ko’y lunas"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "AND I LOVE YOU SO - ADAPT (SA AKING PUSO)",
+    "fileName": "And I Love you So - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SA AKING PUSO"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “And I Love You So”)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 23,
+        "text": "III"
+      },
+      {
+        "line": 29,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:18.059Z"
+}

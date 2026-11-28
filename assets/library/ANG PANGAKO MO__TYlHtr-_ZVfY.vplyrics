@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PANGAKO MO",
+    "lines": [
+      "ANG PANGAKO MO",
+      "Composed: Nov 12, 2018",
+      "",
+      "Ang huni ng ibon sa himpapawid",
+      "Ang ihip ng hangin sa gabing malamig ",
+      "Mga lirio sa parang kay ganda ng damit",
+      "Nagpapakilala ng Iyong pagibig ",
+      "",
+      "Sa tuwing nalulungkot at may suliranin",
+      "Sa pagluhod sa ‘Yo at sa pagdalangin ",
+      "Nasusumpungan ko sa aking damdamin",
+      "Tunay na Ikaw ay Amang mahabagin",
+      "",
+      "Ang pangako Mo ang panghahawakan",
+      "Na ako’y hindi Mo pababayaan",
+      "Kung Ika’y wala ay wala ring saysay ",
+      "‘Di na nais pang sa mundo’y mabuhay",
+      "",
+      "Kaya ako ngayo’y nagpapasalamat",
+      "Dahil sa pagibig at Iyong paglingap",
+      "Tinawag Mo ako dahil sa ‘Yong habag",
+      "Puso ngayo’y nagagalak ",
+      "Ama salamat ",
+      "",
+      "Ang pangako Mo ang panghahawakan",
+      "Na ako’y hindi Mo pababayaan",
+      "Kung Ika’y wala ay wala ring saysay ",
+      "Di na nais pang sa mundo’y mabuhay",
+      "",
+      "Kaya ako ngayo’y nagpapasalamat",
+      "Dahil sa pagibig at Iyong paglingap",
+      "Tinawag Mo ako dahil sa ‘Yong habag",
+      "Puso ngayo’y nagagalak ",
+      "Ama salamat ",
+      "",
+      "Salamat"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ANG PANGAKO MO",
+    "fileName": "Ang Pangako Mo - song 2.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG PANGAKO MO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:38.678Z"
+}

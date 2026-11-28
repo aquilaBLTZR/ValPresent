@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "500 MILES - ADAPT",
+    "lines": [
+      "500 Miles Away from Home",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Nang kami ay lumisan",
+      "Sa bayang minamahal",
+      "Naglakbay ‘di alam patutunguhan",
+      "A hundred miles",
+      "A hundred miles",
+      "A thousand miles",
+      "A thousand miles",
+      "Nilalakbay ‘di alam ang kapalaran",
+      "",
+      "II",
+      "Sa huli’y nalaman",
+      "Layon ng Amang Banal",
+      "Mayroong gawaing nakalaan",
+      "A thousand miles",
+      "Two thousand miles",
+      "Three thousand miles",
+      "Four thousand miles",
+      "Lord, we're twelve thousand miles from our home",
+      "",
+      "III",
+      "Tangi naming dala",
+      "Pananampalataya",
+      "Ikaw ang masusunod aming Ama",
+      "Sana ay tulungan",
+      "Aming paglalakbay",
+      "Loob Mo’y masunod kailanman",
+      "",
+      "Nang kami ay lumisan",
+      "Sa bayang minamahal",
+      "Naglakbay na patungong kalunuran"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "500 MILES - ADAPT",
+    "fileName": "500 miles - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 33,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 15,
+        "text": "II"
+      },
+      {
+        "line": 25,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:57:56.133Z"
+}

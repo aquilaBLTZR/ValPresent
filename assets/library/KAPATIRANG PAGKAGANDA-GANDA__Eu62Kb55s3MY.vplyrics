@@ -1,0 +1,100 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAPATIRANG PAGKAGANDA-GANDA",
+    "lines": [
+      "KAPATIRANG KAY GANDA-GANDA",
+      "",
+      "Bayang masikap sa mabuting gawa",
+      "Di alintana ang mga paninira",
+      "Binabandila sa buong madla",
+      "Kabutihan ng Dios at pagpapala",
+      "",
+      "Kapatid ko halika't balikatin",
+      "Pamamahayag ay ating pasanin",
+      "Buhatin natin dakilang gawain",
+      "Kung sama sama'y magaan na dalahin",
+      "",
+      "Kapatirang pagkaganda ganda",
+      "Malasakit ay walang kapara",
+      "Kapit kamay na magkakasama",
+      "Tulong tulong sa pasaning dala",
+      "",
+      "Mabuting gawa ang bunga ay di masama",
+      "Iglesia ng Dios ang nagbabalita",
+      "Sa pagtulong sa mga kapwa",
+      "Taos sa puso walang pandaraya",
+      "",
+      "Ialay natin sa Dios na dakila",
+      "Kapwa natin natutong tumalima",
+      "Nagsisisi, tumalikod sa masama",
+      "Samyong kay sarap sa Amang may likha",
+      "",
+      "Kapatirang pagkaganda ganda",
+      "Malasakit ay walang kapara",
+      "Kapit kamay na magkakasama",
+      "Tulong tulong sa pasaning dala",
+      "",
+      "Kapatirang pagkaganda ganda",
+      "KAWANG-GAWA ay walang kapara",
+      "Kapit kamay na magkakasama",
+      "Tulong tulong sa pasaning dala",
+      "",
+      "Kapatiran na nagkakaisa",
+      "Oh kay saya na magkakasama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAPATIRANG PAGKAGANDA-GANDA",
+    "fileName": "UPDATED! Kapatirang Pagka Ganda-ganda.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAPATIRANG KAY GANDA-GANDA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:43:44.238Z"
+}

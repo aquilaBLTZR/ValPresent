@@ -1,0 +1,128 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAGPAPASALAMAT SA 'YO",
+    "lines": [
+      "NAGPAPASALAMAT SA ‘YO (2026 version)",
+      "Composed by Bro. Jason Quitane",
+      "",
+      "Nagpapasalamat sa ‘Yo",
+      "Sa kabutihan Mo",
+      "Naghahandog sa araw na ito",
+      "‘Pagka’t ang pag-ibig Mo",
+      "Ay ‘di naglalaho",
+      "Hanggang ngayo’y damang-dama ng puso",
+      "",
+      "Sa bawat aral Mong nagbibigay lakas",
+      "Sa pag-iingat Mo at pagliligtas",
+      "Aming iniaalay ang aming buhay",
+      "Sa 'Yo'y maglilingkod na tunay",
+      "",
+      "Kami ngayo’y nag-aalay sa ‘Yo't nagpapasalamat",
+      "Sa mga kabutihan Mong wagas sa aming lahat",
+      "Nagpapasalamat sa ‘Yong mga pag-iingat",
+      "Kami’y Iyong binago",
+      "",
+      "Oh Dios kami ay patnubayan",
+      "Sa ‘ming paninilbihan",
+      "Aming pakikibaka ay samahan",
+      "Isulat sa puso't isipan",
+      "Pawang buti lamang",
+      "Patawad po sa aming pagkukulang",
+      "",
+      "Sa bawat aral Mong nagbibigay lakas",
+      "Sa pag-iingat Mo at pagliligtas",
+      "Aming iniaalay ang aming buhay",
+      "Sa 'Yo'y maglilingkod na tunay",
+      "",
+      "Kami ngayo’y nag-aalay sa ‘Yo’t nagpapasalamat",
+      "Sa mga kabutihan Mong wagas sa aming lahat",
+      "Nagpapasalamat sa ‘Yong mga pag-iingat",
+      "Kami’y Iyong binago",
+      "",
+      "Oh dinggin Mo ang bawat",
+      "Hibik at pagsamo ng bayan Mo",
+      "Ang aming dinadalangi’y",
+      "Mahabag Ka sa amin at lingapin Mo",
+      "Hanggang sa kawakasan",
+      "at sa walang hanggang",
+      "Ika’y laging papupurihan",
+      "",
+      "LAST CHORUS",
+      "Nagpapasalamat sa ‘Yo",
+      "Sa kabutihan Mo",
+      "Naghahandog sa araw na ito",
+      "‘Pagka’t ang pag-ibig Mo",
+      "Ay ‘di naglalaho",
+      "Hanggang ngayo’y damang-dama ng puso",
+      "",
+      "Kami ngayo’y nag-aalay sa ‘Yo’t nagpapasalamat",
+      "Sa mga kabutihan Mong wagas sa aming lahat",
+      "Nagpapasalamat sa ‘Yong mga pag-iingat",
+      "Kami’y Iyong binago",
+      "Nilinis ang puso",
+      "Kaya’t salamat sa ‘Yo",
+      "Salamat sa ‘Yo",
+      "Ama salamat sa ‘Yo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "NAGPAPASALAMAT SA 'YO",
+    "fileName": "Nagpapasalamat Sa 'Yo (2026 version).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 38,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 47,
+        "text": "LAST CHORUS"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:06.370Z"
+}

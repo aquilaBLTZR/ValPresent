@@ -1,0 +1,153 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGPAPASALAMAT (TG)",
+    "lines": [
+      "PAGPAPASALAMAT",
+      "",
+      "Pagpapasalamat ay aming ihahandog",
+      "At magpakailan pa man pupurihin Ka, O Dios",
+      "Pasasalamatan at aming aawitan",
+      "Ang banal Mong pangalan hanggang sa walang hanggan",
+      "",
+      "Kami ngayo'y naririto nag-aalay papuri",
+      "Umaawit sa ngalan Mo, awit ng pagluwalhati",
+      "Hanggang wakas nitong buhay kami'y magpupugay",
+      "Sa bayan Mong kalangitan sasambahin naming walang",
+      "hanggan",
+      "",
+      "Pagpapasalamat ay aming ihahandog",
+      "At magpakailan pa man pupurihin Ka, O Dios",
+      "Pasasalamatan at aming aawitan",
+      "Ang banal Mong pangalan hanggang sa walang hanggan",
+      "",
+      "Walang hanggang pag-ibig Mo'y pinasasalamatan",
+      "Sampu na ng paglingap Mo'y aming nararamdaman",
+      "Hanggang wakas nitong buhay kami'y magpupugay",
+      "Sa bayan Mong kalangitan",
+      "Sasambahin naming walang hanggan",
+      "",
+      "Pagpapasalamat ay aming ihahandog",
+      "At magpakailan pa man pupurihin Ka, O Dios",
+      "Pasasalamatan at aming aawitan",
+      "Ang banal Mong pangalan hanggang sa walang hanggan",
+      "",
+      "Sa lahat ng araw ay pupurihin Ka, O Dios",
+      "Hanggang wakas nitong buhay iibigin Kang lubos",
+      "",
+      "Pagpapasalamat ay aming ihahandog",
+      "At magpakailan pa man pupurihin Ka, O Dios",
+      "Pasasalamatan at aming aawitan",
+      "Ang banal Mong pangalan hanggang sa walang hanggan",
+      "",
+      "Hanggang sa walang hanggan",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAGPAPASALAMAT (TG)",
+    "fileName": "Pagpapasalamat.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAGPAPASALAMAT"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 9,
+        "text": "Kami ngayo'y naririto nag-aalay papuri"
+      },
+      {
+        "line": 11,
+        "text": "Hanggang wakas nitong buhay kami'y magpupugay"
+      },
+      {
+        "line": 21,
+        "text": "Walang hanggang pag-ibig Mo'y pinasasalamatan"
+      },
+      {
+        "line": 22,
+        "text": "Sampu na ng paglingap Mo'y aming nararamdaman"
+      },
+      {
+        "line": 23,
+        "text": "Hanggang wakas nitong buhay kami'y magpupugay"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:49:49.142Z"
+}

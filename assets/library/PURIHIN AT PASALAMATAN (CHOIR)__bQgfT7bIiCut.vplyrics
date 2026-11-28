@@ -1,0 +1,148 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN AT PASALAMATAN (CHOIR)",
+    "lines": [
+      "",
+      "PURIHIN AT PASALAMATAN",
+      "",
+      "",
+      "Purihin at pasalamatan",
+      "Ang Dios Siyang papurihan",
+      "Habang tayo ay nabubuhay",
+      "Hanggang kalangitan",
+      "Tungkulin 'di kalilimutan",
+      "Hanggang sa magpakailanman",
+      "Ang Dios ating parangalan",
+      "Kadakilaan N'ya'y ating awitan",
+      "",
+      "Sa t'wing sasapit ang araw na ito",
+      "Lubos ang galak ng ating mga puso",
+      "Mga suliranin lahat naglalaho",
+      "Inaaliw ng aral at kat'wiran ng puso",
+      "",
+      "Hirap man ay nararanasan",
+      "Sa tulong Mo ay  aming malalampasan",
+      "Lahat magagawa sa tulong N'ya't  awa",
+      "Kahit mayr'ong mga hadlang",
+      "Laging tatalima",
+      "",
+      "Purihin at pasalamatan",
+      "Ang Dios Siyang papurihan",
+      "Habang tayo ay nabubuhay",
+      "Hanggang kalangitan",
+      "Tungkulin 'di kalilimutan",
+      "Hanggang sa magpakailanman",
+      "Ang Dios ating parangalan",
+      "Kadakilaan N'ya'y ating awitan",
+      "",
+      "Wala na ngang hahanapin pa (hahanapin pa)",
+      "Sa piling N'ya ang lahat ay nakamtan na",
+      "Pag-ibig N'ya sa 'ti'y walang kapara",
+      "Tinubos N'ya at nilinis sa ating mga sala",
+      "",
+      "Purihin at pasalamatan",
+      "Ang Dios Siyang papurihan",
+      "Habang tayo ay nabubuhay",
+      "Hanggang kalangitan",
+      "Tungkulin 'di kalilimutan",
+      "Hanggang sa magpakailanman",
+      "Ang Dios ating parangalan",
+      "Kadakilaan N'ya'y ating awitan",
+      "",
+      "Purihin at pasalamatan",
+      "Ang Dios Siyang papurihan",
+      "Habang tayo ay nabubuhay",
+      "Hanggang kalangitan",
+      "Tungkulin 'di kalilimutan",
+      "Hanggang sa magpakailanman",
+      "Ang Dios ating parangalan",
+      "Kadakilaan N'ya'y ating awitan",
+      "",
+      "",
+      "Kadakilaan N'ya'y ating awitan",
+      "",
+      "Sa magpakailanman",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PURIHIN AT PASALAMATAN (CHOIR)",
+    "fileName": "Purihin At Pasalamatan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 5,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 61,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "PURIHIN AT PASALAMATAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:02.767Z"
+}

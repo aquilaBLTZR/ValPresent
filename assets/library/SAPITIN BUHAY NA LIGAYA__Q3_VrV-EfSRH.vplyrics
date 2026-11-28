@@ -1,0 +1,160 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAPITIN BUHAY NA LIGAYA",
+    "lines": [
+      "SAPITIN BUHAY NA LIGAYA",
+      "",
+      "Samahan Mo kami Panginoon",
+      "Sa paglakad namin sana'y ingatan Mo",
+      "Buhay lakas namin Ama'y alay sa 'Yo",
+      "Sana'y lingapin Mo kaming mga lingkod Mo",
+      "",
+      "Ang awit na ito'y alay sa 'Yo",
+      "Tanging pasalamat ang syang kayang handog",
+      "Humihingi kami Ama ng awa Mo",
+      "Kahit mumong nahuhulog sa dulang Mo",
+      "",
+      "Ang nais ng puso Ikaw ay makita",
+      "Makasama Ka sa Paraisong walang hangga",
+      "Kung iiwan Mo, Ama'y walang magagawa",
+      "Pagkat pag-asa Ka ng bawat isa",
+      "Sana sa langit Mo ay makasama\t",
+      "Upang sapitin ang buhay na ligaya",
+      "",
+      "Ang awit na ito'y alay sa 'Yo",
+      "Tanging pasalamat ang syang kayang handog",
+      "Humihingi kami Ama ng awa Mo",
+      "Kahit mumong nahuhulog sa dulang Mo",
+      "",
+      "Ang nais ng puso Ikaw ay makita",
+      "Makasama Ka sa Paraisong walang hangga",
+      "Kung iiwan Mo, Ama'y walang magagawa",
+      "Pagkat pag-asa Ka ng bawat isa",
+      "Sana sa langit Mo ay makasama\t",
+      "Upang sapitin ang buhay na ligaya",
+      "",
+      "Ang nais ng puso Ikaw ay makita",
+      "Makasama Ka sa Paraisong walang hangga",
+      "Kung iiwan Mo, Ama'y walang magagawa",
+      "Pagkat pag-asa Ka ng bawat isa",
+      "Sana sa langit Mo ay makasama\t",
+      "Upang sapitin ang buhay na ligaya",
+      "",
+      "Pagkat pag-asa Ka ng bawat isa",
+      "Sana sa langit Mo ay makasama\t",
+      "Upang sapitin ang buhay na ligaya",
+      "",
+      "Upang sapitin ang buhay na ligaya",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SAPITIN BUHAY NA LIGAYA",
+    "fileName": "Sapitin Buhay na Ligaya.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SAPITIN BUHAY NA LIGAYA"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Sa paglakad namin sana'y ingatan Mo"
+      },
+      {
+        "line": 5,
+        "text": "Buhay lakas namin Ama'y alay sa 'Yo"
+      },
+      {
+        "line": 6,
+        "text": "Sana'y lingapin Mo kaming mga lingkod Mo"
+      },
+      {
+        "line": 8,
+        "text": "Ang awit na ito'y alay sa 'Yo"
+      },
+      {
+        "line": 16,
+        "text": "Kung iiwan Mo, Ama'y walang magagawa"
+      },
+      {
+        "line": 21,
+        "text": "Ang awit na ito'y alay sa 'Yo"
+      },
+      {
+        "line": 29,
+        "text": "Kung iiwan Mo, Ama'y walang magagawa"
+      },
+      {
+        "line": 37,
+        "text": "Kung iiwan Mo, Ama'y walang magagawa"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:53:14.327Z"
+}

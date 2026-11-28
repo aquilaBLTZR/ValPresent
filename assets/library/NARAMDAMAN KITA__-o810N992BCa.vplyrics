@@ -1,0 +1,137 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARAMDAMAN KITA",
+    "lines": [
+      "NARAMDAMAN KITA",
+      "Composed by Bro. Sonny Catan",
+      "",
+      "Kay palad ko ako ay nakasama ",
+      "Sa bayan ng Dios anong pagkaganda ",
+      "Pag-ibig ay taglay sa isa’t isa ",
+      "Tanda ng sa Dios na makikilala ",
+      "",
+      "Gawang mabuti na nasisilayan ",
+      "Saang mang dako na may kapatiran ",
+      "'Di maiwasan sa ‘king kalooban ",
+      "Aliw na dulot 'di ko maletrahan ",
+      "",
+      "May galak na 'di maipaliwanag ",
+      "Mayrong nadamang 'di maibulalas ",
+      "Sa pagpatak ng luha sa ligaya ",
+      "Tanging sambit salamat Oh Ama ",
+      "",
+      "Sa pag-abot ng tubig na inumin ",
+      "Sa pagbigay ng bawat makakain ",
+      "Gawang mabuti hindi lilimutin",
+      "Ng ating Dios Amang maawain ",
+      "",
+      "May mga hirap mang nararanasan ",
+      "Payapa ang puso at kaisipan ",
+      "Tuwa’t ligaya na nararamdaman ",
+      "'Di matutumbasan ng sanlibutan",
+      "",
+      "May galak na 'di maipaliwanag ",
+      "Mayro'ng nadamang 'di maibulalas ",
+      "Sa pagpatak ng luha sa ligaya ",
+      "Tanging sambit salamat Oh Ama",
+      "",
+      "Salamat Oh Dios sa aking nadama",
+      "Ang pananampalataya aking nadama",
+      "Ang pag-asa ay aking nadama",
+      "Pag-ibig mo Oh Dios ay aking nadama",
+      "Salamat Oh Hesus naramdaman Kita",
+      "",
+      "Naramdaman Kita"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "NARAMDAMAN KITA",
+    "fileName": "Naramdaman Kita.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "Verse 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 10,
+        "text": "Verse 2:",
+        "type": "section heading"
+      },
+      {
+        "line": 16,
+        "text": "Chorus 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "Verse 3:",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Chorus 2:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Chorus 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "NARAMDAMAN KITA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:11.349Z"
+}

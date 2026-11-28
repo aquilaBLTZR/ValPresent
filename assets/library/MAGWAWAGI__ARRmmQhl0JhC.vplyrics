@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGWAWAGI",
+    "lines": [
+      "MAGWAWAGI",
+      "Composed by Bro. Daniel Razon",
+      "(6th song)",
+      "",
+      "I",
+      "Bawat isa’y may pinagdaraanan",
+      "May mga hirap, mga kalungkutan",
+      "May nangungulila, may namamanglaw",
+      "At ang pagluha ay hindi mapigilan",
+      "",
+      "II",
+      "May mga hatinggabing hindi mapaidlip",
+      "Minsa’y nanghihina at pagod ang isip",
+      "Pagtibok ng puso ay tila bumibilis",
+      "‘Pagka’t hindi tiyak bukas na sasapit",
+      "",
+      "Mabuti na lamang at diwa ay napukaw",
+      "Nang maramdaman ang Iyong pagmamahal",
+      "Ang mga pangamba ay agad na naibsan",
+      "Dahil sa pag-asang ‘di kami iiwan",
+      "",
+      "Kami’y magwawagi kung Iyong sasamahan",
+      "At sa aming laban ay laging tutulungan",
+      "Hindi magagapi anuman ang magdaan",
+      "Pag-asa ay mararating buhay walang hanggan",
+      "",
+      "Aming dalangin nawa’y pagtiisan",
+      "Mga pagkukulang at mga kamangmangan",
+      "Kami ay ibangon kapag nabubuwal",
+      "At huwag bayaang sa Iyo’y mapawalay",
+      "",
+      "Kami’y magwawagi kung Iyong sasamahan",
+      "At sa aming laban ay laging tutulungan",
+      "Hindi magagapi anuman ang magdaan",
+      "Pag-asa ay mararating buhay walang hanggan",
+      "",
+      "Aming dalangin nawa’y pagtiisan",
+      "Mga pagkukulang at mga kamangmangan",
+      "Kami ay ibangon kapag nabubuwal",
+      "At huwag bayaang sa Iyo’y mapawalay",
+      "",
+      "Salamat, Oh Hesus sa Iyong pagmamahal",
+      "Ikaw ang pag-asa’t ligaya sa buhay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGWAWAGI",
+    "fileName": "Magwawagi (Kuya's Song 2023).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "PRE-CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CODA",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGWAWAGI"
+      },
+      {
+        "line": 3,
+        "text": "(6th song)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:35.741Z"
+}

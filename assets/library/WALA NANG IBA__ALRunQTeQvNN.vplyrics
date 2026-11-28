@@ -1,0 +1,122 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALA NANG IBA",
+    "lines": [
+      "WALA NG IBA",
+      "COMPOSED: Nov 14, 2015",
+      "",
+      "May kirot sa 'king puso",
+      "May lungkot sa buhay na ito",
+      "May paguusig at panunukso",
+      "Ama'y 'di kakayanin kung pababayaan Mo",
+      "",
+      "Ang buhay dito sa mundo",
+      "Tigib ng sakit at siphayo",
+      "Sa bawat luha na tumutulo",
+      "Tinatawag ko sa t'wina, ang banal na ngalan Mo",
+      "",
+      "Wala na ngang ibang maasahan pa",
+      "Kundi Ikaw aming Ama",
+      "Ang hirap ng puso't lahat ng pangamba",
+      "Sa 'Yong kamay Panginoon, itinitiwala",
+      "",
+      "Ito man ang naging palad",
+      "Kahit na laging hinahamak",
+      "Sa pangako Mo ay nanghahawak   ",
+      "Bagong langit mararating, sa awa Mo at paglingap",
+      "Wala na ngang ibang maasahan pa",
+      "Kundi Ikaw aming Ama",
+      "Ang hirap ng puso't lahat ng pangamba",
+      "Sa 'Yong kamay Panginoon, itinitiwala",
+      "",
+      "Ito man ang naging palad",
+      "Kahit na laging hinahamak",
+      "Sa pangako Mo ay nanghahawak   ",
+      "Bagong langit mararating, sa awa Mo at paglingap",
+      "Wala na ngang ibang maasahan pa",
+      "Kundi Ikaw aming Ama",
+      "Ang hirap ng puso't lahat ng pangamba",
+      "Sa 'Yong kamay Panginoon, itinitiwala",
+      "",
+      "Ito man ang naging palad",
+      "Kahit na laging hinahamak",
+      "Sa pangako Mo ay nanghahawak   ",
+      "Bagong langit mararating, sa awa Mo at paglingap",
+      "",
+      "Sa 'Yong kamay Panginoon, itinitiwala",
+      "Salamat Ama."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "WALA NANG IBA",
+    "fileName": "Wala ng Iba.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 24,
+        "text": "(Repeat Chorus 2x)",
+        "chorusCopiesInserted": 2,
+        "lyricLinesInserted": 16
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "WALA NG IBA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:55:43.887Z"
+}

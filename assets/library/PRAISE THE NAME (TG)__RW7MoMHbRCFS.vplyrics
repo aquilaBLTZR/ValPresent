@@ -1,0 +1,149 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PRAISE THE NAME (TG)",
+    "lines": [
+      "PRAISE THE NAME",
+      "",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "I.",
+      "This is the moment that we are waiting for",
+      "To give thanks and praises and glorify the Lord",
+      "With one triumphant music",
+      "His name let us adore",
+      "O come let us sing to the Lord",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "I.",
+      "This is the moment that we are waiting for",
+      "To give thanks and praises and glorify the Lord",
+      "With one triumphant music",
+      "His name let us adore",
+      "O come let us sing to the Lord",
+      "",
+      "",
+      "II.",
+      "Let us proclaim salvation to all men",
+      "And make His word known",
+      "And be heard across the whole land",
+      "His wondrous works endureth",
+      "In all the things He has done",
+      "So give thanks and praise to the One",
+      " ",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PRAISE THE NAME (TG)",
+    "fileName": "Praise The Name.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 19,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 13
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PRAISE THE NAME"
+      },
+      {
+        "line": 13,
+        "text": "I."
+      },
+      {
+        "line": 22,
+        "text": "II."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:50:33.249Z"
+}

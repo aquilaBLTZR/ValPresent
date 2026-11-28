@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANGGANG WAKAS",
+    "lines": [
+      "Hanggang Wakas",
+      "(ASOP 2006)",
+      "",
+      "Ala-alang kay tamis",
+      "Sa bawat araw ay ninanais",
+      "Ang puso ko'y nananabik",
+      "Sa araw ng Iyong pagbabalik",
+      "Dinadalangin ko sa Maykapal",
+      "Na kahit na anong sakit ako'y makapagtiis",
+      "Handa ako na maghintay upang sa 'Yoy di mawalay",
+      "Kahit ang buhay ko sa 'Yo iaalay",
+      "",
+      "Hindi ko na hinahangad",
+      "Kayamanan ng magulong mundong ito",
+      "Pagmamahal Mo lang ang tangi kong lakas",
+      "Sa puso'y kayamanan ko",
+      "Sa tuwing kasama Ka sa 'king pag-iisa",
+      "Walang katulad na ligaya ang nadarama",
+      "Panginoong Hesus puso'y 'wag biguin",
+      "Dalangin ko'y Iyong dingging",
+      "",
+      "Di ko na ninais pa ",
+      "pagibig ko'y mabaling sa iba",
+      "Dalangin ko oh Dios Ama",
+      "Sa buhay ko laging maghari Ka",
+      "Mula nang makilala Ka",
+      "Ngayon ay may pagasa na",
+      "Buhay walang hanggan",
+      "Sa awit na ito Ama ",
+      "ibig sa 'Yong ipadama",
+      "Hanggang wakas, ligaya ko'y purihin Ka",
+      "",
+      "Hindi ko na hinahangad",
+      "Kayamanan ng magulong mundong ito",
+      "Pagmamahal Mo lang ang tangi kong lakas",
+      "Sa puso'y kayamanan ko",
+      "Sa tuwing kasama Ka sa 'king pag-iisa",
+      "Walang katulad na ligaya ang aking nadarama",
+      "Panginoong Hesus puso'y 'wag biguin",
+      "Pasasalamat ko'y dingging",
+      "",
+      "Hindi ko na hinahangad",
+      "Kayamanan ng magulong mundong ito",
+      "Pagmamahal Mo lang ang tangi kong lakas",
+      "Sa puso'y kayamanan ko",
+      "Sa tuwing kasama Ka sa 'king pag-iisa",
+      "Walang katulad na ligaya ang aking nadarama",
+      "Panginoong Hesus puso'y 'wag biguin",
+      "Pasasalamat ko'y dingging",
+      "",
+      "Ikaw ang buhay ko",
+      "Lakas, talino at aking paggiliw",
+      "Umaasang Ikaw lang ang tangi kong pakamamahalin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HANGGANG WAKAS",
+    "fileName": "Hanggang Wakas - LYRICS.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 54,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "(ASOP 2006)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:01.525Z"
+}

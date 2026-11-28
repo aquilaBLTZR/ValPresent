@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASASALAMATAN (TG)",
+    "lines": [
+      "PASASALAMATAN",
+      "",
+      "Pasasalamatan naming nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag naming ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Papuring awit ay aalayan Ka, Ama",
+      "Buong kagalakan kami'y sumasamba",
+      "Ihahandog sa Iyo ingay ng kagalakan",
+      "Ihahayag namin ang Iyong kabutihan",
+      "\t    ",
+      "Pasasalamatan naming nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag naming ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Sa bawat oras maglilingkod sa'Yo Ama",
+      "Lahat ng saglit ay papupurihan Ka ",
+      "Hindi sapat ibayad ang buhay at kalakasan",
+      "Tanging handog sa Iyo ay pasalamatan",
+      "",
+      "Pasasalamatan naming nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag naming ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "Pasasalamatan naming nang walang hanggan",
+      "Pupurihin namin ang dakila Mong ngalan",
+      "Ihahayag naming ang Iyong kadakilaan",
+      "Hanggang wakas ng buhay pasasalamatan",
+      "",
+      "",
+      "Walang hanggan",
+      "Amen",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PASASALAMATAN (TG)",
+    "fileName": "Pasasalamatan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 14,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PASASALAMATAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 10,
+        "text": "Buong kagalakan kami'y sumasamba"
+      },
+      {
+        "line": 20,
+        "text": "Sa bawat oras maglilingkod sa'Yo Ama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:27.243Z"
+}

@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HAHANAPIN",
+    "lines": [
+      "HAHANAPIN",
+      "",
+      "",
+      "Hahanapin ang awa't kat'wiran",
+      "Hahanapin kahit saan pa man",
+      "Kahit ang hirap ay pagdaanan",
+      "Sa tulong Mo ay malalampasan",
+      "",
+      "Hahanapin ang aral na tunay",
+      "Hahanapin kat'wirang dalisay",
+      "At kahit ang lakas nami't buhay",
+      "Hanggang sa wakas sa 'Yo iaalay",
+      "",
+      "Kahit pa kami ay mangasaktan",
+      "Kahit usigin at kamuhian",
+      "Kahit na kami ay kasuklaman",
+      "Dahil kay Hesus, makakayanan",
+      "",
+      "Ang buhay kay hirap man sa t'wina",
+      "May sigla 'pagkat laging nar'yan Ka",
+      "Sa piling at kanlungan Mo, Ama",
+      "Ang buhay namin ay maligaya",
+      "",
+      "Ang buhay kahit na anong pait",
+      "Kailanman ay hindi mawawaglit",
+      "Pagibig Mo aming Amang giliw",
+      "Ang s'yang nagdulot ng tuwa't aliw",
+      "",
+      "",
+      "Kahit pa kami ay mangasaktan",
+      "Kahit usigin at kamuhian",
+      "Kahit na kami ay kasuklaman",
+      "Dahil kay Hesus, makakayanan",
+      "",
+      "Ang buhay kay hirap man sa t'wina",
+      "May sigla 'pagkat laging nar'yan Ka",
+      "Sa piling at kanlungan Mo, Ama",
+      "Ang buhay namin ay maligaya",
+      "",
+      "Ang buhay kahit na anong pait",
+      "Kailanman ay hindi mawawaglit",
+      "Pagibig Mo aming Amang giliw",
+      "Ang s'yang nagdulot ng tuwa't aliw",
+      "",
+      "Pagibig Mo aming Amang giliw",
+      "Ang s'yang nagdulot ng tuwa't aliw",
+      "Pasasalamat ay 'di magmamaliw",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HAHANAPIN",
+    "fileName": "Hahanapin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "(INSTRUMENTAL)",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HAHANAPIN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:36:18.988Z"
+}

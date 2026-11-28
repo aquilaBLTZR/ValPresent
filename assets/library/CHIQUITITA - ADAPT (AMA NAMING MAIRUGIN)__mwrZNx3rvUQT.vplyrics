@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "CHIQUITITA - ADAPT (AMA NAMING MAIRUGIN)",
+    "lines": [
+      "AMA NAMING MAIRUGIN",
+      "(Adaptation Chiquitita)",
+      "Lyrics by Bro. Boy Dimalanta",
+      "",
+      "I",
+      "Pasalamat ngayo'y dumatal",
+      "Ang bayan sa silanganan",
+      "Ang puso nami'y maligayang tunay",
+      "Maligayang aawitan",
+      "Pagpupuri ay walang hanggan",
+      "Aming alay sa Iyo ay pagdamutan",
+      "",
+      "Oh Hesus ko na mapagmahal",
+      "Pag-asa ng aming buhay",
+      "Paglingap mo'y kailangan naming tunay",
+      "Oh Hesus salamat sa 'Yo",
+      "Natuto ang murang puso ko",
+      "Ng aral dalisay na evangelio",
+      "",
+      "Oh Ama naming mairugin",
+      "Ay tulungan Mo na marating bagong Jerusalem",
+      "Ang ligaya'y makamtan",
+      "Pahirin Mo ang dusa namin at panimdim",
+      "Kapatid ko'y magtumibay",
+      "Sa aral ay huwag bibitaw hanggang kamatayan",
+      "",
+      "II",
+      "Umasa tayong tanan",
+      "Kaligtasan ay ating tiyak na makakamtan",
+      "Sa langit na Paraiso",
+      "Tunay na kaligayahan",
+      "",
+      "Oh Hesus ko na mapagmahal",
+      "Pag-asa ng aming buhay",
+      "Paglingap mo'y kailangan naming tunay",
+      "Oh Hesus salamat sa 'Yo",
+      "Natuto ang murang puso ko",
+      "Ng aral dalisay na evangelio",
+      "",
+      "Oh Ama naming mairugin",
+      "Ay tulungan Mo na marating bagong Jerusalem",
+      "Ang ligaya'y makamtan",
+      "Pahirin Mo ang dusa namin at panimdim",
+      "Kapatid ko'y magtumibay",
+      "Sa aral ay huwag bibitaw hanggang kamatayan",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "CHIQUITITA - ADAPT (AMA NAMING MAIRUGIN)",
+    "fileName": "Chiquitita - adapt (Ama Naming Mairugin).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMA NAMING MAIRUGIN"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Chiquitita)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 29,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:49.005Z"
+}

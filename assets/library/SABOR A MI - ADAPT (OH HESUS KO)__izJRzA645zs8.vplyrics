@@ -1,0 +1,156 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SABOR A MI - ADAPT (OH HESUS KO)",
+    "lines": [
+      "OH HESUS KO",
+      "(Adaptation Sabor A Mi)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Pag-ibig na sa puso'y naramdaman",
+      "Ay hindi maglalaho kailan pa man",
+      "Tunay na pagmamahal",
+      "Lagi kong iaalay, gabi't araw",
+      "",
+      "II",
+      "Pangako'y 'di maaagaw ng iba",
+      "Ang aking buong puso't kaluluwa",
+      "Hanggang sa walang hanggan",
+      "Laging iibigin Ka aking Sinta",
+      "",
+      "Oh Hesus ko",
+      "Ingatan Mo",
+      "Puso kong nabubuhay dahil sa 'Yo",
+      "H'wag Mo sanang pabayaan",
+      "Na ako ay mahiwalay sa Iyo",
+      "",
+      "III",
+      "Pangakong 'di maaagaw ng iba",
+      "Ang aking buong puso't kaluluwa",
+      "Hanggang sa walang hanggan",
+      "Laging iibigin Ka aking Sinta",
+      "",
+      "",
+      "III",
+      "Pangakong 'di maaagaw ng iba",
+      "Ang aking buong puso't kaluluwa",
+      "Hanggang sa walang hanggan",
+      "Laging iibigin Ka aking Sinta",
+      "",
+      "Oh Hesus ko",
+      "Ingatan Mo",
+      "Puso kong nabubuhay dahil sa 'Yo",
+      "H'wag Mo sanang pabayaan",
+      "Na ako ay mapawalay sa Iyo",
+      "",
+      "III",
+      "Pangakong 'di maaagaw ng iba",
+      "Ang aking buong puso't kaluluwa",
+      "Hanggang sa walang hanggan",
+      "Laging iibigin Ka aking Sinta",
+      "",
+      "Hanggang sa walang hanggan",
+      "Laging iibigin Ka, aking Sinta",
+      "Aking Sinta"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "SABOR A MI - ADAPT (OH HESUS KO)",
+    "fileName": "Sabor A Mi - adapt (Oh Hesus Ko).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "Chorus 1",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "Instrumental",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "Chorus 2",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "OH HESUS KO"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Sabor A Mi)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 24,
+        "text": "III"
+      },
+      {
+        "line": 32,
+        "text": "III"
+      },
+      {
+        "line": 45,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:48.419Z"
+}

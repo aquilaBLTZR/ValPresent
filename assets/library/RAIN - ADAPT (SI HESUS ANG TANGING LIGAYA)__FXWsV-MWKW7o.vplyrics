@@ -1,0 +1,73 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "RAIN - ADAPT (SI HESUS ANG TANGING LIGAYA)",
+    "lines": [
+      "Kristo Hesus ako ay sumasamo",
+      "alipin Mong nalulumbay",
+      "pusong lugmok sa kalungkutan",
+      "sa salang taglay sa buhay",
+      "",
+      "Ikaw ang tanging ligaya",
+      "ng puso kong nalulumbay",
+      "sa buhay koy kalasag Ka",
+      "pag-asa ng kaluluwa",
+      "kaya akoy lumuluhog",
+      "oh Hesus kong sinta",
+      "Ingatan MO ako sagipin sa dusa",
+      "",
+      "at sa wakas nakikiusap SAYO",
+      "alalahanin MO ako",
+      "Sa bayan MO na paraiso",
+      "Marapatin MO HESUS ko"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "RAIN - ADAPT (SI HESUS ANG TANGING LIGAYA)",
+    "fileName": "Rain - adapt (Si Hesus ang Tanging Ligaya).txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:43.391Z"
+}

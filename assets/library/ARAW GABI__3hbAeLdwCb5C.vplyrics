@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ARAW GABI",
+    "lines": [
+      "ARAW GABI",
+      "Kuya Daniel Razon",
+      "",
+      "Verse1 ",
+      "Ang pagkabalisay ‘di magdadagdag ",
+      "Buhay na hiram Siya ang may hawak",
+      "Pagtibayin ang tiwala sa Amang liyag",
+      "Sa Kanyang pangako, Siya'y laging tapat",
+      "",
+      "",
+      "Tayo’y higit kaysa ibon sa langit",
+      "Pag-ibig Niya sa’tin  ay ‘di malirip",
+      "‘Wag magalinlangan na laging lumapit",
+      "Ating pagtagpuin ang tuhod at sahig",
+      "",
+      "Araw, gabi tayo’y manalangin",
+      "Buhay, kapalaran ihabilin",
+      "Ating pangamba’t mga suliranin",
+      "Ilagak na lahat sa Amang mahabagin",
+      "",
+      "",
+      "Laging nakabukas",
+      "Ang Kanyang pandinig",
+      "Kung dumadaing mga iniibig",
+      "Hindi ka iiwan kapag nagigipit",
+      "Kung manghahawak ng buong higpit",
+      "",
+      "Araw gabi, (araw, gabi ,manalangin)",
+      "Araw gabi, (tayo ay manalangin)",
+      "sa Amang mahabagin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ARAW GABI",
+    "fileName": "Araw Gabi.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "Verse ll",
+        "type": "section heading"
+      },
+      {
+        "line": 17,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "Verse lll",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ARAW GABI"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:45.304Z"
+}

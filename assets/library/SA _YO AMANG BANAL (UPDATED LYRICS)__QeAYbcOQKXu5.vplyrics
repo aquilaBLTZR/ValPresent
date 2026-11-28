@@ -1,0 +1,162 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA 'YO AMANG BANAL (UPDATED LYRICS)",
+    "lines": [
+      "SA ’YO AMANG BANAL",
+      "",
+      "Sa isip naming lagi Kang laman, oh Giliw",
+      "At tanging sa Iyo lamang laan aming puso",
+      "Aming aawitin ang pagibig Mong dakila't kay tamis",
+      "Na S’yang nagdulot ng pagasa, liwanag at ligaya",
+      "Sa buhay namin ay sandigan ka",
+      "",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "",
+      "Maliit na tinig na sumisigaw ng pagpuri sa 'Yo",
+      "Sa ’Yo lamang at ‘di kaninoman",
+      "Sa ’Yo lamang walang hanggan",
+      "Sa ’Yo, Amang Banal",
+      "",
+      "",
+      "Sa puso nami'y laging may tibok oh giliw",
+      "At tanging Ngalan Mo lamang aming sasambahin",
+      "Himig ng pagibig na sa ’Yong awit din unang narinig",
+      "kami'y magpupuri walang makakapigil sa pagluwalhati sa 'Yong aming ihahatid... ahhh",
+      "",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "",
+      "Maliit na tinig na sumisigaw ng pagpuri sa 'Yo",
+      "Sa ’Yo lamang at ‘di kaninoman",
+      "Sa ’Yo lamang walang hanggan",
+      "Sa ’Yo, Amang Banal",
+      "",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "",
+      "Maliit na tinig na sumisigaw ng pagpuri sa 'Yo",
+      "Sa ’Yo lamang at ‘di kaninoman",
+      "Sa ’Yo lamang walang hanggan",
+      "Sa ’Yo, Amang Banal",
+      "",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "",
+      "Maliit na tinig na sumisigaw ng pagpuri sa 'Yo",
+      "Sa ’Yo lamang at ‘di kaninoman",
+      "Sa ’Yo lamang walang hanggan",
+      "Sa ’Yo, Amang Banal",
+      "",
+      "",
+      "IKAW ANG S'YANG PAG-ASA",
+      "Walang hanggang ligaya",
+      "",
+      "IKAW ANG S'YANG PAG-ASA",
+      "Walang hanggang ligaya",
+      "",
+      "IKAW ANG S'YANG PAG-ASA",
+      "Walang hanggang ligaya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "SA 'YO AMANG BANAL (UPDATED LYRICS)",
+    "fileName": "SA 'YO AMANG BANAL (UPDATED).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 60,
+        "text": "CODA ",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SA ’YO AMANG BANAL"
+      },
+      {
+        "line": 61,
+        "text": "IKAW ANG S'YANG PAG-ASA"
+      },
+      {
+        "line": 64,
+        "text": "IKAW ANG S'YANG PAG-ASA"
+      },
+      {
+        "line": 67,
+        "text": "IKAW ANG S'YANG PAG-ASA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:25.480Z"
+}

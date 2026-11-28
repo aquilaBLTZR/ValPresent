@@ -1,0 +1,197 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG HUMATOL",
+    "lines": [
+      "IKAW ANG HUMATOL",
+      "",
+      "",
+      "Sa panahong ating kinabubuhayan",
+      "Samu't-saring usap-usapang napapakinggan",
+      "Sabi rito't, sabi don, iba't-ibang kuro",
+      "Magkakaibang panig 'di magkasundo",
+      "",
+      "Ngunit nasa 'yo ang pagpapasya",
+      "Piliin ang ganang kaaya-aya",
+      "",
+      "Ikaw ang humatol sa 'yong naririnig",
+      "Sa 'yong nakikita, ikaw ang mag-isip",
+      "Iyong pakanasain ang lalong mabuti",
+      "Ang katotohana'y iyong hanapin",
+      "",
+      "Ang pang-unawa'y ating gamitin",
+      "Wala namang mawawala kung ating subukin",
+      "Ang lahat ng mga bagay kung ating pag-aralan",
+      "Para sa 'tin din namang ang ating gagawin",
+      "",
+      "Ngunit nasa 'yo ang pagpapasya",
+      "Piliin ang ganang kaaya-aya",
+      "",
+      "Ikaw ang humatol sa 'yong naririnig",
+      "Sa 'yong nakikita, ikaw ang mag-isip",
+      "Iyong pakanasain ang lalong mabuti",
+      "Ang katotohana'y iyong hanapin",
+      "",
+      "Ikaw ang humatol sa 'yong naririnig",
+      "Sa 'yong nakikita, ikaw ang mag-isip",
+      "Iyong pakanasain ang lalong mabuti",
+      "Ang katotohana'y iyong hanapin",
+      "",
+      "Iyong pakanasain ang lalong mabuti",
+      "Ang katotohana'y iyong hanapin",
+      "",
+      "Ang katotohana'y iyong hanapin",
+      "",
+      "",
+      "Ikaw ang humatol",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "IKAW ANG HUMATOL",
+    "fileName": "Ikaw ang Humatol.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "IKAW ANG HUMATOL"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Samu't-saring usap-usapang napapakinggan"
+      },
+      {
+        "line": 6,
+        "text": "Sabi rito't, sabi don, iba't-ibang kuro"
+      },
+      {
+        "line": 7,
+        "text": "Magkakaibang panig 'di magkasundo"
+      },
+      {
+        "line": 9,
+        "text": "Ngunit nasa 'yo ang pagpapasya"
+      },
+      {
+        "line": 13,
+        "text": "Ikaw ang humatol sa 'yong naririnig"
+      },
+      {
+        "line": 14,
+        "text": "Sa 'yong nakikita, ikaw ang mag-isip"
+      },
+      {
+        "line": 16,
+        "text": "Ang katotohana'y iyong hanapin"
+      },
+      {
+        "line": 18,
+        "text": "Ang pang-unawa'y ating gamitin"
+      },
+      {
+        "line": 21,
+        "text": "Para sa 'tin din namang ang ating gagawin"
+      },
+      {
+        "line": 23,
+        "text": "Ngunit nasa 'yo ang pagpapasya"
+      },
+      {
+        "line": 27,
+        "text": "Ikaw ang humatol sa 'yong naririnig"
+      },
+      {
+        "line": 28,
+        "text": "Sa 'yong nakikita, ikaw ang mag-isip"
+      },
+      {
+        "line": 30,
+        "text": "Ang katotohana'y iyong hanapin"
+      },
+      {
+        "line": 33,
+        "text": "Ikaw ang humatol sa 'yong naririnig"
+      },
+      {
+        "line": 34,
+        "text": "Sa 'yong nakikita, ikaw ang mag-isip"
+      },
+      {
+        "line": 36,
+        "text": "Ang katotohana'y iyong hanapin"
+      },
+      {
+        "line": 39,
+        "text": "Ang katotohana'y iyong hanapin"
+      },
+      {
+        "line": 41,
+        "text": "Ang katotohana'y iyong hanapin"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:08:42.815Z"
+}

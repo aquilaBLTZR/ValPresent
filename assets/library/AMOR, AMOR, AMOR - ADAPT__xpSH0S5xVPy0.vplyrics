@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMOR, AMOR, AMOR - ADAPT",
+    "lines": [
+      "AMOR, AMOR, AMOR",
+      "(Adaptation)",
+      "Lyrics by Bro. Boy Dimalanta",
+      "",
+      "Amang mapagmahal",
+      "Ikaw lamang ang pag-asa",
+      "Ng aming buhay",
+      "Kami’y kaawaan",
+      "Iligtas Mo sa siphayo at kasawian",
+      "",
+      "KORO",
+      "Munting nakayana'y Iyong pagdamutan",
+      "Galing sa 'ming puso",
+      "Na nagpaparangal",
+      "Laging aawitan",
+      "Banal Mong pangalan",
+      "Magpahanggang doon",
+      "Sa langit na bayan",
+      "",
+      "Nagpapasalamat",
+      "Kahit kami'y alibugha'y",
+      "Iyong hinirang",
+      "Di mapapantayan",
+      "Ang 'Yong wagas na pag-ibig",
+      "Sa 'Yong hinirang",
+      "",
+      "KORO",
+      "Munting nakayana'y Iyong pagdamutan",
+      "Galing sa 'ming puso",
+      "Na nagpaparangal",
+      "Laging aawitan",
+      "Banal Mong pangalan",
+      "Magpahanggang doon",
+      "Sa langit na bayan",
+      "",
+      "Amang banal"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "AMOR, AMOR, AMOR - ADAPT",
+    "fileName": "Amor, Amor, Amor - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 36,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMOR, AMOR, AMOR"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 11,
+        "text": "KORO"
+      },
+      {
+        "line": 27,
+        "text": "KORO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:15.336Z"
+}

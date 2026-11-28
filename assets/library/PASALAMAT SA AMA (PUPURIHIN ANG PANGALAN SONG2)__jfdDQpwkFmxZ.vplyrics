@@ -1,0 +1,179 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT SA AMA (PUPURIHIN ANG PANGALAN SONG2)",
+    "lines": [
+      "PASALAMAT SA AMA (Song 2)",
+      "",
+      "Kami'y nagpapasalamat\t",
+      "Ng aming buong puso",
+      "Sa harap ng mga Dios ay mag-aawitan",
+      "Sa 'Yo lamang ang lahat ng kapurihan",
+      "",
+      "Pupurihin ang pangalan, magpakailan-kailanman",
+      "Aawitin ang kat'wiran at mga kabutihan",
+      "Aming ihahandog sa 'Yo ang hain ng pasalamat",
+      "At tatawag kami sa ngalan ng Panginoon",
+      "",
+      "Tayo ay magka-ingay ng buong kagalakan",
+      "Maligayang mangag-lingkod sa Panginoon",
+      "Magsilapit sa harap N'ya na may awitan",
+      "",
+      "Pupurihin ang pangalan, magpakailan-kailanman",
+      "Aawitin ang kat'wiran at mga kabutihan",
+      "Aming ihahandog sa 'Yo ang hain ng pasalamat",
+      "At tatawag kami sa ngalan ng Panginoon",
+      "",
+      "Dito sa mga pulo ng silanganan",
+      "Kami'y magpupuri sa banal Mong Pangalan",
+      "Ang buong Iglesia ay nag-aawitan",
+      "Para lang sa 'Yo Ama",
+      "",
+      "At kami'y magpupuri sa tunog ng pakakak",
+      "Magpupuring may salterio at saka alpha",
+      "Pandereta, may sayaw pa, kawad at plauta",
+      "",
+      "Pupurihin ang pangalan, magpakailan-kailanman",
+      "Aawitin ang kat'wiran at mga kabutihan",
+      "Aming ihahandog sa 'Yo ang hain ng pasalamat",
+      "At tatawag kami sa ngalan ng Panginoon",
+      "",
+      "Pupurihin ang pangalan, magpakailan-kailanman",
+      "Aawitin ang kat'wiran at mga kabutihan",
+      "Aming ihahandog sa 'Yo ang hain ng pasalamat",
+      "At tatawag kami sa ngalan ng Panginoon",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PASALAMAT SA AMA (PUPURIHIN ANG PANGALAN SONG2)",
+    "fileName": "Pasalamat Sa Ama (Song2).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Kami'y nagpapasalamat\t"
+      },
+      {
+        "line": 6,
+        "text": "Sa 'Yo lamang ang lahat ng kapurihan"
+      },
+      {
+        "line": 10,
+        "text": "Aawitin ang kat'wiran at mga kabutihan"
+      },
+      {
+        "line": 11,
+        "text": "Aming ihahandog sa 'Yo ang hain ng pasalamat"
+      },
+      {
+        "line": 16,
+        "text": "Magsilapit sa harap N'ya na may awitan"
+      },
+      {
+        "line": 20,
+        "text": "Aawitin ang kat'wiran at mga kabutihan"
+      },
+      {
+        "line": 21,
+        "text": "Aming ihahandog sa 'Yo ang hain ng pasalamat"
+      },
+      {
+        "line": 26,
+        "text": "Kami'y magpupuri sa banal Mong Pangalan"
+      },
+      {
+        "line": 28,
+        "text": "Para lang sa 'Yo Ama"
+      },
+      {
+        "line": 30,
+        "text": "At kami'y magpupuri sa tunog ng pakakak"
+      },
+      {
+        "line": 36,
+        "text": "Aawitin ang kat'wiran at mga kabutihan"
+      },
+      {
+        "line": 37,
+        "text": "Aming ihahandog sa 'Yo ang hain ng pasalamat"
+      },
+      {
+        "line": 42,
+        "text": "Aawitin ang kat'wiran at mga kabutihan"
+      },
+      {
+        "line": 43,
+        "text": "Aming ihahandog sa 'Yo ang hain ng pasalamat"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:24.441Z"
+}

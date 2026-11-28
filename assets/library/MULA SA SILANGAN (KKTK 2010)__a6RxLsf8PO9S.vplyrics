@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MULA SA SILANGAN (KKTK 2010)",
+    "lines": [
+      "MULA SA SILANGAN ",
+      "",
+      "Kami ay may galak na nagpapasalamat ",
+      "Handog ang lakas, lakip ng pagpupuyat ",
+      "Habang naghihintay ng dakilang araw",
+      "Nananabik itong pusong mukha Mo'y matanaw",
+      "",
+      "Aming ihahandog bunga ng mga labi",
+      "Sa hating-gabi, babangon at magpupuri",
+      "Gaya ng naghihintay upang masilayan",
+      "Ningning ng tala sa pagbubukang liwaway ",
+      "",
+      "Mula sa silangan, hanggang sa kanluran",
+      "Tinipon Mo kami, tinatag aming kapisanan",
+      "Hinango mula sa dilim nitong sanglibutan",
+      "Mula sa silangan, hanggang sa kanluran ",
+      "Kami'y maghahandog ng haing pasalamat",
+      "Sa Iyo na Makapangyarihan sa lahat",
+      "",
+      "Kami'y nagagalak sa aral Mong dakila",
+      "Walang pagod sa pagtupad at sa pagtalima",
+      "Nananabik itong pusong may pag-asa",
+      "Sa pagbabalik ng mangangaral naming sinisinta",
+      "",
+      "Mula sa silangan, hanggang sa kanluran",
+      "Tinipon Mo kami, tinatag aming kapisanan",
+      "Hinango mula sa dilim nitong sanglibutan",
+      "Mula sa silangan, hanggang sa kanluran ",
+      "Kami'y maghahandog ng haing pasalamat",
+      "Sa Iyo na Makapangyarihan sa lahat",
+      "",
+      "Dakila Ka, O Dios, wala ngang papantay",
+      "Sa pag-ibig Mo Amang sakdal, madalisay",
+      "Upang kaming lahat ay mangagbagong tunay",
+      "At makasama sa walang hanggang buhay",
+      "",
+      "Mula sa silangan, hanggang sa kanluran",
+      "Tinipon Mo kami, tinatag aming kapisanan",
+      "Hinango mula sa dilim nitong sanglibutan",
+      "Mula sa silangan, hanggang sa kanluran ",
+      "Kami'y maghahandog ng haing pasalamat",
+      "Sa Iyo na Makapangyarihan sa lahat",
+      "",
+      "Sa Iyo na Makapangyarihan sa lahat",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MULA SA SILANGAN (KKTK 2010)",
+    "fileName": "Mula sa Silangan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MULA SA SILANGAN "
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:59.648Z"
+}

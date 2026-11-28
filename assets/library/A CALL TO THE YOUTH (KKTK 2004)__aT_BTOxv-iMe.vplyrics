@@ -1,0 +1,187 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A CALL TO THE YOUTH (KKTK 2004)",
+    "lines": [
+      "A CALL TO THE YOUTH",
+      "",
+      "I",
+      "In this world of darkness all that we can see",
+      "People fighting people broken families",
+      "",
+      "II",
+      "People running to and fro unsure of where to go",
+      "They forgot there is one thing that they need to know",
+      "",
+      "There is God the one that people need",
+      "So He commanded us to tell the world what we've received",
+      "",
+      "We are the chosen one to bring God's loving care",
+      "In this world where every wrong seems right",
+      "And people in despair",
+      "O man of God, the youth for Christ arise and use your strength",
+      "Let us lend a helping hand",
+      "And together now we will make the world understand",
+      "That there is God the only hope of man",
+      "",
+      "III",
+      "Let us then be thankful to the Lord our God",
+      "For He came and saved us and gave us hope and love",
+      "",
+      "IV",
+      "Now let us remember there is a job to do",
+      "Let all the youth within His Church help to spread the good news",
+      "",
+      "There is God the one that people need",
+      "And He commanded us to tell the world what we've received",
+      "",
+      "We are the chosen one to bring God's loving care",
+      "In this world where every wrong seems right",
+      "And people in despair",
+      "O man of God, the youth for Christ arise and use your strength",
+      "Let us lend a helping hand",
+      "And together now we will make the world understand",
+      "That there is God the only hope of man",
+      "",
+      "We are the salt and the light of this world",
+      "So make the people see",
+      "God is all we need",
+      "If they would just believe",
+      "",
+      "We are the chosen one to bring God's loving care",
+      "In this world where every wrong seems right",
+      "And people in despair",
+      "O man of God, the youth for Christ arise and use your strength",
+      "Let us lend a helping hand",
+      "And together now we will make the world understand",
+      "That there is God the only hope of man",
+      "",
+      "(We are the chosen one to bring God's loving care)",
+      "In this world where every wrong seems right",
+      "And people in despair",
+      "O man of God, the youth for Christ arise and use your strength",
+      "Let us lend a helping hand",
+      "And together now we will make the world understand",
+      "That there is God the only hope of man",
+      "",
+      "That there is God the only hope of man",
+      "",
+      "Of man",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "A CALL TO THE YOUTH (KKTK 2004)",
+    "fileName": "A Call To The Youth (KKTK 2004).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 60,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 71,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "A CALL TO THE YOUTH"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 7,
+        "text": "II"
+      },
+      {
+        "line": 24,
+        "text": "III"
+      },
+      {
+        "line": 28,
+        "text": "IV"
+      },
+      {
+        "line": 61,
+        "text": "(We are the chosen one to bring God's loving care)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:30:24.471Z"
+}

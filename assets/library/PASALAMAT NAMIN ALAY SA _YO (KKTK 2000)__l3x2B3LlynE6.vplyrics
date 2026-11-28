@@ -1,0 +1,137 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NAMIN ALAY SA 'YO (KKTK 2000)",
+    "lines": [
+      "PASALAMAT NAMIN ALAY SA ‘YO",
+      "",
+      "I",
+      "Oh aming Ama kami ay nagagalak na tunay",
+      "‘Pagka’t binago’t binigyang kulay ang aming buhay",
+      "Inalis Mo sa sanlibutan at madlang kalayawan",
+      "At binago kaming lubusan",
+      "",
+      "II",
+      "Dating pagkatao’y binihis Mo ng Iyong kat’wiran",
+      "Nilimot Mo at nilinis Mo ang madlang kasalanan",
+      "Kaya’t umaawit sa ‘Yo ng papuring alay",
+      "At walang hanggang pag-ibig na tunay",
+      "",
+      "Oh anong ligaya ng aming mga puso",
+      "‘Pagka’t ito ang araw ng pag-aalay sa ‘Yo",
+      "Ipagdiriwang ng kapatiran pasalamat na handog",
+      "Pasalamat namin alay sa ‘Yo",
+      "",
+      "III",
+      "Kami’y nangangakong maglilingkod hanggang kawakasan",
+      "Lakas at buhay at ang kaalaman sa Iyo ilalaan",
+      "Pakakasangkapan sa ‘Yo ng walang alinlangan",
+      "Hanggang sa sapitin ang walang hanggan",
+      "",
+      "Oh anong ligaya ng aming mga puso",
+      "‘Pagka’t ito ang araw ng pag-aalay sa ‘Yo",
+      "Ipagdiriwang ng kapatiran pasalamat na handog",
+      "Pasalamat namin alay sa ‘Yo",
+      "",
+      "Sana sa piling Mo’y h’wag mawalay",
+      "Sumaiyo na magpakailan pa man",
+      "",
+      "Oh anong ligaya ng aming mga puso",
+      "‘Pagka’t ito ang araw ng pag-aalay sa ‘Yo",
+      "Ipagdiriwang ng kapatiran pasalamat na handog",
+      "",
+      "Pasalamat namin",
+      "Pasalamat namin",
+      "Pasalamat namin",
+      "Alay sa ‘Yo",
+      "Alay sa ‘Yo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PASALAMAT NAMIN ALAY SA 'YO (KKTK 2000)",
+    "fileName": "PASALAMAT NAMIN ALAY SA ‘YO.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 21,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:15:05.638Z"
+}

@@ -1,0 +1,95 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TOO YOUNG - ADAPT (MANANATILING MATIBAY)",
+    "lines": [
+      "MANANATILING MATIBAY",
+      "(Tune: Too Young)",
+      "",
+      "Mananatiling matibay",
+      "Ang pananalig kong tunay",
+      "Pagtitiwala ko’y walang alinlangan",
+      "Iglesia ng Dios katotohanan",
+      "",
+      "At dito’y buhay alay ko",
+      "Sa paglilingkod kay Kristo",
+      "Hanggang sumaparaiso",
+      "Ay ‘di hihiwalay dito",
+      "",
+      "Pagtitiwala ko’y walang alinlangan",
+      "Iglesia ng Dios katotohanan",
+      "",
+      "At dito’y buhay alay ko",
+      "Sa paglilingkod kay Kristo",
+      "Hanggang sumaparaiso",
+      "Ay ‘di na magbabago",
+      "",
+      "Hanggang suma paraiso",
+      "Ay ‘di na magbabago",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "TOO YOUNG - ADAPT (MANANATILING MATIBAY)",
+    "fileName": "Too Young - adapt (Ang Pananalig Kong Tunay).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 22,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MANANATILING MATIBAY"
+      },
+      {
+        "line": 2,
+        "text": "(Tune: Too Young)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:02:59.309Z"
+}

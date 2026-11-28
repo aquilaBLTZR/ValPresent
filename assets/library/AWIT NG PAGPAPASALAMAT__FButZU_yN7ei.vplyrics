@@ -1,0 +1,148 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPAPASALAMAT",
+    "lines": [
+      "AWIT NG PAGPAPASALAMAT",
+      "",
+      "",
+      "Ika'y aalayan ng pasasalamat",
+      "Kami'y magdiriwang aawit ang lahat",
+      "Magpupuring walang hanggan",
+      "Tanging sa banal Mong pangalan",
+      "Hanggang wakas nitong buhay",
+      "",
+      "Hindi lilimutin magpakailan pa man",
+      "Ang 'Yong kabutihan sa 'ming walang hanggan",
+      "Iibigin naming wagas",
+      "Ang pagmamahal 'di kukupas",
+      "Hanggang langit na 'Yong Bayan",
+      "",
+      "Maligayang umaawit itong kapatiran",
+      "Buong siglang nagpupugay sa katotohanan",
+      "Sa Iyo ang lahat ng karangalan at kapurihan",
+      "O Amang banal",
+      "",
+      "Sa paraiso Mong anong sakdal, inam",
+      "Ang kalungkutan ganap nang naparam",
+      "Doon ay walang kamatayan",
+      "Lahat ng hirap lulunasan",
+      "Ligaya'y 'di magwawakas",
+      "",
+      "Maligayang umaawit itong kapatiran",
+      "Buong siglang nagpupugay sa katotohanan",
+      "Sa Iyo ang lahat ng karangalan at kapurihan",
+      "O Amang banal",
+      "",
+      "Maligayang umaawit itong kapatiran",
+      "Buong siglang nagpupugay sa katotohanan",
+      "Sa Iyo ang lahat ng karangalan at kapurihan",
+      "O Amang banal",
+      "",
+      "O Amang banal",
+      "O Amang banal",
+      "O Amang banal",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "AWIT NG PAGPAPASALAMAT",
+    "fileName": "Awit ng Pagpapasalamat.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NG PAGPAPASALAMAT"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Ika'y aalayan ng pasasalamat"
+      },
+      {
+        "line": 5,
+        "text": "Kami'y magdiriwang aawit ang lahat"
+      },
+      {
+        "line": 11,
+        "text": "Ang 'Yong kabutihan sa 'ming walang hanggan"
+      },
+      {
+        "line": 13,
+        "text": "Ang pagmamahal 'di kukupas"
+      },
+      {
+        "line": 14,
+        "text": "Hanggang langit na 'Yong Bayan"
+      },
+      {
+        "line": 26,
+        "text": "Ligaya'y 'di magwawakas"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:04:43.821Z"
+}

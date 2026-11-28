@@ -1,0 +1,161 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BUILD ME UP, BUTTERCUP - ADAPT",
+    "lines": [
+      "BUILD ME UP, BUTTERCUP",
+      "(Adaptation)",
+      "",
+      "Magpapasalamat, aawit sa Dios at maghahandog",
+      "Ng PAGPUPURI NG BUONG BAYAN",
+      "Iaalay naming may buong galak",
+      "Kami’y samahan",
+      "Halina (halina) at atin ngang alayan",
+      "Ang ating Dios na Ama",
+      "Tayo na (tayo na) purihin Siya, ating Dios Ama",
+      "",
+      "Salamat sa Dios kami nakakilala",
+      "Ng aral walang kamalian",
+      "Ang tanging alay nami’y pasalamatan",
+      "Ihandog buong kaya’t lakas",
+      "",
+      "(Hey, hey, hey) Kaya kami nagsasaya",
+      "(Hey, hey, hey) Hindi kami papipigil pa sa",
+      "(Hey, hey, hey) Kaninoman",
+      "Iaalay namin ang aming handog, Ooh..",
+      "",
+      "Magpapasalamat, aawit sa Dios at maghahandog",
+      "Ng PAGPUPURI NG BUONG BAYAN",
+      "Iaalay naming may buong galak",
+      "Kami’y samahan",
+      "Halina (halina) at atin ngang alayan",
+      "Ang ating Dios na Ama",
+      "Tayo na (tayo na) purihin Siya, ating Dios Ama",
+      "",
+      "",
+      "Tinawag kami mula sa kasalanan",
+      "Binago aming kaluluwa",
+      "Ang puso nami’y natutuwa sapagka't",
+      "Hinango sa pagkakasala",
+      "",
+      "(Hey, hey, hey) Kaya kami nagsasaya",
+      "(Hey, hey, hey) Hindi kami papipigil pa sa",
+      "(Hey, hey, hey) Kaninoman",
+      "Iaalay namin ang aming handog, Ooh..",
+      "",
+      "Magpapasalamat, aawit sa Dios at maghahandog",
+      "Ng PAGPUPURI NG BUONG BAYAN",
+      "Iaalay naming may buong galak",
+      "Kami’y samahan",
+      "Halina (halina) at atin ngang alayan",
+      "Ang ating Dios na Ama",
+      "Tayo na (tayo na) purihin Siya, ating Dios Ama",
+      "",
+      "",
+      "Oohh…",
+      "Halina at atin ngang alayan, ang ating Dios na Ama",
+      "Tayo na (tayo na) Purihin Siya",
+      "Ating Dios Ama",
+      "",
+      "Tayo na (tayo na) Purihin Siya",
+      "Ating Dios Ama",
+      "",
+      "Tayo na (tayo na) Purihin Siya",
+      "Ating Dios Ama",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "BUILD ME UP, BUTTERCUP - ADAPT",
+    "fileName": "Build me up, Buttercup - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 13,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 56,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "BUILD ME UP, BUTTERCUP"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:39.726Z"
+}

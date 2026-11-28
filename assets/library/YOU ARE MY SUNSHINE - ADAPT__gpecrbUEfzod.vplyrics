@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "YOU ARE MY SUNSHINE - ADAPT",
+    "lines": [
+      "YOU ARE MY SUNSHINE",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Malaong araw sa kadiliman",
+      "At mahimbing na nahihimlay",
+      "Walang pag-asa sa aking buhay",
+      "Hanggang sa dumating Ikaw",
+      "",
+      "Ika’y liwanag na nasilayan",
+      "Ngayo’y aking sinusundan",
+      "Sa kadiliman aking patnubay",
+      "Ligaya sa kalungkutan",
+      "",
+      "Hinding-hindi na hihiwalay pa",
+      "Mananatiling kasama",
+      "Sa madlang hirap at sa ginhawa",
+      "Hesus ko’y Iyong isama",
+      "",
+      "Sa Paraisong aking pangarap",
+      "Bigyang pag-asa ang palad",
+      "Kahit sa sulok hindi man dapat",
+      "Ang ligaya ko ay sapat",
+      "",
+      "",
+      "Malaong araw sa kadiliman",
+      "At mahimbing na nahihimlay",
+      "Walang pag-asa sa aking buhay",
+      "Hanggang sa dumating Ikaw",
+      "",
+      "Ika'y liwanag na nasilayan",
+      "Ngayo'y aking sinusundan",
+      "Sa kadiliman aking patnubay",
+      "Ligaya sa kalungkutan",
+      "",
+      "Hinding-hindi na hihiwalay pa",
+      "Mananatiling kasama",
+      "Sa madlang hirap at sa ginhawa",
+      "Hesus ko’y Iyong isama",
+      "",
+      "Sa Paraisong aking pangarap",
+      "Bigyang pag-asa ang palad",
+      "Kahit sa sulok hindi man dapat",
+      "Ang ligaya ko ay sapat",
+      "",
+      "Ang ligaya ko ay sapat",
+      "Ang ligaya ko ay sapat",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "YOU ARE MY SUNSHINE - ADAPT",
+    "fileName": "You Are My Sunshine - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 25,
+        "text": "Instrumental",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "YOU ARE MY SUNSHINE"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:22.744Z"
+}

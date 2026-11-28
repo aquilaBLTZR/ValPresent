@@ -1,0 +1,157 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-AGAW",
+    "lines": [
+      "   PAG-AGAW",
+      "",
+      "May isang libong taon",
+      "Na darating na panahon",
+      "May sigaw, may tinig",
+      "May tunog ng pakakak",
+      "",
+      "Mga patay mabubuhay",
+      "Kasama ng buhay sa Panginoon",
+      "Aagawin, sasalubong",
+      "Pagdating ng Panginoon",
+      "",
+      "Tayo nang sumalubong",
+      "Sa ating Panginoon",
+      "At maghahari, hahatol",
+      "Sa isang libong taon",
+      "",
+      "Pagkatapos na makita",
+      "ang mundong ito na kay ganda",
+      "Sisirain, susunugin",
+      "Pagka't mayroong darating",
+      "",
+      "Bagong langit, bagong lupa",
+      "Doo’y wala na ang pagluha",
+      "Makakasama ang Mag-Ama",
+      "Magpupuring walang hangga",
+      "",
+      "Tayo nang sumalubong",
+      "Sa ating Panginoon",
+      "At maghahari, hahatol",
+      "Sa isang libong taon",
+      "",
+      "",
+      "Tayo nang sumalubong",
+      "Sa ating Panginoon",
+      "At maghahari, hahatol",
+      "Sa isang libong taon",
+      "",
+      "Mabubuting araw makikita",
+      "Gaya ng una sa paglikha",
+      "Oh anong ganda, anong saya",
+      "Sa pag-agaw makasama",
+      "",
+      "Kung nagtiis ka’t nagbata",
+      "Di maitutumbas sa ligaya",
+      "Oh anong ganda anong saya",
+      "Sa pag-agaw makasama",
+      "",
+      "Sa pag-agaw makasama",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAG-AGAW",
+    "fileName": "Pag-agaw.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Verse 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 9,
+        "text": "Verse 2:",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "Verse 3:",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Verse 4:",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "Instrumental",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "   PAG-AGAW"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:36.464Z"
+}

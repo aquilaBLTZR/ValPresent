@@ -1,0 +1,149 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "YOUR SERVANT'S PLEA",
+    "lines": [
+      "YOUR SERVANTS' PLEA",
+      "",
+      "Our Lord our Father God ",
+      "Through Jesus we plea",
+      "We pray that You forgive our sins",
+      "and make us free",
+      "We thank You Lord oru God",
+      "You showed us where to go",
+      "You guide us from above to places we don't know",
+      "",
+      "We praise You with a song unto eternity",
+      "We glorify Your name",
+      "In cordial symphony",
+      "We praise You Lord our God",
+      "We feel Your warmth and love",
+      "We fold our knees please hearken",
+      "To Your servants plea",
+      "",
+      "MOve each and everyone our faith to help the man",
+      "That led us to believe Your words and undestand",
+      "Plase lead us to each soul",
+      "Belonging to Your fold",
+      "So hand and hand we'll walk along the path of old",
+      "We praise You with a song unto eternity",
+      "We glorify Your name",
+      "In cordial symphony",
+      "We praise You Lord our God",
+      "We feel Your warmth and love",
+      "We fold our knees please hearken",
+      "To Your servants plea",
+      "",
+      "MOve each and everyone our faith to help the man",
+      "That led us to believe Your words and undestand",
+      "Plase lead us to each soul",
+      "Belonging to Your fold",
+      "So hand and hand we'll walk along the path of old",
+      "",
+      "For thine is the kingdom and power",
+      "And glory forever",
+      "We praise You with a song unto eternity",
+      "We glorify Your name",
+      "In cordial symphony",
+      "We praise You Lord our God",
+      "We feel Your warmth and love",
+      "We fold our knees please hearken",
+      "To Your servants plea",
+      "",
+      "MOve each and everyone our faith to help the man",
+      "That led us to believe Your words and undestand",
+      "Plase lead us to each soul",
+      "Belonging to Your fold",
+      "So hand and hand we'll walk along the path of old",
+      "",
+      "We thank you oh Father through our Lord",
+      "Amen",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "YOUR SERVANT'S PLEA",
+    "fileName": "Your Sevant's Plea.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 25,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 12
+      },
+      {
+        "line": 29,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 12
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "YOUR SERVANTS' PLEA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:57:49.063Z"
+}

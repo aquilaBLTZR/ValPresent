@@ -1,0 +1,220 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "INIAALAY SA'YO",
+    "lines": [
+      "INIAALAY SA 'YO",
+      "",
+      "",
+      "Sa muli naming pagkikita-kita",
+      "Tigib ng luha ang aming mata",
+      "Nagsisisi sa pagkakasala",
+      "Dalangin namin ay mapatawad pa",
+      "",
+      "Iniaalay sa 'Yo",
+      "Pasalamat at papuring awitin",
+      "Sa Iyo, Ama'y ihahandog",
+      "Buhay, lakas ipaglilingkod",
+      "Salamat sa 'Yong kaloob na hindi namin masayod",
+      "",
+      "Sa tulong Mo kami ay babangon",
+      "Ang laban namin ay itutuloy",
+      "Lumipas man ang maraming taon",
+      "Ang kat'wiran ay ipagtatanggol",
+      "",
+      "Iniaalay sa 'Yo",
+      "Pasalamat at papuring awitin",
+      "Sa Iyo, Ama'y ihahandog",
+      "Buhay, lakas ipaglilingkod",
+      "Salamat sa 'Yong kaloob na hindi namin masayod",
+      "",
+      "Sapagkat Ikaw, Ama",
+      "Ang aming pag-asa",
+      "Kaawaan Mo kami tuwina",
+      "",
+      "Iniaalay sa 'Yo",
+      "Pasalamat at papuring awitin",
+      "Sa Iyo, Ama'y ihahandog",
+      "Buhay, lakas ipaglilingkod",
+      "Salamat sa 'Yong kaloob na hindi namin masayod",
+      "",
+      "Iniaalay sa 'Yo",
+      "Pasalamat at papuring awitin",
+      "Sa Iyo, Ama'y ihahandog",
+      "Buhay, lakas ipaglilingkod",
+      "Salamat sa 'Yong kaloob na hindi namin masayod",
+      "",
+      "Sa Iyo, Ama'y ihahandog",
+      "(sapagkat Ikaw, Ama)",
+      "Buhay lakas ipaglilingkod ",
+      "(ang aming pag-asa)",
+      "Salamat sa 'Yong kaloob na hindi namin masayod",
+      "(kaawaan Mo kami tuwina)",
+      "",
+      "Salamat sa 'Yong kaloob, Ama",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "INIAALAY SA'YO",
+    "fileName": "Iniaalay Sa 'Yo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 49,
+        "text": "(sapagkat Ikaw, Ama)"
+      },
+      {
+        "line": 51,
+        "text": "(ang aming pag-asa)"
+      },
+      {
+        "line": 53,
+        "text": "(kaawaan Mo kami tuwina)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "INIAALAY SA 'YO"
+      },
+      {
+        "line": 10,
+        "text": "Iniaalay sa 'Yo"
+      },
+      {
+        "line": 12,
+        "text": "Sa Iyo, Ama'y ihahandog"
+      },
+      {
+        "line": 14,
+        "text": "Salamat sa 'Yong kaloob na hindi namin masayod"
+      },
+      {
+        "line": 19,
+        "text": "Ang kat'wiran ay ipagtatanggol"
+      },
+      {
+        "line": 22,
+        "text": "Iniaalay sa 'Yo"
+      },
+      {
+        "line": 24,
+        "text": "Sa Iyo, Ama'y ihahandog"
+      },
+      {
+        "line": 26,
+        "text": "Salamat sa 'Yong kaloob na hindi namin masayod"
+      },
+      {
+        "line": 34,
+        "text": "Iniaalay sa 'Yo"
+      },
+      {
+        "line": 36,
+        "text": "Sa Iyo, Ama'y ihahandog"
+      },
+      {
+        "line": 38,
+        "text": "Salamat sa 'Yong kaloob na hindi namin masayod"
+      },
+      {
+        "line": 41,
+        "text": "Iniaalay sa 'Yo"
+      },
+      {
+        "line": 43,
+        "text": "Sa Iyo, Ama'y ihahandog"
+      },
+      {
+        "line": 45,
+        "text": "Salamat sa 'Yong kaloob na hindi namin masayod"
+      },
+      {
+        "line": 48,
+        "text": "Sa Iyo, Ama'y ihahandog"
+      },
+      {
+        "line": 52,
+        "text": "Salamat sa 'Yong kaloob na hindi namin masayod"
+      },
+      {
+        "line": 55,
+        "text": "Salamat sa 'Yong kaloob, Ama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:39:40.820Z"
+}

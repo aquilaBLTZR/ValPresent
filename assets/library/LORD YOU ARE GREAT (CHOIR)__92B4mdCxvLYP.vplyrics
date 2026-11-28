@@ -1,0 +1,127 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LORD YOU ARE GREAT (CHOIR)",
+    "lines": [
+      "LORD, YOU ARE GREAT",
+      "",
+      "",
+      "Lord, You are great, ",
+      "You are powerful",
+      "Yours is the glory and victory",
+      "For all that is in the heaven ",
+      "and in the earth is Yours",
+      "",
+      "Yours is the Kingdom, O Lord",
+      "We are Yours",
+      "Yours in the power, O Lord",
+      "Thank You, Lord",
+      "",
+      "Lord, You are Love",
+      "You are merciful",
+      "Both riches and honor are from You, Lord",
+      "",
+      "In thine hand it is to make great",
+      "And to give strength to all",
+      "",
+      "Yours is the kingdom, O Lord",
+      "We praise You, Lord",
+      "Yours is the kingdom, O Lord",
+      "We thank You, Lord",
+      "",
+      "Hallelujah, Amen (2x)",
+      "",
+      "Lord, You are great, ",
+      "You are powerful",
+      "Yours is the glory and victory",
+      "For all that is in the heaven ",
+      "and in the earth is Yours",
+      "",
+      "Yours is the Kingdom, O Lord",
+      "We are Yours",
+      "Yours in the power, O Lord",
+      "Thank You, Lord",
+      "",
+      "Lord, You are Love",
+      "You are merciful",
+      "Both riches and honor are from You Lord",
+      "",
+      "In thine hand it is to make great",
+      "And to give strength to all",
+      "",
+      "Yours is the kingdom, O Lord",
+      "We praise You, Lord",
+      "Yours is the kingdom, O Lord",
+      "We thank You, Lord",
+      "",
+      "Hallelujah, Amen (2x)",
+      "",
+      "Yours is the kingdom, O Lord",
+      "We praise You, Lord",
+      "Yours is the kingdom, O Lord",
+      "We thank You, Lord",
+      "",
+      "We thank You, Lord (4x)",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "LORD YOU ARE GREAT (CHOIR)",
+    "fileName": "Lord, You are Great.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 59,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LORD, YOU ARE GREAT"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:10:57.869Z"
+}

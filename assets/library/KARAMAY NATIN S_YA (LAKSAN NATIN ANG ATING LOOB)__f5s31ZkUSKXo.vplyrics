@@ -1,0 +1,85 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KARAMAY NATIN S'YA (LAKSAN NATIN ANG ATING LOOB)",
+    "lines": [
+      "LAK'SAN NATIN ANG ATING LOOB",
+      "",
+      "Kapatid di maikakaila ng Iyong mga mata Ang hirap at mga sakit na lagi mong nadarama Ngunit ikaw ay di nag iisa kami may’nagbabata Lagi tayong magtiwala Dios satin ay maaawa",
+      "",
+      "Laksan natin ang ating loob Karamay natin tunay na Dios Ang kanyang kagandahang loob Kailanma’y hindi masasayod",
+      "",
+      "Tayo ay dumulog at lumuha Sa harap ng Dios Ama Hindi magwawalang bahala Sating mga dukha’t aba",
+      "",
+      "Ang lagi mo sanang iisipin Tunay kang mahal samin Saming mga panalangin Ika’y aalalahanin",
+      "",
+      "Ahh..Ahh..",
+      "",
+      "Laksan natin ang ating loob Karamay natin tunay na Dios Ang kanyang kagandahang loob Kailanma’y hindi masasayod",
+      "",
+      "Ahh..Ahh..Ahh..Ahh...",
+      "",
+      "Laksan natin ang ating loob Karamay natin tunay na Dios Ang kanyang kagandahang loob Kailanma’y hindi masasayod",
+      "",
+      "Laksan natin ang ating loob Karamay natin tunay na Dios Ang kanyang kagandahang loob Kailanma’y hindi masasayod (di masayod)",
+      "",
+      "Kailanma’y hindi...masasayod",
+      "",
+      "Laksan natin ang ating loob",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "KARAMAY NATIN S'YA (LAKSAN NATIN ANG ATING LOOB)",
+    "fileName": "Lak'san Natin Ang Ating Loob.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LAK'SAN NATIN ANG ATING LOOB"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:09:56.318Z"
+}

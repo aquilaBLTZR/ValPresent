@@ -1,0 +1,127 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MASDAN",
+    "lines": [
+      "MASDAN",
+      "Kuya Daniel Razon",
+      "Nov 18, 2022",
+      "",
+      "",
+      "Ikaw ba’y nagdaramdam?",
+      "Puso’y nasasaktan?",
+      "May bigat bang pasan-pasan?",
+      "At tigib ng kalungkutan?",
+      "",
+      "Walang mapaghingahan?",
+      "Walang masandalan?",
+      "Hanap ba’y kasagutan?",
+      "Sa mga katanungan?",
+      "",
+      "",
+      "Si Hesus ang iyong masdan ",
+      "Si Hesus ang pagsaligan ",
+      "Siyang ating kaligtasan ",
+      "Sa buhay na walang hanggan ",
+      "",
+      "Kung nais mo’y ligaya ",
+      "Buhay na mapayapa  ",
+      "Siyang 'yong paglagakan ",
+      "Buong pagtitiwala ",
+      "",
+      "Humingi ka’t pagbibigyan",
+      "Kumatok at pagbubuksan",
+      "Hanapi’t masusumpungan",
+      "Siyang tunay na kapahingahan",
+      "",
+      "Si Hesus ang iyong masdan ",
+      "Si Hesus ang pagsaligan ",
+      "Siyang ating kaligtasan ",
+      "Sa buhay na walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MASDAN",
+    "fileName": "Masdan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 6,
+        "text": "VERSE 1",
+        "type": "section heading"
+      },
+      {
+        "line": 12,
+        "text": "PRE CHORUS 1",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "VERSE 2",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "PRE CHORUS 2",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MASDAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:41.816Z"
+}

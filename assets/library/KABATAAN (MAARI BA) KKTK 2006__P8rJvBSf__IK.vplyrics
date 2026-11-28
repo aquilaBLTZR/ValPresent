@@ -1,0 +1,175 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABATAAN (MAARI BA) KKTK 2006",
+    "lines": [
+      "KABATAAN, MAAARI BA",
+      "",
+      "",
+      "O kabataan halina kayo",
+      "Magsama-sama tayong isigaw sa mundo,hey!",
+      "",
+      "Maaari ba na talikuran",
+      "Ng kabataan ang kalayawan",
+      "Maaari ba na matutunan",
+      "Banal na kasulatan at maingatan",
+      "",
+      "Maaari ba na masumpungan",
+      "Dakilang pag-ibig na tanging yaman",
+      "Maaari ba na magampanan",
+      "Tunay na katungkulan ng sangkatauhan ",
+      "",
+      "Naririto nahahanda ang aming lahi",
+      "May iisang diwa at minimithi",
+      "Sa Maykapal nagpupuri ang mga labi",
+      "Sa kabila ng hirap, dusa't pighati",
+      "",
+      "Tuloy ang laban kapatid, O kabataan",
+      "Tumindig at manindigan",
+      "Magkapit bisig, abutin ang kasakadalan",
+      "Tungo sa kalangitan",
+      "Ooh...",
+      "",
+      "Kay palad bayan ng katotohanan",
+      "Pinagmumulan aral at katwiran",
+      "Lilisanin ba tahanan ng pag-asa",
+      "Kahit saan man mapunta ",
+      "Wala nang hihigit pa",
+      "",
+      "Naririto nahahanda ang aming lahi",
+      "May iisang diwa at minimithi",
+      "Sa Maykapal nagpupuri ang mga labi",
+      "Sa kabila ng hirap, dusa't pighati",
+      "",
+      "Tuloy ang laban kapatid, O kabataan",
+      "Tumindig at manindigan",
+      "Magkapit bisig, abutin ang kasakadalan",
+      "Tungo sa kalangitan",
+      "Ooh...",
+      "",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "",
+      "Tuloy ang laban kapatid, O kabataan",
+      "Tumindig at manindigan",
+      "Magkapit bisig, abutin ang kasakadalan",
+      "Tungo sa kalangitan",
+      "Ooh...",
+      "",
+      "Tuloy ang laban kapatid, O kabataan",
+      "Tumindig at manindigan",
+      "Magkapit bisig, abutin ang kasakadalan",
+      "Tungo sa kalangitan",
+      "Ooh...",
+      "",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "Kabataan tungo sa kasakdalan ",
+      "Hey!",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KABATAAN (MAARI BA) KKTK 2006",
+    "fileName": "Kabataan (Maari Ba).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "INTRO",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 56,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 63,
+        "text": "CHORUS\t",
+        "type": "section heading"
+      },
+      {
+        "line": 70,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KABATAAN, MAAARI BA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:42:21.165Z"
+}

@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TOP OF THE WORLD - ADAPT",
+    "lines": [
+      "TOP OF THE WORLD",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Umawit buong kapatiran",
+      "Himig ng papuri'y ating ialay",
+      "Pasalamat sa Dios Kanyang kaluguran",
+      "Kailanma'y h'wag nating kalilimutan",
+      "",
+      "Ito'y araw ng kaligayahan",
+      "Sa Dios at sa buong kapatiran",
+      "Magsaya sa langit at sa kalupaan",
+      "Mayro'ng mga hirang nagpaparangal",
+      "",
+      "Kami'y nagpapasalamat Ama",
+      "at kami ay hinirang",
+      "Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Awa Mo'y kahilingan namin",
+      "Kaming mga hamak, Iyong alipin",
+      "Kung kami'y magkulang ang aming dalangin Payagang manatili sa tungkulin",
+      "",
+      "Kami'y nagpapasalamat Ama",
+      "at kami ay hinirang",
+      "Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Kami'y nagpapasalamat Ama",
+      "at kami ay hinirang",
+      "Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa  pananampalataya",
+      "",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa  pananampalataya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "TOP OF THE WORLD - ADAPT",
+    "fileName": "Top of the World - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TOP OF THE WORLD"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Himig ng papuri'y ating ialay"
+      },
+      {
+        "line": 8,
+        "text": "Kailanma'y h'wag nating kalilimutan"
+      },
+      {
+        "line": 10,
+        "text": "Ito'y araw ng kaligayahan"
+      },
+      {
+        "line": 13,
+        "text": "Mayro'ng mga hirang nagpaparangal"
+      },
+      {
+        "line": 15,
+        "text": "Kami'y nagpapasalamat Ama"
+      },
+      {
+        "line": 21,
+        "text": "Awa Mo'y kahilingan namin"
+      },
+      {
+        "line": 23,
+        "text": "Kung kami'y magkulang ang aming dalangin Payagang manatili sa tungkulin"
+      },
+      {
+        "line": 25,
+        "text": "Kami'y nagpapasalamat Ama"
+      },
+      {
+        "line": 31,
+        "text": "Kami'y nagpapasalamat Ama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:03:01.640Z"
+}

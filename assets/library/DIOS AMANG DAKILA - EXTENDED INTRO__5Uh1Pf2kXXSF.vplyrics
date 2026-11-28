@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS AMANG DAKILA - EXTENDED INTRO",
+    "lines": [
+      "Dios Amang Dakila - Extended intro",
+      "",
+      "Aleluiah, Amen!",
+      " ",
+      "Dios Amang dakila awit nami'y dinggin",
+      "Ang pasasalamat ating tangkilikin",
+      "Alay na papuri aming ihahain",
+      "Ang pagpupuri't pasasalamat",
+      "Sana'y 'Yong tanggapin",
+      "",
+      "Sa tunay na Iglesia ay nagsama-sama",
+      "Taglay sa aming puso tunay na pag-asa",
+      "",
+      "Dios Amang pag-ibig kami'y sumasamo",
+      "Aming pakiusap sana'y pakinggan Mo",
+      "H'wag sanang mawalay kami sa Bayan Mo",
+      "Pangako namin na iibigin wagas sa 'ming puso",
+      "",
+      "Sa tunay na Iglesia ay nagsama-sama",
+      "Taglay sa aming puso tunay na pag-asa (pag-asa)",
+      "",
+      "Dios Amang pag-ibig kami'y sumasamo",
+      "Aming pakiusap sana'y pakinggan Mo",
+      "H'wag sanang mawalay kami sa Bayan Mo",
+      "Pangako namin na iibigin wagas sa 'ming puso",
+      "",
+      "Hanggang sa langit na paraiso",
+      "Tapat na lingkod Mo",
+      "lingkod Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "DIOS AMANG DAKILA - EXTENDED INTRO",
+    "fileName": "Dios Amang Dakila- extended intro Lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "Dios Amang Dakila - Extended intro"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Dios Amang dakila awit nami'y dinggin"
+      },
+      {
+        "line": 8,
+        "text": "Ang pagpupuri't pasasalamat"
+      },
+      {
+        "line": 9,
+        "text": "Sana'y 'Yong tanggapin"
+      },
+      {
+        "line": 14,
+        "text": "Dios Amang pag-ibig kami'y sumasamo"
+      },
+      {
+        "line": 15,
+        "text": "Aming pakiusap sana'y pakinggan Mo"
+      },
+      {
+        "line": 16,
+        "text": "H'wag sanang mawalay kami sa Bayan Mo"
+      },
+      {
+        "line": 17,
+        "text": "Pangako namin na iibigin wagas sa 'ming puso"
+      },
+      {
+        "line": 22,
+        "text": "Dios Amang pag-ibig kami'y sumasamo"
+      },
+      {
+        "line": 23,
+        "text": "Aming pakiusap sana'y pakinggan Mo"
+      },
+      {
+        "line": 24,
+        "text": "H'wag sanang mawalay kami sa Bayan Mo"
+      },
+      {
+        "line": 25,
+        "text": "Pangako namin na iibigin wagas sa 'ming puso"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:05:33.794Z"
+}

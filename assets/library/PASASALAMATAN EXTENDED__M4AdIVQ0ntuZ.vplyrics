@@ -1,0 +1,179 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASASALAMATAN EXTENDED",
+    "lines": [
+      "Agradeceremos",
+      "Para todo o sempre",
+      "E n's louvaremos",
+      "Teu grandioso nome",
+      "Ahhh...",
+      "",
+      "CORO:",
+      "Agradeceremos para todo o sempre",
+      "E n's louvaremos Teu grandioso nome",
+      "A Tua grandeza juntos proclamaremos",
+      "At' o fim da vida agradeceremos",
+      "",
+      "I.",
+      "N's Te oferecemos can''es de louvores",
+      "E com alegria n's Te adoramos",
+      "Com vozes de j'bilo n's oferecemos",
+      "E n's proclamamos a Tua bondade",
+      "",
+      "REPETE REFR'O",
+      "",
+      "II.",
+      "Em todos os momentos a Ti serviremos",
+      "E em todo tempo n's te louvaremos",
+      "Vida e for'a n'o bastam para te retribuir",
+      "A nossa oferta ' a''o de gra'as",
+      "",
+      "REPETE REFR'O",
+      "",
+      "Ahhh...",
+      "Agradeceremos... agradeceremos...",
+      "(Agradeceremos para todo o sempre",
+      "E n's louvaremos Teu grandioso nome)",
+      "",
+      "A Tua grandeza juntos proclamaremos",
+      "At' o fim da vida agradeceremos",
+      "",
+      "REPETE REFR'O",
+      "",
+      "Para sempre... Am'm"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PASASALAMATAN EXTENDED",
+    "fileName": "Agradeceremos Estendida Lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 39,
+        "text": "CODA.",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 7,
+        "text": "CORO:"
+      },
+      {
+        "line": 13,
+        "text": "I."
+      },
+      {
+        "line": 21,
+        "text": "II."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "E n's louvaremos"
+      },
+      {
+        "line": 9,
+        "text": "E n's louvaremos Teu grandioso nome"
+      },
+      {
+        "line": 11,
+        "text": "At' o fim da vida agradeceremos"
+      },
+      {
+        "line": 14,
+        "text": "N's Te oferecemos can''es de louvores"
+      },
+      {
+        "line": 15,
+        "text": "E com alegria n's Te adoramos"
+      },
+      {
+        "line": 16,
+        "text": "Com vozes de j'bilo n's oferecemos"
+      },
+      {
+        "line": 17,
+        "text": "E n's proclamamos a Tua bondade"
+      },
+      {
+        "line": 19,
+        "text": "REPETE REFR'O"
+      },
+      {
+        "line": 23,
+        "text": "E em todo tempo n's te louvaremos"
+      },
+      {
+        "line": 24,
+        "text": "Vida e for'a n'o bastam para te retribuir"
+      },
+      {
+        "line": 25,
+        "text": "A nossa oferta ' a''o de gra'as"
+      },
+      {
+        "line": 27,
+        "text": "REPETE REFR'O"
+      },
+      {
+        "line": 32,
+        "text": "E n's louvaremos Teu grandioso nome)"
+      },
+      {
+        "line": 35,
+        "text": "At' o fim da vida agradeceremos"
+      },
+      {
+        "line": 37,
+        "text": "REPETE REFR'O"
+      },
+      {
+        "line": 40,
+        "text": "Para sempre... Am'm"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:15:20.527Z"
+}

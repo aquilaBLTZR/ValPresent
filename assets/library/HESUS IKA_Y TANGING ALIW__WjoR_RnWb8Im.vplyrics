@@ -1,0 +1,128 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HESUS IKA'Y TANGING ALIW",
+    "lines": [
+      "﻿HESUS IKA'Y TANGING ALIW",
+      "",
+      "Ikaw ang S'yang nagturo ng landasin",
+      "Ang aral Mo’y naging ilaw sa amin",
+      "Magmula nang makilala Ka ",
+      "Hesus buhay naging anong ganda",
+      "",
+      "Ikaw ang nagturo",
+      "Na kami’y umibig ng tapat",
+      "Mula nang tawagi’t ariing tunay",
+      "",
+      "Ang puso nami’t isip ay pinukaw",
+      "Ng awa Mo’t pagibig na dalisay",
+      "Magmula ng sumunod sa’Yo",
+      "Hesus buhay naging anong saya",
+      "",
+      "Ikaw ang naglinis",
+      "Ng aming mga madlang sala",
+      "Nilingap Mong lubos ang aming buhay",
+      "",
+      "Hesus, Ika’y tanging aliw sa ‘ming buhay",
+      "Sa puso naming nagdurusa",
+      "Ikaw ang una sa lahat ng bagay",
+      "Hesus dakila Kang tunay",
+      "",
+      "Ang puso nami’t isip ay pinukaw",
+      "Ng awa Mo’t pagibig na dalisay",
+      "Magmula ng sumunod sa’Yo",
+      "Hesus buhay naging anong saya",
+      "",
+      "Ikaw ang naglinis",
+      "Ng aming mga madlang sala",
+      "Nilingap Mong lubos ang aming buhay",
+      "",
+      "Hesus, Ika’y tanging aliw sa ‘ming buhay",
+      "Sa puso naming nagdurusa",
+      "Ikaw ang una sa lahat ng bagay",
+      "Hesus dakila Kang tunay",
+      "",
+      "Hesus, Ika’y tanging aliw sa ‘ming buhay",
+      "Sa puso naming nagdurusa",
+      "Ikaw ang una sa lahat ng bagay",
+      "Hesus dakila Kang tunay",
+      "",
+      "Pasasalamat ay alay",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HESUS IKA'Y TANGING ALIW ",
+    "fileName": "Hesus, Ika'y Tanging Aliw.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "﻿HESUS IKA'Y TANGING ALIW"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:15.734Z"
+}

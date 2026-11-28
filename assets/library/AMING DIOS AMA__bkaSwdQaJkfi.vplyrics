@@ -1,0 +1,221 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMING DIOS AMA",
+    "lines": [
+      "AMING DIOS AMA",
+      "",
+      "",
+      "Ang pasalamatan Ka ay laging ligaya",
+      "Ng pusong kay saya",
+      "Aming Dios Ama",
+      "At papurihan Ka sa tuwi-tuwina",
+      "Ika'y sinasamba ",
+      "Aming Dios Ama (Ohoo, ohoo...) ",
+      "Aming Dios Ama",
+      "",
+      "O Panginoon tanggapin Mo",
+      "Ang alay, pagluwalhati ng bayan Mo",
+      "Sa kabila ng mga siphayo",
+      "Pagpapala't paglingap ay tinatamo",
+      "",
+      "Ang araw na ito'y sumapit sa 'ming buhay",
+      "Wagas ang kabutihan Mong tinataglay",
+      "Ama salamat sa awa Mo't pagliligtas",
+      "Dakila Ka, dakila Ka",
+      "",
+      "Ang pasalamatan Ka ay laging ligaya",
+      "Ng pusong kay saya",
+      "Aming Dios Ama",
+      "At papurihan Ka sa tuwi-tuwina",
+      "Ika'y sinasamba ",
+      "Aming Dios Ama (Ohoo, ohoo...) ",
+      "Aming Dios Ama",
+      "",
+      "O Panginoon kami'y dinggin Mo",
+      "Mga hibik, kahilingan at pagsamo",
+      "Sa paglalakbay kami ay ingatan Mo",
+      "Sa pagkukulang namin, O patawad po",
+      "",
+      "Ang araw na ito'y sumapit sa 'ming buhay",
+      "Wagas ang kabutihan Mong tinataglay",
+      "Ama salamat sa awa Mo't pagliligtas",
+      "Dakila Ka, dakila Ka",
+      "",
+      "Ang pasalamatan Ka ay laging ligaya",
+      "Ng pusong kay saya",
+      "Aming Dios Ama",
+      "At papurihan Ka sa tuwi-tuwina",
+      "Ika'y sinasamba ",
+      "Aming Dios Ama (Ohoo, ohoo...) ",
+      "Aming Dios Ama.",
+      "",
+      "Ama salamat sa pag-iingat",
+      "Salamat, salamat",
+      "",
+      "Ang pasalamatan Ka ay laging ligaya",
+      "Ng pusong kay saya",
+      "Aming Dios Ama",
+      "At papurihan Ka sa tuwi-tuwina",
+      "Ika'y sinasamba ",
+      "Aming Dios Ama (Ohoo, ohoo...) ",
+      "Aming Dios Ama.",
+      "",
+      "Ang pasalamatan Ka ay laging ligaya",
+      "Ng pusong kay saya",
+      "Aming Dios Ama",
+      "At papurihan Ka sa tuwi-tuwina",
+      "Ika'y sinasamba ",
+      "Aming Dios Ama (Ohoo, ohoo...) ",
+      "Aming Dios Ama.",
+      "",
+      "Aming Dios Ama (Ohoo, ohoo...) ",
+      "Aming Dios Ama",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AMING DIOS AMA",
+    "fileName": "Aming Dios Ama.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 66,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 75,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMING DIOS AMA"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 9,
+        "text": "Ika'y sinasamba "
+      },
+      {
+        "line": 16,
+        "text": "Pagpapala't paglingap ay tinatamo"
+      },
+      {
+        "line": 19,
+        "text": "Ang araw na ito'y sumapit sa 'ming buhay"
+      },
+      {
+        "line": 21,
+        "text": "Ama salamat sa awa Mo't pagliligtas"
+      },
+      {
+        "line": 29,
+        "text": "Ika'y sinasamba "
+      },
+      {
+        "line": 33,
+        "text": "O Panginoon kami'y dinggin Mo"
+      },
+      {
+        "line": 39,
+        "text": "Ang araw na ito'y sumapit sa 'ming buhay"
+      },
+      {
+        "line": 41,
+        "text": "Ama salamat sa awa Mo't pagliligtas"
+      },
+      {
+        "line": 49,
+        "text": "Ika'y sinasamba "
+      },
+      {
+        "line": 62,
+        "text": "Ika'y sinasamba "
+      },
+      {
+        "line": 71,
+        "text": "Ika'y sinasamba "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:31:24.542Z"
+}

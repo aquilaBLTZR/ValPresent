@@ -1,0 +1,122 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "CARRIBEAN DISCO SHOW (ADAPT)",
+    "lines": [
+      "THE CARIBBEAN DISCO SHOW",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Sa ‘Yo, tanging sa ‘Yo",
+      "Alay pagpupuring ito",
+      "At susunod, sasamba, aawit,",
+      "pupuri, maglilingkod sa ‘Yo",
+      "Oh Panginoong Hesus ko",
+      "",
+      "Gaganap sa gabi’t araw",
+      "Ng lahat ng kautusan",
+      "Susunod may katapatan",
+      "Magpahanggang kawakasan",
+      "Hinihintay namin ang Iyong pangako",
+      "Hesus ko, pumarito Ka",
+      "Pangarap makita mukha Mong kay ganda",
+      "Hesus ko, pumarito Ka",
+      "",
+      "Nagmula pa sa silangan",
+      "Ngayo’y nasa sa kalunuran",
+      "Ang pagpupuring marangal",
+      "Ng bayan Mong minamahal",
+      "Oh aming Dios Ama",
+      "Sa ngalan ng Iyong Anak",
+      "Tanggapin Mo ang parangal",
+      "Nitong buong kapatiran",
+      "",
+      "Sa ‘Yo, tanging sa ‘Yo",
+      "Alay pagpupuring ito",
+      "At susunod, sasamba, aawit,",
+      "pupuri, maglilingkod sa ‘Yo",
+      "Oh Panginoong Hesus ko",
+      "",
+      "At wala nang makakapantay",
+      "Sa Iglesia ng Dios na buhay",
+      "Ang haligi at ang saligan",
+      "Buong-buong katotohanan",
+      "H‘wag pag-alinlanganan, kapatid",
+      "Manatiling matibay, kumapit",
+      "‘Di kaya ng mga pastor tutulan",
+      "Mahihiya ang tututol, sinoman",
+      "",
+      "Ang buhay ay paglalakbay",
+      "Sa laot ng isang karagatan",
+      "Maghanda ka sa tuwina",
+      "At may panganib na dumaratal",
+      "Ngunit, kung ika’y may katulong",
+      "Sa gitna ng mga alon",
+      "Maliligtas panganib ng daluyong",
+      "Kung palad mo’y ilagak sa Panginoon",
+      "",
+      "Sa ‘Yo, tanging sa ‘Yo",
+      "Alay pagpupuring ito",
+      "At susunod, sasamba, aawit,",
+      "pupuri, maglilingkod sa ‘Yo",
+      "Oh Panginoong Hesus ko"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "CARRIBEAN DISCO SHOW (ADAPT)",
+    "fileName": "Carribean Disco Show - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "THE CARIBBEAN DISCO SHOW"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:46.205Z"
+}

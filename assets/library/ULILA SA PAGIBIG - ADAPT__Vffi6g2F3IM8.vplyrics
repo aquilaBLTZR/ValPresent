@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ULILA SA PAGIBIG - ADAPT",
+    "lines": [
+      "Ulila sa Pagibig (adapt) ",
+      "Lyrics by: Bro. Eli Soriano",
+      "",
+      "Sa oras ng pagsikat ng araw ng katuwiran ",
+      "Ang dilim ay naglalaho hanggang sa kalunuran ",
+      "Mga alinlangan sa puso'y nananahan ",
+      "Pawang naglalaho sa liwanag ng aral",
+      " ",
+      "Mga pagkaligaw tunay katotohanan ",
+      "Malaong panahon na bumihag sa tanan ",
+      "Ngayo'y napalaya ng aral na dalisay ",
+      "Kristo Hesus ang sa atin ay umakay  ",
+      "",
+      "Mula Pilipinas, bayan ng Dios natatag ",
+      "Ngayo'y nakasapit sa ibayo ng dagat ",
+      "Binhing kaligtasan mararating ang lahat ",
+      "Luwalhati sa 'Yo, oh Dios naming liyag"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "ULILA SA PAGIBIG - ADAPT",
+    "fileName": "Ulila sa Pagibig - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Mga alinlangan sa puso'y nananahan "
+      },
+      {
+        "line": 11,
+        "text": "Ngayo'y napalaya ng aral na dalisay "
+      },
+      {
+        "line": 15,
+        "text": "Ngayo'y nakasapit sa ibayo ng dagat "
+      },
+      {
+        "line": 17,
+        "text": "Luwalhati sa 'Yo, oh Dios naming liyag"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:03:08.590Z"
+}

@@ -1,0 +1,200 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGIBIG (TG)",
+    "lines": [
+      "AWIT NG PAG-IBIG (HANGGANG MAYRO'NG TINIG)",
+      "",
+      "",
+      "Hanggang mayro'ng tinig",
+      "Ikaw ay aawitan ",
+      "Himig ng pagpuri",
+      "Sa'Yo Amang banal",
+      "At kung lahat mapawi na",
+      "Hanggang sa langit ay iaalay",
+      "Ang awit ng pag-ibig magpakailanman",
+      "",
+      "Mananatiling lingkod Mo",
+      "Pag-asa ay sa 'Yo",
+      "Kahit na usigin at alimurahin",
+      "Magtitiis makita Ka lamang, Amang giliw",
+      "",
+      "Ngunit 'di ko magagawa",
+      "Kung ako'y mag-isa",
+      "Mabata ang hirap na nadarama",
+      "Linisin Mo itong aking puso at kalul'wa",
+      "",
+      "Hanggang mayro'ng tinig",
+      "Ikaw ay aawitan ",
+      "Himig ng pagpuri",
+      "Sa 'Yo Amang banal",
+      "At kung lahat mapawi na",
+      "Hanggang sa langit ay iaalay",
+      "Ang awit ng pag-ibig magpakailanman",
+      "",
+      "Ama salamat sa Iyo",
+      "Kami'y tinawag Mo",
+      "Kaming mga dukha't mga alibugha",
+      "Pinili Mo at sa Iyong Baya'y kinalinga",
+      "",
+      "Wala ngang maibabayad",
+      "Sa 'Yong kabutihan",
+      "Malibang awitan laging papurihan",
+      "At sa twina'y sambahin ang banal Mong pangalan",
+      "",
+      "Hanggang mayro'ng tinig",
+      "Ikaw ay aawitan ",
+      "Himig ng pagpuri",
+      "Sa 'Yo Amang banal",
+      "At kung lahat mapawi na",
+      "Hanggang sa langit ay iaalay",
+      "Ang awit ng pag-ibig magpakailanman",
+      "",
+      "Awit ng pag-ibig sa bayang banal",
+      "Sa piling ni Hesus",
+      "Sa buhay na walang hanggan",
+      "",
+      "Hanggang mayro'ng tinig",
+      "Ikaw ay aawitan ",
+      "Himig ng pagpuri",
+      "Sa 'Yo Amang banal",
+      "At kung lahat mapawi na",
+      "Hanggang sa langit ay iaalay",
+      "Ang awit ng pag-ibig magpakailanman",
+      "",
+      "Ang awit ng pag-ibig",
+      "Magpakailanman",
+      "Magpakailanman",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG PAGIBIG (TG)",
+    "fileName": "Awit ng Pagibig (Hanggang Mayro'ng Tinig).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 56,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 65,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 8,
+        "text": "Sa'Yo Amang banal"
+      },
+      {
+        "line": 14,
+        "text": "Pag-asa ay sa 'Yo"
+      },
+      {
+        "line": 19,
+        "text": "Kung ako'y mag-isa"
+      },
+      {
+        "line": 21,
+        "text": "Linisin Mo itong aking puso at kalul'wa"
+      },
+      {
+        "line": 27,
+        "text": "Sa 'Yo Amang banal"
+      },
+      {
+        "line": 33,
+        "text": "Kami'y tinawag Mo"
+      },
+      {
+        "line": 34,
+        "text": "Kaming mga dukha't mga alibugha"
+      },
+      {
+        "line": 35,
+        "text": "Pinili Mo at sa Iyong Baya'y kinalinga"
+      },
+      {
+        "line": 38,
+        "text": "Sa 'Yong kabutihan"
+      },
+      {
+        "line": 40,
+        "text": "At sa twina'y sambahin ang banal Mong pangalan"
+      },
+      {
+        "line": 46,
+        "text": "Sa 'Yo Amang banal"
+      },
+      {
+        "line": 60,
+        "text": "Sa 'Yo Amang banal"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:27.142Z"
+}

@@ -1,0 +1,145 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAAWA KA",
+    "lines": [
+      "MAAWA KA",
+      "",
+      "Mula sa 'king pagkabata",
+      "Tinuruan sa Iyong salita",
+      "Hinubog ang isip, pinanday ang diwa",
+      "Kabutihang 'di masayod",
+      "Sa 'Yo Ama nagmumula",
+      "",
+      "O kay bilis ng panahon",
+      "Kamusmusa'y para lang kahapon",
+      "Malapit na naman na magdapit hapon",
+      "Bukas 'di na sasapit pa",
+      "Na katulad din ng ngayon",
+      "",
+      "KORO",
+      "Ama'y maawa Ka sa akin",
+      "Mga kasalanan ko'y Iyong linisin",
+      "Hibik ng puso ko't mga dalangin",
+      "Sana'y palagi Mong dinggin",
+      "(ULITIN ANG II STANZA)",
+      "(ULITIN ANG KORO 2x)",
+      "",
+      "Ikaw lamang Ama ang S'yang lubos na",
+      "Makauunawa sa akin",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAAWA KA",
+    "fileName": "Maawa Ka.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 23,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAAWA KA"
+      },
+      {
+        "line": 15,
+        "text": "KORO"
+      },
+      {
+        "line": 20,
+        "text": "(ULITIN ANG II STANZA)"
+      },
+      {
+        "line": 21,
+        "text": "(ULITIN ANG KORO 2x)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Mula sa 'king pagkabata"
+      },
+      {
+        "line": 6,
+        "text": "Kabutihang 'di masayod"
+      },
+      {
+        "line": 7,
+        "text": "Sa 'Yo Ama nagmumula"
+      },
+      {
+        "line": 10,
+        "text": "Kamusmusa'y para lang kahapon"
+      },
+      {
+        "line": 12,
+        "text": "Bukas 'di na sasapit pa"
+      },
+      {
+        "line": 16,
+        "text": "Ama'y maawa Ka sa akin"
+      },
+      {
+        "line": 17,
+        "text": "Mga kasalanan ko'y Iyong linisin"
+      },
+      {
+        "line": 18,
+        "text": "Hibik ng puso ko't mga dalangin"
+      },
+      {
+        "line": 19,
+        "text": "Sana'y palagi Mong dinggin"
+      },
+      {
+        "line": 24,
+        "text": "Ikaw lamang Ama ang S'yang lubos na"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:48:06.691Z"
+}

@@ -1,0 +1,143 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ETERNAL LIFE",
+    "lines": [
+      "ETERNAL LIFE",
+      "",
+      "In a moment and in a twingkling of an eye",
+      "The trumpet of the Lord then will sound from up high",
+      "And all who died in Christ will hear His voice and rise",
+      "The chosen ones will then be lifted in the skies",
+      "",
+      "The Lord Himself will then descend from the heavens",
+      "As a husband ready to meet His bride maiden",
+      "The glory of His light will shine upon all men",
+      "Death is swallowed up in victory, O brethren",
+      "",
+      "Glory, honor, power to You, Lord God and King",
+      "We praise Your name with our soul and our whole being",
+      "In eternal life in the heavens we will sing",
+      "Forever and ever, our love to You we bring",
+      "",
+      "In time the pearly gates will open and behold",
+      "The city with precious stones and a street of gold",
+      "A new Jerusalem that's so pure and so bright",
+      "A pure crystal clear river of water of life",
+      "",
+      "Glory, honor, power to You, Lord God and King",
+      "We praise Your name with our soul and our whole being",
+      "In eternal life in the heavens we will sing",
+      "Forever and ever, our love to You we bring",
+      "",
+      "Eye has not seen, nor ear heard",
+      "Neither have entered into the heart of man",
+      "The things which God has prepared for them",
+      "That love Him",
+      "",
+      "Glory, honor, power to You, Lord God and King",
+      "We praise Your name with our soul and our whole being",
+      "In eternal life in the heavens we will sing",
+      "Forever and ever, our love to You we bring",
+      "",
+      "Glory, honor, power to You, Lord God and King",
+      "We praise Your name with our soul and our whole being",
+      "In eternal life in the heavens we will sing",
+      "Forever and ever...",
+      "Our love to You we bring",
+      "Ooh..ooh",
+      "",
+      "Holy, holy, holy Lord God Almighty",
+      "Which was and is ",
+      "And is to come",
+      "",
+      "Amen",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ETERNAL LIFE",
+    "fileName": "Eternal Life.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE:",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CODA:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ETERNAL LIFE"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:56.397Z"
+}

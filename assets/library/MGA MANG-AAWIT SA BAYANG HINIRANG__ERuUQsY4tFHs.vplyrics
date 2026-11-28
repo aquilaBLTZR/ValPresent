@@ -1,0 +1,220 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MGA MANG-AAWIT SA BAYANG HINIRANG",
+    "lines": [
+      "MGA MANG-AAWIT SA BAYANG HINIRANG",
+      "",
+      "ALELUYA....",
+      "DATI ANG BUHAY AY SADLAK SA DAYA NG SANLIBUTAN",
+      "PUSO NAMIN AY NADUMHAN",
+      "BINULAG NG KASALANAN",
+      "NGUNIT KAMI'Y TINAWAG MO",
+      "BINILANG SA IYONG BAYAN",
+      "UPANG AWITAN KA OH DIOS",
+      "AT LAGI NANG PAGLINGURAN",
+      "",
+      "BUHAY NAMIN AY NAGBAGO",
+      "BINIGYAN NG KABULUHAN",
+      "DAHIL KAMI'Y NILINGAP MO",
+      "PAGASA AY NASILAYAN",
+      "KAMI'Y NGAYO'Y NABIHISAN",
+      "NG ARAL MO AT KATWIRAN",
+      "KAYA'T LAGING SASAMBAHIN HANGGANG SA MAGPAKAILANMAN",
+      "",
+      "KAMING MGA MANG-AAWIT SA BAYANG HINIRANG",
+      "NAGKAISANG PUSO UPANG IKA'Y PAPURIHAN",
+      "ITONG AMING MGA TINIG SA'YO ILALAAN",
+      "MAGPAKAILAN KAILANMAN AY  PASASALAMATAN",
+      "",
+      "ALELUYAH....",
+      "",
+      "SANA LAGING SAMAHAN MO SA TUNGKULING SINUMPAAN",
+      "UPANG KAMI'Y MAGTAGUMPAY 'WAG MO SANANG IIWANAN",
+      "PANGAKO MO'Y AASAHAN SA BUHAY NA WALANG HANGGAN",
+      "AT DOO'Y MAKAPILING KA SA LANGIT NA IYONG BAYAN",
+      "KAMING MGA MANG-AAWIT SA BAYANG HINIRANG",
+      "NAGKAISANG PUSO UPANG IKA'Y PAPURIHAN",
+      "ITONG AMING MGA TINIG SA'YO ILALAAN",
+      "MAGPAKAILAN KAILANMAN AY  PASASALAMATAN",
+      "",
+      "ALELUYAH....",
+      "",
+      "SANA LAGING SAMAHAN MO SA TUNGKULING SINUMPAAN",
+      "UPANG KAMI'Y MAGTAGUMPAY 'WAG MO SANANG IIWANAN",
+      "PANGAKO MO'Y AASAHAN SA BUHAY NA WALANG HANGGAN",
+      "AT DOO'Y MAKAPILING KA SA LANGIT NA IYONG BAYAN",
+      "",
+      "LIGAYA NG PUSO IKA'Y AWITAN TUWINA",
+      "ITO'Y TUNGKULIN NAMIN NA WAGAS NA PAGSAMBA",
+      "KAMING MGA MANG-AAWIT SA BAYANG HINIRANG",
+      "NAGKAISANG PUSO UPANG IKA'Y PAPURIHAN",
+      "ITONG AMING MGA TINIG SA'YO ILALAAN",
+      "MAGPAKAILAN KAILANMAN AY  PASASALAMATAN",
+      "",
+      "ALELUYAH....",
+      "",
+      "SANA LAGING SAMAHAN MO SA TUNGKULING SINUMPAAN",
+      "UPANG KAMI'Y MAGTAGUMPAY 'WAG MO SANANG IIWANAN",
+      "PANGAKO MO'Y AASAHAN SA BUHAY NA WALANG HANGGAN",
+      "AT DOO'Y MAKAPILING KA SA LANGIT NA IYONG BAYAN",
+      "",
+      "ALELUYAH...",
+      "KAILANMAN"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MGA MANG-AAWIT SA BAYANG HINIRANG",
+    "fileName": "Mga Mang-aawit sa Bayang Hinirang.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 32,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      },
+      {
+        "line": 37,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MGA MANG-AAWIT SA BAYANG HINIRANG"
+      },
+      {
+        "line": 3,
+        "text": "ALELUYA...."
+      },
+      {
+        "line": 5,
+        "text": "PUSO NAMIN AY NADUMHAN"
+      },
+      {
+        "line": 6,
+        "text": "BINULAG NG KASALANAN"
+      },
+      {
+        "line": 7,
+        "text": "NGUNIT KAMI'Y TINAWAG MO"
+      },
+      {
+        "line": 8,
+        "text": "BINILANG SA IYONG BAYAN"
+      },
+      {
+        "line": 9,
+        "text": "UPANG AWITAN KA OH DIOS"
+      },
+      {
+        "line": 10,
+        "text": "AT LAGI NANG PAGLINGURAN"
+      },
+      {
+        "line": 12,
+        "text": "BUHAY NAMIN AY NAGBAGO"
+      },
+      {
+        "line": 13,
+        "text": "BINIGYAN NG KABULUHAN"
+      },
+      {
+        "line": 14,
+        "text": "DAHIL KAMI'Y NILINGAP MO"
+      },
+      {
+        "line": 15,
+        "text": "PAGASA AY NASILAYAN"
+      },
+      {
+        "line": 16,
+        "text": "KAMI'Y NGAYO'Y NABIHISAN"
+      },
+      {
+        "line": 17,
+        "text": "NG ARAL MO AT KATWIRAN"
+      },
+      {
+        "line": 22,
+        "text": "NAGKAISANG PUSO UPANG IKA'Y PAPURIHAN"
+      },
+      {
+        "line": 24,
+        "text": "MAGPAKAILAN KAILANMAN AY  PASASALAMATAN"
+      },
+      {
+        "line": 26,
+        "text": "ALELUYAH...."
+      },
+      {
+        "line": 40,
+        "text": "ALELUYAH..."
+      },
+      {
+        "line": 41,
+        "text": "KAILANMAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:03.089Z"
+}

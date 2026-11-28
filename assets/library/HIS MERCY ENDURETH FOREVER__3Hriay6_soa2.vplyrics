@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIS MERCY ENDURETH FOREVER",
+    "lines": [
+      "His Mercy Endureth Forever",
+      "(Psalm 136)",
+      "",
+      "O give thanks unto the Lord",
+      "for He is good",
+      "O give thanks unto the God of gods:",
+      "(the God of gods)",
+      "O give thanks to the Lord of lords",
+      "(the Lord of lords) ",
+      "for His mercy endureth forever.",
+      "",
+      "II",
+      "To Him who alone doeth great wonders:",
+      "To Him that by wisdom made the heavens:",
+      "made the heavens:",
+      "To Him that stretched out the earth",
+      "above the waters:",
+      "For His mercy endureth forever",
+      "",
+      "III",
+      "Who remembered us in our low estate",
+      "And hath redeemed us from our enemies:",
+      "our enemies",
+      "Who giveth food to all flesh:",
+      "to all flesh:",
+      "O give thanks unto the God of heaven:",
+      "God of heaven:",
+      "",
+      "For His mercy endureth forever,",
+      "forever, forever ",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "HIS MERCY ENDURETH FOREVER",
+    "fileName": "His Mercy Endureth Forever.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 29,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "(Psalm 136)"
+      },
+      {
+        "line": 7,
+        "text": "(the God of gods)"
+      },
+      {
+        "line": 9,
+        "text": "(the Lord of lords) "
+      },
+      {
+        "line": 12,
+        "text": "II"
+      },
+      {
+        "line": 20,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:08:31.158Z"
+}

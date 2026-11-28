@@ -1,0 +1,260 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA 'YO LAMANG (ANG PUSO KONG ITO)",
+    "lines": [
+      "SA'YO LAMANG",
+      "Composed by: Manny de Guzman",
+      "",
+      "",
+      "I.",
+      "Ama ang buhay kong ito",
+      "Laan lamang para sa 'Yo",
+      "Sana tulungan Mo ang puso kong ito",
+      "Ikaw lamang ang sinta ko",
+      "",
+      "II.",
+      "Ako'y bigyan Mo ng lakas",
+      "Sa pagsinta'y Iyong iiwas",
+      "Ayokong tumugon sa nais ng laman",
+      "Ang ibig ko'y Ikaw lamang",
+      "",
+      "Sa 'Yo lamang ang puso kong ito",
+      "(Iniaalay/ sa 'Yo lamang) hanggang wakas ng buhay ko",
+      "Sa 'Yo lamang pangako ko'y hindi maglililo",
+      "Sana'y samahan Mo ako",
+      "",
+      "III.",
+      "Ang lakad ko ay bantayan",
+      "Sa t'wina ako ay samahan",
+      "Hindi ninanais sa 'Yo ay mawalay",
+      "Hangad ng lingkod Mo'y Ikaw",
+      "",
+      "IV.",
+      "Sa tulong Mo'y mababata",
+      "Pagsuyo na nadarama",
+      "Mata ng puso ko'y bulagin Mo sana",
+      "Sa tawag nga ng pagsinta",
+      "Sa 'Yo lamang ang puso kong ito",
+      "(Iniaalay/ sa 'Yo lamang) hanggang wakas ng buhay ko",
+      "Sa 'Yo lamang pangako ko'y hindi maglililo",
+      "Sana'y samahan Mo ako",
+      "",
+      "III.",
+      "Ang lakad ko ay bantayan",
+      "Sa t'wina ako ay samahan",
+      "Hindi ninanais sa 'Yo ay mawalay",
+      "Hangad ng lingkod Mo'y Ikaw",
+      "",
+      "IV.",
+      "Sa tulong Mo'y mababata",
+      "Pagsuyo na nadarama",
+      "Mata ng puso ko'y bulagin Mo sana",
+      "Sa tawag nga ng pagsinta",
+      "",
+      "Kung makita Mo Ama ako'y maliligaw",
+      "Sana nga'y kunin Mo ako't isama sa Iyo",
+      "Sa 'Yo lamang ang puso kong ito",
+      "(Iniaalay/ sa 'Yo lamang) hanggang wakas ng buhay ko",
+      "Sa 'Yo lamang pangako ko'y hindi maglililo",
+      "Sana'y samahan Mo ako",
+      "",
+      "III.",
+      "Ang lakad ko ay bantayan",
+      "Sa t'wina ako ay samahan",
+      "Hindi ninanais sa 'Yo ay mawalay",
+      "Hangad ng lingkod Mo'y Ikaw",
+      "",
+      "IV.",
+      "Sa tulong Mo'y mababata",
+      "Pagsuyo na nadarama",
+      "Mata ng puso ko'y bulagin Mo sana",
+      "Sa tawag nga ng pagsinta",
+      "Sa 'Yo lamang ang puso kong ito",
+      "(Iniaalay/ sa 'Yo lamang) hanggang wakas ng buhay ko",
+      "Sa 'Yo lamang pangako ko'y hindi maglililo",
+      "Sana'y samahan Mo ako",
+      "",
+      "III.",
+      "Ang lakad ko ay bantayan",
+      "Sa t'wina ako ay samahan",
+      "Hindi ninanais sa 'Yo ay mawalay",
+      "Hangad ng lingkod Mo'y Ikaw",
+      "",
+      "IV.",
+      "Sa tulong Mo'y mababata",
+      "Pagsuyo na nadarama",
+      "Mata ng puso ko'y bulagin Mo sana",
+      "Sa tawag nga ng pagsinta",
+      "",
+      "Ama samahan Mo ako, ",
+      "Sa'Yo lamang (2x)",
+      "Ama ang buhay kong ito'y ",
+      "Sa'Yo lamang",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SA 'YO LAMANG (ANG PUSO KONG ITO)",
+    "fileName": "Sa 'Yo Lamang (Ang Puso Kong Ito).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 34,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 14
+      },
+      {
+        "line": 39,
+        "text": "(REPEAT CHORUS 2X)",
+        "chorusCopiesInserted": 2,
+        "lyricLinesInserted": 28
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 11,
+        "text": "II."
+      },
+      {
+        "line": 23,
+        "text": "III."
+      },
+      {
+        "line": 29,
+        "text": "IV."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "SA'YO LAMANG"
+      },
+      {
+        "line": 7,
+        "text": "Laan lamang para sa 'Yo"
+      },
+      {
+        "line": 12,
+        "text": "Ako'y bigyan Mo ng lakas"
+      },
+      {
+        "line": 13,
+        "text": "Sa pagsinta'y Iyong iiwas"
+      },
+      {
+        "line": 15,
+        "text": "Ang ibig ko'y Ikaw lamang"
+      },
+      {
+        "line": 18,
+        "text": "Sa 'Yo lamang ang puso kong ito"
+      },
+      {
+        "line": 19,
+        "text": "(Iniaalay/ sa 'Yo lamang) hanggang wakas ng buhay ko"
+      },
+      {
+        "line": 20,
+        "text": "Sa 'Yo lamang pangako ko'y hindi maglililo"
+      },
+      {
+        "line": 21,
+        "text": "Sana'y samahan Mo ako"
+      },
+      {
+        "line": 25,
+        "text": "Sa t'wina ako ay samahan"
+      },
+      {
+        "line": 26,
+        "text": "Hindi ninanais sa 'Yo ay mawalay"
+      },
+      {
+        "line": 27,
+        "text": "Hangad ng lingkod Mo'y Ikaw"
+      },
+      {
+        "line": 30,
+        "text": "Sa tulong Mo'y mababata"
+      },
+      {
+        "line": 32,
+        "text": "Mata ng puso ko'y bulagin Mo sana"
+      },
+      {
+        "line": 37,
+        "text": "Kung makita Mo Ama ako'y maliligaw"
+      },
+      {
+        "line": 38,
+        "text": "Sana nga'y kunin Mo ako't isama sa Iyo"
+      },
+      {
+        "line": 43,
+        "text": "Sa'Yo lamang (2x)"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:52.178Z"
+}

@@ -1,0 +1,184 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING HANDOG (KKTK 1996)",
+    "lines": [
+      "TANGING HANDOG",
+      "",
+      "Tanging pasalamat ang handog",
+      "Sa 'Yo Amang aming irog",
+      "Tanging pagpupuri sa ngalan Mong banal",
+      "Aming alay wagas na parangal",
+      "",
+      "Buhay nami't kalakasan",
+      "Tanging sa 'Yo lamang laan",
+      "Pagkat hinango Mo sa sanlibutan",
+      "Nilinis sa aming mga kasalanan",
+      "",
+      "Aming Amang banal nawa'y tanggapin Mo",
+      "Ang himig na mula sa ubod ng puso",
+      "Pagkat kami'y nangangakong maglilingkod sa 'Yo",
+      "Hanggang wakas hindi magbabago",
+      "",
+      "Buhat nang makilala Ka",
+      "Iyong pinawi ang dusa",
+      "Binago Mong lubos aming dating buhay",
+      "At pag-asa'y nakamtan na tunay",
+      "",
+      "Aming Amang banal nawa'y tanggapin Mo",
+      "Ang himig na mula sa ubod ng puso",
+      "Pagkat kami'y nangangakong maglilingkod sa 'Yo",
+      "Hanggang wakas hindi magbabago",
+      "",
+      "O Amang banal, tanging pag-asa",
+      "Ng buhay nami't kaluluwa",
+      "Aming dalangin sa 'Yo'y mapiling",
+      "At buhay walang hangga'y sapitin",
+      "",
+      "Aming Amang banal nawa'y tanggapin Mo",
+      "Ang himig na mula sa ubod ng puso",
+      "Pagkat kami'y nangangakong maglilingkod sa 'Yo",
+      "Hanggang wakas hindi magbabago",
+      "",
+      "Aming sumpa sa 'Yo",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TANGING HANDOG (KKTK 1996)",
+    "fileName": "Tanging Handog.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TANGING HANDOG"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Sa 'Yo Amang aming irog"
+      },
+      {
+        "line": 8,
+        "text": "Buhay nami't kalakasan"
+      },
+      {
+        "line": 9,
+        "text": "Tanging sa 'Yo lamang laan"
+      },
+      {
+        "line": 14,
+        "text": "Aming Amang banal nawa'y tanggapin Mo"
+      },
+      {
+        "line": 16,
+        "text": "Pagkat kami'y nangangakong maglilingkod sa 'Yo"
+      },
+      {
+        "line": 22,
+        "text": "At pag-asa'y nakamtan na tunay"
+      },
+      {
+        "line": 25,
+        "text": "Aming Amang banal nawa'y tanggapin Mo"
+      },
+      {
+        "line": 27,
+        "text": "Pagkat kami'y nangangakong maglilingkod sa 'Yo"
+      },
+      {
+        "line": 32,
+        "text": "Ng buhay nami't kaluluwa"
+      },
+      {
+        "line": 33,
+        "text": "Aming dalangin sa 'Yo'y mapiling"
+      },
+      {
+        "line": 34,
+        "text": "At buhay walang hangga'y sapitin"
+      },
+      {
+        "line": 37,
+        "text": "Aming Amang banal nawa'y tanggapin Mo"
+      },
+      {
+        "line": 39,
+        "text": "Pagkat kami'y nangangakong maglilingkod sa 'Yo"
+      },
+      {
+        "line": 43,
+        "text": "Aming sumpa sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:54:20.758Z"
+}

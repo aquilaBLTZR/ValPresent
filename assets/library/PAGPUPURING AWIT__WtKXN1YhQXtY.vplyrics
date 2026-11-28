@@ -1,0 +1,180 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGPUPURING AWIT",
+    "lines": [
+      "PAGPUPURING AWIT",
+      "Comp. by: Bong Rueda",
+      "June 1996",
+      "",
+      "I.",
+      "Pagpupuring awit ay dinggin",
+      "Himig na ito'y aming aawitin",
+      "Awit ng pagluwalhati sa 'Yo Amang giliw",
+      "Samo nami't dalangin ay tanggapin",
+      "",
+      "II.",
+      "'Di namin kayang matumbasan",
+      "Kabutihan Mo sa 'mi'y walang hanggan",
+      "Wagas na 'Yong paglingap 'di mapapantayan",
+      "Tanging alay ay mapasalamatan",
+      "",
+      "Magpupuri sa 'Yo hanggang wakas ng buhay na ito",
+      "Tanging alay pasalamat naming lingkod Mo",
+      "At kailan ma'y maghahari",
+      "Ang pag-ibig Mong banal sa aming mga puso",
+      "Buhay ay walang hanggan sa piling Mo",
+      "",
+      "III.",
+      "Sa lahat ng araw ng buhay",
+      "Alay sa Iyo ay pagsambang tunay",
+      "Kahit  anumang hirap aming pagdaanan",
+      "Sa tulong Mo'y t'yak malalampasan",
+      "Magpupuri sa 'Yo hanggang wakas ng buhay na ito",
+      "Tanging alay pasalamat naming lingkod Mo",
+      "At kailan ma'y maghahari",
+      "Ang pag-ibig Mong banal sa aming mga puso",
+      "Buhay ay walang hanggan sa piling Mo",
+      "",
+      "III.",
+      "Sa lahat ng araw ng buhay",
+      "Alay sa Iyo ay pagsambang tunay",
+      "Kahit  anumang hirap aming pagdaanan",
+      "Sa tulong Mo'y t'yak malalampasan",
+      "",
+      "Magpapasalamat kaming mga hirang",
+      "Hanggang 'don sa bayan Mong kalangitan",
+      "(REPEAT CHORUS AND BRIDGE)",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAGPUPURING AWIT",
+    "fileName": "Pagpupuring-Awit.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 29,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 10
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAGPUPURING AWIT"
+      },
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 11,
+        "text": "II."
+      },
+      {
+        "line": 24,
+        "text": "III."
+      },
+      {
+        "line": 34,
+        "text": "(REPEAT CHORUS AND BRIDGE)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 7,
+        "text": "Himig na ito'y aming aawitin"
+      },
+      {
+        "line": 8,
+        "text": "Awit ng pagluwalhati sa 'Yo Amang giliw"
+      },
+      {
+        "line": 9,
+        "text": "Samo nami't dalangin ay tanggapin"
+      },
+      {
+        "line": 12,
+        "text": "'Di namin kayang matumbasan"
+      },
+      {
+        "line": 13,
+        "text": "Kabutihan Mo sa 'mi'y walang hanggan"
+      },
+      {
+        "line": 14,
+        "text": "Wagas na 'Yong paglingap 'di mapapantayan"
+      },
+      {
+        "line": 18,
+        "text": "Magpupuri sa 'Yo hanggang wakas ng buhay na ito"
+      },
+      {
+        "line": 20,
+        "text": "At kailan ma'y maghahari"
+      },
+      {
+        "line": 28,
+        "text": "Sa tulong Mo'y t'yak malalampasan"
+      },
+      {
+        "line": 33,
+        "text": "Hanggang 'don sa bayan Mong kalangitan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:49:52.272Z"
+}

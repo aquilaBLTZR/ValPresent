@@ -1,0 +1,151 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS AMANG DAKILA (CHOIR)",
+    "lines": [
+      "DIOS AMANG DAKILA",
+      "",
+      "Dios Amang dakila ",
+      "Awit nami'y dinggin",
+      "Ang pasasalamat ",
+      "Ating tangkilikin",
+      "Alay na papuri Aming ihahain",
+      "Ang pagpupuri't pasasalamat",
+      "Sana'y 'Yong tanggapin",
+      "",
+      "Sa tunay na Iglesia ay nagsama-sama",
+      "Taglay sa aming puso tunay na pag-asa",
+      "",
+      "Dios Amang pag-ibig kami'y sumasamo",
+      "Aming pakiusap sana'y pakinggan Mo",
+      "H'wag sanang mawalay kami sa bayan Mo",
+      "Pangako namin na iibiging wagas sa 'ming puso",
+      "",
+      "Sa tunay na Iglesia ay nagsama-sama",
+      "Taglay sa aming puso tunay na pag-asa",
+      "",
+      "Dios Amang pag-ibig kami'y sumasamo",
+      "Aming pakiusap sana'y pakinggan Mo",
+      "H'wag sanang mawalay kami sa Bayan Mo",
+      "Pangako namin na iibiging wagas sa 'ming puso",
+      "",
+      "Hanggang sa langit na paraiso",
+      "Tapat na lingkod Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "DIOS AMANG DAKILA (CHOIR)",
+    "fileName": "Dios Amang Dakila.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DIOS AMANG DAKILA"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Awit nami'y dinggin"
+      },
+      {
+        "line": 8,
+        "text": "Ang pagpupuri't pasasalamat"
+      },
+      {
+        "line": 9,
+        "text": "Sana'y 'Yong tanggapin"
+      },
+      {
+        "line": 15,
+        "text": "Dios Amang pag-ibig kami'y sumasamo"
+      },
+      {
+        "line": 16,
+        "text": "Aming pakiusap sana'y pakinggan Mo"
+      },
+      {
+        "line": 17,
+        "text": "H'wag sanang mawalay kami sa bayan Mo"
+      },
+      {
+        "line": 18,
+        "text": "Pangako namin na iibiging wagas sa 'ming puso"
+      },
+      {
+        "line": 24,
+        "text": "Dios Amang pag-ibig kami'y sumasamo"
+      },
+      {
+        "line": 25,
+        "text": "Aming pakiusap sana'y pakinggan Mo"
+      },
+      {
+        "line": 26,
+        "text": "H'wag sanang mawalay kami sa Bayan Mo"
+      },
+      {
+        "line": 27,
+        "text": "Pangako namin na iibiging wagas sa 'ming puso"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:05:36.207Z"
+}

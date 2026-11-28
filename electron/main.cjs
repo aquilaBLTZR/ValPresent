@@ -3,8 +3,29 @@ const path = require("node:path");
 
 const APP_ID = "com.valpresent.desktop";
 const INDEX_FILE = path.join(__dirname, "..", "index.html");
+let splashWindow;
 
 app.setAppUserModelId(APP_ID);
+
+function createSplashWindow() {
+  splashWindow = new BrowserWindow({
+    width: 960,
+    height: 375,
+    frame: false,
+    resizable: false,
+    show: false,
+    backgroundColor: "#0a62c8",
+    webPreferences: {
+      contextIsolation: true,
+      nodeIntegration: false,
+      sandbox: true
+    }
+  });
+
+  splashWindow.once("ready-to-show", () => splashWindow.show());
+  splashWindow.on("closed", () => { splashWindow = null; });
+  splashWindow.loadFile(path.join(__dirname, "splash.html"));
+}
 
 function createMainWindow() {
   const mainWindow = new BrowserWindow({
@@ -22,18 +43,22 @@ function createMainWindow() {
     }
   });
 
-  mainWindow.once("ready-to-show", () => mainWindow.show());
+  mainWindow.maximize();
+  mainWindow.once("ready-to-show", () => {
+    if (splashWindow && !splashWindow.isDestroyed()) splashWindow.close();
+    mainWindow.show();
+  });
   mainWindow.loadFile(INDEX_FILE);
 
-  // Keep the app's existing window.open(...?output=1) behavior.
-  // Electron creates Project Output as a second native desktop window.
+  // Allow the app's two local output windows as native Electron windows.
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
     try {
       const target = new URL(url);
       const isLocalApp = target.protocol === "file:";
       const isProjectOutput = target.searchParams.get("output") === "1";
+      const isChromaOutput = target.searchParams.get("chroma") === "1";
 
-      if (isLocalApp && isProjectOutput) {
+      if (isLocalApp && (isProjectOutput || isChromaOutput)) {
         return {
           action: "allow",
           overrideBrowserWindowOptions: {
@@ -63,6 +88,7 @@ function createMainWindow() {
 }
 
 app.whenReady().then(() => {
+  createSplashWindow();
   createMainWindow();
 
   app.on("activate", () => {

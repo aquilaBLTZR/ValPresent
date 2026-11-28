@@ -1,0 +1,290 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MEDLEY 4 (KKTK)",
+    "lines": [
+      "MEDLEY 4",
+      "",
+      "(HALINA KAPATIRAN)",
+      "",
+      "Halina kapatiran tayo'y magkaisa",
+      "Sa puso at isip at ating paggawa",
+      "Ang buhay at pagasa'y gamitin ng tama",
+      "At 'wag nang sayangin pa",
+      "",
+      "Lakas at karunungan ay 'wag ipagkait",
+      "Sa paggawang mabuti ay ating gamitin",
+      "Habang may oras at pagkakataon pa",
+      "Tayo'y magsama-sama",
+      "",
+      "Umaawit sa 'Yo Ama ang buong kapatiran",
+      "Ng tinig ng pagsasaya sa Iyong kadakilaan",
+      "At walang hanggang pupurihin ang Iyong banal na 'ngalan",
+      "Magpakailan man naming hinirang",
+      "",
+      "Wagas na pag-ibig sa Kanya'y ialay",
+      "Tanging sa Kanya umibig na tunay",
+      "At 'wag nang humanap ng ibang paglingap",
+      "Pagkat S'ya'y sapat at walang pagkukulang",
+      "",
+      "Umaawit sa 'Yo Ama ang buong kapatiran",
+      "Ng tinig ng pagsasaya sa Iyong kadakilaan",
+      "At walang hanggang pupurihin ang Iyong banal na 'ngalan",
+      "Magpakailanman (magpakailanman)",
+      "Magpakailanman (magpakailanman) naming hinirang",
+      "",
+      "(SA'YO AMANG BANAL)",
+      "",
+      "Sa isip namin lagi Kang laman o giliw",
+      "At tanging sa Iyo lamang laan aming puso",
+      "Aming  aawitin ang pagibig Mong dakila kay tamis",
+      "Na S'yang nagdulot ng pagasa liwanag ",
+      "at ligaya ",
+      "Sa buhay namin ay ",
+      "sandigan Ka... Ahhh..",
+      "",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa ",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "Maliit na tinig na sumisigaw ng pagpuri Sa'Yo ",
+      "Sa'Yo lamang at 'di kaninoman",
+      "Sa'Yo lamang walang hanggan",
+      "Sa'Yo Amang Banal!",
+      "",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa ",
+      "Kaya ngayon buong sigla, buong lakas at ligaya",
+      "Sa Ngalan Mo, Ama kami ay nagkakatuwa",
+      "Maliit na tinig na sumisigaw ng pagpuri Sa'Yo ",
+      "Sa'Yo lamang at 'di kaninoman",
+      "Sa'Yo lamang walang hanggan",
+      "Sa'Yo Amang Banal!",
+      "",
+      "(NMS 2003)",
+      "",
+      "May munting bayan na hinulaan",
+      "Na pagmumulan tinig ng kagalakan",
+      "Sa Silanganan sa huling kapanahunan",
+      "Bayan Niya'y itatayo lalaki at lalago",
+      "",
+      "Kaya't ang sinumang tumalima",
+      "Sa pagtawag ng Ama",
+      "Siya nga ay ibibilang ng Dios",
+      "Sa bayan ng katotohanan ",
+      "Magkakaisa",
+      "",
+      "Ating ngang purihin (hindi magsasawa) ",
+      "Mag-alay ng papuri (Umawit sa Ngalan Niya)",
+      "Magsama-sama ang buong Bayan Niya",
+      "Magpuri sa Pangalan N'ya",
+      "",
+      "Tayo nang magdiwang (atin S'yang alayan)",
+      "Isigaw ng Bayan (ang kaluwalhatian)",
+      "Kaming tinawag Mo sa 'Yong Bayan",
+      "Lagi nang magpaparangal",
+      "",
+      "Kami'y laging magpapasalamat",
+      "Sa pagtawag Mo sa aming lahat",
+      "Laging pupurihin ang Ngalan Mo",
+      "Buong buhay lakas alay sa'Yo",
+      "",
+      "Ating ngang purihin (hindi magsasawa) ",
+      "Mag-alay ng papuri (Umawit sa Ngalan Niya)",
+      "Magsama-sama ang buong Bayan Niya",
+      "Magpuri sa Pangalan N'ya",
+      "",
+      "Tayo nang magdiwang (atin S'yang alayan)",
+      "Isigaw ng Bayan (ang kaluwalhatian)",
+      "Kaming tinawag Mo sa 'Yong Bayan",
+      "Lagi nang magpaparangal",
+      "",
+      "Lagi nang magpaparangal",
+      "",
+      "(Kaming Hinirang)",
+      "(Kaming Hinirang!!!)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MEDLEY 4 (KKTK)",
+    "fileName": "KKTK - MEDLEY 4 .txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MEDLEY 4"
+      },
+      {
+        "line": 3,
+        "text": "(HALINA KAPATIRAN)"
+      },
+      {
+        "line": 31,
+        "text": "(SA'YO AMANG BANAL)"
+      },
+      {
+        "line": 59,
+        "text": "(NMS 2003)"
+      },
+      {
+        "line": 99,
+        "text": "(Kaming Hinirang)"
+      },
+      {
+        "line": 100,
+        "text": "(Kaming Hinirang!!!)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Halina kapatiran tayo'y magkaisa"
+      },
+      {
+        "line": 8,
+        "text": "At 'wag nang sayangin pa"
+      },
+      {
+        "line": 10,
+        "text": "Lakas at karunungan ay 'wag ipagkait"
+      },
+      {
+        "line": 13,
+        "text": "Tayo'y magsama-sama"
+      },
+      {
+        "line": 15,
+        "text": "Umaawit sa 'Yo Ama ang buong kapatiran"
+      },
+      {
+        "line": 17,
+        "text": "At walang hanggang pupurihin ang Iyong banal na 'ngalan"
+      },
+      {
+        "line": 20,
+        "text": "Wagas na pag-ibig sa Kanya'y ialay"
+      },
+      {
+        "line": 22,
+        "text": "At 'wag nang humanap ng ibang paglingap"
+      },
+      {
+        "line": 23,
+        "text": "Pagkat S'ya'y sapat at walang pagkukulang"
+      },
+      {
+        "line": 25,
+        "text": "Umaawit sa 'Yo Ama ang buong kapatiran"
+      },
+      {
+        "line": 27,
+        "text": "At walang hanggang pupurihin ang Iyong banal na 'ngalan"
+      },
+      {
+        "line": 31,
+        "text": "(SA'YO AMANG BANAL)"
+      },
+      {
+        "line": 36,
+        "text": "Na S'yang nagdulot ng pagasa liwanag "
+      },
+      {
+        "line": 45,
+        "text": "Maliit na tinig na sumisigaw ng pagpuri Sa'Yo "
+      },
+      {
+        "line": 46,
+        "text": "Sa'Yo lamang at 'di kaninoman"
+      },
+      {
+        "line": 47,
+        "text": "Sa'Yo lamang walang hanggan"
+      },
+      {
+        "line": 48,
+        "text": "Sa'Yo Amang Banal!"
+      },
+      {
+        "line": 54,
+        "text": "Maliit na tinig na sumisigaw ng pagpuri Sa'Yo "
+      },
+      {
+        "line": 55,
+        "text": "Sa'Yo lamang at 'di kaninoman"
+      },
+      {
+        "line": 56,
+        "text": "Sa'Yo lamang walang hanggan"
+      },
+      {
+        "line": 57,
+        "text": "Sa'Yo Amang Banal!"
+      },
+      {
+        "line": 64,
+        "text": "Bayan Niya'y itatayo lalaki at lalago"
+      },
+      {
+        "line": 66,
+        "text": "Kaya't ang sinumang tumalima"
+      },
+      {
+        "line": 79,
+        "text": "Kaming tinawag Mo sa 'Yong Bayan"
+      },
+      {
+        "line": 82,
+        "text": "Kami'y laging magpapasalamat"
+      },
+      {
+        "line": 85,
+        "text": "Buong buhay lakas alay sa'Yo"
+      },
+      {
+        "line": 94,
+        "text": "Kaming tinawag Mo sa 'Yong Bayan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:48:55.218Z"
+}

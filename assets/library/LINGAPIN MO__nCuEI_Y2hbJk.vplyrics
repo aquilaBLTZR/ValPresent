@@ -1,0 +1,162 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LINGAPIN MO",
+    "lines": [
+      "LINGAPIN MO",
+      "",
+      "Sa buhay mayrong iba't ibang dumarating",
+      "May mga pagluha at pagdaramdam",
+      "Suliranin ay sadyang ating makakasalunga",
+      "",
+      "Subalit kung minsan ay tila nanghihina",
+      "Sa mga pagsubok na dumaratal",
+      "'Wag matakot dumulog lamang sa Dios sa tuwina",
+      "",
+      "Lingapin Mo, O Dios ang sumasamo",
+      "Pahirin ang mga luha ng lingkod Mo",
+      "O Dios Ikaw lamang ang pag-asa ko",
+      "Na S'yang nakikinig sa mga dalangin ko",
+      "Ama'y tulungan Mo ang abang alipin Mo",
+      "",
+      "At ngayon tayo'y manangan lamang sa Kanya",
+      "Magtiwala tayo'y di iiwan N'ya",
+      "Manalanging matamo ang buhay na walang hanggan",
+      "",
+      "Lingapin Mo, O Dios ang sumasamo",
+      "Pahirin ang mga luha ng lingkod Mo",
+      "O Dios Ikaw lamang ang pag-asa ko",
+      "Na S'yang nakikinig sa mga dalangin ko",
+      "Ama'y tulungan Mo ang abang alipin Mo",
+      "",
+      "Pagkat ang lahat ng mga ito ",
+      "Ay alay lamang at handog sa 'Yo",
+      "",
+      "Lingapin Mo, O Dios ang sumasamo",
+      "Pahirin ang mga luha ng lingkod Mo",
+      "O Dios Ikaw lamang ang pag-asa ko",
+      "Na S'yang nakikinig sa mga dalangin ko",
+      "Ama'y tulungan Mo ang abang alipin Mo",
+      "",
+      "Ama'y tulungan Mo",
+      "Ang alipin Mo, alipin Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LINGAPIN MO",
+    "fileName": "Lingapin Mo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LINGAPIN MO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Sa buhay mayrong iba't ibang dumarating"
+      },
+      {
+        "line": 9,
+        "text": "'Wag matakot dumulog lamang sa Dios sa tuwina"
+      },
+      {
+        "line": 16,
+        "text": "Ama'y tulungan Mo ang abang alipin Mo"
+      },
+      {
+        "line": 18,
+        "text": "At ngayon tayo'y manangan lamang sa Kanya"
+      },
+      {
+        "line": 19,
+        "text": "Magtiwala tayo'y di iiwan N'ya"
+      },
+      {
+        "line": 27,
+        "text": "Ama'y tulungan Mo ang abang alipin Mo"
+      },
+      {
+        "line": 31,
+        "text": "Ay alay lamang at handog sa 'Yo"
+      },
+      {
+        "line": 38,
+        "text": "Ama'y tulungan Mo ang abang alipin Mo"
+      },
+      {
+        "line": 41,
+        "text": "Ama'y tulungan Mo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:47:41.184Z"
+}

@@ -1,0 +1,126 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAHIT SA SULOK LANG (KUYA'S SONG 3)",
+    "lines": [
+      "KUYA’S NEW SONG",
+      "SONG NO. 3",
+      "",
+      "",
+      "Kahit na sa sulok lang ng Iyong Paraiso",
+      "Basta’t Ikaw ay kapiling sa banal na Bayan Mo",
+      "Hindi sapat pagtitiis sa buhay na ito",
+      "Upang maitumbas sa kaluwalhatian Mo",
+      "",
+      "1st",
+      "Naghihintay, nanabik, sa Iyong pagbabalik",
+      "Isang libong taon, laging nasa isip",
+      "Abutin man ako ng aking pagpikit",
+      "Umaasang ididilat, sa unang pagtindig",
+      "",
+      "2nd",
+      "Pagibig Mo’y siyang gabay, sa tuwina’y aalalay",
+      "Ikaw ang patnubay, sa ‘king paglalakbay",
+      "Laging nakabantay, hawak aking kamay",
+      "Upang hindi mapawalay, sa ‘Yong pagmamahal",
+      "",
+      "Kahit na sa sulok lang ng Iyong Paraiso",
+      "Basta’t Ikaw ay kapiling sa banal na Bayan Mo",
+      "Hindi sapat pagtitiis sa buhay na ito",
+      "Upang maitumbas sa kaluwalhatian Mo",
+      "",
+      "3rd",
+      "Salamat ang tanging ganti, dahil Ikaw ay mabuti",
+      "‘Di Ka nagtatangi, anoman ang lahi",
+      "Ako’y kinandili, tinawag, pinili",
+      "Ang alay na pagpapuri ang maisusukli ",
+      "",
+      "Kahit na sa sulok lang ng Iyong Paraiso",
+      "Basta’t Ikaw ay kapiling sa banal na Bayan Mo",
+      "Hindi sapat pagtitiis sa buhay na ito",
+      "Upang maitumbas sa kaluwalhatian Mo",
+      "",
+      "Hindi sapat pagtitiis sa buhay na ito",
+      "Upang maitumbas sa kaluwalhatian Mo",
+      "Upang maitumbas sa kaluwalhatian Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAHIT SA SULOK LANG (KUYA'S SONG 3)",
+    "fileName": "Kahit Sa Sulok Lang.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 5,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KUYA’S NEW SONG"
+      },
+      {
+        "line": 2,
+        "text": "SONG NO. 3"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:42:58.276Z"
+}

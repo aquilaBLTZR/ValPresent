@@ -1,0 +1,212 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAMING MGA TINAWAG MO (TG)",
+    "lines": [
+      "KAMING MGA TINAWAG MO",
+      "",
+      "Kaming mga tinawag Mo ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Iyong dinggin ang pagpupuring alay",
+      "Handog namin ang aming buhay",
+      "Bawat isa ay may awit nitong pagpupugay",
+      "Papuri sa Dios na buhay",
+      "",
+      "Ang bawat isa ay tunay na sumasamba",
+      "Sa 'Yo, Oh Dios tunay na kilala",
+      "Aming mga puso't isip t'wina'y nahahanda",
+      "Sa gawang kabanalan maligaya",
+      "",
+      "Kaming mga tinawag Mo ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Tanging iaalay sa 'Yong kabutihan",
+      "Ang maglingkod kaming hinirang",
+      "Mananatili sa Iyo hanggang kawakasan",
+      "Magpapasalamat ng walang hanggan",
+      "",
+      "Kaming mga tinawag Mo ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Pasasalamatan Ka, aming Ama",
+      "Aming iniaalay wagas na pagsamba",
+      "Walang maigaganti sa Iyong kabutihan",
+      "Kundi alayan Ka't paglingkuran",
+      "",
+      "Kaming mga tinawag Mo ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Kaming mga tinawag Mo ngayo'y nagpaparangal",
+      "Umaawit, sumasamba sa Iyo Amang banal",
+      "Ibinabandila sa madla ang katotohanan",
+      "Hanggang kami'y nabubuhay magpupuri",
+      "Hanggang sa bayang kalangitan",
+      "",
+      "Kaming mga tinawag Mo ngayo'y nagpaparangal",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KAMING MGA TINAWAG MO (TG)",
+    "fileName": "Kaming Mga Tinawag Mo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 52,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 59,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAMING MGA TINAWAG MO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Kaming mga tinawag Mo ngayo'y nagpaparangal"
+      },
+      {
+        "line": 7,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 16,
+        "text": "Sa 'Yo, Oh Dios tunay na kilala"
+      },
+      {
+        "line": 17,
+        "text": "Aming mga puso't isip t'wina'y nahahanda"
+      },
+      {
+        "line": 21,
+        "text": "Kaming mga tinawag Mo ngayo'y nagpaparangal"
+      },
+      {
+        "line": 24,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 27,
+        "text": "Tanging iaalay sa 'Yong kabutihan"
+      },
+      {
+        "line": 33,
+        "text": "Kaming mga tinawag Mo ngayo'y nagpaparangal"
+      },
+      {
+        "line": 36,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 43,
+        "text": "Kundi alayan Ka't paglingkuran"
+      },
+      {
+        "line": 46,
+        "text": "Kaming mga tinawag Mo ngayo'y nagpaparangal"
+      },
+      {
+        "line": 49,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 53,
+        "text": "Kaming mga tinawag Mo ngayo'y nagpaparangal"
+      },
+      {
+        "line": 56,
+        "text": "Hanggang kami'y nabubuhay magpupuri"
+      },
+      {
+        "line": 60,
+        "text": "Kaming mga tinawag Mo ngayo'y nagpaparangal"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:43:30.926Z"
+}

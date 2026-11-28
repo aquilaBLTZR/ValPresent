@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGTITIPON",
+    "lines": [
+      "( Awit  paanyaya  pag magkakatipon)",
+      "",
+      "Tayo ng magsama sama",
+      "Magkatipon, halika na! ",
+      "Maghanda sa pagkikita",
+      "Umawit ng masayang buong sigla",
+      "",
+      "Masayang magkitakita",
+      "Ligaya’y nadarama",
+      "Pagibig sa isat isa",
+      "Umaapaw walang letra",
+      "Tayo ng magsama sama",
+      "Magkatipon, halika na! ",
+      "Maghanda sa pagkikita",
+      "Umawit ng masayang buong sigla",
+      "",
+      "",
+      "Iisa ating layunin",
+      "Iisa ang damdamin",
+      "Iisa ating mithiin",
+      "Makita ang Dios ",
+      "Na umibig sa atin",
+      "",
+      "Sa pagtitipon sa isang libong taon"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PAGTITIPON",
+    "fileName": "Pagtitipon.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 10,
+        "text": "Verse 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 15,
+        "text": "(Repeat chorus)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 4
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "Title: PAGTITIPON"
+      },
+      {
+        "line": 2,
+        "text": "( Awit  paanyaya  pag magkakatipon)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:40.351Z"
+}

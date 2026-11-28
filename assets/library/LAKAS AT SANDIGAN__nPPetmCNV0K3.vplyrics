@@ -1,0 +1,165 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAKAS AT SANDIGAN",
+    "lines": [
+      "LAKAS AT SANDIGAN",
+      "",
+      "Panginoon, pakinggan Mo",
+      "Itong wagas na pagsamo",
+      "Na sana ay laging samahan Mo",
+      "Tulungan ang aming mga puso",
+      "",
+      "Ikaw ang S'yang inaasam",
+      "Pag-ibig ay sa 'Yo lamang",
+      "Sampu na ng buhay ilalaan",
+      "Kami'y Iyo magpakailan pa man",
+      "",
+      "Panginoon salamat sa Iyo",
+      "Sa paglingap at kabutihan Mo",
+      "Kami'y iniligtas sa siphayo",
+      "Lakas at sandigan ang awa Mo",
+      "",
+      "Sa paglakad 'Yong samahan",
+      "Ingatan Mo sa paghakbang",
+      "Upang sapitin ang 'Yong tahanan",
+      "Doon sa buhay na walang hanggan",
+      "",
+      "Panginoon salamat sa Iyo",
+      "Sa paglingap at kabutihan Mo",
+      "Kami'y iniligtas sa siphayo",
+      "Lakas at sandigan ang awa Mo",
+      "",
+      "Pangalan Mo'y laging sasambahin",
+      "Ikaw lamang ang S'yang pupurihin",
+      "",
+      "Panginoon salamat sa Iyo",
+      "Sa paglingap at kabutihan Mo",
+      "Kami'y iniligtas sa siphayo",
+      "Lakas at sandigan ang awa Mo",
+      "",
+      "Hindi magmamaliw, wagas na pagsuyo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LAKAS AT SANDIGAN",
+    "fileName": "Lakas at Sandigan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LAKAS AT SANDIGAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 8,
+        "text": "Ikaw ang S'yang inaasam"
+      },
+      {
+        "line": 9,
+        "text": "Pag-ibig ay sa 'Yo lamang"
+      },
+      {
+        "line": 11,
+        "text": "Kami'y Iyo magpakailan pa man"
+      },
+      {
+        "line": 16,
+        "text": "Kami'y iniligtas sa siphayo"
+      },
+      {
+        "line": 19,
+        "text": "Sa paglakad 'Yong samahan"
+      },
+      {
+        "line": 21,
+        "text": "Upang sapitin ang 'Yong tahanan"
+      },
+      {
+        "line": 27,
+        "text": "Kami'y iniligtas sa siphayo"
+      },
+      {
+        "line": 31,
+        "text": "Pangalan Mo'y laging sasambahin"
+      },
+      {
+        "line": 32,
+        "text": "Ikaw lamang ang S'yang pupurihin"
+      },
+      {
+        "line": 37,
+        "text": "Kami'y iniligtas sa siphayo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:47:25.881Z"
+}

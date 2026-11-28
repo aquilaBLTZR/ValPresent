@@ -1,0 +1,188 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG MMC EXTENDED VERSION",
+    "lines": [
+      "AWIT NG MMC (extended vers.)",
+      "",
+      "Kapag nalulungkot at nag-iisa",
+      "Hanap-hanap namin ang pagkanta",
+      "Kapag puso'y natitigib ng pangamba",
+      "Ito'y napapawi ng awit sa Kanya",
+      "",
+      "Kaya't ibig naming sumasama",
+      "Sa pag-awit sa 'ting Dios Ama",
+      "Malayo, malapit, saan man magpunta",
+      "Awit ng papuri lagi naming dala",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda, hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Hinidi baleng kami'y walang pera",
+      "Basta't mayr'on lang sanang gitara",
+      "Gutom nami'y idadaan sa pagkanta",
+      "Hanggang kalangitan magkakasama",
+      "",
+      "At kung kayo ay mayr'ong problema",
+      "Ay h'wag mawawalan ng pag-asa",
+      "Itong aming awit may kat'wirang dala",
+      "Inyong unawai't ito'y mahalaga",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda, hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Kapatid 'di dapat na ikaw ay manghina",
+      "Buhay mo ay gamitin ng tama",
+      "Sa aral ng Ama manatili't tumalima",
+      "Papahirain Niya ang 'yong luha",
+      "",
+      "Halina sa ami'y sumabay sa pagkanta",
+      "P'wede na rin kahit a capella",
+      "Lungkot mawawala basta't h'wag kang mahihiya",
+      "Umawit sa Amang darakila",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda, hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Lungkot mawawala basta't h'wag kang mahihiya",
+      "Umawit sa Amang darakila",
+      "",
+      "Darakila",
+      "Pag-awit sa Ama aming ligaya",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "AWIT NG MMC EXTENDED VERSION",
+    "fileName": "Awit ng MMC (Ext. version).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 51,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Kapag puso'y natitigib ng pangamba"
+      },
+      {
+        "line": 6,
+        "text": "Ito'y napapawi ng awit sa Kanya"
+      },
+      {
+        "line": 8,
+        "text": "Kaya't ibig naming sumasama"
+      },
+      {
+        "line": 9,
+        "text": "Sa pag-awit sa 'ting Dios Ama"
+      },
+      {
+        "line": 18,
+        "text": "Hinidi baleng kami'y walang pera"
+      },
+      {
+        "line": 19,
+        "text": "Basta't mayr'on lang sanang gitara"
+      },
+      {
+        "line": 20,
+        "text": "Gutom nami'y idadaan sa pagkanta"
+      },
+      {
+        "line": 23,
+        "text": "At kung kayo ay mayr'ong problema"
+      },
+      {
+        "line": 24,
+        "text": "Ay h'wag mawawalan ng pag-asa"
+      },
+      {
+        "line": 25,
+        "text": "Itong aming awit may kat'wirang dala"
+      },
+      {
+        "line": 26,
+        "text": "Inyong unawai't ito'y mahalaga"
+      },
+      {
+        "line": 33,
+        "text": "Kapatid 'di dapat na ikaw ay manghina"
+      },
+      {
+        "line": 35,
+        "text": "Sa aral ng Ama manatili't tumalima"
+      },
+      {
+        "line": 36,
+        "text": "Papahirain Niya ang 'yong luha"
+      },
+      {
+        "line": 38,
+        "text": "Halina sa ami'y sumabay sa pagkanta"
+      },
+      {
+        "line": 39,
+        "text": "P'wede na rin kahit a capella"
+      },
+      {
+        "line": 40,
+        "text": "Lungkot mawawala basta't h'wag kang mahihiya"
+      },
+      {
+        "line": 48,
+        "text": "Lungkot mawawala basta't h'wag kang mahihiya"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:04:38.384Z"
+}

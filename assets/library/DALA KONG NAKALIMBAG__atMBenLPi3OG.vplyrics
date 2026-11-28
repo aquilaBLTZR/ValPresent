@@ -1,0 +1,153 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DALA KONG NAKALIMBAG",
+    "lines": [
+      "DALA KONG NAKALIMBAG",
+      "",
+      "Pagsubok ay dumarating, sapin-saping kapanglawan",
+      "Puso'y ibig na manghina, tila hindi makayanan",
+      "Araw-gabi ay balisa, diwa'y hindi mapalagay",
+      "Nangangambang baka bukas sa Dios Ama'y mapawalay",
+      "",
+      "Subalit 'pag sumagi na sa pagod na kaisipan",
+      "Bawat latay' pagtitiis ni Hesus na minamahal",
+      "Buhay Niya'y ibinuwis doon sa krus nabayubay",
+      "Na ako rin ay magbabata pagsubok na dumaratal",
+      "",
+      "Sa maliit na paraan sa hirap Niya ay karamay",
+      "Sa bawat pagpatak ng luha sa aking mata",
+      "Dahil sa hirap at kalumbayang dinadala-dala",
+      "Si Kristo Hesus sa gunita ko'y nagpapaala-ala",
+      "Higit sa dinaranas ko ang Kanyang binata",
+      "",
+      "Buhay Niya'y ibinuwis doon sa krus nabayubay",
+      "Na ako rin ay magbabata pagsubok na dumaratal",
+      "",
+      "Sa maliit na paraan sa hirap Niya ay karamay",
+      "Sa bawat pagpatak ng luha sa aking mata",
+      "Dahil sa hirap at kalumbayang dinadala-dala",
+      "Si Kristo Hesus sa gunita ko'y nagpapaala-ala",
+      "Higit  sa dinaranas ko ang Kanyang binata",
+      "",
+      "Dala kong nakalimbag sa aking katawan",
+      "Ang tanda ni Hesus magpakailan pa man",
+      "Dala kong nakalimbag sa aking katawan (puso ko't laman)",
+      "Mga halimbawang Kanyang  iniwanan",
+      "Pangako sa Iyo Ama magtitiis habang buhay",
+      "Tulungan Mo ako na makapagtagumpay",
+      "",
+      "Dala kong nakalimbag sa aking katawan",
+      "Ang tanda ni Hesus magpakailan pa man",
+      "Dala kong nakalimbag sa aking katawan (puso ko't laman)",
+      "Mga halimbawang Kanyang  iniwanan",
+      "Pangako sa Iyo Ama magtitiis habang buhay",
+      "Tulungan Mo ako na makapagtagumpay",
+      "",
+      "Pangako sa Iyo Ama magtitiis habang buhay",
+      "Tulungan Mo ako na makapagtagumpay",
+      "",
+      "Tulungan Mo ako na makapagtagumpay",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DALA KONG NAKALIMBAG",
+    "fileName": "Dala Kong Nakalimbag.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DALA KONG NAKALIMBAG"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Puso'y ibig na manghina, tila hindi makayanan"
+      },
+      {
+        "line": 5,
+        "text": "Araw-gabi ay balisa, diwa'y hindi mapalagay"
+      },
+      {
+        "line": 6,
+        "text": "Nangangambang baka bukas sa Dios Ama'y mapawalay"
+      },
+      {
+        "line": 8,
+        "text": "Subalit 'pag sumagi na sa pagod na kaisipan"
+      },
+      {
+        "line": 9,
+        "text": "Bawat latay' pagtitiis ni Hesus na minamahal"
+      },
+      {
+        "line": 10,
+        "text": "Buhay Niya'y ibinuwis doon sa krus nabayubay"
+      },
+      {
+        "line": 16,
+        "text": "Si Kristo Hesus sa gunita ko'y nagpapaala-ala"
+      },
+      {
+        "line": 19,
+        "text": "Buhay Niya'y ibinuwis doon sa krus nabayubay"
+      },
+      {
+        "line": 25,
+        "text": "Si Kristo Hesus sa gunita ko'y nagpapaala-ala"
+      },
+      {
+        "line": 30,
+        "text": "Dala kong nakalimbag sa aking katawan (puso ko't laman)"
+      },
+      {
+        "line": 37,
+        "text": "Dala kong nakalimbag sa aking katawan (puso ko't laman)"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:33:30.110Z"
+}

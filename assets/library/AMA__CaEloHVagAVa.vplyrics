@@ -1,0 +1,147 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA",
+    "lines": [
+      "AMA",
+      "",
+      "Ama, sa pagsinta ",
+      "Nagbigay pag-asa",
+      "Upang makadama ",
+      "Walang hanggang ligaya ",
+      "",
+      "Tiniis Mo ang sakit",
+      "Hirap ng damdamin",
+      "Anak Mo’y nasaktan ",
+      "Nang dahil sa amin",
+      "",
+      "Ikaw ang Dios na nagbigay ",
+      "Ng lahat sa amin",
+      "Buhay at lakas na taglay",
+      "Sampu ng tangkilik",
+      "",
+      "Sa pag-ibig Mo’y ibinigay",
+      "Anak Mong iniibig",
+      "Dakila Mong pagmamahal",
+      "‘Di namin malirip",
+      "",
+      "",
+      "Ikaw ang Dios na nagbigay ",
+      "Ng lahat sa amin",
+      "Buhay at lakas na taglay",
+      "Sampu ng tangkilik",
+      "",
+      "Sa pag-ibig Mo’y ibinigay",
+      "Anak Mong iniibig",
+      "Dakila Mong pagmamahal",
+      "‘Di namin malirip",
+      "",
+      "Ama, salamat sa Iyo",
+      "Sa Iyong pag-ibig",
+      "Hindi Mo ipinagkait",
+      "Anak Mong iniibig",
+      "",
+      "Hindi Mo ipinagkait",
+      "Anak Mong iniibig"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AMA",
+    "fileName": "Ama - lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "VERSE 1",
+        "type": "section heading"
+      },
+      {
+        "line": 9,
+        "text": "VERSE 2",
+        "type": "section heading"
+      },
+      {
+        "line": 15,
+        "text": "CHORUS 1/2",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "CHORUS 2/2",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "INSTRUMENTAL",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS 1/2",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS 2/2",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CODA 1/2",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA 2/2",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:05.269Z"
+}

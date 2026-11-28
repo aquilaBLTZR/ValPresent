@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-ASA",
+    "lines": [
+      "AWIT NG PAGASA",
+      "",
+      "Sa 'king mga pag-iisa, sa pagbubulay sa twina",
+      "Ay aking naaalala, kabutihan Mo Oh Ama",
+      "Pumapatak aking luha, 'pagkat sa 'Yo'y nahihiya",
+      "Di man ako nararapat, ako'y Iyong tinatanggap",
+      "",
+      "Wala ngang maitutumbas ",
+      "Pagibig Mong sakdal wagas",
+      "Naririto itong puso ",
+      "Iniaalay sa 'Yong ganap",
+      "Ama, sana'y linisin Mo ",
+      "Tanggapin ang alay sa 'Yo",
+      "Pagpupuring walang hanggan ",
+      "Ang tanging nakayanan ko",
+      "",
+      "Pagpapasalamat tanging maihahandog sa 'Yo",
+      "Abang alipin sana ay lingapin Mo",
+      "Sa paglilingkod samahan, ang pagsamo ko",
+      "Upang maging dapat minimithing paraiso",
+      "",
+      "Mahirap man itong buhay ",
+      "Pagsubok ma'y dumaratal",
+      "Kung minsan man ay kay bigat ",
+      "Nitong aking kalooban",
+      "'Pagkat Ika'y naririyan ",
+      "Alalay sa kahinaan",
+      "Pagasa ng aking puso ",
+      "Tagumpay ay makakamtan",
+      "",
+      "Wala ngang maitutumbas ",
+      "Pagibig Mong sakdal wagas",
+      "Naririto itong puso ",
+      "Iniaalay sa 'Yong ganap",
+      "Ama, sana'y linisin Mo ",
+      "Tanggapin ang alay sa 'Yo",
+      "Pagpupuring walang hanggan ",
+      "Ang tanging nakayanan ko",
+      "",
+      "Pagpapasalamat tanging maihahandog sa 'Yo",
+      "Abang alipin sana ay lingapin Mo",
+      "Sa paglilingkod samahan, ang pagsamo ko",
+      "Upang maging dapat minimithing paraiso",
+      "",
+      "Pagpapasalamat tanging maihahandog sa 'Yo",
+      "Abang alipin sana ay lingapin Mo",
+      "Sa paglilingkod samahan, ang pagsamo ko",
+      "Upang maging dapat minimithing paraiso",
+      "",
+      "Upang maging dapat minimithing... paraiso",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG PAG-ASA",
+    "fileName": "Awit Ng Pagasa.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 18,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NG PAGASA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:32:20.452Z"
+}

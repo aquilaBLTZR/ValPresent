@@ -1,0 +1,193 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANGGANG SA LANGIT (TG)",
+    "lines": [
+      "HANGGANG SA LANGIT",
+      "",
+      "Mga taong nagdaan parang kailan lang",
+      "Mula nang 'Yong hugasan ang mga kasalanan",
+      "Nang Iyong tawagin inalis sa dilim",
+      "Puso ay binago sa lusak ay hinango",
+      "",
+      "Kaya ngayo'y naririto lumalapit sa Iyo",
+      "Hiling namin sana'y dinggin ang nakayanan namin",
+      "",
+      "Handog nami'y awit pasasalamat sa Iyo",
+      "Buong buhay, lakas ay aming ipaglilingkod",
+      "Ang pangako namin sa' Yo Ama hindi kalilimutan",
+      "Sa bawat saglit ng aming buhay",
+      "Hanggang sa bawiin Mo't pumanaw",
+      "Hanggang sa langit tinig nami'y para sa Iyo",
+      "",
+      "Humihiling, dumadaing kaming alipin",
+      "Hawakan Mo ng mahigpit ang mga kamay namin",
+      "Dagdagan ng lakas ang kalooban",
+      "Nang aming malampasan hirap at kalungkutan",
+      "",
+      "Kaya ngayo'y naririto lumalapit sa Iyo",
+      "Hiling namin sana'y dinggin ang nakayanan namin",
+      "",
+      "Handog nami'y awit pasasalamat sa Iyo",
+      "Buong buhay, lakas ay aming ipaglilingkod",
+      "Ang pangako namin sa 'Yo Ama hindi kalilimutan",
+      "Sa bawat saglit ng aming buhay",
+      "Hanggang sa bawiin Mo't pumanaw",
+      "Hanggang sa langit tinig nami'y para sa Iyo",
+      "",
+      "Handog nami'y awit pasasalamat sa Iyo",
+      "Buong buhay, lakas ay aming ipaglilingkod",
+      "Ang pangako namin sa'Yo Ama hindi kalilimutan",
+      "Sa bawat saglit ng aming buhay",
+      "Hanggang sa bawiin Mo't pumanaw",
+      "Hanggang sa langit tinig nami'y para sa Iyo",
+      "",
+      "Hanggang sa langit tinig nami'y para sa...Iyo",
+      "",
+      "Hanggang sa langit tinig nami'y para sa Iyo",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HANGGANG SA LANGIT (TG)",
+    "fileName": "Hanggang sa Langit.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HANGGANG SA LANGIT"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 9,
+        "text": "Kaya ngayo'y naririto lumalapit sa Iyo"
+      },
+      {
+        "line": 10,
+        "text": "Hiling namin sana'y dinggin ang nakayanan namin"
+      },
+      {
+        "line": 15,
+        "text": "Ang pangako namin sa' Yo Ama hindi kalilimutan"
+      },
+      {
+        "line": 17,
+        "text": "Hanggang sa bawiin Mo't pumanaw"
+      },
+      {
+        "line": 18,
+        "text": "Hanggang sa langit tinig nami'y para sa Iyo"
+      },
+      {
+        "line": 26,
+        "text": "Kaya ngayo'y naririto lumalapit sa Iyo"
+      },
+      {
+        "line": 27,
+        "text": "Hiling namin sana'y dinggin ang nakayanan namin"
+      },
+      {
+        "line": 32,
+        "text": "Ang pangako namin sa 'Yo Ama hindi kalilimutan"
+      },
+      {
+        "line": 34,
+        "text": "Hanggang sa bawiin Mo't pumanaw"
+      },
+      {
+        "line": 35,
+        "text": "Hanggang sa langit tinig nami'y para sa Iyo"
+      },
+      {
+        "line": 40,
+        "text": "Ang pangako namin sa'Yo Ama hindi kalilimutan"
+      },
+      {
+        "line": 42,
+        "text": "Hanggang sa bawiin Mo't pumanaw"
+      },
+      {
+        "line": 43,
+        "text": "Hanggang sa langit tinig nami'y para sa Iyo"
+      },
+      {
+        "line": 46,
+        "text": "Hanggang sa langit tinig nami'y para sa...Iyo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:36:55.277Z"
+}

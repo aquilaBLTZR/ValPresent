@@ -1,0 +1,191 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGIBIG MO'Y WAGAS",
+    "lines": [
+      "PAGIBIG MO'Y WAGAS",
+      "",
+      "Sa tuwing sasapit gabi ng aking paglapit",
+      "Binubulay sa isip ang maghapon Mong pag-ibig",
+      "Pag higa't pagpikit nariyan Ka, S'ya ring iniisip",
+      "Aral Mo sa puso himbing ma'y 'di mawawaglit",
+      "",
+      "Ito ang buhay ko't pag-asa",
+      "Ikaw Ama, kailanma'y 'di mag-iiba",
+      "At kung sisilang pa ang bagong umaga",
+      "Sa pagmulat muling makikibaka",
+      "",
+      "Wangis Mo ang aking sandata",
+      "Ikaw, O Dios ang tunay kong sinasamba",
+      "Pinapawi Mo ang lahat ng pangamba",
+      "Panganib man sa tulong Mo'y makakaya",
+      "Salamat, O Ama",
+      "",
+      "May dulot na lakas kagayakan ko't kalasag",
+      "Sa aking pagtahak mararating din ang wakas",
+      "Sa Iyo, O Ama habilin ang buhay",
+      "Lakip kong hihimlay karunungan Mo na taglay",
+      "",
+      "Ito ang susi ng pag-asa",
+      "Tungo sa 'Yong kahariang walang hangga",
+      "Kaya't pagsilang ng dakilang umaga",
+      "Sa pagmulat nitong aking mga mata",
+      "",
+      "Sa wangis Mo ako'y babangon",
+      "Upang salubungin Ka, aking Panginoon",
+      "Lahat ng hirap, hahalinhan ng galak",
+      "Sa bagong langit at lupang walang wakas",
+      "Pag-ibig Mo'y wagas",
+      "",
+      "Ang lahat magaganap hula Mo't pagliligtas",
+      "Dahil ang salita Mo'y dalisay at wagas",
+      "",
+      "Ito ang susi ng pag-asa",
+      "Tungo sa 'Yong kahariang walang hangga",
+      "Kaya't pagsilang ng dakilang umaga",
+      "Sa pagmulat nitong aking mga mata",
+      "",
+      "Sa wangis Mo ako'y babangon",
+      "Upang salubungin Ka, aking Panginoon",
+      "Lahat ng hirap, hahalinhan ng galak",
+      "Sa bagong langit at lupang walang wakas",
+      "Pag-ibig Mo'y wagas",
+      "",
+      "Pag-ibig Mo'y wagas",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAGIBIG MO'Y WAGAS",
+    "fileName": "Pagibig Mo'y Wagas.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 35,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "PAGIBIG MO'Y WAGAS"
+      },
+      {
+        "line": 5,
+        "text": "Pag higa't pagpikit nariyan Ka, S'ya ring iniisip"
+      },
+      {
+        "line": 6,
+        "text": "Aral Mo sa puso himbing ma'y 'di mawawaglit"
+      },
+      {
+        "line": 8,
+        "text": "Ito ang buhay ko't pag-asa"
+      },
+      {
+        "line": 9,
+        "text": "Ikaw Ama, kailanma'y 'di mag-iiba"
+      },
+      {
+        "line": 16,
+        "text": "Panganib man sa tulong Mo'y makakaya"
+      },
+      {
+        "line": 19,
+        "text": "May dulot na lakas kagayakan ko't kalasag"
+      },
+      {
+        "line": 25,
+        "text": "Tungo sa 'Yong kahariang walang hangga"
+      },
+      {
+        "line": 26,
+        "text": "Kaya't pagsilang ng dakilang umaga"
+      },
+      {
+        "line": 29,
+        "text": "Sa wangis Mo ako'y babangon"
+      },
+      {
+        "line": 33,
+        "text": "Pag-ibig Mo'y wagas"
+      },
+      {
+        "line": 36,
+        "text": "Ang lahat magaganap hula Mo't pagliligtas"
+      },
+      {
+        "line": 37,
+        "text": "Dahil ang salita Mo'y dalisay at wagas"
+      },
+      {
+        "line": 40,
+        "text": "Tungo sa 'Yong kahariang walang hangga"
+      },
+      {
+        "line": 41,
+        "text": "Kaya't pagsilang ng dakilang umaga"
+      },
+      {
+        "line": 44,
+        "text": "Sa wangis Mo ako'y babangon"
+      },
+      {
+        "line": 48,
+        "text": "Pag-ibig Mo'y wagas"
+      },
+      {
+        "line": 51,
+        "text": "Pag-ibig Mo'y wagas"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:49:46.064Z"
+}

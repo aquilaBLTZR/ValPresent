@@ -1,0 +1,220 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TUNAY NA BUHAY",
+    "lines": [
+      "TUNAY NA BUHAY",
+      "Composed by: Daniel Razon",
+      "Oct. 1996",
+      "",
+      "I.",
+      "Lumilipas ang panahon, unti-unting nadarama",
+      "Sa buhay na ito'y hindi tunay ang ligaya",
+      "Isang saglit ay may ngiti, kapag daka'y may luha na",
+      "Kanina lang ay kay saya, bakit ngayo'y may lumbay na",
+      "",
+      "II.",
+      "Buhay nati'y 'di rin tunay dahil ito'y may hangganan",
+      "Ngayon puso'y pumipintig ngunit dagling pumapanaw",
+      "Dating lakas, dating sigla ngayo'y isang bakas na lang",
+      "Ala-ala ng kahapo'y naglalahong walang ano pa man",
+      "",
+      "KORO",
+      "Kaya't ang nais ko ay ang buhay na tunay na buhay",
+      "Doon sa paraisong ligaya ay walang hanggan",
+      "Tuwa doo'y walang sukat, walang makakapantay",
+      "'Di ka na mangangambang ika'y muling malulumbay",
+      "",
+      "III.",
+      "Huwag nating ilalagak itong isip sa may wakas",
+      "Mata nitong ating puso ay ititig sa itaas",
+      "Hirap nati'y mapapawi hahalinhan N'ya ng galak",
+      "Kung tayo'y magtitiwala sa Dios Ama nating liyag",
+      "",
+      "Si Hesus ang tumubos sa ating sala",
+      "Nang ating makamtan pagpapalang walang hanggan",
+      "Sa Kanyang pagbabalik nawa tayo ay magkita",
+      "Doon sa bagong langit buhay natin ay tunay na",
+      "",
+      "KORO",
+      "Kaya't ang nais ko ay ang buhay na tunay na buhay",
+      "Doon sa paraisong ligaya ay walang hanggan",
+      "Tuwa doo'y walang sukat, walang makakapantay",
+      "'Di ka na mangangambang ika'y muling malulumbay",
+      "",
+      "KORO",
+      "Kaya't ang nais ko ay ang buhay na tunay na buhay",
+      "Doon sa paraisong ligaya ay walang hanggan",
+      "Tuwa doo'y walang sukat, walang makakapantay",
+      "'Di ka na mangangambang ika'y muling malulumbay",
+      "",
+      "Tuwa doo'y walang sukat, walang makakapantay",
+      "'Di ka na mangangambang ika'y muling malulumbay",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TUNAY NA BUHAY",
+    "fileName": "Tunay na Buhay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 29,
+        "text": "REFRAIN",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TUNAY NA BUHAY"
+      },
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 11,
+        "text": "II."
+      },
+      {
+        "line": 17,
+        "text": "KORO"
+      },
+      {
+        "line": 23,
+        "text": "III."
+      },
+      {
+        "line": 35,
+        "text": "KORO"
+      },
+      {
+        "line": 41,
+        "text": "KORO"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 7,
+        "text": "Sa buhay na ito'y hindi tunay ang ligaya"
+      },
+      {
+        "line": 8,
+        "text": "Isang saglit ay may ngiti, kapag daka'y may luha na"
+      },
+      {
+        "line": 9,
+        "text": "Kanina lang ay kay saya, bakit ngayo'y may lumbay na"
+      },
+      {
+        "line": 12,
+        "text": "Buhay nati'y 'di rin tunay dahil ito'y may hangganan"
+      },
+      {
+        "line": 13,
+        "text": "Ngayon puso'y pumipintig ngunit dagling pumapanaw"
+      },
+      {
+        "line": 14,
+        "text": "Dating lakas, dating sigla ngayo'y isang bakas na lang"
+      },
+      {
+        "line": 15,
+        "text": "Ala-ala ng kahapo'y naglalahong walang ano pa man"
+      },
+      {
+        "line": 18,
+        "text": "Kaya't ang nais ko ay ang buhay na tunay na buhay"
+      },
+      {
+        "line": 20,
+        "text": "Tuwa doo'y walang sukat, walang makakapantay"
+      },
+      {
+        "line": 21,
+        "text": "'Di ka na mangangambang ika'y muling malulumbay"
+      },
+      {
+        "line": 26,
+        "text": "Hirap nati'y mapapawi hahalinhan N'ya ng galak"
+      },
+      {
+        "line": 27,
+        "text": "Kung tayo'y magtitiwala sa Dios Ama nating liyag"
+      },
+      {
+        "line": 36,
+        "text": "Kaya't ang nais ko ay ang buhay na tunay na buhay"
+      },
+      {
+        "line": 38,
+        "text": "Tuwa doo'y walang sukat, walang makakapantay"
+      },
+      {
+        "line": 39,
+        "text": "'Di ka na mangangambang ika'y muling malulumbay"
+      },
+      {
+        "line": 42,
+        "text": "Kaya't ang nais ko ay ang buhay na tunay na buhay"
+      },
+      {
+        "line": 44,
+        "text": "Tuwa doo'y walang sukat, walang makakapantay"
+      },
+      {
+        "line": 45,
+        "text": "'Di ka na mangangambang ika'y muling malulumbay"
+      },
+      {
+        "line": 47,
+        "text": "Tuwa doo'y walang sukat, walang makakapantay"
+      },
+      {
+        "line": 48,
+        "text": "'Di ka na mangangambang ika'y muling malulumbay"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:55:27.248Z"
+}

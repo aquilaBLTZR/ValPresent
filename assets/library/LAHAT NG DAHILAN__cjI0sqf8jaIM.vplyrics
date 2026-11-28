@@ -1,0 +1,126 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAHAT NG DAHILAN",
+    "lines": [
+      "LAHAT NG DAHILAN",
+      "",
+      "Sa pagdating ng mga suliranin",
+      "Nahahapis at pagal ang damdamin",
+      "Tanging Ikaw, Ama ang tatawagin",
+      "Sumasamong ako ay lingapin",
+      "",
+      "Ang 'Yong tugon kay tamis na limiin",
+      "Parang awit kay sarap na awitin",
+      "Pagibig Mo'Y kayamanan sa akin",
+      "Kaya't ngalan Mo'y laging pupurihin",
+      "",
+      "Lahat ng dahilan nasa akin",
+      "Upang Ikaw, Oh Dios, luwalhatiin",
+      "Pangako Ikaw lang iibigin",
+      "Hanggang walang hanggan dadakilain",
+      "",
+      "Minulat Mo mata ng aking puso",
+      "Nasilayan ang wagas Mong pagsuyo",
+      "Sa Iyong kagandahan napintuho ",
+      "Lagi Kang mamahalin 'ya'y pangako",
+      "",
+      "Lahat ng dahilan nasa akin",
+      "Upang Ikaw, Oh Dios, luwalhatiin",
+      "Pangako Ikaw lang iibigin",
+      "Hanggang walang hanggan dadakilain",
+      "",
+      "Ang buhay at lakas ay gugugulin",
+      "Hanggang kalangitan ay pupurihin",
+      "",
+      "Lahat ng dahilan nasa akin",
+      "Upang Ikaw, Oh Dios, luwalhatiin",
+      "Pangako Ikaw lang iibigin",
+      "Hanggang walang hanggan dadakilain",
+      "",
+      "Pangako Ikaw lang iibigin",
+      "Hanggang walang hanggan dadakilain",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LAHAT NG DAHILAN",
+    "fileName": "Lahat ng Dahilan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LAHAT NG DAHILAN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:47:22.570Z"
+}

@@ -1,0 +1,134 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG NAIS MAKAPILING",
+    "lines": [
+      "Habang buhay kitang mamahalin",
+      "",
+      "Tinanggap mo ang aking nakaraan",
+      "Kasalukuyan ko’y di mo tinanggihan",
+      "Di mo alintana  mga kapintasan",
+      "Sa ngalan ng tunay na pagmamahalan",
+      " ",
+      "Ikaw ang nais makapiling",
+      "Lingap ng Dios sa akin ",
+      "Pangakong mamahalin",
+      "Magpa hanggang libing",
+      "",
+      "Aking sisikapin",
+      "Sa tulong ng Dios sa akin",
+      "Kita’y iibigin",
+      "Habang buhay kitang mamahalin",
+      "",
+      "",
+      "Kasama lagi sa dalangin",
+      "Maingatan ka sa lahat ng panimdim",
+      "Magkatulong sa pasanin",
+      "Laging isa ng damdamin",
+      "",
+      "Ikaw ang nais makapiling",
+      "Lingap ng Dios sa akin ",
+      "Pangakong mamahalin",
+      "Magpa hanggang libing",
+      "",
+      "Aking sisikapin",
+      "Sa tulong ng Dios sa akin",
+      "Kita’y iibigin",
+      "Habang buhay kitang mamahalin",
+      "",
+      "Ikaw ang nais makapiling",
+      "Lingap ng Dios sa akin ",
+      "Pangakong mamahalin",
+      "Magpa hanggang libing",
+      "",
+      "Aking sisikapin",
+      "Sa tulong ng Dios sa akin",
+      "Kita’y iibigin",
+      "Habang buhay kitang mamahalin",
+      "",
+      "",
+      "Habang buhay kitang mamahalin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "IKAW ANG NAIS MAKAPILING",
+    "fileName": "Ikaw Ang Nais Makapiling.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Verse 1:",
+        "type": "section heading"
+      },
+      {
+        "line": 9,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "Instrumental:",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "Verse 2:",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "Coda: ",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 28,
+        "text": "Repeat chorus 2x:",
+        "chorusCopiesInserted": 2,
+        "lyricLinesInserted": 16
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:38:55.855Z"
+}

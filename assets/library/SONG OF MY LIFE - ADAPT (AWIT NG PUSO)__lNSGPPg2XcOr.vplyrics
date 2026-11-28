@@ -1,0 +1,132 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SONG OF MY LIFE - ADAPT (AWIT NG PUSO)",
+    "lines": [
+      "SONG OF MY HEART",
+      "(Adaptation Song Of My Life)",
+      "HYMN #44",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Here I am and took heart to sing to You, O God",
+      "As I glorify You and give thanks from the heart",
+      "This small token from the whole of my humble being",
+      "Father may You deem well, receive my offering",
+      "",
+      "O my Jesus, full of grace",
+      "Your servant's seeking Your face",
+      "Comfort me all of my days",
+      "In all my pain and dismay",
+      "My plea to You and my pray'r",
+      "Should You take my life away",
+      "Remember me on that day",
+      "End all my troubles, despair",
+      "",
+      "II",
+      "My sole wish is but not wisdom nor treasures great",
+      "Only Your loving care that forever won't fade",
+      "Here in the Church of God let my life rest and cease",
+      "So I'll gain that life: endless joy, endless peace",
+      "",
+      "O my Jesus, full of grace",
+      "Your servant's seeking Your face",
+      "Comfort me all of my days",
+      "In all my pain and dismay",
+      "My plea to You and my pray'r",
+      "Should You take my life away",
+      "Remember me on that day",
+      "End all my troubles, despair",
+      "",
+      "O my Jesus, full of grace",
+      "Your servant's seeking Your face",
+      "Comfort me all of my days",
+      "In all my pain and dismay",
+      "My plea to You and my pray'r",
+      "Should You take my life away",
+      "Remember me on that day",
+      "End all my troubles, despair"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "SONG OF MY LIFE - ADAPT (AWIT NG PUSO)",
+    "fileName": "Song Of My Life - adapt (Song Of My Heart).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SONG OF MY HEART"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Song Of My Life)"
+      },
+      {
+        "line": 6,
+        "text": "I"
+      },
+      {
+        "line": 22,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:01:02.794Z"
+}

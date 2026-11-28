@@ -1,0 +1,182 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAHANGGANG DOON",
+    "lines": [
+      "MAGPAHANGGANG DOON",
+      "",
+      "Bawat lumbay hirap sakit ng kalooban",
+      "Pinapawing palagi ni Hesus aming Timbulan",
+      "Binibigyan ng pag-asa't galak ang puso",
+      "Pumapatak ang luha pag sapit ng bautismo",
+      "",
+      "Aming ihahahayag Ama ang Iyong banal na awa",
+      "Sa pagtawag Mo nitong mga kaluluwa",
+      "",
+      "Dakila Ka, O Ama nagbibigay pag-asa",
+      "Sa kaluluwang dati-rati'y ligaw sa pag-gawa",
+      "Sasambahin aawitan ang Iyong banal na ngalan",
+      "Magpahanggang doon sa buhay walang hanggan",
+      "",
+      "Nananabik ang puso na Ika'y masilayan",
+      "Alipin Mong ligaya'y Ika'y paglingkuran",
+      "Sa 'ming paglapit pagluha'y 'di mapigilan",
+      "Oh 'di matumbasan ang Iyong  kahabagan",
+      "",
+      "Aming ihahahayag Ama ang Iyong banal na awa",
+      "Sa pagtawag Mo nitong mga kaluluwa",
+      "",
+      "Dakila Ka, O Ama nagbibigay pag-asa",
+      "Sa kaluluwang dati-rati'y ligaw sa pag-gawa",
+      "Sasambahin aawitan ang Iyong banal na ngalan",
+      "Magpahanggang doon sa buhay walang hanggan",
+      "",
+      "Salamat, O Ama aming nasaksihan",
+      "Mga kaluluwang lumalapit",
+      "Sa 'Yong banal na ngalan",
+      "Sa 'Yong banal na ngalan",
+      "",
+      "Dakila Ka, O Ama nagbibigay pag-asa",
+      "Sa kaluluwang dati-rati'y ligaw sa pag-gawa",
+      "Sasambahin aawitan ang Iyong banal na ngalan",
+      "Magpahanggang doon sa buhay walang hanggan",
+      "",
+      "",
+      "At kami'y mananatiling ",
+      "Aliping Mong walang kabuluhan",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGPAHANGGANG DOON",
+    "fileName": "Magpahanggang Doon.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGPAHANGGANG DOON"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Binibigyan ng pag-asa't galak ang puso"
+      },
+      {
+        "line": 14,
+        "text": "Sa kaluluwang dati-rati'y ligaw sa pag-gawa"
+      },
+      {
+        "line": 18,
+        "text": "Nananabik ang puso na Ika'y masilayan"
+      },
+      {
+        "line": 19,
+        "text": "Alipin Mong ligaya'y Ika'y paglingkuran"
+      },
+      {
+        "line": 20,
+        "text": "Sa 'ming paglapit pagluha'y 'di mapigilan"
+      },
+      {
+        "line": 29,
+        "text": "Sa kaluluwang dati-rati'y ligaw sa pag-gawa"
+      },
+      {
+        "line": 36,
+        "text": "Sa 'Yong banal na ngalan"
+      },
+      {
+        "line": 37,
+        "text": "Sa 'Yong banal na ngalan"
+      },
+      {
+        "line": 41,
+        "text": "Sa kaluluwang dati-rati'y ligaw sa pag-gawa"
+      },
+      {
+        "line": 47,
+        "text": "At kami'y mananatiling "
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:48:20.594Z"
+}

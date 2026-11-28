@@ -1,0 +1,178 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MEDLEY 11",
+    "lines": [
+      "Medley 11",
+      "ADD Anniversary 2015",
+      "",
+      "Bathala!",
+      "Purian mi, Dayawen, Oomauon, Pagadaygon",
+      "Pupurihin, pupurihin S'ya!",
+      "Bathala!",
+      "",
+      "NMS-Stanza",
+      "May isang Bayan na hinuhulaan",
+      "Na pagmumulan tinig ng kagalakan",
+      "Sa silanganan sa huling kapanahunan ",
+      "Bayan N'yay itatayo lalaki at lalago ",
+      "",
+      "Kaya't ang sinomang tumalima sa pagtawag ng Ama",
+      "S'ya nga ay ibibilang ng Diyos sa bayan ng katotohanan",
+      "Magkakaisa!",
+      "",
+      "Atin ngang purihin (Hindi magsasawa) ",
+      "Mag-alay ng  papuri ( umawit sa Ngalan Nya)",
+      "Magsama-sama ang buong bayan Nya",
+      "Magpuri sa Pangalan N'ya, ",
+      "Tayo nang  magdiwang,(Atin Syang alayan)",
+      " Isigaw ng bayan (Ang Kaluwalhatian)",
+      "Kaming tinawag Mo sa 'Yong bayan",
+      "Lagi nang magpaparangal",
+      "",
+      "Purihin Mo ang Dios - Intro",
+      "Purian mi, Dayawen, Oomauon, Pagadaygon ",
+      "Pupurihin, pupurihin S'ya!",
+      "",
+      "Mayrong isang hukbong hirang na hinuhulaan ",
+      "Pagmumulan ng pagpuri sa Maylalang",
+      "Kahit may iba't-ibang wika nagbuklod at nagkaisa ",
+      "Sa pagaalay pagl'walhati sa Dios Ama ",
+      "Sa silangan hanggang kalunuran Ngalan Nya'y pinararangalan",
+      "At ngayon, sa hilaga't timugan bandila ay katotohanan",
+      "",
+      "Purihin mo ang Dios Bayang hinirang",
+      "Isigaw mo ang kadakilaan ng Pangalan N'ya",
+      "Ang bawat isa ay magsama-sama ",
+      "Anomang wika o kulay lahat ay magpugay",
+      "Bayang pinagtiwalaan",
+      "Purihin mo Sya",
+      "",
+      "Last Chorus",
+      "Atin ngang purihin (Hindi magsasawa) ",
+      "Isigaw mo ang kadakilaan ng Pangalan N'ya",
+      "Tayo nang  magdiwang, magsama-sama ",
+      "Anomang wika o kulay lahat ay magpugay",
+      "Lagi nang magpaparangal",
+      "Bayan ng Dios, Purihin Sya! Bayan ng Dios",
+      "Lagi nang magpaparangal",
+      "",
+      "Papuri't parangal para sa Dios",
+      "Purian mi, Dayawen, Oomauon, Pagadaygon",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MEDLEY 11",
+    "fileName": "Medley 11.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "Intro",
+        "type": "section heading"
+      },
+      {
+        "line": 16,
+        "text": "Pre-Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "Stanza",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 60,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 10,
+        "text": "NMS-Stanza"
+      },
+      {
+        "line": 31,
+        "text": "Purihin Mo ang Dios - Intro"
+      },
+      {
+        "line": 51,
+        "text": "Last Chorus"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 17,
+        "text": "Kaya't ang sinomang tumalima sa pagtawag ng Ama"
+      },
+      {
+        "line": 28,
+        "text": "Kaming tinawag Mo sa 'Yong bayan"
+      },
+      {
+        "line": 38,
+        "text": "Kahit may iba't-ibang wika nagbuklod at nagkaisa "
+      },
+      {
+        "line": 39,
+        "text": "Sa pagaalay pagl'walhati sa Dios Ama "
+      },
+      {
+        "line": 61,
+        "text": "Papuri't parangal para sa Dios"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:13:27.509Z"
+}

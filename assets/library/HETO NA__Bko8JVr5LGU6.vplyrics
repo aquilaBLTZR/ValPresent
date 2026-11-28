@@ -1,0 +1,276 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HETO NA",
+    "lines": [
+      "HETO NA",
+      " ",
+      "I",
+      "HETO NA PINAKAHIHINTAY",
+      "PAG-AALAY SA IYO",
+      "PAGPAPASALAMAT SA PAG-IBIG MO ...OH",
+      "DI NAGLALAHO",
+      " ",
+      "II",
+      "PAGKAT IKA'Y ALIW SA T'WING NALULUMBAY",
+      "LIGAYA NA NG PUSO ",
+      "SA `MI'Y NAG-IINGAT",
+      "SA PAG-IKOT NG KAY GULONG MUNDO ...OH",
+      "",
+      "NAGPAPASALAMAT, SALAMAT SA LAHAT-LAHAT",
+      "PUPURIHIN KA, PURIHIN KA HANGGANG WAKAS",
+      "",
+      "PAGPAPASALAMAT TANGING ALAY SA SAYO",
+      "PAGPAPASALAMAT SANA'Y PAGDAMUTAN MO",
+      "SA KAITAASA'Y TANGGAPIN ",
+      "HANDOG, AWIT MARAPATIN",
+      "",
+      "III",
+      "KAPIGHATIANG DINARANAS SA BUHAY",
+      "AY DI MAKAHAHADLANG",
+      "DAHIL ANG SANDIGAN AY ANG ARAL MO'T KATUWIRAN, KATOTOHANAN",
+      "",
+      "NAGPAPASALAMAT, SALAMAT SA LAHAT-LAHAT",
+      "PUPURIHIN KA, PURIHIN KA HANGGANG WAKAS",
+      "",
+      "PAGPAPASALAMAT TANGING ALAY SA SAYO",
+      "PAGPAPASALAMAT SANA'Y PAGDAMUTAN MO",
+      "SA KAITAASA'Y TANGGAPIN ",
+      "HANDOG, AWIT MARAPATIN",
+      "",
+      "SIGAW NG DAMDAMIN IYONG DINGGIN",
+      "SA KALANGITAN IKA'Y MAKAPILING",
+      "",
+      "I",
+      "HETO NA PINAKAHIHINTAY",
+      "PAG-AALAY SA IYO",
+      "PAGPAPASALAMAT SA PAG-IBIG MO ...OH",
+      "",
+      "SA PAG-IBIG MO ...OH",
+      "",
+      "PAGPAPASALAMAT TANGING ALAY SA SAYO",
+      "PAGPAPASALAMAT SANA'Y PAGDAMUTAN MO",
+      "SA KAITAASA'Y TANGGAPIN ",
+      "HANDOG, AWIT MARAPATIN",
+      "",
+      "PAGPAPASALAMAT"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HETO NA",
+    "fileName": "Heto Na.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "REFRAIN:",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "REFRAIN:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "BRIDGE:",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS:",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "CODA:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HETO NA"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 4,
+        "text": "HETO NA PINAKAHIHINTAY"
+      },
+      {
+        "line": 5,
+        "text": "PAG-AALAY SA IYO"
+      },
+      {
+        "line": 6,
+        "text": "PAGPAPASALAMAT SA PAG-IBIG MO ...OH"
+      },
+      {
+        "line": 7,
+        "text": "DI NAGLALAHO"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 11,
+        "text": "LIGAYA NA NG PUSO "
+      },
+      {
+        "line": 16,
+        "text": "NAGPAPASALAMAT, SALAMAT SA LAHAT-LAHAT"
+      },
+      {
+        "line": 20,
+        "text": "PAGPAPASALAMAT TANGING ALAY SA SAYO"
+      },
+      {
+        "line": 21,
+        "text": "PAGPAPASALAMAT SANA'Y PAGDAMUTAN MO"
+      },
+      {
+        "line": 22,
+        "text": "SA KAITAASA'Y TANGGAPIN "
+      },
+      {
+        "line": 23,
+        "text": "HANDOG, AWIT MARAPATIN"
+      },
+      {
+        "line": 25,
+        "text": "III"
+      },
+      {
+        "line": 26,
+        "text": "KAPIGHATIANG DINARANAS SA BUHAY"
+      },
+      {
+        "line": 27,
+        "text": "AY DI MAKAHAHADLANG"
+      },
+      {
+        "line": 31,
+        "text": "NAGPAPASALAMAT, SALAMAT SA LAHAT-LAHAT"
+      },
+      {
+        "line": 35,
+        "text": "PAGPAPASALAMAT TANGING ALAY SA SAYO"
+      },
+      {
+        "line": 36,
+        "text": "PAGPAPASALAMAT SANA'Y PAGDAMUTAN MO"
+      },
+      {
+        "line": 37,
+        "text": "SA KAITAASA'Y TANGGAPIN "
+      },
+      {
+        "line": 38,
+        "text": "HANDOG, AWIT MARAPATIN"
+      },
+      {
+        "line": 41,
+        "text": "SIGAW NG DAMDAMIN IYONG DINGGIN"
+      },
+      {
+        "line": 42,
+        "text": "SA KALANGITAN IKA'Y MAKAPILING"
+      },
+      {
+        "line": 44,
+        "text": "I"
+      },
+      {
+        "line": 45,
+        "text": "HETO NA PINAKAHIHINTAY"
+      },
+      {
+        "line": 46,
+        "text": "PAG-AALAY SA IYO"
+      },
+      {
+        "line": 47,
+        "text": "PAGPAPASALAMAT SA PAG-IBIG MO ...OH"
+      },
+      {
+        "line": 49,
+        "text": "SA PAG-IBIG MO ...OH"
+      },
+      {
+        "line": 52,
+        "text": "PAGPAPASALAMAT TANGING ALAY SA SAYO"
+      },
+      {
+        "line": 53,
+        "text": "PAGPAPASALAMAT SANA'Y PAGDAMUTAN MO"
+      },
+      {
+        "line": 54,
+        "text": "SA KAITAASA'Y TANGGAPIN "
+      },
+      {
+        "line": 55,
+        "text": "HANDOG, AWIT MARAPATIN"
+      },
+      {
+        "line": 58,
+        "text": "PAGPAPASALAMAT"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:29.092Z"
+}

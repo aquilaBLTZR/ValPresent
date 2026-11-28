@@ -1,0 +1,205 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGAKO KO (CHOIR)",
+    "lines": [
+      "PANGAKO KO ",
+      "(Standard version)",
+      "",
+      "Mula nang makilala Ka, aking sinta",
+      "Puso ay natuto na magpakumbaba",
+      "Sa kat'wiran nahubog ang aking diwa",
+      "Nakamtan ko ang Iyong pagkalinga",
+      "",
+      "Pangako ko sa 'Yo Ama'y",
+      "Tanging Ikaw lamang",
+      "Sa puso ko'y sasambahin kailan pa man",
+      "Sa piling Mo ligaya ay hindi mapaparam",
+      "Dalangin ko sa 'Yo'y h'wag papabayaan",
+      "",
+      "Ngayon ang nais ko Ikaw ay makita",
+      "Mamasdan ang kagandahan ng 'Yong mukha",
+      "Tulugan Mo sa hirap na nadarama",
+      "Hanguin Mo sa 'king pagdurusa",
+      "",
+      "Pangako ko sa 'Yo Ama'y",
+      "Tanging Ikaw lamang",
+      "Sa puso ko'y sasambahin kailan pa man",
+      "Sa piling Mo ligaya ay hindi mapaparam",
+      "Dalangin ko sa 'Yo'y h'wag papabayaan",
+      "",
+      "Lingapin Mo, maawa Ka, aking Ama",
+      "Bilangin Mo ang luha ko",
+      "Halinhan ng tuwa",
+      "",
+      "Pangako ko sa 'Yo Ama'y",
+      "Tanging Ikaw lamang",
+      "Sa puso ko'y sasambahin kailan pa man",
+      "Sa piling Mo ligaya ay hindi mapaparam",
+      "Dalangin ko sa 'Yo'y h'wag papabayaan",
+      "",
+      "Pangako ko sa 'Yo Ama'y",
+      "Tanging Ikaw lamang",
+      "Sa puso ko'y sasambahin kailan pa man",
+      "Sa piling Mo ligaya ay hindi mapaparam",
+      "Dalangin ko sa 'Yo'y h'wag papabayaan",
+      "",
+      "Dalangin ko sa 'Yo'y h'wag papabayaan",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PANGAKO KO (CHOIR)",
+    "fileName": "Pangako Ko.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PANGAKO KO "
+      },
+      {
+        "line": 2,
+        "text": "(Standard version)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "Sa kat'wiran nahubog ang aking diwa"
+      },
+      {
+        "line": 10,
+        "text": "Pangako ko sa 'Yo Ama'y"
+      },
+      {
+        "line": 12,
+        "text": "Sa puso ko'y sasambahin kailan pa man"
+      },
+      {
+        "line": 14,
+        "text": "Dalangin ko sa 'Yo'y h'wag papabayaan"
+      },
+      {
+        "line": 17,
+        "text": "Mamasdan ang kagandahan ng 'Yong mukha"
+      },
+      {
+        "line": 19,
+        "text": "Hanguin Mo sa 'king pagdurusa"
+      },
+      {
+        "line": 22,
+        "text": "Pangako ko sa 'Yo Ama'y"
+      },
+      {
+        "line": 24,
+        "text": "Sa puso ko'y sasambahin kailan pa man"
+      },
+      {
+        "line": 26,
+        "text": "Dalangin ko sa 'Yo'y h'wag papabayaan"
+      },
+      {
+        "line": 34,
+        "text": "Pangako ko sa 'Yo Ama'y"
+      },
+      {
+        "line": 36,
+        "text": "Sa puso ko'y sasambahin kailan pa man"
+      },
+      {
+        "line": 38,
+        "text": "Dalangin ko sa 'Yo'y h'wag papabayaan"
+      },
+      {
+        "line": 41,
+        "text": "Pangako ko sa 'Yo Ama'y"
+      },
+      {
+        "line": 43,
+        "text": "Sa puso ko'y sasambahin kailan pa man"
+      },
+      {
+        "line": 45,
+        "text": "Dalangin ko sa 'Yo'y h'wag papabayaan"
+      },
+      {
+        "line": 48,
+        "text": "Dalangin ko sa 'Yo'y h'wag papabayaan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:14:45.774Z"
+}

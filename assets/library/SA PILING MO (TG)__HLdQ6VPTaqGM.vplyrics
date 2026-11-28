@@ -1,0 +1,153 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA PILING MO (TG)",
+    "lines": [
+      "SA PILING MO",
+      "Composed by Bro. Daniel Razon",
+      "",
+      "I.",
+      "Minsan pang lumalapit",
+      "Nagsisising puso’y humihibik",
+      "Oh Ama ay lingapin",
+      "Kahabagang muli 'Yong alipin",
+      "",
+      "II.",
+      "Kung nasasaktan Kita",
+      "Nagagawa’y mali sa ‘Yong mata",
+      "Awa Mo ay pag-asa",
+      "Upang maging dapat sa ‘Yo Ama",
+      "",
+      "Tanging ganti sa ‘Yo ay pasalamat",
+      "Ika'y sasambahing walang wakas",
+      "Buhay sa piling Mo’y kay laking palad",
+      "Walang mahihiling sa lilim ng ‘Yong paglingap",
+      "",
+      "III.",
+      "Ang bawat dumarating",
+      "Araw, gabi, saya at panimdim",
+      "Lumipas ang tag-ulan",
+      "Bagyo’t unos aking nalampasan",
+      "",
+      "Tanging ganti sa ‘Yo ay pasalamat",
+      "Ika'y sasambahing walang wakas",
+      "Buhay sa piling Mo’y kay laking palad",
+      "Walang mahihiling sa lilim ng ‘Yong paglingap",
+      "",
+      "Pagtitiwala Mo’y biyaya sa akin",
+      "'Di man ako dapat tinawag din",
+      "",
+      "Tanging ganti sa ‘Yo ay pasalamat",
+      "Ika'y sasambahing walang wakas",
+      "Buhay sa piling Mo’y kay laking palad",
+      "Walang mahihiling sa lilim ng ‘Yong paglingap",
+      "",
+      "Tanging ganti sa ‘Yo ay pasalamat",
+      "Ika'y sasambahing walang wakas",
+      "Buhay sa piling Mo’y kay laking palad",
+      "Walang mahihiling sa lilim ng ‘Yong paglingap",
+      "",
+      "Inihahandog sa ‘Yo’y pasasalamat"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "SA PILING MO (TG)",
+    "fileName": "Sa Piling MO- updated lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SA PILING MO"
+      },
+      {
+        "line": 4,
+        "text": "I."
+      },
+      {
+        "line": 10,
+        "text": "II."
+      },
+      {
+        "line": 22,
+        "text": "III."
+      },
+      {
+        "line": 25,
+        "text": "Lumipas ang tag-ulan"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:52:26.924Z"
+}

@@ -1,0 +1,220 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAPURI, LUWALHATI (CHOIR)",
+    "lines": [
+      "PAPURI, LUWALHATI",
+      "",
+      "",
+      "Papuri, luwalhati ay iniaalay sa 'Yo",
+      "Papuri, luwalhati magmula sa ubod ng puso",
+      "Hanggang sa bayan Mong banal",
+      "Handog sa Iyo ay parangal",
+      "'Don sa magpakailan man Ikaw ay aawitan",
+      "",
+      "Papuri, luwalhati ay iniaalay sa 'Yo",
+      "Papuri, luwalhati magmula sa ubod ng puso",
+      "Hanggang sa bayan Mong banal",
+      "Handog sa Iyo ay parangal",
+      "'Don sa magpakailan man Ikaw ay aawitan",
+      "",
+      "Aawitin ang kadakilaan Mo",
+      "Kabutihan Mo'y ihahayag sa buong mundo",
+      "Magpapasalamat kaming alipin Mo",
+      "Sa lahat ng 'Yong pagliligtas at pagkalinga Mo",
+      "",
+      " Hindi sapat ibayad ang aming buhay",
+      "Kung kaya't tanggapin pag-ibig wagas iniaalay",
+      "",
+      "Papuri, luwalhati ay iniaalay sa 'Yo",
+      "Papuri, luwalhati magmula sa ubod ng puso",
+      "Hanggang sa Bayan Mong banal",
+      "Handog sa Iyo ay parangal",
+      "'Don sa magpakailan man Ikaw ay aawitan",
+      "",
+      "Paglilingkuran ng may kagalakan",
+      "Ngalan Mo'y aming sasambahin at pararangalan",
+      "Kami'y magpupugay ng magpakailan man",
+      "Sapagkat kami'y inari Mo at'Yong kinalugdan",
+      "",
+      "Hindi sapat ibayad ang aming buhay",
+      "Kung kaya't tanggapin pag-ibig wagas iniaalay",
+      "",
+      "Papuri, luwalhati ay iniaalay sa 'Yo",
+      "Papuri, luwalhati magmula sa ubod ng puso",
+      "Hanggang sa Bayan Mong banal",
+      "Handog sa Iyo ay parangal",
+      "'Don sa magpakailan man Ikaw ay aawitan",
+      "",
+      "'Di kalilimutang magpasalamat",
+      "Hanggang sa bayan Mong kalangitan magpupugay",
+      "",
+      "Papuri, luwalhati ay iniaalay sa 'Yo",
+      "Papuri, luwalhati magmula sa ubod ng puso",
+      "Hanggang sa Bayan Mong banal",
+      "Handog sa Iyo ay parangal",
+      "'Don sa magpakailan man Ikaw ay aawitan",
+      "",
+      "'Don sa magpakailan man aawitan",
+      "Papuri, luwalhati ay iniaalay sa 'Yo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PAPURI, LUWALHATI (CHOIR)",
+    "fileName": "Papuri, Luwalhati.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 58,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAPURI, LUWALHATI"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Papuri, luwalhati ay iniaalay sa 'Yo"
+      },
+      {
+        "line": 9,
+        "text": "'Don sa magpakailan man Ikaw ay aawitan"
+      },
+      {
+        "line": 11,
+        "text": "Papuri, luwalhati ay iniaalay sa 'Yo"
+      },
+      {
+        "line": 15,
+        "text": "'Don sa magpakailan man Ikaw ay aawitan"
+      },
+      {
+        "line": 18,
+        "text": "Kabutihan Mo'y ihahayag sa buong mundo"
+      },
+      {
+        "line": 20,
+        "text": "Sa lahat ng 'Yong pagliligtas at pagkalinga Mo"
+      },
+      {
+        "line": 23,
+        "text": "Kung kaya't tanggapin pag-ibig wagas iniaalay"
+      },
+      {
+        "line": 26,
+        "text": "Papuri, luwalhati ay iniaalay sa 'Yo"
+      },
+      {
+        "line": 30,
+        "text": "'Don sa magpakailan man Ikaw ay aawitan"
+      },
+      {
+        "line": 33,
+        "text": "Ngalan Mo'y aming sasambahin at pararangalan"
+      },
+      {
+        "line": 34,
+        "text": "Kami'y magpupugay ng magpakailan man"
+      },
+      {
+        "line": 35,
+        "text": "Sapagkat kami'y inari Mo at'Yong kinalugdan"
+      },
+      {
+        "line": 38,
+        "text": "Kung kaya't tanggapin pag-ibig wagas iniaalay"
+      },
+      {
+        "line": 41,
+        "text": "Papuri, luwalhati ay iniaalay sa 'Yo"
+      },
+      {
+        "line": 45,
+        "text": "'Don sa magpakailan man Ikaw ay aawitan"
+      },
+      {
+        "line": 52,
+        "text": "Papuri, luwalhati ay iniaalay sa 'Yo"
+      },
+      {
+        "line": 56,
+        "text": "'Don sa magpakailan man Ikaw ay aawitan"
+      },
+      {
+        "line": 59,
+        "text": "'Don sa magpakailan man aawitan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:14:59.629Z"
+}

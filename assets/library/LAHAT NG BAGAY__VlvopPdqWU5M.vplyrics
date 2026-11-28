@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAHAT NG BAGAY",
+    "lines": [
+      "",
+      "LAHAT NG BAGAY",
+      "November 14, 2017",
+      "",
+      "I.",
+      "Ang araw ay kay tulin na lumilipas",
+      "Humihina ang pagkatao kong labas",
+      "Ngunit nadarama pagibig Mong wagas",
+      "Ako ay nilingap at pinaging-dapat",
+      "",
+      "",
+      "Lahat ng bagay ay sa ‘Yo Ama",
+      "Ang buhay at lakas sampu ng kaluluwa",
+      "Ang maiaalay tuwina ",
+      "Awit at pasalamat ",
+      "Pagpupuring walang hangga",
+      "",
+      "II",
+      "Hating gabi na nagdaan sa aking buhay",
+      "Mga bagyong sa tulong Mo’y nalagpasan",
+      "Ang mga sandaling puso’y nalulumbay",
+      "Iyong hinawakan aking mga kamay",
+      "",
+      "Lahat ng bagay ay sa ‘Yo Ama",
+      "Ang buhay at lakas sampu ng kaluluwa",
+      "Ang maiaalay tuwina ",
+      "Awit at pasalamat ",
+      "Pagpupuring walang hangga",
+      "",
+      "III (solo)",
+      "Kung magisa ay ‘di naman makakayanan",
+      "Harapin ang pagsubok at kalungkutan",
+      "Sa paghina nitong lupa kong katawan",
+      "Pagasa’y Ikaw pa rin ang aking gabay",
+      "",
+      "Lahat ng bagay ay sa ‘Yo Ama",
+      "Ang buhay at lakas sampu ng kaluluwa",
+      "Ang maiaalay tuwina ",
+      "Awit at pasalamat ",
+      "Pagpupuring walang hangga",
+      "",
+      "Salamat Ama, ",
+      "Walang hangga",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LAHAT NG BAGAY",
+    "fileName": "LAHAT NG BAGAY.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": " CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "LAHAT NG BAGAY"
+      },
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 19,
+        "text": "II"
+      },
+      {
+        "line": 32,
+        "text": "III (solo)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:45:23.922Z"
+}

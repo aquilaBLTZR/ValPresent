@@ -1,0 +1,148 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THAT'S WHAT FRIENDS ARE FOR - ADAPT",
+    "lines": [
+      "THAT'S WHAT FRIENDS ARE FOR (adapt.)",
+      "Lyrics by: Bro. Eli Soriano",
+      "",
+      "I",
+      "Hindi naranasan kailan man",
+      "Na mayro'ng kaibigang",
+      "Walang katulad magmahal",
+      "Ang karanasa'y nagturo",
+      "",
+      "II",
+      "Na kung ika'y gipit na at bigo",
+      "Lugmok na sa siphayo",
+      "Silang lahat naglalaho",
+      "Hanggang sa 'king makilala",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara, I'm sure",
+      "Siya'y nagiisa",
+      "Nang ako'y wala nang",
+      "Malalapitan pa na iba",
+      "Ay dumating Siya",
+      "",
+      "III",
+      "Nang wala ng pagasa",
+      "Ang lahat gumuho na",
+      "Dahil sa madla kong sala",
+      "",
+      "IV",
+      "Biglang sa puso ay nagliwanag",
+      "Mga aral Niyang wagas",
+      "Kirot sa puso'y lumunas",
+      "Di ko na malilimutan",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara, I'm sure",
+      "Siya'y nagiisa",
+      "Nang ako'y wala nang",
+      "Malalapitan pa na iba",
+      "Ay dumating Siya",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara, I'm sure",
+      "Siya'y nagiisa",
+      "Nang ako'y wala nang",
+      "Malalapitan pa na iba",
+      "Ay dumating Siya",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara",
+      "Hesus,",
+      "Ika'y nagiisa",
+      "Nang ako'y wala nang",
+      "Malalapitan pa na iba",
+      "*Natagpuan Ka*"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "THAT'S WHAT FRIENDS ARE FOR - ADAPT",
+    "fileName": "That's What Friends Are For - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS 2",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 10,
+        "text": "II"
+      },
+      {
+        "line": 24,
+        "text": "III"
+      },
+      {
+        "line": 29,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:01:13.201Z"
+}

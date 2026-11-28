@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DI NAMIN LILIMUTIN",
+    "lines": [
+      "DI NAMIN LILIMUTIN",
+      "",
+      "'Di namin lilimutin mag-alay ng awitin",
+      "Sa 'Yo Amang aming ginigiliw",
+      "Nagkaisa ng puso at mga damdamin",
+      "Hanggang sa langit Mo Ika'y pupurihin",
+      "",
+      "Salamat na muli sa panibagong araw",
+      "Na sa amin ay Iyong ibinigay",
+      "Sa kalooban Mo pasasalamat ay aming iniaalay",
+      "",
+      "Ihahandog sa 'Yo ang lahat ng tinataglay",
+      "Kung kailangan ay pati na ng buhay",
+      "",
+      "'Di namin lilimutin mag-alay ng awitin",
+      "Sa 'Yo Amang aming ginigiliw",
+      "Nagkaisa ng puso at mga damdamin",
+      "Hanggang sa langit Mo Ika'y pupurihin",
+      "",
+      "Nawa ay tanggapin ang tanging nakayanan",
+      "Pasasalamat ng Iyong mga hirang",
+      "Sa kabutihan Mo at kadakilaan",
+      "Magpakailan man",
+      "",
+      "Magpupuri kami hanggang sa kalangitan",
+      "Magpakailanman Ika'y aawitan",
+      "",
+      "'Di namin lilimutin mag-alay ng awitin",
+      "Sa 'Yo Amang aming ginigiliw",
+      "Nagkaisa ng puso at mga damdamin",
+      "Hanggang sa langit Mo Ika'y pupurihin",
+      "",
+      "Ikaw ang sandigan nitong aming buhay",
+      "Tanging sa 'Yo lamang kami mag-aalay",
+      "",
+      "'Di namin lilimutin mag-alay ng awitin",
+      "Sa 'Yo Amang aming ginigiliw",
+      "Nagkaisa ng puso at mga damdamin",
+      "Hanggang sa langit Mo Ika'y pupurihin",
+      "",
+      "Ika'y pupurihin",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DI NAMIN LILIMUTIN",
+    "fileName": "Di Namin Lilimutin.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DI NAMIN LILIMUTIN"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:38.863Z"
+}

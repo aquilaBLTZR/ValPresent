@@ -1,0 +1,189 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING PAKAMAMAHALIN (TG)",
+    "lines": [
+      "TANGING PAKAMAMAHALIN",
+      "",
+      "Nais kong pagmasdan sa tuwina",
+      "Wangis ng 'Yong mukhang anong ganda",
+      "Sa kat'wiran ay sisilayan Ka",
+      "S'yang ningning ng tala sa umaga",
+      "",
+      "Ang pag-iisip Mo'y di maarok",
+      "Ng aking pusong sadyang kay rupok",
+      "Ang pag-ibig Mo ay 'di masayod",
+      "S'yang nag-uumapaw sa 'king loob",
+      "",
+      "Ikaw lamang ang S'yang tanging pakamamahalin",
+      "Ilalaan, ibibigay ang lahat sa akin",
+      "Kahit na libong dusa't hirap ay aking kamtin",
+      "Mananatili Kang laman ng puso't damdamin",
+      "",
+      "Ang lahat ng Iyong mga gawa",
+      "Kaybuti't kaylinis at kay ganda",
+      "Sa pag-ibig ang lahat nilikha",
+      " Ang layo'y dalisay at dakila",
+      "",
+      "Ikaw lamang ang S'yang tanging pakamamahalin",
+      "Ilalaan, ibibigay ang lahat sa akin",
+      "Kahit na libong dusa't hirap ay aking kamtin",
+      "Mananatili Kang laman ng puso't damdamin",
+      "",
+      "Pasasalamat ang tanging ganti",
+      "At walang hanggan na pagpupuri",
+      "",
+      "Ikaw lamang ang S'yang tanging pakamamahalin",
+      "Ilalaan, ibibigay ang lahat sa akin",
+      "Kahit na libong dusa't hirap ay aking kamtin",
+      "Mananatili Kang laman ng puso't damdamin",
+      "",
+      "Sana ay makapiling Ka aking ginigiliw",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TANGING PAKAMAMAHALIN (TG)",
+    "fileName": "Tanging Pakamamahalin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TANGING PAKAMAMAHALIN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Wangis ng 'Yong mukhang anong ganda"
+      },
+      {
+        "line": 5,
+        "text": "Sa kat'wiran ay sisilayan Ka"
+      },
+      {
+        "line": 6,
+        "text": "S'yang ningning ng tala sa umaga"
+      },
+      {
+        "line": 8,
+        "text": "Ang pag-iisip Mo'y di maarok"
+      },
+      {
+        "line": 11,
+        "text": "S'yang nag-uumapaw sa 'king loob"
+      },
+      {
+        "line": 14,
+        "text": "Ikaw lamang ang S'yang tanging pakamamahalin"
+      },
+      {
+        "line": 16,
+        "text": "Kahit na libong dusa't hirap ay aking kamtin"
+      },
+      {
+        "line": 17,
+        "text": "Mananatili Kang laman ng puso't damdamin"
+      },
+      {
+        "line": 20,
+        "text": "Kaybuti't kaylinis at kay ganda"
+      },
+      {
+        "line": 22,
+        "text": " Ang layo'y dalisay at dakila"
+      },
+      {
+        "line": 25,
+        "text": "Ikaw lamang ang S'yang tanging pakamamahalin"
+      },
+      {
+        "line": 27,
+        "text": "Kahit na libong dusa't hirap ay aking kamtin"
+      },
+      {
+        "line": 28,
+        "text": "Mananatili Kang laman ng puso't damdamin"
+      },
+      {
+        "line": 35,
+        "text": "Ikaw lamang ang S'yang tanging pakamamahalin"
+      },
+      {
+        "line": 37,
+        "text": "Kahit na libong dusa't hirap ay aking kamtin"
+      },
+      {
+        "line": 38,
+        "text": "Mananatili Kang laman ng puso't damdamin"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:54:33.563Z"
+}

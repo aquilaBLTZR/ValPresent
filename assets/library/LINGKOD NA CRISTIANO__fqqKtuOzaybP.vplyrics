@@ -1,0 +1,164 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LINGKOD NA CRISTIANO",
+    "lines": [
+      "LINGKOD NA CRISTIANO",
+      "Composed by Bro. Daniel Razon",
+      "(3rd Song)",
+      "",
+      "I",
+      "Halina, Oh kapatiran",
+      "Lagi tayong mag-awitan",
+      "Nang sa puso’y maingatan",
+      "Salita N’ya na kat’wiran",
+      "",
+      "II",
+      "Sa awiting naririnig",
+      "Aral ng Dios na may himig",
+      "Paalalang nakatitik",
+      "Upang tayo’y h’wag manlamig",
+      "",
+      "Ipakita sa ganito",
+      "Lingkod tayo na Cristiano",
+      "Pag-ibig na itinuro",
+      "Siyang dapat isapuso",
+      "",
+      "Ipakita sa ganito",
+      "Lingkod tayo na Cristiano",
+      "Pag-ibig na itinuro",
+      "Siyang dapat isapuso",
+      "",
+      "III",
+      "Bawat isa’y maglingkuran",
+      "Araw-araw magpangaralan",
+      "Kung kapatid nagkukulang",
+      "Tayo ay magpatawaran",
+      "",
+      "IV",
+      "Tayo ay h’wag magpabaya",
+      "Tulung-tulong sa paggawa",
+      "Taong labas ma’y humina",
+      "Pag-asa’y ‘di mawawala",
+      "",
+      "Ipakita sa ganito",
+      "Lingkod tayo na Cristiano",
+      "Pag-ibig na itinuro",
+      "Siyang dapat isapuso",
+      "",
+      "Ipakita sa ganito",
+      "Lingkod tayo na Cristiano",
+      "Pag-ibig na itinuro",
+      "Siyang dapat isapuso",
+      "",
+      "Ipakita sa ganito",
+      "Lingkod tayo na Cristiano",
+      "Pag-ibig na itinuro",
+      "Siyang dapat isapuso",
+      "",
+      "Ipakita sa ganito",
+      "Lingkod tayo na Cristiano",
+      "Pag-ibig na itinuro",
+      "Siyang dapat isapuso",
+      "",
+      "Ipakita natin sa ganito",
+      "Pag-ibig na mula sa puso",
+      "Mabubuting gawa ng Cristiano",
+      "Liliwanag sa buong mundo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LINGKOD NA CRISTIANO",
+    "fileName": "Lingkod na Cristiano (Kuya's Song 2023).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 62,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LINGKOD NA CRISTIANO"
+      },
+      {
+        "line": 3,
+        "text": "(3rd Song)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 28,
+        "text": "III"
+      },
+      {
+        "line": 34,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:47:47.990Z"
+}

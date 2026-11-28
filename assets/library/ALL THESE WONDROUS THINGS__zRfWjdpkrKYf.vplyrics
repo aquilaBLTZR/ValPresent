@@ -1,0 +1,155 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALL THESE WONDROUS THINGS",
+    "lines": [
+      "All These Wondrous Things",
+      "",
+      "The morning sun to rise ",
+      "A pearl white dove to fly",
+      "A bud of rose to bloom ",
+      "A once green leaf to dry",
+      "The eastern wind to blow ",
+      "A drop of rain to make",
+      "A humble seed to grow ",
+      "All these wondrous things",
+      "",
+      "A single day to live ",
+      "A sinful soul to save",
+      "Your indescribable righteousness, ",
+      "The gift of grace You gave",
+      "The chance to serve You, Lord ",
+      "To understand Your grace",
+      "The immeasurable love You shared ",
+      "All these wondrous things",
+      "",
+      "We thank You, Lord ",
+      "We praise Your Name",
+      "To see Your work our lives have changed",
+      "We thank You, Lord ",
+      "We praise Your Name",
+      "The wise man in our midst You bring",
+      "You gave us Your Begotten Son",
+      "And You cleansed us from our sins",
+      "We praise You Lord for all these wondrous things",
+      "",
+      "2",
+      "A single day to live ",
+      "A sinful soul to save",
+      "Your indescribable righteousness, ",
+      "The gift of grace You gave",
+      "The chance to serve You, Lord ",
+      "To understand Your grace",
+      "The immeasurable love You shared ",
+      "All these wondrous things",
+      "",
+      "We thank You, Lord ",
+      "We praise Your Name",
+      "To see Your work our lives have changed",
+      "We thank You, Lord ",
+      "We praise Your Name",
+      "The wise man in our midst You bring",
+      "You gave us Your Begotten Son",
+      "And You cleansed us from our sins",
+      "We praise You Lord for all these wondrous things",
+      "",
+      "For Thine is the kingdom and the power,",
+      "And the glory",
+      "All these wondrous things",
+      "",
+      "We thank You, Lord ",
+      "We praise Your Name",
+      "To see Your work our lives have changed",
+      "We thank You, Lord ",
+      "We praise Your Name",
+      "The wise man in our midst You bring",
+      "You gave us Your Begotten Son",
+      "And You cleansed us from our sins",
+      "We praise You, Lord",
+      "",
+      "We praise You, Lord",
+      "We praise You, Lord ",
+      "For all these wondrous things",
+      "For all these wondrous things"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ALL THESE WONDROUS THINGS",
+    "fileName": "All These Wondrous Things.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 58,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 69,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 32,
+        "text": "2"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:01.782Z"
+}

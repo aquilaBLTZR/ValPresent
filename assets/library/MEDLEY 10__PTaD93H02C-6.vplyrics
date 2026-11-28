@@ -1,0 +1,223 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MEDLEY 10",
+    "lines": [
+      "MEDLEY 10",
+      "",
+      "Ahhh....",
+      "Ahhh...",
+      "",
+      "CHORUS (Awit ng Pagibig)",
+      "Hanggang mayro'ng tinig",
+      "Ikaw ay aawitan ",
+      "Himig ng pagpuri",
+      "Sa'Yo Amang banal",
+      "At kung lahat mapawi na",
+      "Hanggang sa langit ay iaalay",
+      "Ang awit ng pag-ibig magpakailanman",
+      "",
+      "ahhh...",
+      "ahhh...",
+      "",
+      "CHORUS (Awit ng MMC)",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda, hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "1ST STANZA",
+      "Kapag nalulungkot at nag-iisa",
+      "Hanap-hanap namin ang pagkanta",
+      "Kapag puso'y natitigib ng pangamba",
+      "Ito'y napapawi ng awit sa Kan'ya",
+      "",
+      "2ND STANZA",
+      "Kaya't ibig naming sumasama",
+      "Sa pag-awit sa 'ting Dios Ama",
+      "Malayo, malapit, saan man magpunta",
+      "Awit ng papuri lagi naming dala",
+      "",
+      "Pap-pa!",
+      "",
+      "CHORUS  (Awit ng MMC)",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda, hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Pap-parap-pap-pa!",
+      "",
+      "CHORUS (Tayo Na)",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "Papurihan",
+      "",
+      "1ST STANZA",
+      "Tayo nang magpuri at magpasalamat",
+      "Sama-samang tinig na nagagalak",
+      "Huwag natin limutin mag-alay ng awitin",
+      "Sa ating Amang mahabagin",
+      "",
+      "CHORUS (Tayo Na)",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "Papurihan",
+      "",
+      "2ND STANZA",
+      "Maging ang hirap ay hindi alintana",
+      "Pag-asa sa puso'y hindi mawawala",
+      "Kapag Ika'y kasama lahat magagawa",
+      "Kakamtin ang 'Yong pagpapala",
+      "(Pagpapala)",
+      "",
+      "CHORUS (Tayo Na)",
+      "Tayo na't sama-samang mag-awitan ",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "Papurihan",
+      "",
+      "Pap-parap-pap-pa!",
+      "",
+      "(MASH-UP)",
+      "Ang aming ligaya ay pagluwalhati (Tayo na't sama-samang mag-awitan )",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Hanggang sa pagtanda, hanggang buhok ay pumuti",
+      "",
+      "Ang awit ng pagibig magpakailanman",
+      "Magpakailanman",
+      "Magpakailanman",
+      "Magpakailanman",
+      "Tayo na't sama-samang magawitan!",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "MEDLEY 10",
+    "fileName": "Medley 10.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MEDLEY 10"
+      },
+      {
+        "line": 6,
+        "text": "CHORUS (Awit ng Pagibig)"
+      },
+      {
+        "line": 18,
+        "text": "CHORUS (Awit ng MMC)"
+      },
+      {
+        "line": 24,
+        "text": "1ST STANZA"
+      },
+      {
+        "line": 30,
+        "text": "2ND STANZA"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS  (Awit ng MMC)"
+      },
+      {
+        "line": 46,
+        "text": "CHORUS (Tayo Na)"
+      },
+      {
+        "line": 53,
+        "text": "1ST STANZA"
+      },
+      {
+        "line": 59,
+        "text": "CHORUS (Tayo Na)"
+      },
+      {
+        "line": 66,
+        "text": "2ND STANZA"
+      },
+      {
+        "line": 71,
+        "text": "(Pagpapala)"
+      },
+      {
+        "line": 73,
+        "text": "CHORUS (Tayo Na)"
+      },
+      {
+        "line": 82,
+        "text": "(MASH-UP)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 10,
+        "text": "Sa'Yo Amang banal"
+      },
+      {
+        "line": 27,
+        "text": "Kapag puso'y natitigib ng pangamba"
+      },
+      {
+        "line": 28,
+        "text": "Ito'y napapawi ng awit sa Kan'ya"
+      },
+      {
+        "line": 31,
+        "text": "Kaya't ibig naming sumasama"
+      },
+      {
+        "line": 32,
+        "text": "Sa pag-awit sa 'ting Dios Ama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:11:41.869Z"
+}

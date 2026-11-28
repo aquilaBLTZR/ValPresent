@@ -1,0 +1,144 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANDOG NAMIN (CHOIR)",
+    "lines": [
+      "HANDOG NAMIN",
+      "",
+      "O Dios dinggin ang pag-aalay",
+      "Ng awit na wagas at tunay",
+      "Pagpupuri at pagpupugay",
+      "Handog namin ang aming buhay",
+      "",
+      "Ikaw ang aming tanging pag-asa",
+      "Walang hanggan ang aming ligaya",
+      "Sa pag-ibig Mo'y nagtitiwala",
+      "Kami sa 'Yo ay sumasamba",
+      "",
+      "Ikaw ang aming naging patnubay",
+      "Sa pagtahak sa landas ng buhay",
+      "Pagmamahal Mo sa 'mi'y dalisay",
+      "Kaya't umibig kaming tunay",
+      "",
+      "O Dios dinggin ang pag-aalay",
+      "Ng awit na wagas at tunay",
+      "Pagpupuri at pagpupugay",
+      "Handog namin ang aming buhay",
+      "",
+      "Pasasalamat walang hangganan",
+      "Hanggang sapitin ang 'Yong tahanan",
+      "Sa paraiso ay mapipisan",
+      "Sa piling Mo sa walang hanggan",
+      "",
+      "O Dios dinggin ang pag-aalay",
+      "Ng awit na wagas at tunay",
+      "Pagpupuri at pagpupugay",
+      "Handog namin ang aming buhay",
+      "",
+      "Dinggin pagsamo nami't dalangin",
+      "Sa 'Yo Amang giliw",
+      "",
+      "O Dios dinggin ang pag-aalay",
+      "Ng awit na wagas at tunay",
+      "Pagpupuri at pagpupugay",
+      "Handog namin ",
+      "",
+      "O Dios dinggin ang pag-aalay",
+      "Ng awit na wagas at tunay",
+      "Pagpupuri at pagpupugay",
+      "Handog namin ang aming buhay",
+      "",
+      "Tanging sa 'Yo kailan pa man",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "HANDOG NAMIN (CHOIR)",
+    "fileName": "Handog Namin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HANDOG NAMIN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 26,
+        "text": "Hanggang sapitin ang 'Yong tahanan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:06:10.319Z"
+}

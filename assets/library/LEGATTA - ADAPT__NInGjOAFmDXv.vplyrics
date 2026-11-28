@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LEGATTA - ADAPT",
+    "lines": [
+      "LEGATTA ADAPT.",
+      "",
+      "Nagpapasalamat ang bayan,",
+      "Ang bayang tinatawag sa Iyong pangalan",
+      "Oh Ama na makapangyarihan",
+      "Dinggin ang panambitan pupurihin tuwina",
+      "Sasambahing walang hangga, ay, ay-yay-yay",
+      "",
+      "Dinggin mo buhay ko, buhay ko",
+      "Ang awit ng papuri Hesus ko, Hesus ko",
+      "Nagmumula sa puso alay ko sa Iyo",
+      "Ang pagsuyo aawitan Kita",
+      "Magpahanggang walang hangga",
+      "",
+      "Hindi lilimuting pasalamatan",
+      "Habang buhay sa paraiso",
+      "Sasambahin Kang",
+      "Walang hanggan, ay, ay-yay-yay",
+      "",
+      "Nagpapasalamat ang bayan,",
+      "Ang bayang tinatawag sa Iyong pangalan",
+      "Oh Ama na makapangyarihan",
+      "Dinggin ang panambitan pupurihin tuwina",
+      "Sasambahing walang hangga, ay, ay-yay-yay",
+      "",
+      "Hindi lilimuting pasalamatan",
+      "Habang buhay sa paraiso",
+      "Sasambahin Kang",
+      "Walang hanggan, ay, ay-yay-yay",
+      "",
+      "Nagpapasalamat ang bayan,",
+      "Ang bayang tinatawag sa Iyong pangalan",
+      "Oh Ama na makapangyarihan",
+      "Dinggin ang panambitan pupurihin tuwina",
+      "Sasambahing walang hangga,",
+      "Ay, yay-yay-yay",
+      "Ay, yay, yay-yay-yay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "LEGATTA - ADAPT",
+    "fileName": "Legatta - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Chorus:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LEGATTA ADAPT."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:54.083Z"
+}

@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MONA LISA - ADAPT (SI HESUS SAMBAHIN SA PUSO)",
+    "lines": [
+      "",
+      "SI HESUS SAMBAHIN SA PUSO",
+      "(Adaptation Mona Lisa)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "May larawan, may larawan sa 'king puso",
+      "Magpakailanma'y hindi maglalaho",
+      "At ito ay ang larawan ng pagsuyo",
+      "Na aking sinasambang buong-buo",
+      "",
+      "Siya lamang ang ligaya n'yaring buhay",
+      "Na sa kalungkutan ko'y kaaliwan",
+      "Hindi ko maaring makalimutan",
+      "Ang S'ya'y lagi kong awitan",
+      "Ito ay ang tangi kong kasintahan",
+      "Si Hesus na aking pinakamamahal",
+      "",
+      "Ang pag-ibig N'ya sa aki'y madalisay",
+      "Dahil sa akin buhay inialay",
+      "Nagawa Niyang tanggapin ang kapaitan",
+      "Upang ako ay lumigaya lamang",
+      "",
+      "At nang dahil sa dusa at pagsasakit",
+      "Pagkatao ko ay Kanyang nilinis",
+      "Oh Hesus ay dinggin yaring awit",
+      "Na alay ko hanggang langit",
+      "Pupurihin Ka ng bagong awit",
+      "Sa Paraiso Mong walang kahulilip",
+      "",
+      "Oh mahal ko, Oh Hesus ko",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "MONA LISA - ADAPT (SI HESUS SAMBAHIN SA PUSO)",
+    "fileName": "Mona Lisa - adapt (Si Hesus Sambahin Sa Puso).txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "SI HESUS SAMBAHIN SA PUSO"
+      },
+      {
+        "line": 3,
+        "text": "(Adaptation Mona Lisa)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:07.660Z"
+}

@@ -1,0 +1,155 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN ANG PANGINOON",
+    "lines": [
+      "PURIHIN ANG PANGINOON",
+      "",
+      "Purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "Tayo ay magdiwang at pasalamatan",
+      "ANG PAG-IBIG N'YA SA 'TI'Y MAGPAKAILANMAN",
+      "",
+      "Magsumikap tayong lahat",
+      "Sa Kan'yang utos ay magtapat",
+      "AT PANATILIHAN ARAL N'YA'T KAT'WIRAN",
+      "NGAYON AT MAGPAKAILAN KAILAN MAN",
+      "",
+      "Purihin, purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "Purihin, purihin ang Panginoon",
+      "Ngayon at sa habang panahon",
+      "",
+      "Ialay natin sa Kan'ya",
+      "ANG BUONG BUHAY AT MAGAGAWA",
+      "MAGLINGKOD SA TUWINA SA DIOS NA DAKILA",
+      "Ibandila S'yang sumakop sa MADLA",
+      "",
+      "IV",
+      "Palagi nating handugan",
+      "Kailanma'y ating pasalamatan",
+      "At pagpatuluyan itong kasakdalan",
+      "Upang makamtan ang buhay walang hanggan",
+      "",
+      "Purihin, purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "Purihin, purihin ang Panginoon",
+      "Ngayon at sa habang panahon",
+      "",
+      "Ang Kan'yang kadakilaan",
+      "Ay marapat pasalamatan",
+      "",
+      "",
+      "Purihin, purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "Purihin, purihin ang Panginoon",
+      "Ngayon at sa habang panahon",
+      "",
+      "Ngayon at sa habang panahon"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PURIHIN ANG PANGINOON",
+    "fileName": "Purihin ang Panginoon.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PURIHIN ANG PANGINOON"
+      },
+      {
+        "line": 11,
+        "text": "NGAYON AT MAGPAKAILAN KAILAN MAN"
+      },
+      {
+        "line": 20,
+        "text": "ANG BUONG BUHAY AT MAGAGAWA"
+      },
+      {
+        "line": 24,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 6,
+        "text": "ANG PAG-IBIG N'YA SA 'TI'Y MAGPAKAILANMAN"
+      },
+      {
+        "line": 10,
+        "text": "AT PANATILIHAN ARAL N'YA'T KAT'WIRAN"
+      },
+      {
+        "line": 22,
+        "text": "Ibandila S'yang sumakop sa MADLA"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:15:57.234Z"
+}

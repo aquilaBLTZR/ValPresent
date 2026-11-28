@@ -1,0 +1,130 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS NG MGA DIOS (TG)",
+    "lines": [
+      "Dios ng mga dios",
+      "",
+      "Nagagalak ang puso nami't nagpapasalamat",
+      "Kahit dukha kami sa bayan Mo ay tinawag",
+      "Kat'wirang dalisay sa 'mi'y inihayag",
+      "Tanging alay sa 'Yo ay pasalamat",
+      "",
+      "Habangbuhay Ika'y papupurihan",
+      "Aalayan ng awit at sayaw",
+      "Ang pagibig tanging sa 'Yo lamang",
+      "Ikaw ang aming Dios ",
+      "Magpakailanman",
+      "",
+      "Oh kay palad namin at Ikaw ay nakilala",
+      "Dios ni Abraham, Dios ng mga dios, ",
+      "aming Ama",
+      "Pangarap namin Ika'y makasama",
+      "Bagong Jerusalem ay makita",
+      "",
+      "Habangbuhay Ika'y papupurihan",
+      "Aalayan ng awit at sayaw",
+      "Ang pagibig tanging sa 'Yo lamang",
+      "Ikaw ang aming Dios ",
+      "Magpakailanman",
+      "",
+      "Nagagalak ang puso nami't nagpapasalamat",
+      "Kahit dukha kami sa bayan Mo ay tinawag",
+      "Kat'wirang dalisay sa 'mi'y inihayag",
+      "Tanging alay sa 'Yo ay pasalamat",
+      "",
+      "Habangbuhay Ika'y papupurihan",
+      "Aalayan ng awit at sayaw",
+      "Ang pagibig tanging sa 'Yo lamang",
+      "Ikaw ang aming Dios ",
+      "Magpakailanman",
+      "",
+      "Habangbuhay Ika'y papupurihan",
+      "Aalayan ng awit at sayaw",
+      "Ang pagibig tanging sa 'Yo lamang",
+      "Ikaw ang aming Dios ",
+      "Magpakailanman",
+      "",
+      "Ikaw ang aming Dios ",
+      "Magpakailanman",
+      "",
+      "Dios ng mga dios",
+      "Magpakailanman",
+      "Magpakailanman"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DIOS NG MGA DIOS (TG)",
+    "fileName": "Dios ng mga Dios.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:48.870Z"
+}

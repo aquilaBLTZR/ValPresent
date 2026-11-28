@@ -1,0 +1,92 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I KNOW - ADAPT (AKO'Y NAGAPOS, PAGIBIG NI HESUS)",
+    "lines": [
+      "AKO'Y NAGAPOS, PAG-IBIG NI HESUS",
+      "(Adaptation I Know)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Ako'y nagapos, pag-ibig ni Hesus",
+      "Puso'y bilanggo, wagas na pagsuyo",
+      "Inaawit ko himig na ito",
+      "Pangakong 'di maglililo",
+      "Hanggang sa wakas Hesus kong liyag",
+      "May hawak nitong palad",
+      "",
+      "Ako'y papanaw ng walang yaman",
+      "Lilisanin ko ang sanlibutan",
+      "Pasasaligayang walang hanggan",
+      "Sa bayang banal",
+      "At sa wakas makapiling ang Amang banal",
+      "",
+      "Inaawit ko himig na ito",
+      "Pangakong 'di maglililo",
+      "Hanggang sa wakas Hesus kong liyag",
+      "May hawak nitong palad",
+      "",
+      "Ako'y papanaw ng walang yaman",
+      "Lilisanin ko ang sanlibutan",
+      "Pasasaligayang walang hanggan",
+      "Sa bayang banal",
+      "At sa wakas makapiling ang Amang banal"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "I KNOW - ADAPT (AKO'Y NAGAPOS, PAGIBIG NI HESUS)",
+    "fileName": "I Know - adapt (Ako'y Nagapos, Pagibig Ni Hesus).txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AKO'Y NAGAPOS, PAG-IBIG NI HESUS"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation I Know)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:30.860Z"
+}

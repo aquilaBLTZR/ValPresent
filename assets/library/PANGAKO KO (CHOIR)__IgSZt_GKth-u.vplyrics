@@ -1,0 +1,150 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGAKO KO (CHOIR)",
+    "lines": [
+      "EU PROMETO(PANGAKO KO)",
+      "",
+      "Minha oração a Ti, 'não me abandone'",
+      "UHHH....",
+      "",
+      "I.",
+      "Desde que eu Te conheci, ó meu amor",
+      "Meu coração aprendeu a se humilhar",
+      "Minh'alma foi moldada por Tua justiça\t\t\t\t(minh'alma, como 'minhalma'; Tu-a, junto)",
+      "Assim alcancei Teu grande cuidado",
+      "",
+      "CORO:",
+      "Eu prometo a Ti ó Pai, que és o único",
+      "A quem adorarei sempre de coração",
+      "Ao Teu lado a alegria não acabará",
+      "Minha oração a Ti, 'não me abandone'",
+      "",
+      "II.",
+      "O que desejo agora é poder Te ver",
+      "Contemplar a beleza da Tua face",
+      "Me ajude em todo meu sofrimento",
+      "Me salve da minha miséria (mi-sé-ri-a, separado)",
+      "",
+      "CORO:",
+      "Eu prometo a Ti ó Pai, que és o único",
+      "A quem adorarei sempre de coração",
+      "Ao Teu lado a alegria não acabará",
+      "Minha oração a Ti, 'não me abandone'",
+      "",
+      "PONTE:",
+      "Cuide de mim, tenha pena, ó meu Pai",
+      "E conte minhas lágrimas e troque por alegria",
+      "AH....",
+      "",
+      "CORO:",
+      "Eu prometo a Ti ó Pai, que és o único",
+      "A quem adorarei sempre de coração",
+      "Ao Teu lado a alegria não acabará",
+      "Minha oração a Ti, 'não me... ",
+      "",
+      "CORO:",
+      "Eu prometo a Ti ó Pai, que és o único",
+      "A quem adorarei sempre de coração",
+      "Ao Teu lado a alegria não acabará",
+      "Minha oração a Ti, 'não me abandone'",
+      "",
+      "Minha oração a Ti... 'não me abandone'"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PANGAKO KO (CHOIR)",
+    "fileName": "Pangako Ko (port).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 47,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "EU PROMETO(PANGAKO KO)"
+      },
+      {
+        "line": 4,
+        "text": "UHHH...."
+      },
+      {
+        "line": 6,
+        "text": "I."
+      },
+      {
+        "line": 12,
+        "text": "CORO:"
+      },
+      {
+        "line": 18,
+        "text": "II."
+      },
+      {
+        "line": 24,
+        "text": "CORO:"
+      },
+      {
+        "line": 30,
+        "text": "PONTE:"
+      },
+      {
+        "line": 33,
+        "text": "AH...."
+      },
+      {
+        "line": 35,
+        "text": "CORO:"
+      },
+      {
+        "line": 41,
+        "text": "CORO:"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:14:49.340Z"
+}

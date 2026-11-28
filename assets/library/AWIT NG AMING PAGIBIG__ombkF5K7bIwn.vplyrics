@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG AMING PAGIBIG",
+    "lines": [
+      "Awit ng Aming Pagibig",
+      "",
+      "Aming isisigaw ng buong tapang",
+      "Kami ay lingkod Mo Amang Banal",
+      "Sasambahing lagi ang 'Yong pangalan",
+      "Magpawalang hanggan",
+      "",
+      "I",
+      "Buhay namin noon, walang kabuluhan",
+      "Lugmok itong puso sa kalayawan",
+      "Nang makilala Ka sala'y nahugasan",
+      "Ngayon ang puso'y may takot sa 'Yong kautusan",
+      "",
+      "II",
+      "Pangako ng puso magpakailan pa man",
+      "Ang buhay at lakas sa 'Yo ilalaan",
+      "sa paglilingkod at sa tungkuling bigay",
+      "Mananatiling lingkod Mo hanggang kawakasan",
+      "",
+      "Ito ang awit ng aming pagibig",
+      "Alay pasasalamat ng dibdib",
+      "Sa mga kagandahang loob ",
+      "Na magpakailan man",
+      "Iyo ang lahat ng karangalan",
+      "",
+      "Hawakan Mo, Panginoon, ang aming kamay",
+      "Ituwid ang mga hakbang sa landas ng buhay",
+      "Sa puso ay iingatan dalisay na aral",
+      "Nang makamit ang buhay na walang hanggan",
+      "",
+      "Ito ang awit ng aming pagibig",
+      "Alay pasasalamat ng dibdib",
+      "Sa mga kagandahang loob ",
+      "Na magpakailan man",
+      "Iyo ang lahat ng karangalan",
+      "",
+      "Ito ang awit ng aming pagibig",
+      "Alay pasasalamat ng dibdib",
+      "Sa mga kagandahang loob ",
+      "Na magpakaylan man",
+      "Iyo ang lahat ng karangalan",
+      "",
+      "Sa mga kagandahang loob",
+      "Na magpakailan man ",
+      "Iyo ang lahat ng karangalan",
+      "",
+      "Iyo ang lahat ng karangalan",
+      "",
+      "Dakila Ka, Oh Dios Amang Banal"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG AMING PAGIBIG",
+    "fileName": "Awit ng Aming Pagibig.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Intro",
+        "type": "section heading"
+      },
+      {
+        "line": 21,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "Chorus",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 9,
+        "text": "I"
+      },
+      {
+        "line": 15,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:32:05.436Z"
+}

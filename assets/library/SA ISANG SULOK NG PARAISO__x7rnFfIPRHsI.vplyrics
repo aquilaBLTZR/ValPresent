@@ -1,0 +1,76 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA ISANG SULOK NG PARAISO",
+    "lines": [
+      "Hindi ako karapat-dapat ibigin Pagkat ganda at yaman ay salat sa akin Mahina't hamak kung ako ay ituring Sa pagkatao'y walang sukat purihin Sa kabila ng aking kaliitan Di maubos isipin, ginalang Mo't inibig",
+      "",
+      "Saksi ang buhay sa di masayod Mong habag Bawat datnang umaga'y pagasa ang hayag Kaya't dalangin ay Iyong pahirin Karumihan ng puso ko'y linisin Gawing mapalad aking kaliitan Ang Iyong abang alipin nais na makarating",
+      "",
+      "Sa isang sulok ng 'Yong paraiso Kung saan Ika'y matatanaw Iyong mukha'y mamasdan, masisilayan Aking hinihintay, aking hinihintay",
+      "",
+      "Sa isang sulok ng 'Yong paraiso Kung maabot at makapanahan Pangarap ko ay makamtan buhay walang hanggan Ligaya na tunay, ligaya na tunay",
+      "",
+      "Ikaw na nga lamang ang dahil ng buhay Sa mundong kay lupit na aking nilalakbay Maging ang hirap na nararanasan Nahaharap 'pagkat Ika'y naririyan Aliw Ka lagi sa 'king kaliitan Inaasam na langit nais na makamit",
+      "",
+      "Sa isang sulok ng 'Yong paraiso Kung saan Ika'y matatanaw Iyong mukha'y mamasdan, masisilayan Aking hinihintay, aking hinihintay",
+      "",
+      "Sa isang sulok ng 'Yong paraiso Kung maabot at makapanahan Pangarap ko ay makamtan buhay walang hanggan Ligaya na tunay, ligaya na tunay",
+      "",
+      "Hindi ipagpapalit sa sandaling tamis Na ang dulo'y pait Kahit may luha ay tiwalang higit Ako'y ihahatid, ihahatid...",
+      "",
+      "Sa isang sulok ng 'Yong paraiso Kung saan Ika'y matatanaw Iyong mukha'y mamasdan, masisilayan Aking hinihintay, aking hinihintay",
+      "",
+      "Sa isang sulok ng 'Yong paraiso Kung maabot at makapanahan Pangarap ko ay makamtan buhay walang hanggan... Ligaya na tunay... ligaya na tunay",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "SA ISANG SULOK NG PARAISO",
+    "fileName": "Sa Isang Sulok ng Paraiso.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:30.022Z"
+}

@@ -1,0 +1,136 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGIBIG (ALAY SA 'YO)",
+    "lines": [
+      "AWIT NG PAG-IBIG (ALAY SA 'YO)",
+      "Composed by Bro. Lloyd Edward Dela Cruz",
+      "",
+      "I",
+      "Ang buhay namin dati’y walang kabuluhan",
+      "Ngayon ay nagkaro’ng saysay sa ‘ming katungkulan",
+      "Ituro Mo sa ‘min landas na dapat lakaran",
+      "Upang kaloob Mo sa ‘min ay h’wag mapabayaan",
+      "",
+      "II",
+      "Kaya’t dalangin sa Iyo kami ay ingatan",
+      "Kasangkapanin ang aming mga kaliitan",
+      "Sana’y h’wag nang mawalay pa sa piling Mo, Ama",
+      "At nangangakong magtatapat samahan lang t’wina",
+      "",
+      "Alay sa ‘Yo ang awit ng pag-ibig",
+      "Mula sa bayan Mong mapagpasalamat",
+      "Sa ‘Yong kaloob na ‘di masabi",
+      "Sa ‘Yo, Oh Dios, alay ang awit ng pag-ibig",
+      "",
+      "III",
+      "Oh kay sarap mabuhay ng kapiling Ka, Ama",
+      "Ang puso namin ay laging puno ng pag-asa",
+      "‘Pagka’t sapat ang biyaya Mo sa ‘min tuwina",
+      "Walang katapusan ang pag-ibig Mong sagana",
+      "",
+      "Alay sa ‘Yo ang awit ng pag-ibig",
+      "Mula sa bayan Mong mapagpasalamat",
+      "Sa ‘Yong kaloob na ‘di masabi",
+      "Sa ‘Yo, Oh Dios, alay ang awit ng pag-ibig",
+      "",
+      "Alay sa 'Yo",
+      "Alay sa 'Yo",
+      "Tanging sa 'Yo",
+      "",
+      "Alay sa ‘Yo ang awit ng pag-ibig",
+      "Mula sa bayan Mong mapagpasalamat",
+      "Sa ‘Yong kaloob na ‘di masabi",
+      "Sa ‘Yo, Oh Dios, alay ang awit ng pag-ibig",
+      "",
+      "Sa ‘Yo, Oh Dios, alay ang awit ng pag-ibig"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG PAGIBIG (ALAY SA 'YO)",
+    "fileName": "Awit ng Pagibig (Alay Sa 'Yo).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 10,
+        "text": "II"
+      },
+      {
+        "line": 22,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:32:24.174Z"
+}

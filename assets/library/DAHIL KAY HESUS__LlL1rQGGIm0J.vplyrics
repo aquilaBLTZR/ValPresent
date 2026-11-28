@@ -1,0 +1,179 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAHIL KAY HESUS",
+    "lines": [
+      "DAHIL KAY HESUS",
+      "Composed by Bro. Josel Mallari",
+      "",
+      "I",
+      "Labis ang ligaya",
+      "Sa ating pagkikita",
+      "Puso ko ay sabik",
+      "Araw ay sumapit",
+      "",
+      "II",
+      "Nagpapasalamat",
+      "Sa Kaniyang pagiingat",
+      "At nagkita-kita tayong lahat",
+      "",
+      "Dahil sa pagsinta ng Dios Ama",
+      "Tayo'y pinag-isa sa pag-ibig Niya",
+      "Kay Hesus nagkamit ng awa Niya",
+      "",
+      "Pasasalamat ay walang hangga",
+      "Sa kapalaran na ibinigay Niya",
+      "Dahil kay Hesus na pag-ibig Niya",
+      "",
+      "I",
+      "Labis ang ligaya",
+      "Sa ating pagkikita",
+      "Puso ko ay sabik",
+      "Araw ay sumapit",
+      "",
+      "II",
+      "Nagpapasalamat",
+      "Sa Kaniyang pagiingat",
+      "At nagkita-kita tayong lahat",
+      "",
+      "Dahil sa pagsinta ng Dios Ama",
+      "Tayo'y pinag-isa sa pag-ibig Niya",
+      "Kay Hesus nagkamit ng awa Niya",
+      "",
+      "Pasasalamat ay walang hangga",
+      "Sa kapalaran na ibinigay Niya",
+      "Dahil kay Hesus na pag-ibig Niya",
+      "",
+      "",
+      "Dahil sa pagsinta ng Dios Ama",
+      "Tayo'y pinag-isa sa pag-ibig Niya",
+      "Kay Hesus nagkamit ng awa Niya",
+      "",
+      "Pasasalamat ay walang hangga",
+      "Sa kapalaran na ibinigay Niya",
+      "Dahil kay Hesus na pag-ibig Niya",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "DAHIL KAY HESUS",
+    "fileName": "Dahil Kay Hesus.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "REFRAIN 1",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "REFRAIN 2",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "REFRAIN 1",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "REFRAIN 2",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "Instrumental",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "REFRAIN 1",
+        "type": "section heading"
+      },
+      {
+        "line": 53,
+        "text": "REFRAIN 2",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DAHIL KAY HESUS"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 10,
+        "text": "II"
+      },
+      {
+        "line": 25,
+        "text": "I"
+      },
+      {
+        "line": 31,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:33:10.557Z"
+}

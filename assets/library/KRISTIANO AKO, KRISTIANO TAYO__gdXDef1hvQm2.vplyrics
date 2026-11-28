@@ -1,0 +1,155 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KRISTIANO AKO, KRISTIANO TAYO",
+    "lines": [
+      "",
+      "I",
+      "Masdan natin na kay buti’t ligaya",
+      "Pagkakaisa sa bayang pinagpala",
+      "Bansang binubuklod ng pag-ibig na dakila",
+      "Aral ni Kristo’y  ibinabandila",
+      "",
+      "Kristiyano ako, Kristiyano tayo",
+      "Pagmamahalan natin ang patunay nito",
+      "",
+      "Ang dating daan ng katotohanan",
+      "Bansang banal at lahi ng mga hinirang ",
+      "Ang bayang masikap sa mabubuting gawa",
+      "Dios ang sandigan , MCGI",
+      "",
+      "II",
+      "Oh anong sarap na makasama",
+      "Sa kapatirang tunay ang kalinga",
+      "Lumiliwanag na sa mundong nadirimlan",
+      "Ipinapahayag  ‘Sa Dios ang karangalan!’",
+      "",
+      "",
+      "Kristiyano ako, Kristiyano tayo",
+      "Pagmamahalan natin ang patunay nito",
+      "",
+      "Ang dating daan ng katotohanan",
+      "Bansang banal at lahi ng mga hinirang ",
+      "Ang bayang masikap sa mabubuting gawa",
+      "Dios ang sandigan , MCGI",
+      "",
+      "",
+      "May Pag-ibig",
+      "May Pag-asa’t",
+      "Panananampalatayang gumagawa",
+      "Sa mabuhay",
+      "O mamatay",
+      "Kay Hesus tayo'y magtatagumpay",
+      "",
+      "Ang dating daan ng katotohanan",
+      "Bansang banal at lahi ng mga hinirang ",
+      "Ang bayang masikap sa mabubuting gawa",
+      "Dios ang sandigan , MCGI",
+      "",
+      "",
+      "Ang dating daan ng katotohanan",
+      "Sumasambang tapat sa buhay na Dios Ama",
+      "Sa isip, sa salita’t mabubuting gawa",
+      "Kristiyano ako!  Kristiyano tayo!",
+      "",
+      "Members Church of God International"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KRISTIANO AKO, KRISTIANO TAYO",
+    "fileName": "KAKT.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "Pre-Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 13,
+        "text": "Chorus ",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "Pre-Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "Chorus ",
+        "type": "section heading"
+      },
+      {
+        "line": 37,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 45,
+        "text": "Chorus ",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "Title : MCGI ( Kristiyano ako, Kristiyano tayo)"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 19,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:44:51.626Z"
+}

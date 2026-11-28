@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DALANGIN KO SAYO - STUDYFILES",
+    "lines": [
+      "DALANGIN KO SA'YO ",
+      "",
+      "Sa tuwing aking naririnig ang tinig Mo",
+      "Ligaya ang nadarama ng puso ko",
+      "Hindi ko masayod ang kabutihan Mo",
+      "Kinahabagan Mo ang isang katulad ko ",
+      "",
+      "Pangako sa Iyo ako'y maglilingkod",
+      "Sa pagpuri at pagsamba'y di mapapagod",
+      "Habang nabubuhay ako'y magpupugay",
+      "Sayo iaalay ang aking buhay ",
+      "",
+      "Dalangin ko sa'Yo'y 'wag nang mawalay pa",
+      "Sa aral at kautusa'y mabubuhay",
+      "Hawakan Mo't patnubayan",
+      "Ang puso ko at isipan Nawa'y makaabot Sayong Kadakilaan",
+      "",
+      "",
+      "Pasalamat sa Iyo aking ihahandog",
+      "Magpakailan man ang tinig Mo ang himig ko Ikaw ang kalakasan sa buhay kong ito",
+      "Hanggang wakas Ikaw ang Siyang iibigin ko ",
+      "",
+      "Dalangin ko sa'Yo'y wag nang mawalay pa",
+      "Sa aral at kautusa'y mabubuhay",
+      "Hawakan Mo't patnubayan",
+      "Ang puso ko at isipan",
+      "Nawa'y makaabot Sayong Kadakilaan",
+      "",
+      "Ang nais ng puso ko ay makapiling ka",
+      "Hanggang sa buhay walang hanggan ",
+      "",
+      "Dalangin ko sa'Yo'y wag nang mawalay pa",
+      "Sa aral at kautusa'y mabubuhay",
+      "Hawakan Mo't patnubayan",
+      "Ang puso ko at isipan",
+      "Nawa'y makaabot Sayong Kadakilaan",
+      "",
+      "Nawa'y makaabot Sayong Kadakilaan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "DALANGIN KO SAYO - STUDYFILES",
+    "fileName": "Dalangin Ko Sa 'Yo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 29,
+        "text": "Bridge:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DALANGIN KO SA'YO "
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:05:28.839Z"
+}

@@ -1,0 +1,126 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IF WE HOLD ON TOGETHER - ADAPT (MAGSAMA-SAMA TAYO)",
+    "lines": [
+      "MAGSAMA-SAMA TAYO",
+      "(Adaptation If We Hold On Together)",
+      "Lyrics by Bro Eli Soriano",
+      "",
+      "I",
+      "H'wag bibitaw sa Kanyang aral",
+      "Pagka’t ito ang iyong buhay",
+      "Kalimutan ang kalayawan",
+      "Lumakad sa kat'wiran",
+      "Magtiis hanggang kawakasan",
+      "Upang mangagtagumpay",
+      "",
+      "Koro:",
+      "Magsama-sama tayo",
+      "Tumiwalang buong puso",
+      "Nang tamuhin ang pangako",
+      "Pangarap Mo, pangarap ko",
+      "",
+      "II",
+      "Nagagalak ang aming puso",
+      "Pagka’t nakilala ang Ama",
+      "Siya sa atin kumakandili",
+      "Karamay sa tuwina",
+      "H‘wag matakot at h‘wag mangamba",
+      "Tumiwala sa Kanya",
+      "",
+      "Koro:",
+      "Magsama-sama tayo",
+      "Tumiwalang buong puso",
+      "Nang tamuhin ang pangako",
+      "Pangarap mo, pangarap ko",
+      "",
+      "Sa buhay na walang hangga,",
+      "Tayo’y liligaya",
+      "Wala na ang pangamba",
+      "Mga pagdurusa",
+      "",
+      "Magsama-sama tayo",
+      "Tumiwalang buong puso",
+      "Nang tamuhin ang pangako",
+      "Ni Kristong kasuyo",
+      "Na mahal mo, na mahal ko..."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "IF WE HOLD ON TOGETHER - ADAPT (MAGSAMA-SAMA TAYO)",
+    "fileName": "If We Hold On Together - adapt (Magsama-sama Tayo).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 33,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGSAMA-SAMA TAYO"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation If We Hold On Together)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 19,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:38.821Z"
+}

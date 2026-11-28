@@ -1,0 +1,153 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "O NATION OF GOD, REJOICE",
+    "lines": [
+      "O NATION OF GOD, REJOICE / LORD I GIVE THANKS MEDLEY",
+      "",
+      "Children of God be ready",
+      "This is the time we are waiting for",
+      "Come into His presence with thanksgiving",
+      "Let the fruit of our lips be heard",
+      "",
+      "The day has come to offer our sacrifice",
+      "Our body, our soul and our life",
+      "For we come to gather here to glorify",
+      "Our King, our God, our Lord on high",
+      "",
+      "Let everyone proclaim the glory of the Lord",
+      "",
+      "Sing unto the Lord and give Him thanks",
+      "Let us make a joyful noise to the Rock of our salvation",
+      "Glorify and praise unto His name",
+      "Let every knee bow down",
+      "And every tongue confess that He is Lord",
+      "The Lord of lords",
+      "O Nation of God, rejoice",
+      "",
+      "Let us ask for mercy and forgiveness",
+      "For all the sins that we have done",
+      "We repent from all our transgressions",
+      "So that we may be worthy in Your eyes",
+      "",
+      "May God give us strength to face temptations",
+      "And hold our hands and guide us in this life",
+      "For He is the reason of our being",
+      "Without Him there is no hope for us",
+      "",
+      "",
+      "Let everyone proclaim the glory of the Lord(4x)",
+      "(Let everyone proclaim the Lord 2x)",
+      "Let everyone proclaim the Lord (2x)",
+      "The Lord",
+      "",
+      "Sing unto the Lord and give Him thanks",
+      "Let us make a joyful noise to the Rock of our salvation",
+      "Glorify and praise unto His name",
+      "Let every knee bow down",
+      "And every tongue confess that He is Lord",
+      "The Lord of lords",
+      "O Nation of God",
+      "",
+      "Sing unto the Lord and give Him thanks",
+      "Let us make a joyful noise to the Rock of our salvation",
+      "Glorify and praise unto His name",
+      "Let every knee bow down",
+      "And every tongue confess that He is Lord",
+      "The Lord of lords",
+      "O Nation of God, rejoice",
+      "",
+      "Lord we give thanks to You",
+      "Lord we give You praise and honor",
+      "Use our hearts and souls forevermore",
+      "",
+      "For the glory",
+      "For the glory",
+      "For the glory",
+      "And honor of Your name",
+      "Of Your name",
+      "",
+      "Glory of Your name",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "O NATION OF GOD, REJOICE",
+    "fileName": "O Nation Of God, Lord I Give Thanks Medley.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 38,
+        "text": "(Let everyone proclaim the Lord 2x)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:23.616Z"
+}

@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG HANGGANG BUHAY (TG)",
+    "lines": [
+      "WALANG HANGGANG BUHAY",
+      "",
+      "",
+      "I.",
+      "Ikaw Ama ang aming sandigan",
+      "Ang awa at habag Mo ang kanlungan",
+      "Nilingap Mo sa'Yong kabanalan",
+      "Tungo sa buhay na walang hanggan",
+      "",
+      "II.",
+      "Tanging Ikaw lamang aming Ama",
+      "Ang S'yang lakas namin at pagasa",
+      "Sa 'Yong tulong aming magagawa",
+      "Ang magtiis ng hirap at dusa",
+      "",
+      "Tinawag Mo kami sa Iglesiang tunay",
+      "Si Kristo ang Puno na S'yang umaakay",
+      "Sa kasamaan kami'y magtatagumpay",
+      "Aming makakamtan walang hanggang buhay",
+      "",
+      "III.",
+      "Salamat at kami'y hinirang Mo",
+      "Nilinis ang aming mga puso",
+      "Muling isinilang sa bautismo",
+      "Dating buhay namin ay binago",
+      "",
+      "Tinawag Mo kami sa Iglesiang tunay",
+      "Si Kristo ang Puno na S'yang umaakay",
+      "Sa kasamaan kami'y magtatagumpay",
+      "Aming makakamtan walang hanggang buhay",
+      "",
+      "Sa 'Yo Ama",
+      "ang karangalan at kapurihan",
+      "",
+      "Tinawag Mo kami sa Iglesiang tunay",
+      "Si Kristo ang Puno na S'yang umaakay",
+      "Sa kasamaan kami'y magtatagumpay",
+      "Aming makakamtan walang hanggang buhay",
+      "",
+      "Purihin Ka Ama magpakailanman",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "WALANG HANGGANG BUHAY (TG)",
+    "fileName": "Walang Hanggang Buhay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Bridge:",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "WALANG HANGGANG BUHAY"
+      },
+      {
+        "line": 4,
+        "text": "I."
+      },
+      {
+        "line": 10,
+        "text": "II."
+      },
+      {
+        "line": 22,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:57:30.249Z"
+}

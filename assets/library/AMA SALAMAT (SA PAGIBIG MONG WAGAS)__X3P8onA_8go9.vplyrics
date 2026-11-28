@@ -1,0 +1,189 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (SA PAGIBIG MONG WAGAS)",
+    "lines": [
+      "AMA SALAMAT ",
+      "(SA PAG-IBIG MONG WAGAS)",
+      "",
+      "Sa bawat araw na lumilipas ",
+      "Ama kami sa 'Yo'y nagpapasalamat",
+      "Buhay namin ay Iyong nilingap",
+      "Inaaliw ang puso na naghihirap",
+      "",
+      "Kahit may mga sakit at hinagpis",
+      "Malilinaw ang puso't mga isip",
+      "Manghawak sa aral ng buong higpit",
+      "Upang ang pangako Mo'y aming makamit",
+      "",
+      "Ama salamat sa pagibig Mong wagas",
+      "Sa mga panganib kami'y iniligtas",
+      "Itinawid sa 'ming pangangailangan",
+      "Masdan pakinggan nawa'y kaluguran",
+      "Ang Handog na awit sa banal Mong Pangalan",
+      "",
+      "",
+      "Batid Mong kami'y mayro'ng pagkukulang",
+      "Sana kami'y Iyong kahabagan",
+      "Linisin sa aming mga kasalanan",
+      "Makapiling Ka sa buhay walang hanggan",
+      "",
+      "Ama salamat sa pagibig Mong wagas",
+      "Sa mga panganib kami'y iniligtas",
+      "Itinawid sa'ming pangangailangan",
+      "Masdan pakinggan nawa'y kaluguran",
+      "Ang Handog na awit sa banal Mong Pangalan",
+      "",
+      "Ama salamat sa pagibig Mong wagas",
+      "Sa mga panganib kami'y iniligtas",
+      "Itinawid sa 'ming pangangailangan",
+      "Masdan pakinggan nawa'y kaluguran",
+      "Ang Handog na awit sa banal Mong Pangalan",
+      "",
+      "Masdan pakinggan nawa'y kaluguran",
+      "Ang handog na awit sa",
+      "Banal Mong Pangalan",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AMA SALAMAT (SA PAGIBIG MONG WAGAS)",
+    "fileName": "Ama Salamat (Sa Pagbig Mong Wagas) - 1.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMA SALAMAT "
+      },
+      {
+        "line": 2,
+        "text": "(SA PAG-IBIG MONG WAGAS)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Ama kami sa 'Yo'y nagpapasalamat"
+      },
+      {
+        "line": 10,
+        "text": "Malilinaw ang puso't mga isip"
+      },
+      {
+        "line": 12,
+        "text": "Upang ang pangako Mo'y aming makamit"
+      },
+      {
+        "line": 16,
+        "text": "Sa mga panganib kami'y iniligtas"
+      },
+      {
+        "line": 17,
+        "text": "Itinawid sa 'ming pangangailangan"
+      },
+      {
+        "line": 18,
+        "text": "Masdan pakinggan nawa'y kaluguran"
+      },
+      {
+        "line": 22,
+        "text": "Batid Mong kami'y mayro'ng pagkukulang"
+      },
+      {
+        "line": 23,
+        "text": "Sana kami'y Iyong kahabagan"
+      },
+      {
+        "line": 29,
+        "text": "Sa mga panganib kami'y iniligtas"
+      },
+      {
+        "line": 30,
+        "text": "Itinawid sa'ming pangangailangan"
+      },
+      {
+        "line": 31,
+        "text": "Masdan pakinggan nawa'y kaluguran"
+      },
+      {
+        "line": 36,
+        "text": "Sa mga panganib kami'y iniligtas"
+      },
+      {
+        "line": 37,
+        "text": "Itinawid sa 'ming pangangailangan"
+      },
+      {
+        "line": 38,
+        "text": "Masdan pakinggan nawa'y kaluguran"
+      },
+      {
+        "line": 42,
+        "text": "Masdan pakinggan nawa'y kaluguran"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:31:09.308Z"
+}

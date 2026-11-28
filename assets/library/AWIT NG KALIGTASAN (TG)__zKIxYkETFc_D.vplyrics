@@ -1,0 +1,160 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG KALIGTASAN (TG)",
+    "lines": [
+      "AWIT NG KALIGTASAN",
+      "",
+      "Awit ng papuri ang nais kong awitin",
+      "Sa tuwing lumuluha nagsisilbing aliw",
+      "Musikang dalisay sa puso'y namumutawi",
+      "Pagkat Ikaw, oh Dios, ang aking pag-ibig",
+      "",
+      "Ang awit Mo ang s'yang aking naging kaligtasan",
+      "Kalasag ko sa pagbata sa 'king kalumbayan",
+      "",
+      "Hesus, Ikaw ang aking Musika",
+      "Kanlungan ko sa tuwi-tuwina",
+      "Kapag puso't isip tila napapagod",
+      "Pinapawi ng pag-ibig Mong di masayod",
+      "",
+      "Kapag nalulumbay, puso'y kumakaba",
+      "Aawit lang ng papuri't ito'y nawawala",
+      "Sadyang walang katulad awitin na makalangit",
+      "Sa awit ng sanlibuta'y 'di ko ipagpapalit",
+      "",
+      "Ang awit Mo ang s'yang aking naging kaligtasan",
+      "Kalasag ko sa pagbata sa 'king kalumbayan",
+      "",
+      "Hesus, Ikaw ang aking Musika",
+      "Kanlungan ko sa tuwi-tuwina",
+      "Kapag puso't isip tila napapagod",
+      "Pinapawi ng pag-ibig Mong di masayod",
+      "",
+      "Hesus, Ikaw ang aking Musika",
+      "Kanlungan ko sa tuwi-tuwina",
+      "Kapag puso't isip tila napapagod",
+      "Pinapawi ng pag-ibig Mong di masayod",
+      "",
+      "Pinawapawi ng pag-ibig Mong di masayod",
+      "Ang aking Musika"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AWIT NG KALIGTASAN (TG)",
+    "fileName": "Awit ng Kaligtasan.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 12,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 39,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AWIT NG KALIGTASAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Musikang dalisay sa puso'y namumutawi"
+      },
+      {
+        "line": 10,
+        "text": "Kalasag ko sa pagbata sa 'king kalumbayan"
+      },
+      {
+        "line": 15,
+        "text": "Kapag puso't isip tila napapagod"
+      },
+      {
+        "line": 18,
+        "text": "Kapag nalulumbay, puso'y kumakaba"
+      },
+      {
+        "line": 19,
+        "text": "Aawit lang ng papuri't ito'y nawawala"
+      },
+      {
+        "line": 25,
+        "text": "Kalasag ko sa pagbata sa 'king kalumbayan"
+      },
+      {
+        "line": 30,
+        "text": "Kapag puso't isip tila napapagod"
+      },
+      {
+        "line": 36,
+        "text": "Kapag puso't isip tila napapagod"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:32:10.740Z"
+}

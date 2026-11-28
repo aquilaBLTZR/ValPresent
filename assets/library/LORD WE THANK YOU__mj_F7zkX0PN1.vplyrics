@@ -1,0 +1,152 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LORD WE THANK YOU",
+    "lines": [
+      "LORD WE THANK YOU",
+      "",
+      "Lord our God now we pray ",
+      "that You give us mercy",
+      "Cleanse our sins and heal our hearts ",
+      "please set our souls free",
+      "Deliver our Spirits ",
+      "give us love endlessly",
+      "That we be in Your arms ",
+      "safe 'til eternity",
+      "",
+      "Lord God we deeply know ",
+      "that we have shortcomings",
+      "Yet in our iniquities ",
+      "You are forgiving",
+      "Don't turn away form us ",
+      "and keep our flame burning ",
+      "We'll abide by Your ways ",
+      "we are more than willing",
+      "",
+      "Lord we thank You for Your love ",
+      "and unceasing grace",
+      "In spirit and in truth ",
+      "we worship You and praise",
+      "We offer You our whole lives ",
+      "throughout all our days",
+      "To pay tribute, honor ",
+      "and glory to Your name",
+      "",
+      "",
+      "Now we come unto You ",
+      "with our whole hearts we sing",
+      "In harmonious melody ",
+      "now our love we bring",
+      "Declaring Your greatness ",
+      "with our humble beings",
+      "For Your good news of hope ",
+      "and life everlasting",
+      "",
+      "Lord we thank You for Your love ",
+      "and unceasing grace",
+      "In spirit and in truth ",
+      "we worship You and praise",
+      "We offer You our whole lives ",
+      "throughout all our days",
+      "To pay tribute, honor ",
+      "and glory to Your name",
+      "",
+      "Grateful are we unto You ",
+      "forever, O God",
+      "This is a promise ",
+      "from our hearts with all our love",
+      "",
+      "Lord we thank You for Your love ",
+      "and unceasing grace",
+      "In spirit and in truth ",
+      "we worship You and praise",
+      "We offer You our whole lives ",
+      "throughout all our days",
+      "To pay tribute, honor ",
+      "and glory to Your name",
+      "",
+      "We now thank, praise and adore You",
+      "O Father God",
+      "O God"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "LORD WE THANK YOU",
+    "fileName": "Lord We Thank You (updated).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 51,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 67,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "LORD WE THANK YOU"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:47:59.647Z"
+}

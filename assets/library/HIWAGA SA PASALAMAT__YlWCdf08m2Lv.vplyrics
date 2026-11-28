@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIWAGA SA PASALAMAT",
+    "lines": [
+      "HIWAGA SA PASALAMAT",
+      "",
+      "Sa t'wing sasapit ang pagpapasalamat",
+      "Nanabik at nagagalak ang lahat",
+      "Umaapaw sa puso ang kasiyahan",
+      "Tinataglay ang mabuting kalooban",
+      "",
+      "Itong bayang hirang ay magkakatipon",
+      "Upang hanapin lingap ng Panginoon",
+      "Ang wika N'ya, 'Ako man ay paroroon'",
+      "Pagpapasalamat ng Bayan s'yang tugon",
+      "",
+      "Sa piling Mo ay 'di na mauuhaw pa",
+      "Sa kat'wiran na nagbibigay pagasa",
+      "Hanggang sumapit ang araw na dakila",
+      "Magpakailan man ay purihin Ka, Ama",
+      "",
+      "Ngayo'y nagpipisan kami sa 'Yong ngalan",
+      "Kapiling ang Kristo'y mangagaawitan",
+      "Nagagalak din ang buong kalangitan",
+      "Nagpupuri sa 'Yong banal na Pangalan",
+      "",
+      "Kapag mangangaral ay nangungusap na",
+      "Ang Kristong karununga'y nahahayag nga",
+      "Lumiliwanag sa puso ang salita",
+      "Nagdudulot sa 'ming buhay ng pagasa",
+      "",
+      "Sa piling Mo ay 'di na mauuhaw pa",
+      "Sa kat'wiran na nagbibigay pagasa",
+      "Hanggang sumapit ang araw na dakila",
+      "Magpakailan man ay purihin Ka, Ama",
+      "",
+      "Sa bayan Mo ibinigay ang hiwaga",
+      "sa punong-kahoy ng buhay pinagmula",
+      "Dumadaloy tubig sa mabuting lupa",
+      "Nagpapasakdal sa nakauunawa",
+      "",
+      "Sa piling Mo ay 'di na mauuhaw pa",
+      "Sa kat'wiran na nagbibigay pagasa",
+      "Hanggang sumapit ang araw na dakila",
+      "",
+      "Magpakailan man",
+      "Magpakailan man",
+      "Magpakailan man ay purihin Ka, Ama",
+      "Purihin Ka, Ama",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HIWAGA SA PASALAMAT",
+    "fileName": "Hiwaga sa Pasalamat.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HIWAGA SA PASALAMAT"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:38:23.578Z"
+}

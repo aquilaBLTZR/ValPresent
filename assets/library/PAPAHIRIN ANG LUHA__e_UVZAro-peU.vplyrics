@@ -1,0 +1,169 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAPAHIRIN ANG LUHA",
+    "lines": [
+      "",
+      "PAPAHIRIN ANG LUHA",
+      "Comp. by: Manny de Guzman",
+      "Jan. 1998",
+      "",
+      "I.",
+      "A\t      C#m    DM7",
+      "Ba't ganito sa buhay na ito",
+      "                       Bm7\tE               A       \tE",
+      "Sari-saring suliranin ang nadarama ko",
+      "A\t   C#m\t\tDM7",
+      "'Di ko alam kung hanggang kailan ito",
+      "B\t\t\t              E",
+      "Ngunit ang inaasam ay ang pagbabalik Mo",
+      "",
+      "II.",
+      "(do 1st stanza chords)",
+      "(Nangangamba / Natatakot) ako na baka mawalay sa 'Yo",
+      "Sana sa pagsubok na dumaraan ay samahan Mo",
+      "'Di ko alam kung makakaya ko 'to",
+      "Sa tulong at awa Mo'y magagawa ko",
+      "",
+      "A\tC#m           DM7            E",
+      "Papahirin Mo ang luhang pumapatak sa 'king mata",
+      "             Am\t        E\t\t              A           E",
+      "Ang lungkot na nararanasan ipapalit Mo ay saya",
+      "A\t\t     C#m\t\tDM7",
+      "Panginoon sa pagdating Mo ang hirap ay mawawala",
+      "Bm\t\tE\t\tA",
+      "Sa paraisong walang hanggan ay isasama",
+      "(REPEAT II)",
+      "(REPEAT CHORUS 2X ' modulate to Bb)",
+      "",
+      "Cm\t\t   F\t\t           Bb",
+      "Papahirin Mo ang luha sa 'king mata",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAPAHIRIN ANG LUHA",
+    "fileName": "Papahirin ang Luha.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "PAPAHIRIN ANG LUHA"
+      },
+      {
+        "line": 6,
+        "text": "I."
+      },
+      {
+        "line": 16,
+        "text": "II."
+      },
+      {
+        "line": 17,
+        "text": "(do 1st stanza chords)"
+      },
+      {
+        "line": 32,
+        "text": "(REPEAT II)"
+      },
+      {
+        "line": 33,
+        "text": "(REPEAT CHORUS 2X ' modulate to Bb)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 8,
+        "text": "Ba't ganito sa buhay na ito"
+      },
+      {
+        "line": 12,
+        "text": "'Di ko alam kung hanggang kailan ito"
+      },
+      {
+        "line": 18,
+        "text": "(Nangangamba / Natatakot) ako na baka mawalay sa 'Yo"
+      },
+      {
+        "line": 20,
+        "text": "'Di ko alam kung makakaya ko 'to"
+      },
+      {
+        "line": 21,
+        "text": "Sa tulong at awa Mo'y magagawa ko"
+      },
+      {
+        "line": 25,
+        "text": "Papahirin Mo ang luhang pumapatak sa 'king mata"
+      },
+      {
+        "line": 33,
+        "text": "(REPEAT CHORUS 2X ' modulate to Bb)"
+      },
+      {
+        "line": 37,
+        "text": "Papahirin Mo ang luha sa 'king mata"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:50:11.717Z"
+}

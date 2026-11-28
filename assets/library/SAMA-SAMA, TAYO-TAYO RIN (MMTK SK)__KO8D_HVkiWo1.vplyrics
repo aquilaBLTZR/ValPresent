@@ -1,0 +1,194 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAMA-SAMA, TAYO-TAYO RIN (MMTK SK)",
+    "lines": [
+      "SAMA-SAMA, TAYO-TAYO RIN",
+      "Composed by Bro. Kevin Opulencia and Bro. Irvin Arenas",
+      "",
+      "Kagalingan",
+      "Kaalaman",
+      "Pagpipigil",
+      "Pagtitiis",
+      "Kabanalan",
+      "Mabuting kalooban sa kapatid",
+      "Pag-ibig",
+      "",
+      "Ilocano Chant:",
+      "Kanayon a yebkasko",
+      "ti pagdaydayawko kenka",
+      "(Lagi kong ipapahayag ang aking pagpupuri sa Iyo)",
+      "",
+      "Kanayon a yebkasko",
+      "ti pagdaydayawko kenka",
+      "(Lagi kong ipapahayag ang aking pagpupuri sa Iyo)",
+      "",
+      "(Sama-sama, Tayo-tayo rin)",
+      "Kanayon a yebkasko",
+      "ti pagdaydayawko kenka",
+      "(Lagi kong ipapahayag ang aking pagpupuri sa Iyo)",
+      "",
+      "Ahhh... Ahhh...",
+      "",
+      "I",
+      "Pagkamulat sa katotohanan",
+      "Natagpuan ang mat’wid na daan",
+      "Tayong lahat dito ay napisan",
+      "At nagsimulang ito’y lakaran",
+      "",
+      "II",
+      "Sa pagpatuloy laging susulong",
+      "May hadlang man ay hindi uurong",
+      "Kung mabuwal, tayo’y ibabangon",
+      "May aalalay, handang tumulong",
+      "",
+      "Pagkabuti at pagkaligaya",
+      "Na magkakaakbay na sama-sama",
+      "Kapit-kapit ating mga bisig",
+      "Tumitibay dahil sa pag-ibig",
+      "Tuloy-tuloy tayo sa pagsulong",
+      "Tuwirin ang landas, tulong-tulong",
+      "Hanggang marating ang mithiin",
+      "Sa walang hanggan, tayo-tayo rin",
+      "",
+      "Kagalingan",
+      "Kaalaman",
+      "Pagpipigil",
+      "Pagtitiis",
+      "Kabanalan",
+      "Mabuting kalooban sa kapatid",
+      "Pag-ibig",
+      "",
+      "III",
+      "‘Di mauuhaw ni magugutom",
+      "Baon ay aral ng Panginoon",
+      "S’yang kalakasan nang makayaon",
+      "Upang makamit ang nilalayon",
+      "",
+      "Magkasama nating tatakbuhin",
+      "Pangarap na langit ay marating",
+      "",
+      "Pagkabuti at pagkaligaya",
+      "Na magkakaakbay na sama-sama",
+      "Kapit-kapit ating mga bisig",
+      "Tumitibay dahil sa pag-ibig",
+      "Tuloy-tuloy tayo sa pagsulong",
+      "Tuwirin ang landas, tulong-tulong",
+      "Hanggang marating ang mithiin",
+      "Sa walang hanggan, tayo-tayo rin",
+      "",
+      "Kapiling si Kristo sa lakbayin",
+      "Ang kaharian ay mararating",
+      "Aleluya, Ahhh...",
+      "Sama-sama, Tayo-tayo rin!",
+      "Ahhh!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "SAMA-SAMA, TAYO-TAYO RIN (MMTK SK)",
+    "fileName": "Sama-sama Tayo Tayo rin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "Intro",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 65,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 69,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 79,
+        "text": "Coda",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "SAMA-SAMA, TAYO-TAYO RIN"
+      },
+      {
+        "line": 16,
+        "text": "(Lagi kong ipapahayag ang aking pagpupuri sa Iyo)"
+      },
+      {
+        "line": 20,
+        "text": "(Lagi kong ipapahayag ang aking pagpupuri sa Iyo)"
+      },
+      {
+        "line": 22,
+        "text": "(Sama-sama, Tayo-tayo rin)"
+      },
+      {
+        "line": 25,
+        "text": "(Lagi kong ipapahayag ang aking pagpupuri sa Iyo)"
+      },
+      {
+        "line": 29,
+        "text": "I"
+      },
+      {
+        "line": 35,
+        "text": "II"
+      },
+      {
+        "line": 59,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:40.172Z"
+}

@@ -1,0 +1,136 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "STAND UP (CHOIR) REVISED LYRICS",
+    "lines": [
+      "*STAND UP*",
+      "Revised lyrics",
+      "",
+      "Chorus: Stand up and praise Him",
+      "The Lord, our God Almighty",
+      "Stand up and praise Him",
+      "Let’s lift our voice on high",
+      "",
+      "Let’s *SHOUT AND PRAISE* His name",
+      "His glory be proclaimed",
+      "His righteousness remains",
+      "Forever He shall reign",
+      "",
+      "I. Let us stand united",
+      "And *COME BEFORE* the Lord",
+      "His majesty be worshiped,",
+      "His glory be adored",
+      "",
+      "Rejoice and sing a praise of love",
+      "Lift up our voices and be glad",
+      "And *GLORIFY* the Lord above",
+      "",
+      "Chorus: Stand up and praise Him",
+      "The Lord our God Almighty",
+      "Stand up and praise Him",
+      "Let’s lift our voice on high",
+      "",
+      "Let’s *SHOUT AND PRAISE* His name",
+      "His glory be proclaimed",
+      "His righteousness remains",
+      "Forever He shall reign",
+      "",
+      "II. Serve the Lord our Savior",
+      "Now and forevermore",
+      "Go on unto the nations",
+      "And shout His holy Word",
+      "",
+      "Rejoice and sing a praise of love",
+      "Lift up our voices and be glad",
+      "And *GLORIFY* the Lord above",
+      "",
+      "Chorus: Stand up and praise Him",
+      "The Lord our God Almighty",
+      "Stand up and praise Him",
+      "Let’s lift our voice on high",
+      "",
+      "Let’s *SHOUT AND PRAISE* His name",
+      "His glory be proclaimed",
+      "His righteousness remains",
+      "Forever He shall reign",
+      "",
+      "Chorus: Stand up and praise Him",
+      "The Lord our God Almighty",
+      "Stand up and praise Him",
+      "Let’s lift our voice on high",
+      "",
+      "Let’s *SHOUT AND PRAISE* His name",
+      "His glory be proclaimed",
+      "His righteousness remains",
+      "Forever He shall reign",
+      "",
+      "Stand up,",
+      "Stand up for the Lord"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "STAND UP (CHOIR) REVISED LYRICS",
+    "fileName": "Stand Up - revised lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 4,
+        "text": "Chorus: Stand up and praise Him"
+      },
+      {
+        "line": 23,
+        "text": "Chorus: Stand up and praise Him"
+      },
+      {
+        "line": 42,
+        "text": "Chorus: Stand up and praise Him"
+      },
+      {
+        "line": 52,
+        "text": "Chorus: Stand up and praise Him"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:16:49.024Z"
+}

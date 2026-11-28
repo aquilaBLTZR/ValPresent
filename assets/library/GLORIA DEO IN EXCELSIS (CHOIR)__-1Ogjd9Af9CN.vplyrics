@@ -1,0 +1,134 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GLORIA DEO IN EXCELSIS (CHOIR)",
+    "lines": [
+      "Gloria Deo in excelcis!",
+      "*Updated Lyrics*",
+      "",
+      "Gloria Deo in excelcis",
+      "Gloria Deo in excelcis",
+      "",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "",
+      "We have come to celebrate all the great works You have done",
+      "And sing to You our praises for You've given us Your Son",
+      "He washed away our filthiness, redeemed the sins of man",
+      "We thank You loving Father for You are our only One",
+      "",
+      "(Gloria, Gloria, Gloria Deo)",
+      "You have shone Your guiding light in our hearts so we may see",
+      "You gave us joy and comfort for You have set our hearts free",
+      "(Gloria, Gloria, Gloria Deo)",
+      "We honor and WE PRAISE Your name proclaim Your Majesty",
+      "We offer You thanksgiving with our love eternally",
+      "",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "",
+      "(Gloria, Gloria, Gloria Deo)",
+      "Now our souls are sanctified, worthy to eternal life",
+      "You gave us strength and courage to endure the coming plights",
+      "(Gloria, Gloria, Gloria Deo)",
+      "You've brought us to perfection, we praise You with our might",
+      "We are Your sons forever, truely blessed in Your sight",
+      "",
+      "Glory, Glory to our God, Glory in the highest",
+      "Glory, Glory to our God, Glory in the highest",
+      "",
+      "Aleluia, Glory in the highest",
+      "(Aleluia, Glory in the highest)",
+      "",
+      "Gloria Deo, Gloria, Gloria",
+      "(Gloria, Gloria Deo, Gloria in excelcis)",
+      "",
+      "Gloria Deo, Gloria in excelcis",
+      "(Gloria, Gloria Deo, Gloria in excelcis)",
+      "",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "Gloria, Gloria Deo, Gloria in excelcis",
+      "Gloria in excelcis",
+      "Gloria Deo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "GLORIA DEO IN EXCELSIS (CHOIR)",
+    "fileName": "Gloria Deo -updated lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 17,
+        "text": "(Gloria, Gloria, Gloria Deo)"
+      },
+      {
+        "line": 20,
+        "text": "(Gloria, Gloria, Gloria Deo)"
+      },
+      {
+        "line": 27,
+        "text": "(Gloria, Gloria, Gloria Deo)"
+      },
+      {
+        "line": 30,
+        "text": "(Gloria, Gloria, Gloria Deo)"
+      },
+      {
+        "line": 38,
+        "text": "(Aleluia, Glory in the highest)"
+      },
+      {
+        "line": 41,
+        "text": "(Gloria, Gloria Deo, Gloria in excelcis)"
+      },
+      {
+        "line": 44,
+        "text": "(Gloria, Gloria Deo, Gloria in excelcis)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:05:57.119Z"
+}

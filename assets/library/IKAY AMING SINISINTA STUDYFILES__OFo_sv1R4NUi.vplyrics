@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAY AMING SINISINTA STUDYFILES",
+    "lines": [
+      "IKA'Y AMING SINISINTA",
+      "",
+      "Ang lalim ng iyong pagsinta",
+      "Higit sa Aming nadarama",
+      "Ang hanging sami'y dumarampi",
+      "Hatid pagsuyo Mong kay init",
+      "",
+      "Sa'ming mata'y hindi maitanggi",
+      "Pagniningning nitong parang bituin",
+      "Puso'y lagi nang nananabik",
+      "Mamasdan mukha Mong kay rikit",
+      "",
+      "Sa bawat paggising Ika'y hanap",
+      "Nitong pusong sabik sa 'Yong yakap",
+      "Walang mapagsidlan aming galak",
+      "Pagkat inibig Mo kahit hamak",
+      "Kahit na hamak",
+      "",
+      "Ika'y aming sinisinta oh aming Dios",
+      "Sa'Yoy laging alay ang pagsuyong lubos",
+      "Nawa'y hawakang mahigit aming puso",
+      "Hanggang sa magpakailanman maghahandog",
+      "",
+      "Awit ng aming puso ay iyong dinggin",
+      "Puno ng pagsuyo at ng paglalambing",
+      "Tanging Ikaw aming pakaiibigin",
+      "Hanggang walang hanggan hindi magmamaliw",
+      "",
+      "La la la la...."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "IKAY AMING SINISINTA STUDYFILES",
+    "fileName": "Ika'y Aming Sinisinta.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "IKA'Y AMING SINISINTA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:09:00.028Z"
+}

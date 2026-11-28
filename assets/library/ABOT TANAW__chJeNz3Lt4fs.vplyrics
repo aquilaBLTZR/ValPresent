@@ -1,0 +1,130 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ABOT TANAW",
+    "lines": [
+      "ABOT TANAW ",
+      "",
+      "I",
+      "Ika'y nalulumbay dahil sa 'yong kahirapan",
+      "Sa iyong pamumuhay nadaramang parang walang gumagabay",
+      "",
+      "Hwag mawalan ng pag-asa sa mga kasawian",
+      "Tumalikod lamang sa mga kalayawan at tandaan",
+      "",
+      "Na Siya'y naroroon, abot tanaw ka Niya",
+      "Wag mong iisiping, wala nang pag-asa",
+      "Na Siya'y maamong loob",
+      "Maawaing Ama",
+      "Tanggapin mo lamang dakilang aral Niya",
+      "",
+      "II",
+      "Magtapat sa tungkulin at 'wag hahayaang",
+      "Pasalamat na handog sa Dios Amay 'wag mong kalilimutan",
+      "",
+      "Hwag mawalan ng pag-asa sa mga kasawian",
+      "Tumalikod lamang sa mga kalayawan at tandaan",
+      "",
+      "Na Siya'y naroroon, abot tanaw ka Niya",
+      "Wag mong iisiping, wala nang pag-asa",
+      "Na Siya'y maamong loob",
+      "Maawaing Ama",
+      "Tanggapin mo lamang dakilang aral Niya",
+      "",
+      "Na Siya'y naroroon, abot tanaw ka Niya",
+      "Wag mong iisiping, wala nang pag-asa",
+      "Na Siya'y maamong loob",
+      "Maawaing Ama",
+      "Tanggapin mo lamang dakilang aral Niya",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ABOT TANAW",
+    "fileName": "Abot Tanaw.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 7,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 11,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 26,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ABOT TANAW "
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 18,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:30:38.244Z"
+}

@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PEPITO - ADAPT (MEU JESUS, MI AMOR)",
+    "lines": [
+      "Mi Jesús (Mi Amor)",
+      "Pepito Adaptation",
+      "",
+      "Mi Jesús mi corazón (Mi Amor, Mi Amor)",
+      "El amor de mi vida",
+      "Canto para Ti (ou-wa)",
+      "Canto para Ti (ou-wa)",
+      "Mi amor",
+      "",
+      "Mi Jesús eres mi vida (Mi Amor, Mi Amor)",
+      "Mi amigo muy querido (Mi Amor, Mi Amor)",
+      "Mi amor por Ti (ou-wa)",
+      "Solo para Ti (ou-wa)",
+      "Es Tuyo",
+      "",
+      "Mírame",
+      "Óyeme",
+      "Llévame a Tu paraíso",
+      "",
+      "Mi Jesús mi corazón (Mi Amor, Mi Amor)",
+      "De corazón Te adoro",
+      "Canto para Ti (ou-wa)",
+      "Canto para Ti (ou-wa)",
+      "Mi amor",
+      "",
+      "",
+      "Mi Jesús mi corazón (Mi Amor, Mi Amor)",
+      "El amor de mi vida",
+      "Canto para Ti (ou-wa)",
+      "Canto para Ti (ou-wa)",
+      "Mi amor",
+      "",
+      "Mi Jesús eres mi vida (Mi Amor, Mi Amor)",
+      "Mi amigo muy querido (Mi Amor, Mi Amor)",
+      "Mi amor por Ti (ou-wa)",
+      "Solo para Ti (ou-wa)",
+      "Es Tuyo",
+      "",
+      "Mírame",
+      "Óyeme",
+      "Llévame a Tu paraíso",
+      "",
+      "Mi Jesús mi corazón (Mi Amor, Mi Amor)",
+      "De corazón Te adoro",
+      "Canto para Ti (ou-wa)",
+      "Canto para Ti (ou-wa)",
+      "Mi amor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "PEPITO - ADAPT (MEU JESUS, MI AMOR)",
+    "fileName": "Pepito - adapt (Meu Jesus, Mi Amor).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 26,
+        "text": "INSTRUMENTAL",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 13,
+        "text": "Solo para Ti (ou-wa)"
+      },
+      {
+        "line": 37,
+        "text": "Solo para Ti (ou-wa)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:00:30.780Z"
+}

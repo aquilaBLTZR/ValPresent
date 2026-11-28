@@ -1,0 +1,149 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A SONG IN OUR HEARTS",
+    "lines": [
+      "A SONG IN OUR HEARTS",
+      "",
+      "I",
+      "We are blessed with songs in our hearts and our spirits",
+      "We sing with joy and love",
+      "In a melody that is so sweet and so bright",
+      "Now we lift are voices above",
+      "",
+      " II",
+      " In Your presence Lord, we come humbly in singing",
+      "To seek Your grace, O God",
+      "And our souls rejoice, ever grateful in Your Name",
+      "Our whole beings so warm and glad  ",
+      "",
+      "We sing Your greatness in our hearts",
+      "With a symphony from above",
+      "We glorify Your Name up high",
+      "In a new song with faith and love",
+      "We praise You for giving us grace",
+      "Eternally You are our God ",
+      "",
+      "III",
+      "There are worldly songs, but Your psalms stay in our hearts",
+      "Your hymn sings in our minds",
+      "You've delivered us from the bondage of darkness",
+      "And Your heeding arms are so kind",
+      " ",
+      "IV",
+      "Be with us until this earth has come to its end",
+      "Keep our souls safe and strong",
+      "In Your promised life, in the heavens from up high",
+      "We will sing with eternal songs",
+      "",
+      "We sing Your greatness in our hearts",
+      "With a symphony from above",
+      "We glorify Your name up high",
+      "In a new song with faith and love",
+      "We praise You for giving us grace",
+      "Eternally You are our God ",
+      "",
+      "We praise You' For giving us grace'",
+      "Eternally'",
+      "You are our GOod"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "A SONG IN OUR HEARTS",
+    "fileName": "A Song In Our Hearts.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "A SONG IN OUR HEARTS"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": " II"
+      },
+      {
+        "line": 23,
+        "text": "III"
+      },
+      {
+        "line": 29,
+        "text": "IV"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 26,
+        "text": "You've delivered us from the bondage of darkness"
+      },
+      {
+        "line": 44,
+        "text": "We praise You' For giving us grace'"
+      },
+      {
+        "line": 45,
+        "text": "Eternally'"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:03:33.181Z"
+}

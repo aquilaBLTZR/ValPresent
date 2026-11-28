@@ -1,0 +1,149 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGINOON SAPAT KA",
+    "lines": [
+      "PANGINOON SAPAT KA",
+      "",
+      "Anong sarap magpuri at magsaya",
+      "At mag-alay, lumuwalhati sa t'wina",
+      "Bayan magtipon na",
+      "Ngayo'y magsama-sama",
+      "May mithiing purihin S'ya",
+      "",
+      "Sa bawat saglit ay nadarama",
+      "Ang pagmamahal ng ating Dios Ama",
+      "Na nagpapaalala't gumagabay sa tuwina",
+      "Upang atin S'ya'y makapiling",
+      "",
+      "Kaya't nahahanda ang puso at kaluluwa",
+      "Naghahandog pasasalamat sa Iyo, Ama",
+      "Ang nakayanan ay tanggapin Mo, Dios na dakila",
+      "Ang awit pagpupuring walang hanggan",
+      "",
+      "AIeluya, Ikaw ang tanging sinasamba",
+      "AIeIuya, sa'Yo'y nagmumula ang pag-asa",
+      "AIeluya, kat'wiran Mo'y Iaging dala-dala",
+      "AIeluya, Panginoon sapat Ka",
+      "",
+      "Ang gawain ay lumalawak na",
+      "kapatid tayo'y makapit-bisig na",
+      "Sana'y wag bibitawan",
+      "Hanggang sa makamtan",
+      "Ang kaligtasan, buhay walang hanggan",
+      "",
+      "Kaya't nahahanda ang puso at kaluluwa",
+      "Naghahandog pasasalamat sa Iyo, Ama",
+      "Ang nakayanan ay tanggapin Mo, Dios na dakila",
+      "Ang awit pagpupuring walang hanggan",
+      "",
+      "AIeluya, Ikaw ang tanging sinasamba",
+      "AIeIuya, sa'Yo'y nagmumula ang pag-asa",
+      "AIeluya, kat'wiran Mo'y Iaging dala-dala",
+      "AIeluya, Panginoon sapat Ka",
+      "",
+      "AIeluya, Ikaw ang tanging sinasamba",
+      "AIeIuya, sa'Yo'y nagmumula ang pag-asa",
+      "AIeluya, kat'wiran Mo'y Iaging dala-dala",
+      "AIeluya, Panginoon sapat Ka",
+      "",
+      "AIeluya, Ikaw ang tanging sinasamba",
+      "AIeIuya, sa'Yo'y nagmumula ang pag-asa",
+      "AIeluya, kat'wiran Mo'y Iaging dala-dala",
+      "AIeluya, Panginoon sapat Ka",
+      "",
+      "",
+      "Sapat ka (Panginoon, Panginoon)",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PANGINOON SAPAT KA",
+    "fileName": "Panginoon Sapat Ka.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 14,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 44,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 50,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 57,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PANGINOON SAPAT KA"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:50:08.854Z"
+}

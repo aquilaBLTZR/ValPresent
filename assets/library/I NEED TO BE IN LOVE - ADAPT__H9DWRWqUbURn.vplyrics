@@ -1,0 +1,145 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I NEED TO BE IN LOVE - ADAPT",
+    "lines": [
+      "I NEED TO BE IN LOVE",
+      "(Adaptation)",
+      "",
+      "1 ",
+      "Nang aming naunawa ang dahil ng buhay",
+      "Hinanap na ng puso ay Ikaw",
+      "Gaya ng bagong panganak, na nais mabuhay",
+      "Kailangan ang inang magmamahal",
+      "",
+      "2 ",
+      "Ganap ang aming tiwala, Ika’y dakila",
+      "Ikaw ang Maylikha nitong buhay",
+      "Walang  pag-aalinlangan, Oh Amang marangal",
+      "Sa ‘Yo utang aming buhay",
+      "",
+      "Nararamdaman ng puso",
+      "Pag-ibig Mo Amang mahal",
+      "Kapos ibayad sa Iyo, pati aming buhay",
+      "Pasalamat tanging iniaalay",
+      "",
+      "3",
+      "So here we are with a heartful of pure thanksgiving",
+      "Though none of us is worthy in Your sight",
+      "We are aware the  truth is",
+      "That nothing in  this world",
+      "Will be enough to pay You our Dear God",
+      "",
+      "Nararamdaman ng puso",
+      "Pag-ibig Mo Amang mahal",
+      "Kapos ibayad sa Iyo, pati aming buhay",
+      "Pasalamat tanging inaalay",
+      "",
+      "We know we need to be in love",
+      "We know we’ve wasted too much time",
+      "We know we need perfection",
+      "in this quite imperfect world",
+      "And good enough, to think that’s what we’ve found",
+      "",
+      "",
+      "Nararamdaman ng puso",
+      "Pag-ibig Mo Amang mahal",
+      "Kapos ibayad sa Iyo, pati aming buhay",
+      "Pasalamat tanging iniaalay",
+      "",
+      "Pasalamat tanging iniaalay",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "I NEED TO BE IN LOVE - ADAPT",
+    "fileName": "I Need to Be In Love - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 29,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 43,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 49,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 4,
+        "text": "1 "
+      },
+      {
+        "line": 10,
+        "text": "2 "
+      },
+      {
+        "line": 22,
+        "text": "3"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:33.769Z"
+}

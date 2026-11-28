@@ -1,0 +1,151 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "O PRAISE THE LORD ALL YE NATION",
+    "lines": [
+      "O PRAISE THE LORD ALL YE NATIONS",
+      "",
+      "O Praise the Lord all ye nations",
+      "Praise Him, all ye people ",
+      "For the merciful kindness is great towards us",
+      "And the truth of the Lord endureth forever",
+      "Praise Ye the Lord",
+      "",
+      "O  come let us sing unto the Lord",
+      "Let us make a joyful noise the Rock of our salvation",
+      "Let us come before His presence with thanksgiving",
+      "And make a joyful noise unto Him with psalms",
+      "For the Lord is a great God and a great King above all Gods",
+      "",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "O let the nations be glad and sing for joy",
+      "For thou shalt judge the people righteously ",
+      "And govern the nations upon earth ",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "O Praise the Lord all ye nations",
+      "Praise Him, all ye people ",
+      "For the merciful kindness is great towards us",
+      "And the truth of the Lord endureth forever",
+      "Praise Ye the Lord",
+      "",
+      "O  come let us sing unto the Lord",
+      "Let us make a joyful noise the Rock of our salvation",
+      "Let us come before His presence with thanksgiving",
+      "And make a joyful noise unto Him with psalms",
+      "For the Lord is a great God and a great King above all Gods",
+      "",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "O let the nations be glad and sing for joy",
+      "For thou shalt judge the people righteously ",
+      "And govern the nations upon earth ",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "",
+      "Praise Ye, praise Ye the Lord",
+      "O give thanks unto the Lord for He is good",
+      "For His mercy endureth forever, forever",
+      "O Praise the Lord all ye nations",
+      "Praise Him, all ye people ",
+      "For the merciful kindness is great towards us",
+      "And the truth of the Lord endureth forever",
+      "Praise Ye the Lord",
+      "",
+      "O  come let us sing unto the Lord",
+      "Let us make a joyful noise the Rock of our salvation",
+      "Let us come before His presence with thanksgiving",
+      "And make a joyful noise unto Him with psalms",
+      "For the Lord is a great God and a great King above all Gods",
+      "",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "O let the nations be glad and sing for joy",
+      "For thou shalt judge the people righteously ",
+      "And govern the nations upon earth ",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "",
+      "Praise Ye the Lord",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "O PRAISE THE LORD ALL YE NATION",
+    "fileName": "O Praise The Lord All Ye Nations.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 23,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 17
+      },
+      {
+        "line": 29,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 17
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:49:28.756Z"
+}

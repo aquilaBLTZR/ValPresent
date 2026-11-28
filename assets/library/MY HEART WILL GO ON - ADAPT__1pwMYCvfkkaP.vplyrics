@@ -1,0 +1,124 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MY HEART WILL GO ON - ADAPT",
+    "lines": [
+      "MY HEART WILL GO ON",
+      "(Adaptation)",
+      "",
+      "Every night in my heart",
+      "I sense You, I feel You,",
+      "That is how I know I go on",
+      "",
+      "Far across the distance",
+      "And spaces between us",
+      "You have come to close by my side",
+      "",
+      "At kung nasa panimdim",
+      "Nadarama ang 'Yong paggiliw",
+      "Kahit na 'di dumaing",
+      "Nalalaman Mo ang aking mga dinaramdam",
+      "",
+      "Salamat Hesus ko",
+      "Sa pagmamahal Mo",
+      "Maraming salamat sa 'Yo",
+      "",
+      "'Di mababayaran",
+      "Dakilang gawa Mo",
+      "Ganti ko'y awit ng puso",
+      "",
+      "At kung nasa panimdim",
+      "Nadarama ang 'Yong paggiliw",
+      "Kahit na 'di dumaing",
+      "Nalalaman Mo ang aking mga dinaramdam",
+      "",
+      "You're here, there's nothing I fear,",
+      "And I know that my heart will go on",
+      "We'll stay forever this way",
+      "I am safe in Your hands",
+      "And my heart will go on and on"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "MY HEART WILL GO ON - ADAPT",
+    "fileName": "My Heart Will Go On - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MY HEART WILL GO ON"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 13,
+        "text": "Nadarama ang 'Yong paggiliw"
+      },
+      {
+        "line": 19,
+        "text": "Maraming salamat sa 'Yo"
+      },
+      {
+        "line": 23,
+        "text": "Ganti ko'y awit ng puso"
+      },
+      {
+        "line": 26,
+        "text": "Nadarama ang 'Yong paggiliw"
+      },
+      {
+        "line": 30,
+        "text": "You're here, there's nothing I fear,"
+      },
+      {
+        "line": 32,
+        "text": "We'll stay forever this way"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:00:10.431Z"
+}

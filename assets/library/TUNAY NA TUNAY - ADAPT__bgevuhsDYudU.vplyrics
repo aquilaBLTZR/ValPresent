@@ -1,0 +1,129 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TUNAY NA TUNAY - ADAPT",
+    "lines": [
+      "TUNAY NA TUNAY",
+      "(Adaptation)",
+      "",
+      "I",
+      "Oh Dios, h'wag na sanang pansinin",
+      "Aking mga pagkukulang",
+      "Ang dungis ng puso samo'y linisin",
+      "Hesus, kahilinga'y pakinggan",
+      "Nais ko sana'y mapawi",
+      "Ang hirap at dusa na tinataglay...",
+      "",
+      "KORO ",
+      "Tunay na tunay pag-ibig Mo’y dalisay",
+      "Buhay Mo, Hesus ko ang naging puhunan",
+      "Ang maigaganti'y pagsuyo ring tunay",
+      "Sasambahin Ka magpakailanman",
+      "",
+      "II",
+      "Ama, kay buti Mo sa akin",
+      "Nadarama sa tuwina",
+      "Ang pagmamahal Mo’y hindi nagmamaliw",
+      "Ako ay nagpapasalamat",
+      "Iyong pinananatili sa aking tungkulin",
+      "Hesus kong liyag...",
+      "",
+      "KORO ",
+      "Tunay na tunay pag-ibig Mo’y dalisay",
+      "Buhay Mo, Hesus ko ang naging puhunan",
+      "Ang maigaganti'y pagsuyo ring tunay",
+      "Sasambahin Ka magpakailanman",
+      "",
+      "KORO ",
+      "Tunay na tunay pag-ibig Mo’y dalisay",
+      "Buhay Mo, Hesus ko ang naging puhunan",
+      "Ang maigaganti'y pagsuyo ring tunay",
+      "Sasambahin Ka magpakailanman",
+      "",
+      "Hanggang Paraiso’y aawitan..."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "TUNAY NA TUNAY - ADAPT",
+    "fileName": "Tunay na Tunay - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 38,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "TUNAY NA TUNAY"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 4,
+        "text": "I"
+      },
+      {
+        "line": 12,
+        "text": "KORO "
+      },
+      {
+        "line": 18,
+        "text": "II"
+      },
+      {
+        "line": 26,
+        "text": "KORO "
+      },
+      {
+        "line": 32,
+        "text": "KORO "
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:05.644Z"
+}

@@ -1,0 +1,166 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BANAL KA, O DIOS",
+    "lines": [
+      "BANAL KA, OH DIOS",
+      "Comp. by: Bong Rueda",
+      "Dec. 1999",
+      "",
+      "",
+      "I.",
+      "Magpakailan pa man aming papupurihan",
+      "At pararangalan ang banal Mong pangalan",
+      "Pagpapasalamat Ikaw ay aalayan",
+      "Pangako sa Iyo ng Iyong buong bayan",
+      "",
+      "II.",
+      "Magpakailan pa man ay aming sasambahin",
+      "'Di magmamaliw at Ika'y darakilain",
+      "Aalayan namin ng mga awitin",
+      "At 'di magwawakas Ikaw ay pupurihin",
+      "",
+      "Banal Ka, oh Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "III.",
+      "'Di masusuklian ang Iyong kabutihan",
+      "At tinawag kami sa 'Yong katotohanan",
+      "Pag-ibig Mo sa 'min ay walang hangganan",
+      "Kaya't nararapat naming pasalamatan",
+      "Banal Ka, oh Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "III.",
+      "'Di masusuklian ang Iyong kabutihan",
+      "At tinawag kami sa 'Yong katotohanan",
+      "Pag-ibig Mo sa 'min ay walang hangganan",
+      "Kaya't nararapat naming pasalamatan",
+      "Banal Ka, oh Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "III.",
+      "'Di masusuklian ang Iyong kabutihan",
+      "At tinawag kami sa 'Yong katotohanan",
+      "Pag-ibig Mo sa 'min ay walang hangganan",
+      "Kaya't nararapat naming pasalamatan",
+      "",
+      "Panata naming bayang hinirang Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "BANAL KA, O DIOS",
+    "fileName": "Banal Ka, O Dios.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 18,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 29,
+        "text": "(REPEAT CHORUS 2X)",
+        "chorusCopiesInserted": 2,
+        "lyricLinesInserted": 18
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "BANAL KA, OH DIOS"
+      },
+      {
+        "line": 6,
+        "text": "I."
+      },
+      {
+        "line": 12,
+        "text": "II."
+      },
+      {
+        "line": 24,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 14,
+        "text": "'Di magmamaliw at Ika'y darakilain"
+      },
+      {
+        "line": 16,
+        "text": "At 'di magwawakas Ikaw ay pupurihin"
+      },
+      {
+        "line": 25,
+        "text": "'Di masusuklian ang Iyong kabutihan"
+      },
+      {
+        "line": 26,
+        "text": "At tinawag kami sa 'Yong katotohanan"
+      },
+      {
+        "line": 27,
+        "text": "Pag-ibig Mo sa 'min ay walang hangganan"
+      },
+      {
+        "line": 28,
+        "text": "Kaya't nararapat naming pasalamatan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:04:55.411Z"
+}

@@ -1,0 +1,137 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PATNUBAY (CHOIR)",
+    "lines": [
+      "IKAW ANG PATNUBAY",
+      "",
+      "Magmula nang makilala Ka",
+      "Hesus buhay ay anong ganda",
+      "Ikaw ang S'yang naging dahilan",
+      "At umibig kaming wagas",
+      "",
+      "Aral Mo ay natimo",
+      "Sa puso nami't isipan",
+      "Nilinis sa kasalanan",
+      "Dinalisay kaming tunay",
+      "",
+      "Ngayo'y nahahanda nang sumunod sa 'Yo",
+      "Kaming abang lingkod ngayo'y naririto",
+      "Taglay sa puso ang pangako",
+      "Na sundin ang loob Mo",
+      "",
+      "Ikaw ang patnubay ng aming buhay",
+      "Aral Mong dalisay aming tinataglay",
+      "Nawa'y makasapit sa bayang banal",
+      "Doon ay magpupuri",
+      "Kaming walang hanggan",
+      "",
+      "Nawa'y makasapit sa bayang banal",
+      "Doon ay magpupuri",
+      "Kaming walang hanggan",
+      "",
+      "Amen",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "IKAW ANG PATNUBAY (CHOIR)",
+    "fileName": "Ikaw ang Patnubay.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "REFRAIN",
+        "type": "section heading"
+      },
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 25,
+        "text": "(INSTRUMENTAL)",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "IKAW ANG PATNUBAY"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Ikaw ang S'yang naging dahilan"
+      },
+      {
+        "line": 9,
+        "text": "Sa puso nami't isipan"
+      },
+      {
+        "line": 14,
+        "text": "Ngayo'y nahahanda nang sumunod sa 'Yo"
+      },
+      {
+        "line": 15,
+        "text": "Kaming abang lingkod ngayo'y naririto"
+      },
+      {
+        "line": 22,
+        "text": "Nawa'y makasapit sa bayang banal"
+      },
+      {
+        "line": 27,
+        "text": "Nawa'y makasapit sa bayang banal"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:08:48.569Z"
+}

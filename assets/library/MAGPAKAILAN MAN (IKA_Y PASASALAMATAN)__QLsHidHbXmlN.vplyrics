@@ -1,0 +1,179 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILAN MAN (IKA'Y PASASALAMATAN)",
+    "lines": [
+      "MAGPAKAILANMAN",
+      "",
+      "Salamat at tinawag Mo",
+      "Naawa sa katulad ko",
+      "Sa dati kong buhay ay 'Yong hinango",
+      "Kat'wiran ay ikinintal sa'king puso",
+      "",
+      "Hinahanap lagi Kita",
+      "Pagibig Mo'y nadarama",
+      "Oh kay sayang tunay kapag kapiling Ka",
+      "Matitiis lahat kung Ikaw ay kasama",
+      " ",
+      "Magpakailanman, Ika'y pasasalamatan",
+      "Magpakailanman, sasambahin ang 'Yong ngalan",
+      "Magpakailanman, Ikaw ay aawitan",
+      "Dahil kabuthan Mo ay magpakailanman",
+      "",
+      "Sana'y h'wag nang mawalay pa ",
+      "Alalayan sa tuwina",
+      "Tanging sa piling Mo lamang liligaya",
+      "Hamak na lingkod ay lingapin Mo, Ama",
+      "",
+      "Magpakailanman, Ika'y pasasalamatan",
+      "Magpakailanman, sasambahin ang 'Yong ngalan",
+      "Magpakailanman, Ikaw ay aawitan",
+      "Dahil kabuthan Mo ay magpakailanman",
+      "",
+      "Magpakailanman, Ika'y pasasalamatan",
+      "Magpakailanman, sasambahin ang 'Yong ngalan",
+      "Magpakailanman, Ikaw ay aawitan",
+      "Dahil kabuthan Mo ay magpakailanman",
+      "",
+      "Magpakailanman, Ika'y pasasalamatan",
+      "Magpakailanman, sasambahin ang 'Yong ngalan",
+      "Magpakailanman, Ikaw ay aawitan",
+      "Dahil kabuthan Mo ay magpakailanman",
+      "",
+      "At ang pagibig Mo'y magpakailanman",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGPAKAILAN MAN (IKA'Y PASASALAMATAN)",
+    "fileName": "Magpakailanman (Ika'y Pasasalamatan).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 13,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 36,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 42,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGPAKAILANMAN"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 5,
+        "text": "Sa dati kong buhay ay 'Yong hinango"
+      },
+      {
+        "line": 6,
+        "text": "Kat'wiran ay ikinintal sa'king puso"
+      },
+      {
+        "line": 9,
+        "text": "Pagibig Mo'y nadarama"
+      },
+      {
+        "line": 14,
+        "text": "Magpakailanman, Ika'y pasasalamatan"
+      },
+      {
+        "line": 15,
+        "text": "Magpakailanman, sasambahin ang 'Yong ngalan"
+      },
+      {
+        "line": 19,
+        "text": "Sana'y h'wag nang mawalay pa "
+      },
+      {
+        "line": 25,
+        "text": "Magpakailanman, Ika'y pasasalamatan"
+      },
+      {
+        "line": 26,
+        "text": "Magpakailanman, sasambahin ang 'Yong ngalan"
+      },
+      {
+        "line": 31,
+        "text": "Magpakailanman, Ika'y pasasalamatan"
+      },
+      {
+        "line": 32,
+        "text": "Magpakailanman, sasambahin ang 'Yong ngalan"
+      },
+      {
+        "line": 37,
+        "text": "Magpakailanman, Ika'y pasasalamatan"
+      },
+      {
+        "line": 38,
+        "text": "Magpakailanman, sasambahin ang 'Yong ngalan"
+      },
+      {
+        "line": 43,
+        "text": "At ang pagibig Mo'y magpakailanman"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:48:24.124Z"
+}

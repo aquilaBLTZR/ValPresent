@@ -1,0 +1,131 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "VOLTES 5 - ADAPT",
+    "lines": [
+      "VOLTES FIVE (BRETHREN VERSION)",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Bawat isa ngayon ay nahahanda",
+      "Upang makatulong sa Iglesia",
+      "Kami'y mag-aaral ng kat'wiran ni Kristo",
+      "At kami ay huhuli ng mga tao",
+      "",
+      "Ang mga taong masasama't bisyoso",
+      "Igagapos ng Evangelio",
+      "Kampon ng kadiliman (Babakahin naming lahat)",
+      "",
+      "Sundalo ni San Miguel",
+      "Siya'y Heneral namin (Arkanghel)",
+      "Sa aming pakikibaka",
+      "Siyang mangunguna",
+      "Hindi kami mabibigo",
+      "Sa tulong ni Kristo",
+      "",
+      "I",
+      "Kung maganap na ang aming pangarap",
+      "Ingatan Mo, Ama, kaming lahat",
+      "At sa lahat ng masasalungang hirap",
+      "Magtagumpay nawa kami hanggang wakas",
+      "",
+      "Ang mga taong masasama't bisyoso",
+      "Igagapos ng Evangelio",
+      "Kampon ng kadiliman (Babakahin naming lahat)",
+      "",
+      "Sundalo ni San Miguel",
+      "Siya'y Heneral namin (Arkanghel)",
+      "Sa aming pakikibaka",
+      "Siyang mangunguna",
+      "Hindi kami mabibigo",
+      "Sa tulong ni Kristo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "VOLTES 5 - ADAPT",
+    "fileName": "Voltes 5 - adapt (Brethren Version).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "REFRAIN 1",
+        "type": "section heading"
+      },
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "REFRAIN 1",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "VOLTES FIVE (BRETHREN VERSION)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 24,
+        "text": "I"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:15.108Z"
+}

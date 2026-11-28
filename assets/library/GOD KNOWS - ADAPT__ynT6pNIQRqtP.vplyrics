@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GOD KNOWS - ADAPT",
+    "lines": [
+      "Awit ng Sambahayan",
+      "SPBB Dec. 25-27, 2020",
+      "",
+      "God Knows (adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Nalalaman ng Ama",
+      "Ga'nong iniibig Kita",
+      "Mula sa walang hangga",
+      "Kahilingan Ko na",
+      "Magkaro'n ng kapatid",
+      "Na Aking ligaya",
+      "",
+      "Galak ng Aking puso",
+      "Nasa'y 'di nabigo",
+      "Nang tao'y likhain",
+      "Na makasuyo",
+      "Paraisong walang hanggan ",
+      "Makakapisan",
+      "",
+      "",
+      "Mula sa walang hangga",
+      "Kahilingan Ko na",
+      "Magkaro'n ng kapatid",
+      "Na Aking ligaya",
+      "",
+      "Galak ng Aking puso",
+      "Nasa'y 'di nabigo",
+      "Nang tao'y likhain",
+      "Na makasuyo",
+      "Paraisong walang hanggan ",
+      "Makakapisan",
+      "",
+      "Paraisong walang hanggan ",
+      "Kaligayahan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "GOD KNOWS - ADAPT",
+    "fileName": "God Knows - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 21,
+        "text": "(Instrumental)",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:05.783Z"
+}

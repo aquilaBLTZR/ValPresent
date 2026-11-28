@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMING AMANG LIYAG",
+    "lines": [
+      "AMING AMANG LIYAG",
+      "(AUGUST CELEBRANTS 2009)",
+      "",
+      "I.",
+      "Mula nang masilayan ang Iyong ilaw",
+      "Sa puso at isipan ay naging tanglaw",
+      "Nabago ang lahat pati ang pananaw",
+      "Iyong nilingap ang pusong nauuhaw",
+      "",
+      "II.",
+      "Ang bawat utos Mo'y nagsisilbing gabay",
+      "Sa bawat pagsubok na nagpapatibay",
+      "Pag-ibig Mo sa'min ang s'yang umaakay",
+      "Tungo sa landasin ng tunay na buhay",
+      "",
+      "Salamat, O Ama, sa awa Mo't habag",
+      "Nilunasan Mo ang pusong may bagabag",
+      "Upang sa kat'wiran ay 'di na lumabag",
+      "Nang sa'Yo'y mapisan aming Amang liyag",
+      "",
+      "III.",
+      "Natagpuan namin ang tunay na yaman",
+      "Higit sa ginto't pilak at karangalan",
+      "Sa'Yo nagmumula itong kabanalan",
+      "Ikaw ang S'yang Batong aming kaligtasan",
+      "",
+      "Salamat, O Ama, sa awa Mo't habag",
+      "Nilunasan Mo ang pusong may bagabag",
+      "Upang sa kat'wiran ay 'di na lumabag",
+      "Nang sa'Yo'y mapisan aming Amang liyag",
+      "",
+      "Ikaw ang aming pag-asa at kanlungan",
+      "Nang maging dapat sa buhay walang hanggan",
+      "",
+      "Salamat, O Ama, sa awa Mo't habag",
+      "Nilunasan Mo ang pusong may bagabag",
+      "Upang sa kat'wiran ay 'di na lumabag",
+      "Nang sa'Yo'y mapisan aming Amang liyag",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "AMING AMANG LIYAG",
+    "fileName": "Aming Amang Liyag.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 38,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "AMING AMANG LIYAG"
+      },
+      {
+        "line": 2,
+        "text": "(AUGUST CELEBRANTS 2009)"
+      },
+      {
+        "line": 4,
+        "text": "I."
+      },
+      {
+        "line": 10,
+        "text": "II."
+      },
+      {
+        "line": 22,
+        "text": "III."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:19.891Z"
+}

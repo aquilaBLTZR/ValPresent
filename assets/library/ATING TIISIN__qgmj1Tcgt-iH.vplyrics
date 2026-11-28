@@ -1,0 +1,150 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ATING TIISIN",
+    "lines": [
+      "Ating Tiisin",
+      "",
+      "Magkasama sana tayo",
+      "Saan mang dako pumunta",
+      "Walang manlalamig",
+      "Walang mang-iiwan",
+      "Maglingkod ng masaya",
+      "",
+      "Wala na sanang mawala pa",
+      "Sa ating pagsasama",
+      "Manatiling tapat sa aral ni Hesus",
+      "Pagka't Siya'y malapit na",
+      "",
+      " ",
+      "Atin ngang tiisin",
+      "Ang hirap na nadarama",
+      "Ating paglalakbay",
+      "sa mundong  ito'y pansamantala",
+      "Huwag kang manghina",
+      "Lumaban ka pagkat S'ya'y",
+      "Laging karamay",
+      "Si Hesus ay ating kasama",
+      " ",
+      "H'wag na sanang panghinaan",
+      "Ang hirap ay lulunasan",
+      "Idalangin sa 'ting Dios",
+      "S'ya ang ating lakas",
+      "At gagabay sa 'ting buhay",
+      "",
+      "Atin ngang tiisin",
+      "Ang hirap na nadarama",
+      "Ating paglalakbay",
+      "sa mundong  ito'y pansamantala",
+      "Huwag kang manghina",
+      "Lumaban ka pagkat S'ya'y",
+      "Laging karamay",
+      "Si Hesus ay ating kasama",
+      " ",
+      "Huwag kang manghina",
+      "Lumaban ka pagkat S'ya'y",
+      "Laging karamay",
+      "Si Hesus ay ating kasama",
+      "Si Hesus ay ating kasama",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ATING TIISIN",
+    "fileName": "Ating Tiisin.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": [
+      {
+        "line": 12,
+        "text": "Pagka't Siya'y malapit na"
+      },
+      {
+        "line": 19,
+        "text": "sa mundong  ito'y pansamantala"
+      },
+      {
+        "line": 21,
+        "text": "Lumaban ka pagkat S'ya'y"
+      },
+      {
+        "line": 25,
+        "text": "H'wag na sanang panghinaan"
+      },
+      {
+        "line": 28,
+        "text": "S'ya ang ating lakas"
+      },
+      {
+        "line": 35,
+        "text": "sa mundong  ito'y pansamantala"
+      },
+      {
+        "line": 37,
+        "text": "Lumaban ka pagkat S'ya'y"
+      },
+      {
+        "line": 43,
+        "text": "Lumaban ka pagkat S'ya'y"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:31:52.154Z"
+}

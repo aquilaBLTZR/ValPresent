@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KEEP THE FAITH",
+    "lines": [
+      "KEEP THE FAITH",
+      "Composed by Bro. Jensen Sobrejuanite",
+      "",
+      "Keep the faith, when trials get rough",
+      "Keep the faith, never give up",
+      "Keep the faith, trust in His love",
+      "Keep the faith, there’s hope in our God",
+      "",
+      "Keep the faith, God’s love is great",
+      "His love will never fade",
+      "Keep the faith, for God is great",
+      "With hope and love, keep the faith",
+      "",
+      "Keep the faith, the faith of Jesus",
+      "Keep the faith, He gave His life for us",
+      "Keep the faith, victory awaits",
+      "Only if we keep Jesus’ faith",
+      "",
+      "Keep the faith, God’s love is great",
+      "His love will never fade",
+      "Keep the faith, for God is great",
+      "With hope and love, keep the faith",
+      "",
+      "",
+      "Keep the faith, for God is great",
+      "With hope and love",
+      "With hope and love",
+      "With hope and love",
+      "Keep Jesus’ faith"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KEEP THE FAITH",
+    "fileName": "Keep the Faith.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 24,
+        "text": "Instrumental",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KEEP THE FAITH"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:44:13.107Z"
+}

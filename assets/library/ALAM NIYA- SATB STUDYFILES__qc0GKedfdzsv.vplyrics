@@ -1,0 +1,124 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAM NIYA- SATB STUDYFILES",
+    "lines": [
+      "Alam Niya",
+      "",
+      "Kuya Daniel Razon",
+      "OCTOBER 28, 2020",
+      "",
+      "Kung sa puso mo ay hindi maiwasan",
+      "Ang pagdalaw nitong mga kalungkutan",
+      "Iyong alalahaning may Amang nagmamahal",
+      "Laging nakamasid, laging nakabantay",
+      "",
+      "H'wag kang mabalisa sa anumang bagay",
+      "Sa Ama'y ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "Siyang magiingat ng puso't isipan",
+      "",
+      "H'wag padadaig kahit nalulumbay",
+      "Ang pag-asang taglay ay iyong ingatan",
+      "Ang dalisay na aral iyong panghawakan",
+      "Ikaw ay may Dios na madadaingan",
+      "",
+      "H'wag kang mabalisa sa anumang bagay",
+      "Sa Ama'y ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "Siyang magiingat ng puso't isipan",
+      "",
+      "Iyong ilagak ang pagtitiwala",
+      "Sa Kan’ya kumapit, Siya ang gagawa",
+      "Kung ika'y nangangamba at puso'y nanghihina",
+      "Kan’yang nalalaman ang iyong pagluha",
+      "",
+      "Chorus (2x)",
+      "H'wag kang mabalisa sa anumang bagay",
+      "Sa Ama'y ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "'Pagka'y Siyang magiingat ng puso't isipan",
+      "",
+      "Ang Dios ay pagibig, lubhang mapagmahal",
+      "Ang ‘di mo masabi'y Siya ang may alam"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ALAM NIYA- SATB STUDYFILES",
+    "fileName": "Alam Niya - Lyrics.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 11,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 28,
+        "text": "Bridge",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 4,
+        "text": "OCTOBER 28, 2020"
+      },
+      {
+        "line": 34,
+        "text": "Chorus (2x)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:03:47.152Z"
+}

@@ -1,0 +1,143 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN NATIN SYA (EXTENDED VERSION)",
+    "lines": [
+      "Purihin Natin S'ya",
+      "",
+      "I",
+      "Oh anong saya ng nararamdaman",
+      "Pagkat sumapit na ang takdang",
+      "Karawan bawat sandali ay makulay",
+      "Punong-puno ng pag-asa't buhay",
+      "",
+      "II",
+      "Ito ang araw na ating pagaalay",
+      "Ng pasasalamat sa Dios amang buhay",
+      "Tungkulin na magpakailanman",
+      "Papurihan ka at parangalan",
+      "",
+      "KORO:",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin",
+      "Wagas na pagibig sa kanya ay Ialay",
+      "Nating lingkod  magpakailanman",
+      "",
+      "III",
+      "Sa araw na ito ay ipagdiriwang ",
+      "At pararangalan banal mong pangalan",
+      "Hirap ay hindi alintana",
+      "Pagkat sapat kapiling ang Ama",
+      "",
+      "Tayo'y magkaisa at magsama-sama",
+      "Ibandila aral katuwiran Niya ",
+      "",
+      "KORO:",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin ",
+      "Wagas na pagibig sa kanya ay Ialay",
+      "Nating lingkod magpakailanman",
+      "",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin ",
+      "Wagas na pagibig sa kanya ay Ialay",
+      "Naming lingkod magpakailanman",
+      "\t\t",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin",
+      "Wagas na pagibig sa kanya ay Ialay",
+      "Naming lingkod na magpakailanman",
+      "Naming lingkod na magpakailanman",
+      "Naming lingkod na magpakailanman",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "PURIHIN NATIN SYA (EXTENDED VERSION)",
+    "fileName": "Purihin Natin S'ya EXT.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 27,
+        "text": "Bridge:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 9,
+        "text": "II"
+      },
+      {
+        "line": 15,
+        "text": "KORO:"
+      },
+      {
+        "line": 21,
+        "text": "III"
+      },
+      {
+        "line": 31,
+        "text": "KORO:"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "Purihin Natin S'ya"
+      },
+      {
+        "line": 7,
+        "text": "Punong-puno ng pag-asa't buhay"
+      },
+      {
+        "line": 28,
+        "text": "Tayo'y magkaisa at magsama-sama"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:16:11.024Z"
+}

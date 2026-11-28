@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KNEEL DOWN AND PRAY",
+    "lines": [
+      "KNEEL DOWN AND PRAY",
+      "",
+      "When you’re feeling so low",
+      "And tears overflow",
+      "When there’s nothing you hear",
+      "And things are unclear",
+      "When you can’t seem to stand And no one’s around",
+      "And when it looks like everyone is gone ",
+      "",
+      "Kneel down and pray ",
+      "‘Coz He’s always there",
+      "He knows your heart  ",
+      "Don’t go astray",
+      "So, kneel down and pray ",
+      "‘Coz He always cares",
+      "Never lose hope  ",
+      "He´ll show you the way",
+      "Just kneel down and pray ",
+      "",
+      "When you’re feeling so tired  ",
+      "With fears you can’t hide",
+      "When strength becomes scarce,",
+      "And weaknesses abound",
+      "When there’s no place to go ",
+      "And wind doesn’t seem to blow",
+      "Beyond the clouds, there´s something you should know ",
+      "",
+      "When no one else can understand",
+      "When all the smiles turned into frown",
+      "When the right words to say cannot be found",
+      "And when your world is crushing down"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KNEEL DOWN AND PRAY",
+    "fileName": "KNEEL DOWN AND PRAY.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Verse 1",
+        "type": "section heading"
+      },
+      {
+        "line": 11,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 22,
+        "text": "Verse 2",
+        "type": "section heading"
+      },
+      {
+        "line": 31,
+        "text": "Bridge",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KNEEL DOWN AND PRAY"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:44:42.158Z"
+}

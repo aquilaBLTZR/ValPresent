@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG TANGI KONG PAGIBIG - ADAPT",
+    "lines": [
+      "ANG TANGI KONG PAG-IBIG",
+      "(Adaptation)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "I",
+      "Ang tangi kong pag-ibig",
+      "Ay Ikaw lamang",
+      "Sa puso'y iingatang",
+      "Wagas at tunay",
+      "",
+      "II",
+      "Hindi ko lilimutin",
+      "Magpakailan pa man",
+      "Oh Hesus kong ligaya",
+      "Ng aking buhay",
+      "",
+      "Nangangakong magtitiis",
+      "Ng kalungkutan",
+      "Ang buhay man ay magsakit",
+      "Kahit pumanaw",
+      "Pagbalik Mo sinta'y,",
+      "aking hinihintay",
+      "Upang Ika'y makapiling",
+      "Habang buhay",
+      "",
+      "",
+      "II",
+      "Hindi ko lilimutin",
+      "Magpakailan pa man",
+      "Oh Hesus kong ligaya",
+      "Ng aking buhay",
+      "",
+      "Nangangakong magtitiis",
+      "Ng kalungkutan",
+      "Ang buhay man ay magsakit",
+      "Kahit pumanaw",
+      "Pagbalik Mo sinta'y,",
+      "aking hinihintay",
+      "Upang Ika'y makapiling",
+      "Habang buhay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "ANG TANGI KONG PAGIBIG - ADAPT",
+    "fileName": "Ang Tangi Kong Pagibig - adapt.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "Instrumental",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG TANGI KONG PAG-IBIG"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)"
+      },
+      {
+        "line": 5,
+        "text": "I"
+      },
+      {
+        "line": 11,
+        "text": "II"
+      },
+      {
+        "line": 29,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:58:25.510Z"
+}

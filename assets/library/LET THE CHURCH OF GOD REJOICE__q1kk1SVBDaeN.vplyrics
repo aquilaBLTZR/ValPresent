@@ -1,0 +1,134 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LET THE CHURCH OF GOD REJOICE",
+    "lines": [
+      "LET THE CHURCH OF GOD, REJOICE",
+      "",
+      "Let the Church of God rejoice",
+      "and come before the Lord,",
+      "with gladness and thanksgiving,",
+      "His greatness be adore,",
+      "Proclaim His loving kindness",
+      "with one triumphant voice,",
+      "with songs of joy and praises,",
+      "we'll sing forevermore",
+      "",
+      "Come and gather now in His Name",
+      "Bearing the torch of glorious flame",
+      "Bringing salvation without shame",
+      "His words and greatness be proclaim",
+      "",
+      "Let the Church of God rejoice",
+      "and come before the Lord,",
+      "with gladness and thanksgiving,",
+      "His greatness be adore,",
+      "Proclaim His loving kindness",
+      "with one triumphant voice,",
+      "with songs of joy and praises,",
+      "we'll sing forevermore",
+      "",
+      "",
+      "Give thanks to our King all you lands",
+      "in righteous ways, things He has done",
+      "Let his light shine to all of man",
+      "Follow the will of His command. ",
+      "",
+      "Let the Church of God rejoice",
+      "and come before the Lord,",
+      "with gladness and thanksgiving,",
+      "His greatness be adore,",
+      "Proclaim His loving kindness",
+      "with one triumphant voice,",
+      "with songs of joy and praises,",
+      "we'll sing forevermore",
+      "",
+      "",
+      "Aleluiah (7x)",
+      "Forever and ever",
+      "Amen."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "LET THE CHURCH OF GOD REJOICE",
+    "fileName": "Let The Church of God Rejoice.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 3,
+        "text": "Chorus:",
+        "type": "section heading"
+      },
+      {
+        "line": 13,
+        "text": "1.",
+        "type": "numbered verse label"
+      },
+      {
+        "line": 21,
+        "text": "2.",
+        "type": "numbered verse label"
+      },
+      {
+        "line": 29,
+        "text": "Coda:",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 19,
+        "text": "Repeat Chorus:",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      },
+      {
+        "line": 27,
+        "text": "Repeat Chorus",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:10:25.930Z"
+}

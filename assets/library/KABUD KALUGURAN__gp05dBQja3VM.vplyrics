@@ -1,0 +1,230 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABUD KALUGURAN",
+    "lines": [
+      "KABUD KALUGURAN",
+      "(ONLY LOVE)",
+      "",
+      "Atin ku king bie ku kabud kaluguran",
+      "(In my life, I have my only love)",
+      "",
+      "Lalapu king pusu, igit kenupaman",
+      "(overflowing in my heart, more than anyone)",
+      "",
+      "Ya ing luguran ku at kanakung suywan",
+      "(He is the One I will love and serve)",
+      "",
+      "Pangakung matibe anggang kamatayan",
+      "(My staunch promise until death)",
+      "",
+      "",
+      "Ing tapat kung pusu makasadya Kea",
+      "(My faithful heart is prepared for Him)",
+      "",
+      "King busal ning sakit at pamibabata",
+      "(In the midst of hardships and sufferings)",
+      "",
+      "Ing eku arapat ing gumulut Kea",
+      "(I can never turn my back on Him)",
+      "",
+      "Angga king mapatlud ing kakung inawa",
+      "(Until my last breath)",
+      "",
+      "",
+      "Ing kaluguran ku, I Hesus a Banal",
+      "(My love is Jesus the Holy One)",
+      "",
+      "Ya ing suluge ning kakung kabiyayan",
+      "(He is the light of my life)",
+      "",
+      "King masakit kung bie ya ing kapanayan",
+      "(He is my hope through all the hardships)",
+      "",
+      "Patnube ning pusu king karalumduman",
+      "(The guide of my heart against darkness)",
+      "",
+      "",
+      "At nung datang yaman iting kamatayan",
+      "(And even when death comes)",
+      "",
+      "At ing kawakasan ning metusikluban",
+      "(And the end of the world)",
+      "",
+      "O Hesus ing tune kung kapanaligan",
+      "(Jesus is my true hope)",
+      "",
+      "Iyabe muku king Kekang kayarian",
+      "(Take me with You in Your kingdom)",
+      "",
+      "",
+      "Ing kaluguran ku, I Hesus a Banal",
+      "(My love is Jesus the Holy One)",
+      "",
+      "Ya ing suluge ning kakung kabiyayan",
+      "(He is the light of my life)",
+      "",
+      "King masakit kung bie ya ing kapanayan",
+      "(He is my hope through all the hardships)",
+      "",
+      "Patnube ning pusu king karalumduman",
+      "(The guide of my heart against darkness)",
+      "",
+      "",
+      "Patnube ning pusu king karalumduman",
+      "(The guide of my heart against darkness)",
+      "",
+      "Kabud kaluguran",
+      "(Only Love)",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "KABUD KALUGURAN",
+    "fileName": "Kabud Kaluguran.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KABUD KALUGURAN"
+      },
+      {
+        "line": 2,
+        "text": "(ONLY LOVE)"
+      },
+      {
+        "line": 5,
+        "text": "(In my life, I have my only love)"
+      },
+      {
+        "line": 8,
+        "text": "(overflowing in my heart, more than anyone)"
+      },
+      {
+        "line": 11,
+        "text": "(He is the One I will love and serve)"
+      },
+      {
+        "line": 14,
+        "text": "(My staunch promise until death)"
+      },
+      {
+        "line": 18,
+        "text": "(My faithful heart is prepared for Him)"
+      },
+      {
+        "line": 21,
+        "text": "(In the midst of hardships and sufferings)"
+      },
+      {
+        "line": 24,
+        "text": "(I can never turn my back on Him)"
+      },
+      {
+        "line": 27,
+        "text": "(Until my last breath)"
+      },
+      {
+        "line": 31,
+        "text": "(My love is Jesus the Holy One)"
+      },
+      {
+        "line": 34,
+        "text": "(He is the light of my life)"
+      },
+      {
+        "line": 37,
+        "text": "(He is my hope through all the hardships)"
+      },
+      {
+        "line": 40,
+        "text": "(The guide of my heart against darkness)"
+      },
+      {
+        "line": 44,
+        "text": "(And even when death comes)"
+      },
+      {
+        "line": 47,
+        "text": "(And the end of the world)"
+      },
+      {
+        "line": 50,
+        "text": "(Jesus is my true hope)"
+      },
+      {
+        "line": 53,
+        "text": "(Take me with You in Your kingdom)"
+      },
+      {
+        "line": 57,
+        "text": "(My love is Jesus the Holy One)"
+      },
+      {
+        "line": 60,
+        "text": "(He is the light of my life)"
+      },
+      {
+        "line": 63,
+        "text": "(He is my hope through all the hardships)"
+      },
+      {
+        "line": 66,
+        "text": "(The guide of my heart against darkness)"
+      },
+      {
+        "line": 70,
+        "text": "(The guide of my heart against darkness)"
+      },
+      {
+        "line": 73,
+        "text": "(Only Love)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:42:40.326Z"
+}

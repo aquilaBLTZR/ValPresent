@@ -1,0 +1,171 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING SA'YO",
+    "lines": [
+      "TANGING SA 'YO",
+      "Comp. by: Bro. Bong Rueda",
+      "June 1995",
+      "",
+      "I.",
+      "Pinawi ang lumbay",
+      "Sa puso kong ito",
+      "Nagdulot ng tuwa",
+      "Sa madlang siphayo",
+      "Buhat nang Kita'y makilala",
+      "Ang buhay ko'y naging sakdal",
+      "Nang tanggapin ang 'Yong aral",
+      "",
+      "II.",
+      "Kahit na 'di dapat",
+      "Sa Iyong harapan",
+      "Inari Mong lingkod",
+      "Sa 'Yong kabanalan",
+      "Kahit na mayro'ng pagkukulang",
+      "Ako'y Iyong kinalugdan",
+      "Nang sumunod sa kat'wiran",
+      "",
+      "Patawarin sa madlang kasalanan",
+      "Alalayan ang bawat paghakbang",
+      "Sapagkat mayro'ng kahinaan",
+      "Sa tukso ay 'Yong ingatan",
+      "",
+      "Ang buhay ay iniaalay sa 'Yo",
+      "Hanggang wakas hindi maglililo",
+      "Kahit na magalit ang mundo",
+      "Pag-ibig ko'y tanging sa 'Yo",
+      "Patawarin sa madlang kasalanan",
+      "Alalayan ang bawat paghakbang",
+      "Sapagkat mayro'ng kahinaan",
+      "Sa tukso ay 'Yong ingatan",
+      "",
+      "Ang buhay ay iniaalay sa 'Yo",
+      "Hanggang wakas hindi maglililo",
+      "Kahit na magalit ang mundo",
+      "Pag-ibig ko'y tanging sa 'Yo",
+      "",
+      "Tanging sa 'Yo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "TANGING SA'YO",
+    "fileName": "Tanging Sa 'Yo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 23,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 35,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 33,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 8
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 14,
+        "text": "II."
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 1,
+        "text": "TANGING SA 'YO"
+      },
+      {
+        "line": 10,
+        "text": "Buhat nang Kita'y makilala"
+      },
+      {
+        "line": 11,
+        "text": "Ang buhay ko'y naging sakdal"
+      },
+      {
+        "line": 12,
+        "text": "Nang tanggapin ang 'Yong aral"
+      },
+      {
+        "line": 15,
+        "text": "Kahit na 'di dapat"
+      },
+      {
+        "line": 18,
+        "text": "Sa 'Yong kabanalan"
+      },
+      {
+        "line": 20,
+        "text": "Ako'y Iyong kinalugdan"
+      },
+      {
+        "line": 27,
+        "text": "Sa tukso ay 'Yong ingatan"
+      },
+      {
+        "line": 29,
+        "text": "Ang buhay ay iniaalay sa 'Yo"
+      },
+      {
+        "line": 32,
+        "text": "Pag-ibig ko'y tanging sa 'Yo"
+      },
+      {
+        "line": 36,
+        "text": "Tanging sa 'Yo"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:54:38.734Z"
+}

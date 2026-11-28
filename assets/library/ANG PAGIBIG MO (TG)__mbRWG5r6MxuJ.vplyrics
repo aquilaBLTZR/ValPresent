@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PAGIBIG MO (TG)",
+    "lines": [
+      "ANG PAGIBIG MO",
+      "",
+      "Isang buong taon ang muling nagdaan",
+      "Salamat sa lahat ng Iyong pagmamahal",
+      "",
+      "I. ",
+      "Bawat sandali ng aking buhay",
+      "Punung-puno ng 'Yong kahabagan",
+      "At kung ako ma'y laging nagkukulang",
+      "Sagana ang awa't kabutihan",
+      "",
+      "Ang pagibig Mo ay nararamdaman",
+      "Sa bawat paglubog at pagsikat ng araw ",
+      "At sa buong taon na muling nagdaan",
+      "Salamat sa lahat ng Iyong pagmamahal",
+      "",
+      "II",
+      "Ako ay walang maitutumbas",
+      "Sa pagtitiis Mo't pagliligtas",
+      "Nawa'y tanggapin pagpapasalamat",
+      "Inaaalay sa 'Yo isip, puso't lakas",
+      "",
+      "Ang pagibig Mo ay nararamdaman",
+      "Sa bawat paglubog at pagsikat ng araw ",
+      "At sa buong taon na muling nagdaan",
+      "Salamat sa lahat ng Iyong pagmamahal",
+      "",
+      "kahit na Ika'y napapalumbay ",
+      "Inuunawa ang kahinaan",
+      "",
+      "Ang pagibig Mo ay nararamdaman",
+      "Sa bawat paglubog at pagsikat ng araw ",
+      "At sa buong taon na muling nagdaan",
+      "Salamat sa lahat ng Iyong pagmamahal",
+      "",
+      "Salamat sa isang taon na nagdaan",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ANG PAGIBIG MO (TG)",
+    "fileName": "Ang Pagibig Mo.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 12,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 24,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 30,
+        "text": "BRIDGE ",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "Chorus",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ANG PAGIBIG MO"
+      },
+      {
+        "line": 6,
+        "text": "I. "
+      },
+      {
+        "line": 18,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:31:31.007Z"
+}

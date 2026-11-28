@@ -1,0 +1,154 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IN THIS JOURNEY",
+    "lines": [
+      "IN THIS JOURNEY",
+      "",
+      "Like a wave in the sea",
+      "Like the weeds in the field",
+      "Driven by the wind",
+      "Never knew where I should be",
+      "",
+      "Then You came and took my hand",
+      "Like a father to his child",
+      "In every step of the way",
+      "You are here by my side",
+      "",
+      "No words can say how great You are, O God",
+      "",
+      "For day by day, I travel in this journey",
+      "You walk me through and give rest to my soul",
+      "Singing praises in eternity ",
+      "My heart and soul desires to be",
+      "My destiny in this journey ",
+      "",
+      "Didn't know where to stand",
+      "On this hungry land",
+      "For everywhere I find",
+      "People walking blind",
+      "",
+      "If they only realize",
+      "Just how much You care",
+      "They would gather here",
+      "To serve You Lord, our Dear",
+      "",
+      "And feel the power, Your words have to reveal",
+      "",
+      "For day by day, I travel in this journey",
+      "You walk me through and give rest to my soul",
+      "Singing praises in eternity ",
+      "My heart and soul desires to be",
+      "My destiny in this journey ",
+      "",
+      "Of many billion people in the dark and troubled world",
+      "You make us see Your mysteries unfold",
+      "Now we praise You in the east",
+      "All the way to where the sun sets",
+      "Your righteousness let all the nations see",
+      "",
+      "For day by day, I travel in this journey",
+      "You walk me through and give rest to my soul",
+      "Singing praises in eternity ",
+      "My heart and soul desires to be",
+      "My destiny in this journey",
+      "",
+      "Singing praises in eternity ",
+      "My heart and soul desires to be",
+      "My destiny in this journey",
+      "",
+      "My destiny in this journey",
+      "Lord guide me",
+      "In this journey",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "IN THIS JOURNEY",
+    "fileName": "In This Journey.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 15,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 34,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 41,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 48,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 59,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "IN THIS JOURNEY"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:39:33.480Z"
+}

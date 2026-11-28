@@ -1,0 +1,100 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILANG DIOS",
+    "lines": [
+      "DAKILANG DIOS",
+      "",
+      "Purihin Kang walang hanggan",
+      "Luwalhatiin ang pangalan",
+      "Sasambahin iibigin",
+      "Pasasalamat ay sa Iyo pa rin",
+      "",
+      "Pupurihan Ka Aleluya",
+      "Luwalhatiin Mo sana",
+      "",
+      "Karangalan sa Iyo Ama",
+      "Ikaw ang Alpha at Omega",
+      "Ang simula at ang wakas",
+      "Pangalan Mo ang malalabing lakas",
+      "",
+      "Pupurihan Ka Aleluya",
+      "Luwalhatiin Mo sana",
+      "",
+      "Pagibig na Iyong taglay",
+      "Mga katwiran Mong dalisay",
+      "Pagibig Mong walang hanggan",
+      "Banal banal sa Kaitaasan",
+      "",
+      "Pupurihan Ka Aleluya",
+      "Luwalhatiin Mo sana",
+      "",
+      "Kadakilaan Mo Ama",
+      "Lakas, buhay aming pag-asa",
+      "Nagiisang Dios Ama",
+      "Pag-asa ng aming kaluluwa",
+      "",
+      "A--MEN.... A...MEN...",
+      "",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "DAKILANG DIOS",
+    "fileName": "Dakilang Dios.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "DAKILANG DIOS"
+      },
+      {
+        "line": 32,
+        "text": "A--MEN.... A...MEN..."
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T13:05:18.140Z"
+}

@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILAN PA MAN (PARANG KAILAN LANG)",
+    "lines": [
+      "MAGPAKAILAN PA MAN",
+      "(Parang Kailan Lang)",
+      "",
+      "Parang kailan lang ng kami'y tawagin Mo",
+      "Nang Ikaw ay tanggapin kami'y nagbago",
+      "Nabihis ang puso nitong katwiran Mo",
+      "'Di magwawakas ang ligayang natamo",
+      "",
+      "Aming dalangin na sana'y Iyong dinggin",
+      "Sa sala't pagkukulang ay patawarin",
+      "Upang kami'y maging dapat sa 'Yong piling",
+      "Iyong linisin ang awa Mo'y pakamtin",
+      "",
+      "Salamat Ama ng magpakailanpaman",
+      "Sa pagibig Mo na aming nasumpungan",
+      "Hidi magmamaliw ang 'Yong katapatan",
+      "Pagka't pagibig Mo ay walang hangganan",
+      "",
+      "Tanging sa Iyo magpakailan kailanman",
+      "Ang nais nami'y Ikaw ay paglingkuran",
+      "Hiling namin Ama sana ay samahan",
+      "Nang ang tagumpay ay amin ngang makamtan",
+      "",
+      "Salamat Ama ng magpakailanpaman",
+      "Sa pagibig Mo na aming nasumpungan",
+      "Hidi magmamaliw ang 'Yong katapatan",
+      "Pagka't pagibig Mo ay walang hangganan",
+      "",
+      "'Wag na sanang mawalay pa sa 'Yo sinta",
+      "Tulungan Mo itong puso sa tuwina",
+      "",
+      "Salamat Ama ng magpakailanpaman",
+      "Sa pagibig Mo na aming nasumpungan",
+      "Hidi magmamaliw ang 'Yong katapatan",
+      "Pagka't pagibig Mo ay walang hangganan",
+      "",
+      "Ooh...",
+      "",
+      "Purihin Ka Ama...",
+      "ng magpakailan pa man..."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "MAGPAKAILAN PA MAN (PARANG KAILAN LANG)",
+    "fileName": "Magpakailan Pa Man (Parang Kailan lang).txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "MAGPAKAILAN PA MAN"
+      },
+      {
+        "line": 2,
+        "text": "(Parang Kailan Lang)"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:48:28.279Z"
+}

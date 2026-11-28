@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HILING NG PUSO (TG)",
+    "lines": [
+      "HILING NG PUSO",
+      "",
+      "Hiling ng puso ko",
+      "Sana'y pakinggan Mo",
+      "Linisin ang karumihan",
+      "Patawad ang aking dasal",
+      "Tulungan sa kahinaan",
+      "Sa tuwina ay samahan",
+      "Upang Ika'y makapiling ",
+      "Hanggang sa magpakailanman",
+      "",
+      "Kung minsan ay tila 'di makayanan",
+      "Ang hirap na dala-dala nitong abang kalooban",
+      "Lalo na't kung sa tungkulin",
+      "Tila laging nagkukulang",
+      "Tanging pag-asa ay Ikaw",
+      "Ang awa Mo'y walang hanggan",
+      "",
+      "Salamat sa Iyo, Ama",
+      "Sa lahat ng kabutihan Mo",
+      "Aming nadarama wagas Mong pagsinta",
+      "Hindi kayang matumbasan",
+      "Walang hanggang pagmamahal",
+      "Nawa'y marapatin pasalamat naming nakayanan",
+      "",
+      "'Di makagagawa kapag Ika'y wala",
+      "Buhay ay may kabuluhan sa piling Mo, Amang banal",
+      "Pag-ibig Mong ibinigay wala ng makakapantay",
+      "Kay buti Mo, Panginoon, papuri sa Iyo'y alay",
+      "",
+      "Salamat sa Iyo, Ama",
+      "Sa lahat ng kabutihan Mo",
+      "Aming nadarama wagas Mong pagsinta",
+      "Hindi kayang matumbasan",
+      "Walang hanggang pagmamahal",
+      "Nawa'y marapatin pasalamat naming nakayanan",
+      "",
+      "Sa puso ay sinasamba",
+      "Damdamin ay anong saya",
+      "Nag-uumapay na galak dahil kasama Ka",
+      "O aming Sinta",
+      "",
+      "Salamat sa Iyo, Ama",
+      "Sa lahat ng kabutihan Mo",
+      "Aming nadarama wagas Mong pagsinta",
+      "Hindi kayang matumbasan",
+      "Walang hanggang pagmamahal",
+      "Nawa'y marapatin pasalamat naming nakayanan",
+      "",
+      "Hiling nitong puso",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "HILING NG PUSO (TG)",
+    "fileName": "Hiling ng Puso.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 19,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 46,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 54,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "HILING NG PUSO"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:37:36.603Z"
+}

@@ -1,0 +1,185 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KILLING ME SOFTLY - ADAPT (KAY GANDA NG KANYANG TINIG)",
+    "lines": [
+      "KAY GANDA NG KANYANG TINIG",
+      "(Tune: KILLING ME SOFTLY)",
+      "",
+      "Kay ganda ng Kanyang tinig",
+      "Nang Siya’y aking marinig",
+      "Ang puso ko ay umibig sa Kanyang tinig",
+      "Sa himig, sa bawat titik",
+      "Sa puso ay pumipintig, Pag-ibig...",
+      "",
+      "I",
+      "Naghahanap ang puso laging nalulumbay",
+      "Pagal sa kasamaa’t mga kalayawan",
+      "Nang Siya ay mapakinggan ay naligayahan.",
+      "Kay ganda ng Kanyang tinig",
+      "Nang Siya’y aking marinig",
+      "Ang puso ko ay umibig sa Kanyang tinig",
+      "Sa himig, sa bawat titik",
+      "Sa puso ay pumipintig, Pag-ibig...",
+      "",
+      "I",
+      "Naghahanap ang puso laging nalulumbay",
+      "Pagal sa kasamaa’t mga kalayawan",
+      "Nang Siya ay mapakinggan ay naligayahan.",
+      "",
+      "II",
+      "Ito pala’y pagtawag Nyaring aking liyag",
+      "Kaya’t aking hinanap pag-ibig  Niyang wagas",
+      "Sa mga dating landas Kanyang mga yapak.",
+      "Kay ganda ng Kanyang tinig",
+      "Nang Siya’y aking marinig",
+      "Ang puso ko ay umibig sa Kanyang tinig",
+      "Sa himig, sa bawat titik",
+      "Sa puso ay pumipintig, Pag-ibig...",
+      "",
+      "I",
+      "Naghahanap ang puso laging nalulumbay",
+      "Pagal sa kasamaa’t mga kalayawan",
+      "Nang Siya ay mapakinggan ay naligayahan.",
+      "",
+      "III",
+      "Siya ngayon  ay kapiling wala ng panimdim",
+      "Tinig na napakinggan sa puso’y natanim",
+      "Dalisay ang katwiran di mapapantayan.",
+      "Kay ganda ng Kanyang tinig",
+      "Nang Siya’y aking marinig",
+      "Ang puso ko ay umibig sa Kanyang tinig",
+      "Sa himig, sa bawat titik",
+      "Sa puso ay pumipintig, Pag-ibig...",
+      "",
+      "I",
+      "Naghahanap ang puso laging nalulumbay",
+      "Pagal sa kasamaa’t mga kalayawan",
+      "Nang Siya ay mapakinggan ay naligayahan.",
+      "",
+      "La , la, la, .....",
+      "Kay ganda ng Kanyang tinig",
+      "Nang Siya’y aking marinig",
+      "Ang puso ko ay umibig sa Kanyang tinig",
+      "Sa himig, sa bawat titik",
+      "Sa puso ay pumipintig, Pag-ibig...",
+      "",
+      "I",
+      "Naghahanap ang puso laging nalulumbay",
+      "Pagal sa kasamaa’t mga kalayawan",
+      "Nang Siya ay mapakinggan ay naligayahan.",
+      "",
+      "Hesus , tinig Mo",
+      "Oh tunay na kay ganda",
+      "Ang puso ko ay umibig sa Kaniyang tinig",
+      "Sa himig sa bawat titik",
+      "Sa puso ay pumipintig, Pag-ibig",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ADAPTATION SONGS",
+    "location": "TG ADAPTATION SONGS",
+    "indexTitle": "KILLING ME SOFTLY - ADAPT (KAY GANDA NG KANYANG TINIG)",
+    "fileName": "Killing Me Softly - adapt (Kay Ganda Ng Kanyang Tinig).txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 4,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 32,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 15,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      },
+      {
+        "line": 21,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      },
+      {
+        "line": 27,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      },
+      {
+        "line": 30,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "KAY GANDA NG KANYANG TINIG"
+      },
+      {
+        "line": 2,
+        "text": "(Tune: KILLING ME SOFTLY)"
+      },
+      {
+        "line": 11,
+        "text": "I"
+      },
+      {
+        "line": 17,
+        "text": "II"
+      },
+      {
+        "line": 23,
+        "text": "III"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:59:49.199Z"
+}

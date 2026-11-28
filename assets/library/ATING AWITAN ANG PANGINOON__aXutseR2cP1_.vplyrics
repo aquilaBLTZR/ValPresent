@@ -1,0 +1,223 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ATING AWITAN ANG PANGINOON",
+    "lines": [
+      "ATING AWITAN ANG PANGINOON",
+      "Comp. by: Bong Rueda",
+      "Aug. 1996",
+      "",
+      "I.",
+      "D9\t       A/D\t      G/B   \tA/D",
+      "Ating purihin ang ngalan N'yang banal",
+      "D9\t        A/D\tG/B\tA/D",
+      "Pagkat dakila Kanyang pagmamahal",
+      "Bm\t\tDM7",
+      "Pagkat S'ya lamang ang tanging sandigan",
+      "Bm7\t\tF#m",
+      "At moog nating maaasahan",
+      "Esus\t          Asus",
+      "Sa buhay mo at buhay ko",
+      "",
+      "D9 - A/D  G/D ' A/D",
+      "Aleluia'",
+      "",
+      "II.",
+      "(do 1st stanza chords)",
+      "Ating ialay pag-ibig na wagas",
+      "Pagkat sa sala tayo'y iniligtas",
+      "Pagkat Siya lang ang makapangyarihan",
+      "Sa lakas ay buahy S'yang may tangan",
+      "Ngayon at magpakailanman",
+      "",
+      "III.",
+      "D9\tA/D\t       G/B\tA/D",
+      "Ipagdiwang ang dakilang araw",
+      "D9\t\tA/D      G/B    A/D",
+      "Pagkat ngayon ang araw ng kaligtasan",
+      "D9\tA/D\t           G/B\tA/D",
+      "Purihi, purihin, purihin ang Dios",
+      "D9\tA/D\t           G/B\tA/D",
+      "Pasalamatan, ibigin nating lubos",
+      "D9 - A/D  G/D ' A/D",
+      "Aleluia'",
+      "",
+      "II.",
+      "(do 1st stanza chords)",
+      "Ating ialay pag-ibig na wagas",
+      "Pagkat sa sala tayo'y iniligtas",
+      "Pagkat Siya lang ang makapangyarihan",
+      "Sa lakas ay buahy S'yang may tangan",
+      "Ngayon at magpakailanman",
+      "",
+      "III.",
+      "D9\tA/D\t       G/B\tA/D",
+      "Ipagdiwang ang dakilang araw",
+      "D9\t\tA/D      G/B    A/D",
+      "Pagkat ngayon ang araw ng kaligtasan",
+      "D9\tA/D\t           G/B\tA/D",
+      "Purihi, purihin, purihin ang Dios",
+      "D9\tA/D\t           G/B\tA/D",
+      "Pasalamatan, ibigin nating lubos",
+      "(REPEAT II and III)",
+      "D9 - A/D  G/D ' A/D",
+      "Aleluia'",
+      "",
+      "II.",
+      "(do 1st stanza chords)",
+      "Ating ialay pag-ibig na wagas",
+      "Pagkat sa sala tayo'y iniligtas",
+      "Pagkat Siya lang ang makapangyarihan",
+      "Sa lakas ay buahy S'yang may tangan",
+      "Ngayon at magpakailanman",
+      "",
+      "III.",
+      "D9\tA/D\t       G/B\tA/D",
+      "Ipagdiwang ang dakilang araw",
+      "D9\t\tA/D      G/B    A/D",
+      "Pagkat ngayon ang araw ng kaligtasan",
+      "D9\tA/D\t           G/B\tA/D",
+      "Purihi, purihin, purihin ang Dios",
+      "D9\tA/D\t           G/B\tA/D",
+      "Pasalamatan, ibigin nating lubos",
+      "D9 - A/D  G/D ' A/D",
+      "Aleluia'",
+      "",
+      "II.",
+      "(do 1st stanza chords)",
+      "Ating ialay pag-ibig na wagas",
+      "Pagkat sa sala tayo'y iniligtas",
+      "Pagkat Siya lang ang makapangyarihan",
+      "Sa lakas ay buahy S'yang may tangan",
+      "Ngayon at magpakailanman",
+      "",
+      "III.",
+      "D9\tA/D\t       G/B\tA/D",
+      "Ipagdiwang ang dakilang araw",
+      "D9\t\tA/D      G/B    A/D",
+      "Pagkat ngayon ang araw ng kaligtasan",
+      "D9\tA/D\t           G/B\tA/D",
+      "Purihi, purihin, purihin ang Dios",
+      "D9\tA/D\t           G/B\tA/D",
+      "Pasalamatan, ibigin nating lubos",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIG CHOIR FILES",
+    "location": "TG ORIG CHOIR FILES",
+    "indexTitle": "ATING AWITAN ANG PANGINOON",
+    "fileName": "Ating Awitan ang Panginoon.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 17,
+        "text": "CHORUS",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 38,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 18
+      },
+      {
+        "line": 40,
+        "text": "(REPEAT CHORUS 2X)",
+        "chorusCopiesInserted": 2,
+        "lyricLinesInserted": 36
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ATING AWITAN ANG PANGINOON"
+      },
+      {
+        "line": 5,
+        "text": "I."
+      },
+      {
+        "line": 21,
+        "text": "II."
+      },
+      {
+        "line": 22,
+        "text": "(do 1st stanza chords)"
+      },
+      {
+        "line": 29,
+        "text": "III."
+      },
+      {
+        "line": 39,
+        "text": "(REPEAT II and III)"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 7,
+        "text": "Ating purihin ang ngalan N'yang banal"
+      },
+      {
+        "line": 11,
+        "text": "Pagkat S'ya lamang ang tanging sandigan"
+      },
+      {
+        "line": 18,
+        "text": "D9 - A/D  G/D ' A/D"
+      },
+      {
+        "line": 19,
+        "text": "Aleluia'"
+      },
+      {
+        "line": 24,
+        "text": "Pagkat sa sala tayo'y iniligtas"
+      },
+      {
+        "line": 26,
+        "text": "Sa lakas ay buahy S'yang may tangan"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T13:04:24.030Z"
+}

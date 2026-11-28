@@ -1,0 +1,163 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAKIUSAP",
+    "lines": [
+      "PAKIUSAP",
+      "",
+      "Kami noon ay nabuyo sa kalayawan",
+      "Sa awa Mo'y tinawag mula sa kadiliman",
+      "Mga gawang masasama'y aming tinalikuran",
+      "Upang ang 'Yong kautusa'y sundin kailan pa man",
+      "",
+      "Pagpupuri't pasasalamat",
+      "Sa Iyo, Panginoon ang tanging maiaalay",
+      "Sinasamba  ang Iyong banal na ngalan",
+      "Salamat sa Iyong kagandahang-loob ",
+      "Maging sa 'di namin masabi",
+      "",
+      "Lakip nito Panginoon ang aming karaingan",
+      "Patawarin Mo sa salang aming nagagawa",
+      "Sa kabila ng tiisin, hirap at kalungkutan",
+      "Bigyan Mo ng kakayahang kami ay tumibay",
+      "",
+      "Pagpupuri't pasasalamat",
+      "Sa Iyo, Panginoon ang tanging maiaalay",
+      "Sinasamba  ang Iyong banal na ngalan",
+      "Salamat sa Iyong kagandahang-loob ",
+      "Maging sa 'di namin masabi",
+      " ",
+      "Nawa'y magampanan namin ang tungkulin",
+      "Manatili sa banal na gawain",
+      "Katapus-tapusan ng lahat ng ito",
+      "Kami'y mga walang kabuluhang alipin",
+      "",
+      "Pagpupuri't pasasalamat",
+      "Sa Iyo, Panginoon ang tanging maiaalay",
+      "Sinasamba  ang Iyong banal na ngalan",
+      "Salamat sa Iyong kagandahang-loob ",
+      "Maging sa 'di namin masabi",
+      "",
+      "Sapagkat Iyo ang kaharian, kapangyariha't",
+      "Kaluwalhatian magpakailan man",
+      "",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "PAKIUSAP",
+    "fileName": "Pakiusap.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 8,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 20,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 27,
+        "text": "BRIDGE",
+        "type": "section heading"
+      },
+      {
+        "line": 33,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "PAKIUSAP"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 4,
+        "text": "Sa awa Mo'y tinawag mula sa kadiliman"
+      },
+      {
+        "line": 5,
+        "text": "Mga gawang masasama'y aming tinalikuran"
+      },
+      {
+        "line": 6,
+        "text": "Upang ang 'Yong kautusa'y sundin kailan pa man"
+      },
+      {
+        "line": 9,
+        "text": "Pagpupuri't pasasalamat"
+      },
+      {
+        "line": 21,
+        "text": "Pagpupuri't pasasalamat"
+      },
+      {
+        "line": 28,
+        "text": "Nawa'y magampanan namin ang tungkulin"
+      },
+      {
+        "line": 31,
+        "text": "Kami'y mga walang kabuluhang alipin"
+      },
+      {
+        "line": 34,
+        "text": "Pagpupuri't pasasalamat"
+      },
+      {
+        "line": 41,
+        "text": "Sapagkat Iyo ang kaharian, kapangyariha't"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:49:55.414Z"
+}

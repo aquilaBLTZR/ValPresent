@@ -1,0 +1,127 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ARAW NG PARANGAL AT PAGPUPUGAY (TG)",
+    "lines": [
+      "ARAW NG PARANGAL AT PAGPUPUGAY",
+      "",
+      "Ito na 'ng araw na hinihintay\t",
+      "Araw ng parangal at pagpupugay",
+      "Salamat sa Iyo, O aming Ama",
+      "Aming sinisigaw ang kadakilaan Mo",
+      "",
+      "Maligaya kami't nagsama-sama",
+      "Upang magpuri sa Iyo, Ama",
+      "Nandirito kaming mga tinawag Mo",
+      "Upang awitin ang kapurihan Mo",
+      "Binigyan Mo kami ng kaalaman",
+      "Upang magamit sa pagpuri sa Iyong pangalan",
+      "",
+      "Ito na 'ng araw na hinihintay\t",
+      "Araw ng parangal at pagpupugay",
+      "Salamat sa Iyo, O aming Ama",
+      "Aming sinisigaw ang kadakilaan Mo",
+      "",
+      "Minsan pa kami'y muling samahan",
+      "Upang palagi Kang maawitan",
+      "Ang tungkulin naming ibig magampanan",
+      "Ang awitan Ka hanggang kalangitan",
+      "Kahit na ano pang mga dumating",
+      "Hindi papipigil itong aming mga tinig",
+      "",
+      "Ito na 'ng araw na hinihintay\t",
+      "Araw ng parangal at pagpupugay",
+      "Salamat sa Iyo, O aming Ama",
+      "Aming sinisigaw ang kadakilaan Mo",
+      "",
+      "Sinasamba namin ang ngalan Mo",
+      "Nagpupuri't umaawit sa 'Yo",
+      "",
+      "Ito na 'ng araw na hinihintay\t",
+      "Araw ng parangal at pagpupugay",
+      "Salamat sa Iyo, O aming Ama",
+      "Aming sinisigaw ang kadakilaan Mo",
+      "",
+      "Ang kadakilaan Mo",
+      ""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ARAW NG PARANGAL AT PAGPUPUGAY (TG)",
+    "fileName": "Araw ng Parangal at Pagpupugay.txt"
+  },
+  "markerAudit": {
+    "removed": [],
+    "expansions": [],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ARAW NG PARANGAL AT PAGPUPUGAY"
+      }
+    ],
+    "encodingWarnings": [
+      {
+        "line": 3,
+        "text": "Ito na 'ng araw na hinihintay\t"
+      },
+      {
+        "line": 15,
+        "text": "Ito na 'ng araw na hinihintay\t"
+      },
+      {
+        "line": 20,
+        "text": "Minsan pa kami'y muling samahan"
+      },
+      {
+        "line": 27,
+        "text": "Ito na 'ng araw na hinihintay\t"
+      },
+      {
+        "line": 33,
+        "text": "Nagpupuri't umaawit sa 'Yo"
+      },
+      {
+        "line": 35,
+        "text": "Ito na 'ng araw na hinihintay\t"
+      }
+    ]
+  },
+  "exportedAt": "2026-11-10T12:31:49.066Z"
+}

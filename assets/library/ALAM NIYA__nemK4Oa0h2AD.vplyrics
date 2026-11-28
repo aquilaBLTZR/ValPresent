@@ -1,0 +1,155 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAM NIYA",
+    "lines": [
+      "ALAM NIYA",
+      "",
+      "I",
+      "Kung sa puso mo ay hindi maiwasan",
+      "Ang pagdalaw nitong mga kalungkutan",
+      "Iyong alalahaning may Amang mapagmahal",
+      "Laging nakamasid laging nakabantay",
+      "",
+      "H'wag kang mabalisa sa anomang bagay",
+      "Sa Ama ay ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "Pagka't S'yang magi-ingat ng puso mo at isipan",
+      "",
+      "II",
+      "Huwag padadaig kahit nalulumbay",
+      "Ang pagasang taglay ay iyong ingatan",
+      "Ang dalisay na aral iyong panghawakan",
+      "Ikaw ay may Dios na madadaingan",
+      "",
+      "H'wag kang mabalisa sa anomang bagay",
+      "Sa Ama ay ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "Pagka't S'yang magi-ingat ng puso mo at isipan",
+      "",
+      "II",
+      "Huwag padadaig kahit nalulumbay",
+      "Ang pagasang taglay ay iyong ingatan",
+      "Ang dalisay na aral iyong panghawakan",
+      "Ikaw ay may Dios na madadaingan",
+      "",
+      "",
+      "Iyong ilagak ang pagtitiwala",
+      "Sa Kanya kumapit Siya ang gagawa",
+      "Kung ikay nangangamba at puso'y nanghihina",
+      "Kanyang nalalaman ang iyong pagluha",
+      "",
+      "H'wag kang mabalisa sa anomang bagay",
+      "Sa Ama ay ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "Pagka't S'yang magi-ingat ng puso mo at isipan",
+      "",
+      "II",
+      "Huwag padadaig kahit nalulumbay",
+      "Ang pagasang taglay ay iyong ingatan",
+      "Ang dalisay na aral iyong panghawakan",
+      "Ikaw ay may Dios na madadaingan",
+      "",
+      "H'wag kang mabalisa sa anomang bagay",
+      "Sa Ama ay ilapit iyong kahilingan",
+      "Sambahin, purihin, pasalamatan",
+      "Pagka't S'yang magi-ingat ng puso mo at isipan",
+      "",
+      "II",
+      "Huwag padadaig kahit nalulumbay",
+      "Ang pagasang taglay ay iyong ingatan",
+      "Ang dalisay na aral iyong panghawakan",
+      "Ikaw ay may Dios na madadaingan",
+      "",
+      "",
+      "Ang Dios ay pagibig lubhang mapagmahal",
+      "Ang 'di mo masabi'y       ",
+      "Siya ang may alam"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "TG ORIGINAL SONGS",
+    "location": "TG ORIGINAL SONGS",
+    "indexTitle": "ALAM NIYA",
+    "fileName": "Alam Niya.txt"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 9,
+        "text": "CHORUS",
+        "type": "section heading"
+      },
+      {
+        "line": 23,
+        "text": "BRIDGE",
+        "type": "section heading"
+      }
+    ],
+    "expansions": [
+      {
+        "line": 21,
+        "text": "(REPEAT CHORUS)",
+        "chorusCopiesInserted": 1,
+        "lyricLinesInserted": 9
+      },
+      {
+        "line": 29,
+        "text": "(REPEAT CHORUS 2x)",
+        "chorusCopiesInserted": 2,
+        "lyricLinesInserted": 18
+      }
+    ],
+    "unresolvedRepeats": [],
+    "reviewCandidates": [
+      {
+        "line": 1,
+        "text": "ALAM NIYA"
+      },
+      {
+        "line": 3,
+        "text": "I"
+      },
+      {
+        "line": 15,
+        "text": "II"
+      }
+    ],
+    "encodingWarnings": []
+  },
+  "exportedAt": "2026-11-10T12:30:46.589Z"
+}
