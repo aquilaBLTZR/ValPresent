@@ -1,0 +1,8 @@
+VPresenter 1.4 - open in Claude Code
+
+1. Install Node.js (nodejs.org) and Git for Windows if you don't have them.
+2. Install Claude Code: https://docs.claude.com/en/docs/claude-code
+3. Open a terminal IN THIS FOLDER (right-click the folder > Open in Terminal) and type:  claude
+4. CLAUDE.md in this folder already holds the project notes. First message to Claude Code:
+   "This is VPresenter 1.4. Run npm ci, then npm start to check it works."
+   Windows installer: npm run dist:win

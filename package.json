@@ -1,6 +1,6 @@
 {
   "name": "vpresenter",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "VPresenter desktop presentation and VJ application",
   "main": "electron/main.cjs",
   "author": "ValPresent",
@@ -16,7 +16,7 @@
   },
   "build": {
     "appId": "com.valpresent.desktop",
-    "productName": "VPresenter 1.3",
+    "productName": "VPresenter 1.4",
     "directories": {
       "output": "dist"
     },
@@ -44,7 +44,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "VPresenter 1.3"
+      "shortcutName": "VPresenter 1.4"
     },
     "icon": "assets/icon.ico"
   }

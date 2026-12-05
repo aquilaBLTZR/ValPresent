@@ -1,29 +1,42 @@
-# ValPresent Beta
+# VPresenter
 
-A browser-based lyrics and VJ presentation controller prototype.
+Lyrics presenter and VJ software for MCGI Productions — a Windows desktop app (Electron).
 
-## Live preview
-The app is available at:
-https://aquilaBLTZR.github.io/ValPresent/
+Current version: **1.4.0** (in development on branch `vpresenter-1.4`). Full 1.3 feature list: [FEATURES-1.3.md](FEATURES-1.3.md).
 
-## Features
-- A single live Output lyric display with a 1920 × 1080 (16:9) reference frame. Playlist, Output, Lyrics, and Lyrics Settings stay within the screen; long lists scroll inside their panels.
-- Fresh installations start with an empty playlist; add songs through the New Song dialog.
-- Drag dividers to resize the Playlist, Output workspace, Lyrics Settings, and transition/lyric panels. The Output stays 16:9 as it scales. Pane sizes persist locally and enforce minimum sizes.
-- Up/Down and lyric list clicks change the live lyric directly; VJ loop keys and tiles change the live loop independently.
-- Green border marks the live VJ loop.
-- Add up to 10 MP4 VJ loops, limited to 25 MB each, as individual videos or folder-based groups. Thumbnails and videos stay in local browser storage; right-click a loop to delete it.
-- VJ transitions: FADE, CUT, FTB, FTW; choose editable duration presets and switch them with A/S/D.
-- Playlist with saved songs and per-song lyric lists. Right-click a playlist song to edit or delete it.
-- New Song editor with name, paste area, conservative Auto-separate, Save and Cancel.
-- Font previews, bold, italic, drop shadow, color palette, custom color, and separate Transition-in, Movement, and Transition-out controls with individual millisecond sliders.
-- Z shows lyrics with the selected entrance animation; X hides them. Lyrics stay hidden on startup until shown.
-- Remove Markers removes section headings such as Verse, Chorus, Bridge, and Coda from pasted lyrics.
-- Lyrics and settings persist in browser local storage.
-- Keyboard: Up/Down = previous/next live lyric; 1–9 and 0 = switch loaded VJ loops 1–10; Q/W/E/R = FADE/CUT/FTB/FTW; A/S/D = select duration preset; Z/X = show/hide lyrics.
+## What it does
+- **Songs** — playlist, built-in library of 370 songs, text editor with Auto-separate, Remove Markers and .txt import.
+  Save/load lyrics as `.vplyrics` or whole songs (settings + loops) as `.vpsong`.
+- **Lyrics** — show, hide and step through lines live; List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
+- **Styling** — 13 fonts, outline, shadow, gradient, colours, size and position; separate entrance, movement and exit animations with their own speeds.
+- **VJ loops** — up to 10 loops (MP4, MOV, `.vpc`) up to 1 GB each, built-in VPCodec converter, Fade / Cut / Fade-to-black transitions,
+  loops assigned to lyric lines, and a visual size/position editor.
+- **Output** — Project Output and Chroma Output windows, resolution presets and custom sizes (4K / LED-safe text scaling).
+- **Look** — Dark, Classic, Light or Custom theme; resizable panels; 10-slide starting guide.
 
-## GitHub Pages
-In the repository, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then save. The included workflow deploys the repository root.
+## Keyboard
+| Key | Action |
+| --- | --- |
+| ↑ / ↓ | Previous / next lyric |
+| Z / X | Show / hide lyrics |
+| 1–9, 0 | VJ loop 1–10 |
+| Q / W / E | FADE / CUT / F-T-B |
+| A / S / D | Transition duration preset |
+| Shift+F / Shift+G | Project Output / Chroma Output |
+| Shift+D | Add a song |
+| Shift+S | Shortcut guide |
+| Ctrl+C / X / V / D / A / Z | Copy / cut / paste / duplicate / select all / undo lyrics |
 
-## Current limitations
-This is a browser prototype, not a complete hardware video switcher. VJ loop video is local to the browser and is not sent as a hardware output or integrated with OBS, Resolume, or ProPresenter. Automatic lyric separation is heuristic: it preserves explicit breaks and uses punctuation conservatively. It cannot guarantee accurate syllabic or poetic line breaks in every language, so review its output before saving.
+## Development
+```
+npm ci
+npm start
+```
+If `node_modules/electron/dist/electron.exe` is missing after `npm ci` (npm skipped install scripts), run
+`node node_modules/electron/install.js`.
+
+Build the Windows installer locally with `npm run dist:win` (output in `dist/`).
+
+## Releases
+`.github/workflows/build-windows.yml` builds the installer on every push to `vpresenter-1.4` and publishes it as the
+GitHub Release `v1.4.0` (zip + exe). `.github/workflows/pages.yml` deploys the repository root to GitHub Pages.
