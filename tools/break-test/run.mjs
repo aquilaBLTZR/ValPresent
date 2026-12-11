@@ -1,0 +1,66 @@
+// Runs the VPresenter break tests against a throw-away profile.
+// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G]
+// The app is started with --user-data-dir=tools/break-test/.profile, so real playlists and VJ loops are never touched.
+import { spawn } from 'child_process';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const DIR = path.dirname(fileURLToPath(import.meta.url));
+const REPO = path.resolve(DIR, '..', '..');
+const PROFILE = path.join(DIR, '.profile');
+const PORT = '9333';
+const exe = path.join(REPO, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
+const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G']).map(x => x.toUpperCase());
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+if (!fs.existsSync(exe)) { console.error('Electron is missing: run "node node_modules/electron/install.js" first.'); process.exit(1); }
+try { await fetch(`http://127.0.0.1:${PORT}/json`); console.error(`Port ${PORT} is already in use; close the other debug session first.`); process.exit(1); } catch {}
+
+fs.rmSync(PROFILE, { recursive: true, force: true });
+const launch = () => spawn(exe, [REPO, `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`], { stdio: 'ignore' });
+const app = launch();
+for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${PORT}/json`); break; } catch { await sleep(500); } }
+await sleep(3000);
+fs.rmSync(path.join(DIR, 'results'), { recursive: true, force: true });
+// Fresh profile: mark the starting guide as seen (it would cover the controls), then reload.
+{
+  const page = (await (await fetch(`http://127.0.0.1:${PORT}/json`)).json()).find(p => p.type === 'page' && !/output=1|chroma=1/.test(p.url));
+  const ws = new WebSocket(page.webSocketDebuggerUrl);
+  await new Promise(r => ws.onopen = r);
+  ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: "localStorage.setItem('vp-guide-seen-1.3','1');setTimeout(()=>location.reload(),50);1" } }));
+  await sleep(500); ws.close(); await sleep(4000);
+}
+
+const summary = [];
+// Shell check: a second launch on the same profile must hand over to the running copy and exit.
+{
+  const second = spawn(exe, [REPO, `--user-data-dir=${PROFILE}`], { stdio: 'ignore' });
+  const code = await Promise.race([new Promise(r => second.on('exit', c => r(c))), sleep(8000).then(() => 'still running')]);
+  if (code === 'still running') second.kill();
+  const ok = code === 0;
+  console.log((ok ? 'PASS' : 'FAIL') + ' E1 Second launch hands over to the running copy :: exit ' + code);
+  summary.push(['E', ok ? 1 : 0, ok ? 0 : 1]);
+}
+
+for (const b of batches) {
+  const file = path.join(DIR, `batch${b}.mjs`);
+  if (!fs.existsSync(file)) { console.error('No batch ' + b); continue; }
+  console.log(`\n=== Batch ${b}`);
+  const code = await new Promise(r => {
+    const p = spawn(process.execPath, [file], { cwd: DIR, env: { ...process.env, BT_SAFE: '1', PORT }, stdio: 'inherit' });
+    const t = setTimeout(() => p.kill(), 8 * 60 * 1000);
+    p.on('exit', c => { clearTimeout(t); r(c); });
+  });
+  let pass = 0, fail = 0;
+  try {
+    for (const x of JSON.parse(fs.readFileSync(path.join(DIR, 'results', `res${b}.json`), 'utf8'))) x.pass === true ? pass++ : x.pass === false ? fail++ : 0;
+  } catch { fail++; }
+  if (code !== 0) fail++;
+  summary.push([b, pass, fail]);
+}
+
+app.kill();
+console.log('\nSummary:');
+for (const [b, p, f] of summary) console.log(`  ${b}: ${p} passed, ${f} failed`);
+process.exit(summary.some(x => x[2]) ? 1 : 0);

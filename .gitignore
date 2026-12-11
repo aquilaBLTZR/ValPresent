@@ -4,3 +4,7 @@ release/
 *.log
 .DS_Store
 Thumbs.db
+
+# break-test throw-away profile and results
+tools/break-test/.profile/
+tools/break-test/results/
