@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LIGAYA NG PUSO (ENGLISH)",
+    "lines": [
+      "The pure joy of our hearts is to sing You praises",
+      "And worship Your holy name with thanks and gladness",
+      "Our voice is but only Yours",
+      "O loving Father, we adore",
+      "Now until forevermore",
+      "",
+      "Now we’re here once more off’ring thanks unto You, Lord",
+      "We, worthless servants You have called to Your fold",
+      "We’ll sing hymns of praises, melodies of graceful cheer",
+      "We’ll offer unto You our Father dear",
+      "",
+      "There’s a genuine smile deep within our hearts despite",
+      "We bear some tribulations in this life",
+      "The hardships that we feel, suddenly all fade from sight",
+      "We’ll glorify our Father God on high",
+      "",
+      "The pure joy of our hearts is to sing You praises",
+      "And worship Your holy name with thanks and gladness",
+      "Our voice is but only Yours",
+      "O loving Father, we adore",
+      "Now until forevermore",
+      "",
+      "There’s a genuine smile deep within our hearts despite",
+      "We bear some tribulations in this life",
+      "The hardships that we feel, suddenly all fade from sight",
+      "We’ll glorify our Father God on high",
+      "",
+      "The pure joy of our hearts is to sing You praises",
+      "And worship Your holy name with thanks and gladness",
+      "Our voice is but only Yours",
+      "O loving Father, we adore",
+      "Now until forevermore",
+      "",
+      "The pure joy of our hearts is to sing You praises",
+      "And worship Your holy name with thanks and gladness",
+      "Our voice is but only Yours",
+      "O loving Father, we adore",
+      "Now until forevermore",
+      "",
+      "Now until... forevermore",
+      "Now and evermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LIGAYA NG PUSO",
+    "dhnId": "b73pJzYDyHBDyVpTJZSO",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-11-17T04:38:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "JOY OF THE HEART",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

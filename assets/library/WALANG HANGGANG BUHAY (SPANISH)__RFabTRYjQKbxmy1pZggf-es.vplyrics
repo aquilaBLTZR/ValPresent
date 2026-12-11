@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG HANGGANG BUHAY (SPANISH)",
+    "lines": [
+      "Padre Eres nuestra seguridad",
+      "Tu plena piedad me adopta",
+      "Nos cuidas por Tu santidad",
+      "Hacia la vida eterna",
+      "",
+      "Eres único, y no hay nadie más",
+      "Nuestra fuerza, nuestra esperanza",
+      "Tu ayuda siempre nos hará",
+      "Soportar todas las angustias",
+      "",
+      "Nos has unido en la Iglesia veraz",
+      "Encabezado por Cristo que nos guía",
+      "Triunfaremos contra toda la maldad",
+      "Y obtendremos la vida eterna",
+      "",
+      "Gracias por habernos elegido",
+      "Y has purificado nuestro corazón",
+      "Fuimos renacidos por el bautismo",
+      "Nuestra vida vieja, has cambiado",
+      "",
+      "Nos has unido en la Iglesia veraz",
+      "Encabezado por Cristo que nos guía",
+      "Triunfaremos contra toda la maldad",
+      "Y obtendremos la vida eterna",
+      "",
+      "A Ti Padre",
+      "Toda la honra y la gloria",
+      "",
+      "Nos has unido en la Iglesia veraz",
+      "Encabezado por Cristo que nos guía",
+      "Triunfaremos contra toda la maldad",
+      "Y obtendremos la vida eterna",
+      "",
+      "A Ti sea gloria eterna"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALANG HANGGANG BUHAY",
+    "dhnId": "RFabTRYjQKbxmy1pZggf",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-08-09T17:26:22.000Z",
+    "modified": "2026-08-20T03:18:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LA VIDA ETERNA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PAG-IBIG MO (ENGLISH)",
+    "lines": [
+      "Another year has passed in my life once again",
+      "For all the love You’ve shown, I give You praise and thanks",
+      "",
+      "Every moment of my life overflows",
+      "With all the mercy and the love Your show",
+      "And though I fall short of what You ask of me",
+      "Your kindness and Your grace abound eternally",
+      "",
+      "I can feel Your love from deep inside of me",
+      "Each rising of the sun and each setting that I see",
+      "And for another year that has passed once again",
+      "For all the love You’ve shown, I give You praise and thanks",
+      "",
+      "I have nothing I can give in return",
+      "For Your forbearance and Your deep concern",
+      "I pray You’ll receive my sacrifice of thanks",
+      "I offer unto You my mind and heart and strength",
+      "",
+      "I can feel Your love from deep inside of me",
+      "Each rising of the sun and each setting that I see",
+      "And for another year that has passed once again",
+      "For all the love You’ve shown, I give You praise and thanks",
+      "",
+      "Though I cause You pain, though I make You sad",
+      "You understand the weakness that I have",
+      "",
+      "I can feel Your love from deep inside of me",
+      "Each rising of the sun and each setting that I see",
+      "And for another year that has passed once again",
+      "For all the love You’ve shown, I give You praise and thanks",
+      "",
+      "For one more year with You, I give You praise and thanks",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PAG-IBIG MO",
+    "dhnId": "9t5llwQxSD4pDUEl9agT",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-01T00:00:00.000Z",
+    "modified": "2026-12-11T07:08:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "YOUR LOVE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

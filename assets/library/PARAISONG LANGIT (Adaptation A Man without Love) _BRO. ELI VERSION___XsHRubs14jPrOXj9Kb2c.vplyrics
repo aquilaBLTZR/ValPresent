@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PARAISONG LANGIT (Adaptation A Man without Love) [BRO. ELI VERSION]",
+    "lines": [
+      "Sa buhay ko’y pawang dusa’t kasakitan",
+      "Ang sa pasimula’y aking naranasan",
+      "Ang pagasa ko ay tila mawawalan",
+      "Hanggang sa dumating si Hesus",
+      "",
+      "At nagkapagasa puso kong may dusa",
+      "Sa piling ng aking Sinta",
+      "Sakit at pangamba naging kahalili",
+      "Ligaya sa piling Niya",
+      "",
+      "Ngayon ako’y isang binatang mayaman",
+      "Wala nang pangamba sa hirap ng buhay",
+      "Ako’y nagtitipon ng sapat pang yaman",
+      "Aking ibibili ng buhay",
+      "",
+      "Paraisong langit aking babayaran",
+      "Ng yaman kong iningatan",
+      "Gawang kabanalan ang yamang pambayad",
+      "Sa buhay kong walang hanggan",
+      "",
+      "Ito araw-araw aking titipunin",
+      "Hanggang sa ‘king kamatayan",
+      "Nang aking marating ang pangakong buhay",
+      "Sa piling ng Amang Banal",
+      "",
+      "Sa piling ng Amang Banal",
+      "Sa piling ng Amang Banal"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PARAISONG LANGIT (Adaptation A Man without Love) [BRO. ELI VERSION]",
+    "dhnId": "XsHRubs14jPrOXj9Kb2c",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-23T00:00:00.000Z",
+    "modified": "2026-08-25T12:55:49.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PARAISONG LANGIT",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation A Man without Love)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "PARAISONG LANGIT",
+      "(Adaptation A Man without Love)",
+      "",
+      "I",
+      "Sa buhay ko’y pawang dusa’t kasakitan",
+      "Ang sa pasimula’y aking naranasan",
+      "Ang pagasa ko ay tila mawawalan",
+      "Hanggang sa dumating si Hesus",
+      "",
+      "CHORUS I",
+      "At nagkapagasa puso kong may dusa",
+      "Sa piling ng aking Sinta",
+      "Sakit at pangamba naging kahalili",
+      "Ligaya sa piling Niya",
+      "",
+      "II",
+      "Ngayon ako’y isang binatang mayaman",
+      "Wala nang pangamba sa hirap ng buhay",
+      "Ako’y nagtitipon ng sapat pang yaman",
+      "Aking ibibili ng buhay",
+      "",
+      "CHORUS II",
+      "Paraisong langit aking babayaran",
+      "Ng yaman kong iningatan",
+      "Gawang kabanalan ang yamang pambayad",
+      "Sa buhay kong walang hanggan",
+      "",
+      "CHORUS III",
+      "Ito araw-araw aking titipunin",
+      "Hanggang sa ‘king kamatayan",
+      "Nang aking marating ang pangakong buhay",
+      "Sa piling ng Amang Banal",
+      "",
+      "CODA",
+      "Sa piling ng Amang Banal",
+      "Sa piling ng Amang Banal",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

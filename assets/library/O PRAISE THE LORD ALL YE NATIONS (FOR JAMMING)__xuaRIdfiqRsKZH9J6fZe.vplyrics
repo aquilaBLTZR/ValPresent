@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "O PRAISE THE LORD ALL YE NATIONS (FOR JAMMING)",
+    "lines": [
+      "O praise the Lord all ye nations",
+      "Praise Him, all ye people",
+      "For His merciful kindness is great toward us",
+      "And the truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "O come let us sing unto the Lord",
+      "Let us make a joyful noise to the Rock of our salvation",
+      "Let us come before His presence with thanksgiving",
+      "And make a joyful noise unto Him with psalms",
+      "For the Lord is a great God and a great King above all Gods",
+      "",
+      "O praise the Lord all ye nations",
+      "Praise Him, all ye people",
+      "For His merciful kindness is great toward us",
+      "And the truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "O let the nations be glad and sing for joy",
+      "For Thou shalt judge the people righteously",
+      "And govern the nations upon earth",
+      "Let the people praise Thee, O God",
+      "Let all the people praise Thee",
+      "",
+      "O praise the Lord all ye nations",
+      "Praise Him, all ye people",
+      "For His merciful kindness is great toward us",
+      "And the truth of the Lord endureth forever",
+      "Praise Ye the Lord",
+      "",
+      "Praise ye, praise ye the Lord",
+      "O give thanks unto the Lord for He is good",
+      "For His mercy endureth forever, forever",
+      "",
+      "O praise the Lord all ye nations",
+      "Praise Him, all ye people",
+      "For His merciful kindness is great toward us",
+      "And the truth of the Lord endureth forever",
+      "Praise ye the Lord",
+      "",
+      "Praise ye the Lord"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "O PRAISE THE LORD ALL YE NATIONS (FOR JAMMING)",
+    "dhnId": "xuaRIdfiqRsKZH9J6fZe",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-05-24T00:00:00.000Z",
+    "modified": "2025-05-24T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "O PRAISE THE LORD ALL YE NATIONS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

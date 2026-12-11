@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAYO NA (PRODUCTION)",
+    "lines": [
+      "Aleluiah...",
+      "Aleluiah...",
+      "Aleluiah...",
+      "Aleluiah",
+      "",
+      "Pah rap pap pah!",
+      "",
+      "Ah...",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kan'yang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan,",
+      "Papurihan!",
+      "",
+      "Tayo nang magpuri at magpasalamat",
+      "Sama-samang tinig na nagagalak",
+      "Huwag natin limutin mag-alay ng awitin",
+      "Sa ating Amang mahabagin",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan,",
+      "Papurihan!",
+      "",
+      "Papurihan!",
+      "",
+      "Pap! par ya rap pap pap pah!",
+      "Pap! par ya rap pap pap pah!",
+      "Pap! par ya rap pap pap pah!",
+      "",
+      "Ah, pagpapala!",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan (papurihan)",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "Tayo na't sama-samang mag-awitan",
+      "Isigaw natin Kanyang kadakilaan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "Pagka't walang hanggan ang Kan'yang kabutihan",
+      "Marapat lamang natin S'yang papurihan",
+      "",
+      "(Aawitan Ka sa walang hanggan!)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TAYO NA (PRODUCTION)",
+    "dhnId": "ekIc5dSvClKfKFodyZUF",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-21T09:14:53.000Z",
+    "modified": "2025-12-21T10:34:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TAYO NA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Production)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

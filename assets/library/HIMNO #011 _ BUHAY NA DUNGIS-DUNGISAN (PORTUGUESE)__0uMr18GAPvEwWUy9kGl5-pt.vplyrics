@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #011 – BUHAY NA DUNGIS-DUNGISAN (PORTUGUESE)",
+    "lines": [
+      "AS NOSSAS VIDAS ESTÃO MANCHADAS",
+      "",
+      "Aqui reunidos estamos nós",
+      "Com alegria vamos cantar",
+      "Humildes escolhidos Teus servos somos",
+      "Que sempre vão glorificar",
+      "",
+      "As nossas vidas estão manchadas",
+      "Em pranto pedimos a Deus pra sermos limpos",
+      "Não deixe o fim chegar, se arrependa",
+      "Que os pecados serão esquecidos",
+      "",
+      "Nos corações fracos devemos guardar",
+      "A lei de Deus pra nos limpar",
+      "Guardemos até lá no céu chegar",
+      "Angústias vão ser aliviadas",
+      "",
+      "As nossas vidas estão manchadas",
+      "Em pranto pedimos a Deus pra sermos limpos",
+      "Não deixe o fim chegar, se arrependa",
+      "Que os pecados serão esquecidos",
+      "",
+      "Nos nossos deveres nos apeguemos",
+      "Enquanto o fim ainda não chegar",
+      "Se vivos nós formos encontrados",
+      "Teremos a vida eterna",
+      "",
+      "As nossas vidas estão manchadas",
+      "Em pranto pedimos a Deus pra sermos limpos",
+      "Não deixe o fim chegar, se arrependa",
+      "Que os pecados serão esquecidos",
+      "",
+      "No céu não haverá lágrimas",
+      "Aqui passamos por muitos problemas",
+      "Preocupações hão-de acabar",
+      "A vida lá terá paz",
+      "",
+      "As nossas vidas estão manchadas",
+      "Em pranto pedimos a Deus pra sermos limpos",
+      "Não deixe o fim chegar, se arrependa",
+      "Que os pecados serão esquecidos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #011 – BUHAY NA DUNGIS-DUNGISAN",
+    "dhnId": "0uMr18GAPvEwWUy9kGl5",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:40:30.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #11",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

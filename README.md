@@ -5,7 +5,7 @@ Lyrics presenter and VJ software for MCGI Productions — a Windows desktop app 
 Current version: **1.4.0** (in development on branch `vpresenter-1.4`). Full 1.3 feature list: [FEATURES-1.3.md](FEATURES-1.3.md).
 
 ## What it does
-- **Songs** — playlist, built-in library of 370 songs, text editor with Auto-separate, Remove Markers and .txt import.
+- **Songs** — playlist, built-in library from DHN Prompter (536 songs + 949 translations; see `tools/dhn-library`), text editor with Auto-separate, Remove Markers and .txt import.
   Save/load lyrics as `.vplyrics` or whole songs (settings + loops) as `.vpsong`.
 - **Lyrics** — show, hide and step through lines live; List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
 - **Styling** — 13 fonts, outline, shadow, gradient, colours, size and position; separate entrance, movement and exit animations with their own speeds.

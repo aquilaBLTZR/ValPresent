@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-IBIG (ALAY SA ‘YO) (PORTUGUESE)",
+    "lines": [
+      "As nossas vidas eram sem nenhum valor",
+      "mas hoje os deveres fazem",
+      "ter todo sentido",
+      "Pai, nos mostra o caminho",
+      "onde devemos andar",
+      "e assim o dom que deste a nós",
+      "jamais vamos deixar",
+      "",
+      "Rogamos para sempre",
+      "termos Teu cuidado",
+      "Usa nosso humilde ser",
+      "como instrumento",
+      "Nós temos esperança de ficarmos ao Teu lado",
+      "Prometemos ser fiéis a Ti sempre",
+      "esteja com Teu povo",
+      "",
+      "Canção de amor é a única oferta",
+      "que vem do povo que agradecido está",
+      "Pelo inefável dom do Senhor",
+      "canção de amor, ó Pai, a Ti cantar louvor",
+      "",
+      "Contigo, Pai, perfeita é",
+      "toda nossa vida",
+      "Os corações transbordam pois são cheios de esperança",
+      "porque a Tua graça é o que nos basta",
+      "Teu abundante amor por nós não acabará",
+      "",
+      "Canção de amor é a única oferta",
+      "que vem do povo que agradecido está",
+      "Pelo inefável dom do Senhor",
+      "canção de amor, ó Pai, a Ti cantar louvor",
+      "",
+      "Oferecemos",
+      "e louvaremos",
+      "só a Ti, ó Deus",
+      "",
+      "Canção de amor é a única oferta",
+      "que vem do povo que agradecido está",
+      "Pelo inefável dom do Senhor",
+      "canção de amor, ó Pai, a Ti cantar louvor",
+      "",
+      "Canção de amor, ó Pai, a Ti cantar louvor!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAG-IBIG (ALAY SA ‘YO)",
+    "dhnId": "kCquAi2XHaLJ7E6p1mhO",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-12-09T14:32:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANÇÃO DE AMOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

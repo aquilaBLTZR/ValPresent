@@ -1,0 +1,91 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAHANGGANG LANGIT (Adaptation Among My Souvenirs)",
+    "lines": [
+      "Di mapapantayan",
+      "Pag-ibig Mong tunay",
+      "Buhay inialay",
+      "Nagtiis Kang tunay",
+      "",
+      "Ikaw ang nagdusa",
+      "Dahil sa ‘king sala",
+      "Upang mailigtas",
+      "Kami sa parusa",
+      "",
+      "Aking gagantihin",
+      "Wagas Mong pag-ibig",
+      "Maglilingkod sa ‘Yo",
+      "Magpahanggang sa langit",
+      "",
+      "Asahan Mo Hesus",
+      "Aking ihahandog",
+      "Puso ko’t buhay",
+      "Iyong-iyong lubos",
+      "",
+      "Hindi magmamaliw",
+      "Oh Hesus kong giliw",
+      "Ika’y sasambahin",
+      "Magpahanggang libing"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGPAHANGGANG LANGIT (Adaptation Among My Souvenirs)",
+    "dhnId": "otdaTk1uZx7xxBmlfxJa",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-21T00:00:00.000Z",
+    "modified": "2025-02-21T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MAGPAHANGGANG LANGIT",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Among My Souvenirs)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OUR FERVENT PRAYER",
+    "lines": [
+      "Lord our God please give us refuge",
+      "Free our souls from every evil",
+      "Grant us Your grace and Your mercy",
+      "And let us abide by Your will",
+      "",
+      "Pardon us in our shortcomings",
+      "And help us endure temptations",
+      "Shower us with love and kindness",
+      "Cleanse our souls from all transgressions",
+      "",
+      "We offer You our lives, O Lord",
+      "We’ll praise You ‘til eternity",
+      "And forevermore we will sing",
+      "And be gracious eternally",
+      "",
+      "Give ear to our fervent prayers",
+      "Let our voices rise upon You",
+      "In our distress, Lord give us strength",
+      "To conquer all guiles of the foe",
+      "",
+      "We offer You our lives, O Lord",
+      "We’ll praise You ‘til eternity",
+      "And forevermore we will sing",
+      "And be gracious eternally",
+      "",
+      "For Yours is the kingdom",
+      "And the power",
+      "And the glory forever",
+      "",
+      "We offer You our lives, O Lord",
+      "We’ll praise You ‘til eternity",
+      "And forevermore we will sing",
+      "and be gracious",
+      "",
+      "And be gracious",
+      "And be gracious eternally",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "OUR FERVENT PRAYER",
+    "dhnId": "bdz8wf3QB5AGxUncAi3u",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OUR FERVENT PRAYER",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

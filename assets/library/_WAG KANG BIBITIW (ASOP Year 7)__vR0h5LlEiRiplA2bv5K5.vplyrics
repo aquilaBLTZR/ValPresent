@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "‘WAG KANG BIBITIW (ASOP Year 7)",
+    "lines": [
+      "Tambak na naman ang problema",
+      "Para bang ‘di ko na kaya",
+      "Sunod-sunod na dumarating",
+      "Sa langit dumaraing",
+      "",
+      "Gulong-gulo ang aking isipan",
+      "Hindi alam ang pupuntahan",
+      "Naghahanap ng isang kaibigan",
+      "Kaibigang masasandalan",
+      "",
+      "Sa isang iglap Ika’y dumating",
+      "Ang presensya Mo’y nagniningning",
+      "Hinawakan ang aking kamay",
+      "At ang sabi Mo sa’kin",
+      "",
+      "‘Wag kang bibitiw, kapit ka lang",
+      "Sa ‘King kamay ‘di kita iiwanan",
+      "‘Wag kang bibitiw, manalig ka lang",
+      "‘Di ko hahayaang mawalay ka sa'Kin",
+      "",
+      "Panginoon, kay buti Mo",
+      "Sa bawat araw ng buhay ko",
+      "May sala man ang aking puso",
+      "Ako’y inibig mo",
+      "",
+      "Nagliwanag ang aking buhay",
+      "Nang ikaw ang maging gabay",
+      "O Amang mapagmahal",
+      "Dakila kang tunay",
+      "",
+      "Sa kalungkutan ko ako’y inaliw",
+      "Ng pag-ibig Mong ‘di nagmamaliw",
+      "Nananahan lagi sa puso ko",
+      "O ang sinabi Mo",
+      "",
+      "‘Wag kang bibitiw, kapit ka lang",
+      "Sa ‘king kamay ‘di kita iiwanan",
+      "‘Wag kang bibitiw, manalig ka lang",
+      "‘Di ko hahayaang mawalay ka sa piling Ko",
+      "",
+      "Kahit bagyo’y dumating, ‘di kayang tibagin",
+      "Mananalig pa rin sa sinabi Mong…",
+      "",
+      "‘Wag kang bibitiw, kapit ka lang",
+      "Sa ‘King kamay ‘di kita iiwanan",
+      "‘Wag kang bibitiw, manalig ka lang",
+      "‘Di Ko hahayaang mawalay ka sa piling Ko",
+      "",
+      "O Panginoon, ‘yan ang pangako Mo",
+      "Kakapit ako sa ’Yo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "‘WAG KANG BIBITIW (ASOP Year 7)",
+    "dhnId": "vR0h5LlEiRiplA2bv5K5",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-14T00:00:00.000Z",
+    "modified": "2026-07-30T06:21:54.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "‘WAG KANG BIBITIW",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

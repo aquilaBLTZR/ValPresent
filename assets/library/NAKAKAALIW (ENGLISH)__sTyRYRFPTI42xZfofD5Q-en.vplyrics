@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAKAKAALIW (ENGLISH)",
+    "lines": [
+      "Delightful and sweet, soon you’ll tap your feet",
+      "Your heart’ll feel joy and love in every beat",
+      "You’ll jump up and leap, wave your hands so high",
+      "And you will sing and shout Hallelujah, Hallelujah, Hallelujah!",
+      "",
+      "Let’s join together in joy and gladness",
+      "For our eyes have seen the Father’s righteousness",
+      "In our hearts arose the day star so bright",
+      "That we understood and followed its light",
+      "",
+      "Let us praise him, let’s praise our Father God",
+      "Let’s worship the name of our Father God",
+      "",
+      "Delightful and sweet, soon you’ll tap your feet",
+      "Your heart’ll feel joy and love in every beat",
+      "You’ll jump up and leap, wave your hands so high",
+      "And you will sing and shout Hallelujah, Hallelujah, Hallelujah!",
+      "",
+      "Though we’re only poor, our treasure is great",
+      "More than the world can accumulate",
+      "The honor we have and wisdom we hold",
+      "The Father gave us in His holy fold",
+      "",
+      "Let us praise him, let’s praise our Father God",
+      "Let’s worship the name of our Father God",
+      "",
+      "Delightful and sweet, soon you’ll tap your feet",
+      "Your heart’ll feel joy and love in every beat",
+      "You’ll jump up and leap, wave your hands so high",
+      "And you will sing and shout Hallelujah, Hallelujah, Hallelujah!",
+      "",
+      "Delightful and sweet, soon you’ll tap your feet",
+      "Your heart’ll feel joy and love in every beat",
+      "Soon you’ll tap your feet (You’ll jump up and leap) wave your hands so high",
+      "And you will sing and shout Hallelujah, Hallelujah, Hallelujah!",
+      "",
+      "Hallelujah!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NAKAKAALIW",
+    "dhnId": "sTyRYRFPTI42xZfofD5Q",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-11-22T14:51:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DELIGHTFUL",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Sonny Catan",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

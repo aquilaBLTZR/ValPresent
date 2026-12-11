@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SANA’Y WALA NANG WAKAS (Adaptation) (ENGLISH)",
+    "lines": [
+      "Hoping that there’ll be no end",
+      "To such pure giving of thanks",
+      "Praises to You, O Father dear",
+      "Without compare, Your delight to hear",
+      "",
+      "And should fate finally take from me",
+      "My life on this earth where I journey",
+      "Eternity then, I will tread in",
+      "And there forevermore, I’ll praise You without ceasing",
+      "",
+      "No matter how many songs, I’ll still be singing",
+      "For there is nothing else that I could give as offering",
+      "I’ll give You all my thanks for my entire life",
+      "And till I’m there in Your great Paradise",
+      "",
+      "Though there may be many songs and hymns I’ll be singing",
+      "Until my melody reaches Your heaven, I’ll sing",
+      "Though there may be many seas out there I should brave",
+      "I’ll travel still, seeking Your loving grace",
+      "",
+      "Hoping that there’ll be no end",
+      "Such joyful giving of thanks",
+      "It will remain, the hope in my heart",
+      "Because of the great love from Your heaven above",
+      "",
+      "And should fate finally take from me",
+      "My life on this earth where I journey",
+      "Eternity then, I will tread in",
+      "And there forevermore, I’ll praise You without ceasing",
+      "",
+      "No matter how many songs, I’ll still be singing",
+      "For there is nothing else that I could give as offering",
+      "I’ll give You all my thanks for my entire life",
+      "And till I’m there in Your great Paradise",
+      "",
+      "Though there may be many songs and hymns I’ll be singing",
+      "Until my melody reaches Your heaven, I’ll sing",
+      "Though there may be many seas out there I should brave",
+      "I’ll travel still, seeking Your loving grace",
+      "",
+      "Just to attain Your endless love",
+      "Spend my whole life is not enough",
+      "I’ll give with joy because of Your eternal love",
+      "What I can give is only this, O Father God",
+      "",
+      "My offering"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SANA’Y WALA NANG WAKAS (Adaptation)",
+    "dhnId": "DtD8o4EHxwdMTT6SXl1Y",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-12T00:00:00.000Z",
+    "modified": "2026-11-04T16:11:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HOPING THERE’LL BE NO END",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

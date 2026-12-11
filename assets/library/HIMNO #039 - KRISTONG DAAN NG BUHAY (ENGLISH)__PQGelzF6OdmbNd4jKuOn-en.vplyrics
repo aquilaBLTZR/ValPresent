@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #039 - KRISTONG DAAN NG BUHAY (ENGLISH)",
+    "lines": [
+      "CHRIST THE WAY OF LIFE",
+      "",
+      "Christ is the Word, Christ is the Life",
+      "The bright and shining Light of our lives",
+      "The firstborn of our brotherhood",
+      "In the Church of God, holy and good",
+      "",
+      "Our sinful hearts, replace, O God",
+      "With fleshly tables of the heart",
+      "Sow with Your words and teachings true",
+      "That we may live a new life with You",
+      "",
+      "O Christ Jesus, You suffered so",
+      "To redeem our sins and save our souls",
+      "And for the Church, You have Your life",
+      "To spare us from suffering, You died",
+      "",
+      "You are the path of life, Jesus",
+      "Towards our holy Father God",
+      "In Paradise, Your great abode",
+      "The dream of the Church You chose and called",
+      "",
+      "In ever perfect Paradise",
+      "There’s so much to see and realize",
+      "Stones precious and pearls of great price",
+      "We’ll walk in the paths of pure gold so bright",
+      "",
+      "Where there is no more pain nor plight",
+      "And sorrow is nowhere in sight",
+      "Life there will never fade away",
+      "Where gladness and cheer will always stay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #039 - KRISTONG DAAN NG BUHAY",
+    "dhnId": "PQGelzF6OdmbNd4jKuOn",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T03:28:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #39",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

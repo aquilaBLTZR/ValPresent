@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILANG PAGTAWAG (PORTUGUESE)",
+    "lines": [
+      "Desde quando nesse mundo eu nasci",
+      "O Teu cuidado com amor não percebi",
+      "Porque não entendia a razão de viver",
+      "Não tinha a certeza qual rumo escolher",
+      "",
+      "Eu sou agradecido a Ti, pois me chamou",
+      "Então fui renovado pelo Teu amor",
+      "A este servo Tu passaste a possuir",
+      "A verdadeira esperança contigo encontrei",
+      "",
+      "Teu grande chamado é o dever que deste a mim",
+      "Eu vou zelar e amar e nunca desistir",
+      "Este é o meu voto (o meu voto)",
+      "Até morrer vou cumprir (eu vou amar)",
+      "Até o céu O dever que deste a mim",
+      "",
+      "A vida e tudo que eu tenho devo a Ti",
+      "É imensurável Teu amor por mim",
+      "Senhor, Tu és maior até do que o céu",
+      "Fui atraído a Ti e me achou fiel",
+      "",
+      "Teu grande chamado é o dever que deste a mim",
+      "Eu vou zelar e amar e nunca desistir",
+      "Este é o meu voto (o meu voto)",
+      "Até morrer vou cumprir (eu vou amar)",
+      "Até o céu O dever que deste a mim",
+      "",
+      "Eu não considero a vida preciosa",
+      "Contanto que eu complete a carreira",
+      "",
+      "Teu grande chamado é o dever que deste a mim",
+      "Eu vou zelar e amar e nunca desistir",
+      "Este é o meu voto (o meu voto)",
+      "Até morrer vou cumprir (eu vou amar)",
+      "Até o céu O dever que deste a mim",
+      "",
+      "O grande dever",
+      "O grande dever",
+      "Dado a mim",
+      "Dado a mim!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILANG PAGTAWAG",
+    "dhnId": "eHfspGJYf50XmmNvpAnq",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T16:09:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GRANDE CHAMADO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #030 - MAGSAYA TAYO NGAYON (ENGLISH)",
+    "lines": [
+      "LET US ALL REJOICE TODAY",
+      "",
+      "Let us all rejoice today",
+      "As we gather in His name",
+      "Let us sing with peace and grace",
+      "To the Lord God give our praise",
+      "",
+      "Let us sing... unto God",
+      "Lift our voice... and be glad",
+      "Let us all... let us all",
+      "Be filled with joy... filled with joy",
+      "To our God... to our God",
+      "Let’s give our endless love",
+      "And to our Savior above",
+      "",
+      "Everyone let us rejoice",
+      "Give thanks with a merry voice",
+      "From all troubles we were saved",
+      "From all worries and dismay",
+      "",
+      "Let us sing... unto God",
+      "Lift our voice... and be glad",
+      "Let us all... let us all",
+      "Be filled with joy... filled with joy",
+      "To our God... to our God",
+      "Let’s give our endless love",
+      "And to our Savior above",
+      "",
+      "Brother, pray each day and night",
+      "To our Father God on high",
+      "Turn away from all our sins",
+      "To be all clothed white and clean",
+      "",
+      "Let us sing... unto God",
+      "Lift our voice... and be glad",
+      "Let us all... let us all",
+      "Be filled with joy... filled with joy",
+      "To our God... to our God",
+      "Let’s give our endless love",
+      "And to our Savior above"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #030 - MAGSAYA TAYO NGAYON",
+    "dhnId": "n3nva8cqW362YLxriypw",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-10T08:01:23.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #30",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

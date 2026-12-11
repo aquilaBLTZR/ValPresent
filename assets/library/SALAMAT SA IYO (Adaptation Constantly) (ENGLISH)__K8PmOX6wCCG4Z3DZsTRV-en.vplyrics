@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT SA IYO (Adaptation Constantly) (ENGLISH)",
+    "lines": [
+      "In each and every single day",
+      "I feel Your love in many ways",
+      "I know Your mercy and Your grace",
+      "Will stay the same now and always",
+      "",
+      "Although we fall short at times",
+      "But You always suffice",
+      "This I know in my heart and mind",
+      "You’re always so good and kind",
+      "And forbear all the sins of mine",
+      "",
+      "I know there’s nothing I can give",
+      "For all Your love that I receive",
+      "All that I own will not suffice",
+      "Indeed even my very life",
+      "",
+      "Now I offer thanksgiving And this song that I sing",
+      "Of sincere praise and honoring",
+      "To You, I give my thanks",
+      "A thanksgiving that is without an end",
+      "",
+      "Now I offer thanksgiving And this song that I sing",
+      "Of sincere praise and honoring",
+      "To You, I give my thanks",
+      "A thanksgiving that is without an end",
+      "",
+      "My Jesus dear may You hear",
+      "This off’ring of my heart, my thanksgiving"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SALAMAT SA IYO (Adaptation Constantly)",
+    "dhnId": "K8PmOX6wCCG4Z3DZsTRV",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-18T00:00:00.000Z",
+    "modified": "2026-08-29T10:02:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THANK YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Constantly)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 23,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

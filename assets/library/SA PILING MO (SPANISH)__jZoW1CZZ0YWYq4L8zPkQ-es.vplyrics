@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA PILING MO (SPANISH)",
+    "lines": [
+      "Otra vez me acerco",
+      "Arrepintiéndome con lágrimas",
+      "Atiéndeme, Padre mío",
+      "Ten piedad de mí una vez más",
+      "",
+      "Si Te causo angustia",
+      "Por mis errores ante Tus ojos",
+      "Mi única esperanza",
+      "Es Tu misericordia, Oh Dios",
+      "",
+      "Sólo puedo volver a darte gracias",
+      "Te glorificaré sin cesar",
+      "Anhelo alcanzar Tu gran promesa",
+      "La vida contigo,",
+      "no hay mayor felicidad",
+      "",
+      "Contemplo cada día",
+      "De alegría y de tristeza",
+      "Se ha ido la lluvia",
+      "Por fin yo superé la tormenta",
+      "",
+      "Sólo puedo volver a darte gracias",
+      "Te glorificaré sin cesar",
+      "Anhelo alcanzar Tu gran promesa",
+      "La vida contigo,",
+      "no hay mayor felicidad",
+      "",
+      "Sé que no soy digno, y aún me has llamado",
+      "Y por Tu fe en mi, Te agradezco",
+      "",
+      "Sólo puedo volver a darte gracias",
+      "Te glorificaré sin cesar",
+      "Anhelo alcanzar Tu gran promesa",
+      "La vida contigo,",
+      "no hay mayor felicidad",
+      "",
+      "Sólo puedo volver a darte gracias",
+      "Te glorificaré sin cesar",
+      "Anhelo alcanzar Tu gran promesa",
+      "La vida contigo,",
+      "no hay mayor felicidad",
+      "",
+      "Sólo puedo volver a darte gracias"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA PILING MO",
+    "dhnId": "jZoW1CZZ0YWYq4L8zPkQ",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-21T00:00:00.000Z",
+    "modified": "2026-08-28T18:20:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CONTIGO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT SA PAGMAMAHAL (ENGLISH)",
+    "lines": [
+      "Father dear, my offering I give to You",
+      "I pray You’ll hear this heart of mine that worships You",
+      "I thank You for all Your love and all Your care",
+      "Though I’m lowly, You showed me Your mercy and grace",
+      "",
+      "Even my entire life will not suffice",
+      "To give in turn for all Your Son had sacrificed",
+      "Until the end, I promise to serve only You",
+      "Please help me to always remain faithful and true",
+      "",
+      "Thank You for Your love,",
+      "O dear Father up above",
+      "I cannot measure",
+      "the depth of Your eternal love",
+      "We were the reason",
+      "why You gave Your Begotten Son",
+      "Now we have our hope",
+      "for the life You promised us",
+      "",
+      "O Father please forgive me of my sins and faults",
+      "And may You find my offering acceptable",
+      "The filthiness here in my heart please wash away",
+      "The Spirit You gave unto me don’t take away",
+      "",
+      "Thank You for Your love,",
+      "O dear Father up above",
+      "I cannot measure",
+      "the depth of Your eternal love",
+      "We were the reason",
+      "why You gave Your Begotten Son",
+      "Now we have our hope",
+      "for the life You promised us",
+      "",
+      "Thank You for Your love,",
+      "O dear Father up above",
+      "I cannot measure",
+      "the depth of Your eternal love",
+      "We were the reason",
+      "why You gave Your Begotten Son",
+      "Now we have our hope",
+      "for the life You promised us",
+      "",
+      "O Father thank You for the love You’ve given us"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SALAMAT SA PAGMAMAHAL",
+    "dhnId": "r8o8yesXUmFTUZNvcz0W",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-12-11T05:51:17.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THANK YOU FOR YOUR LOVE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

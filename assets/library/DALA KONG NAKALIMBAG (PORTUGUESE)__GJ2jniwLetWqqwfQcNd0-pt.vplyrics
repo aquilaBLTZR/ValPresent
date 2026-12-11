@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DALA KONG NAKALIMBAG (PORTUGUESE)",
+    "lines": [
+      "As provações vêm sem parar tristeza sobre tristeza",
+      "O coração quer se render, pois não consegue suportar",
+      "De dia tem preocupação, de noite vem a aflição",
+      "Temo amanhã perder, ó Pai, a nossa união",
+      "",
+      "Mas na minha exaustão eu tenho a recordação",
+      "Dos açoites em Jesus e toda a Sua aflição",
+      "Puseram Ele lá na cruz, a Sua vida Ele deu",
+      "Do mesmo jeito eu padeço carregando o fardo meu",
+      "É meu pequeno gesto de padecer com meu Senhor",
+      "",
+      "A cada lágrima de dor que cai dos meus olhos",
+      "E sempre que a solidão me faz ficar em prantos",
+      "No meu pensamento vem o meu Senhor Jesus",
+      "O sofrimento Dele foi pior do que os meus",
+      "",
+      "A cada lágrima de dor que cai dos meus olhos",
+      "E sempre que a solidão me faz ficar em prantos",
+      "No meu pensamento vem o meu Senhor Jesus",
+      "O sofrimento Dele foi pior do que os meus",
+      "",
+      "A marca de Jesus está impressa no meu ser",
+      "Ela está gravada em mim e vai permanecer",
+      "A marca de Jesus está impressa no meu ser",
+      "São os exemplos que Ele me fez ver",
+      "Eu prometi a Ti, ó Pai, por toda a vida suportar",
+      "Me ajuda, ó Senhor, para eu triunfar",
+      "",
+      "A marca de Jesus está impressa no meu ser",
+      "Ela está gravada em mim e vai permanecer",
+      "A marca de Jesus está impressa no meu ser",
+      "São os exemplos que Ele me fez ver",
+      "Eu prometi a Ti, ó Pai, por toda a vida suportar",
+      "Me ajuda, ó Senhor, para eu triunfar",
+      "",
+      "Eu prometi a Ti, ó Pai, por toda a vida suportar",
+      "Me ajuda, ó Senhor, para eu triunfar",
+      "Me ajuda, ó Senhor, para eu triunfar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DALA KONG NAKALIMBAG",
+    "dhnId": "GJ2jniwLetWqqwfQcNd0",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T03:53:14.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "IMPRESSA O MEU SER",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

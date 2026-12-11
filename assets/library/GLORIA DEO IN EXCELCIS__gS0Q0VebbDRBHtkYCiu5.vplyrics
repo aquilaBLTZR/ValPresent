@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GLORIA DEO IN EXCELCIS",
+    "lines": [
+      "Gloria Deo in Excelcis",
+      "(Gloria Deo in Excelsis)",
+      "Gloria Deo in Excelcis",
+      "(Gloria Deo in Excelsis)",
+      "",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "",
+      "We have come to celebrate all the great works You have done",
+      "And sing to You our praises for You’ve given us Your son",
+      "He washed away our filthiness, redeemed the sins of man",
+      "We thank You loving Father for You are our only One",
+      "",
+      "You have shone Your guiding light in our hearts so we may see",
+      "You gave us joy and comfort for You have set our hearts free",
+      "We honor and praise Your name proclaim Your Majesty",
+      "We offer You thanksgiving with our love eternally",
+      "",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "",
+      "Now our souls are sanctified, worthy of eternal life",
+      "You gave us strength and courage to endure the coming plights",
+      "You’ve brought us to perfection, we praise You with our might",
+      "We are Your sons forever, truly blessed in Your sight",
+      "",
+      "Glory, Glory to our God, Glory in the Highest",
+      "Glory, Glory to our God, Glory in the Highest",
+      "",
+      "Aleluia, Glory in the Highest",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria, Gloria Deo, Gloria in Excelsis",
+      "Gloria in Excelsis",
+      "Gloria Deo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "GLORIA DEO IN EXCELCIS",
+    "dhnId": "gS0Q0VebbDRBHtkYCiu5",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-10-16T14:05:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GLORIA DEO IN EXCELSIS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

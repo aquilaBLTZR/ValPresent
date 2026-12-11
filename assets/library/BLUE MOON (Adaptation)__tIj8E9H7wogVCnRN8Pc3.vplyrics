@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BLUE MOON (Adaptation)",
+    "lines": [
+      "Ngayon, mahal na Panginoon",
+      "Sana ay makasumpong",
+      "Ng lingap Mo’t pagtugon",
+      "",
+      "Kami nananatiling matibay",
+      "Kaloob Mong mga aral",
+      "Kayamanan sa ’ming buhay",
+      "",
+      "At hinding-hindi kalilimutan",
+      "Pangalan Mo’y aawitan",
+      "Sa awa’t tulong Mo’y panghahawakan",
+      "Ang hiwaga ng katotohanan",
+      "",
+      "Ama, kaawan Mo sana",
+      "Sa aming mga balisa",
+      "Alalayan sa tuwina",
+      "",
+      "At hinding-hindi kalilimutan",
+      "Pangalan Mo’y aawitan",
+      "Sa awa’t tulong Mo’y panghahawakan",
+      "Ang hiwaga ng katotohanan",
+      "",
+      "Ama, kaawan Mo sana",
+      "Sa aming mga balisa",
+      "Alalayan sa tuwina",
+      "At sa bayan Mong paraiso",
+      "Sa piling Mo at ni Kristo",
+      "Ligaya’y ’di maglalaho",
+      "",
+      "Ligaya’y ’di maglalaho",
+      "Ligaya’y ’di maglalaho"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BLUE MOON (Adaptation)",
+    "dhnId": "tIj8E9H7wogVCnRN8Pc3",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-03T05:24:20.000Z",
+    "modified": "2026-11-04T15:28:07.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BLUE MOON",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "BLUE MOON (Adaptation)",
+      "Lyrics By: Bro. Eli Soriano",
+      "",
+      "Ngayon mahal na Panginoon",
+      "Sana ay makasumpong",
+      "Ng lingap Mo’t pagtugon",
+      "",
+      "Kami nananatiling matibay",
+      "Kaloob Mong mga aral",
+      "Kayamanan sa’ming buhay",
+      "",
+      "At hinding-hindi kalilimutan",
+      "Pangalan Mo’y aawitan",
+      "Sa awa’t tulong Mo’y panghahawakan",
+      "Ang hiwaga ng katotohanan",
+      "",
+      "Ama kaawan Mo sana",
+      "Sa aming mga balisa",
+      "Alalayan sa tuwina",
+      "",
+      "At hinding-hindi kalilimutan",
+      "Pangalan Mo’y aawitan",
+      "Sa awa’t tulong Mo’y panghahawakan",
+      "Ang hiwaga ng katotohanan",
+      "",
+      "Ama kaawan Mo sana",
+      "Sa aming mga balisa",
+      "Alalayan sa tuwina",
+      "At sa bayan Mong paraiso",
+      "Sa piling Mo at ni Kristo",
+      "Ligaya’y ’di maglalaho",
+      "",
+      "Ligaya’y ’di maglalaho",
+      "Ligaya’y ’di maglalaho"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

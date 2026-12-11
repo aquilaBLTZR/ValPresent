@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAHAT NG BAGAY (SPANISH)",
+    "lines": [
+      "Los días pasan rápido en la vida",
+      "Y mi hombre exterior se debilita",
+      "Pero yo siento Tu amor absoluto",
+      "Tú me has cuidado y justificado",
+      "",
+      "Todas las cosas Te pertenecen",
+      "La vida, la fuerza y el alma también",
+      "Lo que yo ofrezco siempre",
+      "Cantos, acción de gracias",
+      "Y eternas alabanzas",
+      "",
+      "Las madrugadas que pasaron por mi vida",
+      "Tormentas que soporté con Tu ayuda",
+      "Cuando mi corazón estaba muy triste",
+      "Tomaste mi mano y me consolaste",
+      "",
+      "Todas las cosas Te pertenecen",
+      "La vida, la fuerza y el alma también",
+      "Lo que yo ofrezco siempre",
+      "Cantos, acción de gracias",
+      "Y eternas alabanzas",
+      "",
+      "No podría hacerlo por mi propia cuenta",
+      "Enfrentar las pruebas y la tristeza",
+      "Como mi exterior ya se debilita",
+      "Mi fe permanece que eres quien me guiará",
+      "",
+      "Todas las cosas Te pertenecen",
+      "La vida, la fuerza y el alma también",
+      "Lo que yo ofrezco siempre",
+      "Cantos, acción de gracias",
+      "Cantos, acción de gracias",
+      "Cantos, acción de gracias",
+      "Y eternas alabanzas",
+      "",
+      "Te agradezco para siempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LAHAT NG BAGAY",
+    "dhnId": "0mArcf25udslWjjdAqKe",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-31T00:00:00.000Z",
+    "modified": "2026-11-09T11:53:39.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TODAS LAS COSAS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS NG MGA DIOS (PORTUGUESE)",
+    "lines": [
+      "Nossos corações alegres são agradecidos",
+      "Mesmo sendo pobres,",
+      "Tu nos chamas de “Teu Povo”",
+      "Tu nos revelas a pura justiça",
+      "Ação de graças é nossa oferta",
+      "",
+      "Te louvaremos por toda nossa vida",
+      "Canções e danças são a nossa oferta",
+      "Somente a Ti é todo nosso amor",
+      "Tu és o nosso Deus pra sempre, ó Senhor",
+      "",
+      "Por Te conhecer nós somos bem aventurados",
+      "Deus dos deuses,",
+      "Deus de Abraão, Pai amado",
+      "Estar contigo é o nosso maior sonho",
+      "E Te vermos em Teu Paraíso",
+      "",
+      "Te louvaremos por toda nossa vida",
+      "Canções e danças são a nossa oferta",
+      "Somente a Ti é todo nosso amor",
+      "Tu és o nosso Deus pra sempre, ó Senhor",
+      "",
+      "Nossos corações alegres são agradecidos",
+      "Mesmo sendo pobres,",
+      "Tu nos chamas de “Teu Povo”",
+      "Tu nos revelas a pura justiça",
+      "Ação de graças é nossa oferta",
+      "",
+      "Te louvaremos por toda nossa vida",
+      "Canções e danças são a nossa oferta",
+      "Somente a Ti é todo nosso amor",
+      "Tu és o nosso Deus pra sempre, ó Senhor",
+      "",
+      "Te louvaremos por toda nossa vida",
+      "Canções e danças são a nossa oferta",
+      "Somente a Ti é todo nosso amor",
+      "Tu és o nosso Deus pra sempre, ó Senhor",
+      "",
+      "Tu és o nosso Deus pra sempre, ó Senhor",
+      "Deus dos deuses para sempre, ó Senhor",
+      "para sempre, ó Senhor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DIOS NG MGA DIOS",
+    "dhnId": "sNuepbpnaN8vslq7VMJa",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T04:07:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DEUS DOS DEUSES",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

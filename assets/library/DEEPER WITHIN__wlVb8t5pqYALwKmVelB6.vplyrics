@@ -1,0 +1,121 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DEEPER WITHIN",
+    "lines": [
+      "When the world gets loud",
+      "And my mind won’t rest",
+      "When fear takes hold",
+      "And brings unrest",
+      "",
+      "I recall His purpose diviner",
+      "To walk in good works by His design",
+      "",
+      "I choose His love to live His way",
+      "To do what’s good, to choose what’s right",
+      "His peace is showing in how I live",
+      "It shines through works deeper within",
+      "",
+      "Oh, oh, whoa",
+      "Oh, oh, whoa",
+      "Oh, oh, whoa",
+      "",
+      "Oh, oh, whoa",
+      "Oh, oh, whoa",
+      "Oh, oh, whoa",
+      "",
+      "From morning light",
+      "To when dreams take flight",
+      "With every step",
+      "And breath at night",
+      "",
+      "He’s always close, through thick and thin",
+      "His promise lives deep within",
+      "",
+      "I choose His love to live His way",
+      "To do what’s good, to choose what’s right",
+      "His peace is showing in how I live",
+      "It shines through works deeper within",
+      "",
+      "No fear can stop what God began",
+      "I walk in strength, I live his plan",
+      "",
+      "I choose His love to live His way",
+      "To do what’s good, to choose what’s right",
+      "His peace is showing in how I live",
+      "It shines through works deeper within",
+      "",
+      "I choose His love to live His way",
+      "To do what’s good, to choose what’s right",
+      "His peace is showing in how I live",
+      "It shines through works deeper within",
+      "",
+      "I choose His love to live His way",
+      "To do what’s good, to choose what’s right…",
+      "",
+      "I choose His love to live His way",
+      "To do what’s good, to choose what’s right",
+      "His peace is showing in how I live",
+      "It shines through works deeper within"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DEEPER WITHIN",
+    "dhnId": "wlVb8t5pqYALwKmVelB6",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-12T12:59:55.000Z",
+    "modified": "2025-12-12T12:59:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DEEPER WITHIN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 39,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

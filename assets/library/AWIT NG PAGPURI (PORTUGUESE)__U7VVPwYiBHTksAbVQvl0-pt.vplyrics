@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPURI (PORTUGUESE)",
+    "lines": [
+      "Levando o meu fardo pensei até em desistir",
+      "Me dava timidez de chamar a Ti",
+      "Por causa dos meus inúmeros pecados",
+      "Eu me perguntava se seria perdoado",
+      "",
+      "Tua santa voz de repente ouvi",
+      "E me conduziu a confiar em Ti",
+      "A deixar pra trás o pecado que me aflige",
+      "Do primeiro amor Ela relembrou a mim",
+      "",
+      "Então mais uma vez ó Pai eu cantarei",
+      "Com o som da minha voz, um louvor entoarei",
+      "Aceita a melodia que apresento a Ti",
+      "Que ouças no Teu céu enquanto oro a Ti",
+      "",
+      "Com Tua ajuda consigo terminar",
+      "Nesta corrida eu irei me aplicar",
+      "Se me acompanhares eu poderei vencer",
+      "Que eu esteja contigo na eternidade",
+      "",
+      "na eternidade",
+      "",
+      "Então mais uma vez ó Pai eu cantarei",
+      "Com o som da minha voz, um louvor entoarei",
+      "Aceita a melodia que apresento a Ti",
+      "Que ouças no Teu céu",
+      "Que ouças no Teu céu",
+      "",
+      "Que ouças no Teu céu enquanto oro a Ti"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPURI",
+    "dhnId": "U7VVPwYiBHTksAbVQvl0",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-07T03:47:35.000Z",
+    "modified": "2026-12-07T11:59:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "UM LOUVOR ENTOAREI",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

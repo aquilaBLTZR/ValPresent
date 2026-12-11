@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA",
+    "lines": [
+      "Ama, sa pagsinta",
+      "Nagbigay pag-asa",
+      "Upang makadama",
+      "Walang hanggang ligaya",
+      "",
+      "Tiniis Mo ang sakit",
+      "Hirap ng damdamin",
+      "Anak Mo’y nasaktan",
+      "Nang dahil sa amin",
+      "",
+      "Ikaw ang Dios na nagbigay",
+      "Ng lahat sa amin",
+      "Buhay at lakas na taglay",
+      "Sampu ng tangkilik",
+      "",
+      "Sa pag-ibig Mo’y ibinigay",
+      "Anak Mong iniibig",
+      "Dakila Mong pagmamahal",
+      "‘Di namin malirip",
+      "",
+      "Ikaw ang Dios na nagbigay",
+      "Ng lahat sa amin",
+      "Buhay at lakas na taglay",
+      "Sampu ng tangkilik",
+      "",
+      "Sa pag-ibig Mo’y ibinigay",
+      "Anak Mong iniibig",
+      "Dakila Mong pagmamahal",
+      "‘Di namin malirip",
+      "",
+      "Ama salamat sa Iyo",
+      "Sa Iyong pag-ibig",
+      "Hindi Mo ipinagkait",
+      "Anak Mong iniibig",
+      "",
+      "Hindi Mo ipinagkait",
+      "Anak Mong iniibig"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA",
+    "dhnId": "G5FaWzsQVxhXtqLRCL3G",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-05T05:36:08.000Z",
+    "modified": "2026-04-05T05:36:08.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AMA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PAG-IBIG MO (SPANISH)",
+    "lines": [
+      "Un año entero otra vez ya pasó",
+      "por todo tu amor te agradecemos",
+      "",
+      "Cada momento de esta vida",
+      "está lleno de tu clemencia",
+      "Y aunque yo tengo muchas fallas",
+      "bastan tus bondades y gracia",
+      "",
+      "Tu amor Oh Dios nosotros sentimos",
+      "con cada salida y cada puesta de sol",
+      "Y por un año más que tú has dado",
+      "te damos gracias por todo tu amor",
+      "",
+      "No tengo nada para retribuir",
+      "toda tu salvación y paciencia",
+      "Que tú aceptes la Acción de Gracias,",
+      "Señor te ofrezco todo en mi vida",
+      "",
+      "Tu amor Oh Dios nosotros sentimos",
+      "con cada salida y cada puesta de sol",
+      "Y por un año más que tú has dado",
+      "te damos gracias por todo tu amor",
+      "",
+      "Aunque te causo dolor Señor",
+      "más tú comprendes mi flaqueza",
+      "",
+      "Tu amor Oh Dios nosotros sentimos",
+      "con cada salida y cada puesta de sol",
+      "Y por un año más que tú has dado",
+      "te damos gracias por todo tu amor",
+      "",
+      "Te damos gracias por un año que pasó",
+      "",
+      "Amén"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PAG-IBIG MO",
+    "dhnId": "9t5llwQxSD4pDUEl9agT",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-01T00:00:00.000Z",
+    "modified": "2026-12-11T07:08:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TU AMOR OH DIOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

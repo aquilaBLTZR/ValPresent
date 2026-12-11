@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ISANG MILYONG PASALAMAT (Adaptation of “A Million Thanks ”)",
+    "lines": [
+      "Isang milyong pasalamat",
+      "",
+      "Oh Hesus, salamat sa Iyo",
+      "Nang makilala Ka",
+      "Daigdig ko’y nabago",
+      "",
+      "Nang ako’y wala nang pag-asa",
+      "Sa pagkukupkop Mo",
+      "Nagtamong ligaya",
+      "",
+      "Hindi malilimot maghandog",
+      "Pagpupuri tuwina",
+      "Isang milyong salamat pa",
+      "",
+      "Nang ako’y wala nang pag-asa",
+      "Sa pagkukupkop Mo",
+      "Nagtamong ligaya",
+      "",
+      "Hindi malilimot maghandog",
+      "Pagpupuri tuwina",
+      "Isang milyong salamat pa",
+      "",
+      "Isang milyong salamat pa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ISANG MILYONG PASALAMAT (Adaptation of “A Million Thanks ”)",
+    "dhnId": "ZPBBdaHqjDxF22N0zOmH",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-05-24T00:00:00.000Z",
+    "modified": "2026-11-06T03:07:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ISANG MILYONG PASALAMAT",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “A Million Thanks To You”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 16,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "ISANG MILYONG PASALAMAT",
+      "(Adaptation of “A Million Thanks To You”)",
+      "Lyrics by Bro. Eli Soriano",
+      "",
+      "Isang milyong pasalamat",
+      "",
+      "Oh Hesus, salamat sa Iyo",
+      "Nang makilala Ka",
+      "Daigdig ko’y nabago",
+      "",
+      "Nang ako’y wala nang pag-asa",
+      "Sa pagkukupkop Mo",
+      "Nagtamong ligaya",
+      "",
+      "Hindi malilimot maghandog",
+      "Pagpupuri tuwina",
+      "Isang milyong salamat pa",
+      "",
+      "Instrumental",
+      "",
+      "Nang ako’y wala nang pag-asa",
+      "Sa pagkukupkop Mo",
+      "Nagtamong ligaya",
+      "",
+      "Hindi malilimot maghandog",
+      "Pagpupuri tuwina",
+      "Isang milyong salamat pa",
+      "",
+      "Isang milyong salamat pa"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

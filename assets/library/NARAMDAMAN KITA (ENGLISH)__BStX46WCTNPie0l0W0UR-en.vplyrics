@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARAMDAMAN KITA (ENGLISH)",
+    "lines": [
+      "How blessed I am to be here and to be one",
+      "With the people of god so good and pleasant",
+      "A mark that we’re of God that others will see",
+      "Is the love for one another, fervently",
+      "",
+      "And when I come to behold the works of love",
+      "In every place where there are brethren from God",
+      "I can’t but feel joy that springs from deep inside",
+      "A feeling that I, with words, cannot describe",
+      "",
+      "I feel this joy that I can’t ever explain",
+      "And there’s this feeling that words cannot express",
+      "And as my tears fall from this joy that I feel",
+      "All I can say is thank You Father dear",
+      "",
+      "Each cup of water we give to those in need",
+      "Each meal we offer, each hungry mouth we feed",
+      "There’s no good deed that will not be remembered",
+      "By the Lord God, our merciful Father",
+      "",
+      "And despite the many hardships that we face",
+      "Our hearts and minds are filled with peace and with grace",
+      "The joy and gladness we feel each night and day",
+      "The whole world can’t ever equal nor replace",
+      "",
+      "I feel this joy that I can’t ever explain",
+      "And there’s this feeling that words cannot express",
+      "And as my tears fall from this joy that I feel",
+      "All I can say is thank You Father dear",
+      "",
+      "I thank You O Lord God for this feeling inside me",
+      "This faith that I have in me, I’ve felt deep inside",
+      "This hope in me, I’ve felt it deep inside",
+      "And your great love O God, I’ve felt deep inside",
+      "I thank You O Jesus that I felt You inside",
+      "",
+      "I felt You deep inside"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NARAMDAMAN KITA",
+    "dhnId": "BStX46WCTNPie0l0W0UR",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-10T00:00:00.000Z",
+    "modified": "2026-08-18T09:16:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I FELT YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Sonny Catan",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

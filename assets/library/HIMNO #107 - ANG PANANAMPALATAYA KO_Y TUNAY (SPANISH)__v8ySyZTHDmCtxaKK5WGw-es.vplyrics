@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #107 - ANG PANANAMPALATAYA KO’Y TUNAY (SPANISH)",
+    "lines": [
+      "LA FE QUE TENGO ES VERDADERA",
+      "",
+      "La fe que tengo es verdadera",
+      "En la Iglesia de Dios que es gloriosa",
+      "Cristo Jesús es el que guía",
+      "a todos los que Él gobierna",
+      "",
+      "Cierta... y auténtica",
+      "y auténtica... y auténtica",
+      "Iglesia de Dios en Cristo Jesús, santa",
+      "Columna y base... y auténtica",
+      "de la verdad... y auténtica",
+      "merece toda nuestra confianza",
+      "",
+      "Dios promete si actuamos con lealtad",
+      "Es Jesús quién dará recompensa",
+      "procuremos de cumplir Su doctrina",
+      "siendo fieles hasta el final",
+      "",
+      "Cierta... y auténtica",
+      "y auténtica... y auténtica",
+      "Iglesia de Dios en Cristo Jesús, santa",
+      "Columna y base... y auténtica",
+      "de la verdad... y auténtica",
+      "merece toda nuestra confianza",
+      "",
+      "Toda nuestra ansiedad y las cargas",
+      "Al Padre y al Hijo echémoslas",
+      "Para ser salvos de toda la maldad",
+      "Obedezcamos con alegría",
+      "",
+      "Cierta... y auténtica",
+      "y auténtica... y auténtica",
+      "Iglesia de Dios en Cristo Jesús, santa",
+      "Columna y base... y auténtica",
+      "de la verdad... y auténtica",
+      "merece toda nuestra confianza",
+      "",
+      "Al necio no hay que imitar nunca",
+      "construyó su casa sobre la arena",
+      "Al contrario, porque nuestra esperanza",
+      "es Cristo la piedra angular",
+      "",
+      "Cierta... y auténtica",
+      "y auténtica... y auténtica",
+      "Iglesia de Dios en Cristo Jesús, santa",
+      "Columna y base... y auténtica",
+      "de la verdad... y auténtica",
+      "merece toda nuestra confianza"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #107 - ANG PANANAMPALATAYA KO’Y TUNAY",
+    "dhnId": "v8ySyZTHDmCtxaKK5WGw",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:13:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #107",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

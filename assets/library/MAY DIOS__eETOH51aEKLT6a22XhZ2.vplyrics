@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAY DIOS",
+    "lines": [
+      "Sumisikat ang araw",
+      "dahil sa pag-ibig ng Dios",
+      "Bumubuhos ang ulan",
+      "dahil sa pag-ibig ng Dios",
+      "Umiikot ang mundo",
+      "dahil sa pag-ibig ng Dios",
+      "Kaya mangmang silang nagsabing",
+      "walang Dios",
+      "",
+      "May Dios sa ‘tin ay lumalang",
+      "Atin Siyang lapitan",
+      "Na may mga awitan",
+      "May Dios, dapat pasalamatan",
+      "Sa Kaniyang kabutiha’t kagandahang loob",
+      "na ‘di nagkukulang",
+      "",
+      "Ang Ibon may pagkain",
+      "dahil sa pag-ibig ng Dios",
+      "Ang damo ay may damit",
+      "dahil sa pag-ibig ng Dios",
+      "Ang tao ay may buhay",
+      "dahil sa pag-ibig ng Dios",
+      "Kaya mangmang silang nagsabing",
+      "walang Dios",
+      "",
+      "May Dios sa ‘tin ay lumalang",
+      "Atin Siyang lapitan",
+      "Na may mga awitan",
+      "May Dios, dapat pasalamatan",
+      "Sa Kaniyang kabutiha’t kagandahang loob",
+      "na ‘di nagkukulang",
+      "",
+      "May Dios sa ‘tin ay lumalang",
+      "Atin Siyang lapitan",
+      "Na may mga awitan",
+      "May Dios, dapat pasalamatan",
+      "Sa Kaniyang kabutiha’t kagandahang loob",
+      "na ‘di nagkukulang",
+      "",
+      "Sa Kaniyang kabutiha’t kagandahang loob",
+      "na ‘di nagkukulang"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAY DIOS",
+    "dhnId": "eETOH51aEKLT6a22XhZ2",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-03-08T04:56:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MAY DIOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

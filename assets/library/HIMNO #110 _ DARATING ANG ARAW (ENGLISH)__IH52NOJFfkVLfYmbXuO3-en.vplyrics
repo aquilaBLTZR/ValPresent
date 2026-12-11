@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #110 – DARATING ANG ARAW (ENGLISH)",
+    "lines": [
+      "THE DAY WILL COME",
+      "",
+      "There is one appointed day that all men can’t ever avoid",
+      "From the rising of the sun, there will appear",
+      "And as far as unto where the sun sets, all men will behold",
+      "Christ Jesus, the light that evil doers fear",
+      "",
+      "He shall come, the Lord and savior",
+      "(He shall come and He shall reign and judge the world)",
+      "He shall come, the Lord and savior",
+      "(He shall come and He shall reign and judge the world)",
+      "He shall come, the Lord and savior",
+      "(He shall come, the Lord and savior)",
+      "Christ Jesus the Lord will reign and judge the world",
+      "",
+      "At the last trump of the trumpet then the dead will rise once more",
+      "They shall give account before the mighty King",
+      "And He will reward all men according to their works before",
+      "Unto the triumphant great joy God will bring",
+      "",
+      "He shall come, the Lord and savior",
+      "(He shall come and He shall reign and judge the world)",
+      "He shall come, the Lord and savior",
+      "(He shall come and He shall reign and judge the world)",
+      "He shall come, the Lord and savior",
+      "(He shall come, the Lord and savior)",
+      "Christ Jesus the Lord will reign and judge the world",
+      "",
+      "And the cross that we did bear, let’s carry through with all our might",
+      "Let us hold fast to our hope until the end",
+      "Of the Christian household, strive to be a part all of your life",
+      "Not in endless torment, fire that can’t be quenched",
+      "",
+      "He shall come, the Lord and savior",
+      "(He shall come and He shall reign and judge the world)",
+      "He shall come, the Lord and savior",
+      "(He shall come and He shall reign and judge the world)",
+      "He shall come, the Lord and savior",
+      "(He shall come, the Lord and savior)",
+      "Christ Jesus the Lord will reign and judge the world"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #110 – DARATING ANG ARAW",
+    "dhnId": "IH52NOJFfkVLfYmbXuO3",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-11-25T00:00:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #110",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

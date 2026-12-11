@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MASDAN (ENGLISH)",
+    "lines": [
+      "Are you hurting deep inside?",
+      "Is your heart agonized?",
+      "Do you bear a heavy load?",
+      "Your heart fraught with sorrow?",
+      "",
+      "Wishing there was someone",
+      "To confide in and trust on?",
+      "All answers you wish to find",
+      "To the questions in your mind?",
+      "",
+      "Look unto the Lord Jesus",
+      "And be founded on Christ Jesus",
+      "He’s a salvation unto us",
+      "He’ll give life eternal unto us",
+      "",
+      "If you’re seeking happiness",
+      "Live life in peace, your soul at rest",
+      "Put all of your trust in Him",
+      "Cast all your cares unto him",
+      "",
+      "Ask and trust you shall be given",
+      "Knock and to you it shall be opened",
+      "Sincerely seek and you shall find",
+      "He’s the true rest for your soul and mine",
+      "",
+      "Look unto the Lord Jesus",
+      "And be founded on Christ Jesus",
+      "He’s a salvation unto us",
+      "He’ll give life eternal unto us",
+      "Eternal life",
+      "",
+      "Look unto the Lord Jesus",
+      "And be founded on Christ Jesus",
+      "He’s a salvation unto us",
+      "He’ll give life eternal unto us",
+      "",
+      "Look unto Jesus",
+      "Salvation unto us",
+      "He’ll give life eternal unto us"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MASDAN",
+    "dhnId": "XSoeS4vrCNZvm5LHYLZe",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-23T00:00:00.000Z",
+    "modified": "2026-08-25T08:12:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LOOK UNTO JESUS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

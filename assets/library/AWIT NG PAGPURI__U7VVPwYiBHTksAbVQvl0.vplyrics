@@ -1,0 +1,139 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPURI",
+    "lines": [
+      "Sa bigat ng dala, tila susuko na",
+      "Nahihiya akong Ika’y tawagin pa",
+      "Dahil sa dami ng aking mga sala",
+      "Ako ba kaya ay mapapatawad pa",
+      "",
+      "Ngunit nang marinig ang banal Mong tinig",
+      "Inaakay akong sa Iyo’y manalig",
+      "Talikdan ang sala na lumiligalig",
+      "At alalahanin ang unang pag-ibig",
+      "",
+      "Kaya ako Ama’y muling umaawit",
+      "Awit ng papuri mula sa ’king tinig",
+      "Nawa ay tanggapin haing hinihimig",
+      "Dalangin ay dinggin Mo sa Iyong langit",
+      "",
+      "Sa tulong Mo ay tatapusin ko",
+      "Magtutumulin sa aking pagtakbo",
+      "Basta’t kasama Ka’y magwawagi ako",
+      "Na makapiling Ka sa paraiso Mo",
+      "",
+      "Sa paraiso Mo",
+      "",
+      "Kaya ako Ama’y muling umaawit",
+      "Awit ng papuri mula sa ’king tinig",
+      "Nawa ay tanggapin haing hinihimig",
+      "Dalangin ay dinggin",
+      "Dalangin ay dinggin",
+      "",
+      "Dalangin ay dinggin sa Iyong langit"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPURI",
+    "dhnId": "U7VVPwYiBHTksAbVQvl0",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-07T03:47:35.000Z",
+    "modified": "2026-12-07T11:59:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AWIT NG PAGPURI",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "AWIT NG PAGPURI",
+      "",
+      "I",
+      "Sa bigat ng dala, tila susuko na",
+      "Nahihiya akong Ika’y tawagin pa",
+      "Dahil sa dami ng aking mga sala",
+      "Ako ba kaya ay mapapatawad pa",
+      "",
+      "REFRAIN",
+      "Ngunit nang marinig ang banal Mong tinig",
+      "Inaakay akong sa Iyo’y manalig",
+      "Talikdan ang sala na lumiligalig",
+      "At alalahanin ang unang pag-ibig",
+      "",
+      "CHORUS",
+      "Kaya ako Ama’y muling umaawit",
+      "Awit ng papuri mula sa ’king tinig",
+      "Nawa ay tanggapin haing hinihimig",
+      "Dalangin ay dinggin Mo sa Iyong langit",
+      "",
+      "BRIDGE",
+      "Sa tulong Mo ay tatapusin ko",
+      "Magtutumulin sa aking pagtakbo",
+      "Basta’t kasama Ka’y magwawagi ako",
+      "Na makapiling Ka sa paraiso Mo",
+      "",
+      "Sa paraiso Mo",
+      "",
+      "CHORUS",
+      "Kaya ako Ama’y muling umaawit",
+      "Awit ng papuri mula sa ’king tinig",
+      "Nawa ay tanggapin haing hinihimig",
+      "Dalangin ay dinggin",
+      "Dalangin ay dinggin",
+      "",
+      "CODA",
+      "Dalangin ay dinggin sa Iyong langit",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

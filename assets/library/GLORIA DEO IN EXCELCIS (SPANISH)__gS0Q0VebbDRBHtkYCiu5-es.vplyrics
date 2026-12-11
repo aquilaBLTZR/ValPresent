@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GLORIA DEO IN EXCELCIS (SPANISH)",
+    "lines": [
+      "Gloria a Dios en las alturas",
+      "(Gloria a Dios en las alturas)",
+      "Gloria a Dios en las alturas",
+      "(Gloria a Dios en las alturas)",
+      "",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "",
+      "Estamos celebrando Todas Tus grandes obras",
+      "Cantamos las alabanzas Porque nos diste Tu Hijo",
+      "Él nos limpió de pecados Nos ha redimido",
+      "Gracias oh Padre nuestro Eres nuestro único",
+      "",
+      "Tu luz nos has brillado Para que podamos ver",
+      "Nos diste alegría porque nos has librado",
+      "Tu nombre santo honramos También Tu majestad",
+      "Acción de gracias damos Hasta la eternidad",
+      "",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "",
+      "Tú nos santificaste Dignos a la vida eterna",
+      "Coraje Tú nos diste Para que triunfemos",
+      "Tú nos santificaste Somos Tus hijos siempre",
+      "Te glorificaremos porque somos benditos",
+      "",
+      "Gloria, gloria a nuestro Dios Gloria en las alturas",
+      "Gloria, gloria a nuestro Dios Gloria en las alturas",
+      "",
+      "Aleluya, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria, Gloria a Dios, Gloria en las alturas",
+      "Gloria en las alturas",
+      "¡Gloria A Dios!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "GLORIA DEO IN EXCELCIS",
+    "dhnId": "gS0Q0VebbDRBHtkYCiu5",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-10-16T14:05:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GLORIA EN LAS ALTURAS A DIOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,116 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAHIT SA SULOK LANG (ENGLISH)",
+    "lines": [
+      "Even in the corner of Your lovely Paradise",
+      "As long as I’m always with You",
+      "in Your city so divine",
+      "The sufferings I face in life, I know and realize",
+      "Will not ever compare",
+      "to Your glory, O Most High",
+      "",
+      "How I await so eagerly",
+      "for Your return I long to see",
+      "And always on my mind: Your millennial reign to be",
+      "And if the time should come, I’ll fin’lly close my eyes",
+      "Come the first resurrection",
+      "I hope You’ll open my eyes",
+      "",
+      "Your endless love’s my guiding light,",
+      "my source of strength each and night",
+      "As I sojourn in life,",
+      "You are always my guide",
+      "And watching over me,",
+      "You hold my hand so tight",
+      "So I won’t be apart from Your",
+      "eternal love and light",
+      "",
+      "Even in the corner of Your lovely Paradise",
+      "As long as I’m always with You",
+      "in Your city so divine",
+      "The sufferings I face in life, I know and realize",
+      "Will not ever compare",
+      "to Your glory, O Most High",
+      "",
+      "In return for Your kindness, Lord,",
+      "all I can give are thanks and praise",
+      "You’re so good unto all,",
+      "without regard to one’s race",
+      "You’ve cared so much for me,",
+      "You’ve called and chosen me",
+      "And in return I offer You",
+      "my praise so faithfully",
+      "",
+      "Even in the corner of Your lovely Paradise",
+      "As long as I’m always with You",
+      "in Your city so divine",
+      "The sufferings I face in life, I know and realize",
+      "Will not ever compare",
+      "to Your glory, O Most High",
+      "",
+      "The sufferings I face in life, I know and realize",
+      "Will not ever compare to Your glory, O Most High",
+      "Will not ever compare to Your glory, O Most High"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAHIT SA SULOK LANG",
+    "dhnId": "JgLlSsgwoKXRvivO6Ysi",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-11-06T04:36:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EVEN IN A CORNER",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

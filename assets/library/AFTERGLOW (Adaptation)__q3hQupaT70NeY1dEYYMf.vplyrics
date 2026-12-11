@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AFTERGLOW (Adaptation)",
+    "lines": [
+      "Malaon nang araw",
+      "Nang aking mamasdan",
+      "Ang pagsikat ng araw",
+      "",
+      "Ngayo'y malapit na",
+      "Pagtatakip-silim",
+      "Umaasang darating",
+      "",
+      "Hinihintay",
+      "Ang pangakong",
+      "Pagbabalik",
+      "Ng mahal ko",
+      "",
+      "Ako ay may tiwala",
+      "Tapat Niyang salita",
+      "",
+      "Kukupkupin",
+      "Aampunin",
+      "Magwawakas",
+      "Ang panimdim",
+      "",
+      "Magtatakip-silim",
+      "Araw magdidilim",
+      "At ang mga bituin",
+      "",
+      "Sa araw na yaon",
+      "Liliwanag",
+      "Pag-asang",
+      "Lagi nang aking pangarap",
+      "",
+      "Love's golden dawn and You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AFTERGLOW (Adaptation)",
+    "dhnId": "q3hQupaT70NeY1dEYYMf",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AFTERGLOW",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

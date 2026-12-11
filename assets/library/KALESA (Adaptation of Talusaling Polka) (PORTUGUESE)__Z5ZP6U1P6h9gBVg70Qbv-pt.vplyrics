@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KALESA (Adaptation of “Talusaling Polka”) (PORTUGUESE)",
+    "lines": [
+      "Outra vez então cantamos",
+      "somos os Teus escolhidos",
+      "Te oferecendo honras",
+      "e também agradecendo",
+      "",
+      "Em todas as ações de graças",
+      "suplicamos para Ti",
+      "Por favor, Pai, nos conceda",
+      "Tuas bênçãos até o fim",
+      "",
+      "Em meio ao problema e dor",
+      "Ajuda a suportar, Senhor",
+      "Nos corações põe vestimenta",
+      "Com Tua doutrina que nos limpa",
+      "Cristo Jesus a nossa vida",
+      "Até o fim Senhor nos guia",
+      "És o pastor que seguiremos",
+      "Até a vida aqui findarmos",
+      "",
+      "Se porventura o mundo deixarmos",
+      "Nossa único pedido",
+      "Pai que em Tua cidade nós estejamos",
+      "",
+      "Caminho e vida,",
+      "Jesus Cristo salvador",
+      "Proteção e esperança",
+      "dos Teus pobres servos",
+      "O Teu povo vem cantando",
+      "pra Te suplicar",
+      "Cuida nossos passos",
+      "até tudo acabar",
+      "",
+      "A nossa pura gratidão é o que Te agrada",
+      "Que aceitável oh Jesus seja a nossa oferta",
+      "A Ti, unidos, vamos cantar",
+      "",
+      "Aqui estamos nós, (Caminho e vida,)",
+      "cantando (Jesus Cristo salvador)",
+      "Ó Jesus és (Proteção e esperança)",
+      "o nossso amado (dos Teus pobres servos)",
+      "Dor, aflição (O Teu povo vem cantando)",
+      "e a angústia (pra Te suplicar)",
+      "Oramos a Ti, (Cuida nossos passos)",
+      "alivia (até tudo acabar)",
+      "",
+      "A nossa pura gratidão é o que Te agrada",
+      "Que aceitável oh Jesus seja a nossa oferta",
+      "A Ti, unidos, vamos cantar",
+      "",
+      "Caminho e vida, (Aqui estamos nós,)",
+      "Jesus Cristo salvador (cantando)",
+      "Proteção e esperança (Ó Jesus és)",
+      "dos Teus pobres servos (o nosso amado)",
+      "O Teu povo vem cantando (Dor, aflição)",
+      "pra Te suplicar (e a angústia)",
+      "Cuida nossos passos (Oramos a Ti,)",
+      "até tudo acabar (alivia)",
+      "",
+      "Orarmos a Ti, alivia",
+      "Orarmos a Ti, alivia",
+      "Orarmos a Ti, alivia"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KALESA (Adaptation of “Talusaling Polka”)",
+    "dhnId": "Z5ZP6U1P6h9gBVg70Qbv",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-23T00:00:00.000Z",
+    "modified": "2026-12-10T17:16:58.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KALESA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Talusaling Polka”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

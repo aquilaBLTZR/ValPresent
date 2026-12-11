@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG MALIW (Adaptation Blue Bayou) (ENGLISH)",
+    "lines": [
+      "The time wherein we are all presently",
+      "As foretold in His prophecy",
+      "Vices, sorrows, wars we will see spread rampantly",
+      "",
+      "Round the world the love of many",
+      "Will wax cold and fade completely",
+      "Dangers looming around us, oh what misery",
+      "",
+      "Let us be careful then",
+      "Hold on fast, O dear brethren",
+      "To the word of God, never let it go",
+      "Until the end",
+      "We, whom He chose and He elected in",
+      "These last days He’ll heal and",
+      "We’ll have eternally",
+      "True joy in His home, great and holy",
+      "",
+      "He will end the world surely",
+      "In great heat, it will melt wholly",
+      "It will fade when that day arrives",
+      "with certainty",
+      "",
+      "Round the world the love of many",
+      "Will wax cold and fade completely",
+      "Dangers looming around us, oh what misery",
+      "",
+      "Let us be careful then",
+      "Hold on fast, O dear brethren",
+      "To the word of God, never let it go",
+      "Until the end",
+      "We, whom He chose and He elected in",
+      "These last days He’ll heal and",
+      "We’ll have eternally",
+      "True joy in His home, great and holy",
+      "",
+      "In the paradise of Jesus",
+      "Paths of pure gold awaiting us",
+      "How truly lovely is His home up there",
+      "And beyond compare",
+      "",
+      "The New Jerusalem",
+      "Where joy and cheer are unfading"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALANG MALIW (Adaptation Blue Bayou)",
+    "dhnId": "2vTFkkpRuxI8os7ijnaI",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-04T16:21:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "UNFADING JOY",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Blue Bayou)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 37,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

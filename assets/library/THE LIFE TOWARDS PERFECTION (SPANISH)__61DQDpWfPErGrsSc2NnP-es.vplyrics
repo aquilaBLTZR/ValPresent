@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE LIFE TOWARDS PERFECTION (SPANISH)",
+    "lines": [
+      "Oye las voces",
+      "de Tus siervos, Señor",
+      "Te agradecemos por Tu eterno amor",
+      "Venimos a Ti unidos",
+      "Y nos regocijamos",
+      "Con la vida hacia la perfección",
+      "",
+      "Llegó el tiempo para reunirnos",
+      "Tu santi nombre glorificamos",
+      "Nos trajiste a la luz y ahora vemos",
+      "Que en cada momento Tú nos guías",
+      "",
+      "Nos fortaleces para enfrentar pruebas",
+      "Iluminándonos cada día",
+      "La mente y corazón Tú los purifica",
+      "Nos conduces a la vida eterna",
+      "",
+      "Oye las voces",
+      "de Tus siervos, Señor",
+      "Te agradecemos por Tu eterno amor",
+      "Venimos a Ti unidos",
+      "Y nos regocijamos",
+      "Con la vida hacia la perfección",
+      "",
+      "Con toda nuestra fuerza Te adoramos",
+      "Hasta la eternidad lo haremos",
+      "Ofrecemos a Ti nuestras alabanzas",
+      "En los cielos cantaremos sin cesar",
+      "",
+      "Oye las voces",
+      "de Tus siervos, Señor",
+      "Te agradecemos por Tu eterno amor",
+      "Venimos a Ti unidos",
+      "Y nos regocijamos",
+      "Con la vida hacia la perfección",
+      "",
+      "No dejaremos que nada",
+      "Nos impida cumplir el deber",
+      "Hasta alcanzar la perfección",
+      "",
+      "Oye las voces",
+      "de Tus siervos, Señor",
+      "Te agradecemos por Tu eterno amor",
+      "Venimos a Ti unidos",
+      "Y nos regocijamos",
+      "Con la vida hacia",
+      "Con la vida hacia",
+      "Con la vida hacia la... perfección",
+      "",
+      "Amén"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THE LIFE TOWARDS PERFECTION",
+    "dhnId": "61DQDpWfPErGrsSc2NnP",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-03T08:00:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LA VIDA HACIA LA PERFECCIÓN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

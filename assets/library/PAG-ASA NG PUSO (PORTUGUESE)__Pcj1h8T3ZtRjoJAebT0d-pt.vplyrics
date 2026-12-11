@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-ASA NG PUSO (PORTUGUESE)",
+    "lines": [
+      "Em Ti posso sentir alegria verdadeira",
+      "Mesmo magoado e com a alma ferida",
+      "Em meu pensamento estás sempre presente",
+      "Não vou Te esquecer definitivamente",
+      "",
+      "O choro e a tristeza",
+      "não dá pra controlar",
+      "Só o Teu amor",
+      "é capaz de me alegrar",
+      "O voto que Te fiz, eu não irei mudar",
+      "Até quando eu morrer, por ele vou lutar",
+      "",
+      "Só em Ti, Pai, eu posso esperar",
+      "És minha proteção e a força",
+      "Contigo sei que eu não falarei",
+      "Até chegar no Paraíso Te amarei",
+      "",
+      "Eu Te agradeço",
+      "por sempre estar comigo",
+      "Estou tão ansioso pelo nosso encontro",
+      "Descansar é bom",
+      "enquanto eu por Ti espero",
+      "Incomparável é",
+      "o Teu amor puro",
+      "",
+      "Mas se for Teu desejo,",
+      "que eu fique mais um tempo",
+      "O meu pedido é que estejas comigo",
+      "Porque nessa vida só Tu És a esperança",
+      "Que me entenderá e sempre guiará",
+      "",
+      "Só em Ti, Pai, eu posso esperar",
+      "És minha proteção e a força",
+      "Contigo sei que eu não falarei",
+      "Até chegar no Paraíso Te amarei",
+      "",
+      "Ouça minha oração",
+      "Retira a dor do coração",
+      "Nunca me deixa na aflição",
+      "",
+      "Só em Ti, Pai, eu posso esperar",
+      "És minha proteção e a força",
+      "Contigo sei que eu não falarei",
+      "Até chegar no Paraíso Te amarei",
+      "",
+      "És a esperança do meu coração"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-ASA NG PUSO",
+    "dhnId": "Pcj1h8T3ZtRjoJAebT0d",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-21T00:00:00.000Z",
+    "modified": "2026-11-11T03:47:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ESPERANÇA DO CORAÇÃO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

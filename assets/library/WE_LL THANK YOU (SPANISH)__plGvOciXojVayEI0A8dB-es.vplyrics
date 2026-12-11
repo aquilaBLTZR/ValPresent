@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WE'LL THANK YOU (SPANISH)",
+    "lines": [
+      "Ya llegó el tiempo Para dar alabanzas",
+      "Cantamos con gozo en acción de gracias",
+      "En cualquier circunstancia Somos solo Tuyo",
+      "Damos gracias Dios por Tu eterna gracia",
+      "",
+      "De nuestro corazón Tu nombre adoramos",
+      "Por Tus maravillas Siempre las proclamamos",
+      "Nos regocijamos Oh Señor, Tú reinas",
+      "Por Tu justicia al fin triunfaremos",
+      "",
+      "Con alta voz sin fin a Ti cantaremos",
+      "Tu honor y gloria Siempre proclamamos",
+      "O Padre Dios en Ti solo confiaremos",
+      "Por Tu amor Señor Tú nos has renovado",
+      "",
+      "Nos has bendecido Fuimos hechos dignos",
+      "Nuestro ser entero sera perfeccionado",
+      "Triunfamos del yugo de pecado",
+      "Triunfamos de esclavitud de pecados",
+      "",
+      "Nos celebramos y Te engrandecemos",
+      "En cantar los himnos Estamos unidos",
+      "Somos agradecidos por Tu amor eterno",
+      "Y cada día oh Señor Te alabaremos",
+      "",
+      "Con alta voz sin fin a Ti cantaremos",
+      "Tu honor y gloria Siempre proclamamos",
+      "O Padre Dios en Ti solo confiaremos",
+      "Por Tu amor Señor Tú nos has renovado",
+      "",
+      "Tú nos has vivificado Mediante Cristo el Señor",
+      "Tú nos has librado De los placeres mundanos",
+      "",
+      "Con alta voz sin fin a Ti cantaremos",
+      "Tu honor y gloria Siempre proclamamos",
+      "O Padre Dios en Ti solo confiaremos",
+      "Por Tu amor Señor Tú nos has renovado",
+      "",
+      "Con alta voz sin fin a Ti cantaremos",
+      "Tu honor y gloria Siempre proclamamos",
+      "O Padre Dios en Ti solo confiaremos",
+      "Por Tu amor Señor Tú nos has renovado",
+      "",
+      "Por Tu amor Señor Tú nos has renovado",
+      "Hasta la eternidad",
+      "Hasta la eternidad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WE'LL THANK YOU",
+    "dhnId": "plGvOciXojVayEI0A8dB",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-11T13:18:30.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TE AGRADECEREMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

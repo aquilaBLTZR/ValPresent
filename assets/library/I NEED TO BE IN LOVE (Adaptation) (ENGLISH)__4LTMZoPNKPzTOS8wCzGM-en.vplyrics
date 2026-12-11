@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I NEED TO BE IN LOVE (Adaptation) (ENGLISH)",
+    "lines": [
+      "When we have understood the true meaning of this life",
+      "Our hearts did beat to seek out only You",
+      "Just like a newborn baby who wishes to live",
+      "So needs a mother who will love so true",
+      "",
+      "Our trust is full and fervent that You’re great forever",
+      "And You’re the gracious Maker of our lives",
+      "Without a shadow of a doubt, our glorious Father",
+      "To You, we owe our entire lives",
+      "",
+      "We feel abounding in our heart",
+      "Your love, O our dear Father God",
+      "To repay You even with our lives will never suffice",
+      "Only thanksgiving is our sacrifice",
+      "",
+      "So here we are with a heartful of pure thanksgiving",
+      "Though none of us is worthy in Your sight",
+      "We are aware the truth is that nothing in this world",
+      "Will be enough to pay You our Dear God",
+      "",
+      "We feel abounding in our heart",
+      "Your love, O our dear Father God",
+      "To repay You even with our lives will never suffice",
+      "Only thanksgiving is our sacrifice",
+      "",
+      "We know we need to be in love",
+      "We know we’ve wasted too much time",
+      "We know we need perfection in this quite imperfect world",
+      "And good enough, to think that’s what we’ve found",
+      "",
+      "We feel abounding in our heart",
+      "Your love, O our dear Father God",
+      "To repay You even with our lives will never suffice",
+      "Only thanksgiving is our sacrifice",
+      "",
+      "Only thanksgiving is our sacrifice"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I NEED TO BE IN LOVE (Adaptation)",
+    "dhnId": "4LTMZoPNKPzTOS8wCzGM",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-08-18T10:47:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I NEED TO BE IN LOVE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

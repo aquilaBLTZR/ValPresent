@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AUTUMN LEAVES (Adaptation)",
+    "lines": [
+      "Pasalamat ‘di magmamaliw",
+      "Habangbuhay aawitin",
+      "Paraiso, kung papalarin",
+      "Walang hanggang aawit din",
+      "",
+      "Nang umalis Ka, aking pag-asa",
+      "Sa pagbalik, isasama",
+      "Sa kaharian Mong maligaya",
+      "Lagi nang sasambahin Ka",
+      "",
+      "Ako ay aasang ‘di matitinag",
+      "Maghihintay hanggang wakas",
+      "Kung sakaling papanaw ang palad",
+      "Pagkabuhay maging dapat",
+      "",
+      "Pagkabuhay maging dapat"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AUTUMN LEAVES (Adaptation)",
+    "dhnId": "EFpOtMgcAHR7rQHphBXs",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-16T08:27:04.000Z",
+    "modified": "2026-08-25T13:12:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AUTUMN LEAVES",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 12,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

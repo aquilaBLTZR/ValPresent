@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILA KA (ENGLISH)",
+    "lines": [
+      "Every daybreak that I’ve seen and every bright new morning",
+      "Every chirp and tweet I hear from birds seemingly singing",
+      "Every rising of the sun and each falling of the rain",
+      "Is proof of Your great love, seen through the things You made",
+      "",
+      "I will praise You, O Lord, time and again",
+      "And I will worship You without an end",
+      "To You, I will sing in heaven forever",
+      "How holy is Your name, how great You are, O our Father",
+      "",
+      "The countless stars in the sky as they shine and shimmer",
+      "How they declare that You are a great and glorious Maker",
+      "And if I am still here with my life and with my might",
+      "I know right in my heart, Your love’s the reason why",
+      "",
+      "I will praise You, O Lord, time and again",
+      "And I will worship You without an end",
+      "To You, I will sing in heaven forever",
+      "How holy is Your name, how great You are",
+      "",
+      "How great You are",
+      "",
+      "I will praise You, O Lord, time and again",
+      "And I will worship You without an end",
+      "To You, I will sing in heaven forever",
+      "",
+      "Holy, holy, holy",
+      "How holy is Your name",
+      "You are the today and forever",
+      "How great You are, O our Father"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILA KA",
+    "dhnId": "EQ6QQ07HT4iLAJ7NItQ6",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:56:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HOW GREAT YOU ARE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

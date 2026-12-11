@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #074 – HALINA MGA KABABAYAN",
+    "lines": [
+      "HALINA MGA KABABAYAN",
+      "",
+      "Mga kababayan tayo ay magsipag-aral",
+      "Ng aral ni Hesus sa Banal na Kasulatan",
+      "Ito’y suligi mo na dapat na ipamatay",
+      "Sa lahat ng kasamaan",
+      "",
+      "Hayo na’t ating lapitan",
+      "Aral ng katotohanan",
+      "Na malaong di nagisnan",
+      "Sa Bayan mong Sinilangan",
+      "",
+      "Itong sanlibuta’y nagumon sa kalayawan",
+      "Kaya ang mundo’y malapit na N’yang wawakasan",
+      "At ang mga hula ay ating nangamamasdan",
+      "Na tanda ng kawakasan",
+      "",
+      "Hayo na’t ating lapitan",
+      "Aral ng katotohanan",
+      "Na malaong di nagisnan",
+      "Sa Bayan mong Sinilangan",
+      "",
+      "Mga kapatid ko tayo ngayo’y magsigising",
+      "Pusong natutulog ngayon ay ating pukawin",
+      "Hanaping mapilit kapayapaa’y tamuhin",
+      "Sa ikaliligtas natin",
+      "",
+      "Hayo na’t ating lapitan",
+      "Aral ng katotohanan",
+      "Na malaong di nagisnan",
+      "Sa Bayan mong Sinilangan",
+      "",
+      "Ang Iglesia ng Dios kay Kristo Hesus na tunay",
+      "Siyang ililigtas sa parusang walang hanggan",
+      "Ganap na aral N’ya ang dapat panatilihan",
+      "Walang labis, walang kulang",
+      "",
+      "Hayo na’t ating lapitan",
+      "Aral ng katotohanan",
+      "Na malaong di nagisnan",
+      "Sa Bayan mong Sinilangan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #074 – HALINA MGA KABABAYAN",
+    "dhnId": "8a0Jjc44mHMtfl1s0hm2",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2025-10-21T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #74",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

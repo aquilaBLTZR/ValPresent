@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #109 – HALINA OH, MGA KAPATID (SPANISH)",
+    "lines": [
+      "HERMANOS EN TODOS LOS LUGARES",
+      "",
+      "Hermanos en todos los lugares",
+      "Cantemos las canciones",
+      "Al Dios Amado, nuestro Padre",
+      "Quien siempre nos protege",
+      "",
+      "Todas nuestras ansiedades",
+      "Las encomendamos a Él",
+      "Los afanes y muchos dolores",
+      "Para que nos ayude",
+      "",
+      "Cristo Jesús nuestra defensa",
+      "Y torre fuerte en la vida",
+      "En nuestras fallas cometidas",
+      "Él mismo nos perdona",
+      "",
+      "Ahora con más diligencia",
+      "Proclamemos la doctrina",
+      "Del Salvador, el Mesías",
+      "El cual nos protegerá",
+      "",
+      "Tendremos nuestra victoria",
+      "Por la piedra angular",
+      "La cual es fuente de vida",
+      "Que viene de arriba",
+      "",
+      "Cristo Jesús nuestra defensa",
+      "Y torre fuerte en la vida",
+      "En nuestras fallas cometidas",
+      "Él mismo nos perdona",
+      "",
+      "Manten hacia arriba",
+      "La lumbrera que llevas",
+      "Ondeando firme la bandera",
+      "Cristo Jesús te llama",
+      "",
+      "Tenemos la esperanza",
+      "La cual Él nos concederá",
+      "Que cuando el castigo venga",
+      "Por cierto nos salvará",
+      "",
+      "Cristo Jesús nuestra defensa",
+      "Y torre fuerte en la vida",
+      "En nuestras fallas cometidas",
+      "Él mismo nos perdona"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #109 – HALINA OH, MGA KAPATID",
+    "dhnId": "22FQnuLLEJc7B4sI6mJg",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-15T00:00:00.000Z",
+    "modified": "2026-12-11T13:17:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #109",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

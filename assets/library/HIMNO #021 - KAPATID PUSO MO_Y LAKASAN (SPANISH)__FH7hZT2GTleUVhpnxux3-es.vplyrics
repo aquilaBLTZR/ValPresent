@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #021 - KAPATID PUSO MO’Y LAKASAN (SPANISH)",
+    "lines": [
+      "HERMANOS TENGAMOS ÁNIMO",
+      "",
+      "Hermanos tengamos ánimo",
+      "En nuestra obra de santidad",
+      "Día y noche suplicando",
+      "A nuestro Padre Dios celestial",
+      "",
+      "Padre nuestro amoroso",
+      "Adopta a Tus hijos en llanto",
+      "Acepta la suplicación",
+      "De Tus siervos que están gimiendo",
+      "",
+      "Padre nuestro Poderoso",
+      "Nosotros a Ti suplicamos",
+      "Para no ser desviados",
+      "De la vida que deseamos",
+      "",
+      "Padre nuestro amoroso",
+      "Adopta a Tus hijos en llanto",
+      "Te lo suplicamos",
+      "Acepta el gemido de Tus siervos",
+      "",
+      "Cristo Jesús nuestro escudo",
+      "Intercede por nosotros",
+      "El clamor de Tus hijos",
+      "Para que seamos oídos",
+      "",
+      "Padre nuestro amoroso",
+      "Adopta a Tus hijos en llanto",
+      "Te lo suplicamos",
+      "Acepta el gemido de Tus siervos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #021 - KAPATID PUSO MO’Y LAKASAN",
+    "dhnId": "FH7hZT2GTleUVhpnxux3",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:55:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #21",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

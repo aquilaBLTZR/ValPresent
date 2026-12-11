@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain) (PORTUGUESE)",
+    "lines": [
+      "Há um lugar secreto eu sei",
+      "Por muito tempo desejei",
+      "Eu sei, é a grande surpresa do nosso Pai",
+      "",
+      "E é tudo que espero",
+      "Mesmo tendo sofrimento",
+      "Eu sei, Deus está sempre ao meu lado",
+      "",
+      "Quero estar no Seu reino milenar",
+      "Quero estar no Seu reino milenar",
+      "Ser merecedor no glorioso dia",
+      "",
+      "O Senhor Jesus virá",
+      "Seu reinado iniciará",
+      "O mundo, não será governado por ninguém mais",
+      "",
+      "E no dia em que vier",
+      "No céu vai nos encontrar",
+      "E estar com Cristo Jesus ora então reinar",
+      "",
+      "Quero estar no Seu reino milenar",
+      "Quero estar no Seu reino milenar",
+      "Ser merecedor no glorioso dia",
+      "",
+      "Quero estar no Seu reino milenar",
+      "Quero estar no Seu reino milenar",
+      "Ser merecedor no glorioso dia"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain)",
+    "dhnId": "0FwoMkhwEEmU8SpgHpEQ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-04T04:55:32.000Z",
+    "modified": "2026-08-18T11:15:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "REINO MILENAR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Have You Ever Seen The Rain)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 26,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

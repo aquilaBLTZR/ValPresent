@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #131 – KUNG TAYO MAY MAULILA",
+    "lines": [
+      "KUNG TAYO MAY MAULILA",
+      "",
+      "Kung tayo ma’y maulila",
+      "At lumuluha",
+      "Ang puso ay nadudurog",
+      "Sa tindi ng dalita",
+      "H’wag mawalan ng pag-asa",
+      "At may Bathala",
+      "Na lilingap sa atin",
+      "Amang lubhang darakila",
+      "",
+      "Ating awitin",
+      "Galak ng puso",
+      "Sa Dios na ating Ama",
+      "Paraisong ligaya",
+      "Kaligayahan ating ialay",
+      "Ang buhay na papanaw",
+      "Ama ay sumaIyo na",
+      "",
+      "Ang buhay nati’y marupok",
+      "H’wag ipagkait",
+      "Kung ninanais ng Ama",
+      "Kunin hanggang mapatid",
+      "Nakangiti mong ialay",
+      "Na may pag-ibig",
+      "Panahon ay papanaw",
+      "Walang hanggang ipapalit",
+      "",
+      "Ating awitin",
+      "Galak ng puso",
+      "Sa Dios na ating Ama",
+      "Paraisong ligaya",
+      "Kaligayahan ating ialay",
+      "Ang buhay na papanaw",
+      "Ama ay sumaIyo na"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #131 – KUNG TAYO MAY MAULILA",
+    "dhnId": "5dt8CaD6qnprZP1SzOFV",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-07T09:05:57.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #131",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALA NANG IBA (SPANISH)",
+    "lines": [
+      "Hay dolor de corazón",
+      "tristeza hay en este mundo",
+      "Hay ultraje y persecución",
+      "Padre, si tú me dejas, no podría lograrlo",
+      "",
+      "La vida en este mundo",
+      "llena está de dolor y opresión",
+      "con cada lágrima que brota en mis ojos",
+      "mi alma siempre clamará",
+      "a Tu nombre Santo",
+      "",
+      "No hay nadie más en quien poder confiar",
+      "solo en Ti, Oh Padre Dios",
+      "Si duele el corazón y llega la ansiedad",
+      "en Tu mano ¡Oh! mi Señor está mi confianza",
+      "",
+      "Si mi destino así será",
+      "a pesar que siempre me humillan",
+      "firme seguiré en Tu promesa",
+      "cielo nuevo alcanzaré,",
+      "con Tu ayuda y gracia",
+      "",
+      "No hay nadie más en quien poder confiar",
+      "solo en Ti, Oh Padre Dios",
+      "Si duele el corazón y llega la ansiedad",
+      "en Tu mano ¡Oh! mi Señor está mi confianza",
+      "",
+      "No hay nadie más en quien poder confiar",
+      "solo en Ti, Oh Padre Dios",
+      "Si duele el corazón y llega la ansiedad",
+      "en Tu mano ¡Oh! mi Señor",
+      "",
+      "en Tu mano ¡Oh! mi Señor",
+      "en Tu mano ¡Oh! Dios mi Señor está mi confianza",
+      "Padre, gracias"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALA NANG IBA",
+    "dhnId": "rSMrObf0W3Y5r7dyGCbX",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T02:55:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NI HAY NADIE MÁS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

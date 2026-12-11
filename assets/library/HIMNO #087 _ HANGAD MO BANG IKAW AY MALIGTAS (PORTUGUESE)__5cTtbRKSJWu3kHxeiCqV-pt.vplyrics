@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #087 – HANGAD MO BANG IKAW AY MALIGTAS (PORTUGUESE)",
+    "lines": [
+      "SERÁ QUE SER SALVO E TEU DESEJO",
+      "",
+      "Será que ser salvo é teu desejo",
+      "Então se aproxime do Senhor Jesus",
+      "Pois da escravidão dos teus pecados",
+      "Quem pode te livrar é só Jesus",
+      "",
+      "Meu Jesus (Meu Jesus) é quem retém a vida",
+      "Poderoso Ele é",
+      "Pois somente Ele enviado foi",
+      "Os pecados Ele redimiu",
+      "",
+      "Se tua alma você quer limpar",
+      "Chegue bem perto do Senhor Jesus",
+      "Tua vitória será perfeita",
+      "Quem pode te livrar é só Jesus",
+      "",
+      "Meu Jesus (Meu Jesus) é quem retém a vida",
+      "Poderoso Ele é",
+      "Pois somente Ele enviado foi",
+      "Os pecados Ele redimiu",
+      "",
+      "Cristo Jesus, Ele é a fundação",
+      "De igreja que você vai entrar",
+      "Tenha certeza de que não terá",
+      "Julgamento pra te condenar",
+      "",
+      "Meu Jesus (Meu Jesus) é quem retém a vida",
+      "Poderoso Ele é",
+      "Pois somente Ele enviado foi",
+      "Os pecados Ele redimiu"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #087 – HANGAD MO BANG IKAW AY MALIGTAS",
+    "dhnId": "5cTtbRKSJWu3kHxeiCqV",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-20T00:59:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #87",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

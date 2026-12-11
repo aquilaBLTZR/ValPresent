@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAKIKIUSAP (SPANISH)",
+    "lines": [
+      "Otra vez estoy aquí",
+      "hay lágrimas y tristeza en mi",
+      "por la multitud de mis errores",
+      "espero que puedas comprenderme",
+      "",
+      "Tan solo Tú, mi esperanza",
+      "comprenderás todas mis falencias",
+      "nunca me rechaces, Padre Celestial",
+      "y el sueño de mi vida voy a lograr",
+      "",
+      "A Ti suplico en oraciones",
+      "limpia mi alma, Oh Santo Padre",
+      "a Ti implora Tu siervo humilde",
+      "por favor olvida mis errores",
+      "",
+      "Tan solo Tú, mi esperanza",
+      "comprenderás todas mis falencias",
+      "nunca me rechaces, Padre Celestial",
+      "y el sueño de mi vida voy a lograr",
+      "",
+      "A Ti suplico en oraciones",
+      "limpia mi alma, Oh Santo Padre",
+      "a Ti implora Tu siervo humilde",
+      "por favor olvida mis errores",
+      "",
+      "A Ti suplico en oraciones",
+      "limpia mi alma, Oh Santo Padre",
+      "a Ti implora Tu siervo humilde",
+      "por favor olvida mis errores",
+      "",
+      "por favor olvida mis errores"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NAKIKIUSAP",
+    "dhnId": "JZrv1MbJuU6m4o5MauwF",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-08T00:00:00.000Z",
+    "modified": "2026-09-11T06:33:43.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "A TI SUPLICO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

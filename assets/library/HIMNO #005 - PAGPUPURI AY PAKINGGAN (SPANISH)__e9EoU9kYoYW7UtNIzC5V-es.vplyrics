@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #005 - PAGPUPURI AY PAKINGGAN (SPANISH)",
+    "lines": [
+      "ESCUCHA LAS ALABANZAS",
+      "",
+      "Jesús, pedimos Tu guía",
+      "En la reunión nuestra",
+      "Escucha las alabanzas",
+      "Vístenos con victoria",
+      "",
+      "Colma Tu… compasión",
+      "Compasión… Oh Jesús",
+      "A nosotros, Tus siervos",
+      "Oye la… oración",
+      "Sí, nuestra… oración",
+      "En Tu nombre, Oh Señor",
+      "",
+      "Señor, ofrezco a Ti toda",
+      "Mi fortaleza y vida",
+      "Para que pueda sentir yo",
+      "La alegría con Cristo",
+      "",
+      "Colma Tu… compasión",
+      "Compasión… Oh Jesús",
+      "A nosotros, Tus siervos",
+      "Oye la… oración",
+      "Sí, nuestra… oración",
+      "En Tu nombre, Oh Señor",
+      "",
+      "Así, Padre, no permitas",
+      "que el pecado resida",
+      "dentro del corazón mío",
+      "Sino el Jesús solo",
+      "",
+      "Colma Tu… compasión",
+      "Compasión… Oh Jesús",
+      "A nosotros, Tus siervos",
+      "Oye la… oración",
+      "Sí, nuestra… oración",
+      "En Tu nombre, Oh Señor",
+      "",
+      "Limpia nuestros corazones",
+      "Oh compasivo Padre",
+      "Nuestros cantos y oraciones",
+      "Esperamos que aceptes",
+      "",
+      "Colma Tu… compasión",
+      "Compasión… Oh Jesús",
+      "A nosotros, Tus siervos",
+      "Oye la… oración",
+      "Sí, nuestra… oración",
+      "En Tu nombre, Oh Señor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #005 - PAGPUPURI AY PAKINGGAN",
+    "dhnId": "e9EoU9kYoYW7UtNIzC5V",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:30:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #5",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

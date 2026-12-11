@@ -1,0 +1,85 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WHEN THERE WAS YOU",
+    "lines": [
+      "(Adaptation)",
+      "",
+      "May katotohanan nguni’t ‘di ko nakikita",
+      "Malibang nang dumating Ikaw sinta",
+      "Mayroon palang Dios nguni’t ‘di ko nakilala",
+      "Sa mahabang panahon dios ko’y iba",
+      "",
+      "At may pag-ibig, pananampalataya, pag-asa",
+      "At may isang tunay na Iglesia",
+      "At may kapatiran anong pagkaganda-ganda",
+      "Ang tanging kayamanan, when there was You",
+      "",
+      "At may pag-ibig, pananampalataya, pag-asa",
+      "At may isang tunay na Iglesia",
+      "At may kapatiran anong pagkaganda-ganda",
+      "Ang tanging kayamanan, when there was You",
+      "",
+      "When there was You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WHEN THERE WAS YOU",
+    "dhnId": "ZKJ7g1yz1ti6wuBZpeNc",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-25T10:41:04.000Z",
+    "modified": "2026-01-25T10:42:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WHEN THERE WAS YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 14,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

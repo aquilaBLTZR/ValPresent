@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #099 – ANG PAGLAPIT KAY KRISTO (PORTUGUESE)",
+    "lines": [
+      "O QUE SE APROXIMA DE CRISTO",
+      "",
+      "Quem quiser de Jesus Cristo se aproximar",
+      "O Seu santo mandamento é preciso estudar",
+      "Na doutrina despertar pra Ela nos governar",
+      "Só assim receberemos a Sua graça",
+      "",
+      "Na Santa Igreja, do nosso Deus",
+      "Vamos entrar e sermos unidos",
+      "Como na Bíblia escrito está",
+      "E no Paraíso alegria terá",
+      "",
+      "Venham todos escutar a pura doutrina",
+      "É nossa fundação a sagrada escritura",
+      "Paulo diz pra rejeitar outro evangelho",
+      "E assim nós vamos conseguir ser salvos",
+      "",
+      "Na Santa Igreja, do nosso Deus",
+      "Vamos entrar e sermos unidos",
+      "Como na Bíblia escrito está",
+      "E no Paraíso alegria terá",
+      "",
+      "Esta vida que nós temos um dia acabará",
+      "Glória e sabedoria dos homens não valem nada",
+      "Nem toda riqueza aqui poderá nos salvar",
+      "Só seguir a Cristo que é luz e vida",
+      "",
+      "Na Santa Igreja, do nosso Deus",
+      "Vamos entrar e sermos unidos",
+      "Como na Bíblia escrito está",
+      "E no Paraíso alegria terá"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #099 – ANG PAGLAPIT KAY KRISTO",
+    "dhnId": "j9G4tK2UTmuTiik5gOjt",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-09-26T03:23:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #99",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

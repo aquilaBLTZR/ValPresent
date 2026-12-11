@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "O PRAISE THE LORD ALL YE NATIONS (PORTUGUESE)",
+    "lines": [
+      "Aleluia, Amém",
+      "Aleluia, Amém",
+      "Louvem ao Senhor, Louvem ao Senhor",
+      "Louvem ao Senhor",
+      "Amém, Amém",
+      "",
+      "Ó, nações, louvem ao Senhor",
+      "Apresentem o seu louvor",
+      "Pois a Sua bondade por nós é tão grande",
+      "A verdade do Senhor dura para sempre",
+      "Louvem ao Senhor",
+      "",
+      "Cantemos a Deus de coração",
+      "Vamos fazer um som alegre Para Rocha da salvação",
+      "Com ações de graças nos apresentemos",
+      "E fazei sons alegres a Ele com salmos",
+      "O Senhor é i grande Rei E o Deus acima de todos os deuses",
+      "",
+      "Ó, nações, louvem ao Senhor",
+      "Apresentem o seu louvor",
+      "Pois a Sua bondade por nós é tão grande",
+      "A verdade do Senhor dura para sempre",
+      "Louvem ao Senhor",
+      "",
+      "Que o povo Te louve, Senhor",
+      "Que todos os homens Te deem louvor",
+      "Ó, nações, cantem a Ele com alegria",
+      "Pois tu irás julgar o povo com justiça",
+      "Reinarás toda a terra",
+      "Que o povo Te adore, Deus Louve a Deus",
+      "",
+      "Ó, nações, louvem ao Senhor",
+      "Apresentem o seu louvor",
+      "Pois a Sua bondade por nós é tão grande",
+      "A verdade do Senhor dura para sempre",
+      "Louvem ao Senhor",
+      "",
+      "Louvem, Louvem ao Senhor",
+      "Agradeçam ao Senhor, pois Ele é bom",
+      "A misericórdia Dele por nós é pra sempre",
+      "",
+      "Ó, nações, louvem ao Senhor",
+      "Apresentem o seu louvor",
+      "Pois a Sua bondade por nós é tão grande",
+      "A verdade do Senhor dura para sempre",
+      "Louvem ao Senhor, Louvem ao Senhor",
+      "",
+      "Louvem ao Senhor, Louvem ao Senhor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "O PRAISE THE LORD ALL YE NATIONS",
+    "dhnId": "hh8cG2lqrO6fSe0zUW0d",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-05-24T00:00:00.000Z",
+    "modified": "2026-11-11T03:38:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "Ó NAÇÕES LOUVEM AO SENHOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

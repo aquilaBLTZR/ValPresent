@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SINABI NI HESUS (ENGLISH)",
+    "lines": [
+      "Now let us help each other",
+      "In carrying one another’s burdens",
+      "And let’s all fulfill together",
+      "The Lord’s law ’til the end",
+      "",
+      "The Lord Jesus said,",
+      "\"A new commandment I give unto You,",
+      "that you love one another;",
+      "even as I have loved you,",
+      "that you also love one another.\"",
+      "",
+      "\"By this shall all men know",
+      "that you are my disciples,",
+      "if you have love one to another.\"",
+      "",
+      "Know that love doesn’t work ill toward his neighbor:",
+      "Love therefore is the fulfilment of the law",
+      "",
+      "The Lord Jesus said,",
+      "\"A new commandment I give unto You,",
+      "that you love one another;",
+      "even as I have loved you,",
+      "that you also love one another.\"",
+      "",
+      "The Lord Jesus said,",
+      "\"A new commandment I give unto You,",
+      "that you love one another;",
+      "even as I have loved you,",
+      "that you also love one another.\""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SINABI NI HESUS",
+    "dhnId": "iKL0nTiJWXzG3T6Gavrv",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-24T22:23:05.000Z",
+    "modified": "2026-11-04T14:03:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "JESUS SAID",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

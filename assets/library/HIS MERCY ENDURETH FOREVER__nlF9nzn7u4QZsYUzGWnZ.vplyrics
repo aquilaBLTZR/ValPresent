@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIS MERCY ENDURETH FOREVER",
+    "lines": [
+      "O give thanks unto the Lord",
+      "for He is good",
+      "O give thanks unto the God of gods:",
+      "(the God of gods)",
+      "O give thanks to the Lord of lords",
+      "(the Lord of lords)",
+      "for His mercy endureth forever",
+      "",
+      "To Him who alone doeth great wonders:",
+      "To Him that by wisdom made the heavens:",
+      "made the heavens:",
+      "To Him that stretched out the earth",
+      "above the waters:",
+      "For His mercy endureth forever",
+      "",
+      "Who remembered us in our low estate",
+      "And hath redeemed us from our enemies:",
+      "our enemies",
+      "Who giveth food to all flesh:",
+      "to all flesh:",
+      "O give thanks unto the God of heaven:",
+      "God of heaven:",
+      "",
+      "For His mercy endureth forever,",
+      "forever, forever",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIS MERCY ENDURETH FOREVER",
+    "dhnId": "nlF9nzn7u4QZsYUzGWnZ",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2025-11-19T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIS MERCY ENDURETH FOREVER",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Psalm 136)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

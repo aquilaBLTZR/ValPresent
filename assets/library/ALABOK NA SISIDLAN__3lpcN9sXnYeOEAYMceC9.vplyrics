@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALABOK NA SISIDLAN",
+    "lines": [
+      "Naririto alabok na sisidlan",
+      "Narungisan, may bahid ng kasalanan",
+      "Ngunit nilinis Mo aming karumihan",
+      "Puso'y sinidlan ng 'Yong kat'wiran",
+      "",
+      "Walang saysay, dukha ng sanlibutan",
+      "Hinahamak dahil sa 'Yong ngalan",
+      "Ngunit nilingap Mo sa 'Yong tahanan",
+      "Sa pag-ibig ni Hesus binihisan",
+      "",
+      "Dinggin Mo Iyong alabok na sisidlan",
+      "Nagniningning dahil sa 'Yong banal na kat'wiran",
+      "Tanging pasalamat sa 'Yo ang maiaalay",
+      "Dahil inibig Mo aming kaliitan",
+      "",
+      "‘Di man singkinang, gintong sisidlan",
+      "Pagdamutan Mo aming nakayanan",
+      "Pangako ay tanging Iyo lamang",
+      "Nawa'y tulungan Mo at samahan",
+      "",
+      "Dinggin Mo Iyong alabok na sisidlan",
+      "Nagniningning dahil sa 'Yong banal na katwiran",
+      "Tanging pasalamat sa 'Yo ang maiaalay",
+      "Dahil inibig Mo aming kaliitan",
+      "",
+      "Walang maitutumbas pag-ibig Mong wagas",
+      "Alay sa 'Yo pasasalamat na walang wakas",
+      "",
+      "Dinggin Mo Iyong alabok na sisidlan",
+      "Nagniningning dahil sa 'Yong banal na katwiran",
+      "Tanging pasalamat sa 'Yo ang maiaalay",
+      "",
+      "Dahil nilinis Mo",
+      "Dahil nilingap Mo",
+      "Dahil inibig Mo alabok na sisidlan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALABOK NA SISIDLAN",
+    "dhnId": "3lpcN9sXnYeOEAYMceC9",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ALABOK NA SISIDLAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

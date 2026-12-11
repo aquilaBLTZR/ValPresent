@@ -1,0 +1,135 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SOMETHING STUPID (Adaptation)",
+    "lines": [
+      "Mahal na Panginoon ngayon kam’y nagpupuri’t umaawit sa Iyo",
+      "Kaming mga alipin Mo na laging umaasang maililigtas Mo",
+      "",
+      "Kasalanang nagagawa sana’y laging ipagpatawad Mo",
+      "Sa awa’t tulong Mo ay Ikaw ang tanging pagasa, purihin Ka",
+      "",
+      "Dalangin namin t’wina lakad namin samahan sana’y alalayan",
+      "Makapanatili sa aral Mong humawak na lubos sa katuwiran",
+      "",
+      "Ang layon ng kami’y sambit naming lagi ang Iyong ngalang banal",
+      "nawa’y makapanatili at sapitin namin buhay na walang hanggan",
+      "",
+      "Salamat Ama sa pagtawag Mo, hinirang Mo kaming alipin Mo",
+      "Hesus na dakila pasasalamat namin nawa’y dinggin Mo",
+      "",
+      "Dalangin namin t’wina lakad namin samahan sana’y alalayan",
+      "Makapanatili sa aral Mong humawak na lubos sa katuwiran",
+      "",
+      "Ang layon ng kami’y sambit naming lagi ang Iyong ngalang banal",
+      "nawa’y makapanatili at sapitin namin buhay na walang hanggan",
+      "",
+      "Salamat Ama sa pagtawag Mo, hinirang Mo kaming alipin Mo",
+      "Hesus na dakila pasasalamat namin nawa’y dinggin Mo",
+      "",
+      "Ang pagsamo, Oh dinggin Mo ang pagsamo",
+      "Oh dinggin Mo ang pagsamo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SOMETHING STUPID (Adaptation)",
+    "dhnId": "w4Dixt9HFvmZDPVvmdww",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-23T00:00:00.000Z",
+    "modified": "2026-08-25T12:50:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SOMETHING STUPID",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 17,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "SOMETHING STUPID",
+      "(Adaptation)",
+      "",
+      "Mahal na Panginoon ngayon kam’y nagpupuri’t umaawit sa Iyo",
+      "Kaming mga alipin Mo na laging umaasang maililigtas Mo",
+      "",
+      "Kasalanang nagagawa sana’y laging ipagpatawad Mo",
+      "Sa awa’t tulong Mo ay Ikaw ang tanging pagasa, purihin Ka",
+      "",
+      "Dalangin namin t’wina lakad namin samahan sana’y alalayan",
+      "Makapanatili sa aral Mong humawak na lubos sa katuwiran",
+      "",
+      "Ang layon ng kami’y sambit naming lagi ang Iyong ngalang banal",
+      "nawa’y makapanatili at sapitin namin buhay na walang hanggan",
+      "",
+      "Salamat Ama sa pagtawag Mo, hinirang Mo kaming alipin Mo",
+      "Hesus na dakila pasasalamat namin nawa’y dinggin Mo",
+      "",
+      "Instrumental",
+      "",
+      "Dalangin namin t’wina lakad namin samahan sana’y alalayan",
+      "Makapanatili sa aral Mong humawak na lubos sa katuwiran",
+      "",
+      "Ang layon ng kami’y sambit naming lagi ang Iyong ngalang banal",
+      "nawa’y makapanatili at sapitin namin buhay na walang hanggan",
+      "",
+      "Salamat Ama sa pagtawag Mo, hinirang Mo kaming alipin Mo",
+      "Hesus na dakila pasasalamat namin nawa’y dinggin Mo",
+      "",
+      "Ang pagsamo, Oh dinggin Mo ang pagsamo",
+      "Oh dinggin Mo ang pagsamo",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

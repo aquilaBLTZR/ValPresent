@@ -1,0 +1,85 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HYMN #036 – KEEP US SAFE, O LORD (PORTUGUESE)",
+    "lines": [
+      "DEUS, GUARDE NOSSO CORAÇÃO",
+      "",
+      "Deus, guarde nosso coração",
+      "Em Tuas cuidadosas mãos",
+      "De tanto mal que nos cerca",
+      "Seguros com Teu amor",
+      "",
+      "Nos dê força para vencer",
+      "As tentações ao redor",
+      "Nos guie até o dia",
+      "De estarmos contigo, Deus",
+      "",
+      "A Ti, nosso Pai, rogamos",
+      "Aqui peregrinamos",
+      "Nos ilumine nas trevas",
+      "Com Tua Palavra, ó Deus",
+      "",
+      "E prometemos Te servir",
+      "Em qualquer situação",
+      "Com ajuda de Teu Filho",
+      "Somos humildes servos",
+      "",
+      "Amém"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HYMN #036 – KEEP US SAFE, O LORD",
+    "dhnId": "td0EaQAJhCcFoG8Nwm0e",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-09-25T13:09:42.000Z",
+    "modified": "2026-09-26T00:50:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #36",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

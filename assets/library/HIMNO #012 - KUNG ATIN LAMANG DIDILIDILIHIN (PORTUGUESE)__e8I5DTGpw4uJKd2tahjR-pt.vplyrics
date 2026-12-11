@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #012 - KUNG ATIN LAMANG DIDILIDILIHIN (PORTUGUESE)",
+    "lines": [
+      "SE APENAS NÓS PENSARMOS E ENTÃO REFLETIRMOS",
+      "",
+      "Se apenas nós pensarmos e então refletirmos",
+      "No amor de Jesus por todos nós",
+      "Se a vida ofertarmos e a felicidade",
+      "Não são nada perto do sofrimento Dele",
+      "",
+      "Cantarei com alegria",
+      "A Deus, o Criador da minha vida",
+      "Com o coração diligente",
+      "Toda lei de Cristo sim, eu seguirei",
+      "",
+      "Se queres ser liberto de todos teus pecados",
+      "Se esforce para entrar na santa Igreja",
+      "É Cristo Jesus quem está convidando",
+      "Nossas almas que se sentem tão cansadas",
+      "",
+      "Cantarei com alegria",
+      "A Deus, o Criador da minha vida",
+      "Com o coração diligente",
+      "Toda lei de Cristo sim, eu seguirei",
+      "",
+      "A Igreja de Deus em nosso Cristo Jesus",
+      "É a dádiva que concedeste a nós",
+      "As Suas ovelhas mansas aqui entrarão",
+      "E as ansiedades delas sumirão",
+      "",
+      "Cantarei com alegria",
+      "A Deus, o Criador da minha vida",
+      "Com o coração diligente",
+      "Toda lei de Cristo sim, eu seguirei"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #012 - KUNG ATIN LAMANG DIDILIDILIHIN",
+    "dhnId": "e8I5DTGpw4uJKd2tahjR",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:48:08.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #12",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

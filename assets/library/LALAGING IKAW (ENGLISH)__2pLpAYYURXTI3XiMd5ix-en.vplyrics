@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LALAGING IKAW (ENGLISH)",
+    "lines": [
+      "As time goes on, as years pass by",
+      "Of many journeys that we make",
+      "In all the roads we pass through in life",
+      "In all the ways that we tread and take",
+      "",
+      "We’ve tried and we have proven",
+      "Because of our shared experience",
+      "We’ve a God who is always there",
+      "to help our humble beings",
+      "",
+      "Now we have known and realized",
+      "That we have always You in life",
+      "Now we vow unto You once more",
+      "We’ll never give up nor let go",
+      "",
+      "If there will still be more trials",
+      "That we’ll be facing in this life",
+      "Our trust is still You through and through",
+      "It will still be always You",
+      "",
+      "Now we have known and realized",
+      "That we have always You in life",
+      "Now we vow unto You once more",
+      "We’ll never give up nor let go",
+      "",
+      "If there will still be more trials",
+      "That we’ll be facing in this life",
+      "Our trust is still You through and through",
+      "It will still be always You",
+      "",
+      "If there will still be more trials",
+      "That we’ll be facing in this life",
+      "Our trust is still You through and through",
+      "It will still be always You",
+      "",
+      "Our trust is still You through and through",
+      "It will still be always You",
+      "It will still be always You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LALAGING IKAW",
+    "dhnId": "2pLpAYYURXTI3XiMd5ix",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-03T03:56:32.000Z",
+    "modified": "2026-08-29T10:45:11.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ALWAYS YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

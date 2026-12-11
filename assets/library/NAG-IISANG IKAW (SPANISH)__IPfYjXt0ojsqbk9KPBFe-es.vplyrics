@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAG-IISANG IKAW (SPANISH)",
+    "lines": [
+      "Eres Tú a quien busco",
+      "Eres Tú a quien llamo",
+      "Mi esperanza es Tu amparo",
+      "No lo perderé si estoy contigo",
+      "",
+      "Mi alegría en la tristeza",
+      "Tu justiça me acompaña",
+      "Nunca me desviaré, jamás",
+      "Porque eres Tú, quien me guía",
+      "",
+      "Gracias porque conmigo estás",
+      "Me consuelas en mi soledad",
+      "Aunque sufro mucho",
+      "La dificultad",
+      "Lograré vencerla con Tu bondad",
+      "",
+      "En los momentos de mis lágrimas",
+      "Mi corazón sufre angustias",
+      "Se alivian todas mis cargas",
+      "Porque a mi lado siempre estás",
+      "",
+      "Gracias porque conmigo estás",
+      "Me consuelas en mi soledad",
+      "Aunque sufro mucho",
+      "La dificultad",
+      "Lograré vencerla con Tu bondad",
+      "",
+      "No me dejes solo nunca",
+      "Porque en Ti está mi confianza",
+      "",
+      "Gracias porque conmigo estás",
+      "Me consuelas en mi soledad",
+      "Aunque sufro mucho",
+      "La dificultad",
+      "Lograré vencerla con Tu bondad",
+      "",
+      "Gracias porque conmigo estás",
+      "Me consuelas en mi soledad",
+      "Aunque sufro mucho",
+      "La dificultad",
+      "Lograré vencerla con Tu bondad",
+      "",
+      "Lograré vencerla con Tu bondad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NAG-IISANG IKAW",
+    "dhnId": "IPfYjXt0ojsqbk9KPBFe",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-31T00:00:00.000Z",
+    "modified": "2026-08-20T03:00:48.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CONMIGO ESTÁS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

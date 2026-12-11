@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #019 - LAKING SALA’Y HUHUGASAN (ENGLISH)",
+    "lines": [
+      "HYMN #19",
+      "",
+      "Wash our great sin",
+      "O Jesus, the light of life",
+      "By Your dear blood",
+      "That flowed from Your side",
+      "",
+      "You are the vine",
+      "We are all branches",
+      "You are the rock, our strong foundation",
+      "Shield from sin",
+      "",
+      "In calvary, Your holy blood flowed",
+      "",
+      "From Your side, O Jesus",
+      "Redemption of our sins",
+      "",
+      "We all trust",
+      "To be truly cleansed",
+      "By Your pure blood",
+      "Our souls will shine",
+      "",
+      "Jesus, cleanse us",
+      "Redeem our sins",
+      "Now we turn to You",
+      "Servants whom You redeemed",
+      "",
+      "My conscience was cleansed",
+      "My Jesus, keep me",
+      "Guide me always",
+      "Until eternity",
+      "",
+      "Jesus, wash me",
+      "Cleanse me from all my sins",
+      "With all my heart I am ready",
+      "To follow You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #019 - LAKING SALA’Y HUHUGASAN",
+    "dhnId": "XktDTBsj9lVKvDLD7d0D",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:38:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NO ENGLISH TITLE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

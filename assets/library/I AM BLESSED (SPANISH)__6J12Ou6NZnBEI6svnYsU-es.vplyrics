@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I AM BLESSED (SPANISH)",
+    "lines": [
+      "Perdido, solo, vivi sin Ti",
+      "en tinieblas",
+      "y densa oscuridad",
+      "Tú llegaste",
+      "Cuando vi tu faz,",
+      "vi mi ser brillar",
+      "me cambiaste",
+      "",
+      "Diste un lugar a mi ser",
+      "aun sin merecerlo",
+      "por gracia me salvaste",
+      "de ataduras libre fui",
+      "Esperanza ahora tengo en Ti",
+      "Te agradezco, Te alabo",
+      "Desde el fondo de mi ser",
+      "",
+      "Contigo oh dios venceré al mundo",
+      "Te daré todo Mi ser entero A Ti sólo",
+      "Jamás podré encontrar",
+      "tan puro amor, tan celestial",
+      "Tu amor es sin igual",
+      "me llena de dicha",
+      "",
+      "Lo que no puedo ver",
+      "será real por fin junto a Ti",
+      "",
+      "Diste un lugar a mi ser",
+      "aun sin merecerlo",
+      "por gracia me salvaste",
+      "de ataduras libre fui",
+      "Esperanza ahora tengo en Ti",
+      "Te agradezco, Te alabo",
+      "Desde el fondo de mi ser",
+      "",
+      "Te agradezco, Te alabo",
+      "Desde el fondo de mi ser"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I AM BLESSED",
+    "dhnId": "6J12Ou6NZnBEI6svnYsU",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T04:12:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ME LLENA DE DICHA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

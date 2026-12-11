@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #004 - TAYO BA’Y LINGKOD NI HESUS (PORTUGUESE)",
+    "lines": [
+      "SE DE JESUS NOS SOMOS SERVOS",
+      "",
+      "Se de Jesus nos somos servos",
+      "Vamos Dele nos achegarmos",
+      "Se arrependam e se convertam",
+      "Para receber a remissão",
+      "",
+      "Se entristeça também chore",
+      "Se arrependa de verdade",
+      "Por pecados e ansiedades",
+      "Da sua vida de impurezas",
+      "",
+      "Foi Jesus quem sofreu muito",
+      "Por pecados que cometemos",
+      "Não pratique mais iniquidade",
+      "Se arrependa com sinceridade",
+      "",
+      "Se entristeça também chore",
+      "Se arrependa de verdade",
+      "Por pecados e ansiedades",
+      "Da sua vida de impurezas",
+      "",
+      "Então vamos pra trás deixar",
+      "O pecado que nos refreá",
+      "E aceitarmos o Seu chamado",
+      "Pra então sermos adotados",
+      "",
+      "Se entristeça também chore",
+      "Se arrependa de verdade",
+      "Por pecados e ansiedades",
+      "Da sua vida de impurezas"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #004 - TAYO BA’Y LINGKOD NI HESUS",
+    "dhnId": "AiS1co4u31sIjZyjlM7v",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-09T12:05:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #4",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

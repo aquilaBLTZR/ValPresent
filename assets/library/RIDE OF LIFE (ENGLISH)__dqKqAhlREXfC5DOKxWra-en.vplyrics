@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "RIDE OF LIFE (ENGLISH)",
+    "lines": [
+      "Oh here in the road of life, we travel day and night",
+      "Sometimes it’s bumpy and sometimes it’s colors burn so bright",
+      "Holding the steering wheel, Jesus is our hope true",
+      "Know you will not be lost, wherever He may take you",
+      "",
+      "Let’s ride the ride of life",
+      "",
+      "This is the true ride of life",
+      "Hepling all, as one we march on",
+      "As the wheel of life goes on and on",
+      "This is the true ride of life",
+      "",
+      "Though there is a dark cloud that seems to get darker",
+      "Trust that a bright light will shine right after",
+      "With our dear Father and Jesus’ help and might",
+      "We will survive the ride of life",
+      "",
+      "Let’s ride, the ride of life",
+      "Don’t be afraid of the ride of life",
+      "If in life, You have a real guide",
+      "This is the true ride, the ride of life",
+      "",
+      "Now sometimes in road trips, the road gets slippery and rough",
+      "Off-road and muddy, having passengers is tough",
+      "No, we don’t ever cease, no one turns back",
+      "Because God is our strength and rock",
+      "",
+      "Let’s ride, the ride of life",
+      "",
+      "In ev’ry pothole in our dream’s way",
+      "Someone will help us push all the way",
+      "The teaching of God is our light",
+      "In the road of life, which is the true ride",
+      "",
+      "This is the true ride of life",
+      "Helping all, as one we march on",
+      "As the wheel of life goes on and on",
+      "This is the true ride of life"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "RIDE OF LIFE",
+    "dhnId": "dqKqAhlREXfC5DOKxWra",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-20T00:00:00.000Z",
+    "modified": "2026-12-11T09:09:29.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "RIDE OF LIFE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

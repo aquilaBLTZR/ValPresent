@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HYMN #036 – KEEP US SAFE, O LORD",
+    "lines": [
+      "KEEP US SAFE, O LORD",
+      "",
+      "Keep our fragile hearts, O Lord God",
+      "In Your caring hands we trust",
+      "From the evil that surrounds us",
+      "Be safe always with Your love",
+      "",
+      "Give us strength to overcome",
+      "The temptations all around",
+      "Guide our steps until that day comes",
+      "’Til we be with You, our God",
+      "",
+      "We beseech You, our Father",
+      "Here on earth while we sojourn",
+      "Light our path in great deep darkness",
+      "With Your word our whole life long",
+      "",
+      "And we vow to serve You through",
+      "In situations best or worst",
+      "With the help of Your Son Jesus",
+      "We’re Your worthless servants Lord",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HYMN #036 – KEEP US SAFE, O LORD",
+    "dhnId": "td0EaQAJhCcFoG8Nwm0e",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-09-25T13:09:42.000Z",
+    "modified": "2026-09-26T00:50:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #36",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "HYMN #36",
+      "",
+      "KEEP US SAFE, O LORD",
+      "",
+      "Keep our fragile hearts, O Lord God",
+      "In Your caring hands we trust",
+      "From the evil that surrounds us",
+      "Be safe always with Your love",
+      "",
+      "Give us strength to overcome",
+      "The temptations all around",
+      "Guide our steps until that day comes",
+      "’Til we be with You, our God",
+      "",
+      "We beseech You, our Father",
+      "Here on earth while we sojourn",
+      "Light our path in great deep darkness",
+      "With Your word our whole life long",
+      "",
+      "And we vow to serve You through",
+      "In situations best or worst",
+      "With the help of Your Son Jesus",
+      "We’re Your worthless servants Lord",
+      "",
+      "Amen"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PATNUBAY (ENGLISH)",
+    "lines": [
+      "Ever since we came to know You, Lord",
+      "Jesus, life has been so wonderful",
+      "And You’ve become the reason why",
+      "We learned to love with love divine",
+      "",
+      "You good words have become inscribed",
+      "And kept deep in our hearts and in our minds",
+      "You cleansed us from all of our sins",
+      "Made us white and pure and clean",
+      "",
+      "Now we are here and ready to obey You, Lord",
+      "All we, Your humble servants, that You have called",
+      "And we bear in our hearts the promise",
+      "To observe Your holy will",
+      "",
+      "You are the guide and light of our very lives",
+      "Your teachings pure and just, we keep in heart and mind",
+      "We hope to be with You there in Your Paradise",
+      "There in Your holy city",
+      "We’ll praise eternally",
+      "",
+      "We hope to be with You there in Your Paradise",
+      "There in Your holy city",
+      "We’ll praise eternally",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PATNUBAY",
+    "dhnId": "NECQDlAVEyLw1YuOLhIQ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-22T15:00:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "YOU ARE THE GUIDE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 23,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

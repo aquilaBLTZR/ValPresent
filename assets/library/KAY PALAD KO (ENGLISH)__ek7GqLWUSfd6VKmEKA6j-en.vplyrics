@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAY PALAD KO (ENGLISH)",
+    "lines": [
+      "How blessed I am that I have known You in my life",
+      "I have no regrets",
+      "Though I bore pain and suff’ring, I don’t mind",
+      "For I know someday that I will see Your face",
+      "The dream I long for will then come true, I’ll smile for always",
+      "",
+      "Not for a moment",
+      "do I regret leaving pleasures behind",
+      "That the world offers, a world alluring",
+      "with vain desires",
+      "Now I am certain,",
+      "was not mistaken when I did decide",
+      "To love You evermore with my whole heart and soul",
+      "and with my whole mind",
+      "",
+      "I’ll take with me there in Paradise",
+      "Mem’ries of things I went through in life",
+      "Every suffering that I overcame",
+      "I offer You my triumphant win",
+      "",
+      "Not for a moment",
+      "do I regret leaving pleasures behind",
+      "That the world offers, a world alluring",
+      "with vain desires",
+      "Now I am certain,",
+      "was not mistaken when I did decide",
+      "To love You evermore with my whole heart and soul",
+      "and with my whole mind",
+      "",
+      "I’ll take with me there in Paradise",
+      "Mem’ries of things I went through in life",
+      "Every suffering that I overcame",
+      "I offer You...",
+      "",
+      "I’ll take with me there in Paradise",
+      "Mem’ries of things I went through in life",
+      "Every suffering that I overcame",
+      "I offer You my triumphant win",
+      "",
+      "My triumphant win"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAY PALAD KO",
+    "dhnId": "ek7GqLWUSfd6VKmEKA6j",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T04:01:30.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HOW BLESSED I AM",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

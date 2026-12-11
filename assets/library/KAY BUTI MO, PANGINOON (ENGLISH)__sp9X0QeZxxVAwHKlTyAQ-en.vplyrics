@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAY BUTI MO, PANGINOON (ENGLISH)",
+    "lines": [
+      "How good You are, our God and Lord",
+      "And Your lovingkindness for us is now and evermore",
+      "",
+      "My heart is feeling faint and my spirit is weak",
+      "Father, reach for my hand, Your help is what I seek",
+      "And You are my hope in life; in You, my strength resides",
+      "Please hear, O Father God, as I lament and cry",
+      "",
+      "O dear God raise me up, because of Your great name",
+      "The suff’rings of my heart, I pray You’ll wipe away",
+      "And though no man regards my",
+      "lowly being as worth of love and care",
+      "You’re my refuge, O Father God,",
+      "my joy in tears and in dismay",
+      "",
+      "O my dear Lord, You are the song I sing",
+      "You’re always in my heart, O my eternal King",
+      "The sorrow in my heart and my mind dissipates",
+      "Due to the righteousness",
+      "that in my very heart and soul You have engraved",
+      "",
+      "O Your lovingkindness, Father god,",
+      "is now and ever more",
+      "O how far beyond compare",
+      "is Your goodness, O Lord",
+      "Father God, Your lovingkindness will",
+      "eternally remain",
+      "A tower strong and our salvation is",
+      "Your great and holy name",
+      "",
+      "O Your lovingkindness, Father God,",
+      "is now and evermore",
+      "For this, O Lord, I give Your praises, thanks, and honor",
+      "I’ll worship You and give You praise",
+      "As long as breath in me remains"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAY BUTI MO, PANGINOON",
+    "dhnId": "sp9X0QeZxxVAwHKlTyAQ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-29T00:00:00.000Z",
+    "modified": "2026-11-23T12:26:42.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HOW KIND YOU ARE, O LORD",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

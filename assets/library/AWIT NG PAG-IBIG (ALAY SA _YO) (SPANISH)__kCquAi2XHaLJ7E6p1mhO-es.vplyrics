@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-IBIG (ALAY SA ‘YO) (SPANISH)",
+    "lines": [
+      "Nuestra vida anteriormente era vana",
+      "Ahora con nuestros deberes",
+      "tuvo importancia",
+      "Enséñanos el camino",
+      "que debemos andar",
+      "Para que el don que nos diste",
+      "no vayamos a dejar",
+      "",
+      "Por eso, Te suplicamos",
+      "que nos guarde siempre",
+      "Úsanos Padre a pesar",
+      "de nuestra pequeñez",
+      "En tu presencia no separarnos nunca jamás",
+      "Ser fieles a Tu, Oh Señor,",
+      "es nuestra promesa",
+      "",
+      "Te ofrecemos esta canción de amor",
+      "Desde Tu pueblo que está agradecido",
+      "Por Tu bondad y don inefable",
+      "Te ofrecemos, oh Dios, esta canción de amor",
+      "",
+      "Oh Padre qué bueno es vivir",
+      "en Tu presencia",
+      "Nuestro corazón siempre está lleno de esperanza",
+      "Suficiente para nosotros toda Tu gracia",
+      "La abundancia de Tu amor nunca se acaba",
+      "",
+      "Te ofrecemos esta canción de amor",
+      "Desde Tu pueblo que está agradecido",
+      "Por Tu bondad y don inefable",
+      "Te ofrecemos, oh Dios, esta canción de amor",
+      "",
+      "Te ofrecemos,",
+      "Te ofrecemos,",
+      "A Ti solo",
+      "",
+      "Te ofrecemos esta canción de amor",
+      "Desde Tu pueblo que está agradecido",
+      "Por Tu bondad y don inefable",
+      "Te ofrecemos, oh Dios, esta canción de amor",
+      "",
+      "Te ofrecemos, oh Dios, esta canción de amor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAG-IBIG (ALAY SA ‘YO)",
+    "dhnId": "kCquAi2XHaLJ7E6p1mhO",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-12-09T14:32:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LA CANCIÓN DE AMOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

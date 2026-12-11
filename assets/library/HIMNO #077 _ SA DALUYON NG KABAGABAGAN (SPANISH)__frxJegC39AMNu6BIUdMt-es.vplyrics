@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #077 – SA DALUYON NG KABAGABAGAN (SPANISH)",
+    "lines": [
+      "EN MEDIO DE OLAS DE ANSIEDAD",
+      "",
+      "En medio de olas de tanta ansiedad",
+      "Están predicadas doctrinas humanas",
+      "Y casi todas las noches se oirán",
+      "Pues en todo lugar son proclamadas",
+      "",
+      "Iglesia de Dios sola es la verdad",
+      "Que es en Cristo Jesús",
+      "Esto es el nombre verdadero",
+      "Que está escrito",
+      "",
+      "Nadie puede poner otro fundamento",
+      "Que el Cristo Jesús que ya está puesto",
+      "El que instruirá otra enseñanza",
+      "Su adoración sola será en vana",
+      "",
+      "Iglesia de Dios sola es la verdad",
+      "Que es en Cristo Jesús",
+      "Esto es el nombre verdadero",
+      "Que está escrito",
+      "",
+      "La Iglesia de Dios en Cristo Jesús",
+      "Es la única justa y verdadera",
+      "Cualquier hombre que quiere ser su siervo",
+      "Que se esfuerce entrar pues en Su Iglesia",
+      "",
+      "Iglesia de Dios sola es la verdad",
+      "Que es en Cristo Jesús",
+      "Esto es el nombre verdadero",
+      "Que está escrito"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #077 – SA DALUYON NG KABAGABAGAN",
+    "dhnId": "frxJegC39AMNu6BIUdMt",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-13T05:56:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #77",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

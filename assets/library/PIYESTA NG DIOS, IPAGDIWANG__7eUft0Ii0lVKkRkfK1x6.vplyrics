@@ -1,0 +1,141 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PIYESTA NG DIOS, IPAGDIWANG",
+    "lines": [
+      "Boses man ay ‘di maganda",
+      "Umaawit na masaya",
+      "‘Pagka’t alam ng Dios Ama",
+      "Ang puso ang kumakanta",
+      "",
+      "Ang himig na anong ganda",
+      "Sa pandinig ng Dios Ama",
+      "Ay pag-awit ng bayan Niya",
+      "Si Cristo ang nangunguna",
+      "",
+      "Kaya halina at mag-awitan",
+      "Piyesta ng Dios ipagdiwang",
+      "Magkaingay buong bayan",
+      "Dios ay parangalan",
+      "",
+      "Huwag mangamba oh kapatid",
+      "May panahon na sasapit",
+      "Boses nating pilipilipit",
+      "Gandang tinig mabibihis",
+      "",
+      "Kaya’t tayo na at magpuri",
+      "Sa Dios Ama’y lumuwalhati",
+      "‘Pagka’t Siya ang naghahari",
+      "Sa ‘ting kalooban",
+      "",
+      "Kaya halina at mag-awitan",
+      "Piyesta ng Dios ipagdiwang",
+      "Magkaingay buong bayan",
+      "Dios ay parangalan",
+      "",
+      "Kaya’t tayo na at magpuri",
+      "Sa Dios Ama’y lumuwalhati",
+      "‘Pagka’t Siya ang naghahari",
+      "Sa ‘ting kalooban"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PIYESTA NG DIOS, IPAGDIWANG",
+    "dhnId": "7eUft0Ii0lVKkRkfK1x6",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-08-08T05:49:23.000Z",
+    "modified": "2026-08-12T22:59:39.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PIYESTA NG DIOS, IPAGDIWANG",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 17,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "Boses man ay ‘di maganda",
+      "Umaawit na masaya",
+      "‘Pagka’t alam ng Dios Ama",
+      "Ang puso ang kumakanta",
+      "",
+      "Ang himig na anong ganda",
+      "Sa pandinig ng Dios Ama",
+      "Ay pag-awit ng bayan Niya",
+      "Si Cristo ang nangunguna",
+      "",
+      "Kaya halina at mag-awitan",
+      "Piyesta ng Dios ipagdiwang",
+      "Magkaingay buong bayan",
+      "Dios ay parangalan",
+      "",
+      "Instrumental",
+      "",
+      "Huwag mangamba oh kapatid",
+      "May panahon na sasapit",
+      "Boses nating pilipilipit",
+      "Gandang tinig mabibihis",
+      "",
+      "Kaya’t tayo na at magpuri",
+      "Sa Dios Ama’y lumuwalhati",
+      "‘Pagka’t Siya ang naghahari",
+      "Sa ‘ting kalooban",
+      "",
+      "Kaya halina at mag-awitan",
+      "Piyesta ng Dios ipagdiwang",
+      "Magkaingay buong bayan",
+      "Dios ay parangalan",
+      "",
+      "Kaya’t tayo na at magpuri",
+      "Sa Dios Ama’y lumuwalhati",
+      "‘Pagka’t Siya ang naghahari",
+      "Sa ‘ting kalooban"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

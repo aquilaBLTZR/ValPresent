@@ -1,0 +1,88 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS AMANG DAKILA",
+    "lines": [
+      "Dios Amang dakila",
+      "Awit nami’y dinggin",
+      "Ang pasasalamat",
+      "Nami’y tangkilikin",
+      "Alay na papuri aming ihahain",
+      "Ang pagpupuri’t pasasalamat",
+      "Sana’y ‘Yong tanggapin",
+      "",
+      "Sa tunay na Iglesia ay nagsama-sama",
+      "Taglay sa aming puso tunay na pag-asa",
+      "",
+      "Dios Amang pag-ibig kami’y sumasamo",
+      "Aming pakiusap sana’y pakinggan Mo",
+      "H’wag sanang mawalay kami sa bayan Mo",
+      "Pangako namin na iibiging wagas sa ‘ming puso",
+      "",
+      "Sa tunay na Iglesia ay nagsama-sama",
+      "Taglay sa aming puso tunay na pag-asa",
+      "",
+      "Dios Amang pag-ibig kami’y sumasamo",
+      "Aming pakiusap sana’y pakinggan Mo",
+      "H’wag sanang mawalay kami sa bayan Mo",
+      "Pangako namin na iibiging wagas sa ‘ming puso",
+      "",
+      "Hanggang sa langit na Paraiso",
+      "Tapat na lingkod Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DIOS AMANG DAKILA",
+    "dhnId": "eUAN20BzBHbTvjw9H7sJ",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-31T00:00:00.000Z",
+    "modified": "2026-07-09T23:17:49.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DIOS AMANG DAKILA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

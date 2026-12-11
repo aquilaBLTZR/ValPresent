@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #087 – HANGAD MO BANG IKAW AY MALIGTAS (SPANISH)",
+    "lines": [
+      "LA SALVACIÓN ES LO QUE DESEAS",
+      "",
+      "La salvación es lo que deseas",
+      "Acércate ya a Cristo Jesús",
+      "Del pecado que esclaviza",
+      "La solución es Jesús",
+      "",
+      "Mi Jesús, dador de la vida",
+      "Poderoso y veraz (y veraz)",
+      "Él es único enviado",
+      "Del pecado nos salvará",
+      "",
+      "Si deseas limpiar tu ser",
+      "A Cristo Jesús acércate",
+      "El triunfo será alcanzado",
+      "Mediante el Señor Jesús",
+      "",
+      "Mi Jesús, dador de la vida",
+      "Poderoso y veraz (y veraz)",
+      "Él es único enviado",
+      "Del pecado nos salvará",
+      "",
+      "Cristo Jesús es la piedra angular",
+      "De la Iglesia a la cual entrarás",
+      "La esperanza es muy cierta",
+      "No serás condenado jamás",
+      "",
+      "Mi Jesús, dador de la vida",
+      "Poderoso y veraz (y veraz)",
+      "Él es único enviado",
+      "Del pecado nos salvará"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #087 – HANGAD MO BANG IKAW AY MALIGTAS",
+    "dhnId": "5cTtbRKSJWu3kHxeiCqV",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-20T00:59:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #87",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

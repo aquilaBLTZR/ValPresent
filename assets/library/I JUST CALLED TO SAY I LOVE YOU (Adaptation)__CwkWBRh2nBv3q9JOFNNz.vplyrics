@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I JUST CALLED TO SAY I LOVE YOU (Adaptation)",
+    "lines": [
+      "Nagagalak aming puso",
+      "Na handugan ang Dios ng aming pagsuyo",
+      "Pasalamat, nitong puso,",
+      "Iaalay ang mundo man ay maglaho",
+      "",
+      "Di lilimot na purihin",
+      "Ang marangal na ngalan ng Ama namin",
+      "Dios na sakdal sa pagtingin",
+      "Kahit maralita’t hamak ay inangkin",
+      "",
+      "Nang kami’y Iyong tawagin",
+      "Sa Iglesia ay nakapiling",
+      "Ang Anak ng ‘Yong paggiliw",
+      "Karangala’t ligayang walang maliw",
+      "",
+      "Magwakas man itong buhay",
+      "Pasalamat namin sa Yo’y walang hanggan",
+      "Pagkatao’y papalitan",
+      "Sa Paraiso’y wala nang kamatayan",
+      "",
+      "Doon Ika’y aawitan",
+      "Ng awit na walang katumbas kailanman",
+      "Di inawit kanino man",
+      "kundi sa ‘Yo Amang Makapangyarihan",
+      "",
+      "Nang kami’y Iyong tawagin",
+      "Sa Iglesia ay nakapiling",
+      "Ang Anak ng ‘Yong paggiliw",
+      "Karangala’t ligayang walang maliw",
+      "",
+      "Nang kami’y Iyong tawagin",
+      "Sa Iglesia ay nakapiling",
+      "Ang Anak ng ‘Yong paggiliw",
+      "Karangala’t ligayang walang maliw",
+      "",
+      "Nang kami’y Iyong tawagin",
+      "Sa Iglesia ay nakapiling",
+      "Ang Anak ng ‘Yong paggiliw",
+      "Karangala’t ligayang walang maliw",
+      "",
+      "Kailanman",
+      "Kailanman…"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I JUST CALLED TO SAY I LOVE YOU (Adaptation)",
+    "dhnId": "CwkWBRh2nBv3q9JOFNNz",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-14T00:00:00.000Z",
+    "modified": "2026-08-25T13:19:57.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I JUST CALLED TO SAY I LOVE YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

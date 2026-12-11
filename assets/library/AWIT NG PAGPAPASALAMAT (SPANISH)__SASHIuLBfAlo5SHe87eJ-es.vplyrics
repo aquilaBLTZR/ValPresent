@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPAPASALAMAT (SPANISH)",
+    "lines": [
+      "Te ofrecemos acciones de gracias",
+      "Celebraremos, cantaremos todos",
+      "Alabando sin cesar",
+      "Solo para tu nombre santo",
+      "Hasta el fin de la vida",
+      "",
+      "No olvidaremos mientras que vivamos",
+      "Tu bondad eterna y Tu amor puro",
+      "Para siempre amaremos",
+      "Permanecerá nuestro amor",
+      "Hasta allí en Tu cielo",
+      "",
+      "Cantaremos gozo nosotros hermanas",
+      "Proclamando Tu verdad en todo el mundo",
+      "Tuya es toda la honra y toda la gloria",
+      "Oh Padre Santo",
+      "",
+      "En Tu paraíso, tan bello, perfecto",
+      "Toda la tristeza ya se desvaneció",
+      "Allí la muerte no habrá más",
+      "Todo el dolor Tú sanarás",
+      "El gozo no terminará",
+      "",
+      "Cantaremos gozo nosotros hermanas",
+      "Proclamando Tu verdad en todo el mundo",
+      "Tuya es toda la honra y toda la gloria",
+      "Oh Padre Santo",
+      "",
+      "Cantaremos gozo nosotros hermanas",
+      "Proclamando Tu verdad en todo el mundo",
+      "Tuya es toda la honra y toda la gloria",
+      "Oh Padre Santo",
+      "",
+      "Oh Padre Santo",
+      "(Cantaremos gozo nosotros hermanas)",
+      "Oh Padre Santo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPAPASALAMAT",
+    "dhnId": "SASHIuLBfAlo5SHe87eJ",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-08-18T09:29:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANTO DE ACCIÓN DE GRACIAS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

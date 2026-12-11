@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HINDI LANG BUHAY NA WALANG HANGGAN",
+    "lines": [
+      "Ama mula ng makilala Ka",
+      "Namalas ang Iyong gawa’t ganda",
+      "Buhay walang hanggan tila nalasap na",
+      "Sa kat’wirang aming naunawa",
+      "",
+      "Pangako Mo’y sadyang anong rikit",
+      "Pag-ibig Mo’y ‘di nga malilirip",
+      "Hindi masasayod ng puso at isip",
+      "Sa ‘Yo, Ama’y wala nang hihigit",
+      "",
+      "Aming nababatid matapos magtiis",
+      "Walang sukat ligayang papalit",
+      "",
+      "Hindi lang buhay na walang hanggan sa amin ay laan",
+      "Hindi lang ligaya aliw na ‘di mapaparam",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal’walhatian Mo ay makamtan",
+      "",
+      "Anong sukat aming ibibigay",
+      "Ibayad man aming mga buhay",
+      "Anong ipapalit, anong ipapantay",
+      "Sa kal’walhatiang sa ‘mi’y naghihintay",
+      "",
+      "Hindi lang buhay na walang hanggan sa amin ay laan",
+      "Hindi lang ligaya aliw na ‘di mapaparam",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal’walhatian Mo ay makamtan",
+      "",
+      "Sa tulong Mo, Ama aming malalasap",
+      "Tamis ng pangako ng ‘Yong pagliligtas",
+      "",
+      "Hindi lang buhay na walang hanggan sa amin ay laan",
+      "Hindi lang ligaya aliw na ‘di mapaparam",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal’walhatian Mo ay makamtan",
+      "",
+      "Hindi man marapat Iyong kinalugdan",
+      "Kal’walhatian Mo ay makamtan",
+      "Kal’walhatian Mo’y makakamtan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HINDI LANG BUHAY NA WALANG HANGGAN",
+    "dhnId": "fVCT2Elfg0mGpQJ0XjiT",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINDI LANG BUHAY NA WALANG HANGGAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

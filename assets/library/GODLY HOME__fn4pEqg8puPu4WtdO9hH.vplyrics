@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GODLY HOME",
+    "lines": [
+      "I’d like to live in a Godly home",
+      "That is so filled with love",
+      "Where the peace fills the hearts of all",
+      "Everyone’s harmless like doves",
+      "",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "I’d like to feel everyone’s warmth",
+      "And keep them company",
+      "",
+      "I’d like to see the world for once",
+      "All standing hand in hand",
+      "And see them pray to our God",
+      "For peace throughout the land",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "",
+      "I’d like to live in a Godly home",
+      "That is so filled with love",
+      "Where the peace fills the hearts of all",
+      "Everyone’s harmless like doves",
+      "",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "I’d like to feel everyone’s warmth",
+      "And keep them company",
+      "",
+      "I’d like to see the world for once",
+      "All standing hand in hand",
+      "And see them pray to our God",
+      "For peace throughout the land",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "",
+      "I’d like to see the world to sing",
+      "In perfect harmony",
+      "That I pray to see"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "GODLY HOME",
+    "dhnId": "fn4pEqg8puPu4WtdO9hH",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-09T11:09:22.000Z",
+    "modified": "2026-03-09T11:09:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GODLY HOME",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

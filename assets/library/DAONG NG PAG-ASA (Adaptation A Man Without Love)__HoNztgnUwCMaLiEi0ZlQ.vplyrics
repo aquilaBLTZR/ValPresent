@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAONG NG PAG-ASA (Adaptation A Man Without Love)",
+    "lines": [
+      "Kay palad ng bayan ko na Pilipinas",
+      "Sumikat sa iyo tunay na liwanag",
+      "Ang Iglesia ng Dios sa iyo’y nahayag",
+      "Daong ng pag-asa naming mahihirap",
+      "",
+      "Ito’y kapalarang walang makapantay",
+      "Nang mula sa dilim isip ay napukaw",
+      "Nakilala ang Dios Espiritung tunay",
+      "Tayo ay naligtas sa mga…",
+      "",
+      "Aral ng bulaang pastor magnanakaw",
+      "Sa tao’y nangagliligaw",
+      "Ating nakilala ang katwirang tunay",
+      "Iglesiang ‘di salapian",
+      "",
+      "Kung ibig masubok mga kababayan",
+      "Kayo’y inaanyayahan",
+      "Aral ay suriin walang kamalian",
+      "Ito’y aming titindigan",
+      "",
+      "Layunin ng puso aming sasabihin",
+      "Hindi namin ibig na kayo’y dayain",
+      "Aral na dalisay lalakaran natin",
+      "Pagtupad ay ganap, hanggang sa…",
+      "",
+      "Sumaparaiso sa piling ni Kristo",
+      "Wala ng dusa’t siphayo",
+      "Doo’y magbibihis bagong pagkatao",
+      "Sa piling ng Ama’t Kordero",
+      "",
+      "Ito’y kapalarang walang makapantay",
+      "Nang mula sa dilim isip ay napukaw",
+      "Nakilala ang Dios Espiritung tunay",
+      "Tayo ay naligtas sa mga…",
+      "",
+      "Aral ng bulaang pastor magnanakaw",
+      "Sa tao’y nangagliligaw",
+      "Ating nakilala ang katwirang tunay",
+      "Iglesiang ‘di salapian",
+      "",
+      "Kung ibig masubok mga kababayan",
+      "Kayo’y inaanyayahan",
+      "Aral ay suriin walang kamalian",
+      "Ito’y aming titindigan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAONG NG PAG-ASA (Adaptation A Man Without Love)",
+    "dhnId": "HoNztgnUwCMaLiEi0ZlQ",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2025-01-03T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DAONG NG PAG-ASA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation A Man Without Love)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

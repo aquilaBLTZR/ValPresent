@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (TANGING MAIAALAY) (SPANISH)",
+    "lines": [
+      "El corazón gozoso",
+      "En Ti, oh Señor, creemos",
+      "Con Tus palabras siempre estamos llenos",
+      "Doctrinas y misterios",
+      "Por Ti fueron revelados",
+      "Que nos guían en los tiempos peligrosos",
+      "",
+      "Aunque somos perseguidos,",
+      "Afligidos y agraviados",
+      "Con tu ayuda podremos",
+      "La victoria obtendremos",
+      "",
+      "Oh Padre, gracias",
+      "A Ti, ofrecemos alabanzas",
+      "Cada día Tú nos guías",
+      "Y damos gracias porque eres nuestro Señor",
+      "Tus siervos somos en la Iglesia",
+      "",
+      "Justicia tan profunda",
+      "En las tinieblas brillará",
+      "Tesoro que jamás podremos comparar",
+      "Nuestra voz y plegaria",
+      "Escucha nuestra súplica",
+      "En el Paraíso deseamos estar",
+      "",
+      "Aunque somos perseguidos,",
+      "Afligidos y agraviados",
+      "Con tu ayuda podremos",
+      "La victoria obtendremos",
+      "",
+      "Oh Padre, gracias",
+      "A Ti, ofrecemos alabanzas",
+      "Cada día Tú nos guías",
+      "Y damos gracias porque eres nuestro Señor",
+      "Tus siervos somos en la Iglesia",
+      "",
+      "Aunque somos perseguidos,",
+      "Afligidos y agraviados",
+      "Con tu ayuda podremos",
+      "La victoria obtendremos",
+      "",
+      "Oh Padre, gracias",
+      "A Ti, ofrecemos alabanzas",
+      "Cada día Tú nos guías",
+      "Y damos gracias porque eres nuestro Señor",
+      "Tus siervos somos en la Iglesia",
+      "",
+      "Oh Padre, Gracias",
+      "A Ti, ofrecemos alabanzas",
+      "Cada día Tú nos guías",
+      "Y damos gracias porque eres nuestro Señor",
+      "Tus siervos somos en la Iglesia"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA SALAMAT (TANGING MAIAALAY)",
+    "dhnId": "NsF64SsIT3qK5VFFo4uH",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-09-04T05:17:49.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OH PADRE, GRACIAS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 38,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

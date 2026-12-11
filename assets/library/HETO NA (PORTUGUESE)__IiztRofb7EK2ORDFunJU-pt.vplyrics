@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HETO NA (PORTUGUESE)",
+    "lines": [
+      "Eis aqui o que esperavamos tanto",
+      "A Ti oferecemos",
+      "Agradecimento pelo Teu amor...",
+      "Que é eterno",
+      "",
+      "És o conforto em meio a nossa tristeza",
+      "Do coração, alegria",
+      "Nos dá proteção",
+      "Nas voltas que o mundo dá, em confusão",
+      "",
+      "A Ti nós agradecemos",
+      "e por tudo nós somos gratos",
+      "Que sejas louvado até o fim e até o fim louvaremos",
+      "",
+      "Te agradecemos, só a Ti nós somos gratos",
+      "Te agradecemos, que nos aceites por favor",
+      "Receba oh altíssimo Senhor",
+      "Canções Pai a Ti ofertamos",
+      "",
+      "Aflições que nesta vida passamos",
+      "Não podem nos parar",
+      "Pois o fundamento é a verdade e justiça,",
+      "Tua pura doutrina",
+      "",
+      "A Ti nós agradecemos",
+      "e por tudo nós somos gratos",
+      "Que sejas louvado até o fim e até o fim louvaremos",
+      "",
+      "Te agradecemos, só a Ti nós somos gratos",
+      "Te agradecemos, que nos aceites por favor",
+      "Receba oh altíssimo Senhor",
+      "Canções Pai a Ti ofertamos",
+      "",
+      "Ouça o clamor de nossos corações",
+      "Contigo desejamos estar nos céus",
+      "",
+      "Eis aqui o que esperavamos tanto",
+      "A Ti oferecemos",
+      "Agradecimento pelo Teu amor...ohhh",
+      "Que é eterno",
+      "",
+      "Te agradecemos, só a Ti nós somos gratos",
+      "Te agradecemos, que nos aceites por favor",
+      "Receba oh altíssimo Senhor",
+      "Canções Pai a Ti ofertamos",
+      "",
+      "Te agradecemos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HETO NA",
+    "dhnId": "IiztRofb7EK2ORDFunJU",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-11-06T04:16:23.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EIS AQUI",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

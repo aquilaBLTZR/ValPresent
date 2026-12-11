@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #017 - MULA NANG IYONG TAWAGIN (ENGLISH)",
+    "lines": [
+      "SINCE YOU CALLED US TO YOUR FOLD",
+      "",
+      "Since You called us to Your fold",
+      "Out of a sea of sins",
+      "From our dark and dreary lives",
+      "You held us in Your hand",
+      "",
+      "O God, please shine on us Leave not our side",
+      "That we may not lose our way",
+      "The path of life, we'll stay",
+      "",
+      "Your blood so pure and divine",
+      "Poured out right from Your side",
+      "There on the cross, You suffered much",
+      "We were the reason why",
+      "",
+      "O God, please shine on us Leave not our side",
+      "That we may not lose our way",
+      "The path of life, we'll stay",
+      "",
+      "Always guide us O Jesus",
+      "Your servants ask of Thee",
+      "Help us endure the suffering",
+      "We have in this life here",
+      "",
+      "O God, please shine on us Leave not our side",
+      "That we may not lose our way",
+      "The path of life, we'll stay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #017 - MULA NANG IYONG TAWAGIN",
+    "dhnId": "ImVJItRZYDb2GLtqJQit",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-08-22T05:45:12.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #17",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

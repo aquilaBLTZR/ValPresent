@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGINOON SAPAT KA (PORTUGUESE)",
+    "lines": [
+      "Como é bom louvar e celebrar",
+      "E sempre ofertar e glorificar",
+      "O Povo reunido e juntos vamos agora",
+      "Com o desejo de o louvar",
+      "",
+      "Cada momento é sentido profundamente",
+      "O amor de nosso Deus o santo Pai",
+      "Isso sempre lembra e também nos guia",
+      "pra que Ele possa conosco estar",
+      "",
+      "Estão preparados o coração e a alma",
+      "Oferecendo a Ti Pai a pura ação de graças",
+      "Aceita ó grande Deus isso é tudo o que podemos dar",
+      "A canção de louvor que é eterna",
+      "",
+      "Aleluia, somente a Ti vamos adorar",
+      "Aleluia, vem de Ti a esperança",
+      "Aleluia, em nós é vista a Tua justiça",
+      "Aleluia, o Senhor é tudo que nos basta",
+      "",
+      "A obra de Deus se espalhando está",
+      "Meus irmãos, de mãos dadas vamos nos esforçar",
+      "Jamais vamos nos deixar pra poder alcançar",
+      "A salvação que é a vida eterna",
+      "",
+      "Estão preparados o coração e a alma",
+      "Oferecendo a Ti Pai a pura ação de graças",
+      "Aceita ó grande Deus isso é tudo o que podemos dar",
+      "A canção de louvor que é eterna",
+      "",
+      "Aleluia, somente a Ti vamos adorar",
+      "Aleluia, vem de Ti a esperança",
+      "Aleluia, em nós é vista a Tua justiça",
+      "Aleluia, o Senhor é tudo que nos basta",
+      "",
+      "Estão preparados o coração e a alma",
+      "Oferecendo a Ti Pai a pura ação de graças",
+      "Aceita ó grande Deus isso é tudo o que podemos dar",
+      "A canção de louvor que é eterna",
+      "",
+      "Aleluia, somente a Ti vamos adorar",
+      "Aleluia, vem de Ti a esperança",
+      "Aleluia, em nós é vista a Tua justiça",
+      "Aleluia, o Senhor é tudo que nos basta",
+      "",
+      "Aleluia, somente a Ti vamos adorar",
+      "Aleluia, vem de Ti a esperança",
+      "Aleluia, em nós é vista a Tua justiça",
+      "Aleluia, o Senhor é tudo que nos basta",
+      "",
+      "Que nos basta (o Senhor, o Senhor)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGINOON SAPAT KA",
+    "dhnId": "7QsRoKm10py622DXHG8S",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-06-17T00:00:00.000Z",
+    "modified": "2026-10-21T12:11:32.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "O SENHOR É TUDO QUE NOS BASTA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 37,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

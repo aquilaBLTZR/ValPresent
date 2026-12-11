@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #083 – IGLESIA NG DIOS LAMANG (SPANISH)",
+    "lines": [
+      "LA IGLESIA DE DIOS",
+      "",
+      "La Iglesia de Dios es la",
+      "Única verdadera",
+      "Cristo es la guía",
+      "Y está en la biblia",
+      "",
+      "Es la Iglesia genuina",
+      "Perfectas son sus doctrinas",
+      "Y será reconocida",
+      "Por sus puras enseñanzas",
+      "",
+      "La puerta del infierno",
+      "Nunca tendrá éxito",
+      "La Iglesia está bajo",
+      "Del Padre y del Cordero",
+      "",
+      "Es la Iglesia genuina",
+      "Perfectas son sus doctrinas",
+      "Y será reconocida",
+      "Por sus puras enseñanzas",
+      "",
+      "El nombre que fue mencionado",
+      "Por nuestro Salvador",
+      "Dios, Cristo, se denomina",
+      "La verdadera Iglesia",
+      "",
+      "Es la Iglesia genuina",
+      "Perfectas son sus doctrinas",
+      "Y será reconocida",
+      "Por sus puras enseñanzas",
+      "",
+      "Jamás debemos fundar",
+      "Otra piedra angular",
+      "Cristo Jesús y nadie más",
+      "Colocará la verdad",
+      "",
+      "Es la Iglesia genuina",
+      "Perfectas son sus doctrinas",
+      "Y será reconocida",
+      "Por sus puras enseñanzas"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #083 – IGLESIA NG DIOS LAMANG",
+    "dhnId": "gXYveuqRsKlDhBgNIikl",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-20T12:59:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #83",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,89 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG SAMO",
+    "lines": [
+      "Naaalala pa nang Ikaw ay marinig",
+      "Nilinis Mo mga kasalanan na nagawa",
+      "Binago Mo ako nang Ikaw ay tanggapin",
+      "Tinuruan Mong tumahak sa tamang landasin",
+      "",
+      "Salamat, Oh Dios sa bawat araw ng pagliligtas",
+      "Kinalinga Mo ako ng Iyong pagmamahal",
+      "Ang samo Ama sana ay samahan",
+      "Patnubayan Mo hanggang kawakasan",
+      "",
+      "Kung Ikaw ay mawawala, ako’y walang magagawa",
+      "Ikaw lamang ang sandigan at tangi kong kalakasan",
+      "Kalingain Mo sana sa aking kalumbayan",
+      "Ikaw ang S’yang nagbibigay lunas sa mga karamdaman",
+      "",
+      "Salamat, Oh Dios sa bawat araw ng pagliligtas",
+      "Kinalinga Mo ako ng Iyong pagmamahal",
+      "Ang samo Ama sana ay samahan",
+      "Patnubayan Mo hanggang kawakasan",
+      "",
+      "Salamat, Oh Dios sa bawat araw ng pagliligtas",
+      "Kinalinga Mo ako ng Iyong pagmamahal",
+      "Ang samo Ama sana ay samahan",
+      "",
+      "Patnubayan Mo",
+      "Patnubayan Mo",
+      "Patnubayan Mo hanggang kawakasan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG SAMO",
+    "dhnId": "pY71IsiYDZIWfe4dZVNO",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ANG SAMO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

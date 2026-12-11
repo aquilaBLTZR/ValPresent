@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAPATID KO, MAGTUMIBAY (PORTUGUESE)",
+    "lines": [
+      "Nós estamos sempre aqui contigo companheiro",
+      "De mãos dadas todos nós enfrentaremos o mundo",
+      "Não importa o que vier nesta vida em que vivemos",
+      "Você não está só, nós lutaremos",
+      "",
+      "Nossa força nós utilizamos",
+      "Ao andar na lei do Pai que é compassivo",
+      "A esperança em nosso coração não faltará",
+      "Jesus o nosso senhor conosco está",
+      "",
+      "Se mantenha sempre forte nosso irmão",
+      "Em nossos corações nós te amamos",
+      "Com fruto de nossos lábios ajudando um ao outro",
+      "Ao ofertar o louvor ao nosso Deus de amor",
+      "",
+      "Nós oferecemos o mais alto louvor",
+      "Uma canção de amor ao nosso amado Senhor",
+      "Deus, o dono e o Pai de todos nós",
+      "A Ele confiamos os sofrimentos",
+      "",
+      "Vamos amar a nossa irmandade",
+      "Uma dádiva de Deus o amoroso Pai",
+      "Nós sempre serviremos de coração com alegria",
+      "Para alcançarmos a vida eterna",
+      "",
+      "Se mantenha sempre forte nosso irmão",
+      "Em nossos corações nós te amamos",
+      "Com fruto de nossos lábios ajudando um ao outro",
+      "Ao ofertar o louvor ao nosso Deus de amor",
+      "",
+      "Se mantenha sempre forte nosso irmão",
+      "Em nossos corações nós te amamos",
+      "Com fruto de nossos lábios ajudando um ao outro",
+      "Ao ofertar o louvor ao nosso Deus de amor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAPATID KO, MAGTUMIBAY",
+    "dhnId": "NH01paoPIgrAiJlZWZ74",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-20T00:00:00.000Z",
+    "modified": "2026-11-06T04:40:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MEU IRMÃO SE MANTENHA FORTE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

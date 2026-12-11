@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KASANGKAPANIN MO (ENGLISH)",
+    "lines": [
+      "To You I did devote this life that You bestowed",
+      "May You Deem worthy, Lord",
+      "Of all my sins, please cleanse my soul",
+      "Forgive my faults",
+      "",
+      "O Father use as You may please",
+      "Your servant poor, entreat",
+      "Grant Your mercy, hear my pleas",
+      "And always let me abide safe in Your keep",
+      "",
+      "You are the reason why I have my borrowed life",
+      "Only You, Lord on high",
+      "I’ll worship till the moment that I die",
+      "Till eternal life",
+      "",
+      "O Father use as You may please",
+      "Your servant poor, entreat",
+      "Grant Your mercy, hear my pleas",
+      "And always let me abide safe in Your keep",
+      "",
+      "Every day, my every prayer",
+      "Your righteousness, I’ll walk in ever",
+      "Now and forever",
+      "",
+      "O Father use as You may please",
+      "Your servant poor, entreat",
+      "Grant Your mercy, hear my pleas",
+      "And always let me abide safe in Your keep",
+      "",
+      "And always let me abide safe in Your keep"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KASANGKAPANIN MO",
+    "dhnId": "MOPeBhiWuPlTMhMUM3F3",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T04:44:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LET ME BE YOUR INSTRUMENT",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

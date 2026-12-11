@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG KAWAN NG CORDERO AY NAGPUPURI (SPANISH)",
+    "lines": [
+      "El rebaño de corderos agradece",
+      "A Ti, nuestro Todopoderoso Padre",
+      "Te damos la infinita accion de gracias",
+      "Cantaremos a Ti alabanza sin cesar",
+      "",
+      "Nos regocijamos en este gran día",
+      "tu justicia siempre vamos a proclamar",
+      "Tu amor ferviente que a nada se compara",
+      "Es lo que Tu nos das",
+      "",
+      "Juntos, celebremos rebaño de corderos",
+      "A Él ofrecezcamos",
+      "para siempre nuestro amor y nuestra reverencia",
+      "Démosle las gracias",
+      "hoy y por la eternidad",
+      "Mientras haya vida",
+      "hasta su pueblo celestial",
+      "",
+      "El rebaño de corderos agradece",
+      "A Ti, nuestro Todopoderoso Padre",
+      "Te damos la infinita accion de gracias",
+      "Cantaremos a Ti alabanza sin cesar",
+      "",
+      "Nos regocijamos en este gran día",
+      "tu justicia siempre vamos a proclamar",
+      "Tu amor ferviente que a nada se compara",
+      "Es lo que Tu nos das",
+      "",
+      "Juntos, celebremos rebaño de corderos",
+      "A Él ofrecezcamos",
+      "para siempre nuestro amor y nuestra reverencia",
+      "Démosle las gracias",
+      "hoy y por la eternidad",
+      "Mientras haya vida",
+      "hasta su pueblo celestial",
+      "",
+      "Tu amor ferviente que a nada se compara",
+      "Es lo que Tu nos das",
+      "Tu amor ferviente que a nada se compara",
+      "Es lo que Tu nos das"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG KAWAN NG CORDERO AY NAGPUPURI",
+    "dhnId": "sKRUqyfgo2hNKcCMMpuR",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-11-11T08:52:21.000Z",
+    "modified": "2026-11-11T08:57:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EL REBAÑO DE CORDEROS AGRADECE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

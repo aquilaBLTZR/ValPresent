@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BANGON, LUMIWANAG",
+    "lines": [
+      "Ang buong sanlibuta’y binalot ng dilim",
+      "Puso’y pikit sa pag-ibig tulog na mahimbing",
+      "Ngunit mula sa silangan ay ating natanaw",
+      "Liwanag ng tala sa bukang liwayway",
+      "",
+      "Bangon! Gising!",
+      "Lumiwanag, magningning",
+      "Ilaw sundan natin, ang Dios ay purihin",
+      "Bangon! Gising!",
+      "Lumiwanag, magningning",
+      "Ipakita ang pag-ibig, aral isabuhay natin",
+      "",
+      "Tayong bayan nararapat mulat sa kat’wiran",
+      "Gumawa ng mabuti sa buong sanlibutan",
+      "Liwanag na ating dala magsisilbing ilaw",
+      "Upang tayong anak Niya sa mundo’y maging tanglaw",
+      "",
+      "Bangon! Gising!",
+      "Lumiwanag, magningning",
+      "Ilaw sundan natin, ang Dios ay purihin",
+      "",
+      "Bangon",
+      "",
+      "Bangon! Gising!",
+      "Lumiwanag, magningning",
+      "Ilaw sundan natin, ang Dios ay purihin",
+      "Bangon! Gising!",
+      "Lumiwanag, magningning",
+      "Ipakita ang pag-ibig, aral isabuhay natin",
+      "Ipakita ang pag-ibig, aral isabuhay natin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BANGON, LUMIWANAG",
+    "dhnId": "rEFXx6d70FoKvUvJYm1I",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-19T00:00:00.000Z",
+    "modified": "2026-03-14T08:55:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BANGON, LUMIWANAG",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 23,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

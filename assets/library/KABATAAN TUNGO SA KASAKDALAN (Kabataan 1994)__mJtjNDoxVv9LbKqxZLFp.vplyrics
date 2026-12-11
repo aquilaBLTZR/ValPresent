@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABATAAN TUNGO SA KASAKDALAN (Kabataan 1994)",
+    "lines": [
+      "Kabataan tungo sa kasakdalan",
+      "Ang ating papagsumikapan",
+      "Taglayin hanggang sa kawakasan",
+      "Aral ng Dios na marangal",
+      "",
+      "Ngayon ay nagkatipong sama-sama",
+      "Taglay ang isang pag-asa",
+      "Sa puso aral ng Dios naukit",
+      "Magpahanggang kawakasan",
+      "",
+      "Kabataan tungo sa kasakdalan",
+      "Ang ating papagsumikapan",
+      "Taglayin hanggang sa kawakasan",
+      "Aral ng Dios na marangal",
+      "",
+      "Kaming lahat Ama’y Iyong hinirang",
+      "Sa lusak nitong sanlibutan",
+      "Binihis ang aming katauhan",
+      "Ng Espiritung marangal",
+      "",
+      "Kabataan tungo sa kasakdalan",
+      "Ang ating papagsumikapan",
+      "Taglayin hanggang sa kawakasan",
+      "Aral ng Dios na marangal",
+      "",
+      "Nilinis Mo Ama sa karumihan",
+      "Pagtitiis kami’y tinuruan",
+      "Manatili sa aming kalagayan",
+      "Dahilan sa kaharian",
+      "",
+      "Kabataan tungo sa kasakdalan",
+      "Ang ating papagsumikapan",
+      "Taglayin hanggang sa kawakasan",
+      "Aral ng Dios na marangal",
+      "",
+      "Sisikapin namin na manatili",
+      "Sa aming mga kalagayan",
+      "Lingkod Mo hanggang sa kawakasan",
+      "Hanggang sa magpakailanman",
+      "",
+      "Kabataan tungo sa kasakdalan",
+      "Ang ating papagsumikapan",
+      "Taglayin hanggang sa kawakasan",
+      "Aral ng Dios na marangal",
+      "",
+      "Amen",
+      "Amen",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KABATAAN TUNGO SA KASAKDALAN (Kabataan 1994)",
+    "dhnId": "mJtjNDoxVv9LbKqxZLFp",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KABATAAN TUNGO SA KASAKDALAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

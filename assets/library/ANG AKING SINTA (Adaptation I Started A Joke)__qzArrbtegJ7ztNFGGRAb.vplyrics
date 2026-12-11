@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG AKING SINTA (Adaptation I Started A Joke)",
+    "lines": [
+      "Ang aking Sinta",
+      "sa buhay ko’y pag-asa",
+      "Sa pag-iisa, naaalala",
+      "",
+      "Nang Siya’y umalis",
+      "Nangakong Siya’y babalik",
+      "Hinihintay ko na nagtitiis",
+      "",
+      "Lungkot ng puso",
+      "Malapit na, na maglaho",
+      "Darating ang mahal",
+      "Na tangi kong sinusuyo",
+      "",
+      "Kung mamamatay sa aking paghihintay",
+      "Bubuhayin Niya sa huling araw",
+      "",
+      "Lungkot ng puso",
+      "Malapit na, na maglaho",
+      "Darating si Hesus",
+      "Na tangi kong sinusuyo",
+      "",
+      "Kung mamamatay sa aking paghihintay",
+      "Bubuhayin Niya sa huling araw",
+      "",
+      "Sa huling araw",
+      "Ang buhay walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG AKING SINTA (Adaptation I Started A Joke)",
+    "dhnId": "qzArrbtegJ7ztNFGGRAb",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-09T09:41:17.000Z",
+    "modified": "2026-11-04T15:22:45.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ANG AKING SINTA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation I Started A Joke)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "ANG AKING SINTA",
+      "(Adaptation I Started A Joke)",
+      "",
+      "I",
+      "Ang aking Sinta",
+      "sa buhay ko’y pag-asa",
+      "Sa pag-iisa, naaalala",
+      "",
+      "II",
+      "Nang Siya’y umalis",
+      "Nangakong Siya’y babalik",
+      "Hinihintay ko na nagtitiis",
+      "",
+      "CHORUS",
+      "Lungkot ng puso",
+      "Malapit na, na maglaho",
+      "Darating ang mahal",
+      "Na tangi kong sinusuyo",
+      "",
+      "III",
+      "Kung mamamatay sa aking paghihintay",
+      "Bubuhayin Niya sa huling araw",
+      "",
+      "CHORUS",
+      "Lungkot ng puso",
+      "Malapit na, na maglaho",
+      "Darating si Hesus",
+      "Na tangi kong sinusuyo",
+      "",
+      "III",
+      "Kung mamamatay sa aking paghihintay",
+      "Bubuhayin Niya sa huling araw",
+      "",
+      "CODA",
+      "Sa huling araw",
+      "Ang buhay walang hanggan",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

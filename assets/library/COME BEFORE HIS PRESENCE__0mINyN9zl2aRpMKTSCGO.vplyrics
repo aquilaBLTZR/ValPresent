@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "COME BEFORE HIS PRESENCE",
+    "lines": [
+      "Come before His presence with singing",
+      "Make a joyful noise to the Lord",
+      "Come and serve the Lord filled with gladness",
+      "Singing praises with one accord",
+      "",
+      "Come before Him with your thanksgiving",
+      "And before His throne sing your praise",
+      "Sing your praises always be thankful",
+      "Bless His name throughout all your days",
+      "",
+      "Come before His presence with singing",
+      "Make a joyful noise all you lands",
+      "It is God, our Lord, who has made us",
+      "By the power of His command",
+      "",
+      "In His courts sing loudly before Him",
+      "As we worship God with our praise",
+      "Come before His presence with singing",
+      "As our hearts and voices we raise",
+      "",
+      "Yes, His truth endureth forever",
+      "And His mercy lasts for all time",
+      "The eternal God everlasting,",
+      "God our Father gracious and kind",
+      "",
+      "He has made us we’re all His people",
+      "And His sheep all follow His voice",
+      "Come before His presence with singing",
+      "Come before Him as we rejoice",
+      "",
+      "Come before His presence with singing",
+      "Make a joyful noise all you lands",
+      "It is God, our Lord, who has made us",
+      "By the power of His command",
+      "",
+      "In His courts sing loudly before Him",
+      "As we worship God with our praise",
+      "Come before His presence with singing",
+      "As our hearts and voices we raise",
+      "",
+      "Come before His presence with singing",
+      "Make a joyful noise all you lands",
+      "It is God, our Lord, who has made us",
+      "By the power of His command",
+      "",
+      "In His courts sing loudly before Him",
+      "As we worship God with our praise",
+      "Come before His presence with singing",
+      "As our hearts and voices",
+      "As our hearts and voices we raise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "COME BEFORE HIS PRESENCE",
+    "dhnId": "0mINyN9zl2aRpMKTSCGO",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "COME BEFORE HIS PRESENCE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

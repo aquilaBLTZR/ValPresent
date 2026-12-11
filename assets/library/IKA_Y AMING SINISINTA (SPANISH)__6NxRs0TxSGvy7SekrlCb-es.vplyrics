@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKA’Y AMING SINISINTA (SPANISH)",
+    "lines": [
+      "Cuán grande es Tu amor sin igual",
+      "En el corazón se adentra",
+      "La brisa suave que se siente",
+      "Se debe a Tu amor ferviente",
+      "",
+      "En nuestros ojos se ve muy bien",
+      "como estrella resplandeciente",
+      "El corazón anhela siempre",
+      "Ver Tu rostro adorable",
+      "",
+      "En cada nueva mañana",
+      "Mi corazón siempre Te anhela",
+      "El gozo no se puede expresar",
+      "Por Tu amor sin medida",
+      "aunque somos nada",
+      "",
+      "Te amamos ¡Oh! nuestro Santo Dios",
+      "A Ti siempre ofrecemos en fiel amor",
+      "Rogamos que protejas nuestro corazón",
+      "Hasta la eternidad serémos Tus siervos",
+      "Las canciones del corazón son para Ti",
+      "Rebosando con amor ferviente",
+      "Este amor puro es dedicado a Ti",
+      "Hasta la eternidad nuestro amor es sin fin",
+      "",
+      "La la la la....",
+      "",
+      "Te amamos ¡Oh! nuestro Santo Dios",
+      "A Ti siempre ofrecemos en fiel amor",
+      "Rogamos que protejas nuestro corazón",
+      "Hasta la eternidad serémos Tus siervos",
+      "Las canciones del corazón son para Ti",
+      "Rebosando con amor ferviente",
+      "Este amor puro es dedicado a Ti",
+      "Hasta la eternidad nuestro amor es sin fin",
+      "",
+      "Te amamos ¡Oh! nuestro Santo Dios",
+      "A Ti siempre ofrecemos en fiel amor",
+      "Rogamos que protejas nuestro corazón",
+      "Hasta la eternidad serémos Tus siervos",
+      "Las canciones del corazón son para Ti",
+      "Rebosando con amor ferviente",
+      "Este amor puro es dedicado a Ti",
+      "Hasta la eternidad nuestro amor es sin fin",
+      "",
+      "Gracias oh Dios!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKA’Y AMING SINISINTA",
+    "dhnId": "6NxRs0TxSGvy7SekrlCb",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-12-09T07:42:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TE AMAMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

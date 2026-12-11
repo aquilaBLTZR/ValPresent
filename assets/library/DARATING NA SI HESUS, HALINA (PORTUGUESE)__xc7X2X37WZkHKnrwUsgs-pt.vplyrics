@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DARATING NA SI HESUS, HALINA (PORTUGUESE)",
+    "lines": [
+      "Venham, pois nosso Jesus virá",
+      "Juntos iremos congregar",
+      "Nos alegrar e sempre cantar",
+      "O céu para nós está preparado",
+      "Nosso Senhor nós encontraremos",
+      "Felicidade, estamos animados",
+      "",
+      "Os sofrimentos desaparecerão",
+      "O fim da miséria e da tribulação",
+      "Eterna alegria transbordará no coração",
+      "Desejamos estar Contigo, sempre é nossa oração",
+      "",
+      "Mais intensas serão as nossas provações",
+      "Venha nos ajudar, Ó Pai, grande Deus",
+      "No coração e alma tem algo que não desejamos",
+      "Que é retornar e cair de novo nos pecados",
+      "",
+      "Venham, pois nosso Jesus virá",
+      "Juntos iremos congregar",
+      "Nos alegrar e sempre cantar",
+      "O céu para nós está preparado",
+      "Nosso Senhor nós encontraremos",
+      "Felicidade, estamos animados",
+      "",
+      "Nós sentimos que não vai demorar",
+      "O Seu retorno aqui em nossa época",
+      "Sua graça e salvação todos sentiremos",
+      "Alegria eterna com Ele alcançaremos",
+      "",
+      "Mais intensas serão as nossas provações",
+      "Venha nos ajudar, Ó Pai, grande Deus",
+      "No coração e alma tem algo que não desejamos",
+      "Que é retornar e cair de novo nos pecados",
+      "",
+      "Venham, pois nosso Jesus virá",
+      "Juntos iremos congregar",
+      "Nos alegrar e sempre cantar",
+      "O céu para nós está preparado",
+      "Nosso Senhor nós encontraremos",
+      "Felicidade, estamos animados",
+      "",
+      "Felicidade, estamos animados",
+      "Transbordando nossa a...legria",
+      "Venham, pois nosso Jesus virá",
+      "Nos alegrar e sempre (cantar)",
+      "Venham, pois nosso Jesus virá"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DARATING NA SI HESUS, HALINA",
+    "dhnId": "xc7X2X37WZkHKnrwUsgs",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T03:58:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NOSSO JESUS VIRÁ",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

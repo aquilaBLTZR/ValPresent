@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LET IT BE ME (Adaptation)",
+    "lines": [
+      "Ito ay panawagan",
+      "Kapatid naming hirang",
+      "Ang lider natin",
+      "Ay tulungan",
+      "",
+      "‘Wag nating pabayaan",
+      "Na siya ay mahirapan",
+      "Tungkulin natin",
+      "Siya’y damayan",
+      "",
+      "Tayo’y tinawag",
+      "Magpalaganap",
+      "Ng evangeliong",
+      "Magliligtas",
+      "",
+      "Kaya oh, Kapatiran",
+      "‘Wag nang mag-alinlangan",
+      "Ang sugo ng Dios",
+      "Ay tulungan",
+      "",
+      "Tayo’y tinawag",
+      "Magpalaganap",
+      "Ng evangeliong",
+      "Magliligtas",
+      "",
+      "Kaya oh, Kapatiran",
+      "‘Wag nang mag-alinlangan",
+      "Ang sugo ng Dios",
+      "Ay tulungan",
+      "",
+      "Tungkulin natin",
+      "Siya’y damayan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LET IT BE ME (Adaptation)",
+    "dhnId": "oWE10VAwUzt4sQsxPTeP",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-18T05:51:54.000Z",
+    "modified": "2026-08-25T13:21:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LET IT BE ME",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

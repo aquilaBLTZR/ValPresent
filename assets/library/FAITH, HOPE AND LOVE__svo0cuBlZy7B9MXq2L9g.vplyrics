@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "FAITH, HOPE AND LOVE",
+    "lines": [
+      "There is faith told in history",
+      "Common faith of those who believe",
+      "They all trust to Almighty God",
+      "Like the faith of the Son of God",
+      "",
+      "Sing song of faith, song of faith, song of faith",
+      "For God has faith, God has faith, God has faith",
+      "",
+      "There is hope for a better life",
+      "In the name of Lord Jesus Christ",
+      "In the hope of eternal life",
+      "Promised by God who cannot lie",
+      "",
+      "Sing song of hope, song of hope, song of hope",
+      "God is our hope, He’s our hope, He’s our hope",
+      "",
+      "There is love, love, greatest kind of love",
+      "Perfect love of Father God above",
+      "He desires to save everyone",
+      "So He gave His Begotten Son",
+      "",
+      "Sing song of love, song of love, song of love",
+      "For God is love, God is love, God is love",
+      "",
+      "Sing song of faith, song of hope,",
+      "song of love",
+      "Sing song of faith, song of hope,",
+      "song of love",
+      "",
+      "Sing song of faith, song of hope,",
+      "song of love",
+      "Faith, hope, and love",
+      "",
+      "We worship and honor",
+      "We worship and honor",
+      "We worship and honor our God"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "FAITH, HOPE AND LOVE",
+    "dhnId": "svo0cuBlZy7B9MXq2L9g",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-04-05T00:00:00.000Z",
+    "modified": "2025-04-05T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "FAITH, HOPE AND LOVE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 18,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #109 – HALINA OH, MGA KAPATID (ENGLISH)",
+    "lines": [
+      "LET’S COME TOGETHER, BRETHREN",
+      "",
+      "Oh brethren dear let’s come together",
+      "And from our hearts, let us sing",
+      "To our Father God in heaven",
+      "Who held us in His keeping",
+      "",
+      "Let’s cast all our cares and troubles",
+      "To Him who loves us more than all",
+      "The suff’rings and distresses we have",
+      "He will ease and heal with love",
+      "",
+      "The Lord Jesus our mighty fortress",
+      "He is our strength and our rock",
+      "He is our Savior and defender",
+      "From the sins that we have done",
+      "",
+      "Let’s all unite and work together",
+      "Proclaiming unto the world",
+      "The King of kings, our Lord and Savior",
+      "Who keeps us safe in His fold",
+      "",
+      "We will surely be triumphant",
+      "In our strength and our mighty rock",
+      "The flowing stream of mercy and love",
+      "Abounding from up above",
+      "",
+      "The Lord Jesus our mighty fortress",
+      "He is our strength and our rock",
+      "He is our Savior and defender",
+      "From the sins that we have done",
+      "",
+      "My brother dear, always remember",
+      "To let the light you hold shine",
+      "Proclaim the truth and wave the banner",
+      "And heed to the call of Christ",
+      "",
+      "Let’s trust in our Lord completely",
+      "That He will grant us victory",
+      "So come the judgment day of our Lord",
+      "We will be saved evermore",
+      "",
+      "The Lord Jesus our mighty fortress",
+      "He is our strength and our rock",
+      "He is our Savior and defender",
+      "From the sins that we have done"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #109 – HALINA OH, MGA KAPATID",
+    "dhnId": "22FQnuLLEJc7B4sI6mJg",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-15T00:00:00.000Z",
+    "modified": "2026-12-11T13:17:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #109",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

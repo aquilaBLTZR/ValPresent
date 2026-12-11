@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-IBIG MO’Y WAGAS",
+    "lines": [
+      "Sa tuwing sasapit gabi ng aking paglapit",
+      "Binubulay sa isip ang maghapon Mong pag-ibig",
+      "Paghiga’t pagpikit nariyan Ka, S’ya ring iniisip",
+      "Aral Mo sa puso himbing ma’y ‘di mawawaglit",
+      "",
+      "Ito ang buhay ko’t pag-asa",
+      "Ikaw Ama, kailanma’y di mag-iiba",
+      "At kung sisilang pa ang bagong umaga",
+      "Sa pagmulat muling makikibaka",
+      "Wangis Mo ang aking sandata",
+      "",
+      "Ikaw, Oh Dios ang tunay kong sinasamba",
+      "Pinapawi Mo ang lahat ng pangamba",
+      "Panganib man sa tulong Mo’y makakaya",
+      "Salamat Oh Ama",
+      "",
+      "May dulot na lakas kagayakan ko’t kalasag",
+      "Sa aking pagtahak mararating din ang wakas",
+      "Sa Iyo, Oh Ama habilin ang aking buhay",
+      "Lakip kong hihimlay karunungan Mo na taglay",
+      "",
+      "Ito ang susi ng pag-asa",
+      "Tungo sa ‘Yong kahariang walang hangga",
+      "Kaya’t pagsilang ng dakilang umaga",
+      "Sa pagmulat nitong aking mga mata",
+      "Sa wangis Mo ako’y babangon",
+      "Upang salubungin Ka, aking Panginoon",
+      "Lahat ng hirap, hahalinhan ng galak",
+      "Sa bagong langit at lupang walang wakas",
+      "Pag-ibig Mo’y wagas",
+      "",
+      "Ang lahat magaganap hula Mo’t pagliligtas",
+      "Dahil ang salita Mo’y dalisay at wagas",
+      "",
+      "Ito ang susi ng pag-asa",
+      "Tungo sa ‘Yong kahariang walang hangga",
+      "Kaya’t pagsilang ng dakilang umaga",
+      "Sa pagmulat nitong aking mga mata",
+      "Sa wangis Mo ako’y babangon",
+      "Upang salubungin Ka, aking Panginoon",
+      "Lahat ng hirap, hahalinhan ng galak",
+      "Sa bagong langit at lupang walang wakas",
+      "Pag-ibig Mo’y wagas",
+      "",
+      "Pag-ibig Mo’y wagas"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-IBIG MO’Y WAGAS",
+    "dhnId": "OpQsoPFlNHl74eT6xtBh",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-01T04:22:42.000Z",
+    "modified": "2026-03-01T04:22:42.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PAG-IBIG MO’Y WAGAS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

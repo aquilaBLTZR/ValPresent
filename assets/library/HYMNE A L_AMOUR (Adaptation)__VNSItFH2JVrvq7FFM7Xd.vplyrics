@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HYMNE À L’AMOUR (Adaptation)",
+    "lines": [
+      "Kapatid tayo’y magkaisa",
+      "Awitan ang dakilang Ama",
+      "Pasalamat at pagsamba",
+      "Dakilain natin S’ya",
+      "",
+      "Ang Ama, lubhang nalulugod",
+      "Sa pamamagitan ni Hesus",
+      "Buong bayang naglilingkod",
+      "Ang puso’y nagkaisang lubos",
+      "",
+      "‘Di magkakabisala",
+      "Sa langit nagkakat’wa",
+      "Kung magpapakumbaba",
+      "Hanapin Kanyang mukha",
+      "Magsising may pagluha",
+      "Patawad, pagpapala",
+      "",
+      "Ang lahat ng ating balisa",
+      "Ilagak sa kamay ng Ama",
+      "Ang awa N’ya’y walang hangga",
+      "Maaasahan sa t’wina",
+      "",
+      "Doon sa bagong Jerusalem",
+      "Magwawakas na ang panimdim",
+      "Ang ligaya’y walang maliw",
+      "Kay Hesus at sa Amang giliw",
+      "",
+      "Kay Hesus at sa Amang giliw"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HYMNE À L’AMOUR (Adaptation)",
+    "dhnId": "VNSItFH2JVrvq7FFM7Xd",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-07-18T05:38:45.000Z",
+    "modified": "2026-07-18T06:22:43.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMNE À L’AMOUR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "HYMNE À L’AMOUR",
+      "(Adaptation)",
+      "",
+      "Kapatid tayo’y magkaisa",
+      "Awitan ang dakilang Ama",
+      "Pasalamat at pagsamba",
+      "Dakilain natin S’ya",
+      "",
+      "Ang Ama, lubhang nalulugod",
+      "Sa pamamagitan ni Hesus",
+      "Buong bayang naglilingkod",
+      "Ang puso’y nagkaisang lubos",
+      "",
+      "‘Di magkakabisala",
+      "Sa langit nagkakat’wa",
+      "Kung magpapakumbaba",
+      "Hanapin Kanyang mukha",
+      "Magsising may pagluha",
+      "Patawad, pagpapala",
+      "",
+      "Ang lahat ng ating balisa",
+      "Ilagak sa kamay ng Ama",
+      "Ang awa N’ya’y walang hangga",
+      "Maaasahan sa t’wina",
+      "",
+      "Doon sa bagong Jerusalem",
+      "Magwawakas na ang panimdim",
+      "Ang ligaya’y walang maliw",
+      "Kay Hesus at sa Amang giliw",
+      "",
+      "Kay Hesus at sa Amang giliw",
+      "",
+      "***",
+      ""
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

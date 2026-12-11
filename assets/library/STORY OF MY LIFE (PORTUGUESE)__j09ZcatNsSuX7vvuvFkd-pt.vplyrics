@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "STORY OF MY LIFE (PORTUGUESE)",
+    "lines": [
+      "Sinto Teu amor",
+      "ao pulsar meu coração",
+      "Vi o Teu caminho",
+      "e como me deu direção",
+      "Pensando eu já não me lembro",
+      "Das muitas vezes que Te causei dor",
+      "Mas Tu nunca me deixas",
+      "Comigo sempre estás",
+      "",
+      "Desde agora até acabar minha vida",
+      "Ao teu lado quero estar",
+      "e nunca te deixar",
+      "Como for escrita não importa",
+      "Como será feita não importa",
+      "Te entrego o meu destino",
+      "Faz a história da minha vida",
+      "",
+      "Nas minhas lutas",
+      "Teus braços foram escudo",
+      "E quando tremi",
+      "tua mão deixou-me aquecido",
+      "Eu sinto a força aqui em meu ser",
+      "Me levantaste após eu cair",
+      "Essa vida Tu me deste",
+      "Eu devo tudo a Ti",
+      "",
+      "Desde agora até acabar minha vida",
+      "Ao teu lado quero estar",
+      "e nunca te deixar",
+      "Como for escrita não importa",
+      "Como será feita não importa",
+      "Te entrego o meu destino",
+      "Faz a história da minha vida",
+      "",
+      "Desde agora até acabar minha vida",
+      "Ao teu lado quero estar",
+      "e nunca te deixar",
+      "Como for escrita não importa",
+      "Como será feita não importa",
+      "Te entrego o meu destino",
+      "Faz a história da minha vida"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "STORY OF MY LIFE",
+    "dhnId": "j09ZcatNsSuX7vvuvFkd",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-10-13T06:45:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "A HISTÓRIA DA MINHA VIDA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

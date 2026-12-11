@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILANMAN (IKA’Y PASASALAMATAN) (PORTUGUESE)",
+    "lines": [
+      "Graças dou por me chamar",
+      "E também por me amar",
+      "Da antiga vida Tu me libertaste",
+      "Com a justiça que em mim plantaste",
+      "",
+      "A Ti eu sempre vou buscar",
+      "Em Teu amor eu vou andar",
+      "E quando estou Contigo me alegro",
+      "Até nas provações também eu celebro",
+      "",
+      "Eternamente,",
+      "Deus a Ti eu agradecerei",
+      "Nunca vou deixar",
+      "De Teu Santo Nome adorar",
+      "Sem cessar, ó Pai Só para Ti eu cantarei",
+      "Porque Tua bondade é",
+      "para sempre, Pai",
+      "",
+      "Não quero mais me afastar",
+      "Te rogo pra me apoiar",
+      "Só ao Teu lado eu irei me alegrar",
+      "Humilde sou, mas peço pra me ajudar",
+      "",
+      "Eternamente,",
+      "Deus a Ti eu agradecerei",
+      "Nunca vou deixar",
+      "De Teu Santo Nome adorar",
+      "Sem cessar, ó Pai Só para Ti eu cantarei",
+      "Porque Tua bondade é",
+      "para sempre, Pai",
+      "",
+      "Eternamente,",
+      "Deus a Ti eu agradecerei",
+      "Nunca vou deixar",
+      "De Teu Santo Nome adorar",
+      "Sem cessar, ó Pai Só para Ti eu cantarei",
+      "Porque Tua bondade é",
+      "para sempre, Pai",
+      "",
+      "Eternamente,",
+      "Deus a Ti eu agradecerei",
+      "Nunca vou deixar",
+      "De Teu Santo Nome adorar",
+      "Sem cessar, ó Pai Só para Ti eu cantarei",
+      "Porque Tua bondade é",
+      "para sempre, Pai",
+      "",
+      "Terei o Teu amor para sempre, Pai"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGPAKAILANMAN (IKA’Y PASASALAMATAN)",
+    "dhnId": "E3gbBm1Agq43Hmnavxy4",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-29T00:00:00.000Z",
+    "modified": "2026-11-11T04:25:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PARA SEMPRE, PAI",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANAP NAMIN ANG LINGAP MO (PORTUGUESE)",
+    "lines": [
+      "A Ti, ó Pai, abrimos nosso coração",
+      "Pedimos, por favor, perdoa nossa transgressão",
+      "As coisas ruins retira de nós",
+      "Ouça em nome de Teu Filho, a nossa voz",
+      "",
+      "De Tu aproximamo-nos sem duvidar",
+      "Jamais hesitaremos de Teu nome chamar",
+      "Pois afinal, a onde mais podemos ir",
+      "Nos basta sempre a compaixão que vem de Ti",
+      "",
+      "Nós desejamos Teu cuidado a cada dia",
+      "Os sofrimentos e tristezas, Pai alivia",
+      "Perseveraremos, só nos ajuda",
+      "A vida prometida queremos alcançar",
+      "",
+      "Com Teu apoio, Pai, fiéis nós vamos ser",
+      "De todo coração vamos cumprir nosso dever",
+      "E no Teu chamado vamos permanecer",
+      "Felicidade ao Teu lado nos iremos ter",
+      "",
+      "Nós desejamos Teu cuidado a cada dia",
+      "Os sofrimentos e tristezas, Pai alivia",
+      "Perseveraremos, só nos ajuda",
+      "A vida prometida queremos alcançar",
+      "",
+      "Alcançar...",
+      "",
+      "Nós desejamos Teu cuidado a cada dia",
+      "Os sofrimentos e tristezas, Pai alivia",
+      "Perseveraremos, só nos ajuda",
+      "A vida prometida queremos alcançar",
+      "",
+      "A vida prometida queremos alcançar",
+      "Alcançar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HANAP NAMIN ANG LINGAP MO",
+    "dhnId": "W9AHu9Fo0Y8KCxRwfaCn",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-26T00:00:00.000Z",
+    "modified": "2026-08-25T10:05:51.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DESEJAMOS O TEU CUIDADO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

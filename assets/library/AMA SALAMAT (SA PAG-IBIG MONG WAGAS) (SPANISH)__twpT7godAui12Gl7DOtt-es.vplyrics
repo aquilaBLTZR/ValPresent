@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (SA PAG-IBIG MONG WAGAS) (SPANISH)",
+    "lines": [
+      "Cada día que pasa",
+      "Te ofrecemos acción de gracias",
+      "Por nuestra vida protegida",
+      "El corazón dolido, Tú me consuelas",
+      "",
+      "Aunque siento el dolor dentro de mí",
+      "La mente y el corazón están firmes",
+      "En Tu doctrina me comprometí",
+      "Para recibir lo que está por venir",
+      "",
+      "Te damos gracias por Tu plena caridad",
+      "En medio del peligro, Tú nos salvas",
+      "Siempre nos concedes nuestra necesidad",
+      "Mira, escucha, por favor acepta",
+      "La canción que a Tu nombre es ofrecida",
+      "",
+      "Estás consciente de nuestras fallas",
+      "Padre por favor perdónalas",
+      "Limpia las transgresiones cometidas",
+      "Para estar contigo en la eternidad",
+      "",
+      "Te damos gracias por Tu plena caridad",
+      "En medio del peligro, Tú nos salvas",
+      "Siempre nos concedes nuestra necesidad",
+      "Mira, escucha, por favor acepta",
+      "La canción que a Tu nombre es ofrecida",
+      "",
+      "Te damos gracias por Tu plena caridad",
+      "En medio del peligro, Tú nos salvas",
+      "Siempre nos concedes nuestra necesidad",
+      "Mira, escucha, por favor acepta",
+      "La canción que a Tu nombre es ofrecida",
+      "",
+      "Mira, escucha, por favor acepta",
+      "La canción que a Tu nombre es ofrecida"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA SALAMAT (SA PAG-IBIG MONG WAGAS)",
+    "dhnId": "twpT7godAui12Gl7DOtt",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-08T00:00:00.000Z",
+    "modified": "2026-08-28T17:59:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PADRE GRACIAS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,127 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #120 – PAGPAPASALAMAT",
+    "lines": [
+      "PAGPAPASALAMAT",
+      "",
+      "Nagagalak kami nagpapasalamat",
+      "At nagkita-kita ng buong may galak",
+      "Magsiawit tayo wagas na pagliyag",
+      "Niyong bagong awit magpahanggang wakas",
+      "",
+      "Mag-awitan tayo… mag-awitan tayo",
+      "Na may kagalakan… na may kagalakan",
+      "Sa Dios na Ama… sa Dios na Ama",
+      "Walang makapantay… walang makapantay",
+      "Sa Kanyang pag-ibig… sa Kanyang pag-ibig",
+      "Pinagpisan-pisan… pinagpisan-pisan",
+      "At iniligtas pa sa kapanganiban",
+      "",
+      "Tayo ngang hinango sa madlang bagabag",
+      "Laging mangagpuri at magpasalamat",
+      "Iglesia ng Dios sa ating nagligtas",
+      "Manatiling tapat magpahanggang wakas",
+      "",
+      "Mag-awitan tayo… mag-awitan tayo",
+      "Na may kagalakan… na may kagalakan",
+      "Sa Dios na Ama… sa Dios na Ama",
+      "Walang makapantay… walang makapantay",
+      "Sa Kanyang pag-ibig… sa Kanyang pag-ibig",
+      "Pinagpisan-pisan… pinagpisan-pisan",
+      "At iniligtas pa sa kapanganiban"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #120 – PAGPAPASALAMAT",
+    "dhnId": "pldGwps7ycgQL7e1CPQb",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:21:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #120",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "HIMNO #120",
+      "PAGPAPASALAMAT",
+      "",
+      "I",
+      "Nagagalak kami nagpapasalamat",
+      "At nagkita-kita ng buong may galak",
+      "Magsiawit tayo wagas na pagliyag",
+      "Niyong bagong awit magpahanggang wakas",
+      "",
+      "KORO:",
+      "Mag-awitan tayo… mag-awitan tayo",
+      "Na may kagalakan… na may kagalakan",
+      "Sa Dios na Ama… sa Dios na Ama",
+      "Walang makapantay… walang makapantay",
+      "Sa Kan’yang pagibig… sa Kanyang pagibig",
+      "Pinagpisan-pisan… pinagpisan-pisan",
+      "At iniligtas pa sa kapanganiban",
+      "",
+      "II",
+      "Tayo ngang hinango sa madlang bagabag",
+      "Laging mangagpuri at magpasalamat",
+      "Iglesia ng Dios sa ating naglitas",
+      "Manatiling tapat magpahanggang wakas",
+      "",
+      "KORO:",
+      "Mag-awitan tayo… mag-awitan tayo",
+      "Na may kagalakan… na may kagalakan",
+      "Sa Dios na Ama… sa Dios na Ama",
+      "Walang makapantay… walang makapantay",
+      "Sa Kan’yang pagibig… sa Kanyang pagibig",
+      "Pinagpisan-pisan… pinagpisan-pisan",
+      "At iniligtas pa sa kapanganiban",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

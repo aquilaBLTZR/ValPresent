@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PAG-IBIG (ENGLISH)",
+    "lines": [
+      "In every beat of this heart of mine",
+      "I feel very much Your love so divine",
+      "Your mercy great is new every day",
+      "Thank You for hearing me when I plead and I pray",
+      "",
+      "I’m thankful that I have brethren in faith",
+      "Who pray without ceasing night and day",
+      "For righteousness You patiently teach",
+      "Thank You for all Your works beyond my mind’s reach",
+      "",
+      "O You are the great love that abides forever",
+      "You are the great joy in times I’m pained and suffer",
+      "O You are the bright hope whenever I am grieving",
+      "Thank You, O Father dear, for Your care unceasing",
+      "",
+      "Your word comforts me, makes my heart feel so light",
+      "Your holy law is my joy and delight",
+      "Unto You I bare this plea sincerely",
+      "Please always be with me until eternity",
+      "",
+      "O You are the great love that abides forever",
+      "You are the great joy in times I’m pained and suffer",
+      "O You are the bright hope whenever I am grieving",
+      "Thank You, O Father dear, for Your care unceasing",
+      "",
+      "And there in Your heaven in Your holy city",
+      "My humble being hopes to reach and ever be",
+      "To be with all the brethren the dream my heart holds on to",
+      "And spend eternity always there with You",
+      "And spend eternity always there with You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PAG-IBIG",
+    "dhnId": "DHKb8hNbfhO5oatGU9G2",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-08-18T08:07:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "YOU ARE LOVE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

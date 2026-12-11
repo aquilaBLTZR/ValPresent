@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAAWA KA",
+    "lines": [
+      "Mula sa ‘king pagkabata",
+      "Tinuruan sa Iyong salita",
+      "Hinubog ang isip, pinanday ang diwa",
+      "Kabutihang ‘di masayod",
+      "Sa ‘Yo Ama nagmumula",
+      "",
+      "Oh kay bilis ng panahon",
+      "Kamusmusa’y para lang kahapon",
+      "Malapit na naman na magdapit hapon",
+      "Bukas ‘di na sasapit pa",
+      "Na katulad din ng ngayon",
+      "",
+      "Ama’y maawa Ka sa akin",
+      "Mga kasalanan ko’y Iyong linisin",
+      "Hibik ng puso ko’t mga dalangin",
+      "Sana’y palagi Mong dinggin",
+      "",
+      "Oh kay bilis ng panahon",
+      "Kamusmusa’y para lang kahapon",
+      "Malapit na naman na magdapit hapon",
+      "Bukas ‘di na sasapit pa",
+      "Na katulad din ng ngayon",
+      "",
+      "Ama’y maawa Ka sa akin",
+      "Mga kasalanan ko’y Iyong linisin",
+      "Hibik ng puso ko’t mga dalangin",
+      "Sana’y palagi Mong dinggin",
+      "",
+      "Ama’y maawa Ka sa akin",
+      "Mga kasalanan ko’y Iyong linisin",
+      "Hibik ng puso ko’t mga dalangin",
+      "Sana’y palagi Mong dinggin",
+      "",
+      "Ikaw lamang Ama ang S’yang lubos na",
+      "Makauunawa sa akin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAAWA KA",
+    "dhnId": "MmK5vUuqnLBQElrqTP63",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-11T00:00:00.000Z",
+    "modified": "2025-01-11T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MAAWA KA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

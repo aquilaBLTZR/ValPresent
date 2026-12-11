@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NAMIN ALAY SA ‘YO (ENGLISH)",
+    "lines": [
+      "O Father God,",
+      "we’re really glad, we’re all filled with glee",
+      "Because You reformed and gave meaning to",
+      "our lives completely",
+      "You saved us from the world and",
+      "all of its vices and sins",
+      "And changed us entirely from within",
+      "",
+      "Then You clothed anew our former beings",
+      "with Your righteousness",
+      "Forgiven our sins and cleansed our souls;",
+      "our lives, You have blessed",
+      "So we are singing unto You",
+      "our off’ring of praise",
+      "And our genuine love now and always",
+      "",
+      "O our hearts are happy for this day is fin’lly here",
+      "The day of our off’ring unto You, our Father dear",
+      "All the brethren everywhere rejoice",
+      "in this wondrous thanksgiving",
+      "We are off’ring to You thanks unending",
+      "",
+      "We promise unto You, until the end,",
+      "we’ll serve faithfully",
+      "And dedicate all our knowledge and strength",
+      "to You completely",
+      "As instruments of righteousness,",
+      "we give ourselves wholly",
+      "Until we reach glorious eternity",
+      "",
+      "O our hearts are happy for this day is fin’lly here",
+      "The day of our off’ring unto You, our Father dear",
+      "All the brethren everywhere rejoice",
+      "in this wondrous thanksgiving",
+      "We are off’ring to You thanks unending",
+      "",
+      "May we not be apart from You, Father",
+      "But remain by Your side now and ever",
+      "",
+      "Oh our hearts a re happy for this day is fin’lly here",
+      "The day of our off’ring unto You, our Father dear",
+      "All the brethren everywhere rejoice",
+      "in this wondrous thanksgiving",
+      "",
+      "We are off’ring to You",
+      "We are off’ring to You",
+      "We are off’ring to You",
+      "Thanks unending",
+      "Thanks unending"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PASALAMAT NAMIN ALAY SA ‘YO",
+    "dhnId": "wWVPMzcguDXwUW5blHLr",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-23T00:00:00.000Z",
+    "modified": "2026-10-16T05:29:29.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE OFFER UNTO YOU THANKSGIVING",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

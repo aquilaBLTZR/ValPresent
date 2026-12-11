@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PAG-IBIG (SPANISH)",
+    "lines": [
+      "Con cada latir de mi corazón",
+      "yo puedo sentir tu amor sincero",
+      "Cada dia muestras compasión",
+      "Gracias te doy por oír mi oración",
+      "",
+      "Gracias porque estoy con hermanos aquí",
+      "con sus constantes oraciones",
+      "Gracias a Ti porque nos das a conocer",
+      "Todas tus obras inefables",
+      "",
+      "El amor Tú Eres que jamás perece",
+      "Eres la alegría si hay dolor en mi",
+      "Eres la esperanza cuando estoy triste",
+      "Padre Te doy gracias por cuidar de mi",
+      "",
+      "Tu Palabra siempre me consuela",
+      "Me deleito en Tu enseñanza",
+      "Te expreso mi súplica",
+      "Te ruego que me guíes hasta la eternidad",
+      "",
+      "El amor Tú Eres que jamás perece",
+      "Eres la alegría si hay dolor en mi",
+      "Eres la esperanza cuando estoy triste",
+      "Padre Te doy gracias por cuidar de mi",
+      "",
+      "Hasta allí en tu Santa Ciudad",
+      "espero que mi pequeñez recibas",
+      "deseo estar con toda la hermandad",
+      "junto a ti allá en la eternidad",
+      "junto a ti allá en la eternidad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PAG-IBIG",
+    "dhnId": "DHKb8hNbfhO5oatGU9G2",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-08-18T08:07:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EL AMOR TÚ ERES",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

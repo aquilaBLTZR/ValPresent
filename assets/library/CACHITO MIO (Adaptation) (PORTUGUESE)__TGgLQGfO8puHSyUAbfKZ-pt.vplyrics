@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "CACHITO MIO (Adaptation) (PORTUGUESE)",
+    "lines": [
+      "Eu vejo, eu vi e sempre verei",
+      "Oh meu Deus a Tua pura bondade",
+      "Pois Tu escreveste aqui no meu ser",
+      "Pedaço do céu que eu ganhei",
+      "",
+      "No meu coração o amor foi escrito",
+      "Pois se foram todos os maus pensamentos",
+      "Os meus lábios aprenderam a cantar",
+      "Canções de louvor e amor Te entoar",
+      "",
+      "Eu vejo, eu vi e sempre verei",
+      "Oh meu Deus a Tua pura bondade",
+      "Pois Tu escreveste aqui no meu ser",
+      "Pedaço do céu que eu ganhei",
+      "",
+      "Eu vejo, eu vi e sempre verei",
+      "Oh meu Deus a Tua pura bondade",
+      "Pois Tu escreveste aqui no meu ser",
+      "Pedaço do céu que eu ganhei",
+      "",
+      "Sou grato pelo Teu amor",
+      "Há uma joia rara em meu ser",
+      "De Ti Senhor",
+      "",
+      "Sou grato pelo Teu amor",
+      "Há uma joia rara em meu ser",
+      "De Ti Senhor",
+      "",
+      "Eu vejo, eu vi e sempre verei",
+      "Oh meu Deus a Tua pura bondade",
+      "Pois Tu escreveste aqui no meu ser",
+      "Pedaço do céu que eu ganhei",
+      "",
+      "Nos pais a bondade é reconhecida",
+      "Nas crianças que aprenderam a amar",
+      "Ensinados a amar seu inimigo",
+      "Uma parte do céu agora eu tenho",
+      "",
+      "Eu vejo, eu vi e sempre verei",
+      "Oh meu Deus a Tua pura bondade",
+      "Pois Tu escreveste aqui no meu ser",
+      "Pedaço do céu que eu ganhei"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "CACHITO MIO (Adaptation)",
+    "dhnId": "TGgLQGfO8puHSyUAbfKZ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-22T00:00:00.000Z",
+    "modified": "2026-11-04T15:42:58.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PEDAÇO DO CÉU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 17,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

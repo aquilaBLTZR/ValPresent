@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #088 – KAPATID KONG KRISTIYANO (SPANISH)",
+    "lines": [
+      "MI HERMANO CRISTIANO",
+      "",
+      "Vamos, proclamemos ya",
+      "Las enseñanzas puras",
+      "De que se han desviado",
+      "Comerciaban la religión",
+      "Por aquellos frailes falsos",
+      "",
+      "Vamos y destruyamos, Soldados de la verdad,",
+      "Las doctrinas erróneas Que nos han presentado",
+      "Los mandatos del hombre, Dejen y abandonen",
+      "Obedezcan al Cristo",
+      "Obtendrán en Paraíso",
+      "",
+      "Ya es hora de despertar",
+      "Nuestros corazones",
+      "De un sueño profundo",
+      "Busquemos la justicia",
+      "Que de verdad nos salvará",
+      "",
+      "Vamos y destruyamos, Soldados de la verdad,",
+      "Las doctrinas erróneas Que nos han presentado",
+      "Los mandatos del hombre, Dejen y abandonen",
+      "Obedezcan al Cristo",
+      "Obtendrán en Paraíso",
+      "",
+      "Vengan y volvamos a Dios",
+      "Realmente sirvamos",
+      "Se agota el tiempo",
+      "Es un vapor según Jesús",
+      "Terminará este mundo",
+      "",
+      "Vamos y destruyamos, Soldados de la verdad,",
+      "Las doctrinas erróneas Que nos han presentado",
+      "Los mandatos del hombre, Dejen y abandonen",
+      "Obedezcan al Cristo",
+      "Obtendrán en Paraíso"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #088 – KAPATID KONG KRISTIYANO",
+    "dhnId": "TZfrh2L3j1ZR3cyNl8KQ",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-19T06:29:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #88",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

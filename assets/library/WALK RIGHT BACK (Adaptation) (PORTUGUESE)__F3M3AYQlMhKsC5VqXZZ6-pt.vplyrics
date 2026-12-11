@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALK RIGHT BACK (Adaptation) (PORTUGUESE)",
+    "lines": [
+      "Existe um sentimento inexplicável",
+      "Na nossa ação de graças",
+      "Os corações transbordam de alegria",
+      "Esquecendo todas as angústias",
+      "",
+      "Indescritível é o que a gente sente",
+      "Cada vez que cantamos ao nosso amado Pai",
+      "Nós cantamos com Jesus,",
+      "que do Pai é a alegria",
+      "Ouça por favor oh Pai",
+      "",
+      "Nós temos a confiança que por Jesus",
+      "Serão ouvidas as orações",
+      "Sabemos o que um Pai pode sentir",
+      "Por Seu filho que é seu amor",
+      "",
+      "Indescritível é o que a gente sente",
+      "Cada vez que cantamos ao nosso amado Pai",
+      "Nós cantamos com Jesus,",
+      "que do Pai é a alegria",
+      "Ouça por favor oh Pai",
+      "",
+      "Intercede por nós Jesus",
+      "Escuta oh Pai as orações"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALK RIGHT BACK (Adaptation)",
+    "dhnId": "F3M3AYQlMhKsC5VqXZZ6",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-23T03:13:23.000Z",
+    "modified": "2026-11-04T16:23:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WALK RIGHT BACK",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

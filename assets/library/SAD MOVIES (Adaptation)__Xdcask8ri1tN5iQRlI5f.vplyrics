@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAD MOVIES (Adaptation)",
+    "lines": [
+      "Ang pasasalamat ‘di magwawakas",
+      "",
+      "Kung dahop man sa buhay at maligaya",
+      "Pagka’t paglingap Mo’y nadarama",
+      "Sa gitna ng panganib at madlang sala",
+      "Tagapagligtas Ka ng aking",
+      "Puso’t kaluluwa",
+      "",
+      "Ang kayamanan ko’y ang ‘Yong aral",
+      "Tanglaw sa lahat ng kadiliman",
+      "Aliw sa madla kong kalungkutan",
+      "Pag-ibig Mo’t pagmamahal",
+      "Sa aki’y walang hanggan",
+      "",
+      "Kaya’t ang pasasalamat ko’y",
+      "Di magwawakas",
+      "Laging aawitin tuwina",
+      "Hesus kong liyag",
+      "",
+      "Aking dalangin Ika’y makapiling",
+      "Sa Paraiso ng tuwa’t aliw",
+      "Pag-ibig ko’y ‘di na magmamaliw",
+      "Ako’y lalaging sa Iyo",
+      "Na lamang Amang giliw",
+      "",
+      "Kaya’t ang pasasalamat ko’y",
+      "Di magwawakas",
+      "Laging aawitin tuwina",
+      "Hesus kong liyag",
+      "",
+      "Aking dalangin Ika’y makapiling",
+      "Sa Paraiso ng tuwa’t aliw",
+      "Pag-ibig ko’y ‘di na magmamaliw",
+      "Ako’y lalaging sa Iyo",
+      "Na lamang Amang giliw",
+      "",
+      "Aking dalangin Ika’y makapiling",
+      "Sa Paraiso ng tuwa’t aliw"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SAD MOVIES (Adaptation)",
+    "dhnId": "Xdcask8ri1tN5iQRlI5f",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-26T08:29:21.000Z",
+    "modified": "2026-08-25T12:16:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SAD MOVIES",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

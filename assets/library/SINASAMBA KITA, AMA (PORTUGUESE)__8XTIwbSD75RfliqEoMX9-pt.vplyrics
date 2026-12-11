@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SINASAMBA KITA, AMA (PORTUGUESE)",
+    "lines": [
+      "Eu vivo a Te adorar",
+      "pela Tua grandeza",
+      "A Tua benção, meu Senhor",
+      "transborda e não acabará",
+      "A compaixão que Tu nos dás",
+      "a cada dia se renova",
+      "Tua bondade, Pai, permanecerá",
+      "",
+      "Nas horas que me vem preocupação",
+      "naquela repentina sensação",
+      "As causas são problemas que",
+      "insistem em me afligir",
+      "Mas a escuridão clareia",
+      "quando eu oro a Ti",
+      "",
+      "A Ti, ó Pai, eu cantarei",
+      "louvando em adoração",
+      "A dor Tu vais aliviar",
+      "e libertar meu coração",
+      "Com o Teu amor eterno",
+      "que me dá proteção",
+      "",
+      "Eu vivo a Te adorar",
+      "pela Tua grandeza",
+      "A Tua benção, meu Senhor",
+      "transborda e não acabará",
+      "A compaixão que Tu nos dás",
+      "a cada dia se renova",
+      "Tua bondade, Pai, permanecerá",
+      "",
+      "Eu vivo a Te adorar",
+      "pela Tua grandeza",
+      "A Tua benção, meu Senhor",
+      "transborda e não acabará",
+      "A compaixão que Tu nos dás",
+      "a cada dia se renova",
+      "Tua bondade, Pai, permanecerá",
+      "",
+      "A compaixão que Tu nos dás",
+      "a cada dia se renova",
+      "Tua bondade, Pai, permanecerá"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SINASAMBA KITA, AMA",
+    "dhnId": "8XTIwbSD75RfliqEoMX9",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:43:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EU VIVO A TE ADORAR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

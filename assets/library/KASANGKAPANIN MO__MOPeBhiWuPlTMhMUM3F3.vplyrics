@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KASANGKAPANIN MO",
+    "lines": [
+      "Ang buhay kong ito inilaan sa Iyo",
+      "Nawa’y marapatin Mo",
+      "Linisin ang kasalanan ko",
+      "Patawarin Mo",
+      "",
+      "Kasangkapanin Mo, Ama",
+      "Ang lingkod Mong aba",
+      "Kaawaan Mo sana",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "Ikaw ang dahilan ng buhay kong hiram",
+      "Tanging Ikaw lamang",
+      "Sasambahin magpakailanman",
+      "Magpakailanman",
+      "",
+      "Kasangkapanin Mo, Ama",
+      "Ang lingkod Mong aba",
+      "Kaawaan Mo sana",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "Dalangin ko sa araw-araw",
+      "Kat’wiran Mo ay malakaran",
+      "Magpakailanman",
+      "",
+      "Kasangkapanin Mo Ama",
+      "Ang lingkod Mong aba",
+      "Kaawaan Mo sana",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "Ako ay lingapin sa t’wina"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KASANGKAPANIN MO",
+    "dhnId": "MOPeBhiWuPlTMhMUM3F3",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T04:44:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KASANGKAPANIN MO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "KASANGKAPANIN MO",
+      "",
+      "I",
+      "Ang buhay kong ito inilaan sa Iyo",
+      "Nawa’y marapatin Mo",
+      "Linisin ang kasalanan ko",
+      "Patawarin Mo",
+      "",
+      "CHORUS",
+      "Kasangkapanin Mo Ama",
+      "Ang lingkod Mong aba",
+      "Kaawaan Mo sana",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "II",
+      "Ikaw ang dahilan ng buhay kong hiram",
+      "Tanging Ikaw lamang",
+      "Sasambahin magpakailanman",
+      "Magpakailanman",
+      "",
+      "CHORUS",
+      "Kasangkapanin Mo Ama",
+      "Ang lingkod Mong aba",
+      "Kaawaan Mo sana",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "BRIDGE",
+      "Dalangin ko sa araw-araw",
+      "Kat’wiran Mo ay malakaran",
+      "Magpakailanman",
+      "",
+      "CHORUS",
+      "Kasangkapanin Mo Ama",
+      "Ang lingkod Mong aba",
+      "Kaawaan Mo sana",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "CODA",
+      "Ako ay lingapin sa t’wina",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

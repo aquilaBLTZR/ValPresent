@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILANMAN (IKA’Y PASASALAMATAN) (ENGLISH)",
+    "lines": [
+      "I give You thanks for calling me",
+      "You showed someone like me mercy",
+      "You saved me from the worldly life I had before",
+      "You wrote Your righteousness deep in my heart, O Lord",
+      "",
+      "I always seek Your face, O God",
+      "I feel Your everlasting love",
+      "What joy is it to always have You in my life",
+      "And I can bear all things if You’re here right by my side",
+      "",
+      "Till forevermore,",
+      "I’ll give You thanks and praise, O Lord",
+      "Till forevermore,",
+      "Your name, I’ll worship and adore",
+      "Till forevermore, I’ll sing to You with all my soul",
+      "Because Your lovingkindness is",
+      "now and forevermore",
+      "",
+      "I pray to never part from You",
+      "Please always help me make it through",
+      "For only by my Your Side, I’ll gain joy and delight",
+      "Your lowly servant, Father, take care all my life",
+      "",
+      "Till forevermore,",
+      "I’ll give You thanks and praise, O Lord",
+      "Till forevermore,",
+      "Your name, I’ll worship and adore",
+      "Till forevermore, I’ll sing to You with all my soul",
+      "Because Your lovingkindness is",
+      "now and forevermore",
+      "",
+      "Till forevermore,",
+      "I’ll give You thanks and praise, O Lord",
+      "Till forevermore,",
+      "Your name, I’ll worship and adore",
+      "Till forevermore, I’ll sing to You with all my soul",
+      "Because Your lovingkindness is",
+      "now and forevermore",
+      "",
+      "Till forevermore,",
+      "I’ll give You thanks and praise, O Lord",
+      "Till forevermore,",
+      "Your name, I’ll worship and adore",
+      "Till forevermore, I’ll sing to You with all my soul",
+      "Because Your lovingkindness is",
+      "now and forevermore",
+      "",
+      "And Your great love, O Lord is now and evermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGPAKAILANMAN (IKA’Y PASASALAMATAN)",
+    "dhnId": "E3gbBm1Agq43Hmnavxy4",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-29T00:00:00.000Z",
+    "modified": "2026-11-11T04:25:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NOW AND EVERMORE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

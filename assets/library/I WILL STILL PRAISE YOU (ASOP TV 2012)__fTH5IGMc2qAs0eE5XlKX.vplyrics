@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I WILL STILL PRAISE YOU (ASOP TV 2012)",
+    "lines": [
+      "Now, I feel all this hurt and sadness",
+      "Now, I bear all this pain and madness",
+      "In this world, I know, laughter ends in sorrow",
+      "And today might be not the same tomorrow",
+      "",
+      "But since I hear Your Holy Words they give me",
+      "The strength I need to run this race before me",
+      "With You at my sight, I set my sins aside",
+      "With Your help I might reach that lasting prize",
+      "",
+      "So in this world of change one thing should stay the same",
+      "To call upon and praise Your holy name",
+      "",
+      "So I’ll thank You now for all Your love and kindness",
+      "Yes, I’ll praise You now for all this hurt and sadness",
+      "For nothing bad will come,",
+      "I know, to those who love You so",
+      "And in the end I hope this too I’ll do",
+      "I will still praise You",
+      "",
+      "There in heaven where I hope someday I’ll be",
+      "All the answers will one day be clear to me",
+      "And as I look at all the things",
+      "You willed that I go through",
+      "From then until forevermore",
+      "I will still praise You",
+      "",
+      "So I’ll thank You now for all",
+      "Your love and kindness",
+      "Yes, I’ll praise You now for all this hurt and sadness",
+      "For nothing bad will come,",
+      "I know, to those who love You so",
+      "And in the end I hope this too I’ll do",
+      "I will still praise You",
+      "",
+      "(So I’ll thank You now for all Your love and kindness",
+      "Yes, I’ll praise You now for all this hurt and sadness)",
+      "",
+      "Till everything should come to pass,",
+      "till all Your Words come true",
+      "I pray till then this too I’ll gladly do",
+      "I will still praise You",
+      "I will still praise You",
+      "Lord, I’ll still praise You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I WILL STILL PRAISE YOU (ASOP TV 2012)",
+    "dhnId": "fTH5IGMc2qAs0eE5XlKX",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I WILL STILL PRAISE YOU",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

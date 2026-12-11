@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KARAMAY NATIN S’YA (LAKSAN ANG LOOB) (PORTUGUESE)",
+    "lines": [
+      "Meu Irmão, tu não podes negar",
+      "O que está diante da vista",
+      "As dores e angústias",
+      "Que está sentindo nos teus dias",
+      "",
+      "Porém sozinho tu não estás",
+      "Nos sofrimentos que temos que passar",
+      "Devemos ter confiança",
+      "Que Deus terá misericórdia",
+      "",
+      "Tenhamos bravura pra continuar",
+      "Pois o verdadeiro Deus vai nos ajudar",
+      "Com a Sua imensa benevolência",
+      "Que nós jamais podemos sondar",
+      "",
+      "Venham em pranto e vamos implorar",
+      "Diante de Deus, o majestoso Pai",
+      "Que nunca vai rejeitar",
+      "A nós os pobres, não temos nada",
+      "",
+      "Mas sempre tu deves pensar",
+      "Pois é real, amor vamos te dar",
+      "E quando a Deus oramos",
+      "De ti sempre lembramos",
+      "",
+      "Tenhamos bravura pra continuar",
+      "Pois o verdadeiro Deus vai nos ajudar",
+      "Com a Sua imensa benevolência",
+      "Que nós jamais podemos sondar",
+      "",
+      "Tenhamos bravura pra continuar",
+      "Pois o verdadeiro Deus vai nos ajudar",
+      "Com a Sua imensa benevolência",
+      "Que nós jamais podemos sondar",
+      "",
+      "Tenhamos bravura pra continuar",
+      "Pois o verdadeiro Deus vai nos ajudar",
+      "Com a Sua imensa benevolência",
+      "Que nós jamais podemos sondar",
+      "",
+      "Que nós jamais podemos sondar",
+      "(Tenhamos bravura pra continuar)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KARAMAY NATIN S’YA (LAKSAN ANG LOOB)",
+    "dhnId": "SdKTdAJQQLv4b6RJfPh1",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-11-07T08:30:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ELE VAI NOS AJUDAR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

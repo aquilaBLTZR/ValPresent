@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NOSSA CANÇÃO",
+    "lines": [
+      "Pois Tu nos ensinaste a forma de amar",
+      "o ardente amor aos irmãos devemos dar",
+      "Só vamos conseguir cumprir Teus mandamentos",
+      "se nós ajudarmos sempre uns aos outros",
+      "",
+      "Ó Pai, aceita o que podemos ofertar",
+      "Que nos utilizes na Tua justiça",
+      "Se por Tua permissão viermos descansar",
+      "nossa esperança está lá na vida eterna",
+      "",
+      "REFRÃO",
+      "Nós cantaremos o nosso clamor e oração",
+      "Ó Pai, traz paz a nós, pacífica nossa emoção",
+      "Angústia e a dor a Ti, Pai, lançamos",
+      "Que alcances nossas mentes e nossos corações",
+      "",
+      "A nossa confiança é que o choro enxugarás",
+      "Lá desaparecerão aflições e tristezas",
+      "Temos esperança em Ti nos momentos de fraqueza",
+      "Tu és o nosso Pai que não nos abandonas",
+      "",
+      "REFRÃO",
+      "Nós cantaremos o nosso clamor e oração",
+      "Ó Pai, traz paz a nós, pacífica nossa emoção",
+      "Angústia e a dor a Ti, Pai, lançamos",
+      "Que alcances nossas mentes e nossos corações",
+      "",
+      "REFRÃO",
+      "Nós cantaremos o nosso clamor e oração",
+      "Ó Pai, traz paz a nós, pacífica nossa emoção",
+      "Angústia e a dor a Ti, Pai, lançamos",
+      "Que alcances nossas mentes e nossos corações!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NOSSA CANÇÃO",
+    "dhnId": "TFWANNlYyAlrzanZt70t",
+    "language": "main",
+    "prompterStyle": "black_bg_style",
+    "created": "2025-09-28T00:00:00.000Z",
+    "modified": "2025-09-28T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NOSSA CANÇÃO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "I",
+        "type": "section marker"
+      },
+      {
+        "line": 8,
+        "text": "II",
+        "type": "section marker"
+      },
+      {
+        "line": 20,
+        "text": "III",
+        "type": "section marker"
+      },
+      {
+        "line": 32,
+        "text": "INSTRUMENTAL",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

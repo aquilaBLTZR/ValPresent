@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGKAISA TAYO (PORTUGUESE)",
+    "lines": [
+      "Eu venho a Ti com humildade rogo",
+      "Escuta o meu coração suplicando",
+      "São só a Ti ó nosso Pai",
+      "a minha alma e a vida",
+      "O desejo meu é contigo estar",
+      "",
+      "Sejamos sempre unidos em servir ao nosso Deus",
+      "Todos juntos de mãos dadas",
+      "não nos cansemo-nos",
+      "O nosso amor sustenta esta união",
+      "Para juntos nós podermos chegar a perfeição",
+      "",
+      "Admito que sozinho não consigo",
+      "Me ajuda carregar o meu fardo",
+      "A minha arma e meu escudo",
+      "sempre será Tua justiça",
+      "Eu vou proclamar a Tua doutrina",
+      "",
+      "Sejamos sempre unidos em servir ao nosso Deus",
+      "Todos juntos de mãos dadas",
+      "não nos cansemo-nos",
+      "O nosso amor sustenta esta união",
+      "Para juntos nós podermos chegar a perfeição",
+      "",
+      "E para o paraíso me levas eu Te peço",
+      "Retira do meu coração a dor",
+      "",
+      "Sejamos sempre unidos em servir ao nosso Deus",
+      "Todos juntos de mãos dadas",
+      "não nos cansemo-nos",
+      "O nosso amor sustenta esta união",
+      "Para juntos nós podermos chegar a perfeição",
+      "",
+      "Para juntos nós podermos chegar a perfeição (Sejamos sempre unidos)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGKAISA TAYO",
+    "dhnId": "yWvbJjNAtuNucBvmU1lW",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T04:18:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SEJAMOS SEMPRE UNIDOS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

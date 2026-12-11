@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGLIWANAG, KABATAAN",
+    "lines": [
+      "Magliwanag, kabataan",
+      "Magliwanag, kabataan",
+      "",
+      "Halina Kabataan, kapit-bisig",
+      "Tulungang itawid sa buong daigdig",
+      "Liwanag ng katuwiran na nabatid",
+      "Pag-asa’t kaligtasan ang hinahatid",
+      "",
+      "Kanyang salita’y isakatuparan",
+      "Upang mabuhay tayo sa kabanalan",
+      "Tumayong halimbawa sa ‘ting kapwa",
+      "Magpigil sa makamundong mga gawa",
+      "",
+      "Sa sanlibutan maging asin at ilaw",
+      "Sa mundong kay dilim, magsisilbing tanglaw",
+      "",
+      "Magliwanag, ating ilaw kabataan",
+      "Sikaping magpatuloy sa kabanalan",
+      "H’wag susukong, abutin ang kasakdalan",
+      "Nang makamtan natin buhay walang hanggan",
+      "",
+      "Magliwanag, kabataan",
+      "Magliwanag, kabataan",
+      "",
+      "Huwag bibitawan sinag ng katuwiran",
+      "Nagmumula kay Kristo, ating nakamtan",
+      "Liwanag N’yang tanglaw ng kabuhayan",
+      "Halimbawang susundan, Oh kabataan",
+      "",
+      "Sa sanlibutan maging asin at ilaw",
+      "Sa mundong kay dilim, magsisilbing tanglaw",
+      "",
+      "Magliwanag, ating ilaw kabataan",
+      "Sikaping magpatuloy sa kabanalan",
+      "H’wag susukong, abutin ang kasakdalan",
+      "Nang makamtan natin buhay walang hanggan",
+      "",
+      "Takdang araw dumaratal",
+      "Pagdating ng Kristong mahal",
+      "Hintaying may paghahanda",
+      "Makakasama sa paghahari Niyang dakila",
+      "",
+      "Magliwanag, ating ilaw kabataan",
+      "Sikaping magpatuloy sa kabanalan",
+      "H’wag susukong, abutin ang kasakdalan",
+      "Nang makamtan natin buhay walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGLIWANAG, KABATAAN",
+    "dhnId": "cJuYP0MZYOh0w99PoO0v",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-11T00:00:00.000Z",
+    "modified": "2025-08-11T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MAGLIWANAG, KABATAAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

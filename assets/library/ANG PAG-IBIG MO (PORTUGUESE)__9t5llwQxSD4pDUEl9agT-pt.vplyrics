@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PAG-IBIG MO (PORTUGUESE)",
+    "lines": [
+      "Um ano inteiro ao Teu lado, Pai, se passou",
+      "Eu dou graças a Ti por todo o Teu amor",
+      "",
+      "A cada segundo da minha vida",
+      "Está cheio de misericórdia",
+      "Sei que eu cometo muitas falhas",
+      "E Mesmo assim, Tua compaixão me dás",
+      "",
+      "Tão profundamente eu sinto Teu amor",
+      "Desde o amanhecer até o sol se pôr",
+      "Um ano inteiro ao Teu lado, Pai, se passou",
+      "Eu dou graças a Ti por todo o Teu amor",
+      "",
+      "O teu livramento é inigualável",
+      "E Tua paciência, incomparável",
+      "Aceita, por favor, a minha gratidão",
+      "Oferto a minha mente, a força e coração",
+      "",
+      "Tão profundamente eu sinto Teu amor",
+      "Desde o amanhecer até o sol se pôr",
+      "Um ano inteiro ao Teu lado, Pai, se passou",
+      "Eu dou graças a Ti por todo o Teu amor",
+      "",
+      "Mesmo que eu venha Te entristecer",
+      "Tu sempre está capaz de me entender",
+      "",
+      "Tão profundamente eu sinto Teu amor",
+      "Desde o amanhecer até o sol se pôr",
+      "Um ano inteiro ao Teu lado, Pai, se passou",
+      "Eu dou graças a Ti por todo o Teu amor",
+      "",
+      "Obrigado, meu Senhor, pelo ano que passou",
+      "",
+      "Amém"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PAG-IBIG MO",
+    "dhnId": "9t5llwQxSD4pDUEl9agT",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-01T00:00:00.000Z",
+    "modified": "2026-12-11T07:08:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "O TEU AMOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

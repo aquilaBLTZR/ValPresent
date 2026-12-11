@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAIBIGAN (ENGLISH)",
+    "lines": [
+      "If you need a friend that you can count on",
+      "We are waiting for you, join us, sing along",
+      "We promise we will stay and never leave you",
+      "Till the end of our lives, we’ll fight for you",
+      "",
+      "Through many things, we have gone together",
+      "Through sleepless nights, pains and aches we suffered",
+      "The days we cried we cannot seem to number",
+      "But above it all we have joy and laughter",
+      "",
+      "We treat each other far beyond a brother",
+      "A true friend till the end, faithful forever",
+      "It’s hard to say goodbye when we’re together",
+      "Staying till the night has long been over",
+      "",
+      "The only reason we all joined together",
+      "Is our hearts’ sincere desire to serve our Father",
+      "In joyous unity, our bond grows stronger",
+      "With gladness we’ll obey Him now and ever",
+      "",
+      "Through many things, we have gone together",
+      "Through sleepless nights, pains and aches we suffered",
+      "The days we cried we cannot seem to number",
+      "But above it all we have joy and laughter",
+      "",
+      "Until our passing, we’ll stay with each other",
+      "No one should give up though we cry and suffer",
+      "Until out death we’ll stay with each other",
+      "No one should give up though we cry and suffer",
+      "As we work let’s stay united, help each other",
+      "A heavy burden will surely be lighter",
+      "",
+      "Through many things, we have gone together",
+      "Through sleepless nights, pains and aches we suffered",
+      "The days we cried we cannot seem to number",
+      "But above it all we have joy and laughter",
+      "",
+      "As we work let’s stay united, help each other",
+      "A heavy burden will surely be lighter",
+      "(Until our passing, we’ll stay with each other)",
+      "No one should give up though we cry and suffer",
+      "Until out death we’ll stay with each other",
+      "No one should give up though we cry and suffer"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAIBIGAN",
+    "dhnId": "WJiz7LvTDddCSg3jQvr7",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-04-26T00:00:00.000Z",
+    "modified": "2026-08-18T11:26:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "FRIEND",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

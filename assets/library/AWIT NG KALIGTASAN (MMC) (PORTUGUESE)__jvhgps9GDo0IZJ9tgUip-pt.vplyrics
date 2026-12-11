@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG KALIGTASAN (MMC) (PORTUGUESE)",
+    "lines": [
+      "Uma canção de louvor",
+      "é o que quero cantar",
+      "Se estou a chorar, ela me consola",
+      "Música tão pura que",
+      "do meu coração brota",
+      "Porque Tu és, ó Deus, o nosso Amado",
+      "",
+      "A Tua canção se",
+      "tornou a minha salvação",
+      "Meu escudo pra suportar",
+      "muita tribulação",
+      "",
+      "Jesus, Tu és a minha música",
+      "A minha constante fortaleza",
+      "Se coração e mente estão cansados",
+      "Os alivias com Teu insondável amor",
+      "",
+      "Quando estou triste, coração aflito",
+      "Tenho que cantar",
+      "louvores e sinto alívio",
+      "Nada posso comparar",
+      "aos cánticos celestiais",
+      "Pelas canções deste mundo",
+      "eu nunca vou trocar",
+      "",
+      "A Tua canção se",
+      "tornou a minha salvação",
+      "Meu escudo pra suportar",
+      "muita tribulação",
+      "",
+      "Jesus, Tu és a minha música",
+      "A minha constante fortaleza",
+      "Se coração e mente estão cansados",
+      "Os alivias com Teu insondável amor",
+      "",
+      "Jesus, Tu és a minha música",
+      "A minha constante fortaleza",
+      "Se coração e mente estão cansados",
+      "Os alivias com Teu insondável amor",
+      "",
+      "Os alivias com Teu insondável amor",
+      "Minha música"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG KALIGTASAN (MMC)",
+    "dhnId": "jvhgps9GDo0IZJ9tgUip",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-14T00:00:00.000Z",
+    "modified": "2026-11-11T16:00:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANÇÃO DE SALVAÇÃO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

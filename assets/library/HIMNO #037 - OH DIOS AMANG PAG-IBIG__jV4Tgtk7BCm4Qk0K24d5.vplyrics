@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #037 - OH DIOS AMANG PAG-IBIG",
+    "lines": [
+      "OH DIOS AMANG PAG-IBIG",
+      "",
+      "Oh Dios Amang pag-ibig",
+      "Kami ay tunghan Mo",
+      "Aliping nagkatipon",
+      "Pagsamba sa Iyo",
+      "",
+      "Kaming makasalanan",
+      "Na tinawagan Mo",
+      "Lawitan ng ‘Yong awa",
+      "Sa aming pagsamo",
+      "",
+      "Oh Hesus na sumakop",
+      "Kami’y pamagitanan",
+      "Sa pagsamba sa Ama",
+      "Na batis ng buhay",
+      "",
+      "Ang kal’walhatian Mo",
+      "Ay ‘di Mo minahal",
+      "Binatang lahat sa krus",
+      "Kami ang dahilan",
+      "",
+      "Kami ay umaasa",
+      "Na ‘Yong babasbasan",
+      "Oh Amang mahabagin",
+      "Kristong buhay Ilaw",
+      "",
+      "Kuta nami’t kalasag",
+      "Hibo ng kaaway",
+      "Pag-asa’y Paraiso",
+      "Ang wakas ng buhay",
+      "",
+      "Oh Hesus na sumakop",
+      "Kami’y pamagitanan",
+      "Sa pagsamba sa Ama",
+      "Na batis ng buhay",
+      "",
+      "Ang kal’walhatian Mo",
+      "Ay ‘di Mo minahal",
+      "Binatang lahat sa krus",
+      "Kami ang dahilan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #037 - OH DIOS AMANG PAG-IBIG",
+    "dhnId": "jV4Tgtk7BCm4Qk0K24d5",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-10-15T12:01:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #37",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

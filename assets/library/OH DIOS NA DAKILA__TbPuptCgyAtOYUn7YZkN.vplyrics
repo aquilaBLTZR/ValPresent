@@ -1,0 +1,132 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OH DIOS NA DAKILA",
+    "lines": [
+      "Sa bawat araw na dumarating",
+      "Liwanag Mo’y laging gabay sa dilim",
+      "Sa bawat luha ng pusong may hiling",
+      "Ikaw ang sumasagot sa panalangin",
+      "",
+      "Oh Dios na dakila, Ikaw ang sandigan",
+      "Sa aming buhay, aral Mo’y gabay",
+      "Bigat ng pasan, Iyong pinagagaan",
+      "Salamat sa ’Yong pagmamahal na walang hanggan",
+      "",
+      "May mga pagsubok mang dumarating",
+      "Basta’t kasama Ka, ito’y kakayanin",
+      "At kung buhay ma’y Iyong bawiin",
+      "Aming pag-asa, Ikaw ay makakapiling",
+      "",
+      "Oh Dios na dakila, Ikaw ang sandigan",
+      "Sa aming buhay, aral Mo’y gabay",
+      "Bigat ng pasan, Iyong pinagagaan",
+      "Salamat sa ’Yong pagmamahal na walang hanggan",
+      "",
+      "Tapat at kay buti Mo, Oh Dios, magpakailanman",
+      "Karapat-dapat na Ika’y pasalamatan",
+      "Dakilang papuri sa ’Yo’y iniaalay",
+      "Walang hanggan, Ikaw Ama’y aawitan",
+      "",
+      "Oh Dios na dakila, Ikaw ang sandigan",
+      "Sa aming buhay, aral Mo’y gabay",
+      "Bigat ng pasan, Iyong pinagagaan",
+      "Salamat sa ’Yong pagmamahal",
+      "",
+      "Salamat sa ’Yong pagmamahal",
+      "Na walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "OH DIOS NA DAKILA",
+    "dhnId": "TbPuptCgyAtOYUn7YZkN",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-05T05:25:00.000Z",
+    "modified": "2026-10-30T08:25:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OH DIOS NA DAKILA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "OH DIOS NA DAKILA",
+      "",
+      "Sa bawat araw na dumarating",
+      "Liwanag Mo’y laging gabay sa dilim",
+      "Sa bawat luha ng pusong may hiling",
+      "Ikaw ang sumasagot sa panalangin",
+      "",
+      "Oh Dios na dakila, Ikaw ang sandigan",
+      "Sa aming buhay, aral Mo’y gabay",
+      "Bigat ng pasan, Iyong pinagagaan",
+      "Salamat sa ’Yong pagmamahal na walang hanggan",
+      "",
+      "May mga pagsubok mang dumarating",
+      "Basta’t kasama Ka, ito’y kakayanin",
+      "At kung buhay ma’y Iyong bawiin",
+      "Aming pag-asa, Ikaw ay makakapiling",
+      "",
+      "Oh Dios na dakila, Ikaw ang sandigan",
+      "Sa aming buhay, aral Mo’y gabay",
+      "Bigat ng pasan, Iyong pinagagaan",
+      "Salamat sa ’Yong pagmamahal na walang hanggan",
+      "",
+      "Tapat at kay buti Mo, Oh Dios, magpakailanman",
+      "Karapat-dapat na Ika’y pasalamatan",
+      "Dakilang papuri sa ’Yo’y iniaalay",
+      "Walang hanggan, Ikaw Ama’y aawitan",
+      "",
+      "Oh Dios na dakila, Ikaw ang sandigan",
+      "Sa aming buhay, aral Mo’y gabay",
+      "Bigat ng pasan, Iyong pinagagaan",
+      "Salamat sa ’Yong pagmamahal",
+      "",
+      "Salamat sa ’Yong pagmamahal",
+      "Na walang hanggan"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

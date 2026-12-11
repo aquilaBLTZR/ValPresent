@@ -1,0 +1,86 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW",
+    "lines": [
+      "Ikaw ang liwanag pagkatapos ng ulan",
+      "Ikaw ang umaga ng gabing nagdaan",
+      "Ikaw ang nagtakda ng simula’t katapusan",
+      "May tangan ng ngayon at kailanman",
+      "",
+      "Ikaw ang pag-ibig na hindi magwawakas",
+      "Ang ilaw at patnubay sa liku-likong landas",
+      "Ikaw ang tagsibol sa panahon ng taglagas",
+      "Pagsuyo Mo’y busilak at wagas",
+      "",
+      "Ikaw ang kasama nang tumalikod ang lahat",
+      "Ikaw ang bumuhat ng pasan kong kay bigat",
+      "Ang alay Mo’y patawad ‘di man ako karapatdapat",
+      "Ikaw ang kaibigan kong tapat",
+      "",
+      "Ngiti Kang papawi sa luhang papatak",
+      "Nagtatagong galak sa likod ng pag-iyak",
+      "",
+      "Ikaw ang kasama nang tumalikod ang lahat",
+      "Ikaw ang bumuhat ng pasan kong kay bigat",
+      "Ang alay Mo’y patawad ‘di man ako karapatdapat",
+      "Ikaw ang kaibigan kong tapat",
+      "",
+      "Ikaw ang kaibigan kong tapat"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW",
+    "dhnId": "hWmMcEDNhhsHTtJiW4TR",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "IKAW",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

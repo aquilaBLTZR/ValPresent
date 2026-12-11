@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA PILING MO (PORTUGUESE)",
+    "lines": [
+      "Mais uma vez com coração chorando",
+      "eu me aproximo a Ti, arrependido",
+      "Conceda-me, ó Pai nosso,",
+      "mantenha a compaixão ao Teu servo",
+      "",
+      "Se a Ti causo tantas mágoas",
+      "diante dos Teus olhos cometo falhas",
+      "Tua compaixão é esperança",
+      "a fim de merecer a Tua presença",
+      "",
+      "A Ti só posso dar ação de graças",
+      "Não vou deixar de Te glorificar",
+      "Contigo a vida é bem-aventurança",
+      "O que mais pedirei",
+      "se eu estou em segurança",
+      "",
+      "Qualquer coisa que eu enfrentar",
+      "noite ou dia dor ou alegria",
+      "foram temporais naqueles dias",
+      "Tempestades precisei passar",
+      "",
+      "A Ti só posso dar ação de graças",
+      "Não vou deixar de Te glorificar",
+      "Contigo a vida é bem-aventurança",
+      "O que mais pedirei",
+      "se eu estou em segurança",
+      "",
+      "Tua confiança é a graça dada para mim",
+      "Não sou merecedor, mas me chamaste",
+      "",
+      "A Ti só posso dar ação de graças",
+      "Não vou deixar de Te glorificar",
+      "Contigo a vida é bem-aventurança",
+      "O que mais pedirei",
+      "se eu estou em segurança",
+      "",
+      "A Ti só posso dar ação de graças",
+      "Não vou deixar de Te glorificar",
+      "Contigo a vida é bem-aventurança",
+      "O que mais pedirei",
+      "se eu estou em segurança",
+      "",
+      "A Ti só posso dar ação de graças!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA PILING MO",
+    "dhnId": "jZoW1CZZ0YWYq4L8zPkQ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-21T00:00:00.000Z",
+    "modified": "2026-08-28T18:20:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CONTIGO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

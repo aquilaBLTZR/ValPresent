@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LALAGING IKAW (PORTUGUESE)",
+    "lines": [
+      "Já se passaram tantos anos,",
+      "caminhos foram percorridos",
+      "Em todas as estradas que",
+      "nós passamos nessa vida",
+      "",
+      "E por esta experiência",
+      "nós já temos comprovado",
+      "Que há Deus, nosso Pai,",
+      "que sempre nos guia e ajuda",
+      "",
+      "Agora sabemos que",
+      "nós temos Tua companhia",
+      "Renovamos nossos votos,",
+      "Teu povo não desistirá",
+      "",
+      "Mesmo que nós enfrentemos",
+      "mais provações nesta vida,",
+      "Tu és nossa confiança",
+      "e para sempre Tu serás",
+      "",
+      "Agora sabemos que",
+      "nós temos Tua companhia",
+      "Renovamos nossos votos,",
+      "Teu povo não desistirá",
+      "",
+      "Mesmo que nós enfrentemos",
+      "mais provações nesta vida,",
+      "Tu és nossa confiança",
+      "e para sempre Tu serás",
+      "",
+      "Mesmo que nós enfrentemos",
+      "mais provações nesta vida,",
+      "Tu és nossa confiança",
+      "e para sempre Tu serás",
+      "",
+      "Tu és nossa confiança",
+      "e para sempre Tu serás",
+      "e para sempre Tu serás"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LALAGING IKAW",
+    "dhnId": "2pLpAYYURXTI3XiMd5ix",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-03T03:56:32.000Z",
+    "modified": "2026-08-29T10:45:11.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PARA SEMPRE TU SERÁS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

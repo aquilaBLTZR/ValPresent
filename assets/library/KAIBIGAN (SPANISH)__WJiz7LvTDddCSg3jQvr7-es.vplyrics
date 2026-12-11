@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAIBIGAN (SPANISH)",
+    "lines": [
+      "Di tú un amigo necesitas",
+      "estamos aquí, te vamos a esperar",
+      "No vamos a dejarte solo nunca",
+      "lucharemos hasta que haya vida",
+      "",
+      "Ao pasamos ya por muchas experiencias",
+      "dolor, penas y noches de vigilia",
+      "incontables días de llanto y tristeza",
+      "pero sobre todo de alegria",
+      "",
+      "Amigos verdaderos con fidelidad",
+      "mas que como hermanos nos vamos a tratar",
+      "que al estar juntos no se quieren separar",
+      "incluso hasta llegar a madrugada",
+      "",
+      "Nuestra unidad tiene una causa",
+      "el deseo es servir al Padre Celestial",
+      "así entrelazados en armonía",
+      "le serviremos con toda alegría",
+      "",
+      "Ao pasamos ya por muchas experiencias",
+      "dolor, penas y noches de vigilia",
+      "incontables días de llanto y tristeza",
+      "pero sobre todo de alegria",
+      "",
+      "No te irás mientras hay vida",
+      "No caerás si hay dificultad",
+      "No te irás mientras hay vida",
+      "No caerás si hay dificultad",
+      "todos unidos en ayuda mutua",
+      "haremos que la carga sea ligera",
+      "",
+      "Pasamos ya por muchas experiencias",
+      "dolor, penas y noches de vigilia",
+      "incontables días de llanto y tristeza",
+      "pero sobre todo de alegría",
+      "",
+      "todos unidos en ayuda mutua",
+      "haremos que la carga sea ligera",
+      "(No te irás mientras hay vida)",
+      "No caerás si hay dificultad",
+      "No te irás mientras hay vida",
+      "No caerás si hay dificultad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAIBIGAN",
+    "dhnId": "WJiz7LvTDddCSg3jQvr7",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-04-26T00:00:00.000Z",
+    "modified": "2026-08-18T11:26:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AMIGO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILANG TUNGKULIN (SPANISH)",
+    "lines": [
+      "De cada parte y rincón del mundo",
+      "nos acogiste y cuidaste de nosotros",
+      "Limpiaste el corazón, conciencia y mente",
+      "A cada uno, oh Padre, elegiste",
+      "",
+      "Jamás olvidaremos nuestro gran deber",
+      "Alabarte y adorarte siempre",
+      "Te ofreceremos himnos y cánticos",
+      "Expresaremos nuestra gratitud",
+      "",
+      "Siempre y para siempre Te alabaremos",
+      "Eres Tú, oh Señor, a quien honraremos",
+      "Hasta el cielo será reverenciado Tu gran nombre",
+      "Te glorificaremos por siempre",
+      "",
+      "Nos adheriremos a Tus doctrinas",
+      "Te serviremos con alegría",
+      "Seremos fieles hasta el fin, oh Dios",
+      "para que alcancemos nuestro sueño",
+      "",
+      "Jamás olvidaremos nuestro gran deber",
+      "Alabarte y adorarte siempre",
+      "Te ofreceremos himnos y cánticos",
+      "Expresaremos nuestra gratitud",
+      "",
+      "Siempre y para siempre Te alabaremos",
+      "Eres Tú, oh Señor, a quien honraremos",
+      "Hasta el cielo será reverenciado Tu gran nombre",
+      "Te glorificaremos por siempre",
+      "",
+      "Siempre y para siempre Te alabaremos",
+      "Eres Tú, oh Señor, a quien honraremos",
+      "Hasta el cielo será reverenciado Tu gran nombre",
+      "Te glorificaremos por siempre",
+      "",
+      "Hasta el cielo será",
+      "reverenciado Tu gran nombre",
+      "Te glorificaremos por siempre",
+      "Te glorificaremos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILANG TUNGKULIN",
+    "dhnId": "g2WVCdiLdZfaQrKNrXf4",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-02T00:00:00.000Z",
+    "modified": "2026-11-22T14:53:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GRAN DEBER",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

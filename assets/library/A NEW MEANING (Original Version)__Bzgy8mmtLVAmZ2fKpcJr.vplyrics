@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A NEW MEANING (Original Version)",
+    "lines": [
+      "When life gets so difficult and lonely",
+      "The path is filled with fear and everything's unclear",
+      "I never have to worry",
+      "cause I have Jesus in me",
+      "",
+      "When tears run down my eyes because I failed",
+      "I kneel down and pray",
+      "and comfort comes my way",
+      "I never have to worry",
+      "cause I have Jesus in me",
+      "",
+      "Every day, I see the wonders of Your blessings",
+      "And feel the warmth of Your eternal love",
+      "My heart is filled with gladness and thanksgiving",
+      "cause You are my God",
+      "",
+      "You are my Lord, You are my guiding light",
+      "You are my everything, the reason of my being",
+      "Your grace abounds in me all of my life",
+      "I will praise Your name",
+      "Because You gave my life a new meaning",
+      "",
+      "At times, when I am down and feel so weak",
+      "Your Spirit comforts me",
+      "and gives me strength I need",
+      "I never have to worry",
+      "cause I have Jesus in me",
+      "",
+      "Every day, I see the wonders of Your blessings",
+      "And feel the warmth of Your eternal love",
+      "My heart is filled with gladness and thanksgiving",
+      "cause You are my God",
+      "",
+      "You are my Lord, You are my guiding light",
+      "You are my everything, the reason of my being",
+      "Your grace abounds in me all of my life",
+      "I will praise Your name",
+      "Because You gave my life a new meaning",
+      "",
+      "I thank You, Lord for everything in me",
+      "Because You loved me",
+      "Because You loved me",
+      "",
+      "You are my Lord, You are my guiding light",
+      "You are my everything, the reason of my being",
+      "Your grace abounds in me all of my life",
+      "I will praise Your name",
+      "Because You gave my life a new meaning",
+      "",
+      "I will praise Your name",
+      "Because You gave my life a new meaning"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "A NEW MEANING (Original Version)",
+    "dhnId": "Bzgy8mmtLVAmZ2fKpcJr",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-05-31T02:06:13.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "A NEW MEANING",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Original Version)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

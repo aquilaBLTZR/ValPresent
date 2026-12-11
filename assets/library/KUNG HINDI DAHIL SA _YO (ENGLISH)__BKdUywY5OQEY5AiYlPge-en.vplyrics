@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KUNG HINDI DAHIL SA ‘YO (ENGLISH)",
+    "lines": [
+      "Ever since I have come to know You",
+      "All things in my life did become so new",
+      "I have felt Your love deep inside my soul",
+      "It’s with me every day, each place I go",
+      "",
+      "You saved me from sin and from darkness",
+      "You sowed in my heart Your righteousness",
+      "You cast away my tears and troubles in my mind For all of these,",
+      "You are the reason why",
+      "",
+      "If it were not for Your goodness and Your grace",
+      "If it were not for Your love, Your hope and faith",
+      "If it were not for You, Father dear",
+      "My life would have no meaning still",
+      "",
+      "You saved me from sin and from darkness",
+      "You sowed in my heart Your righteousness",
+      "You cast away my tears and troubles in my mind For all of these,",
+      "You are the reason why",
+      "",
+      "If it were not for Your goodness and Your grace",
+      "If it were not for Your love, Your hope and faith",
+      "If it were not for You, Father dear",
+      "My life would have no meaning still",
+      "",
+      "For the earth would not have been the earth if it not for You",
+      "And I would not have been myself if not for You",
+      "",
+      "If it were not for Your goodness and Your grace",
+      "If it were not for Your love, Your hope and faith",
+      "If it were not for You, Father dear",
+      "My life would have no meaning still",
+      "",
+      "For my whole life...",
+      "For my whole life’s because of You",
+      "For my whole life’s because of You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KUNG HINDI DAHIL SA ‘YO",
+    "dhnId": "BKdUywY5OQEY5AiYlPge",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-07T02:45:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "IF IT WEREN’T FOR YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

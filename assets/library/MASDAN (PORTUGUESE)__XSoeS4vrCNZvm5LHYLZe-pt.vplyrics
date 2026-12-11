@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MASDAN (PORTUGUESE)",
+    "lines": [
+      "Está sentindo aflição?",
+      "Tá doendo seu coração?",
+      "O fardo está muito pesado?",
+      "De tristeza carregado?",
+      "",
+      "Ninguém pra desabafar?",
+      "Ninguém pra te apoiar?",
+      "Procurando respostas",
+      "Pras suas perguntas?",
+      "",
+      "Pra Jesus então olhe",
+      "Em Jesus se apoie sempre",
+      "Nossa salvação é Ele",
+      "Pra viver na eternidade",
+      "",
+      "Se queres alegria",
+      "E a vida mais tranquila",
+      "Coloque Nele toda",
+      "A sua confiança",
+      "",
+      "Então peça e receberá",
+      "Só bater que se abrirá",
+      "Sim, procure e achará",
+      "Ele, o real descanso da alma",
+      "",
+      "Pra Jesus então olhe",
+      "Em Jesus se apoie sempre",
+      "Nossa salvação é Ele",
+      "Pra viver na eternidade",
+      "na eternidade",
+      "",
+      "Pra Jesus então olhe",
+      "Em Jesus se apoie sempre",
+      "Nossa salvação é Ele",
+      "Pra viver na eternidade",
+      "",
+      "(Pra Jesus então olhe) Em Jesus se apoie sempre",
+      "Nossa salvação é Ele",
+      "Pra viver na eternidade"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MASDAN",
+    "dhnId": "XSoeS4vrCNZvm5LHYLZe",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-23T00:00:00.000Z",
+    "modified": "2026-08-25T08:12:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OLHE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

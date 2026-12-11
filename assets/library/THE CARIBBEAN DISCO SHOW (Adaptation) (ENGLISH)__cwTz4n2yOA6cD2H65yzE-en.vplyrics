@@ -1,0 +1,130 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE CARIBBEAN DISCO SHOW (Adaptation) (ENGLISH)",
+    "lines": [
+      "To You, only to You",
+      "I’ll offer this praise unto You",
+      "And I’ll obey and worship and will sing",
+      "And give praise and will serve You with cheer",
+      "O my Lord and Jesus dear",
+      "",
+      "I’ll observe every day and night",
+      "All of Your laws with all my might",
+      "Faithfully, I will obey You",
+      "Till the end, till my life is through",
+      "We all are waiting for Your promise unto us",
+      "Please come here, O my dear Jesus",
+      "My dream is to gaze on Your face so lovely",
+      "Come here, Jesus, O hear my plea",
+      "",
+      "From the east, our merry voice",
+      "Now is in the West, hear us rejoice",
+      "The sincere praising unto You",
+      "Of Your people whom You love true",
+      "Our Father God above",
+      "In the name of Your Son beloved",
+      "Please receive in Your high heaven",
+      "Praises of the whole brethren",
+      "",
+      "To You, only to You",
+      "I’ll offer this praise unto You",
+      "And I’ll obey and worship and will sing",
+      "And give praise and will serve You with cheer",
+      "O my Lord and Jesus dear",
+      "",
+      "And none will ever come close unto",
+      "The Church of the living God true",
+      "The pillar and the foundation of",
+      "The entire truth from up above",
+      "And never ever doubt it, brother dear",
+      "Keep on being steadfast, hold on dear",
+      "Pastors can’t refute it certainly",
+      "They’ll end up in shame whoever they may be",
+      "",
+      "Life on earth is a journey ’cross",
+      "The middle of an ever-changing sea",
+      "You must always be ready ’cause",
+      "Dangers and troubles looming constantly but if",
+      "If you have someone who’ll help",
+      "you amid the wave’s surge and swell",
+      "From tempests, you’ll be saved though troubles befell",
+      "You, if you trust the Lord you’ll end up safe and well",
+      "",
+      "To You, only to You",
+      "I’ll offer this praise unto You",
+      "And I’ll obey and worship and will sing",
+      "And give praise and will serve You with cheer",
+      "O my Lord and Jesus dear"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THE CARIBBEAN DISCO SHOW (Adaptation)",
+    "dhnId": "cwTz4n2yOA6cD2H65yzE",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-28T00:00:00.000Z",
+    "modified": "2026-11-06T03:17:12.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THE CARIBBEAN DISCO SHOW",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 50,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

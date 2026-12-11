@@ -1,0 +1,100 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PASALAMAT (Adaptation Greenfields) (ENGLISH)",
+    "lines": [
+      "Off’ring thanksgiving to You, O God",
+      "Is the joy of our hearts that have learned to love",
+      "Our dear Lord Jesus who laid down His own life",
+      "For us mere sinners He suffered much and died",
+      "Now we are saved and brought from dark to His light",
+      "",
+      "Though we are lowly, poor and abased",
+      "We hold a treasure that will not ever fade",
+      "Our special treasure is His great care for us",
+      "And all His teachings so pure and ever just",
+      "It is our hope that someday will all save us",
+      "",
+      "Never will we not always remember",
+      "To offer You thanks from now until forever",
+      "Only to You, we’ll offer our whole lives",
+      "O Father, we’ll serve You now and for all time",
+      "",
+      "We pray You’ll always be by our side",
+      "Always keep our hearts; forever, be our guide",
+      "Never forsake us and keep us in Your truth",
+      "There in Your city, we hope to be with You",
+      "Hearken O Father to our plea unto You",
+      "",
+      "Never will we not always remember",
+      "To offer You thanks from now until forever",
+      "Only to You, we’ll offer our whole lives",
+      "O Father, we’ll serve You now and for all time",
+      "",
+      "We pray You’ll always be by our side",
+      "Always keep our hearts; forever, be our guide",
+      "Never forsake us and keep us in Your truth",
+      "There in Your city, we hope to be with You",
+      "Hearken O Father to our plea unto You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PASALAMAT (Adaptation Greenfields)",
+    "dhnId": "eSmCz0MlIL55gknK17oJ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-06T01:46:31.000Z",
+    "modified": "2026-11-04T15:26:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THANKSGIVING",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Greenfields)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

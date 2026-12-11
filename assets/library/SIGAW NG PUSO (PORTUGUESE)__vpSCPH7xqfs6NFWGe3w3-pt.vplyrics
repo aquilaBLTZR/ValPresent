@@ -1,0 +1,123 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SIGAW NG PUSO (PORTUGUESE)",
+    "lines": [
+      "Estou sofrendo, ó Senhor,",
+      "toca no meu coração",
+      "Tu sabes, Pai, se eu estou",
+      "passando alguma aflição",
+      "Em meio às lágrimas",
+      "e na profunda dor",
+      "A minha esperança e fé",
+      "estão em Ti, ó Deus de amor",
+      "",
+      "Tu sabes muito mais que eu,",
+      "gravado em minha mente está",
+      "Teu pensamento alto é,",
+      "eu não posso alcançar",
+      "Não posso enxergar",
+      "o que Tu podes ver",
+      "Toda vida e a força",
+      "estão em Teu poder",
+      "",
+      "Meu coração exclama",
+      "O Pai seja louvado",
+      "Na alegria ou aflição,",
+      "em Ti eu me agarro",
+      "Se estiveres ao meu lado,",
+      "consigo tudo suportar",
+      "Eu servirei somente a Ti,",
+      "pra sempre vou Te adorar",
+      "",
+      "Eu peço a Ti, ó Senhor,",
+      "não deixes eu andar sozinho",
+      "Porque eu não aguentarei",
+      "sem Tua luz no meu caminho",
+      "Sem Tua misericórdia,",
+      "Pai, não poderei sobreviver",
+      "Senão o sofrimento e dor",
+      "consumirão o meu ser",
+      "",
+      "Meu coração exclama",
+      "O Pai seja louvado",
+      "Na alegria ou aflição,",
+      "em Ti eu me agarro",
+      "Se estiveres ao meu lado,",
+      "consigo tudo suportar",
+      "Eu servirei somente a Ti,",
+      "pra sempre vou Te adorar",
+      "",
+      "Meu coração exclama",
+      "O Pai seja louvado",
+      "Na alegria ou aflição,",
+      "em Ti eu me agarro",
+      "Se estiveres ao meu lado,",
+      "consigo tudo suportar",
+      "Eu servirei somente a Ti,",
+      "pra sempre vou Te adorar",
+      "",
+      "Eu servirei somente a Ti,",
+      "pra sempre vou Te adorar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SIGAW NG PUSO",
+    "dhnId": "vpSCPH7xqfs6NFWGe3w3",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T05:07:58.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MEU CORAÇÃO EXCLAMA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

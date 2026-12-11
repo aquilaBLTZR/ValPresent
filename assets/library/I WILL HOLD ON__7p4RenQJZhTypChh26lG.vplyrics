@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I WILL HOLD ON",
+    "lines": [
+      "Trials come my way",
+      "Strange things as they may",
+      "Still in Your arms I'll stay",
+      "Rejoicing night and day",
+      "",
+      "Your love keeps me through",
+      "I will never be blue",
+      "My Lord, I will be true",
+      "This I promise You",
+      "",
+      "I will praise Your name before Your fold",
+      "No matter what it takes, O Lord",
+      "Knowing all things work together for good",
+      "I will hold on to Your word",
+      "",
+      "Longing for Your face",
+      "In Your mighty place",
+      "Lord, keep me in Your grace",
+      "To endure this race",
+      "",
+      "I will praise Your name before Your fold",
+      "No matter what it takes, O Lord",
+      "Knowing all things work together for good",
+      "I will hold on to Your word",
+      "",
+      "Almighty God, there's none like You",
+      "Your counsel shall stand, Your will be done",
+      "So I'll keep my faith forevermore, forevermore",
+      "",
+      "I will praise Your name before Your fold",
+      "No matter what it takes, O Lord",
+      "Knowing all things work together for good",
+      "I will hold on to Your word",
+      "",
+      "In Jesus name, I will hold on",
+      "In You my Lord",
+      "I will hold on"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I WILL HOLD ON",
+    "dhnId": "7p4RenQJZhTypChh26lG",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-11T00:00:00.000Z",
+    "modified": "2025-08-11T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I WILL HOLD ON",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

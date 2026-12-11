@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LIGAYA NG PUSO (PORTUGUESE)",
+    "lines": [
+      "Os nossos corações sentem alegria",
+      "Em louvar e adorar ao Teu nome",
+      "Dedicamos nossa voz",
+      "só a Ti, amado Pai",
+      "Agora e para sempre",
+      "",
+      "Estamos outra vez Te agradecendo",
+      "Os escolhidos que Tu tens chamado",
+      "Hinos de louvores juntos cantaremos",
+      "A Ti, amado Pai, oferecemos",
+      "",
+      "Sempre en nossos lábios brilha um sorriso",
+      "Mesmo que tenhamos sofrimento",
+      "As dificuldades são aliviadas",
+      "Por isso, nosso Pai, Te damos graças",
+      "",
+      "Os nossos corações sentem alegria",
+      "Em louvar e adorar ao Teu nome",
+      "Dedicamos nossa voz",
+      "só a Ti, amado Pai",
+      "Agora e para sempre",
+      "",
+      "Sempre en nossos lábios brilha um sorriso",
+      "Mesmo que tenhamos sofrimento",
+      "As dificuldades são aliviadas",
+      "Por isso, nosso Pai, Te damos graças",
+      "",
+      "Os nossos corações sentem alegria",
+      "Em louvar e adorar ao Teu nome",
+      "Dedicamos nossa voz",
+      "só a Ti, amado Pai",
+      "Agora e para sempre",
+      "",
+      "Os nossos corações sentem alegria",
+      "Em louvar e adorar ao Teu nome",
+      "Dedicamos nossa voz",
+      "só a Ti, amado Pai",
+      "Agora e para sempre",
+      "",
+      "Agora e para sempre",
+      "Para todo sempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LIGAYA NG PUSO",
+    "dhnId": "b73pJzYDyHBDyVpTJZSO",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-11-17T04:38:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CORAÇÕES SENTEM ALEGRIA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

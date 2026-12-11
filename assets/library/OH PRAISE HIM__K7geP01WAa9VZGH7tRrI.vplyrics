@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OH PRAISE HIM",
+    "lines": [
+      "Sing the Glory of the Lord",
+      "Bless His Name forevermore",
+      "Oh be joyful and be grateful",
+      "Sing His praise with one accord",
+      "",
+      "Magnify His Holy Name",
+      "(His Holy Name)",
+      "For His works are without blame",
+      "(without blame)",
+      "Give Him Glory, He’s Almighty",
+      "Let His kindness be proclaimed",
+      "",
+      "Oh Praise Him, Oh Praise Him",
+      "The Lord our God",
+      "Be thankful, be thankful",
+      "Alleluia",
+      "",
+      "Lord our God we trust in You",
+      "(we trust in You)",
+      "With Your works and things You do",
+      "(things You do)",
+      "In transgressions and damnation",
+      "Oh Your words forever true, ever true",
+      "",
+      "Give us strength God Father Dear",
+      "(Father Dear)",
+      "Shine Your light in times of fear",
+      "(times of fear)",
+      "Pour Your mercy, set our souls free",
+      "Cloth us with garments so clear",
+      "",
+      "Oh Praise Him, Oh Praise Him",
+      "The Lord our God",
+      "Be thankful, be thankful",
+      "Alleluia",
+      "",
+      "Holy, holy, holy",
+      "Lord God Almighty",
+      "Which was and is",
+      "And is to come, to come",
+      "",
+      "Oh Praise Him, Oh Praise Him",
+      "The Lord our God",
+      "Be thankful, be thankful",
+      "Alleluia",
+      "",
+      "Be thankful, be thankful",
+      "Alleluia",
+      "Alleluia",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "OH PRAISE HIM",
+    "dhnId": "K7geP01WAa9VZGH7tRrI",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OH PRAISE HIM",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

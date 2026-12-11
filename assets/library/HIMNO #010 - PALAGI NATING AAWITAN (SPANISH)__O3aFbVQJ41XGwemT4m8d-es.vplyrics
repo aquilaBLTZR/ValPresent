@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #010 - PALAGI NATING AAWITAN (SPANISH)",
+    "lines": [
+      "CON FELICIDAD CANTEMOS",
+      "",
+      "Hermanos, cantemos juntos",
+      "Alabanzas al Creador",
+      "Agradeciendo por siempre",
+      "Nuestro Padre, Nuestro Salvador",
+      "",
+      "Con felicidad cantemos",
+      "Al servir con alegría",
+      "Y con toda nuestra vida",
+      "Agradezcan Su amor sin fin",
+      "",
+      "Le debemos nuestras vidas",
+      "Y todo lo que tenemos",
+      "La adoración es de Él",
+      "Dios de Abraham e Israel",
+      "",
+      "Con felicidad cantemos",
+      "Al servir con alegría",
+      "Y con toda nuestra vida",
+      "Agradezcan Su amor sin fin",
+      "",
+      "Padre santo, muchas gracias",
+      "De tinieblas nos salvaste",
+      "A Tu Iglesia nos llamas",
+      "Tú nos escoges y nos juntas",
+      "",
+      "Con felicidad cantemos",
+      "Al servir con alegría",
+      "Y con toda nuestra vida",
+      "Agradezcan Su amor sin fin",
+      "",
+      "Nos regocijamos en Ti",
+      "Porque nos quitaste el dolor",
+      "Te exaltaremos siempre",
+      "Con Jesús en la eternidad",
+      "",
+      "Con felicidad cantemos",
+      "Al servir con alegría",
+      "Y con toda nuestra vida",
+      "Agradezcan Su amor sin fin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #010 - PALAGI NATING AAWITAN",
+    "dhnId": "O3aFbVQJ41XGwemT4m8d",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:45:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #10",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

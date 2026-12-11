@@ -1,0 +1,144 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain)",
+    "lines": [
+      "There’s a secret place I know",
+      "I’ve been yearning all along",
+      "I know, it’s the Father’s great surprise",
+      "",
+      "And it’s all I’m hoping for",
+      "Although the odds may be hard",
+      "I know, God is always by my side",
+      "",
+      "I want to be part of His millennial reign",
+      "I want to be part of His millennial reign",
+      "And be worth in that glorious day",
+      "",
+      "The Lord Jesus shall descend",
+      "And His reign will soon commence",
+      "This world will be ruled by no other",
+      "",
+      "In that day when He comes",
+      "We’ll be caught up in the sky",
+      "And be with Christ Jesus in His reign",
+      "",
+      "I want to be part of His millennial reign",
+      "I want to be part of His millennial reign",
+      "And be worthy in that glorious day",
+      "",
+      "I want to be part of His millennial reign",
+      "I want to be part of His millennial reign",
+      "And be worthy in that glorious day"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain)",
+    "dhnId": "0FwoMkhwEEmU8SpgHpEQ",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-04T04:55:32.000Z",
+    "modified": "2026-08-18T11:15:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MILLENNIAL REIGN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Have You Ever Seen The Rain)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 26,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "MILLENNIAL REIGN",
+      "(Adaptation Have You Ever Seen The Rain)",
+      "",
+      "I",
+      "There’s a secret place I know",
+      "I’ve been yearning all along",
+      "I know, it’s the Father’s great surprise",
+      "",
+      "II",
+      "And it’s all I’m hoping for",
+      "Although the odds may be hard",
+      "I know, God is always by my side",
+      "",
+      "CHORUS",
+      "I want to be part of His millennial reign",
+      "I want to be part of His millennial reign",
+      "And be worth in that glorious day",
+      "",
+      "III",
+      "The Lord Jesus shall descend",
+      "And His reign will soon commence",
+      "This world will be ruled by no other",
+      "",
+      "IV",
+      "In that day when He comes",
+      "We’ll be caught up in the sky",
+      "And be with Christ Jesus in His reign",
+      "",
+      "CHORUS",
+      "I want to be part of His millennial reign",
+      "I want to be part of His millennial reign",
+      "And be worthy in that glorious day",
+      "",
+      "Instrumental",
+      "",
+      "CHORUS",
+      "I want to be part of His millennial reign",
+      "I want to be part of HIs millennial reign",
+      "And be worthy in that glorious day",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

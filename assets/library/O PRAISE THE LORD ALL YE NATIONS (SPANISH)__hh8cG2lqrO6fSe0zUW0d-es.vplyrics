@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "O PRAISE THE LORD ALL YE NATIONS (SPANISH)",
+    "lines": [
+      "Aleluya, Amén",
+      "Aleluya, Amén",
+      "Alábenlo, Alábenlo",
+      "Alábenlo",
+      "Amén, Amén",
+      "",
+      "Adórenle oh pueblos",
+      "De todo el mundo",
+      "Por Sus bondades que siempre nos da",
+      "Porque su fidelidad permanece por siempre",
+      "Alábenlo",
+      "",
+      "Vengan y cantemos al Señor",
+      "A la roca de salvación, aclamemos con salmos",
+      "Ante el Señor Dios, demos gracias a Él",
+      "Con júbilo, cantemos las alabanzas",
+      "Porque Él es nuestro Dios, el gran Rey de todos",
+      "",
+      "Adórenle oh pueblos",
+      "De todo el mundo",
+      "Por Sus bondades que siempre nos da",
+      "Porque su fidelidad permanece por siempre",
+      "Alábenlo",
+      "",
+      "Todos los pueblos den gracias a Dios",
+      "Y todo el mundo Te alabe",
+      "Que cada uno cante con júbilo",
+      "Con justicia juzgarás a las naciones",
+      "Guiarás la tierra con tu poder",
+      "Gloria a Ti oh Dios toda honra para Ti",
+      "",
+      "Adórenle oh pueblos",
+      "De todo el mundo",
+      "Por Sus bondades que siempre nos da",
+      "Porque su fidelidad permanece por siempre",
+      "Alábenlo",
+      "",
+      "Adoren, adoren al Señor",
+      "Demos gracias porque bueno es Dios",
+      "Su fidelidad permanece por siempre y siempre",
+      "",
+      "Adórenle oh pueblos",
+      "De todo el mundo",
+      "Por Sus bondades que siempre nos da",
+      "Porque su fidelidad permanece por siempre",
+      "Alábenlo, Alábenlo",
+      "",
+      "Alábenlo, Alábenlo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "O PRAISE THE LORD ALL YE NATIONS",
+    "dhnId": "hh8cG2lqrO6fSe0zUW0d",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-05-24T00:00:00.000Z",
+    "modified": "2026-11-11T03:38:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ADÓRENLE OH PUEBLOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

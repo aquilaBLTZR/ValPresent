@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #017 - MULA NANG IYONG TAWAGIN (SPANISH)",
+    "lines": [
+      "CUANDO NOS LLAMASTE",
+      "",
+      "Cuando nos llamaste",
+      "Del mar de los pecados",
+      "De nuestras vidas oscuras",
+      "Nos has salvado",
+      "",
+      "Dios, ilumínanos Vive en nosotros",
+      "Para que no volvamos jamás",
+      "Del camino de la vida",
+      "",
+      "Y Tu sangre pura",
+      "De la cruz se vertió",
+      "Nosotros fuimos la razón",
+      "De Tus sufrimientos",
+      "",
+      "Dios, ilumínanos Vive en nosotros",
+      "Para que no volvamos jamás",
+      "Del camino de la vida",
+      "",
+      "Tuyos somos, oh Jesús",
+      "Señor, ayúdanos",
+      "Que Tú nos hagas soportar",
+      "Las penas en la vida",
+      "",
+      "Dios, ilumínanos Vive en nosotros",
+      "Para que no volvamos jamás",
+      "Del camino de la vida"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #017 - MULA NANG IYONG TAWAGIN",
+    "dhnId": "ImVJItRZYDb2GLtqJQit",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-08-22T05:45:12.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #17",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

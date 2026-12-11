@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #112 – KUNG ATING NAMAMASDAN (ENGLISH)",
+    "lines": [
+      "IF WE NOTICE AND OBSERVE",
+      "",
+      "If we notice and observe",
+      "All the prophecies unfold",
+      "And the signs the Lord God had foretold",
+      "Let us all prepare our souls",
+      "Do good deeds and holy works",
+      "And throughout our lives obey His words",
+      "",
+      "The Lord Jesus will return... He will return",
+      "Meet His servants in the air... And we’ll be changed",
+      "So let us always observe",
+      "All His laws and holy words",
+      "And from plagues and damnation be spared",
+      "",
+      "When that day and hour arrive",
+      "Then begins the reign of Christ",
+      "For a thousand years, He’ll rule with might",
+      "He will make us judge the world",
+      "Count their works against His words",
+      "Reign with Jesus our Lord and Savior",
+      "",
+      "The Lord Jesus will return... He will return",
+      "Meet His servants in the air... And we’ll be changed",
+      "So let us always observe",
+      "All His laws and holy words",
+      "And from plagues and damnation be spared",
+      "",
+      "In His heaven evermore",
+      "Death and pain will be no more",
+      "Nor will there be suff’ring and sorrow",
+      "No one there will shed a tear",
+      "Face a heartache or their fears",
+      "Only fervent joy and endless cheer",
+      "",
+      "The Lord Jesus will return... He will return",
+      "Meet His servants in the air... And we’ll be changed",
+      "So let us always observe",
+      "All His laws and holy words",
+      "And from plagues and damnation be spared"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #112 – KUNG ATING NAMAMASDAN",
+    "dhnId": "7gnFAhI56iuooLKrv406",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-12-02T00:02:19.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #112",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

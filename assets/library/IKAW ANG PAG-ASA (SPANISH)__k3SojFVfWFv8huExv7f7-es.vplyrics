@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PAG-ASA (SPANISH)",
+    "lines": [
+      "Al venir la fuerte lluvia y tempestad",
+      "solo Tu nombre Padre vamos a invocar",
+      "Nuestra lumbrera en la oscuridad",
+      "Tu amor a toda hora es nuestra defensa",
+      "",
+      "Con la luz que traes Tú se aleja la oscuridad",
+      "Tú eres nuestro Dios, nuestra esperanza",
+      "En Tu poder está nuestra confianza",
+      "Te serviremos mientras haya vida",
+      "",
+      "Y al llorar nos haces sonreír",
+      "en cada dificultad y dolores",
+      "Invocamos siempre Tu Santo nombre",
+      "Refugio sin igual Tú Eres siempre",
+      "",
+      "Con la luz que traes Tú se aleja la oscuridad",
+      "Tú eres nuestro Dios, nuestra esperanza",
+      "En Tu poder está nuestra confianza",
+      "Te serviremos mientras haya vida",
+      "",
+      "Aun si el mundo se acaba",
+      "Tú para siempre vas a estar",
+      "Confiamos en Tu promesa",
+      "el amor que permanece, Tú serás",
+      "",
+      "Con la luz que traes Tú se aleja la oscuridad",
+      "Tú eres nuestro Dios, nuestra esperanza",
+      "En Tu poder está nuestra confianza",
+      "Te serviremos mientras haya vida",
+      "",
+      "En dicha o en pena Padre Tú serás",
+      "en dolor y pesar En ti está la confianza",
+      "En nuestra vida no hay nadie más",
+      "Por siempre serás nuestra esperanza"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PAG-ASA",
+    "dhnId": "k3SojFVfWFv8huExv7f7",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-06T04:21:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ERES LA ESPERANZA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

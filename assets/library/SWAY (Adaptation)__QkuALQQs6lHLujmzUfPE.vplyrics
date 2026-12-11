@@ -1,0 +1,147 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SWAY (Adaptation)",
+    "lines": [
+      "T’wing sasapit ang pasalamat",
+      "Sa puso’y may galak",
+      "Ang kapighatian sa buhay",
+      "Agad napaparam",
+      "",
+      "Tanging araw ng kapatiran",
+      "Ating hinihintay",
+      "Maligayang magpaparangal",
+      "Sa Dios ni Abraham",
+      "",
+      "Salamat Amang mapagmahal",
+      "Buhay nami’t pag-asa’y Ikaw",
+      "Ikaw ang tiwala sa buhay",
+      "Tapat Kaibigan",
+      "",
+      "Ang samo sa ngalan ni Kristo",
+      "Alay tanggapin Mo",
+      "Maglilingkod ng buong puso",
+      "Pagsamba’y sa Iyo",
+      "",
+      "Salamat Amang mapagmahal",
+      "Buhay nami’t pag-asa’y Ikaw",
+      "Ikaw ang tiwala sa buhay",
+      "Tapat Kaibigan",
+      "",
+      "Ang samo sa ngalan ni Kristo",
+      "Alay tanggapin Mo",
+      "Maglilingkod ng buong puso",
+      "Pagsamba’y sa Iyo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SWAY (Adaptation)",
+    "dhnId": "QkuALQQs6lHLujmzUfPE",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-29T17:11:04.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SWAY",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "SWAY",
+      "(Adaptation)",
+      "",
+      "T’wing sasapit ang pasalamat",
+      "Sa puso’y may galak",
+      "Ang kapighatian sa buhay",
+      "Agad napaparam",
+      "",
+      "Tanging araw ng kapatiran",
+      "Ating hinihintay",
+      "Maligayang magpaparangal",
+      "Sa Dios ni Abraham",
+      "",
+      "Salamat Amang mapagmahal",
+      "Buhay nami’t pag-asa’y Ikaw",
+      "Ikaw ang tiwala sa buhay",
+      "Tapat Kaibigan",
+      "",
+      "Ang samo sa ngalan ni Kristo",
+      "Alay tanggapin Mo",
+      "Maglilingkod ng buong puso",
+      "Pagsamba’y sa Iyo",
+      "",
+      "Instrumental",
+      "",
+      "Salamat Amang mapagmahal",
+      "Buhay nami’t pag-asa’y Ikaw",
+      "Ikaw ang tiwala sa buhay",
+      "Tapat Kaibigan",
+      "",
+      "Ang samo sa ngalan ni Kristo",
+      "Alay tanggapin Mo",
+      "Maglilingkod ng buong puso",
+      "Pagsamba’y sa Iyo",
+      "",
+      "***",
+      ""
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

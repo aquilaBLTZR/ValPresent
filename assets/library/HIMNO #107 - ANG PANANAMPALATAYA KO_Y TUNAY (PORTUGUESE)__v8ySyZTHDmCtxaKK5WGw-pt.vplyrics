@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #107 - ANG PANANAMPALATAYA KO’Y TUNAY (PORTUGUESE)",
+    "lines": [
+      "VERDADEIRA E PURA É MINHA FÉ",
+      "",
+      "Pura e verdadeira é a minha fé",
+      "Na igreja de Deus honorável é",
+      "Cristo Jesus sempre é quem vai guiar",
+      "Ele a todos nós vai governar",
+      "",
+      "Pura... é a verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Igreja de Deus em nosso Cristo Jesus",
+      "Ela é coluna... base verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Então somente Nela confiemos",
+      "",
+      "A promessa de Deus para o fiel",
+      "É o Senhor Jesus que vai nos conceder",
+      "Sejam diligentes em permanecer",
+      "Que no fim iremos receber",
+      "",
+      "Pura... é a verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Igreja de Deus em nosso Cristo Jesus",
+      "Ela é coluna... base verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Então somente Nela confiemos",
+      "",
+      "Lancem o problema e preocupação",
+      "Sobre Deus e Seu Filho Unigênito",
+      "Contra os inimigos temos salvação",
+      "Se estiver alegre obedecendo",
+      "",
+      "Pura... é a verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Igreja de Deus em nosso Cristo Jesus",
+      "Ela é coluna... base verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Então somente Nela confiemos",
+      "",
+      "Como um homem tolo nós não sejamos",
+      "Que na areia sua casa edificou",
+      "Pois no evangelho nós nos baseamos",
+      "A Igreja que Cristo fundou",
+      "",
+      "Pura... é a verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Igreja de Deus em nosso Cristo Jesus",
+      "Ela é coluna... base verdadeira",
+      "é a verdadeira... é a verdadeira",
+      "Então somente Nela confiemos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #107 - ANG PANANAMPALATAYA KO’Y TUNAY",
+    "dhnId": "v8ySyZTHDmCtxaKK5WGw",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:13:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #107",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #099 – ANG PAGLAPIT KAY KRISTO (ENGLISH)",
+    "lines": [
+      "DRAWING NEAR TO CHRIST",
+      "",
+      "Whoever desires to draw near to Jesus",
+      "Study the holy commandment",
+      "Let us awake for the teachings to rule over us",
+      "We will receive His blessings",
+      "",
+      "In the Church of the Father and Son",
+      "Let us enter together",
+      "This is taught by the Bible",
+      "To attain happiness in Paradise",
+      "",
+      "Come, fellowmen, listen to the teachings",
+      "The Holy Scripture is our foundation",
+      "Saint Paul admonished to reject other teachings",
+      "To truly attain salvation",
+      "",
+      "In the Church of the Father and Son",
+      "Let us enter together",
+      "This is taught by the Bible",
+      "To attain happiness in Paradise",
+      "",
+      "On earth life will perish",
+      "Wisdom and honor are not the basis",
+      "Silver and riches will not save",
+      "But following Christ, the light and life",
+      "",
+      "In the Church of the Father and Son",
+      "Let us enter together",
+      "This is taught by the Bible",
+      "To attain happiness in Paradise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #099 – ANG PAGLAPIT KAY KRISTO",
+    "dhnId": "j9G4tK2UTmuTiik5gOjt",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-09-26T03:23:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #99",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KALESA (Adaptation of “Talusaling Polka”) (ENGLISH)",
+    "lines": [
+      "Once more, your called out ones",
+      "Are singing",
+      "We offer You praise,",
+      "We give You thanks",
+      "",
+      "And in our thanksgiving,",
+      "We plead",
+      "O Father, give us",
+      "Your blessings until the end",
+      "",
+      "Amidst all the sufferings and pain",
+      "Help us to endure",
+      "Clothe our hearts",
+      "With Your doctrines that purify",
+      "O Christ Jesus, our life,",
+      "Help us until our death",
+      "You are our Shepherd",
+      "Up to our grave",
+      "",
+      "And if ever we die in this world",
+      "Our only wish",
+      "Is to be in Your holy city, o Father",
+      "",
+      "Christ Jesus, way and life,",
+      "Our savior",
+      "The tower of hope",
+      "Of this wretched fate",
+      "Your singing servants",
+      "plead",
+      "Watch our steps",
+      "until the end",
+      "",
+      "And in our thanksgiving, We plead",
+      "O Father, give us Your blessings",
+      "until the end",
+      "",
+      "We are here (Christ Jesus, way and life)",
+      "Singing (Our savior)",
+      "O beloved (The tower of hope)",
+      "Jesus (Of this wretched fate)",
+      "Ease our sufferings (Your singing servants)",
+      "and pain (plead)",
+      "As we come before (Watch our steps)",
+      "Your holy presence (Until the end)",
+      "",
+      "And in our thanksgiving, We plead",
+      "O Father, give us Your blessings",
+      "until the end",
+      "",
+      "Christ Jesus, way and life (We are here)",
+      "Our savior (Singing)",
+      "The tower of hope (O beloved)",
+      "Of this wretched fate (Jesus)",
+      "Your singing servants (Ease our sufferings)",
+      "plead (and pain)",
+      "Watch our steps (As we come before)",
+      "Until the end (Your holy presence)",
+      "",
+      "Heal us as we come before Your holy presence",
+      "Heal us as we come before Your holy presence",
+      "Heal us as we come before Your holy presence"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KALESA (Adaptation of “Talusaling Polka”)",
+    "dhnId": "Z5ZP6U1P6h9gBVg70Qbv",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-23T00:00:00.000Z",
+    "modified": "2026-12-10T17:16:58.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KALESA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Talusaling Polka”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

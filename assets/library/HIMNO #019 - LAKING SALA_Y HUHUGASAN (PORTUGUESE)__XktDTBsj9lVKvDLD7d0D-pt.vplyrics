@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #019 - LAKING SALA’Y HUHUGASAN (PORTUGUESE)",
+    "lines": [
+      "LAVE OS NOSSOS PECADOS",
+      "",
+      "Lave os nossos pecados",
+      "Ó Jesus, a luz da vida",
+      "Por meio de Teu caro sangue",
+      "Que fluiu de Teu lado",
+      "",
+      "Tu és a nossa videira",
+      "Nós todos somos Teus ramos",
+      "És a rocha, nossa fundação",
+      "Escudo contra pecado",
+      "",
+      "No calvário, derramado",
+      "O Teu santo sangue fluiu",
+      "Foi do Teu lado, Jesus Cristo",
+      "Redenção dos pecados",
+      "",
+      "Todos nós, confiamos sim",
+      "Sermos realmente limpos",
+      "Através de Teu sangue puro",
+      "Nossas almas brilharão",
+      "",
+      "Nos purifique, ó Jesus",
+      "Redima nossos pecados",
+      "Agora voltamos para Ti",
+      "Servos que redimiste",
+      "",
+      "De meus pecados fui limpo",
+      "Ó meu Jesus, cuides de mim",
+      "Peço que me dirijas sempre",
+      "Até a eternidade",
+      "",
+      "Jesus rogo, que me laves",
+      "De todos os meus pecados",
+      "Em meu coração estou pronto",
+      "Para Te seguir, Cristo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #019 - LAKING SALA’Y HUHUGASAN",
+    "dhnId": "XktDTBsj9lVKvDLD7d0D",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:38:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #19",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "STORY OF MY LIFE (SPANISH)",
+    "lines": [
+      "Siento tu amor",
+      "es cada palpitar",
+      "Tus sendas pude ver",
+      "y cómo me guiaste",
+      "No puedo traer a mi mente",
+      "cuántas veces dolor te causé",
+      "mas nunca me dejaste",
+      "estás allí siempre",
+      "",
+      "Desde hoy hasta el fin de mi vida",
+      "quiero estar Contigo",
+      "y no dejarte jamás",
+      "No importa cómo Tú la escribes",
+      "No importa cómo Tú lo harás",
+      "Mi suerte, Te confío",
+      "Mi historia escríbela",
+      "",
+      "En mis batallas",
+      "Tus brazos me guardaban",
+      "En mis temblores",
+      "Tu mano me protege",
+      "Sentí el vigor dentro de mi ser",
+      "cuando caí me levantaste",
+      "ahora soy lo que soy",
+      "todo te debo a Ti",
+      "",
+      "Desde hoy hasta el fin de mi vida",
+      "quiero estar Contigo",
+      "y no dejarte jamás",
+      "No importa cómo Tú la escribes",
+      "No importa cómo Tú lo harás",
+      "Mi suerte, Te confío",
+      "Mi historia escríbela",
+      "",
+      "Desde hoy hasta el fin de mi vida",
+      "quiero estar Contigo",
+      "y no dejarte jamás",
+      "No importa cómo Tú la escribes",
+      "No importa cómo Tú lo harás",
+      "Mi suerte, Te confío",
+      "Mi historia escríbela"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "STORY OF MY LIFE",
+    "dhnId": "j09ZcatNsSuX7vvuvFkd",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-10-13T06:45:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MI HISTORIA ESCRÍBELA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #015 - KUNG SA KABUHAYA’Y NAGIGIYAGIS (SPANISH)",
+    "lines": [
+      "SI EN LA VIDA TIENES AFLICCIONES",
+      "",
+      "Si en la vida tienes aflicciones",
+      "todo el día asediado te sientes",
+      "tranquiliza tu corazón y mente",
+      "piensa que en el cielo premio tienes",
+      "",
+      "Las Escrituras debes leer",
+      "La ley de Jesús obedece",
+      "Es tu encargo mientras que vives",
+      "recuerda su gracia y sus bendiciones",
+      "",
+      "Si no puedes con tus pesadas cargas",
+      "a causa de multitud de angustias",
+      "recuerda al Creador, Dios Celestial",
+      "todas tus tristezas serán quitadas",
+      "",
+      "Las Escrituras debes leer",
+      "La ley de Jesús obedece",
+      "Es tu encargo mientras que vives",
+      "recuerda su gracia y sus bendiciones",
+      "",
+      "Si ahora tus amigos te odian",
+      "rechazándote, siempre te ultrajan",
+      "por estar en la Iglesia verdadera",
+      "El Señor Jesús será tu amigo leal",
+      "",
+      "Las Escrituras debes leer",
+      "La ley de Jesús obedece",
+      "Es tu encargo mientras que vives",
+      "recuerda su gracia y sus bendiciones"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #015 - KUNG SA KABUHAYA’Y NAGIGIYAGIS",
+    "dhnId": "erWqMUbCaoNFfb21EsPe",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:50:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #15",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

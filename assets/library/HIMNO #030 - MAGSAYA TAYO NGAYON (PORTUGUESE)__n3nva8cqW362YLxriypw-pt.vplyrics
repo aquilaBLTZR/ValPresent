@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #030 - MAGSAYA TAYO NGAYON (PORTUGUESE)",
+    "lines": [
+      "ALEGREMO-NOS AGORA",
+      "",
+      "Alegremo-nos agora",
+      "Vamos juntos adorar",
+      "Cantaremos com amor",
+      "Para o nosso Senhor",
+      "",
+      "Cantaremos… ao Senhor",
+      "Todos nós… com louvor",
+      "Vamos lá... vamos lá",
+      "Regozijar... jubilar",
+      "A Deus... a Deus",
+      "E o nosso Salvador",
+      "Amamos com o primor",
+      "",
+      "Venham todos ser felizes",
+      "E agradecer a Deus",
+      "Recebemos salvação",
+      "Libertados da aflição",
+      "",
+      "Cantaremos… ao Senhor",
+      "Todos nós… com louvor",
+      "Vamos lá... vamos lá",
+      "Regozijar... jubilar",
+      "A Deus... a Deus",
+      "E o nosso Salvador",
+      "Amamos com o primor",
+      "",
+      "Vamos orar, meus irmãos",
+      "Ao Pai que está nos céus",
+      "Confessando os pecados",
+      "Nós seremos revestidos!",
+      "",
+      "Cantaremos… ao Senhor",
+      "Todos nós… com louvor",
+      "Vamos lá... vamos lá",
+      "Regozijar... jubilar",
+      "A Deus... a Deus",
+      "E o nosso Salvador",
+      "Amamos com o primor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #030 - MAGSAYA TAYO NGAYON",
+    "dhnId": "n3nva8cqW362YLxriypw",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-10T08:01:23.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #30",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

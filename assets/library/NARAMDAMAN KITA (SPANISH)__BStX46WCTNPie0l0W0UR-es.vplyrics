@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARAMDAMAN KITA (SPANISH)",
+    "lines": [
+      "Bendito soy por participar",
+      "en el Pueblo de Dios, ¡qué maravilla!",
+      "El amor fraternal presente está",
+      "sello es de Dios que nos distinguirá",
+      "",
+      "Evidentes son las buenas obras",
+      "en cualquier lugar donde está la hermandad",
+      "Inevitable es para mi alma",
+      "este consuelo que no puedo expresar",
+      "",
+      "El gozo no lo puedo explicar",
+      "esta sensación que no sé precisar",
+      "cuando mis lágrimas caen de alegría",
+      "Gracias a Ti Padre Celestial",
+      "",
+      "Al dar al prójimo algo de beber",
+      "y cada vez que le damos de comer",
+      "las buenas obras no van a olvidarse",
+      "por nuestro Dios, piadoso Padre",
+      "",
+      "Aunque tendrás dolor y tristeza",
+      "En tu interior siempre habrá paz",
+      "La alegría y gozo sentirás",
+      "algo que este mundo no puede igualar",
+      "",
+      "El gozo no lo puedo explicar",
+      "esta sensación que no sé precisar",
+      "cuando mis lágrimas caen de alegría",
+      "A Ti Padre, te doy las gracias",
+      "",
+      "Te doy gracias ¡Oh! Dios con toda mi alma",
+      "sentí una fe que es auténtica",
+      "senti en mí plena esperanza",
+      "Tu amor Dios Padre Celestial",
+      "Gracias ¡Oh! Jesus Te sentí en mi vida",
+      "",
+      "Te sentí en mi vida"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NARAMDAMAN KITA",
+    "dhnId": "BStX46WCTNPie0l0W0UR",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-10T00:00:00.000Z",
+    "modified": "2026-08-18T09:16:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TE SENTÍ EN NI VIDA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Sonny Catan",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

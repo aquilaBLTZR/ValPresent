@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #079 – SA PAGLAGANAP NG KASAMAAN (ENGLISH)",
+    "lines": [
+      "AS GROSS DARKNESS ENVELOPS",
+      "",
+      "As gross darkness envelops the whole world",
+      "Rampant wicked works and evil words",
+      "Many people resign to spend their lives",
+      "Midst all kinds of temptations, sins, and lies",
+      "",
+      "Oh brother dear... Oh brother dear",
+      "proclaim with pride... proclaim with pride",
+      "The Gospel pure... the Gospel pure",
+      "of Jesus Christ... of Jesus Christ",
+      "Redeeming all from sins in life",
+      "His words of love and light",
+      "",
+      "Let’s march on and keep waving our banner",
+      "Though some may mock us, be not deterred",
+      "Herald Jesus’ words and His commands",
+      "Unto all so they’ll hear and understand",
+      "",
+      "Oh brother dear... Oh brother dear",
+      "proclaim with pride... proclaim with pride",
+      "The Gospel pure... the Gospel pure",
+      "of Jesus Christ... of Jesus Christ",
+      "Redeeming all from sins in life",
+      "His words of love and light",
+      "",
+      "Brethren dear, take heart and be of good cheer",
+      "The return of Jesus is drawing near",
+      "Strait is His gate and narrow is His way",
+      "Enter now, be not hindered come what may",
+      "",
+      "Oh brother dear... Oh brother dear",
+      "proclaim with pride... proclaim with pride",
+      "The Gospel pure... the Gospel pure",
+      "of Jesus Christ... of Jesus Christ",
+      "Redeeming all from sins in life",
+      "His words of love and light",
+      "",
+      "On forgiveness, redemption, and mercy",
+      "Rest our salvation eternally",
+      "God prepared in His heaven a surprise",
+      "For all who will receive His sound advice",
+      "",
+      "Oh brother dear... Oh brother dear",
+      "proclaim with pride... proclaim with pride",
+      "The Gospel pure... the Gospel pure",
+      "of Jesus Christ... of Jesus Christ",
+      "Redeeming all from sins in life",
+      "His words of love and light"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #079 – SA PAGLAGANAP NG KASAMAAN",
+    "dhnId": "ydMTpEhhnQjjGYHs4x2o",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-08-25T11:49:33.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #79",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

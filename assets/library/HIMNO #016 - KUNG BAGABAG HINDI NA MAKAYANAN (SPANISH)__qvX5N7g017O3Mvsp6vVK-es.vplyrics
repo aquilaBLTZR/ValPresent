@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #016 - KUNG BAGABAG HINDI NA MAKAYANAN (SPANISH)",
+    "lines": [
+      "CUANDO LOS PROBLEMAS NO SE SOPORTAN MÁS",
+      "",
+      "Cuando los problemas no se soportan más",
+      "Por la fuerza de pecado que engaña",
+      "Siempre recuerda a Dios el gran Creador",
+      "Él está dispuesto para ayudarte",
+      "",
+      "Si obedeces, si a Él sigues",
+      "El Señor sanará a cualquier hombre",
+      "Si obedeces, si a Él sigues",
+      "Jesús siempre está listo para ayudarte",
+      "",
+      "Si confías y te acercas a Él",
+      "Solo puedes esperar recibir gracia",
+      "El que lo niega no es digno de compasión",
+      "Llevará su vida solo a la perdición",
+      "",
+      "Só obedecer, Só a Ele seguir",
+      "a qualquer homem O Senhor pode curar",
+      "Só obedecer, Só a Ele seguir",
+      "Jesus sim está disposto, para te ajudar",
+      "",
+      "Si dejas atrás los placeres mundanos",
+      "Y verdaderamente sigues a Jesús",
+      "Espera obtener todas Sus promesas",
+      "Aquí y en la vida por venir, oh Dios",
+      "",
+      "Só obedecer, Só a Ele seguir",
+      "a qualquer homem O Senhor pode curar",
+      "Só obedecer, Só a Ele seguir",
+      "Jesus sim está disposto, para te ajudar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #016 - KUNG BAGABAG HINDI NA MAKAYANAN",
+    "dhnId": "qvX5N7g017O3Mvsp6vVK",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:53:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #16",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

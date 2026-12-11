@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PLEASE, MR. POSTMAN (Adaptation) (ENGLISH)",
+    "lines": [
+      "Thank You for Your lovely letter of love",
+      "Beyond compare is Your love from above",
+      "",
+      "Written in Your heaven, Lord",
+      "Before (You kept it and it was safely store)",
+      "Your love is evermore (It reached us in distant shores)",
+      "And now (We feel it in our heart, mind and soul)",
+      "",
+      "And no treasure on this earth",
+      "Even comes close to the worth",
+      "Of the peace of heart and mind",
+      "Coming from the letter of love divine",
+      "",
+      "I read the letter unlike any other",
+      "Bringing joy and laughter",
+      "Unto my heart and to my soul too",
+      "Always giving hope that’s fervent and true",
+      "",
+      "This is the Bible (Written in Your heaven, Lord)",
+      "Before (You kept it and it was safely store)",
+      "Your love is evermore (It reached us in distant shores)",
+      "And now (We feel it in our heart, mind and soul)",
+      "",
+      "I read the letter unlike any other",
+      "Bringing joy and laughter",
+      "Unto my heart and to my soul too",
+      "Always giving hope that’s fervent and true",
+      "",
+      "This is the Bible (Written in Your heaven, Lord)",
+      "Before (You kept it and it was safely store)",
+      "Your love is evermore (It reached us in distant shores)",
+      "And now (We feel it in our heart, mind and soul)",
+      "",
+      "This is the Bible (Written in Your heaven, Lord)",
+      "Before (You kept it and it was safely store)",
+      "Your love is evermore (It reached us in distant shores)",
+      "And now (We feel it in our heart, mind and soul)",
+      "",
+      "This is the Bible (Written in Your heaven, Lord)",
+      "Before (You kept it and it was safely store)",
+      "Your love is evermore (It reached us in distant shores)",
+      "And now (We feel it in our heart, mind and soul)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PLEASE, MR. POSTMAN (Adaptation)",
+    "dhnId": "HxidePbQyauEtPsaKlVC",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-06T03:24:49.000Z",
+    "modified": "2026-11-21T07:11:29.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PLEASE, MR. POSTMAN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 25,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

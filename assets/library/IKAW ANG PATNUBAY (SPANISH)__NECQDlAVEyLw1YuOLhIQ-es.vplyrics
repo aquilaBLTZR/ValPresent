@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PATNUBAY (SPANISH)",
+    "lines": [
+      "Desde que Te he conocido",
+      "Jesús, cambiaste mi vida",
+      "Fuiste la buena razón",
+      "Por la cual aprendí amar",
+      "",
+      "Aprendimos Tu mandamiento",
+      "El cua en nuestro ser entró",
+      "La transgresión fue quitada",
+      "Renovadas las almas",
+      "",
+      "Ahora estamos listos Tus siervos",
+      "Venimos a cumplir Tu voluntad, oh Dios",
+      "De corazón me comprometo",
+      "A seguir Tu deseo",
+      "",
+      "Eres nuestra guía en esta vida",
+      "Tenemos Tus palabras y doctrinas puras",
+      "Deseo estar allí en Tu santa ciudad",
+      "Te gloriaremos siempre",
+      "Hasta la eternidad",
+      "",
+      "Deseo estar allí en Tu santa ciudad",
+      "Te gloriaremos siempre",
+      "Hasta la eternidad",
+      "",
+      "Amén"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PATNUBAY",
+    "dhnId": "NECQDlAVEyLw1YuOLhIQ",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-22T15:00:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ERES NUESTRA GUÍA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 23,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #106 - SA ATING PAGLAKAD",
+    "lines": [
+      "SA ATING PAGLAKAD",
+      "",
+      "Tayo’y sumunod tayo ay lumakad",
+      "Landas na mat’wid nang hindi malinsad",
+      "Ingatan ang kilos at paglakad",
+      "Lakasan ang loob nang marating agad",
+      "",
+      "H’wag tayong lilingon sa pinagdaanan",
+      "Baka matisod sa ating paghakbang",
+      "Mata’y ititig sa nilalakaran",
+      "Tinik ay nagkalat baka mayapakan",
+      "",
+      "Ang salang dati na nakabibigat",
+      "Ibisin natin sa ating paglakad",
+      "Nang tamuhin ang pinapangarap",
+      "Doo’y walang lungkot, doo’y walang hirap",
+      "",
+      "Sa Bayan ng Dios lubhang maligaya",
+      "Ang kamatayan doo’y napawi na",
+      "Bagabag at sakit at pangamba",
+      "Pinawi ng lahat ng Dios na Ama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #106 - SA ATING PAGLAKAD",
+    "dhnId": "90l0v0DMhtXyHaCPQIOB",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-12-11T13:10:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #106",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "HIMNO #106",
+      "SA ATING PAGLAKAD",
+      "",
+      "I",
+      "Tayo’y sumunod tayo ay lumakad",
+      "Landas na mat’wid nang hindi malinsad",
+      "Ingatan ang kilos at paglakad",
+      "Lakasan ang loob nang marating agad",
+      "",
+      "II",
+      "H’wag tayong lilingon sa pinagdaanan",
+      "Baka matisod sa ating paghakbang",
+      "Mata’y ititig sa nilalakaran",
+      "Tinik ay nagkalat baka mayapakan",
+      "",
+      "III",
+      "Ang salang dati na nakabibigat",
+      "Ibisin natin sa ating paglakad",
+      "Nang tamuhin ang pinapangarap",
+      "Doo’y walang lungkot, doo’y walang hirap",
+      "",
+      "IV",
+      "Sa Bayan ng Dios lubhang maligaya",
+      "Ang kamatayan doo’y napawi na",
+      "Bagabag at sakit at pangamba",
+      "Pinawi ng lahat ng Dios na Ama",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

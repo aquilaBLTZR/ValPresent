@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #114 – SA MALAWAK NA DAWAG (ENGLISH)",
+    "lines": [
+      "MIDST THE THORNY, TROUBLED WORLD",
+      "",
+      "In the thorny, troubled world where we live, we all can see",
+      "Widespread sorrow, hardship, and uncertainty",
+      "All these we endure and fight as we face them day and night",
+      "But Jesus is now my shelter and my might",
+      "",
+      "Let us draw near unto Him, heed His sweet voice fervently",
+      "Jesus is the Savior of all who’ll follow faithfully",
+      "Listen now to let His call enter your heart and behold",
+      "You will become His disciple in His fold",
+      "",
+      "Midst the swelling wave of sin and transgressions left and right",
+      "I feel troubled in my soul each day and night",
+      "With a weary heart and mind from vices I left behind",
+      "Now Jesus is my soul’s shepherd and my guide",
+      "",
+      "Let us draw near unto Him, heed His sweet voice fervently",
+      "Jesus is the Savior of all who’ll follow faithfully",
+      "Listen now to let His call enter your heart and behold",
+      "You will become His disciple in His fold",
+      "",
+      "Jesus is my Savior great, the Strong Rock of my true faith",
+      "That destroys evil and all its forms and ways",
+      "My Pastor is Jesus Christ, in my weakness, He’s my might",
+      "In temptations strong, He’ll help me win the fight",
+      "",
+      "Let us draw near unto Him, heed His sweet voice fervently",
+      "Jesus is the Savior of all who’ll follow faithfully",
+      "Listen now to let His call enter your heart and behold",
+      "You will become His disciple in His fold"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #114 – SA MALAWAK NA DAWAG",
+    "dhnId": "Fh08zmArbCnCjc15PQ10",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-09-02T12:19:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #114",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

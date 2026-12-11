@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #120 – PAGPAPASALAMAT (ENGLISH)",
+    "lines": [
+      "THANKSGIVING",
+      "",
+      "We are all rejoicing",
+      "Offering thanksgiving",
+      "And once more gathering",
+      "With joy and much cheering",
+      "Together, let us sing",
+      "Our love unending",
+      "With this new song of praise",
+      "Till the end of our days",
+      "",
+      "From our hearts, let us sing... From our hearts let us sing",
+      "With grace and rejoicing... with grace and rejoicing",
+      "To God our Father dear... to God our Father dear",
+      "Whose sincere love and care... whose sincere love and care",
+      "Ever beyond compare... ever beyond compare",
+      "Who had gathered us all... who had gathered us all",
+      "And saved our humble souls",
+      "From troubles great and small",
+      "",
+      "We who were saved by grace",
+      "From troubles that we face",
+      "Let us always give praise",
+      "And give thanks all our days",
+      "The Church of God saved us",
+      "Through our Lord Jesus",
+      "Remain faithful and true",
+      "Until our lives are through",
+      "",
+      "From our hearts, let us sing... From our hearts let us sing",
+      "With grace and rejoicing... with grace and rejoicing",
+      "To God our Father dear... to God our Father dear",
+      "Whose sincere love and care... whose sincere love and care",
+      "Ever beyond compare... ever beyond compare",
+      "Who had gathered us all... who had gathered us all",
+      "And saved our humble souls",
+      "From troubles great and small"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #120 – PAGPAPASALAMAT",
+    "dhnId": "pldGwps7ycgQL7e1CPQb",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:21:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #120",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

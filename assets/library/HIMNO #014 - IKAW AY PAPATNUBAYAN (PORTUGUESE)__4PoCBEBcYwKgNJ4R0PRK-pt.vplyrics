@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #014 - IKAW AY PAPATNUBAYAN (PORTUGUESE)",
+    "lines": [
+      "O SENHOR VAI CONDUZIR VOCÊ",
+      "",
+      "O Senhor vai conduzir você",
+      "Como andar no seu viver",
+      "Se aceitar a doutrina",
+      "Sua vida será eterna",
+      "",
+      "Só esta é a doutrina(de Jesus)",
+      "Nela não há mácula (em Jesus)",
+      "Se guardar terá salvação (salvação)",
+      "Na doutrina de Jesus",
+      "",
+      "Aflição não vai te derrubar",
+      "Se Jesus te acompanhar",
+      "Na sua vida terá paz",
+      "Com Jesus no caminhar",
+      "",
+      "Só esta é a doutrina(de Jesus)",
+      "Nela não há mácula (em Jesus)",
+      "Se guardar terá salvação (salvação)",
+      "Na doutrina de Jesus",
+      "",
+      "Vai ser eterna sua vida",
+      "Se seguires a Jesus",
+      "O céu enfim alcançará",
+      "Se aceitares a Jesus",
+      "",
+      "Só esta é a doutrina(de Jesus)",
+      "Nela não há mácula (em Jesus)",
+      "Se guardar terá salvação (salvação)",
+      "Na doutrina de Jesus"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #014 - IKAW AY PAPATNUBAYAN",
+    "dhnId": "4PoCBEBcYwKgNJ4R0PRK",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:32:10.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #14",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

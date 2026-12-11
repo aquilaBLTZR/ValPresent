@@ -1,0 +1,140 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILA KA",
+    "lines": [
+      "Bawat bukang liwayway na aking nasilayan",
+      "Huni ng mga ibong tila nag-aawitan",
+      "Ang pagsikat ng araw at pagbuhos ng ulan",
+      "Nagpapatunay ng Iyong pagmamahal",
+      "",
+      "Muli’t muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal ang Ngalan Mo, dakila Ka, Oh Ama namin",
+      "",
+      "Kislap ng mga bituin na ’di ko mabilang",
+      "Nagsasabing Ikaw ay dakilang Manlalalang",
+      "Kung ako’y narito, may buhay, kalakasan",
+      "Ito ay dahil sa Iyong kabutihan",
+      "",
+      "Muli’t muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal ang Ngalan Mo, dakila Ka",
+      "",
+      "Dakila Ka",
+      "",
+      "Muli’t muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "",
+      "Banal, banal, banal,",
+      "Banal ang ngalan Mo",
+      "Ikaw ang ngayon at darating",
+      "Dakila Ka, Oh Ama namin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILA KA",
+    "dhnId": "EQ6QQ07HT4iLAJ7NItQ6",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:56:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DAKILA KA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "DAKILA KA",
+      "",
+      "I",
+      "Bawat bukang liwayway na aking nasilayan",
+      "Huni ng mga ibong tila nag-aawitan",
+      "Ang pagsikat ng araw at pagbuhos ng ulan",
+      "Nagpapatunay ng Iyong pagmamahal",
+      "",
+      "CHORUS",
+      "Muli’t muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal ang Ngalan Mo, dakila Ka, Oh Ama namin",
+      "",
+      "II",
+      "Kislap ng mga bituin na ’di ko mabilang",
+      "Nagsasabing Ikaw ay dakilang Manlalalang",
+      "Kung ako’y narito, may buhay, kalakasan",
+      "Ito ay dahil sa Iyong kabutihan",
+      "",
+      "CHORUS",
+      "Muli’t muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "Banal ang Ngalan Mo, dakila Ka",
+      "Dakila Ka",
+      "",
+      "CHORUS",
+      "Muli’t muli Kitang pupurihin",
+      "Walang hanggang Kitang sasambahin",
+      "Hanggang sa langit aking aawitin",
+      "",
+      "CODA",
+      "Banal, banal, banal,",
+      "Banal ang ngalan Mo",
+      "Ikaw ang ngayon at darating",
+      "Dakila Ka, Oh Ama namin",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

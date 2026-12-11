@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TO YOU I GIVE MYSELF (SPANISH)",
+    "lines": [
+      "A Ti me entrego y me someto",
+      "Porque no soy nada sin Tu amor",
+      "Soy lo mejor solo cuando estamos juntos",
+      "No puedo hacerlo sin Ti, oh Dios",
+      "",
+      "En tiempos de dolor y miseria",
+      "Cuando parece que no aguanto más",
+      "No hay nadie más a quien pueda llamar",
+      "Tú has sido siempre mi armadura",
+      "",
+      "No hay nada que pueda ofrecerte, oh Dios",
+      "Yo vivo y brillo por Ti, oh Padre",
+      "A donde sea, llévame contigo",
+      "Yo Te seguiré ayúdame",
+      "",
+      "Llegó la hora de seguir andando",
+      "y llevar mi cruz, sin duda alguna",
+      "Debi ser lo que quieras, fuerte y aferrado",
+      "Y hazme una mejor personal",
+      "",
+      "En tiempos de dolor y miseria",
+      "Cuando parece que no aguanto más",
+      "No hay nadie más a quien pueda llamar",
+      "Tú has sido siempre mi armadura",
+      "",
+      "No hay nada que pueda ofrecerte, oh Dios",
+      "Yo vivo y brillo por Ti, oh Padre",
+      "A donde sea, llévame contigo",
+      "Yo Te seguiré ayúdame",
+      "",
+      "No hay nada que pueda ofrecerte, oh Dios",
+      "Yo vivo y brillo por Ti, oh Padre",
+      "A donde sea, llévame contigo",
+      "Yo Te seguiré,",
+      "",
+      "Yo Te seguiré, ayúdame"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TO YOU I GIVE MYSELF",
+    "dhnId": "P3Ij0yTX0nnKLlLTIcMl",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-08-18T07:38:23.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "A TI ME ENTREGO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

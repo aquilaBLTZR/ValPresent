@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ABBA, AMA",
+    "lines": [
+      "Panginoon, Ikaw ang buhay ko",
+      "Sa piling Mo'y hindi mabibigo",
+      "Ang pangako Mong ‘di maglililo",
+      "Sa tuwina'y pag-asa ng puso",
+      "",
+      "Kapag puso'y mayro'ng sigaw",
+      "Hanap ko ay laging Ikaw",
+      "Ama, Ikaw ang kanlungan",
+      "",
+      "Dukha man ng sanglibutan",
+      "Nilalait sa ‘Yong ngalan",
+      "Bukas nama'y bibihisan",
+      "",
+      "Abba, Ama, ang sigaw nitong puso",
+      "Hinahamak, inuusig sa mundo",
+      "Ngunit may pag-asa sa pagkupkop Mo",
+      "Ang pag-ibig ko'y laan lamang sa 'Yo",
+      "",
+      "Kailanma't sa aki'y mayro'ng lumbay",
+      "Sa puso ko Ikaw ang S'yang gabay",
+      "Bawat saglit, ligaya ay Ikaw",
+      "Magtitiis, makita Ka lamang",
+      "",
+      "Kapag puso'y mayro'ng sigaw",
+      "Hanap ko ay laging Ikaw",
+      "Ama, Ikaw ang kanlungan",
+      "",
+      "Dukha man ng sanglibutan",
+      "Nilalait sa ‘Yong ngalan",
+      "Bukas nama'y bibihisan",
+      "",
+      "Abba, Ama, ang sigaw nitong puso",
+      "Hinahamak, inuusig sa mundo",
+      "Ngunit may pag-asa sa pagkupkop Mo",
+      "Ang pag-ibig ko'y laan lamang sa 'Yo",
+      "",
+      "Mahirap man itong buhay, maglilingkod sa 'Yo",
+      "Pagpupuri't pagl'walhati, iaalay sa 'Yo",
+      "",
+      "Abba, Ama, ang sigaw nitong puso",
+      "Hinahamak, inuusig sa mundo",
+      "Ngunit may pag-asa sa pagkupkop Mo",
+      "Ang pag-ibig ko'y laan lamang sa ‘Yo",
+      "",
+      "Ngunit may pag-asa sa pagkupkop Mo",
+      "Ang pag-ibig ko'y laan lamang sa 'Yo",
+      "Ang pag-ibig ko'y laan lamang sa 'Yo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ABBA, AMA",
+    "dhnId": "b70HjN24zmR6SlJsnyHq",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ABBA, AMA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

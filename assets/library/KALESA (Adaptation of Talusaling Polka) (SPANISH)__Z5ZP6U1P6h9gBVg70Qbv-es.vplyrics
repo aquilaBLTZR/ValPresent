@@ -1,0 +1,133 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KALESA (Adaptation of “Talusaling Polka”) (SPANISH)",
+    "lines": [
+      "Ofrecemos las alabanzas",
+      "Por estar en Tu Iglesia",
+      "Proclamamos Tu gloria",
+      "Te damos acción de gracias",
+      "",
+      "Y en la acción de gracias",
+      "Oye nuestra súplica",
+      "Padre por favor conceda",
+      "Las gracias inmensas",
+      "",
+      "En medio de los dolores",
+      "Ayúdanos a resistir",
+      "Tú nos has de revestir",
+      "Seremos nuevos seres",
+      "Cristo Jesús nuestra vida",
+      "Guíanos hasta el final",
+      "Pastóreanos en la senda",
+      "Mientras que haya vida",
+      "",
+      "Cuando nos lleves a Tu presencia",
+      "Nuestra súplica es esta",
+      "Oh Padre recíbenos en Tu cuidad santa",
+      "",
+      "Cristo Jesús nuestra vida,",
+      "Tú nos salvarás",
+      "Eres la esperanza",
+      "En esta tierra",
+      "Escúchanos y concede",
+      "Nuestra súplica",
+      "Protege nuestros pasos siempre",
+      "Hasta el final",
+      "",
+      "Rogamos que aceptes nuestra acción de gracias",
+      "Nuestro Señor Jesús por favor recíbela",
+      "A Ti es ofrecida",
+      "",
+      "Te honramos (Cristo Jesús nuestra vida,)",
+      "Con canciones (Tú nos salvarás)",
+      "Oh Jesús nuestro (Eres la esperanza)",
+      "Nuestro Amado (En esta tierra)",
+      "Líbranos de (Escúchanos y concede)",
+      "Los dolores (Nuestra súplica)",
+      "Al acercanos (tege nuestros pasos)",
+      "A Ti (siempre hasta el final)",
+      "",
+      "Rogamos que aceptes nuestra acción de gracias",
+      "Nuestro Señor Jesús por favor recíbela",
+      "A Ti es ofrecida",
+      "",
+      "Cristo Jesús nuestra vida, (Te honramos)",
+      "Tú nos salvarás (Con canciones)",
+      "Eres la esperanza (Oh Jesús nuestro)",
+      "En esta tierra (Nuestro Amado)",
+      "Escúchanos y concede (Libranos de)",
+      "Nuestra súplica (Los dolores)",
+      "tege nuestros pasos (Al acercanos)",
+      "siempre hasta el final (A Ti)",
+      "",
+      "Al acercanos a Ti",
+      "Al acercanos a Ti",
+      "Al acercanos a Ti"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KALESA (Adaptation of “Talusaling Polka”)",
+    "dhnId": "Z5ZP6U1P6h9gBVg70Qbv",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-23T00:00:00.000Z",
+    "modified": "2026-12-10T17:16:58.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KALESA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Talusaling Polka”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

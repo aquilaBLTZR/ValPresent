@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #110 – DARATING ANG ARAW (PORTUGUESE)",
+    "lines": [
+      "O DIA CHEGARÁ",
+      "",
+      "Esse dia é inevitável logo chegará",
+      "Desde o Oriente aparecerá",
+      "E até no Ocidente todo olho O verá",
+      "Cristo é a intensa luz que brilhará",
+      "",
+      "Chegará Nosso Senhor...",
+      "(chegará Ele virá e julgará)",
+      "Chegará Nosso Senhor...",
+      "(chegará Ele virá e julgará)",
+      "Chegará Nosso Senhor...",
+      "(chegará)",
+      "O Senhor Jesus virá e julgará!",
+      "",
+      "A trombeta vai soar e mortos ressuscitarão",
+      "E enfim o tribunal enfrentarão",
+      "Recompensa de suas obras",
+      "Pois feliz será aquele que vencer",
+      "",
+      "Chegará Nosso Senhor...",
+      "(chegará Ele virá e julgará)",
+      "Chegará Nosso Senhor...",
+      "(chegará Ele virá e julgará)",
+      "Chegará Nosso Senhor...",
+      "(chegará)",
+      "O Senhor Jesus virá e julgará!",
+      "",
+      "Vamos todos com esforço carregar a nossa cruz",
+      "Que a esperança possa ser a nossa luz",
+      "Persevere pra ficar entre a família dos cristãos",
+      "Para não sofrer eterna perdição.",
+      "",
+      "Chegará Nosso Senhor...",
+      "(chegará Ele virá e julgará)",
+      "Chegará Nosso Senhor...",
+      "(chegará Ele virá e julgará)",
+      "Chegará Nosso Senhor...",
+      "(chegará)",
+      "O Senhor Jesus virá e julgará!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #110 – DARATING ANG ARAW",
+    "dhnId": "IH52NOJFfkVLfYmbXuO3",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-11-25T00:00:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #110",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGULANG SA PANGINOON (ENGLISH)",
+    "lines": [
+      "You worry time and time again",
+      "So I wouldn’t be anxious then",
+      "You always watch over me",
+      "When I’m ill, you comfort me",
+      "",
+      "You always save that I",
+      "May have something to get by",
+      "You work so diligently",
+      "So I’ll be saved eternally",
+      "",
+      "I promise I’ll remember each time",
+      "Here in my heart and my mind",
+      "All of your sayings and words",
+      "And all your good and holy works",
+      "",
+      "Praise the Maker of all",
+      "The God my parents adore",
+      "And I thank God evermore",
+      "For my parents in the Lord",
+      "",
+      "You always give with delight",
+      "And you serve as my guide",
+      "You always have sleepless nights",
+      "Whenever my fever is high",
+      "",
+      "Your eyes always have tears",
+      "That I may have some cheer",
+      "You bear much hardship and strain",
+      "So I’ll have comfort to gain",
+      "",
+      "I promise I’ll remember each time",
+      "Here in my heart and my mind",
+      "All of your sayings and words",
+      "And all your good and holy works",
+      "",
+      "Praise the Maker of all",
+      "The God my parents adore",
+      "And I thank God evermore",
+      "For my parents in the Lord",
+      "",
+      "Praise the Maker of all",
+      "The God my parents adore",
+      "And I thank God evermore",
+      "For my parents in the Lord"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGULANG SA PANGINOON",
+    "dhnId": "kMUaaQegxgfxawyY94CJ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-22T14:20:57.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PARENTS IN THE LORD",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

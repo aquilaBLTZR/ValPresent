@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #075 – HULA NG DIOS SA KASULATAN (SPANISH)",
+    "lines": [
+      "PROFECÍA EN LA ESCRITURA",
+      "",
+      "Dios ha dicho en la escritura",
+      "Este mundo se va a acabar",
+      "El cielo y la tierra pasarán",
+      "Las palabras de dios se cumplirán",
+      "",
+      "Proclama la... proclama la advertencia",
+      "A los jóvenes y a los demás",
+      "Al hombre que no le importa",
+      "Para librarse de la miseria",
+      "",
+      "La profecía que se cumplirá",
+      "El conocimiento se aumentará",
+      "Muchos correrán de aquí para allá",
+      "En la tierra, en el cielo y en el mar",
+      "",
+      "Proclama la... proclama la advertencia",
+      "A los jóvenes y a los demás",
+      "Al hombre que no le importa",
+      "Para librarse de la miseria",
+      "",
+      "La conducta del ser humano",
+      "Adicto al placer y a los vicios",
+      "Se volverán tercos los hijos",
+      "A sus padres están desobedeciendo",
+      "",
+      "Proclama la... proclama la advertencia",
+      "A los jóvenes y a los demás",
+      "Al hombre que no le importa",
+      "Para librarse de la miseria",
+      "",
+      "Tendrán muchos impedimentos",
+      "Para no obedecer a Jesús",
+      "Serán codiciosos de dinero",
+      "La única razón para olvidar a Dios",
+      "",
+      "Proclama la... proclama la advertencia",
+      "A los jóvenes y a los demás",
+      "Al hombre que no le importa",
+      "Para librarse de la miseria",
+      "",
+      "Entonces ven, acerquémonos a Dios",
+      "Su oveja que se ha descarriado",
+      "Arrepiéntete de tus pecados",
+      "Para alcanzar la vida de Dios de amor",
+      "",
+      "Proclama la... proclama la advertencia",
+      "A los jóvenes y a los demás",
+      "Al hombre que no le importa",
+      "Para librarse de la miseria"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #075 – HULA NG DIOS SA KASULATAN",
+    "dhnId": "yJRt0MDWuSuZHw5I7261",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T04:18:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #75",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

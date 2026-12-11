@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG HANGGANG BUHAY (PORTUGUESE)",
+    "lines": [
+      "Tu és, ó Pai, a nossa fundação",
+      "O nosso escudo é Tua compaixão",
+      "O Teu santo cuidado direciona",
+      "No caminho da vida eterna",
+      "",
+      "Somente Tu, ó Pai Amado",
+      "És nossa esperança e vigor",
+      "Com Tua ajuda nós somos capazes",
+      "De perseverar em nossas dores",
+      "",
+      "Na Igreja de Deus fomos chamados",
+      "Cristo é a cabeça que nos conduz",
+      "O povo que irá prevalecer sobre o mal",
+      "Nós vamos alcançar a vida sem final",
+      "",
+      "Agradecemos por ter nos escolhido",
+      "O nosso coração está limpo",
+      "Nascidos novamente no batismo",
+      "Nosso modo de viver agora é nova",
+      "",
+      "Na Igreja de Deus fomos chamados",
+      "Cristo é a cabeça que nos conduz",
+      "O povo que irá prevalecer sobre o mal",
+      "Nós vamos alcançar a vida sem final",
+      "",
+      "A Ti ó Pai",
+      "toda honra e toda glória",
+      "",
+      "Na Igreja de Deus fomos chamados",
+      "Cristo é a cabeça que nos conduz",
+      "O povo que irá prevalecer sobre o mal",
+      "Nós vamos alcançar a vida sem final",
+      "",
+      "Louvores ao Pai eternamente"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALANG HANGGANG BUHAY",
+    "dhnId": "RFabTRYjQKbxmy1pZggf",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-08-09T17:26:22.000Z",
+    "modified": "2026-08-20T03:18:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "VIDA ETERNA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

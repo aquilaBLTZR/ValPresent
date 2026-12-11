@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-IBIG (HANGGANG MAYRO’NG TINIG) (PORTUGUESE)",
+    "lines": [
+      "A Ti, eu vou cantar",
+      "Enquanto voz tiver",
+      "A Ti, ó Santo Pai canções oferecer",
+      "Quando tudo se acabar",
+      "No céu também eu vou oferecer",
+      "Ao Pai, eternamente, a canção de amor",
+      "",
+      "Continuarei a Te servir",
+      "Eu espero em Ti",
+      "Mesmo com insulto ao ser perseguido",
+      "Resistirei, só pra Te ver, ó meu Pai amado",
+      "",
+      "Sozinho não conseguirei",
+      "Eu não aguentarei",
+      "A tribulação que devo suportar",
+      "Purifique o meu coração e minha alma",
+      "",
+      "A Ti, eu vou cantar",
+      "Enquanto voz tiver",
+      "A Ti, ó Santo Pai canções oferecer",
+      "Quando tudo se acabar",
+      "No céu também eu vou oferecer",
+      "Ao Pai, eternamente, a canção de amor",
+      "",
+      "Pai, agradeço só a Ti,",
+      "Porque nos chamaste",
+      "Teus servos sem valor, estes servos pobres",
+      "Que escolheste e cuidaste em Tua cidade",
+      "",
+      "Não tenho como retribuir",
+      "Pela Tua bondade",
+      "Apenas vou cantar e sempre Te louvar",
+      "E ao Teu santo nome eternamente adorar",
+      "",
+      "A Ti, eu vou cantar",
+      "Enquanto voz tiver",
+      "A Ti, ó Santo Pai canções oferecer",
+      "Quando tudo se acabar",
+      "No céu também eu vou oferecer",
+      "Ao Pai, eternamente, a canção de amor",
+      "",
+      "A canção de amor na cidade santa",
+      "Ao lado de Jesus na verdadeira vida",
+      "",
+      "A Ti, eu vou cantar",
+      "Enquanto voz tiver",
+      "A Ti, ó Santo Pai canções oferecer",
+      "Quando tudo se acabar",
+      "No céu também eu vou oferecer",
+      "Ao Pai, eternamente, a canção de amor",
+      "",
+      "A canção de amor eternamente",
+      "Para sempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAG-IBIG (HANGGANG MAYRO’NG TINIG)",
+    "dhnId": "kOZ6ScW4DNI1zFj3PwK7",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-07-04T10:32:43.000Z",
+    "modified": "2026-12-10T16:54:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANÇÃO DE AMOR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

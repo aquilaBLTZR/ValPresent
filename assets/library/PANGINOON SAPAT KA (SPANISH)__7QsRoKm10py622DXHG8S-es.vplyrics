@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGINOON SAPAT KA (SPANISH)",
+    "lines": [
+      "Qué bueno es alabarle con alegría",
+      "y darle gloria siempre y sin cesar",
+      "Pueblo, reunámonos ya, juntos en armonía",
+      "con el fin de darle gracias",
+      "",
+      "En cada instante sentimos más y más",
+      "el amor de nuestro Padre Celestial",
+      "quien siempre nos recuerda y también nos guía",
+      "para poder estar con Él",
+      "",
+      "Por eso, alma y corazón dispuestos ya están",
+      "para ofrecerte acción de gracias, Padre Celestial",
+      "Lo que podemos dar, Dios grandioso, grato a Ti sea",
+      "canciones de alabanza sin cesar",
+      "",
+      "Aleluya, tan solo Tú adorado serás",
+      "Aleluya, de Ti proviene la esperanza",
+      "Aleluya, guardamos siempre Tu santa justicia",
+      "Aleluya, Contigo nos bastará",
+      "",
+      "La obra está expandiéndose más",
+      "hermanos nuestras manos unamos ya",
+      "sin soltarnos nunca hasta alcanzar",
+      "la salvación y vida eterna",
+      "",
+      "Por eso, alma y corazón dispuestos ya están",
+      "para ofrecerte acción de gracias, Padre Celestial",
+      "Lo que podemos dar, Dios grandioso, grato a Ti sea",
+      "canciones de alabanza sin cesar",
+      "",
+      "Aleluya, tan solo Tú adorado serás",
+      "Aleluya, de Ti proviene la esperanza",
+      "Aleluya, guardamos siempre Tu santa justicia",
+      "Aleluya, Contigo nos bastará",
+      "",
+      "Por eso, alma y corazón dispuestos ya están",
+      "para ofrecerte acción de gracias, Padre Celestial",
+      "Lo que podemos dar, Dios grandioso, grato a Ti sea",
+      "canciones de alabanza sin cesar",
+      "",
+      "Aleluya, tan solo Tú adorado serás",
+      "Aleluya, de Ti proviene la esperanza",
+      "Aleluya, guardamos siempre Tu santa justicia",
+      "Aleluya, Contigo nos bastará",
+      "",
+      "Aleluya, tan solo Tú adorado serás",
+      "Aleluya, de Ti proviene la esperanza",
+      "Aleluya, guardamos siempre Tu santa justicia",
+      "Aleluya, Contigo nos bastará",
+      "",
+      "Bastará (Oh Señor, Oh Señor)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGINOON SAPAT KA",
+    "dhnId": "7QsRoKm10py622DXHG8S",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-06-17T00:00:00.000Z",
+    "modified": "2026-10-21T12:11:32.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CONTIGO NOS BASTARÁ",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 37,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

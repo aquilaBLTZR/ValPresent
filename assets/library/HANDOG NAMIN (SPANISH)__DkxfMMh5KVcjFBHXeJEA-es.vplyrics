@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANDOG NAMIN (SPANISH)",
+    "lines": [
+      "Oye, oh Dios el sacrificio",
+      "El himno de acción de gracias",
+      "La gloria y las alabanzas",
+      "Ofrecemos la vida nuestras",
+      "",
+      "Solo en Ti confiaremos",
+      "Eterna es nuestra alegría",
+      "En Tu amor esperaremos",
+      "Te adoraremos por Tu bondad",
+      "",
+      "Tú eres nuestra luz, oh Señor",
+      "Nos guías por senda de justicia",
+      "Nos has dado Tu amor puro",
+      "Hemos conocido Tu bondad",
+      "",
+      "Oye, oh Dios el sacrificio",
+      "El himno de acción de gracias",
+      "La gloria y las alabanzas",
+      "Ofrecemos la vida nuestras",
+      "",
+      "Hasta el fin Te ofrecemos",
+      "Hasta allí en la santa ciudad",
+      "Contigo Dios en el paraíso",
+      "El gozo ya no terminará",
+      "",
+      "Oye, oh Dios el sacrificio",
+      "El himno de acción de gracias",
+      "La gloria y las alabanzas",
+      "Ofrecemos la vida nuestras",
+      "",
+      "Te suplicamos que nos escuches",
+      "Oh nuestro Padre",
+      "",
+      "Oye, oh Dios el sacrificio",
+      "El himno de acción de gracias",
+      "La gloria y las alabanzas",
+      "Ofrecemos...",
+      "",
+      "Oye, oh Dios el sacrificio",
+      "El himno de acción de gracias",
+      "La gloria y las alabanzas",
+      "Ofrecemos la vida nuestras",
+      "",
+      "Solo a Ti para siempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HANDOG NAMIN",
+    "dhnId": "DkxfMMh5KVcjFBHXeJEA",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-21T04:21:09.000Z",
+    "modified": "2026-08-18T08:21:51.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OFRECEMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

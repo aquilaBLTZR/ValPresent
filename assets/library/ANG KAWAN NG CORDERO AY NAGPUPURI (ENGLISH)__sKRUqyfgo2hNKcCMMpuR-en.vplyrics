@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG KAWAN NG CORDERO AY NAGPUPURI (ENGLISH)",
+    "lines": [
+      "The Flock of Lambs are giving praise",
+      "To You, our glorious Father",
+      "We offer You thanksgiving",
+      "And eternal praise and honor",
+      "",
+      "We are celebrating a great day",
+      "We will shout Your righteousness",
+      "Your love that You dedicated to us",
+      "Is beyond compare",
+      "",
+      "Oh let us celebrate, Flock of Lambs",
+      "Offer to the Father",
+      "eternal love and honor",
+      "Thank Him",
+      "now and forevermore",
+      "As long as we live",
+      "Until we reach His city in heaven",
+      "",
+      "The Flock of Lambs are giving praise",
+      "To You, our glorious Father",
+      "We offer You thanksgiving",
+      "And eternal praise and honor",
+      "",
+      "We are celebrating a great day",
+      "We will shout Your righteousness",
+      "Your love that You dedicated to us",
+      "Is beyond compare",
+      "",
+      "Oh let us celebrate, Flock of Lambs",
+      "Offer to the Father",
+      "eternal love and honor",
+      "Thank Him",
+      "now and forevermore",
+      "As long as we live",
+      "Until we reach His city in heaven",
+      "",
+      "Your love that You dedicated to us",
+      "Is beyond compare",
+      "Your love that You dedicated to us",
+      "Is beyond compare"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG KAWAN NG CORDERO AY NAGPUPURI",
+    "dhnId": "sKRUqyfgo2hNKcCMMpuR",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-11-11T08:52:21.000Z",
+    "modified": "2026-11-11T08:57:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THE FLOCK OF LAMBS ARE GIVING PRAISE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA PILING MO (ENGLISH)",
+    "lines": [
+      "Here I am yet once again",
+      "With heart contrite as I dearly repent",
+      "Father, I seek Your favor",
+      "Have mercy on Your servant yet once more",
+      "",
+      "If I cause You pain at times",
+      "Whenever I do wrong, before Your eyes",
+      "My great hope is Your mercy",
+      "To be deemed worthy of eternity",
+      "",
+      "Now in return all I can do is give thanks",
+      "And worship You sincerely without end",
+      "A life with You is such a wondrous blessing",
+      "There’s nothing I could wish",
+      "under the care and love You bring",
+      "",
+      "And all things that come in life",
+      "Each day and night, delight, sorrow and blight",
+      "The downpour came, the rains passed by",
+      "I made it through the storms and gales in life",
+      "",
+      "Now in return all I can do is give thanks",
+      "And worship You sincerely without end",
+      "A life with You is such a wondrous blessing",
+      "There’s nothing I could wish",
+      "under the care and love You bring",
+      "",
+      "The trust You’ve given me is grace upon my soul",
+      "Though I’m not worthy still, I too, You’ve called",
+      "",
+      "Now in return all I can do is give thanks",
+      "And worship You sincerely without end",
+      "A life with You is such a wondrous blessing",
+      "There’s nothing I could wish",
+      "under the care and love You bring",
+      "",
+      "Now in return all I can do is give thanks",
+      "And worship You sincerely without end",
+      "A life with You is such a wondrous blessing",
+      "There’s nothing I could wish",
+      "under the care and love You bring",
+      "",
+      "I am offering to You my praises and thanks"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA PILING MO",
+    "dhnId": "jZoW1CZZ0YWYq4L8zPkQ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-21T00:00:00.000Z",
+    "modified": "2026-08-28T18:20:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WITH YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

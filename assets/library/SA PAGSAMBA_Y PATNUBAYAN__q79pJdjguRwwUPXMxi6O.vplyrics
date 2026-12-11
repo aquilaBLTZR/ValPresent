@@ -1,0 +1,88 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA PAGSAMBA’Y PATNUBAYAN",
+    "lines": [
+      "Oh Dios na dakila",
+      "Kami’y tunghayan",
+      "Sa aming pagsamba",
+      "Ay patnubayan",
+      "",
+      "Pusong marurungis",
+      "Ay Iyong hugasan",
+      "Awit at dalangin",
+      "Iyong pakinggan",
+      "",
+      "Ama ay tunghayan",
+      "Ang tumatangis",
+      "Hamak Mong alipin",
+      "Na humihibik",
+      "",
+      "Puso’y lumuluha",
+      "Sa salang tangkilik",
+      "Nang maging marapat",
+      "Na sumalangit",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA PAGSAMBA’Y PATNUBAYAN",
+    "dhnId": "q79pJdjguRwwUPXMxi6O",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-14T03:19:31.000Z",
+    "modified": "2026-06-14T03:53:21.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN 1",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "SA PAGSAMBA’Y PATNUBAYAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

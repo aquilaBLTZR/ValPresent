@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #011 – BUHAY NA DUNGIS-DUNGISAN (ENGLISH)",
+    "lines": [
+      "OUR SOULS MARRED AND TAINTED",
+      "",
+      "Now we have gathered in His name",
+      "Let’s sing with joy, His praise proclaim",
+      "We, His poor servants called to His fold",
+      "Always give praise to the Lord",
+      "",
+      "Our lives marred and tainted by our sins",
+      "Let’s plead sincerely to God to be redeemed",
+      "Repent in our hearts till our last breaths",
+      "That our sins, He will ever forget",
+      "",
+      "In our hearts keep engraved and recall",
+      "His teachings pure to cleanse our souls",
+      "Relieving our troubles in this life",
+      "Keep till we reach Paradise",
+      "",
+      "Our lives marred and tainted by our sins",
+      "Let’s plead sincerely to God to be redeemed",
+      "Repent in our hearts till our last breaths",
+      "That our sins, He will ever forget",
+      "",
+      "Our duties hold fast, our lives be spent",
+      "In Godly works until the end",
+      "When Christ returns and we’re found alive",
+      "Forever we’ll never die",
+      "",
+      "Our lives marred and tainted by our sins",
+      "Let’s plead sincerely to God to be redeemed",
+      "Repent in our hearts till our last breaths",
+      "That our sins, He will ever forget",
+      "",
+      "There we will never shed tears again",
+      "Here, grief and pain seem without end",
+      "There, aches and sorrows will be no more",
+      "Life’s peaceful forevermore",
+      "",
+      "Our lives marred and tainted by our sins",
+      "Let’s plead sincerely to God to be redeemed",
+      "Repent in our hearts till our last breaths",
+      "That our sins, He will ever forget"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #011 – BUHAY NA DUNGIS-DUNGISAN",
+    "dhnId": "0uMr18GAPvEwWUy9kGl5",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:40:30.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #11",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

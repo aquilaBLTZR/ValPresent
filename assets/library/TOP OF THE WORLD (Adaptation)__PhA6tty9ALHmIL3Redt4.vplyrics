@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TOP OF THE WORLD (Adaptation)",
+    "lines": [
+      "Umawit buong kapatiran",
+      "Himig ng papuri’y ating ialay",
+      "Pasalamat sa Dios, Kanyang kaluguran",
+      "Kailanma’y h’wag nating kalilimutan",
+      "",
+      "Ito’y araw ng kaligayahan",
+      "Sa Dios at sa buong kapatiran",
+      "Magsaya sa langit at sa kalupaan",
+      "Mayro’ng mga hirang nagpaparangal",
+      "",
+      "Kami’y nagpapasalamat, Ama",
+      "At kami ay hinirang Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Awa Mo’y kahilingan namin",
+      "Kaming mga hamak, Iyong alipin",
+      "Kung kami’y magkulang, ang aming dalangin",
+      "Payagang manatili sa tungkulin",
+      "",
+      "Kami’y nagpapasalamat, Ama",
+      "At kami ay hinirang Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Kami’y nagpapasalamat, Ama",
+      "At kami ay hinirang Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TOP OF THE WORLD (Adaptation)",
+    "dhnId": "PhA6tty9ALHmIL3Redt4",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-14T00:00:00.000Z",
+    "modified": "2026-11-04T16:16:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TOP OF THE WORLD",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "TOP OF THE WORLD",
+      "(Adaptation)",
+      "",
+      "Umawit buong kapatiran",
+      "Himig ng papuri’y ating ialay",
+      "Pasalamat sa Dios, Kanyang kaluguran",
+      "Kailanma’y h’wag nating kalilimutan",
+      "",
+      "Ito’y araw ng kaligayahan",
+      "Sa Dios at sa buong kapatiran",
+      "Magsaya sa langit at sa kalupaan",
+      "Mayro’ng mga hirang nagpaparangal",
+      "",
+      "Kami’y nagpapasalamat, Ama",
+      "At kami ay hinirang Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Awa Mo’y kahilingan namin",
+      "Kaming mga hamak, Iyong alipin",
+      "Kung kami’y magkulang, ang aming dalangin",
+      "Payagang manatili sa tungkulin",
+      "",
+      "Kami’y nagpapasalamat, Ama",
+      "At kami ay hinirang Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Kami’y nagpapasalamat, Ama",
+      "At kami ay hinirang Mong mga lingkod sa Iglesia",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya",
+      "",
+      "Panata ng puso ay hindi mag-iiba",
+      "Lalagi sa pananampalataya"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

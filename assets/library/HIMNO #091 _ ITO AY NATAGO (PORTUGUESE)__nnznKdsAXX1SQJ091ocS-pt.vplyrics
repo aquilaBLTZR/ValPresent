@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #091 – ITO AY NATAGO (PORTUGUESE)",
+    "lines": [
+      "FOI MANTIDO OCULTO",
+      "",
+      "Irmãos todos nós em Cristo Jesus",
+      "Com bravura em nossos corações",
+      "Zelosamente nós propagaremos",
+      "O Evangelho de Jesus",
+      "",
+      "Foi mantido oculto por um longo tempo",
+      "Pois o homem se desviou... desviou",
+      "Vamos nos esforçar para proclamar",
+      "Jesus Cristo que vai nos salvar",
+      "",
+      "A verdade agora resplandeceu",
+      "É a vontade do nosso Senhor Deus",
+      "Então vamos abrir nossos corações",
+      "E entrar na Igreja de Deus",
+      "",
+      "Foi mantido oculto por um longo tempo",
+      "Pois o homem se desviou... desviou",
+      "Vamos nos esforçar para proclamar",
+      "Jesus Cristo que vai nos salvar",
+      "",
+      "Firmes em Deus Pai vamos confiar",
+      "A Cristo Jesus vamos nos sujeitar",
+      "Jesus Cristo sim, nos fará triunfar",
+      "Em todas as nossas lutas",
+      "",
+      "Foi mantido oculto por um longo tempo",
+      "Pois o homem se desviou... desviou",
+      "Vamos nos esforçar para proclamar",
+      "Jesus Cristo que vai nos salvar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #091 – ITO AY NATAGO",
+    "dhnId": "nnznKdsAXX1SQJ091ocS",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-20T11:42:25.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #91",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

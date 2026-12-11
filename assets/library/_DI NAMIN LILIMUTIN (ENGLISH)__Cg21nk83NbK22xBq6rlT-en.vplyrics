@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "‘DI NAMIN LILIMUTIN (ENGLISH)",
+    "lines": [
+      "We won’t forget to offer sweet songs to You, dear Father",
+      "And glorify Your name now and ever",
+      "With our hearts united, we share this sincere feeling",
+      "Till heaven evermore, we’ll praise You unceasing",
+      "",
+      "We thank You once again for this lovely new day",
+      "You have given us by Your mercy and grace",
+      "According to Your will,",
+      "from now and for always, we’ll offer thanks and praise",
+      "",
+      "We’ll offer all we have, our strength, our hearts and minds",
+      "And if time should come, even our very lives",
+      "",
+      "We won’t forget to offer sweet songs to You, dear Father",
+      "And glorify Your name now and ever",
+      "With our hearts united, we share this sincere feeling",
+      "Till heaven evermore, we’ll praise You unceasing",
+      "",
+      "We hope that You’ll receive our humble off’ring",
+      "Your chosen people’s gift, our thanksgiving",
+      "For Your kindness and Your majesty, O Lord",
+      "Now and evermore",
+      "",
+      "In heaven we will sing the glory of Your name",
+      "Till forevermore we will sing You praise",
+      "",
+      "We won’t forget to offer sweet songs to You, dear Father",
+      "And glorify Your name now and ever",
+      "With our hearts united, we share this sincere feeling",
+      "Till heaven evermore, we’ll praise You unceasing",
+      "",
+      "You’re our strength and might, the rock of our lives",
+      "Only unto You, we’ll offer all our lives",
+      "",
+      "We won’t forget to offer sweet songs to You, dear Father",
+      "And glorify Your name now and ever",
+      "With our hearts united, we share this sincere feeling",
+      "Till heaven evermore, we’ll praise You unceasing",
+      "",
+      "We will give You praise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "‘DI NAMIN LILIMUTIN",
+    "dhnId": "Cg21nk83NbK22xBq6rlT",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-20T00:00:00.000Z",
+    "modified": "2026-11-22T14:19:19.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE WON’T FORGET",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

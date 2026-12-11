@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #033 - OH HESUS NA KAIBIGAN (PORTUGUESE)",
+    "lines": [
+      "Ó JESUS, MEU AMIGO FIEL",
+      "",
+      "Ó Jesus, meu amigo fiel",
+      "Me consola nas angústias",
+      "Minha vida desviada",
+      "Voltou ao caminho reto",
+      "Ó Jesus, meu amigo fiel",
+      "",
+      "Ó Jesus, meu amigo fiel (Cristo, o Santo)",
+      "Remédio dos nossos pecados (Sempre pronto)",
+      "Conforta o sofredor",
+      "Dos desviados, Pastor",
+      "Ó Excelentíssimo Jesus",
+      "",
+      "O que mais podes pedir",
+      "A Deus, o Pai compassivo",
+      "Ele enviou Seu Filho",
+      "E a salvação também",
+      "Jesus, excelente amigo",
+      "",
+      "Ó Jesus, meu amigo fiel (Cristo, o Santo)",
+      "Remédio dos nossos pecados (Sempre pronto)",
+      "Conforta o sofredor",
+      "Dos desviados, Pastor",
+      "Ó Excelentíssimo Jesus",
+      "",
+      "Eu desafiarei o mundo",
+      "E a montanha de pecados",
+      "A eles eu não temerei",
+      "Também não duvidarei",
+      "O meu Jesus vai me ajudar",
+      "",
+      "Ó Jesus, meu amigo fiel (Cristo, o Santo)",
+      "Remédio dos nossos pecados (Sempre pronto)",
+      "Conforta o sofredor",
+      "Dos desviados, Pastor",
+      "Ó Excelentíssimo Jesus",
+      "",
+      "Se nós conseguirmos nos guardar",
+      "Nessa batalha tão intensa",
+      "Confie que a vitória",
+      "Nos será concedida",
+      "Por Jesus, o nosso bom amigo",
+      "",
+      "Ó Jesus, meu amigo fiel (Cristo, o Santo)",
+      "Remédio dos nossos pecados (Sempre pronto)",
+      "Conforta o sofredor",
+      "Dos desviados, Pastor",
+      "Ó Excelentíssimo Jesus"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #033 - OH HESUS NA KAIBIGAN",
+    "dhnId": "V50bDM6r6AWWoSvCSC4B",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-25T11:35:04.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #33",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

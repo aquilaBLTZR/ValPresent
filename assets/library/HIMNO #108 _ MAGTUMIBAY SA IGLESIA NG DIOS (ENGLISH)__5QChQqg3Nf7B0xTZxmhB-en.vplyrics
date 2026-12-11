@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #108 – MAGTUMIBAY SA IGLESIA NG DIOS (ENGLISH)",
+    "lines": [
+      "STAND FIRM IN THE CHURCH OF GOD",
+      "",
+      "Stand firm in faith inside the Church of God",
+      "In the words and law of the Lord Jesus",
+      "If you will always keep them in your heart",
+      "From plagues, you’re safe and sound",
+      "",
+      "He’ll write His words deep within your heart",
+      "He’ll shine His light brightly on your mind",
+      "The Father God shall clothe you by His grace",
+      "From perils, you’ll be saved",
+      "",
+      "Hold fast the teachings of Jesus our Lord",
+      "Strive to understand all His holy words",
+      "His doctrines dear and full of care and love",
+      "Will keep your mind and heart",
+      "",
+      "He’ll write His words deep within your heart",
+      "He’ll shine His light brightly on your mind",
+      "The Father God shall clothe you by His grace",
+      "From perils, you’ll be saved",
+      "",
+      "Completely trust in the whole truth of God",
+      "The words of Jesus will serve as our guide",
+      "And God will lead us throughout all our lives",
+      "Bring us to Paradise",
+      "",
+      "He’ll write His words deep within your heart",
+      "He’ll shine His light brightly on your mind",
+      "The Father God shall clothe you by His grace",
+      "From perils, you’ll be saved"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #108 – MAGTUMIBAY SA IGLESIA NG DIOS",
+    "dhnId": "5QChQqg3Nf7B0xTZxmhB",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:15:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #108",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

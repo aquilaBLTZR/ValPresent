@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BATANG KRISTIYANO",
+    "lines": [
+      "Ako'y batang Kristiyano, sa Diyos ay tapat",
+      "Sa puso't diwa, Kanyang aral ay sapat",
+      "Si Hesus aking gabay, sa bawat araw",
+      "Pagasa ko'y S'ya, hindi mapaparam",
+      "",
+      "Batang Kristiyano,",
+      "puno ng pag-asa",
+      "Sa salita ng Diyos,",
+      "ako'y lumalakas",
+      "Laging nagdarasal,",
+      "sa Kanya ako'y",
+      "Batang Kristiyano,",
+      "sa Kanya ang buhay ko'y iaalay",
+      "",
+      "Pag-ibig Niya'y walang hanggan,",
+      "ako'y Kanyang alaga",
+      "Kahit saan magpunta,",
+      "Kanyang kamay ay kasama",
+      "",
+      "Lumalakad sa liwanag,",
+      "tinuturo ang daan",
+      "Sa Diyos laging tapat,",
+      "walang pag-aalinlangan",
+      "",
+      "Batang Kristiyano,",
+      "puno ng pag-asa",
+      "Sa salita ng Diyos,",
+      "ako'y lumalakas",
+      "Laging nagdarasal,",
+      "sa Kanya ako'y",
+      "Batang Kristiyano,",
+      "sa Kanya ang buhay ko'y iaalay",
+      "",
+      "Sa hirap man o saya,",
+      "hindi Siya mawawala",
+      "Ako'y Kanyang anak,",
+      "sa Kanya'y laging kasama",
+      "Kahit saan ako magpunta,",
+      "Kanyang pag-ibig walang hanggan",
+      "",
+      "Batang Kristiyano,",
+      "puno ng pag-asa",
+      "Sa salita ng Diyos,",
+      "ako'y lumalakas",
+      "Laging nagdarasal,",
+      "sa Kanya ako'y",
+      "Batang Kristiyano,",
+      "sa Kanya ang buhay ko'y iaalay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BATANG KRISTIYANO",
+    "dhnId": "RYY8P7FTj8Ok7c0ivscV",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-08T04:40:38.000Z",
+    "modified": "2026-03-08T04:45:54.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BATANG KRISTIYANO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

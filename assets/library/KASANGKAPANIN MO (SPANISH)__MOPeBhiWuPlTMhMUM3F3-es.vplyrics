@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KASANGKAPANIN MO (SPANISH)",
+    "lines": [
+      "Esta vida, Señor, a Ti la ofrezco",
+      "Por favor acéptala",
+      "Límpiame de los pecados",
+      "Ten clemencia",
+      "",
+      "Oh Padre, utilízame",
+      "Tu siervo humilde",
+      "Ten misericordia",
+      "Protege y cuídame siempre",
+      "",
+      "Eres la razón de mi vida, oh Dios",
+      "Tú eres el único",
+      "Que adoraré para siempre",
+      "Eternamente",
+      "",
+      "Oh Padre, utilízame",
+      "Tu siervo humilde",
+      "Ten misericordia",
+      "Protege y cuídame siempre",
+      "",
+      "Mi oración diariamente",
+      "Que me guíes en Tu justicia",
+      "Eternamente",
+      "",
+      "Oh Padre, utilízame",
+      "Tu siervo humilde",
+      "Ten misericordia",
+      "Protege y cuídame siempre",
+      "",
+      "Tu favor y misericordia"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KASANGKAPANIN MO",
+    "dhnId": "MOPeBhiWuPlTMhMUM3F3",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T04:44:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "UTILÍZAME",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

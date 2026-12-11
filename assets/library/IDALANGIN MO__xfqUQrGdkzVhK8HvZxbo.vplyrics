@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IDALANGIN MO",
+    "lines": [
+      "Sa bawat yugto ng buhay",
+      "Pagsubok ay dumarating",
+      "Huwag kang matakot at iyong harapin",
+      "‘Pagka’t pag-asa’y t’yak na darating",
+      "",
+      "Sa paghakbang ng ‘yong mga paa",
+      "Ay huwag kang mangangamba",
+      "Iyong ititig ang ‘yong mga mata",
+      "Sa Dios Amang kanlungan ng pag-asa",
+      "",
+      "Idalangin mong sana’y iyong malampasan",
+      "Dusa’t hirap at kapighatian",
+      "Manangan ka sa buhay walang hanggan",
+      "Magtiwala sa Dios na Maylalang",
+      "",
+      "Sa buhay ay sadyang ganyan",
+      "Laganap ang kalungkutan",
+      "‘Di ka nag-iisa ang Dios, Siya mong kasama",
+      "Basta’t manalig ka sa awa’t tulong Niya",
+      "",
+      "Idalangin mong sana’y iyong malampasan",
+      "Dusa’t hirap at kapighatian",
+      "Manangan ka sa buhay walang hanggan",
+      "Magtiwala sa Dios na Maylalang",
+      "",
+      "Lahat mong pangamba’y Kanyang lulunasan",
+      "Manalig ka sa Kanya",
+      "Sa Kanya",
+      "",
+      "Idalangin mong sana’y iyong malampasan",
+      "Dusa’t hirap at kapighatian",
+      "Manangan ka sa buhay walang hanggan",
+      "Magtiwala sa Dios na Maylalang",
+      "",
+      "Magtiwala sa Dios na Maylalang",
+      "Na Maylalang"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IDALANGIN MO",
+    "dhnId": "xfqUQrGdkzVhK8HvZxbo",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "IDALANGIN MO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

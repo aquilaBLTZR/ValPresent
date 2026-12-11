@@ -1,0 +1,125 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SINABI NI HESUS (MULTI-LANGUAGE)",
+    "lines": [
+      "Magtulong-tulong tayo",
+      "Now let us help each other",
+      "sa pagdadala ng ating pasanin",
+      "In carrying one another’s burdens",
+      "At ang utos ng Panginoon",
+      "And let’s all fulfill together",
+      "sama-sama nating sundin",
+      "The Lord’s law ’til the end",
+      "",
+      "Sinabi ni Hesus,",
+      "The Lord Jesus said,",
+      "“Isang bagong utos ang sa inyo’y ibinibigay ko,",
+      "\"A new commandment I give unto You,",
+      "na kayo’y mangag-ibigan sa isa’t isa:",
+      "that you love one another;",
+      "na kung paanong iniibig ko kayo",
+      "even as I have loved you,",
+      "ay mangag-ibigan naman kayo sa isa’t isa.”",
+      "that you also love one another.\"",
+      "",
+      "“Sa ganito’y mangakikilala ng lahat ng mga tao",
+      "\"By this shall all men know",
+      "na kayo ay aking mga alagad,",
+      "that you are my disciples,",
+      "kung kayo’y may pag-ibig sa isa’t isa.”",
+      "if you have love one to another.\"",
+      "",
+      "Ang pag-ibig ay hindi gumagawa ng masama sa kaniyang kapuwa:",
+      "Know that love doesn’t work ill toward his neighbor:",
+      "Ang pag-ibig nga ay siyang katuparan ng kautusan",
+      "Love therefore is the fulfilment of the law",
+      "",
+      "Sinabi ni Hesus,",
+      "The Lord Jesus said,",
+      "“Isang bagong utos ang sa inyo’y ibinibigay ko,",
+      "\"A new commandment I give unto You,",
+      "na kayo’y mangag-ibigan sa isa’t isa:",
+      "that you love one another;",
+      "na kung paanong iniibig ko kayo",
+      "even as I have loved you,",
+      "ay mangag-ibigan naman kayo sa isa’t isa.”",
+      "that you also love one another.\"",
+      "",
+      "Sinabi ni Hesus,",
+      "The Lord Jesus said,",
+      "“Isang bagong utos ang sa inyo’y ibinibigay ko,",
+      "\"A new commandment I give unto You,",
+      "na kayo’y mangag-ibigan sa isa’t isa:",
+      "that you love one another;",
+      "na kung paanong iniibig ko kayo",
+      "even as I have loved you,",
+      "ay mangag-ibigan naman kayo sa isa’t isa.”",
+      "that you also love one another.\""
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SINABI NI HESUS",
+    "dhnId": "iKL0nTiJWXzG3T6Gavrv",
+    "language": "multi",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-24T22:23:05.000Z",
+    "modified": "2026-11-04T14:03:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SINABI NI HESUS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "JESUS SAID",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

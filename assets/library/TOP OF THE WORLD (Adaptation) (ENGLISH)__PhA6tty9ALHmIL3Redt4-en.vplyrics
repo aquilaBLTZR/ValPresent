@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TOP OF THE WORLD (Adaptation) (ENGLISH)",
+    "lines": [
+      "O let the entire brethren sing",
+      "Give our melody of praise as offering",
+      "Thanksgiving unto God is His joy and delight",
+      "Let us not forget it every day and night",
+      "",
+      "This is a day of gladness and of cheer",
+      "For the brotherhood and God, our Father dear",
+      "Let all heaven rejoice and on earth celebrate",
+      "The elect here honor Him with joy and faith",
+      "",
+      "We’re giving thanks unto You, O Father",
+      "For You have chosen us as servants in Your Church now and ever",
+      "The vow of our hearts unto You won’t ever change",
+      "Forever in faith we all will remain",
+      "",
+      "Your unending grace and Your mercy",
+      "We, Your lowly servants, are asking of Thee",
+      "If, at times, we fall short, our prayer and plea",
+      "Let us all remain in our beloved duty",
+      "",
+      "We’re giving thanks unto You, O Father",
+      "For You have chosen us as servants in Your Church now and ever",
+      "The vow of our hearts unto You won’t ever change",
+      "Forever in faith we all will remain",
+      "",
+      "We’re giving thanks unto You, O Father",
+      "For You have chosen us as servants in Your Church now and ever",
+      "The vow of our hearts unto You won’t ever change",
+      "Forever in faith we all will remain",
+      "",
+      "The vow of our hearts unto You won’t ever change",
+      "Forever in faith we all will remain"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TOP OF THE WORLD (Adaptation)",
+    "dhnId": "PhA6tty9ALHmIL3Redt4",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-14T00:00:00.000Z",
+    "modified": "2026-11-04T16:16:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TOP OF THE WORLD",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

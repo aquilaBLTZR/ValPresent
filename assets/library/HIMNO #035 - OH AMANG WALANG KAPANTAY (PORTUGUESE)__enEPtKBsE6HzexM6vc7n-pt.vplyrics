@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #035 - OH AMANG WALANG KAPANTAY (PORTUGUESE)",
+    "lines": [
+      "Ó PAI, ÉS INIGUALÁVEL",
+      "",
+      "Ó Pai, igual a Ti não há",
+      "És o Nosso Criador",
+      "A nossa alma e vida",
+      "Tuas são, ó Provedor",
+      "O Cristo que é amor",
+      "P'ra terra o enviou",
+      "Dos pecados nos lavará",
+      "Das dores redimirá",
+      "",
+      "Preocupações do mundo",
+      "E prazeres terrenos",
+      "Tanto pobres como ricos",
+      "Tanto sábios e tolos",
+      "Então homem, pense nisso",
+      "Enquanto ainda há tempo",
+      "Para receber salvação",
+      "Da terrível punição",
+      "",
+      "A palavra de Deus é luz",
+      "Lâmpada na escuridão",
+      "Suporte para fraqueza",
+      "Deste corpo terreno",
+      "Por isso nós confiamos",
+      "Que seremos mudados",
+      "Dos pecados que afligem",
+      "Estão ao nosso redor",
+      "",
+      "Sem dores e sem tristezas",
+      "Na Cidade Amada",
+      "Puro amor e alegria",
+      "Que nunca acabará",
+      "A morte já é passada",
+      "Aflições e miséria",
+      "Grandes pesos dos problemas",
+      "Felicidade é eterna",
+      "",
+      "Amém"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #035 - OH AMANG WALANG KAPANTAY",
+    "dhnId": "enEPtKBsE6HzexM6vc7n",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-10T13:26:21.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #35",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

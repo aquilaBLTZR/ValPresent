@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAMING MGA TINAWAG MO (PORTUGUESE)",
+    "lines": [
+      "Chegue a hora de louvar, nos Teus escolhidos",
+      "Para Ti, ó Santo Pai, cantamos e adoramos",
+      "Anunciaremos para todos a Tua verdade",
+      "Pelo tempo que vivermos, louvaremos",
+      "Até o céu, Tua cidade",
+      "",
+      "Escute a nossa oferta de louvor",
+      "Pertence a Ti nossa vida, ó Senhor",
+      "Pelo nosso canto a Ti, O reverenciamos",
+      "Ao Deus vivente todo louvor",
+      "",
+      "Cada um em verdade está Te adorando",
+      "Deus e Pai, realmente conhecido",
+      "Os corações e pensamentos então preparados",
+      "Pra obras santas praticar, bem animados",
+      "",
+      "Chegue a hora de louvar, nos Teus escolhidos",
+      "Para Ti, ó Santo Pai, cantamos e adoramos",
+      "Anunciaremos para todos a Tua verdade",
+      "Pelo tempo que vivermos, louvaremos",
+      "Até o céu, Tua cidade",
+      "",
+      "Nós, Teus escolhidos, só podemos ofertar",
+      "Nosso serviço pelo amor que Tu nos dás",
+      "Contigo ficaremos firmes até o fim chegar",
+      "Oferecendo infinitas ações de graças",
+      "",
+      "Chegue a hora de louvar, nos Teus escolhidos",
+      "Para Ti, ó Santo Pai, cantamos e adoramos",
+      "Anunciaremos para todos a Tua verdade",
+      "Pelo tempo que vivermos, louvaremos",
+      "Até o céu, Tua cidade",
+      "",
+      "Nós te damos graças, Pai, de coração",
+      "É cheia de pureza a nossa adoração",
+      "A tua bondade não dá pra retribuir",
+      "Além de ofertar e Te servir",
+      "",
+      "Chegue a hora de louvar, nos Teus escolhidos",
+      "Para Ti, ó Santo Pai, cantamos e adoramos",
+      "Anunciaremos para todos a Tua verdade",
+      "Pelo tempo que vivermos, louvaremos",
+      "Até o céu, Tua cidade",
+      "",
+      "Chegue a hora de louvar, nos Teus escolhidos",
+      "Para Ti, ó Santo Pai, cantamos e adoramos",
+      "Anunciaremos para todos a Tua verdade",
+      "Pelo tempo que vivermos, louvaremos",
+      "Até o céu, Tua cidade",
+      "",
+      "Chegue a hora de louvar, nos Teus escolhidos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAMING MGA TINAWAG MO",
+    "dhnId": "rifVJUuhEHqFG4wX768e",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-08-20T02:22:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NOS TEUS ESCOLHIDOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,83 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #106 - SA ATING PAGLAKAD (PORTUGUESE)",
+    "lines": [
+      "NO CAMINHAR",
+      "",
+      "Sigamos irmãos firmes no caminhar",
+      "Na pura justiça pra não desviar",
+      "Passo a passo devemos nos cuidar",
+      "Com um coração forte em prol da promessa",
+      "",
+      "Sigamos em frente não olhem para trás",
+      "Pra não tropeçar nem cairmos jamais",
+      "Fitem os seus olhos no meio do caminho",
+      "Pra nós não pisarmos nos espinhos espalhados",
+      "",
+      "Pois todo pecado traz fardo pesado",
+      "Podemos deixá-la e andar aliviado",
+      "Pra nosso sonho um dia alcançarmos",
+      "Naquele lugar sem dor e sofrimentos",
+      "",
+      "No reino de Deus há imensa alegria",
+      "Pois na nova vida a morte não existirá",
+      "Preocupações, todo medo e angústias",
+      "Por nosso Deus Pai vão ser sim removidas"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #106 - SA ATING PAGLAKAD",
+    "dhnId": "90l0v0DMhtXyHaCPQIOB",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-12-11T13:10:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #106",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

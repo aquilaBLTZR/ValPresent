@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE LIVING GOD",
+    "lines": [
+      "Blessed be Thy name O Lord, our Father in heaven",
+      "Glory, honor, power and praises to the King",
+      "Praise be the Holy One",
+      "Thou hath given Thy Son",
+      "Jesus Christ our Savior redeemed us by His blood",
+      "",
+      "Praise Thee O Lord,",
+      "Praise Thee O Holy One",
+      "Thou art worthy to be thanked and praised forevermore",
+      "Thy name be worshipped and be adored",
+      "",
+      "He is the King of kings,",
+      "He is the Lord of lords",
+      "Thou art the living God now and forevermore",
+      "Throughout eternity great is Thy majesty",
+      "Thou shall forever reign,",
+      "Thy righteous ways prevail",
+      "",
+      "Praise Thee O Lord,",
+      "Praise Thee O Holy One",
+      "Thou art worthy to be thanked and praised forevermore",
+      "Thy name be worshiped and be adored",
+      "",
+      "Now that the end is near",
+      "We hear Your message clear",
+      "Let the Church now rejoice",
+      "Give thanks with one great voice",
+      "",
+      "Praise Thee O Lord,",
+      "Praise Thee O Holy One",
+      "Thou art worthy to be thanked and praised forevermore",
+      "Thy name be worshiped and be adored",
+      "Thou art the living God forevermore",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THE LIVING GOD",
+    "dhnId": "wo7bVbyWxdmuKJR2jz29",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-12T00:00:00.000Z",
+    "modified": "2025-07-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THE LIVING GOD",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MY SWEET LULLABY (SPANISH)",
+    "lines": [
+      "Recuerdo siempre",
+      "Los días dulces",
+      "Con tus arrullos cantabas",
+      "Tu voz amable",
+      "Como viento quitaba mis angustias",
+      "",
+      "En tiempos de nubes grises",
+      "Vienes a mí siempre Abrazándome",
+      "Mito arriba y con oraciones",
+      "Doy gracias al Señor Dios",
+      "Por ti mi nana",
+      "",
+      "Si no me siento bien",
+      "Inquieta estás también",
+      "No duermes por mi bienestar",
+      "Al verme crecer estarás alegre",
+      "Tu risa me agrada",
+      "",
+      "En tiempos de nubes grises",
+      "Vienes a mí siempre Abrazándome",
+      "Mito arriba y con oraciones",
+      "Doy gracias al Señor Dios",
+      "Por ti mi nana",
+      "",
+      "Los años pasan Me guías en fe",
+      "Me comprendes en mis errores",
+      "Miro arriba y con oraciones",
+      "Doy gracias al Señor Dios",
+      "Alabo al Señor Dios",
+      "Doy gracias al Señor Dios",
+      "Por ti mi nana"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MY SWEET LULLABY",
+    "dhnId": "yOPS8RLFVBEbMzq84c6o",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-08T04:55:30.000Z",
+    "modified": "2026-08-18T07:50:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "POR TI MI NANA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 26,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

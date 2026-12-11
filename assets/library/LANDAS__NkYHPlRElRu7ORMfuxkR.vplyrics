@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LANDAS",
+    "lines": [
+      "Ang pag-ibig Mo Ama ay akin ng nasumpungan",
+      "Kaya’t ang awit na ito sa ‘Yo’y aking ilalaan",
+      "Sa landas nitong buhay Ikaw ang aking gabay",
+      "Sa pagdating ng unos sa paghupa ng ulan",
+      "",
+      "Sa ‘Yo Ama ang aking buhay",
+      "Sa Iyo iaalay",
+      "Ang kalakasan ko tanging sa Iyo",
+      "Ang buhay kong ito’y sa ‘Yo",
+      "",
+      "Sa ‘Yong mga kamay Ama ako’y nakahimlay",
+      "Pagdaka ay lumuluha sa labis na naramdaman",
+      "At sa aking paggising Ikaw ang aking kapiling",
+      "Buhay kong dating madilim",
+      "Liwanag sa Iyong piling",
+      "",
+      "Sa ‘Yo Ama ang aking buhay",
+      "Sa Iyo iaalay",
+      "Ang kalakasan ko tanging sa Iyo",
+      "Ang buhay kong ito’y sa ‘Yo",
+      "",
+      "Kailanma’y di ‘pagpapalit",
+      "Ang ligayang aking nakamit sa piling Mo",
+      "",
+      "Sa ‘Yo Ama ang aking buhay",
+      "Sa Iyo iaalay",
+      "Ang kalakasan ko tanging sa Iyo",
+      "Ang buhay ko",
+      "",
+      "Ang buhay ko",
+      "Ang buhay sa ‘Yo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LANDAS",
+    "dhnId": "NkYHPlRElRu7ORMfuxkR",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LANDAS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

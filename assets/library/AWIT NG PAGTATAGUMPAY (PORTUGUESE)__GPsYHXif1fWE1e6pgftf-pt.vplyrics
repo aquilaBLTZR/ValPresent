@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGTATAGUMPAY (PORTUGUESE)",
+    "lines": [
+      "No dia de hoje vamos celebrar",
+      "A Deus o nosso Pai vamos agradecer",
+      "E com toda alegria então cantar",
+      "Ao nosso Deus para todo sempre",
+      "",
+      "Oh se alegre, vamos celebrar",
+      "E ao Criador iremos honrar",
+      "Pois a Igreja de Deus Ela é vitoriosa",
+      "Sobre toda a iniquidade",
+      "É a eterna promessa",
+      "",
+      "Ação de graças agora vamos comemorar",
+      "A Deus, o Pai, louvamos sempre a nos alegrar",
+      "Pra todo sempre louvores nós iremos cantar",
+      "E lá no novo céu também que é a vida eterna",
+      "",
+      "Nosso Deus é nossa fundação",
+      "O Seu nome é forte proteção",
+      "E na eternidade",
+      "Louvaremos Sua grandeza eternamente",
+      "",
+      "Oh se alegre, vamos celebrar",
+      "E ao Criador iremos honrar",
+      "Pois a Igreja de Deus Ela é vitoriosa",
+      "Sobre toda a iniquidade",
+      "É a eterna promessa",
+      "",
+      "A Igreja é coluna do caminho da vida",
+      "Rumo ao paraíso é a nossa esperança",
+      "E Deus é quem nos guia na igreja verdadeira",
+      "Junto com a promessa para vida eterna",
+      "",
+      "Nosso Deus é nossa fundação",
+      "O Seu nome é forte proteção",
+      "E na eternidade",
+      "Louvaremos Sua grandeza eternamente",
+      "",
+      "Oh se alegre, vamos celebrar",
+      "E ao Criador iremos honrar",
+      "Pois a Igreja de Deus Ela é vitoriosa",
+      "Sobre toda a iniquidade",
+      "É a eterna promessa",
+      "",
+      "Pois a Igreja de Deus Ela é vitoriosa",
+      "Sobre toda a iniquidade",
+      "É a eterna promessa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGTATAGUMPAY",
+    "dhnId": "GPsYHXif1fWE1e6pgftf",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-19T10:33:06.000Z",
+    "modified": "2026-11-22T14:43:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANÇÃO DA VITÓRIA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

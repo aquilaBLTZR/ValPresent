@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MATIBAY NA MOOG (PORTUGUESE)",
+    "lines": [
+      "Pois divino é o Teu amor",
+      "Não desaparece, o amor perfeito",
+      "Que sentimos em todo o tempo",
+      "Que é confiável e nós provamos",
+      "",
+      "Incomparável é (Tu és, ó Pai)",
+      "O Teu precioso amor (por toda eternidade)",
+      "Tu nos guardaste (a nós, Teus servos)",
+      "E Te agradaste (Te agradaste)",
+      "do nosso ser humilde (Quão bom Tu és, nosso Senhor)",
+      "",
+      "Tu és a torre forte o nosso amado Senhor",
+      "A quem nós recorremos, os Teus humildes servos",
+      "A fortaleza e refúgio dos nossos corações",
+      "Por toda Tua bondade, Pai, louvores oferecemos",
+      "",
+      "Tu és, ó Deus, o nosso guia",
+      "Para cada passo dos Teus escolhidos",
+      "e tens zelado por todos nós,",
+      "apoiando e fortalecendo",
+      "",
+      "Incomparável é (Tu és, ó Pai)",
+      "O Teu precioso amor (por toda eternidade)",
+      "Tu nos cuidaste (a nós, Teus servos)",
+      "E nos salvaste (nos salvaste)",
+      "de todo tipo de mal (Quão bom Tu és, nosso Senhor)",
+      "",
+      "Tu és a torre forte o nosso amado Senhor",
+      "A quem nós recorremos, os Teus humildes servos",
+      "A fortaleza e refúgio dos nossos corações",
+      "Por toda Tua bondade, Pai, louvores oferecemos",
+      "",
+      "Com orgulho nós exaltamos o Teu santo Nome",
+      "Te louvaremos, (e cantaremos)",
+      "para todo sempre",
+      "",
+      "Tu és a torre forte o nosso amado Senhor",
+      "A quem nós recorremos, os Teus humildes servos",
+      "A fortaleza e refúgio dos nossos corações",
+      "Por toda Tua bondade, Pai, louvores oferecemos",
+      "",
+      "Tu és, o nosso Pai, nossa torre forte"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MATIBAY NA MOOG",
+    "dhnId": "3L6u56xGgp13HNXjjwxa",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-11-22T17:40:15.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TORRE FORTE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #011 – BUHAY NA DUNGIS-DUNGISAN (SPANISH)",
+    "lines": [
+      "NUESTRAS VIDAS MANCHADAS",
+      "",
+      "Venimos todos reunidos",
+      "Con alegría cantemos",
+      "Somos los pobres elegidos",
+      "Siempre alabémoslo",
+      "",
+      "Nuestras vidas están manchadas",
+      "Orarle a Dios que sean lavadas",
+      "Hasta morir arrepintámonos",
+      "para perdón de los pecados",
+      "",
+      "En los corazones grabemos",
+      "La doctrina que nos limpia",
+      "Guardémosla hasta el cielo",
+      "Remedio a los problemas",
+      "",
+      "Nuestras vidas están manchadas",
+      "Orarle a Dios que sean lavadas",
+      "Hasta morir arrepintámonos",
+      "para perdón de los pecados",
+      "",
+      "Nuestros deberes no dejemos",
+      "Hasta el final cumplámoslos",
+      "Si aún vivimos cuando venga Él",
+      "Ya no habrá más muerte",
+      "",
+      "Nuestras vidas están manchadas",
+      "Orarle a Dios que sean lavadas",
+      "Hasta morir arrepintámonos",
+      "para perdón de los pecados",
+      "",
+      "Allí no habrá más lágrimas",
+      "Aquí abunda la adversidad",
+      "Se irán todas nuestras angustias",
+      "Tendremos vida en paz",
+      "",
+      "Nuestras vidas están manchadas",
+      "Orarle a Dios que sean lavadas",
+      "Hasta morir arrepintámonos",
+      "para perdón de los pecados"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #011 – BUHAY NA DUNGIS-DUNGISAN",
+    "dhnId": "0uMr18GAPvEwWUy9kGl5",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:40:30.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #11",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

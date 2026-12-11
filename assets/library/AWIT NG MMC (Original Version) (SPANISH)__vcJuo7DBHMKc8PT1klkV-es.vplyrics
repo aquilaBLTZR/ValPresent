@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG MMC (Original Version) (SPANISH)",
+    "lines": [
+      "Cuando sentimos la tristeza",
+      "Tenemos el deseo de cantar",
+      "Si los problemas llenan nuestro corazón",
+      "Se alivia con las canciones para Dios",
+      "",
+      "Por eso nos encanta unirmos",
+      "En las canciones al Padre Dios",
+      "Lejos o cerca, dondequiera que vayamos",
+      "Canciones de alabanza, siempre llevamos",
+      "",
+      "Nuestra alegría es la alabanza",
+      "Nuestra voz es una parte pequeña",
+      "Hasta que seamos viejos",
+      "Y el pelo se vuelva gris",
+      "Le cantaremos con alegria",
+      "",
+      "Incluso si no tenemos plata",
+      "Solamente una guitarra",
+      "Vencemos la tristeza con los cantos",
+      "Hasta el cielo estaremos juntos",
+      "",
+      "Nuestra alegría es la alabanza",
+      "Nuestra voz es una parte pequeña",
+      "Hasta que seamos viejos",
+      "Y el pelo se vuelva gris",
+      "Le cantaremos con alegria",
+      "",
+      "Nuestra alegría es la alabanza",
+      "Nuestra voz es una parte pequeña",
+      "Hasta que seamos viejos",
+      "Y el pelo se vuelva gris",
+      "Le cantaremos con alegria",
+      "",
+      "Nuestra alegría es la alabanza",
+      "Nuestra voz es una parte pequeña",
+      "Hasta que seamos viejos",
+      "Y el pelo se vuelva gris",
+      "Le cantaremos con alegria",
+      "",
+      "Le cantaremos con alegria",
+      "(con alegria)",
+      "(con alegria, con alegria)",
+      "Cantando al Padre, nuestra alegria"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG MMC (Original Version)",
+    "dhnId": "vcJuo7DBHMKc8PT1klkV",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-08-18T09:36:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANCIÓN DEL CORO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

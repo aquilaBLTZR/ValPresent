@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA LUPA AY MAY LANGIT DIN (PORTUGUESE)",
+    "lines": [
+      "São tantas dores que causei a Ti",
+      "Recebi amor, e falhas retribui",
+      "De nada posso Te culpar",
+      "Pois pleno é Teu amor pra sempre vai durar",
+      "",
+      "O Teu carinho pude decifrar",
+      "Eu sei que não me deixarás",
+      "Se o coração doer demais",
+      "Primeiro vou chamar Teu santo nome, Pai",
+      "",
+      "A Ti, ó Pai, adorarei",
+      "agora e até no por vir",
+      "Na oração invocarei",
+      "Teu nome pra clamar a Ti",
+      "Mesmo em meio às aflições",
+      "se essa vida for cruel",
+      "Me basta estar junto a Ti",
+      "Assim na terra, também há céu",
+      "",
+      "Em meio às minhas lágrimas",
+      "Quando a mente está abalada",
+      "E o coração quer fraquejar",
+      "Sempre sinto Teu amor e que Tu estás lá",
+      "",
+      "A Ti, ó Pai, adorarei",
+      "agora e até no por vir",
+      "Na oração invocarei",
+      "Teu nome pra clamar a Ti",
+      "Mesmo em meio às aflições",
+      "se essa vida for cruel",
+      "Me basta estar junto a Ti",
+      "Assim na terra, também há céu",
+      "",
+      "A Tu, ó Pai, adorare",
+      "agora e até no por vir",
+      "Na oração invocarei",
+      "Teu nome pra clamar a Ti",
+      "Mesmo em meio às aflições",
+      "se essa vida for cruel",
+      "Me basta estar junto a Ti",
+      "Assim na terra, também há céu",
+      "",
+      "Me basta estar junto a Ti",
+      "Assim na terra, também há céu",
+      "Até na vida que há por vir,",
+      "Te louvarei amada Deus!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA LUPA AY MAY LANGIT DIN",
+    "dhnId": "qDcxfCEQ4aGDxUjX9kvF",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T05:05:40.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NA TERRA TAMBÉM HÁ CÉU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

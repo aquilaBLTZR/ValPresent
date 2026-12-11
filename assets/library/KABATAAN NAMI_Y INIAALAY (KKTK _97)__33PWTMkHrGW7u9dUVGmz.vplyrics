@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KABATAAN NAMI'Y INIAALAY (KKTK '97)",
+    "lines": [
+      "Panginoon dinggin Mo ang pagpuri",
+      "Ang awit na ito’y alay sa ‘Yo",
+      "Aming mga puso ngayo’y nagkaisa",
+      "Sa pagdakila sa pangalan Mo",
+      "",
+      "Kung kaya’t buong pusong iniaalay",
+      "Sampu ng lakas nami’t mga buhay",
+      "‘Di namin matumbasan ang Iyong pagmamahal",
+      "Tanging alay ay mapasalamatan",
+      "",
+      "Kabataan nami’y iniaalay",
+      "Hanggang wakas nitong aming buhay",
+      "‘Di namin matumbasan",
+      "Ang Iyong pagmamahal",
+      "Laan lamang sa ‘Yo Ama",
+      "Puso namin at kalul’wa",
+      "Magpakailanman",
+      "",
+      "Mula nang tanggapin mga aral Mo",
+      "Nabago ng lubos itong puso",
+      "Aming mga diwa ngayo’y nagkaisa",
+      "Sa pagl’walhati sa pangalan Mo",
+      "",
+      "Kung kaya’t taos pusong iniaalay",
+      "Ang bawat isa’y may pagsambang tunay",
+      "Hanggang sa walang hanggan doon sa bayang banal",
+      "Paglilingkuran naming mga hirang",
+      "",
+      "Kabataan nami’y iniaalay",
+      "Hanggang wakas nitong aming buhay",
+      "‘Di namin matumbasan",
+      "Ang Iyong pagmamahal",
+      "Laan lamang sa ‘Yo Ama",
+      "Puso namin at kalul’wa",
+      "Magpakailanman",
+      "",
+      "Aawitan Ka ng may kagalakan",
+      "Sasambahin sa katotohanan",
+      "",
+      "Kabataan nami’y iniaalay",
+      "Hanggang wakas nitong aming buhay",
+      "‘Di namin matumbasan",
+      "Ang Iyong pagmamahal",
+      "Laan lamang sa ‘Yo Ama",
+      "Puso namin at kalul’wa",
+      "Magpakailanman",
+      "",
+      "Magpakailanman"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KABATAAN NAMI'Y INIAALAY (KKTK '97)",
+    "dhnId": "33PWTMkHrGW7u9dUVGmz",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-03T00:00:00.000Z",
+    "modified": "2025-03-03T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KABATAAN NAMI'Y INIAALAY",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

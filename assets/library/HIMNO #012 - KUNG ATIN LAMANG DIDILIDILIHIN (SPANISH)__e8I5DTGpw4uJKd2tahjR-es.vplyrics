@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #012 - KUNG ATIN LAMANG DIDILIDILIHIN (SPANISH)",
+    "lines": [
+      "SI SOLO PENSAMOS ATENTAMENTE",
+      "",
+      "Si solo pensamos atentamente",
+      "en el amor de Jesús tan grande",
+      "Su vida preciosa dió totalmente",
+      "no hay dolor que sea igual al de Él",
+      "",
+      "Cantaré con alegría",
+      "al Dios el Creador de la vida",
+      "Persistiendo con Su ayuda",
+      "toda la Ley de Cristo voy a guardar",
+      "",
+      "Si del pecado te quieres apartar",
+      "lucha por entrar en la Iglesia",
+      "pues Cristo Jesús es el que invita",
+      "a nuestras almas que están fatigadas",
+      "",
+      "Cantaré con alegría",
+      "al Dios el Creador de la vida",
+      "Persistiendo con Su ayuda",
+      "toda la Ley de Cristo voy a guardar",
+      "",
+      "La Iglesia de Dios en Cristo Jesús",
+      "es Su don para todos nosotros",
+      "aquí debe entrar todo Su rebaño",
+      "la ansiedad acabará por completo",
+      "",
+      "Cantaré con alegría",
+      "al Dios el Creador de la vida",
+      "Persistiendo con Su ayuda",
+      "toda la Ley de Cristo voy a guardar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #012 - KUNG ATIN LAMANG DIDILIDILIHIN",
+    "dhnId": "e8I5DTGpw4uJKd2tahjR",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:48:08.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #12",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

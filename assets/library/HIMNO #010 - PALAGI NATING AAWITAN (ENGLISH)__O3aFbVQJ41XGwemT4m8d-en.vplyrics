@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #010 - PALAGI NATING AAWITAN (ENGLISH)",
+    "lines": [
+      "ALWAYS SING WITH GRACE IN OUR HEARTS",
+      "",
+      "Brethren dear, come sing together",
+      "In our hearts let’s praise our Maker",
+      "Thanking Him now and forever",
+      "Our Father, our Savior dear",
+      "",
+      "Always sing with grace in our hearts",
+      "And with gladness serve our Lord God",
+      "All the days and years of our lives",
+      "Let’s be grateful for His endless love",
+      "",
+      "We owe Him our lives and our strength",
+      "Every good thing that we all have",
+      "Let all praises be upon Him",
+      "God of Abraham and Israel",
+      "",
+      "Always sing with grace in our hearts",
+      "And with gladness serve our Lord God",
+      "All the days and years of our lives",
+      "Let’s be grateful for His endless love",
+      "",
+      "Father dear, we’re always grateful",
+      "From gross darkness You lit our souls",
+      "In the Church of God we were called",
+      "You have chosen us and made us whole",
+      "",
+      "Always sing with grace in our hearts",
+      "And with gladness serve our Lord God",
+      "All the days and years of our lives",
+      "Let’s be grateful for His endless love",
+      "",
+      "We rejoice, O Lord, in Your Name",
+      "‘Cause You eased us in all our pains",
+      "We’ll exalt Your Name forever",
+      "‘Til eternity with Jesus dear",
+      "",
+      "Always sing with grace in our hearts",
+      "And with gladness serve our Lord God",
+      "All the days and years of our lives",
+      "Let’s be grateful for His endless love"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #010 - PALAGI NATING AAWITAN",
+    "dhnId": "O3aFbVQJ41XGwemT4m8d",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:45:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #10",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

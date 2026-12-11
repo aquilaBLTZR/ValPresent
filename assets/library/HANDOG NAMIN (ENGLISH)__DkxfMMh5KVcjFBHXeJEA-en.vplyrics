@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANDOG NAMIN (ENGLISH)",
+    "lines": [
+      "O Father God, please hear our off’ring",
+      "A song so pure and full of meaning",
+      "Praises and thanks unto Your honor",
+      "We offer You our lives forever",
+      "",
+      "You are the only hope we have in life",
+      "For joy eternal with You by our side",
+      "O Holy Father, we trust in Your love",
+      "We worship You with our whole hearts",
+      "",
+      "You have become our shining light and guide",
+      "As we go and walk in the path of life",
+      "Your love for us is so pure and gentle",
+      "So we learned to love truly in turn",
+      "",
+      "O Father God, please hear our off’ring",
+      "A song so pure and full of meaning",
+      "Praises and thanks unto Your honor",
+      "We offer You our lives forever",
+      "",
+      "We offer You thanks that is unending",
+      "Until we reach Your home everlasting",
+      "In paradise where we all will gather",
+      "Fin’lly be with You there forever",
+      "",
+      "O Father God, please hear our off’ring",
+      "A song so pure and full of meaning",
+      "Praises and thanks unto Your honor",
+      "We offer You our lives forever",
+      "",
+      "Please hear our fervent prayer and our plea",
+      "To You our Father dear",
+      "",
+      "O Father God, please hear our off’ring",
+      "A song so pure and full of meaning",
+      "Praises and thanks unto Your honor",
+      "We offer You...",
+      "",
+      "O Father God, please hear our off’ring",
+      "A song so pure and full of meaning",
+      "Praises and thanks unto Your honor",
+      "We offer You our lives forever",
+      "",
+      "For we are Yours forevermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HANDOG NAMIN",
+    "dhnId": "DkxfMMh5KVcjFBHXeJEA",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-21T04:21:09.000Z",
+    "modified": "2026-08-18T08:21:51.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OUR OFFERING",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

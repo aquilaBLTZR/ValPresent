@@ -1,0 +1,95 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING PAG-IBIG KO (SPANISH)",
+    "lines": [
+      "Eres la esperanza en esta vida",
+      "Eres Tú la fuente de amor y bondad",
+      "acompáñame en la senda de vida",
+      "",
+      "En mi corazón y alma Tú siempre estás",
+      "todos los días Eres mi fortaleza",
+      "te ruego que siempre me protejas",
+      "",
+      "Tú Eres siempre me único",
+      "por ti mi corazón aprendió a amar",
+      "El único que me guía",
+      "para poder alcanzar la eternidad",
+      "",
+      "Pido que me guíes en toda mi vida",
+      "andar en rectitud en tu santa justicia",
+      "necesito tu ayuda y tu guía",
+      "",
+      "Jamás cambiaré es lo que Te prometo",
+      "Permaneceré en Tu todo el tiempo",
+      "Te ruego que no dejes a tu siervo",
+      "",
+      "Tú Eres siempre me único",
+      "por ti mi corazón aprendió a amar",
+      "El único que me guía",
+      "para poder alcanzar la eternidad",
+      "",
+      "Tú Eres siempre me único",
+      "por ti mi corazón aprendió a amar",
+      "El único que me guía",
+      "para poder alcanzar la eternidad",
+      "",
+      "El único que me guía",
+      "para poder alcanzar la eternidad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TANGING PAG-IBIG KO",
+    "dhnId": "jGODuL2gR91slvSFsCdo",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-10-30T05:23:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TÚ ERES SIEMPRE MI ÚNICO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

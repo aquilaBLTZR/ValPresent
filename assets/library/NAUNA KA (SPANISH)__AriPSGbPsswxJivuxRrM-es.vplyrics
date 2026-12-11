@@ -1,0 +1,94 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAUNA KA (SPANISH)",
+    "lines": [
+      "El primero",
+      "fuiste Tú en amar, aunque no soy digno",
+      "Tu compasión",
+      "me basta para mí, no valgo nada, no",
+      "Y por eso, Te estoy amando, fuiste",
+      "El primero",
+      "Gracias, Tú fuiste el primero",
+      "",
+      "Porque no vacilaste jamás",
+      "Tu amor es sin preferencia",
+      "Me amabas, confiaste en mi, oh Dios",
+      "Gracias, Tú fuiste el primero",
+      "",
+      "El primero",
+      "fuiste Tú que tenías fe en mi humilde ser",
+      "Esperabas",
+      "que me cambiara y Te obedeciera",
+      "Y ahora creo en ti, fuiste",
+      "El primero",
+      "Gracias, Tú fuiste el primero",
+      "",
+      "Porque no vacilaste jamás",
+      "Tu amor es sin preferencia",
+      "Me amabas, me esperabas, Padre",
+      "",
+      "Porque no vacilaste jamás",
+      "Tu amor es sin preferencia",
+      "Yo no olvidaré de agradecerte",
+      "Oh Padre, Tu fuiste el primero",
+      "",
+      "Gran Padre, Tú fuiste el primero",
+      "Gracias, Tú fuiste el primero"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NAUNA KA",
+    "dhnId": "AriPSGbPsswxJivuxRrM",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-11-22T13:57:04.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EL PRIMERO FUISTE TÚ",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

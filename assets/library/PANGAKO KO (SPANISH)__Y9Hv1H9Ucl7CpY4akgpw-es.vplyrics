@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGAKO KO (SPANISH)",
+    "lines": [
+      "Desde que Te conocí, oh Amor mío",
+      "El corazón comprendió en humillarse",
+      "Por Tu justicia Señor me formaste",
+      "He obtenido Tu amor y cuidado",
+      "",
+      "Te prometo oh Padre Dios",
+      "Solo Te amaré",
+      "De corazón adoraré para siempre",
+      "Contigo el gozo no se desvanece",
+      "Te ruego oh Señor, que nunca me dejes",
+      "",
+      "Ahora deseo verte oh Señor",
+      "Y contemplar la belleza de Tu rostro",
+      "Ayúdame en los padecimientos",
+      "Y sálvame de mis sufrimientos",
+      "",
+      "Te prometo oh Padre Dios",
+      "Solo Te amaré",
+      "De corazón adoraré para siempre",
+      "Contigo el gozo no se desvanece",
+      "Te ruego oh Señor, que nunca me dejes",
+      "",
+      "Adóptame,",
+      "oh ten piedad, Padre Santo",
+      "Cuenta todas mis lágrimas",
+      "y cámbialas por gozo",
+      "",
+      "Te prometo oh Padre Dios",
+      "Solo Te amaré",
+      "De corazón adoraré para siempre",
+      "Contigo el gozo no se desvanece",
+      "Te ruego oh Señor, que nunca me dejes",
+      "",
+      "Te prometo oh Padre Dios",
+      "Solo Te amaré",
+      "De corazón adoraré para siempre",
+      "Contigo el gozo no se desvanece",
+      "Te ruego oh Señor, que nunca me dejes",
+      "",
+      "Te ruego oh Señor... Que nunca me dejes"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGAKO KO",
+    "dhnId": "Y9Hv1H9Ucl7CpY4akgpw",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-06T10:52:44.000Z",
+    "modified": "2026-11-11T03:41:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TE PROMETO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

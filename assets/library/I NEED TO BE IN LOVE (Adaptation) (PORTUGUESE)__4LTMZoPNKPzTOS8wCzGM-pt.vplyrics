@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I NEED TO BE IN LOVE (Adaptation) (PORTUGUESE)",
+    "lines": [
+      "Quando compreendemos a razão da vida",
+      "O coração esta Te procurando",
+      "Como um novo nascimento, nova vida que deseja",
+      "Que precisa de uma mãe para o amar",
+      "",
+      "Grandioso Tu és Pai, És nossa confiança",
+      "Tu és o Criador desta vida",
+      "Sem duvidar que Tú és o majestoso Pai",
+      "Devemos nossa vida a Ti",
+      "",
+      "Este coração está corazón",
+      "Oh Pai o Teu imenso amor",
+      "A nossa vida ainda pouca pra retribuir",
+      "Só possa ação de graças ofertar",
+      "",
+      "Os corações transbordando de ações de graças",
+      "Embora não somos dignos aos Teus olhos",
+      "Sabemos que a verdade é Não há nada neste mundo",
+      "Pra Te retribuir, Oh Deus amado",
+      "",
+      "Este coração está corazón",
+      "Oh Pai o Teu imenso amor",
+      "A nossa vida ainda pouca pra retribuir",
+      "Só possa ação de graças ofertar",
+      "",
+      "Sabemos que amar nos precisamos",
+      "Sabemos todo tempo que perdemos",
+      "Precisamos ser perfeitos neste mundo imperfeito",
+      "Nisso é bom pensar No que temos encontrado",
+      "",
+      "Este coração está corazón",
+      "Oh Pai o Teu imenso amor",
+      "A nossa vida ainda pouca pra retribuir",
+      "Só possa ação de graças ofertar",
+      "",
+      "Só possa ação de graças ofertar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I NEED TO BE IN LOVE (Adaptation)",
+    "dhnId": "4LTMZoPNKPzTOS8wCzGM",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-08-18T10:47:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SABEMOS QUE AMAR NÓS PRECISAMOS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

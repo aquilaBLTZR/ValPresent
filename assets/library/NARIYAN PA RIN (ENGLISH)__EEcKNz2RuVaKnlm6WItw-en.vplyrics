@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARIYAN PA RIN (ENGLISH)",
+    "lines": [
+      "This heart of mine is hoping so",
+      "That you and I will meet once more",
+      "There’ll come a day I’m waiting for",
+      "When my tears won’t ever fall",
+      "For I missed you, felt as if alone",
+      "That fateful day when you were gone",
+      "But I trust with my whole heart",
+      "In our holy Father’s love",
+      "",
+      "In ever day, I’ll always strive",
+      "Work fervently, with all my might",
+      "To finish my course in this life",
+      "The end of my race and fight",
+      "I have this dream inside my heart",
+      "To behold Jesus my love",
+      "Whom you taught us as the old path",
+      "The way where we should all walk on",
+      "",
+      "Mem’ries that flash back in my mind",
+      "All the teachings you taught us",
+      "There’s no good thing our hands can find",
+      "That we can do without Jesus",
+      "And that’s why you always advised",
+      "In His law, we must abide",
+      "That should you ever go away",
+      "Know He will still always remain",
+      "",
+      "Though my heart hurt and deeply ached",
+      "When suddenly you went away",
+      "The hope that lives here in my heart",
+      "You’re just laid to your rest for now",
+      "And once again, we’ll carry on",
+      "The work that we began before",
+      "If I should be so blessed to",
+      "Obtain His good mercy too",
+      "",
+      "Mem’ries that flash back in my mind",
+      "All the teachings you taught us",
+      "There’s no good thing our hands can find",
+      "That we can do without Jesus",
+      "And that’s why you always advised",
+      "In His law, we must abide",
+      "That should you ever go away",
+      "Know He will still always remain",
+      "",
+      "And should that day fin’lly arrive",
+      "For me to rest and close my eyes",
+      "I pray to God Father on high",
+      "For those I’ll be leaving behind",
+      "The words of God so pure and just",
+      "Keep in heart and always hold fast",
+      "If should all go and fade away",
+      "Know He will still always remain"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NARIYAN PA RIN",
+    "dhnId": "EEcKNz2RuVaKnlm6WItw",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:53:59.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "STILL THERE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

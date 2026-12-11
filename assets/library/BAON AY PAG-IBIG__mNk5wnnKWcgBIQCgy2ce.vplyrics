@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BAON AY PAG-IBIG",
+    "lines": [
+      "Oras hindi magkasya",
+      "Mga kapatid nagkita-kita",
+      "Pananabik sa isa’t-isa",
+      "Ligaya’y nadarama",
+      "",
+      "Atas ng tungkulin",
+      "Kailangan maghiwahiwalay din",
+      "Lungkot ay ‘di maiwasan",
+      "Maulit pa kayang minsan",
+      "",
+      "Yakap na mahigpit",
+      "Pabaon ay pag-ibig",
+      "Kalakip ang pagdaing",
+      "Maingatan nawang palagi",
+      "",
+      "Kahit nasa malayo",
+      "Magkakalapit ang puso",
+      "Saan man tayo makarating",
+      "Pag-ibig ay baon natin",
+      "",
+      "Tayo’y maligaya",
+      "Nagpapayuhang magkasama",
+      "Lumalakad magkaakbay",
+      "Sa bahay ng Dios Ama",
+      "",
+      "Yakap na mahigpit",
+      "Pabaon ay pag-ibig",
+      "Kalakip ang pagdaing",
+      "Maingatan nawang palagi",
+      "Sa isang libong taon",
+      "Pag-asa’y makikitang muli...",
+      "",
+      "Sa isang libong taon",
+      "Pag-asa’y makikitang muli...",
+      "",
+      "Yakap na mahigpit",
+      "Pabaon ay pag-ibig",
+      "Kalakip ang pagdaing maingatan nawang palagi",
+      "Kahit nasa malayo magkakalapit ang puso",
+      "Saan man tayo makarating",
+      "Pag-ibig ay baon natin"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BAON AY PAG-IBIG",
+    "dhnId": "mNk5wnnKWcgBIQCgy2ce",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-11T04:55:44.000Z",
+    "modified": "2026-08-07T10:05:29.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BAON AY PAG-IBIG",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

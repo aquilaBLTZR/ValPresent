@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGARAP NG PUSO (SPANISH)",
+    "lines": [
+      "En cada día de nuestra vida",
+      "Tenemos un sueño que deseamos lograr",
+      "Te pedimos, Señor, en nuestra oración",
+      "Padre, que nosotros triunfemos",
+      "",
+      "La vida eterna el corazón la sueña",
+      "Allí la angustia se terminará",
+      "En la presencia del Padre y de Jesús",
+      "Allí la alegría no se desvanecerá",
+      "",
+      "Cuando vienen todas estas pruebas",
+      "Y el corazón parece afligido",
+      "Siempre recordamos a nuestro Jesús",
+      "Él nunca dejará a todos Sus siervos",
+      "",
+      "La vida eterna el corazón la sueña",
+      "Allí la angustia se terminará",
+      "En la presencia del Padre y de Jesús",
+      "Allí la alegría no se desvanecerá",
+      "",
+      "Llegaremos a Su reino",
+      "Estaremos con Dios el Padre",
+      "Alcanzaremos el sueño",
+      "Con la ayuda del Señor Jesús",
+      "Se acabará esta tristeza",
+      "",
+      "La vida eterna el corazón la sueña",
+      "Allí la angustia se terminará",
+      "En la presencia del Padre y de Jesús",
+      "Allí la alegría no se desvanecerá",
+      "",
+      "Que este corazón alcance el sueño"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGARAP NG PUSO",
+    "dhnId": "Bys45PZEIrr1g2p0aaLb",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-11-22T14:56:32.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SUEÑO DEL CORAZÓN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DALANGIN KO SA ‘YO",
+    "lines": [
+      "Sa tuwing aking naririnig ang tinig Mo",
+      "Ligaya ang nadarama ng puso ko",
+      "Hindi ko masayod ang kabutihan Mo",
+      "Kinahabagan Mo ang isang katulad ko",
+      "",
+      "Pangako ko sa Iyo ako’y maglilingkod",
+      "Sa pagpuri at pagsamba’y ‘di mapapagod",
+      "Habang nabubuhay ako’y magpupugay",
+      "Sa ‘Yo iaalay itong aking buhay",
+      "",
+      "Dalangin ko sa ‘Yo’y h’wag nang mawalay pa",
+      "Sa aral at kautusa’y mabubuhay",
+      "Hawakan Mo’t patnubayan",
+      "Ang puso ko at isipan",
+      "Nawa’y makaabot sa ‘Yong kaluwalhatian",
+      "",
+      "Pasalamat ko sa ‘Yo’y aking ihahandog",
+      "Magpakailanman ang tinig Mo ang himig ko",
+      "Ikaw ang kalakasan sa buhay kong ito",
+      "Hanggang wakas Ikaw ang Siyang iibigin ko",
+      "",
+      "Dalangin ko sa ‘Yo’y h’wag nang mawalay pa",
+      "Sa aral at kautusa’y mabubuhay",
+      "Hawakan Mo’t patnubayan",
+      "Ang puso ko at isipan",
+      "Nawa’y makaabot sa ‘Yong kaluwalhatian",
+      "",
+      "Ang nais ng puso ko ay makapiling Ka",
+      "Hanggang sa buhay na walang hanggan",
+      "Walang hanggan",
+      "",
+      "Dalangin ko sa ‘Yo’y h’wag nang mawalay pa",
+      "Sa aral at kautusa’y mabubuhay",
+      "Hawakan Mo’t patnubayan",
+      "Ang puso ko at isipan",
+      "Nawa’y makaabot sa ‘Yong kaluwalhatian",
+      "",
+      "Ahh… Oohh…",
+      "Dalangin ko sa ‘Yo’y h’wag nang mawalay pa",
+      "Oohh… Ahh…",
+      "",
+      "Hawakan Mo’t patnubayan",
+      "Ang puso ko at isipan",
+      "Nawa’y makaabot sa ‘Yong",
+      "Nawa’y makaabot sa ‘Yong",
+      "Kaluwalhatian"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DALANGIN KO SA ‘YO",
+    "dhnId": "6qwLKGEWlgUo2804GSqV",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2025-01-20T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DALANGIN KO SA ‘YO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,84 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #002 - AMA NAMING LUBHANG BANAL (ENGLISH)",
+    "lines": [
+      "OUR MOST HOLY FATHER",
+      "",
+      "Our Father God most holy",
+      "Grant Your children Your mercy",
+      "For a long time we have gone astray",
+      "But You’ve shown and led the way",
+      "Your great mercy, may we merit Your sweet grace",
+      "Your kind blessings, may we have now and always",
+      "",
+      "We give praises, thanks, and glory",
+      "For Your love and Your mercy",
+      "From much perils You have saved us",
+      "Done through Your begotten Son",
+      "Oh dear Father, keep us in Your love and care",
+      "We, Your servants, pleading fervently in pray’r",
+      "",
+      "Indebted are we forever",
+      "Unto You our Father dear",
+      "Though we be low, worthless in life",
+      "Made us worthy in Your eyes",
+      "May You keep us, whom you saved from death to life",
+      "Always guide us to be in Your Paradise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #002 - AMA NAMING LUBHANG BANAL",
+    "dhnId": "z5qadjwhGNgkLJh7Smbt",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-08-10T22:49:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #2",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

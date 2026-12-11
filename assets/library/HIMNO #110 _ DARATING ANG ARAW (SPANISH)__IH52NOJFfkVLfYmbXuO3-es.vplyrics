@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #110 – DARATING ANG ARAW (SPANISH)",
+    "lines": [
+      "VENDRÁ EL DÍA",
+      "",
+      "Va a venir el día que no podremos evitar",
+      "En el lado oriental aparecerá",
+      "Todos los ojos verán hasta el lado occidental",
+      "Jesús, la luz no Le pueden contemplar",
+      "",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Juez de los vivos y de los muertos",
+      "",
+      "Sonará la trompeta, los muertos resucitarán",
+      "Vendrán delante del Rey en el tribunal",
+      "La recompensa a todos los hombres será dada",
+      "Gozo al que obtuvo la victoria",
+      "",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Juez de los vivos y de los muertos",
+      "",
+      "Esforcémonos por llevar la cruz en nuestra vida",
+      "Y que no perdamos la esperanza",
+      "Procuremos estar siempre dentro de la Iglesia",
+      "No en el eterno fuego de angustia",
+      "",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Va a venir nuestro Señor",
+      "(Juez de los vivos y de los muertos)",
+      "Juez de los vivos y de los muertos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #110 – DARATING ANG ARAW",
+    "dhnId": "IH52NOJFfkVLfYmbXuO3",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-11-25T00:00:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #110",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

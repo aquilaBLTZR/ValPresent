@@ -1,0 +1,127 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OBLADI, OBLADA (Adaptation) (ENGLISH)",
+    "lines": [
+      "However it may be said it’s a joy still",
+      "If from a heart that is but sincere",
+      "And in every language you will hear it ring",
+      "Thanksgiving unto the Father who made all things",
+      "",
+      "Salamat, we thank You, Obrigado",
+      "Gracias, Señor Nuestro Dios",
+      "Hananim kke gamsa, Arigato,",
+      "Xièxiè, Gott sei Dank, Merci",
+      "",
+      "We offer You praises from our hearts, O Lord",
+      "Acciones de gracias sin cesar",
+      "Nos agradecemos Teu amor oh Deus",
+      "E louvarei O Teu nome para sempre",
+      "",
+      "Salamat, we thank You, Obrigado",
+      "Gracias, Señor Nuestro Dios",
+      "Hananim kke gamsa, Arigato,",
+      "Xièxiè, Gott sei Dank, Merci",
+      "",
+      "We’ll glorify Your most holy name, O God",
+      "All our praises will be just for You",
+      "Lord, we offer these to You",
+      "",
+      "However it may be said it’s a joy still",
+      "If from a heart that is but sincere",
+      "And in every language you will hear it ring",
+      "Thanksgiving unto the Father who made all things",
+      "",
+      "Salamat, we thank You, Obrigado",
+      "Gracias, Señor Nuestro Dios",
+      "Hananim kke gamsa, Arigato,",
+      "Xièxiè, Gott sei Dank, Merci",
+      "",
+      "We’ll glorify Your most holy name, O God",
+      "All our praises will be just for You",
+      "Lord, we offer these to You",
+      "",
+      "We offer You praises from our hearts, O Lord",
+      "Acciones de gracias sin cesar",
+      "Nos agradecemos Teu amor oh Deus",
+      "E louvarei O Teu nome para sempre",
+      "",
+      "Salamat, we thank You, Obrigado",
+      "Gracias, Señor Nuestro Dios",
+      "Hananim kke gamsa, Arigato,",
+      "Xièxiè, Gott sei Dank, Merci",
+      "",
+      "Salamat, we thank You, Obrigado",
+      "Gracias, Señor Nuestro Dios",
+      "Hananim kke gamsa, Arigato,",
+      "Xièxiè, Gott sei Dank, Merci",
+      "",
+      "Xièxiè, Gott sei Dank, Merci",
+      "Xièxiè, Gott sei Dank, Merci"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "OBLADI, OBLADA (Adaptation)",
+    "dhnId": "AeAz82JpaID65OHm5PKn",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-30T00:00:00.000Z",
+    "modified": "2026-11-04T16:01:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OBLADI, OBLADA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

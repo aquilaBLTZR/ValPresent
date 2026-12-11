@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NAMIN ALAY SA ‘YO (PORTUGUESE)",
+    "lines": [
+      "Ó nosso Deus Pai,",
+      "nos sentimos cheios de alegria",
+      "Porque Tu nos deste novo sentido,",
+      "colorindo nossas vidas",
+      "Deste mundo Tu salvaste a nos,",
+      "dos prazeres desta terra",
+      "Totalmente transformante nossas almas",
+      "",
+      "Nosso velho ser foi revestido agora",
+      "por Tua justiça",
+      "Tu esqueceste nossos pecados",
+      "limpando as imundícias",
+      "Então cantamos a Ti Senhor",
+      "a oferta de louvor",
+      "O eterno e nosso mais sincero amor",
+      "",
+      "Quão grande é a alegria em nossos corações",
+      "Pois este é o dia de ofertar canções",
+      "Toda irmandade a celebrar",
+      "ofertando com amor",
+      "Ação de graças a Ti nosso Senhor",
+      "",
+      "Nós prometemos que até o fim",
+      "vamos Te servir",
+      "Conhecimento, vida e força",
+      "vamos dedicar a Ti",
+      "Pra sermos úteis instrumentos,",
+      "servir sem hesitar",
+      "Até a eternidade alcançar",
+      "",
+      "Quão grande é a alegria em nossos corações",
+      "Pois este é o dia de ofertar canções",
+      "Toda irmandade a celebrar",
+      "ofertando com amor",
+      "Ação de graças a Ti nosso Senhor",
+      "",
+      "Deste mundo Tu salvaste a nós,",
+      "E pra sempre Contigo estejamos",
+      "",
+      "Quão grande é a alegria em nossos corações",
+      "Pois este é o dia de ofertar canções",
+      "Toda irmandade a celebrar",
+      "ofertando com amor",
+      "",
+      "Ação de graças a Ti",
+      "Ação de graças a Ti",
+      "Ação de graças a Ti",
+      "nosso Senhor",
+      "a Ti Senhor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PASALAMAT NAMIN ALAY SA ‘YO",
+    "dhnId": "wWVPMzcguDXwUW5blHLr",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-23T00:00:00.000Z",
+    "modified": "2026-10-16T05:29:29.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AÇÃO DE GRAÇAS QUE VEM DO CORAÇÃO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

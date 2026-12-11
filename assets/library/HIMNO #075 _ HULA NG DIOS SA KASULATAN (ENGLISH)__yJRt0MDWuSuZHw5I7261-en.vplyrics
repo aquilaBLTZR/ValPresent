@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #075 – HULA NG DIOS SA KASULATAN (ENGLISH)",
+    "lines": [
+      "PROPHECIES OF GOD IN THE SCRIPTURES",
+      "",
+      "God’s prophecies that the Bible foretold",
+      "When the world draws near its end will unfold",
+      "Heaven and earth will fade and be no more",
+      "And the words of God will happen, lo and behold",
+      "",
+      "The banner, raise... And let the warning be proclaimed",
+      "Unto the youth and all ages of men",
+      "Unto all those who ignore all the signs",
+      "So they will be saved from sorrows and from all plights",
+      "",
+      "The prophecies that we all will behold",
+      "Knowledge will grow unlike ever before",
+      "Ships sail at sea and planes soar in the sky",
+      "Many shall run to and fro to lands, far and wide",
+      "",
+      "The banner, raise... And let the warning be proclaimed",
+      "Unto the youth and all ages of men",
+      "Unto all those who ignore all the signs",
+      "So they will be saved from sorrows and from all plights",
+      "",
+      "The word and deed and behavior of men",
+      "They’ll live in vices from time and again",
+      "And we’ll see hardheaded children these days",
+      "Disobedient to their parents, bringing disgrace",
+      "",
+      "The banner, raise... And let the warning be proclaimed",
+      "Unto the youth and all ages of men",
+      "Unto all those who ignore all the signs",
+      "So they will be saved from sorrows and from all plights",
+      "",
+      "And what will hinder some men to return",
+      "Their hearts to Jesus and follow His words",
+      "The love of money and ungodly gain",
+      "Making them forget the Lord and live not in faith",
+      "",
+      "The banner, raise... And let the warning be proclaimed",
+      "Unto the youth and all ages of men",
+      "Unto all those who ignore all the signs",
+      "So they will be saved from sorrows and from all plights",
+      "",
+      "Come everyone and immediately heed",
+      "All who are lost, God is calling His sheep",
+      "From all your sins, now repent in your heart",
+      "To receive eternal life from the loving God",
+      "",
+      "The banner, raise... And let the warning be proclaimed",
+      "Unto the youth and all ages of men",
+      "Unto all those who ignore all the signs",
+      "So they will be saved from sorrows and from all plights"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #075 – HULA NG DIOS SA KASULATAN",
+    "dhnId": "yJRt0MDWuSuZHw5I7261",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T04:18:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #75",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

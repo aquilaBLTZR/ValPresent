@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #009 - DAING NA MULA SA KALBARYO (SPANISH)",
+    "lines": [
+      "LOS GEMIDOS DESDE EL CALVARIO",
+      "",
+      "Los gemidos desde el calvario",
+      "han entrado en mi corazón",
+      "Palabra sincera de Cristo,",
+      "es el mensaje a todo el mundo",
+      "",
+      "De terror… de terror",
+      "Y sin fin… y sin fin",
+      "Temblará el enemigo vil… mal y vil",
+      "A Jesús… a Jesús",
+      "Únete… únete",
+      "El terror de la maldad es Él",
+      "",
+      "Sufrió azotes y espinas",
+      "Su costado herido fue con lanza",
+      "Ha soportado la amargura",
+      "Consumado es, dijo al final",
+      "",
+      "De terror… de terror",
+      "Y sin fin… y sin fin",
+      "Temblará el enemigo vil… mal y vil",
+      "A Jesús… a Jesús",
+      "Únete… únete",
+      "El terror de la maldad es Él",
+      "",
+      "Has sufrido, sin nada que decir",
+      "Hermoso ejemplo para mí",
+      "Jesús tiende Tu mano hacia mi",
+      "Tómame como siervo para Ti",
+      "",
+      "De terror… de terror",
+      "Y sin fin… y sin fin",
+      "Temblará el enemigo vil… mal y vil",
+      "A Jesús… a Jesús",
+      "Únete… únete",
+      "El terror de la maldad es Él"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #009 - DAING NA MULA SA KALBARYO",
+    "dhnId": "dxSWkqJz7tpqUagNT0if",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-11-03T08:36:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #9",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

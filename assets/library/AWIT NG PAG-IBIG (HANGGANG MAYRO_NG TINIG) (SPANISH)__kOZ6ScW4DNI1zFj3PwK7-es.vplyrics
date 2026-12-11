@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-IBIG (HANGGANG MAYRO’NG TINIG) (SPANISH)",
+    "lines": [
+      "Mientras tengamos voz",
+      "nosotros cantaremos",
+      "Himnos y cánticos a Ti, oh Padre Dios",
+      "Y cuando se pase todo",
+      "Hasta el cielo ofreceremos",
+      "Siempre y para siempre la canción de amor",
+      "",
+      "Permaneceremos Tus siervos",
+      "En Ti esperamos",
+      "Aun perseguidos, hasta difamados",
+      "Soportarémoslos para verte, Dios amado",
+      "",
+      "Pero no puedo hacerlo",
+      "Si yo estoy solo",
+      "Aguantar el dolor con adversidad",
+      "Purifica mi corazón y limpia mi alma",
+      "",
+      "Mientras tengamos voz",
+      "nosotros cantaremos",
+      "Himnos y cánticos a Ti, oh Padre Dios",
+      "Y cuando se pase todo",
+      "Hasta el cielo ofreceremos",
+      "Siempre y para siempre la canción de amor",
+      "",
+      "Padre, Te agradecemos",
+      "Por Tu llamamiento",
+      "Nosotros, los pobres, también pecadores",
+      "En Tu pueblo nos elegiste y nos cuidaste",
+      "",
+      "No hay nada que pagarte",
+      "Todas Tus bondades",
+      "Sino en el canto y Te alabamos",
+      "Siempre adoraremos Tu nombre altísimo",
+      "",
+      "Mientras tengamos voz",
+      "nosotros cantaremos",
+      "Himnos y cánticos a Ti, oh Padre Dios",
+      "Y cuando se pase todo",
+      "Hasta el cielo ofreceremos",
+      "Siempre y para siempre la canción de amor",
+      "",
+      "Canción de amor en la santa ciudad",
+      "Al lado de Jesús hasta la vida eterna",
+      "",
+      "Mientras tengamos voz",
+      "nosotros cantaremos",
+      "Himnos y cánticos a Ti, oh Padre Dios",
+      "Y cuando se pase todo",
+      "Hasta el cielo ofreceremos",
+      "Siempre y para siempre la canción de amor",
+      "",
+      "Siempre y para siempre la canción de amor",
+      "La canción de amor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAG-IBIG (HANGGANG MAYRO’NG TINIG)",
+    "dhnId": "kOZ6ScW4DNI1zFj3PwK7",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-07-04T10:32:43.000Z",
+    "modified": "2026-12-10T16:54:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LA CANCIÓN DE AMOR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

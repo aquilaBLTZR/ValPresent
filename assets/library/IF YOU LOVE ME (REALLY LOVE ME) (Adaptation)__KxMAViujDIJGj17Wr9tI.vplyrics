@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IF YOU LOVE ME (REALLY LOVE ME) (Adaptation)",
+    "lines": [
+      "Hanggang sa araw ay magdilim",
+      "Buwan ma’y mawalan ng ningning",
+      "Pag-ibig Mo’y walang maliw",
+      "Oh Hesus aking giliw",
+      "",
+      "Sa tulong ng Iyong Espiritu",
+      "Ang lahat ay matitiis ko",
+      "Anoman maging palad ko",
+      "Ay mananatiling lingkod Mo",
+      "",
+      "Di ako tatalikod",
+      "Sa Iyo’y pakukupkop",
+      "Panginoon kong Hesus",
+      "Ang buhay sa ‘Yo’y alay",
+      "Sa hirap, ginhawa man",
+      "Makasama Ka lamang",
+      "",
+      "At kung ang mundo’y magunaw na",
+      "Darating malaong pag-asa",
+      "Ang Ama ay makikita",
+      "Ligaya ay wala ng hangga",
+      "",
+      "Ang mukha Niya’y makikita",
+      "Ligaya ay walang kapara"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IF YOU LOVE ME (REALLY LOVE ME) (Adaptation)",
+    "dhnId": "KxMAViujDIJGj17Wr9tI",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-10T10:32:47.000Z",
+    "modified": "2026-08-25T13:14:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "IF YOU LOVE ME (REALLY LOVE ME)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 24,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

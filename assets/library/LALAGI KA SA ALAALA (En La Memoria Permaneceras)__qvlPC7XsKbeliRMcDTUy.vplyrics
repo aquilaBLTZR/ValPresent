@@ -1,0 +1,117 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LALAGI KA SA ALAALA (En La Memoria Permanecerás)",
+    "lines": [
+      "Isang kaaliwan nati’y makita",
+      "Pananampalataya ng isa’t isa",
+      "Ibayong tibay at kagalakan",
+      "Ang kapuwa nating nararamdaman",
+      "",
+      "Ang iyong pananampalatayang taglay",
+      "Na ipinakita’t ‘pinadamang tunay",
+      "Iyong pag-ibig, gawang mabubuti",
+      "Sa aking alaala’y lalagi",
+      "",
+      "At kung sakaling malimot ko na",
+      "Hindi lilimutin ng ating Ama",
+      "Gawa at pag-ibig mong ipinakita",
+      "Nawa’y kamtin mo pagpapala Niya’t awa",
+      "",
+      "Aking ipinagpapasalamat",
+      "Mga pag-alaala’t paglingap",
+      "‘Di man tayo magkapiling palagi",
+      "Ikaw ay nasa puso at panalangin",
+      "",
+      "At kung sakaling malimot ko na",
+      "Hindi lilimutin ng ating Ama",
+      "Gawa at pag-ibig mong ipinakita",
+      "Nawa’y kamtin mo pagpapala Niya’t awa",
+      "",
+      "Sa puso ko ang pagnanasang",
+      "Ikaw ay makasama’t makitang mukhaan",
+      "Ang panalangin ko at pagsamo",
+      "Muli, sana ay magkapiling tayo",
+      "",
+      "Ang mga matamis na alaala",
+      "Laging nasa puso’t ginugunita",
+      "",
+      "At kung sakaling malimot ko na",
+      "Hindi lilimutin ng ating Ama",
+      "Gawa at pag-ibig mong ipinakita",
+      "Nawa’y kamtin mo pagpapala Niya’t awa",
+      "",
+      "At kung sakaling malimot ko na",
+      "Hindi lilimutin ng ating Ama",
+      "Gawa at pag-ibig mong ipinakita",
+      "Nawa’y kamtin mo pagpapala Niya’t awa",
+      "",
+      "Lalagi ka sa Kaniyang alaala",
+      "Nawa’y kamtin mo pagpapala Niya’t awa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LALAGI KA SA ALAALA (En La Memoria Permanecerás)",
+    "dhnId": "qvlPC7XsKbeliRMcDTUy",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-02T20:01:13.000Z",
+    "modified": "2026-01-02T20:02:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LALAGI KA SA ALAALA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(En La Memoria Permanecerás)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Composed by Bro. Josel Mallari",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

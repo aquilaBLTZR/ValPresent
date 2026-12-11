@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASASALAMATAN (Extended) (PORTUGUESE)",
+    "lines": [
+      "Agradeceremos... nosso Deus eternamente",
+      "E nós louvaremos... O Teu grandioso nome",
+      "",
+      "Ahhh...",
+      "",
+      "Agradeceremos nosso Deus eternamente",
+      "E nós louvaremos o Teu grandioso nome",
+      "A Tua grandeza juntos proclamaremos",
+      "Até findar a vida agradeceremos",
+      "",
+      "Te oferecemos Pai canções de louvores",
+      "Com toda alegria nós Te adoramos",
+      "Nós oferecemos com vozes de júbilo",
+      "E a Tua bondade nós proclamamos",
+      "",
+      "Agradeceremos nosso Deus eternamente",
+      "E nós louvaremos o Teu grandioso nome",
+      "A Tua grandeza juntos proclamaremos",
+      "Até findar a vida agradeceremos",
+      "",
+      "Em todo o tempo ao Pai serviremos",
+      "E em todo momento nós Te louvaremos",
+      "Te retribuir com vida e força ainda é pouco",
+      "A nossa oferta é ações de graças darmos",
+      "",
+      "Agradeceremos nosso Deus eternamente",
+      "E nós louvaremos o Teu grandioso nome",
+      "A Tua grandeza juntos proclamaremos",
+      "Até findar a vida agradeceremos",
+      "",
+      "Ahhh...",
+      "",
+      "Agradeceremos...",
+      "Agradeceremos...",
+      "",
+      "Agradeceremos Nosso Deus eternamente",
+      "E nós louvaremos o Teu grandioso nome",
+      "A Tua grandeza juntos proclamaremos",
+      "Até findar a vida agradeceremos",
+      "",
+      "Agradeceremos nosso Deus eternamente",
+      "E nós louvaremos o Teu grandioso nome",
+      "A Tua grandeza juntos proclamaremos",
+      "Até findar a vida agradeceremos",
+      "",
+      "Eternamente...",
+      "Amém"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PASASALAMATAN (Extended)",
+    "dhnId": "LF9vXYOe5JSlqFt0L7jl",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-08-18T09:43:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AGRADECEREMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG AKING SINTA (Adaptation I Started A Joke) (PORTUGUESE)",
+    "lines": [
+      "Ele é meu amor",
+      "e a esperança na vida",
+      "Quando eu estou só, Dele passo a lembrar",
+      "",
+      "Quando Ele se foi,",
+      "Prometeu que voltaria",
+      "Eu estou esperando e vou perseverar",
+      "",
+      "Tristezas do coração",
+      "Em breve desaparecerão",
+      "Pois vem o meu Senhor",
+      "Que é o meu amor maior",
+      "",
+      "E se eu morrer, nesta minha espera",
+      "No último dia, me reviverá",
+      "",
+      "Tristezas do coração",
+      "Em breve desaparecerão",
+      "O meu Jesus virá",
+      "Único que eu vou amar",
+      "",
+      "E se eu morrer, nesta minha espera",
+      "No último dia, me reviverá",
+      "",
+      "Me reviverá",
+      "Para sempre vou viver"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG AKING SINTA (Adaptation I Started A Joke)",
+    "dhnId": "qzArrbtegJ7ztNFGGRAb",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-09T09:41:17.000Z",
+    "modified": "2026-11-04T15:22:45.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ELE É MEU AMOR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation I Started A Joke)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

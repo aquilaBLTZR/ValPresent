@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GLORIA DEO IN EXCELCIS (PORTUGUESE)",
+    "lines": [
+      "Glória ao nosso Deus em Excelso",
+      "(Glória ao nosso Deus em Excelso)",
+      "Glória ao nosso Deus em Excelso",
+      "(Glória ao nosso Deus em Excelso)",
+      "",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória, glória a Deus, glória em excelso",
+      "",
+      "Nós viemos celebrar as maravilhas que fizeste",
+      "E a Ti cantar louvores pois Teu Filho Tu nos deste",
+      "Lavou as impurezas os pecados redimiu",
+      "Ó Pai, Tu és o Único gratidão a Ti nos damos",
+      "",
+      "Tua luz brilhando em nós guia os corações da gente",
+      "Nós agora somos livres porque nos aliviaste",
+      "Honramos e pregamos a Tua Majestade",
+      "Ação de graças eterna é a nossa oferta a Ti",
+      "",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória, glória a Deus, glória em excelso",
+      "",
+      "Santificação da alma pra herdar a vida eterna",
+      "E deste a nós coragem para as lutas suportar",
+      "Trouxeste-nos a perfeição com força nós louvamos",
+      "Abençoados somos, para sempre aos Teus olhos",
+      "",
+      "Glória, glória a Deus, glória nas alturas",
+      "Glória, glória a Deus, glória nas alturas",
+      "",
+      "Aleluia, glória nas alturas",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória, glória a Deus, glória em excelso",
+      "",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória, glória a Deus, glória em excelso",
+      "Glória nas alturas",
+      "Glória a Deus"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "GLORIA DEO IN EXCELCIS",
+    "dhnId": "gS0Q0VebbDRBHtkYCiu5",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-10-16T14:05:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GLÓRIA A DEUS EM EXCELSO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

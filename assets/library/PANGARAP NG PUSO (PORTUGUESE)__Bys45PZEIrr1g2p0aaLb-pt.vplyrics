@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGARAP NG PUSO (PORTUGUESE)",
+    "lines": [
+      "Todos os dias de nossas vidas",
+      "Um sonho queremos realizar",
+      "Que em oração e nas súplicas",
+      "Nós desejamos um dia alcançar",
+      "",
+      "O sonho do coração é a vida eterna",
+      "Toda angústia desaparecerá",
+      "Junto ao nosso Pai e Seu Filho que nos ama",
+      "A felicidade jamais acabará",
+      "",
+      "A cada provação que nos enfrentamos",
+      "Os nossos corações ficam arrasados",
+      "Então da promessa de Jesus nós lembramos",
+      "De nunca nos deixar abandonados",
+      "",
+      "O sonho do coração é a vida eterna",
+      "Toda angústia desaparecerá",
+      "Junto ao nosso Pai e Seu Filho que nos ama",
+      "A felicidade jamais acabará",
+      "",
+      "Com Deus Pai na Nova Terra",
+      "Nós teremos vida eterna",
+      "E com ajuda de Jesus",
+      "O sonho se realizará",
+      "Nossa tristeza irá acabar",
+      "",
+      "O sonho do coração é a vida eterna",
+      "Toda angústia desaparecerá",
+      "Junto ao nosso Pai e Seu Filho que nos ama",
+      "A felicidade jamais acabará",
+      "",
+      "Alcançando o sonho do coração"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGARAP NG PUSO",
+    "dhnId": "Bys45PZEIrr1g2p0aaLb",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-11-22T14:56:32.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SONHO DO CORAÇÃO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

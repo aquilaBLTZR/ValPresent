@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANOTHER SUNRISE (Adaptation Tequila Sunrise)",
+    "lines": [
+      "I thank God for another sunrise",
+      "His great mercies never end",
+      "They’re new again",
+      "",
+      "It is by His mighty hand",
+      "My mind was opened to understand",
+      "What was hidden",
+      "",
+      "There are times when I feel so down",
+      "Just another battle day has come",
+      "But it just turns around",
+      "",
+      "Words cannot define the feeling",
+      "When the Spirit is teaching on",
+      "What’s never known",
+      "",
+      "Oh and it’s a stunning feeling",
+      "When profound wisdom is spoken",
+      "I comprehend",
+      "",
+      "It’s another dose of courage",
+      "To face all the challenges that come",
+      "Tough trials come",
+      "",
+      "I thank God for another sunrise",
+      "This world may not be the same",
+      "But God remains"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANOTHER SUNRISE (Adaptation Tequila Sunrise)",
+    "dhnId": "mMlvhFF0QrG2XrRkFHQT",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-09-27T00:00:00.000Z",
+    "modified": "2025-09-27T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ANOTHER SUNRISE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Tequila Sunrise)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

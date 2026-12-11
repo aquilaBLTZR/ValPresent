@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA LA VERDAD",
+    "lines": [
+      "Nung una'y medyo naiilang pa dahil magkakaiba",
+      "Ngunit di naglaon ay natutunan na rin na makisama",
+      "Kaya't wala nang hihigit pa sa saya na nadarama",
+      "Ngayon ay kayang-kaya ko nang ipagsigawan na",
+      "",
+      "Dito kami ay natuto kung paano makihalubilo",
+      "Naniniwala na may dahilan kung ba’t tayo nandito",
+      "",
+      "Sama-sama nating abutin ang pangarap sa La Verdad",
+      "Ibahagi ang magagandang natutunan sa lahat",
+      "Tayo'y magkaisa, maghawak-kamay, magtutulungan",
+      "Tayo ay iisa, magtatagumpay nang sabay-sabay",
+      "sa La Verdad",
+      "Sa La Verdad…",
+      "",
+      "Salamat sa Dios sa mga taong nakasuporta",
+      "Upang mabuksan sa aming puso ang pagasa",
+      "Asahang hinding-hindi pababayaan, pagbubutihan pa",
+      "Ito ay dahil kayang-kaya ko nang ipagsigawan na",
+      "",
+      "Dito kami ay natuto kung paano makihalubilo",
+      "Naniniwala na may dahilan kung ba’t tayo nandito",
+      "",
+      "Sama-sama nating abutin ang pangarap sa La Verdad",
+      "Ibahagi ang magagandang natutunan sa lahat",
+      "Tayo'y magkaisa, maghawak-kamay, magtutulungan",
+      "Tayo ay iisa, magtatagumpay nang sabay-sabay",
+      "sa La Verdad",
+      "Sa La Verdad…",
+      "Lalalalalala Lalalalala Lalalala",
+      "",
+      "Sa ilang panahon na tayo ay magkakasama",
+      "Isang pamilya na rin ang ating turingan",
+      "",
+      "Lumipas man ang taon alalahanin pa rin kung saan nagsimula",
+      "",
+      "Sama-sama nating abutin ang pangarap sa La Verdad",
+      "Ibahagi ang magagandang natutunan sa lahat",
+      "Tayo'y magkaisa, maghawak-kamay, magtutulungan",
+      "Tayo ay iisa, magtatagumpay nang sabay-sabay",
+      "sa La Verdad",
+      "Sa La Verdad",
+      "",
+      "Lalalalalala Lalalalala Lalalala",
+      "Sa La Verdad",
+      "Lalalalalala Lalalalala Lalalala"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA LA VERDAD",
+    "dhnId": "Wo7rRSHqecOQSGwrt1Uf",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-14T00:00:00.000Z",
+    "modified": "2025-01-14T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SA LA VERDAD",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

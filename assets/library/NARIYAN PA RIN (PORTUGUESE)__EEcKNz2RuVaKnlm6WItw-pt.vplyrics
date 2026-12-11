@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARIYAN PA RIN (PORTUGUESE)",
+    "lines": [
+      "Meu coração espera que",
+      "mais uma vez possa te ver",
+      "As lágrimas dos olhos meus",
+      "um dia vão desaparecer",
+      "No dia que você partiu",
+      "senti o vazio ao te perder",
+      "Mas confio no amor de Deus Pai",
+      "que irá permanecer",
+      "",
+      "Com diligência sempre vou",
+      "me esforçar a trabalhar",
+      "pra que a minha carreira eu",
+      "possa vir a terminar",
+      "Eu desejo ver Jesus",
+      "a quem sempre vou amar",
+      "ensinou o caminho antigo",
+      "onde devemos andar",
+      "",
+      "Recordações fazem lembrar",
+      "suas pregações a nós",
+      "Que se não temos a companhia",
+      "de Jesus, nada podemos",
+      "Por isso você instruiu",
+      "a cumprir os mandamentos",
+      "Se um dia você nos deixasse,",
+      "Ele estaria sempre entre nós",
+      "",
+      "De repente você partiu,",
+      "meu coração doeu demais",
+      "A minha esperança é",
+      "que somente descansa em paz",
+      "O seu legado de amor",
+      "continuaremos de coração",
+      "Que Deus possa me ajudar",
+      "e me dar a compaixão",
+      "",
+      "Recordações fazem lembrar",
+      "suas pregações a nós",
+      "Que se não temos a companhia",
+      "de Jesus, nada podemos",
+      "Por isso você instruiu",
+      "a cumprir os mandamentos",
+      "Se um dia você nos deixasse,",
+      "Ele estaria sempre entre nós",
+      "",
+      "Se o dia chegar se for minha vez",
+      "de partir e descansar",
+      "Pela oração eu peço ao Pai",
+      "por quem eu vou deixar",
+      "que eles sempre se apeguem",
+      "nas puras doutrinas do Pai",
+      "Mesmo se todos forem sumir",
+      "o nosso Deus sempre estará"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NARIYAN PA RIN",
+    "dhnId": "EEcKNz2RuVaKnlm6WItw",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:53:59.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ELE SEMPRE ESTARA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

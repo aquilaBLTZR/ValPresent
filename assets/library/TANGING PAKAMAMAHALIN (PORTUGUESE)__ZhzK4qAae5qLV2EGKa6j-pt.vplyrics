@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TANGING PAKAMAMAHALIN (PORTUGUESE)",
+    "lines": [
+      "O meu ser deseja sempre contemplar",
+      "a semelhança da Tua face tão bela",
+      "Na Tua justiça posso enxergar a",
+      "resplandecente estrela da manhã",
+      "",
+      "Teu pensamento não posso alcançar",
+      "porque o meu coração tem fraqueza",
+      "Algo imensurável é o Teu amor que",
+      "transborda em meu ser interior",
+      "",
+      "És só a Ti, somente a Ti que eu amarei",
+      "Tu me deste e dedicaste o melhor para mim",
+      "e mesmo com milhões de dores e dificuldades",
+      "na mente e no coração sempre Tu permaneces",
+      "",
+      "Toda a imensidão da Tua obra",
+      "bela. é, boa e tão pura",
+      "Tu criaste tudo com o Teu amor com",
+      "pura e grande intenção, ó Senhor",
+      "",
+      "És só a Ti, somente a Ti que eu amarei",
+      "Tu me deste e dedicaste o melhor para mim",
+      "e mesmo com milhões de dores e dificuldades",
+      "na mente e no coração sempre Tu permaneces",
+      "",
+      "Ação de graças oferto só a Ti",
+      "e louvores a Ti eternamente",
+      "",
+      "Oh...",
+      "",
+      "És só a Ti, somente a Ti que eu amarei",
+      "Tu me deste e dedicaste o melhor para mim",
+      "e mesmo com milhões de dores e dificuldades",
+      "na mente e no coração sempre Tu permaneces",
+      "",
+      "Espero estar contigo Tu és o meu amor!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TANGING PAKAMAMAHALIN",
+    "dhnId": "ZhzK4qAae5qLV2EGKa6j",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-12-01T10:13:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SOMENTE A TI EU AMAREI",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

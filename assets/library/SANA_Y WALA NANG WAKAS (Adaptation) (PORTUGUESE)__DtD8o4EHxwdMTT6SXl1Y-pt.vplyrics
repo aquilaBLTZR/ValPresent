@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SANA’Y WALA NANG WAKAS (Adaptation) (PORTUGUESE)",
+    "lines": [
+      "Que não acabe eu espero",
+      "o puro agradecimento",
+      "Louvando o nosso amado Pai",
+      "Ele sente alegría é incomparável",
+      "",
+      "Se meu destino acaso retirar",
+      "A vida que eu tenho aqui na terra",
+      "Caminharei na eternidade",
+      "E o meu louvor darei a Ti e jamais terá fim",
+      "",
+      "Mesmo que eu cante a ti canções infinitas",
+      "Não existe nada mais que eu possa Te ofertar",
+      "Por toda minha vida irei agradecer",
+      "Até no céu lá na santa cidade",
+      "",
+      "Mesmo que eu cante a Ti canções infinitas",
+      "Até que minha melodia possa no céu chegar",
+      "Não importa quantos mares devo atravessar",
+      "Vou viajar o Teu favor vou buscar",
+      "",
+      "Que não acabe eu espero",
+      "E feliz agradeço",
+      "A esperança permanecerá",
+      "Por causa do amor que vem lá do céu",
+      "",
+      "Se meu destino acaso retirar",
+      "A vida que eu tenho aqui na terra",
+      "Caminharei na eternidade",
+      "E o meu louvor darei a Ti e jamais terá fim",
+      "",
+      "Mesmo que eu cante a Ti canções infinitas",
+      "Não existe nada mais que eu possa Te ofertar",
+      "Por toda minha vida irei agradecer",
+      "Até no céu lá na santa cidade",
+      "",
+      "Mesmo que eu cante a Ti canções infinitas",
+      "Até que minha melodia possa no céu chegar",
+      "Não importa quantos mares devo atravessar",
+      "Vou viajar o Teu favor vou buscar",
+      "",
+      "Ao receber o Teu amor",
+      "A minha vida vou gastar",
+      "Te ofertar por causa do Teu amor",
+      "Amado Pai é o que posso Te ofertar",
+      "",
+      "Te ofertar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SANA’Y WALA NANG WAKAS (Adaptation)",
+    "dhnId": "DtD8o4EHxwdMTT6SXl1Y",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-12T00:00:00.000Z",
+    "modified": "2026-11-04T16:11:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "QUE NÃO ACABE EU ESPERO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

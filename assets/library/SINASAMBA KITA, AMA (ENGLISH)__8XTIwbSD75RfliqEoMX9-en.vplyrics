@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SINASAMBA KITA, AMA (ENGLISH)",
+    "lines": [
+      "O Father God, I worship You",
+      "For You are great, I adore You",
+      "Eternal blessings from You, Lord",
+      "Cannot be fathomed evermore",
+      "Your tender love and grace await",
+      "New mercy comes with each new day",
+      "Now and forevermore, Your lovingkindness stays",
+      "",
+      "At times, quite sudden in my heart,",
+      "I feel that something comes and starts",
+      "My troubled heart is feeling faint",
+      "because of problems that I face",
+      "But it becomes so light ang gay",
+      "when I kneel down to You and pray",
+      "",
+      "I sing to You, O Father God,",
+      "my lips speak of Your praise with love",
+      "Of sufferings, my heart is eased,",
+      "and of my pain, I feel relieved",
+      "Because of Your love that I need,",
+      "Your warmth and care that I received",
+      "",
+      "O Father God, I worship You",
+      "For You are great, I adore You",
+      "Eternal blessings from You, Lord",
+      "Cannot be fathomed evermore",
+      "Your tender love and grace await",
+      "New mercy comes with each new day",
+      "Now and forevermore, Your lovingkindness stays",
+      "",
+      "O Father God, I worship You",
+      "For You are great, I adore You",
+      "Eternal blessings from You, Lord",
+      "Cannot be fathomed evermore",
+      "Your tender love and grace await",
+      "New mercy comes with each new day",
+      "Now and forevermore, Your lovingkindness stays",
+      "",
+      "Your tender love and grace await",
+      "New mercy comes with each new day",
+      "Now and forevermore, Your lovingkindness stays"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SINASAMBA KITA, AMA",
+    "dhnId": "8XTIwbSD75RfliqEoMX9",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:43:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I WORSHIP YOU, FATHER",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIRAM NA BUHAY",
+    "lines": [
+      "Ang buhay kong ito’y",
+      "hiram lamang sa Maykapal",
+      "Ang bukas ko ngayo’y",
+      "Nasa Kanyang mga kamay",
+      "Hindi nararapat sayangin",
+      "Ng bawat nilalang sa daigdig",
+      "",
+      "Minsan lamang ibibigay ang buhay",
+      "Iisa lamang hindi matututulan",
+      "Ang maglingkod sa Maykapal",
+      "May ganting buhay na walang hanggan",
+      "Higit sa yaman na inaasam",
+      "",
+      "Ang buhay sa mundo",
+      "Parang kamay ng orasan",
+      "Minsa’y tumatakbo",
+      "Paglipas ay namamatay",
+      "Ang bukas mo’y iyong tayahin",
+      "Araw sa buhay mo’y dumarating",
+      "",
+      "Minsan lamang ibibigay ang buhay",
+      "Iisa lamang hindi matututulan",
+      "Ang maglingkod sa Maykapal",
+      "May ganting buhay na walang hanggan",
+      "Higit sa yaman na inaasam",
+      "",
+      "Habang may panahon",
+      "Sa buhay na iyong tinataglay",
+      "",
+      "Minsan lamang ibibigay ang buhay",
+      "Iisa lamang hindi matututulan",
+      "Ang maglingkod sa Maykapal",
+      "May ganting buhay na walang hanggan",
+      "",
+      "Higit sa yaman na...",
+      "Higit sa yaman sa mundo",
+      "Higit sa yaman na inaasam"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIRAM NA BUHAY",
+    "dhnId": "566y9cXWcb2047xQdV9m",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIRAM NA BUHAY",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

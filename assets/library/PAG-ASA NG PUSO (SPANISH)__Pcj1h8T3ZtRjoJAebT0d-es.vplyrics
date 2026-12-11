@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-ASA NG PUSO (SPANISH)",
+    "lines": [
+      "En Ti pude hallar alegría verdadera",
+      "Aun tenga dolor, si mi ser herido está",
+      "Eres el único en quien mi mente piensa",
+      "En ningún momento yo te olvidaría",
+      "",
+      "No paro de gemir,",
+      "mi alma está abatida",
+      "tan solo Tu amor,",
+      "es mi alegría",
+      "El voto que he hecho no lo incumpliré nunca",
+      "Yo siempre lucharé mientras tenga vida",
+      "",
+      "Esperanza de este corazón",
+      "Escudo y fuerza si hay dolor",
+      "No fallaré si estás conmigo",
+      "Hasta el cielo, serás mi único amado",
+      "",
+      "Gracias mi amado,",
+      "siempre conmigo estás",
+      "Anhelo un día estar en Tu presencia",
+      "Es dulce descansar",
+      "esperando tu venida",
+      "Tu amor es en verdad,",
+      "único y sin igual",
+      "",
+      "Pero en caso que,",
+      "aun siga con vida",
+      "Te ruego que siempre me des tu compañía",
+      "Ya que tan solo Tú eres mi esperanza",
+      "Tú me comprenderás siempre me guiarás",
+      "",
+      "Esperanza de este corazón",
+      "Escudo y fuerza si hay dolor",
+      "No fallaré si estás conmigo",
+      "Hasta el cielo, serás mi único amado",
+      "",
+      "Todas mis angustias",
+      "Ruegos sean aliviadas",
+      "No me abandones nunca",
+      "",
+      "Esperanza de este corazón",
+      "Escudo y fuerza si hay dolor",
+      "No fallaré si estás conmigo",
+      "Hasta el cielo, serás mi único amado",
+      "",
+      "Siempre serás mi único amado"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-ASA NG PUSO",
+    "dhnId": "Pcj1h8T3ZtRjoJAebT0d",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-21T00:00:00.000Z",
+    "modified": "2026-11-11T03:47:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ESPERANZA DE ESTE CORAZÓN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

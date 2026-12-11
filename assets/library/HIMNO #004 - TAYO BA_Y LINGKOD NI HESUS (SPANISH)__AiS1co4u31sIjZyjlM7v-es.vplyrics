@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #004 - TAYO BA’Y LINGKOD NI HESUS (SPANISH)",
+    "lines": [
+      "SI SOMOS SIERVOS DE JESÚS",
+      "",
+      "Si somos siervos de Jesús",
+      "Vamos acercarnos",
+      "Debemos arrepentirnos",
+      "Para ser redimidos",
+      "",
+      "Lamentemos... Lamentemos y lloremos",
+      "Que seamos... Que seamos contritos",
+      "De pecados... De pecados y de fallas",
+      "En la vida... En la vida manchada",
+      "",
+      "Fue Jesucristo quien sufrió",
+      "Por nuestras transgresiones",
+      "No volvamos a hacerlas",
+      "Hay que arrepentirse",
+      "",
+      "Lamentemos... Lamentemos y lloremos",
+      "Que seamos... Que seamos contritos",
+      "De pecados... De pecados y de fallas",
+      "En la vida... En la vida manchada",
+      "",
+      "Ven, vamos a dejar atrás",
+      "Los pecados que estorban",
+      "Escuchemos Su llamado",
+      "Seamos adoptados",
+      "",
+      "Lamentemos... Lamentemos y lloremos",
+      "Que seamos... Que seamos contritos",
+      "De pecados... De pecados y de fallas",
+      "En la vida... En la vida manchada"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #004 - TAYO BA’Y LINGKOD NI HESUS",
+    "dhnId": "AiS1co4u31sIjZyjlM7v",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-09T12:05:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #4",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

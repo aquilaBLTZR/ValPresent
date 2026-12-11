@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ABOT TANAW",
+    "lines": [
+      "Ika’y nalulumbay dahil sa ‘yong kahirapan",
+      "Sa iyong pamumuhay nadarama’y parang walang gumagabay",
+      "",
+      "H’wag mawalan ng pag-asa sa mga kasawian",
+      "Tumalikod lamang sa mga kalayawan at tandaan",
+      "",
+      "Na Siya’y naroroon, abot tanaw ka Niya",
+      "H’wag mong iisiping, wala nang pag-asa",
+      "‘Pagka’t Siya’y maamong loob",
+      "Maawaing Ama",
+      "Tanggapin mo lamang dakilang aral Niya",
+      "",
+      "Magtapat sa tungkulin at h’wag hahayaang",
+      "Pasalamat na handog sa Dios Ama’y h’wag mong kalilimutan",
+      "",
+      "H’wag mawalan ng pag-asa sa mga kasawian",
+      "Tumalikod lamang sa mga kalayawan at tandaan",
+      "",
+      "Na Siya’y naroroon, abot tanaw ka Niya",
+      "H’wag mong iisiping, wala nang pag-asa",
+      "‘Pagka’t Siya’y maamong loob",
+      "Maawaing Ama",
+      "Tanggapin mo lamang dakilang aral Niya",
+      "",
+      "Na Siya’y naroroon, abot tanaw ka Niya",
+      "H’wag mong iisiping, wala nang pag-asa",
+      "‘Pagka’t Siya’y maamong loob",
+      "Maawaing Ama",
+      "Tanggapin mo lamang dakilang aral Niya",
+      "",
+      "Tanggapin mo lamang dakilang aral Niya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ABOT TANAW",
+    "dhnId": "oSOMvJmifosd15A0TElL",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ABOT TANAW",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

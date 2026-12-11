@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAY SA DAKILANG TUMAWAG (ENGLISH)",
+    "lines": [
+      "Now we will sing with gladness, rejoice with one accord",
+      "Until we reach His heaven, we’ll give praise to the Lord",
+      "Now and evermore",
+      "",
+      "Now we are here and overjoyed singing songs to You, Lord",
+      "Our hearts are glad for You have called us",
+      "to Your hold fold",
+      "That we may serve You with delight,",
+      "with our whole heart and mind",
+      "Until we’re there with You in Your great paradise",
+      "",
+      "This certain joy we feel inside",
+      "will not ever fade away",
+      "Because You have elected us",
+      "and saved us through Your grace",
+      "So we will give You honor and",
+      "praise You with genuine love",
+      "And offer thanks and praise to You, O Father God",
+      "",
+      "We thank You for Your great and high calling",
+      "For Your grace and all the love You bring",
+      "Your nation from the east, elected and adored",
+      "Wholeheartedly, we’ll serve You evermore",
+      "",
+      "With Your unending love for us,",
+      "we feel overwhelmed with glee",
+      "For You have cared so much for us",
+      "and loved us faithfully",
+      "And so we offer You our thanks",
+      "and praise Your holy name",
+      "That everlasting life",
+      "someday we will attain",
+      "",
+      "We thank You for Your great and high calling",
+      "For Your grace and all the love You bring",
+      "Your nation from the east, elected and adored",
+      "Wholeheartedly, we’ll serve You evermore",
+      "",
+      "Hallelujah, hallelujah",
+      "Now and evermore",
+      "",
+      "We thank You for Your great and high calling",
+      "For Your grace and all the love You bring",
+      "Your nation from the east, elected and adored",
+      "Wholeheartedly, we’ll serve You evermore",
+      "",
+      "Till there in Paradise, forevermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALAY SA DAKILANG TUMAWAG",
+    "dhnId": "yrljCB6sXIaOBwrFg20U",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-05-16T07:20:11.000Z",
+    "modified": "2026-09-08T13:09:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AN OFFERING TO THE GREAT ONE WHO CALLED US",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

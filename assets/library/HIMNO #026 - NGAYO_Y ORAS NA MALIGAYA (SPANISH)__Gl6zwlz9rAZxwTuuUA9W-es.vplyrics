@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #026 - NGAYO’Y ORAS NA MALIGAYA (SPANISH)",
+    "lines": [
+      "ESTA HORA DECRETADA",
+      "",
+      "Arrepiéntete de tus culpas,",
+      "cada vez que ofrezcas.",
+      "para que Dios nos reciba,",
+      "en nuestra obediencia.",
+      "",
+      "Pronto dejemos de cometer,",
+      "pecados que nos estorben.",
+      "La ley que vamos a recibir,",
+      "sin duda, nos salvará.",
+      "",
+      "Esta hora es decretada,",
+      "la reunión en la Iglesia.",
+      "Cantemos y oremos a Él,",
+      "con corazón ferviente.",
+      "",
+      "Por eso vamos a entender,",
+      "la ley de Dios El Padre.",
+      "Que desde el corazón gobierne,",
+      "el Espiritu que nos consuele.",
+      "",
+      "Alcanzaremos la alegría,",
+      "en la ciudad celestiál.",
+      "Con Dios en su santa morada,",
+      "la vida será eterna.",
+      "",
+      "Esforcémonos en trabajar,",
+      "el corazón revestirás",
+      "seamos firmes en la lucha,",
+      "la cruz hay que llevar."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #026 - NGAYO’Y ORAS NA MALIGAYA",
+    "dhnId": "Gl6zwlz9rAZxwTuuUA9W",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-11-03T08:37:51.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #26",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

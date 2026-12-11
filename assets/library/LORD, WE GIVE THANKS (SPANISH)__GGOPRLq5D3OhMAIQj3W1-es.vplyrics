@@ -1,0 +1,94 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LORD, WE GIVE THANKS (SPANISH)",
+    "lines": [
+      "El tiempo pasa,",
+      "Los días se van pronto",
+      "Oh Señor nos fortaleces",
+      "Para seguir andando",
+      "Quitas el dolor de nosotros",
+      "Y los problemas resuelves",
+      "Nos das gozo para seguir adelante",
+      "",
+      "Te damos gracias Señor",
+      "Te alabamos y Te honramos",
+      "Nuestro ser a Ti lo ofrecemos",
+      "Gloria a Ti, honramos Tu nombre",
+      "",
+      "Si estamos tristes",
+      "A nuestro lado Tú estás",
+      "Tu amor puro nos enseña",
+      "Y nuestros ojos ven",
+      "Te sentimos presente",
+      "Cuando nadie nos oye",
+      "Nos has dado la fe para seguir",
+      "",
+      "Te damos gracias Señor",
+      "Te alabamos y Te honramos",
+      "Nuestro ser a Ti lo ofrecemos",
+      "Gloria a Ti, honramos Tu nombre",
+      "",
+      "Te damos gracias Señor",
+      "Te alabamos y Te honramos",
+      "Nuestro ser a Ti lo ofrecemos",
+      "Gloria a Ti, honramos Tu nombre",
+      "",
+      "Gloria a Ti, honramos Tu nombre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LORD, WE GIVE THANKS",
+    "dhnId": "GGOPRLq5D3OhMAIQj3W1",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-28T00:00:00.000Z",
+    "modified": "2026-12-01T10:24:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TE DAMOS GRACIAS SEÑOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

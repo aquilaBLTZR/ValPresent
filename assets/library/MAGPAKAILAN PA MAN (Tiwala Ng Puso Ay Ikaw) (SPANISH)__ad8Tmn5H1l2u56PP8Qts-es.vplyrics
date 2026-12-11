@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILAN PA MAN (Tiwala Ng Puso Ay Ikaw) (SPANISH)",
+    "lines": [
+      "Cuando llega al corazón la tristeza",
+      "Y en la mente entra la angustia",
+      "Me temo que cuando",
+      "me haya despertado",
+      "Quizás hayas estado lejos de mi lado",
+      "",
+      "No quisiera vivir sin Tu presencia",
+      "A los ojos, Tú Eres la luz y la lumbrera",
+      "Obscuro es el camino",
+      "Si no Estás conmigo",
+      "Ahora y siempre",
+      "yo Te adoraré",
+      "",
+      "Para siempre jamás",
+      "El corazón confía en Ti",
+      "Dispuesto a sufrir",
+      "Siempre y cuando Tú me ayudes",
+      "No puedo hacer nada",
+      "si Tú me abandonaras",
+      "Porque Te encomiendo",
+      "el destino y la vida",
+      "",
+      "No quisiera vivir sin Tu presencia",
+      "A los ojos, Tú Eres la luz y la lumbrera",
+      "Obscuro es el camino",
+      "Si no Estás conmigo",
+      "Ahora y siempre",
+      "yo Te adoraré",
+      "",
+      "Para siempre jamás",
+      "El corazón confía en Ti",
+      "Dispuesto a sufrir",
+      "Siempre y cuando Tú me ayudes",
+      "No puedo hacer nada",
+      "si Tú me abandonaras",
+      "Porque Te encomiendo",
+      "el destino y la vida",
+      "",
+      "Padre, no me rechaces",
+      "Para llegar al Paraíso",
+      "",
+      "Para siempre jamás",
+      "El corazón confía en Ti",
+      "Dispuesto a sufrir",
+      "Siempre y cuando Tú me ayudes",
+      "No puedo hacer nada",
+      "si Tú me abandonaras",
+      "Porque Te encomiendo",
+      "el destino y la vida",
+      "",
+      "Porque Te encomiendo el destino y la vida"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGPAKAILAN PA MAN (Tiwala Ng Puso Ay Ikaw)",
+    "dhnId": "ad8Tmn5H1l2u56PP8Qts",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-12-09T14:25:26.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PARA SIEMPRE JAMÁS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

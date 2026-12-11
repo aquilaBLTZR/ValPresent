@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DON’T FORGET TO SMILE",
+    "lines": [
+      "(Smile) It is good to smile",
+      "(Smile) Makes this life worthwhile",
+      "(Smile) For anxieties, a happy heart is our remedy",
+      "",
+      "(Down) When you’re feeling down",
+      "(Around) When they’re not around",
+      "(Ground) Kneel to the ground",
+      "For in His name we’re safe and sound",
+      "",
+      "Smile! Don’t forget to smile",
+      "Then you’ll get by",
+      "Lift your head up high unto the sky",
+      "Pray! Every night and day",
+      "It’s gonna be okay",
+      "Keep your faith in God whatever comes your way",
+      "",
+      "(Frown) When you’re about to frown",
+      "(Down) Please turn it upside-down",
+      "(Count) So you can start to count",
+      "The million blessings all around",
+      "",
+      "(Play) Let the music play",
+      "(Praise) Sing a song of praise",
+      "(Dance) Dance and celebrate",
+      "For our God is good and great",
+      "",
+      "Smile! Don’t forget to smile",
+      "Then you’ll get by",
+      "Lift your head up high unto the sky",
+      "Pray! Every night and day",
+      "It’s gonna be okay",
+      "Keep your faith in God whatever comes your way",
+      "",
+      "Smile! Don’t forget to smile",
+      "Then you’ll get by",
+      "Lift your head up high unto the sky",
+      "Pray! Every night and day",
+      "It’s gonna be okay",
+      "Keep your faith in God whatever comes your way",
+      "",
+      "Smile… Smile…",
+      "Keep your faith in God whatever comes your way",
+      "Smile… Smile…",
+      "Keep your faith in God whatever comes your way",
+      "Smile!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DON’T FORGET TO SMILE",
+    "dhnId": "AVhZIIwPx0yrzvpOpGhu",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2025-01-20T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DON’T FORGET TO SMILE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

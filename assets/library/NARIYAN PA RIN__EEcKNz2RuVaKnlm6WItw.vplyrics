@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARIYAN PA RIN",
+    "lines": [
+      "Ang puso ko’y umaasa",
+      "Tayo’y muling magkikita",
+      "May araw na mawawala",
+      "Ang luha sa aking mata",
+      "’Pagka’t ako’y nangulila",
+      "Ng araw na lumisan ka",
+      "Nguni’t nagtitiwala",
+      "Sa pag-ibig ng Dios Ama",
+      "",
+      "Lagi akong magsisikap",
+      "Makagawang buong sipag",
+      "Matapos ang aking takbo",
+      "At makapagwakas",
+      "Pangarap ko na makita",
+      "Si Hesus na nililiyag",
+      "Na Siyang iyong itinurong",
+      "Lalakarang dating Landas",
+      "",
+      "Alaalang nagbabalik",
+      "Pangangaral mo sa ’min",
+      "Wala kaming magagawa",
+      "Kung si Hesus ’di kapiling",
+      "Kaya’t bilin mong palagi",
+      "Utos Niya’y aming sundin",
+      "Na kung ika’y mawawala",
+      "Siya’y laging nariyan pa rin",
+      "",
+      "Masakit man sa ’king puso",
+      "Ang biglaan mong paglisan",
+      "Pag-asa’y ’di nawawala",
+      "Ika’y nagpapahinga lang",
+      "Muli nating itutuloy",
+      "Ang paggawang nasimulan",
+      "Kung ako’y papalarin",
+      "Na Kaniyang kaawaan",
+      "",
+      "Alaalang nagbabalik",
+      "Pangangaral mo sa ’min",
+      "Wala kaming magagawa",
+      "Kung si Hesus ’di kapiling",
+      "Kaya’t bilin mong palagi",
+      "Utos Niya’y aming sundin",
+      "Na kung ika’y mawawala",
+      "Siya’y laging nariyan pa rin",
+      "",
+      "Kung dumating na ang araw",
+      "Na ako na ang papanaw",
+      "Ang dalangin ko sa Ama",
+      "Para sa ’king maiiwan",
+      "Aral ng Dios na dalisay",
+      "Ang palaging panghawakan",
+      "Kung lahat man ay mawala",
+      "Siya’y palaging nariyan lang"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NARIYAN PA RIN",
+    "dhnId": "EEcKNz2RuVaKnlm6WItw",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:53:59.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NARIYAN PA RIN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

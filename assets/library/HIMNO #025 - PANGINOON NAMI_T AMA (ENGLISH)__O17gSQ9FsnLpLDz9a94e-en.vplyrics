@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #025 - PANGINOON NAMI’T AMA (ENGLISH)",
+    "lines": [
+      "OUR LORD AND FATHER",
+      "",
+      "Our beloved Father in heaven",
+      "We seek Your care; hear our plea",
+      "As we draw near our prayer hearken",
+      "Your child weeping's seeking Thee",
+      "",
+      "Our Lord God and our Father",
+      "Christ Jesus deliver us",
+      "Reach our hands and keep us forever",
+      "From damnation, please save us",
+      "",
+      "Only You Jesus are our pastor",
+      "Our friend and our mediator",
+      "We, Your servants, seeking Your favor",
+      "Bring us near to the Father",
+      "",
+      "Our Lord God and our Father",
+      "Christ Jesus deliver us",
+      "Reach our hands and keep us forever",
+      "From damnation, please save us",
+      "",
+      "You know well, our Father and Maker",
+      "We were sheep that went astray",
+      "Into Your fold, we all did enter",
+      "Keep us safe now and always",
+      "",
+      "Our Lord God and our Father",
+      "Christ Jesus deliver us",
+      "Reach our hands and keep us forever",
+      "From damnation, please save us"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #025 - PANGINOON NAMI’T AMA",
+    "dhnId": "O17gSQ9FsnLpLDz9a94e",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:37:35.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #25",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

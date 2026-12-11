@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILA KA (PORTUGUESE)",
+    "lines": [
+      "Eu vejo a cada amanhecer tantas maravilhas",
+      "Ouço os pássaros cantar com som de alegria",
+      "Admiro o sol nascer e o cair da chuva",
+      "São provas do amor que o Senhor me dás",
+      "",
+      "Te louvarei para todo sempre",
+      "Eternamente Te adorarei",
+      "Até lá no céu também cantarei",
+      "Ao Teu Santo nome, ó grande Deus, Tu és nosso Pai",
+      "",
+      "O brilho das estrelas que não posso enumerar",
+      "Manifesta para mim toda Tua grandeza",
+      "Se eu estou vivendo e se eu tenho força",
+      "Isso acontece pelo bem que Tu me dás",
+      "",
+      "Te louvarei para todo sempre",
+      "Eternamente Te adorarei",
+      "Até lá no céu também cantarei",
+      "Ao Teu Santo nome, ó grande Deus",
+      "",
+      "Ó grande Deus",
+      "",
+      "Te louvarei para todo sempre",
+      "Eternamente Te adorarei",
+      "Até lá no céu também cantarei",
+      "",
+      "Santo, santo, santo",
+      "Santo é Teu nome",
+      "Tu és o Hoje e o amanhã",
+      "Ó grande Deus, Tu és nosso Pai"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILA KA",
+    "dhnId": "EQ6QQ07HT4iLAJ7NItQ6",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T03:56:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "Ó GRANDE DEUS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

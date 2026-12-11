@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "‘DI NAMIN LILIMUTIN (SPANISH)",
+    "lines": [
+      "No olvidaremos ofrecer canciones",
+      "A ti ¡Oh Dios! nuestro Padre",
+      "Todos unidos en nuestros corazones",
+      "Hasta los cielos cantaremos a Ti",
+      "",
+      "Gracias otra vez por este día",
+      "Que nos das por Tu bondad",
+      "Y en Tu voluntad,",
+      "la gratitud a Ti es ofrecida",
+      "",
+      "A Ti dedicamos todas las cosas",
+      "Si es posible aún nuestras vidas",
+      "",
+      "No olvidaremos ofrecer canciones",
+      "A ti ¡Oh Dios! nuestro Padre",
+      "Todos unidos en nuestros corazones",
+      "Hasta los cielos cantaremos a Ti",
+      "",
+      "Por favor acepta lo que podemos dar",
+      "Acción de gracias a Ti es ofrecida",
+      "Por Tu bondad y por Tu grandeza",
+      "Gracias infinitas",
+      "",
+      "Te honraremos hasta Tu Ciudad Santa",
+      "Y a Ti cantaremos sin cesar",
+      "",
+      "No olvidaremos ofrecer canciones",
+      "A ti ¡Oh Dios! nuestro Padre",
+      "Todos unidos en nuestros corazones",
+      "Hasta los cielos cantaremos a Ti",
+      "",
+      "Eres la base de nuestra vida",
+      "Solo a Ti nuestra alabanza",
+      "",
+      "No olvidaremos ofrecer canciones",
+      "A ti ¡Oh Dios! nuestro Padre",
+      "Todos unidos en nuestros corazones",
+      "Hasta los cielos cantaremos a Ti",
+      "",
+      "cantaremos a Ti"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "‘DI NAMIN LILIMUTIN",
+    "dhnId": "Cg21nk83NbK22xBq6rlT",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-20T00:00:00.000Z",
+    "modified": "2026-11-22T14:19:19.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NO OLVIDAREMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

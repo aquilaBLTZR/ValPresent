@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #077 – SA DALUYON NG KABAGABAGAN (ENGLISH)",
+    "lines": [
+      "IN THE WAVE OF TROUBLES",
+      "",
+      "With each roaring wave of many troubles and fears",
+      "The commandments of men travel far, wide and near",
+      "So in every place and every corner you’ll hear",
+      "Almost each day and night, we exclaim loud and clear",
+      "",
+      "The Church of God is the true one evermore",
+      "In Christ Jesus our dear Lord",
+      "This is the true name the Lord God had inscribed",
+      "In Scriptures pure and divine",
+      "",
+      "No man must ever lay a foundation apart",
+      "From the one God built long before the world’s start",
+      "Preachers teaching their flocks other gospels around",
+      "All their worship’s in vain, never true, never sound",
+      "",
+      "The Church of God is the true one evermore",
+      "In Christ Jesus our dear Lord",
+      "This is the true name the Lord God had inscribed",
+      "In Scriptures pure and divine",
+      "",
+      "The Church of our great God in the Lord Jesus Christ",
+      "Is the one blameless and just in His holy sight",
+      "Whosoever desires to serve God with all might",
+      "Enter in His Church and serve Him with much delight",
+      "",
+      "The Church of God is the true one evermore",
+      "In Christ Jesus our dear Lord",
+      "This is the true name the Lord God had inscribed",
+      "In Scriptures pure and divine"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #077 – SA DALUYON NG KABAGABAGAN",
+    "dhnId": "frxJegC39AMNu6BIUdMt",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-13T05:56:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #77",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

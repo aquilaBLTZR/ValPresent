@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #050 – PANATA HANGGANG WAKAS (ENGLISH)",
+    "lines": [
+      "HOW GREAT THOU ART",
+      "",
+      "O Father God, when I in understanding",
+      "Consider all the works Thy hands have made",
+      "The universe and all its awesome wonders",
+      "Thy might and strength, Thy power they reveal",
+      "",
+      "Then sings my soul my Lord, my God, to Thee",
+      "How great Thou art, eternally",
+      "Your name I’ll praise forever it will be",
+      "Resounding in eternity",
+      "",
+      "And when I think of Your Son’s sacrifices",
+      "Who gave His all for my salvation’s sake",
+      "I can’t but feel the pain and shame He suffered",
+      "He died for me that I may have Your grace",
+      "",
+      "Then sings my soul my Lord, my God, to Thee",
+      "How great Thou art, eternally",
+      "Your name I’ll praise forever it will be",
+      "Resounding in eternity",
+      "",
+      "When Christ shall come that day I’ve always waited",
+      "I’ll jump with joy at last my hope fulfilled",
+      "I will behold Your face, O loving Father",
+      "To whom I owe my life and all I have",
+      "",
+      "Then sings my soul my Lord, my God, to Thee",
+      "How great Thou art, eternally",
+      "Your name I’ll praise forever it will be",
+      "Resounding in eternity"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #050 – PANATA HANGGANG WAKAS",
+    "dhnId": "TvX2aOCpleRVib1HpX1y",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-12-01T06:53:45.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #50",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

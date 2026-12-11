@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGTATAGUMPAY (SPANISH)",
+    "lines": [
+      "Hoy es el día en que celebramos",
+      "La Acción de gracias que ofrecemos",
+      "Con alegría a Él cantemos",
+      "Por siempre a nuestro Dios",
+      "",
+      "Celebremos con todo gozo",
+      "Alabando al Dios Creador",
+      "Porque la Iglesia sigue triunfando",
+      "Contra toda la maldad",
+      "Según Su promesa",
+      "",
+      "Ahora celebremos la Acción de Gracias",
+      "A Dios glorificamos con toda alegría",
+      "Sin fin cantaremos las alabanzas",
+      "Hasta el nuevo cielo, en la vida eterna",
+      "",
+      "El Señor es nuestra defensa",
+      "Una torre, nuestro refugio",
+      "Hasta la eternidad",
+      "Su grandeza glorificaremos",
+      "",
+      "Celebremos con todo gozo",
+      "Alabando al Dios Creador",
+      "Porque la Iglesia sigue triunfando",
+      "Contra toda la maldad",
+      "Según Su promesa",
+      "",
+      "Iglesia verdadera, única y veraz",
+      "Es nuestra esperanza hacia la vida",
+      "El Dios siempre nos guía en Su Santa Iglesia",
+      "Para que alcancemos la vida eterna",
+      "",
+      "El Señor es nuestra defensa",
+      "Una torre, nuestro refugio",
+      "Hasta la eternidad",
+      "Su grandeza glorificaremos",
+      "",
+      "Celebremos con todo gozo",
+      "Alabando al Dios Creador",
+      "Porque la Iglesia sigue triunfando",
+      "Contra toda la maldad",
+      "Según Su promesa",
+      "",
+      "Porque la Iglesia sigue triunfando",
+      "Contra toda la maldad",
+      "Según Su promesa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGTATAGUMPAY",
+    "dhnId": "GPsYHXif1fWE1e6pgftf",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-19T10:33:06.000Z",
+    "modified": "2026-11-22T14:43:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANTO DE TRIUNFO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,146 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "FIESTA NG DIOS (Adaptation Baby Blue)",
+    "lines": [
+      "Ngayon ay araw ng kaligayahan",
+      "Fiesta ng Dios Ama’y ipagdiwang",
+      "Umawit ang lahat parangalang tunay",
+      "Ang Dios at ang Kristo ng tanan",
+      "",
+      "Oh Hesus na ilaw",
+      "Dinggin Mo alay ng ‘Yong bayan",
+      "Ang samo namin at panambitan",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "Ngayon ay araw ng kaligayahan",
+      "Fiesta ng Dios Ama’y ipagdiwang",
+      "Umawit ang lahat parangalang tunay",
+      "Ang Dios at ang Kristo ng tanan",
+      "",
+      "Oh Hesus na ilaw",
+      "Dinggin Mo alay ng ‘Yong bayan",
+      "Ang samo namin at panambitan",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "Oh Hesus na ilaw",
+      "Dinggin Mo alay ng ‘Yong bayan",
+      "Ang samo namin at panambitan",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "Ilakip Mo sa unang pagkabuhay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "FIESTA NG DIOS (Adaptation Baby Blue)",
+    "dhnId": "GZhrTFXgfC1z0znPHDd5",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-28T04:27:26.000Z",
+    "modified": "2026-08-30T03:58:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "FIESTA NG DIOS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Baby Blue)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "FIESTA NG DIOS",
+      "(Adaptation Baby Blue)",
+      "",
+      "I",
+      "Ngayon ay araw ng kaligayahan",
+      "Fiesta ng Dios Ama’y ipagdiwang",
+      "Umawit ang lahat parangalang tunay",
+      "Ang Dios at ang Kristo ng tanan",
+      "",
+      "CHORUS",
+      "Oh Hesus na ilaw",
+      "Dinggin Mo alay ng ‘Yong bayan",
+      "Ang samo namin at panambitan",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "REPEAT I",
+      "Ngayon ay araw ng kaligayahan",
+      "Fiesta ng Dios Ama’y ipagdiwang",
+      "Umawit ang lahat parangalang tunay",
+      "Ang Dios at ang Kristo ng tanan",
+      "",
+      "CHORUS",
+      "Oh Hesus na ilaw",
+      "Dinggin Mo alay ng ‘Yong bayan",
+      "Ang samo namin at panambitan",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "Instrumental",
+      "",
+      "CHORUS",
+      "Oh Hesus na ilaw",
+      "Dinggin Mo alay ng ‘Yong bayan",
+      "Ang samo namin at panambitan",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "CODA",
+      "Ilakip Mo sa unang pagkabuhay",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

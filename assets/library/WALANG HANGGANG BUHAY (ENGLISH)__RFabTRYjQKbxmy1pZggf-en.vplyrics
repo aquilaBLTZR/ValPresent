@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG HANGGANG BUHAY (ENGLISH)",
+    "lines": [
+      "O Father dear, You are our strength",
+      "Our refuge is Your mercy and Your grace",
+      "In Your holiness, you have cared for all",
+      "Geared us toward life forevermore",
+      "",
+      "O Father dear, You’re our only hope",
+      "And You’re the strength of our very soul",
+      "With You help, we can bear it all",
+      "Despite the hardships, we can carry on",
+      "",
+      "Unto Your one true Church, You called us all",
+      "Where the Lord Christ is Head and leads us all",
+      "And over evil we will triumph and then",
+      "Everlasting life, we will attain",
+      "",
+      "We give You thanks and praise for choosing us",
+      "You have cleansed our minds and our hearts",
+      "In baptism, we were born again",
+      "You changed and gave our lives a new meaning",
+      "",
+      "Unto Your one true Church, You called us all",
+      "Where the Lord Christ is Head and leads us all",
+      "And over evil we will triumph and then",
+      "Everlasting life, we will attain",
+      "",
+      "To You, Father",
+      "Belong the glory and all the honor",
+      "",
+      "Unto Your one true Church, You called us all",
+      "Where the Lord Christ is Head and leads us all",
+      "And over evil we will triumph and then",
+      "Everlasting life, we will attain",
+      "",
+      "Father, praise You now and evermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALANG HANGGANG BUHAY",
+    "dhnId": "RFabTRYjQKbxmy1pZggf",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-08-09T17:26:22.000Z",
+    "modified": "2026-08-20T03:18:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EVERLASTING LIFE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

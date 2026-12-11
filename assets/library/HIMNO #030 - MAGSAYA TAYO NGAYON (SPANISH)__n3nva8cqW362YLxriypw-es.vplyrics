@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #030 - MAGSAYA TAYO NGAYON (SPANISH)",
+    "lines": [
+      "VAMOS A ALEGRARNOS",
+      "",
+      "Vamos a alegrarnos",
+      "Por estar reunidos",
+      "Presentemos cánticos",
+      "Alabanzas e himnos",
+      "",
+      "Cantemos... al Señor",
+      "Regocijémonos",
+      "Y nosotros todos",
+      "Jubilemos hermanos",
+      "Al Dios Creador",
+      "Le glorifiquemos",
+      "Y a nuestro Salvador",
+      "",
+      "Al Padre adoremos",
+      "Y Le agradezcamos",
+      "Por habernos librado",
+      "De diversos conflictos",
+      "",
+      "Cantemos... al Señor",
+      "Regocijémonos",
+      "Y nosotros todos",
+      "Jubilemos hermanos",
+      "Al Dios Creador",
+      "Le glorifiquemos",
+      "Y a nuestro Salvador",
+      "",
+      "Pidamos en oración",
+      "Al Todopoderoso",
+      "Su perdón de pecados",
+      "Nos hará revestidos",
+      "",
+      "Cantemos... al Señor",
+      "Regocijémonos",
+      "Y nosotros todos",
+      "Jubilemos hermanos",
+      "Al Dios Creador",
+      "Le glorifiquemos",
+      "Y a nuestro Salvador"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #030 - MAGSAYA TAYO NGAYON",
+    "dhnId": "n3nva8cqW362YLxriypw",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-10T08:01:23.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #30",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

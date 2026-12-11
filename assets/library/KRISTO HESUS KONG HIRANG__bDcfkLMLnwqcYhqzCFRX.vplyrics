@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KRISTO HESUS KONG HIRANG",
+    "lines": [
+      "Kristo Hesus kong hirang",
+      "Ligaya ng puso",
+      "Ikaw lamang habang buhay",
+      "Mamahaling tunay",
+      "",
+      "At habang nabubuhay",
+      "Ay Iyong tulungan",
+      "Sa bagabag niyaring buhay",
+      "Sa dusa at ligalig ingatan",
+      "",
+      "Sa bayan Mo, Oh Hesus ko",
+      "Ay ipiling sa Iyo",
+      "Luha ko at karamdaman",
+      "Sa pasasalamat",
+      "Humihinging lunas",
+      "Alipin Mong sa dusa’y nasadlak",
+      "",
+      "Sa bayan Mo, Oh Hesus ko",
+      "Ay ipiling sa Iyo",
+      "Luha ko at karamdaman",
+      "Sa pasasalamat",
+      "Humihinging lunas",
+      "Alipin Mong sa dusa’y nasadlak"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KRISTO HESUS KONG HIRANG",
+    "dhnId": "bDcfkLMLnwqcYhqzCFRX",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-16T00:00:00.000Z",
+    "modified": "2025-07-16T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KRISTO HESUS KONG HIRANG",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Deep In My Heart)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

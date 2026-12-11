@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ISANG AWIT, ISANG TINIG (SPANISH)",
+    "lines": [
+      "Una canción, una voz de los escogidos",
+      "Un corazón, un espíritu hasta la eternidad",
+      "La mente y la fuerza se someterán",
+      "Te ofrecemos los escogidos",
+      "",
+      "Nosotros somos los llamados",
+      "Cantamos con gran alegría",
+      "La voz júbilo y de victoria",
+      "A Dios que es el dador de la vida",
+      "",
+      "Amémosle con todo corazón",
+      "Y a Dios, le alabaremos",
+      "Vamos a unirmos en armonía",
+      "Al Padre es la acción de gracias",
+      "",
+      "Una canción, una voz de los escogidos",
+      "Un corazón, un espíritu hasta la eternidad",
+      "La mente y la fuerza se someterán",
+      "Te ofrecemos los escogidos",
+      "",
+      "Soportemos hasta el final",
+      "Para alcanzar la vida eterna",
+      "Porque el tiempo del fin está por venir",
+      "Al Señor dediquemos la vida",
+      "",
+      "Una canción, una voz de los escogidos",
+      "Un corazón, un espíritu hasta la eternidad",
+      "La mente y la fuerza se someterán",
+      "Te ofrecemos los escogidos",
+      "",
+      "Te prometemos servirte, oh Señor",
+      "Hasta la ciudad eterna (eterna)",
+      "",
+      "Una canción, una voz de los escogidos",
+      "Un corazón, un espíritu hasta la eternidad",
+      "La mente y la fuerza se someterán",
+      "Te ofrecemos los escogidos",
+      "",
+      "Te ofrecemos los escogidos",
+      "Te ofrecemos los escogidos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ISANG AWIT, ISANG TINIG",
+    "dhnId": "DAbhv2P7ljFbftGgYCml",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-27T04:29:40.000Z",
+    "modified": "2026-11-06T04:26:19.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "UNA CANCIÓN, UNA VOZ",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

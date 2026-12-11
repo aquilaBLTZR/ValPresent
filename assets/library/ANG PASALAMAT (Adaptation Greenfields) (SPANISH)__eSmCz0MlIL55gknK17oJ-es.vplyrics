@@ -1,0 +1,100 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PASALAMAT (Adaptation Greenfields) (SPANISH)",
+    "lines": [
+      "La acción de gracias es deleite",
+      "del corazón que aprendió a amar",
+      "a Jesús Cristo que dio Su vida",
+      "nuestro pecado fue la causa",
+      "Fuimos salvados de las tinieblas",
+      "",
+      "Tan bendecidos somos los pobres",
+      "Tenemos riqueza que no acabará",
+      "Nuestro tesoro es Su amor y ayuda",
+      "también Su doctrina tan pura y justa",
+      "La esperanza que por cierto nos salvará",
+      "",
+      "Nunca jamás vamos a olvidar",
+      "darte las gracias hasta la eternidad",
+      "Te ofrecemos nuestra vida",
+      "Te serviremos Padre Celestial",
+      "",
+      "Te rogamos por tu guía",
+      "Nuestros corazones siempre protejas",
+      "Y no nos alejemos de la santa verdad",
+      "Llévanos contigo a Tu Santa Ciudad",
+      "Oye Oh Padre nuestra súplica",
+      "",
+      "Nunca jamás vamos a olvidar",
+      "darte las gracias hasta la eternidad",
+      "Te ofrecemos nuestra vida",
+      "Te serviremos Padre Celestial",
+      "",
+      "Te rogamos por tu guía",
+      "Nuestros corazones siempre protejas",
+      "Y no nos alejemos de la santa verdad",
+      "Llévanos contigo a Tu Santa Ciudad",
+      "Oye Oh Padre nuestra súplica"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PASALAMAT (Adaptation Greenfields)",
+    "dhnId": "eSmCz0MlIL55gknK17oJ",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-06T01:46:31.000Z",
+    "modified": "2026-11-04T15:26:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ACCIÓN DE GRACIAS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Greenfields)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAGOT SA KABALISAHAN (PORTUGUESE)",
+    "lines": [
+      "Meu amigo, por que você vai se preocupar",
+      "Com o que amanhã terá pra se alimentar",
+      "Deixe que Deus para nós proverá",
+      "Qualquer coisa precise desta terra",
+      "",
+      "Veja as aves lá no céu que voando estão",
+      "Que livres pairam no ar entoando canções",
+      "Sem semear elas nunca colherão",
+      "Mas o alimento vem do Pai no céus",
+      "",
+      "Não estejais ansiosos quanto à vossa vida",
+      "Com o que comer e o que haveis de vestir",
+      "O reino de Deus em primeiro devem buscar",
+      "Que as coisas boas nós iremos receber",
+      "",
+      "Aleluia, Aleluia",
+      "",
+      "É como o lírio que no campo está",
+      "Tem beleza atraente de causar inveja",
+      "Mesmo a relva também vai passar",
+      "Todas elas pelo Pai são vestidas",
+      "",
+      "Não estejais ansiosos quanto à vossa vida",
+      "Com o que comer e o que haveis de vestir",
+      "O reino de Deus em primeiro devem buscar",
+      "Que as coisas boas nós iremos receber",
+      "",
+      "Não estejais ansiosos quanto à vossa vida",
+      "Com o que comer e o que haveis de vestir",
+      "O reino de Deus em primeiro devem buscar",
+      "Que as coisas boas nós iremos receber",
+      "",
+      "O reino de Deus em primeiro devem buscar",
+      "Que as coisas boas nós iremos receber",
+      "iremos receber",
+      "iremos receber"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SAGOT SA KABALISAHAN",
+    "dhnId": "bfRyGPdmEmAxn7mJ1F6e",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-19T00:00:00.000Z",
+    "modified": "2026-11-07T02:41:11.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "RESPOSTA PARA ANSIEDADE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

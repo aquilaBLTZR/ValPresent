@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN NATIN S’YA (EXTENDED) (SPANISH)",
+    "lines": [
+      "Le damos, Le damos la gloria",
+      "Le damos, Le damos la gloria",
+      "Le damos, le damos",
+      "Le damos la gloria",
+      "Le damos, Le damos la gloria",
+      "",
+      "Oh cuan grande nuestra felicidad",
+      "Ya que llegó el día tan especial",
+      "Cada momento nos importa",
+      "Nos llenan de fe y esperanza",
+      "",
+      "Ofrezcamos a Dios en este día",
+      "Acción de gracias al Padre Celestial",
+      "Es nuestra tarea eterna",
+      "Por tanto Te vamos a adorar",
+      "",
+      "Le damos la gloria mediante las canciones",
+      "Mientras haya vida Le honraremos siempre",
+      "Nuestro amor puro a Él se ofrecerá",
+      "Somos Sus siervos por la Eternidad",
+      "",
+      "Le damos, Le damos la gloria",
+      "Le damos, Le damos la gloria",
+      "Le damos, le damos",
+      "Le damos la gloria, le damos",
+      "",
+      "Celebraremos este día especial",
+      "Su Santo nombre honrado será",
+      "Los sufrimientos no nos importan",
+      "Porque con nosotros siempre estarás",
+      "",
+      "Le damos la gloria mediante las canciones",
+      "Mientras haya vida Le honraremos siempre",
+      "Nuestro amor puro a Él se ofrecerá",
+      "Somos Sus siervos por la Eternidad",
+      "",
+      "Todos unidos en armonía",
+      "Proclamemos Su santa doctrina",
+      "",
+      "Le damos la gloria mediante las canciones",
+      "Mientras haya vida Le honraremos siempre",
+      "",
+      "Le damos la gloria mediante las canciones",
+      "Mientras haya vida Le honraremos siempre",
+      "Nuestro amor puro a Él se ofrecerá",
+      "Somos Sus siervos por la Eternidad",
+      "Somos Sus siervos por la Eternidad",
+      "Somos Sus siervos por la Eternidad",
+      "",
+      "Le damos, Le damos la gloria",
+      "Le damos, le damos",
+      "Le damos la gloria",
+      "Le damos, Le damos la gloria"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PURIHIN NATIN S’YA (EXTENDED)",
+    "dhnId": "hkfDirfhyS7Kbj0YUcw0",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-24T04:17:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LE DAMOS LA GLORIA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Extended Version)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

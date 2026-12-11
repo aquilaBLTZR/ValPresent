@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "VAYA CON DIOS (Adaptation) (SPANISH)",
+    "lines": [
+      "Nuestra gratitud a Ti es infinita",
+      "porque Tu amor a nada se compara",
+      "Te alabamos por siempre,",
+      "Oh Padre Celestial",
+      "",
+      "Tan bendecidos somos, es nuestra dicha",
+      "por habernos llamado de las tinieblas",
+      "Tú nos has justificado",
+      "solo por Tu piedad",
+      "",
+      "Nuestra vida y fuerza Te dedicamos",
+      "no cambiará el voto que a Ti hicimos",
+      "De día y noche a Ti chamamos",
+      "pedimos nos lleves a Tu Paraíso",
+      "",
+      "Con tu ayuda enfrentaremos batalla",
+      "y toda persecución que también haya",
+      "Padre no nos dejes nunca",
+      "Tus siervos hasta el final",
+      "",
+      "Padre no nos dejes nunca",
+      "Tus siervos hasta el final"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "VAYA CON DIOS (Adaptation)",
+    "dhnId": "SpAHe3TyPYtJusLhU0FG",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-30T08:08:33.000Z",
+    "modified": "2026-10-30T08:12:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "VAYA CON DIOS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

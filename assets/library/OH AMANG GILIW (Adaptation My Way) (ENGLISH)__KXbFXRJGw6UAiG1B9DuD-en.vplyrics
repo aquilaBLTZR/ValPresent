@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OH AMANG GILIW (Adaptation My Way) (ENGLISH)",
+    "lines": [
+      "I know and recognize",
+      "a certain day will come in my life",
+      "In my service to You,",
+      "vices and sins I shall face and fight",
+      "But I wholeheartedly",
+      "trust there is God to always guide me",
+      "That my heart may be kept with His great mercy",
+      "",
+      "To God the Father dear,",
+      "I pray to save my humble being",
+      "That from the call of lust",
+      "and pride he’ll shut my heart from yearning",
+      "I vow until the end",
+      "that I am Yours, only Yours, Father",
+      "My heart and love for You won’t change forever",
+      "",
+      "Let not my dream go down in vain",
+      "To reach Your home and there remain",
+      "To be with You forevermore",
+      "And Jesus whom I so adore",
+      "And there as well, I’ll sing with glee",
+      "O Father, my dear",
+      "",
+      "To God the Father dear,",
+      "I pray to save my humble being",
+      "That from the call of lust",
+      "and pride he’ll shut my heart from yearning",
+      "I vow until the end",
+      "that I am Yours, only Yours, Father",
+      "My heart and love for You won’t change forever",
+      "",
+      "Let not my dream go down in vain",
+      "To reach Your home and there remain",
+      "To be with You forevermore",
+      "And Jesus whom I so adore",
+      "And there as well, I’ll sing with glee",
+      "O Father, my dear",
+      "",
+      "O Father, my dear"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "OH AMANG GILIW (Adaptation My Way)",
+    "dhnId": "KXbFXRJGw6UAiG1B9DuD",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-10-16T15:06:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MY PROMISE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation My Way)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

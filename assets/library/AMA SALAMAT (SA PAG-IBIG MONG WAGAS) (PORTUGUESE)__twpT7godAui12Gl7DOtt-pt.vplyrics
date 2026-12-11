@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (SA PAG-IBIG MONG WAGAS) (PORTUGUESE)",
+    "lines": [
+      "A cada dia que nós passamos",
+      "A Ti, ó Pai, sempre nós agradecemos",
+      "Tu cuidaste de nossas vidas",
+      "És nosso conforto em meio aos problemas",
+      "",
+      "Mesmo que haja dores e aflições",
+      "Temos paz na mente e nos corações",
+      "Nos apegaremos a Tua doutrina",
+      "Para alcançarmos a tua promessa",
+      "",
+      "Obrigado, Pai, pelo Teu amor puro",
+      "Tu nos livraste de todos os perigos",
+      "Supriste as nossas necessidades",
+      "Escuta, contempla a nossa oferta",
+      "Ao Teu Santo Nome com canções pra Te agradar",
+      "",
+      "Tu sabes todas as nossas franquezas",
+      "Por isso Te pedimos misericórdia",
+      "Por favor, nos limpa das impurezas",
+      "Pra estarmos juntos na vida eterna",
+      "",
+      "Obrigado, Pai, pelo Teu amor puro",
+      "Tu nos livraste de todos os perigos",
+      "Supriste as nossas necessidades",
+      "Escuta, contempla a nossa oferta",
+      "Ao Teu Santo Nome com canções pra Te agradar",
+      "",
+      "Obrigado, Pai, pelo Teu amor puro",
+      "Tu nos livraste de todos os perigos",
+      "Supriste as nossas necessidades",
+      "Escuta, contempla a nossa oferta",
+      "Ao Teu Santo Nome com canções pra Te agradar",
+      "",
+      "Escuta, contempla a nossa oferta",
+      "Ao Teu Santo Nome com canções pra Te agradar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA SALAMAT (SA PAG-IBIG MONG WAGAS)",
+    "dhnId": "twpT7godAui12Gl7DOtt",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-08T00:00:00.000Z",
+    "modified": "2026-08-28T17:59:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OBRIGADO, PAI",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

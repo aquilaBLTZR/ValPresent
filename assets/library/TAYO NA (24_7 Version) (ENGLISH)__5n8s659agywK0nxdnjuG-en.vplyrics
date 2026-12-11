@@ -1,0 +1,123 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAYO NA (24/7 Version) (ENGLISH)",
+    "lines": [
+      "Come and let us sing together",
+      "Let us go! Let us shout His greatness",
+      "Come and let us sing together",
+      "Let us go! Let us shout His greatness",
+      "",
+      "Come and let us sing together",
+      "Let us shout His greatness",
+      "For His kindness is everlasting",
+      "He deserves to be praised",
+      "(To be praised, to be praised)",
+      "",
+      "Let us praised and give thanks",
+      "With gladness, our voices sing together",
+      "Let us not forget to offer songs",
+      "To our merciful Father",
+      "",
+      "Come and let us sing together",
+      "Let us shout His greatness",
+      "For His kindness is everlasting",
+      "He deserves to be praised",
+      "(To be praised, to be praised)",
+      "",
+      "We do not mind the hardships",
+      "The hope in our hearts will never be lost",
+      "If You are with us, we can do all things",
+      "We will attain Your blessings",
+      "",
+      "Come and let us sing together",
+      "Let us shout His greatness",
+      "For His kindness is everlasting",
+      "He deserves to be praised",
+      "",
+      "Aleluia, ahh... Aleluia",
+      "Let us go!",
+      "Together!",
+      "Sing together!",
+      "",
+      "Let us shout His greatness",
+      "For His kindness is everlasting",
+      "He deserves to be...",
+      "(He deserves to be praised)",
+      "",
+      "Come and let us sing together",
+      "Let us shout His greatness",
+      "For His kindness is everlasting",
+      "He deserves to be praised",
+      "",
+      "For His kindness is everlasting",
+      "He deserves to be praised",
+      "To be praised",
+      "(Let’s praise Him)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TAYO NA (24/7 Version)",
+    "dhnId": "5n8s659agywK0nxdnjuG",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-12-09T07:52:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NO ENGLISH TITLE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 7,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

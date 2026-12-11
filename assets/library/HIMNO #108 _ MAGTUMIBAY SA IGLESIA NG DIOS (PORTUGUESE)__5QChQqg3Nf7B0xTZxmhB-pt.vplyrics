@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #108 – MAGTUMIBAY SA IGLESIA NG DIOS (PORTUGUESE)",
+    "lines": [
+      "FIRMADO ESTEJA NA IGREJA DE DEUS",
+      "",
+      "Firmado esteja na Igreja de Deus",
+      "Em Cristo Jesus seguindo as leis",
+      "Se em seu coração você guardar",
+      "Das pragas livre será",
+      "",
+      "Escrito será em seu coração",
+      "E a mente terá iluminação",
+      "O nosso Deus, Pai te revestirá",
+      "Liberto do mal será",
+      "",
+      "Nos mandamentos de Jesus se apegue",
+      "Pra compreender então se esforce",
+      "Preciosa é a Sua doutrina",
+      "Ela vai te adotar",
+      "",
+      "Escrito será em seu coração",
+      "E a mente terá iluminação",
+      "O nosso Deus, Pai te revestirá",
+      "Liberto do mal será",
+      "",
+      "Devemos todos na verdade crer",
+      "A lei de Jesus a guia vai ser",
+      "E Deus é quem vai nos direcionar",
+      "E a nós todos salvará",
+      "",
+      "Escrito será em seu coração",
+      "E a mente terá iluminação",
+      "O nosso Deus, Pai te revestirá",
+      "Liberto do mal será"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #108 – MAGTUMIBAY SA IGLESIA NG DIOS",
+    "dhnId": "5QChQqg3Nf7B0xTZxmhB",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:15:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #108",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

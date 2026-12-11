@@ -1,0 +1,142 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PANGAKO MO",
+    "lines": [
+      "Ang huni ng ibon sa himpapawid",
+      "Ang ihip ng hangin sa gabing malamig",
+      "Mga lirio sa parang kay ganda ng damit",
+      "Nagpapakilala ng Iyong pag-ibig",
+      "",
+      "Sa tuwing nalulungkot at may suliranin",
+      "Sa pagluhod sa ’Yo at sa pagdalangin",
+      "Nasusumpungan ko sa aking damdamin",
+      "Tunay na Ikaw ay Amang mahabagin",
+      "",
+      "Ang pangako Mo ang panghahawakan",
+      "Na ako’y hindi Mo pababayaan",
+      "Kung Ika’y wala ay wala ring saysay",
+      "’Di na nais pang sa mundo’y mabuhay",
+      "",
+      "Kaya ako ngayo’y nagpapasalamat",
+      "Dahil sa pag-ibig at Iyong paglingap",
+      "Tinawag Mo ako dahil sa ’Yong habag",
+      "Puso ngayo’y nagagalak, Ama, salamat",
+      "",
+      "Ang pangako Mo ang panghahawakan",
+      "Na ako’y hindi Mo pababayaan",
+      "Kung Ika’y wala ay wala ring saysay",
+      "’Di na nais pang sa mundo’y mabuhay",
+      "",
+      "Kaya ako ngayo’y nagpapasalamat",
+      "Dahil sa pag-ibig at Iyong paglingap",
+      "Tinawag Mo ako dahil sa ’Yong habag",
+      "Puso ngayo’y nagagalak, Ama salamat (Maraming salamat)",
+      "",
+      "Salamat"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PANGAKO MO",
+    "dhnId": "IMoAtqmIrsF9PqkGNqfl",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-12-10T07:58:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ANG PANGAKO MO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "ANG PANGAKO MO",
+      "",
+      "I",
+      "Ang huni ng ibon sa himpapawid",
+      "Ang ihip ng hangin sa gabing malamig",
+      "Mga lirio sa parang kay ganda ng damit",
+      "Nagpapakilala ng Iyong pag-ibig",
+      "",
+      "II",
+      "Sa tuwing nalulungkot at may suliranin",
+      "Sa pagluhod sa ’Yo at sa pagdalangin",
+      "Nasusumpungan ko sa aking damdamin",
+      "Tunay na Ikaw ay Amang mahabagin",
+      "",
+      "CHORUS",
+      "Ang pangako Mo ang panghahawakan",
+      "Na ako’y hindi Mo pababayaan",
+      "Kung Ika’y wala ay wala ring saysay",
+      "’Di na nais pang sa mundo’y mabuhay",
+      "",
+      "Kaya ako ngayo’y nagpapasalamat",
+      "Dahil sa pag-ibig at Iyong paglingap",
+      "Tinawag Mo ako dahil sa ’Yong habag",
+      "Puso ngayo’y nagagalak, Ama, salamat",
+      "",
+      "CHORUS",
+      "Ang pangako Mo ang panghahawakan",
+      "Na ako’y hindi Mo pababayaan",
+      "Kung Ika’y wala ay wala ring saysay",
+      "’Di na nais pang sa mundo’y mabuhay",
+      "",
+      "Kaya ako ngayo’y nagpapasalamat",
+      "Dahil sa pag-ibig at Iyong paglingap",
+      "Tinawag Mo ako dahil sa ’Yong habag",
+      "Puso ngayo’y nagagalak, Ama salamat (Maraming salamat)",
+      "",
+      "CODA",
+      "Salamat",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

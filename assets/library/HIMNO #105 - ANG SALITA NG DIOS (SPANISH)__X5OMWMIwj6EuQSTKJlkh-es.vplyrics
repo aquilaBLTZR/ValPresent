@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #105 - ANG SALITA NG DIOS (SPANISH)",
+    "lines": [
+      "LA PALABRA DE DIOS",
+      "",
+      "La Palabra de Dios es santidad",
+      "Luz de los que están en tinieblas",
+      "Los esclavos del pecado",
+      "Serán sanados el afán será quitado",
+      "",
+      "Abre el corazón",
+      "Oye la palabra",
+      "Gozo y alegría alcanzarás",
+      "",
+      "La vida perturbada por los placeres",
+      "Encarcelada por la iniquidad",
+      "Por eso levántate de tu caída",
+      "Dios está llamándote",
+      "",
+      "Abre el corazón",
+      "Oye la palabra",
+      "Gozo y alegría alcanzarás",
+      "",
+      "El tiempo llegará cuando la vida",
+      "De ti será quitada",
+      "Por eso piensa tú acércate pronto",
+      "Si tú deseas, tú serás salvo",
+      "",
+      "Abre el corazón",
+      "Oye la palabra",
+      "Gozo y alegría alcanzarás"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #105 - ANG SALITA NG DIOS",
+    "dhnId": "X5OMWMIwj6EuQSTKJlkh",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-14T03:27:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #105",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

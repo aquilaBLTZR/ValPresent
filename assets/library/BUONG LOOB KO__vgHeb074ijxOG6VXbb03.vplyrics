@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BUONG LOOB KO",
+    "lines": [
+      "Dumarating sa ‘ting buhay ang mga suliranin",
+      "Tila hadlang sa ‘ting mabubuting hangarin",
+      "At parang kay bigat dalhin sa damdamin",
+      "Natatakot baka ‘di na kayanin",
+      "",
+      "Ngunit nariyan Ka laging nakaalalay",
+      "Pumupuno sa aming mga pagkukulang",
+      "Nagtatakip ng maraming mga kasalanan",
+      "‘Pagka’t pag-ibig Mo’y wagas magpakailanman",
+      "",
+      "Salamat sa ‘Yo aming Panginoon",
+      "Sa pag-ibig Mong inialay sa Iyong mga lingkod",
+      "Kaya’t nagpupuri sa ‘Yo at umaawit ang puso kong ito",
+      "Sa ‘Yo, Ama nagpapasalamat ang buong loob ko",
+      "",
+      "Ngayo’y panatag ang loob na ating kakayanin",
+      "Mga pagsubok na sa ‘ti‘y dumarating",
+      "Kahit ilang unos pa’ng ating harapin",
+      "S’ya’y laging nariyan nakikinig sa ‘ting dalangin",
+      "",
+      "At S’ya’y nariyan palaging nakaalalay",
+      "Pumupuno sa ating mga pagkukulang",
+      "Nagtatakip ng maraming mga kasalanan",
+      "‘Pagka’t pag-ibig Mo’y wagas magpakailanman",
+      "",
+      "Salamat sa ‘Yo aming Panginoon",
+      "Sa pag-ibig Mong inialay sa Iyong mga lingkod",
+      "Kaya’t nagpupuri sa ‘Yo at umaawit ang puso kong ito",
+      "Sa ‘Yo, Ama nagpapasalamat ang buong loob ko",
+      "",
+      "Salamat sa ‘Yo aming Panginoon",
+      "Sa pag-ibig Mong inialay sa Iyong mga lingkod",
+      "Kaya’t nagpupuri sa ‘Yo at umaawit ang puso kong ito",
+      "Sa ‘Yo, Ama nagpapasalamat ang buong loob ko",
+      "",
+      "Salamat sa ‘Yo aming Panginoon",
+      "Sa pag-ibig Mong inialay sa Iyong mga lingkod",
+      "Kaya’t nagpupuri sa ‘Yo at umaawit ang puso kong ito",
+      "Sa ‘Yo, Ama nagpapasalamat",
+      "",
+      "Maraming salamat",
+      "Laging magpapasalamat",
+      "Ang buong loob ko",
+      "Buong loob ko"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BUONG LOOB KO",
+    "dhnId": "vgHeb074ijxOG6VXbb03",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BUONG LOOB KO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

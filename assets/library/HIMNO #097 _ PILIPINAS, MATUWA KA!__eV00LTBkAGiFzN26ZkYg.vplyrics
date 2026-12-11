@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #097 – PILIPINAS, MATUWA KA!",
+    "lines": [
+      "PILIPINAS, MATUWA KA!",
+      "",
+      "Pilipinas, matuwa ka",
+      "Narito ang dating Iglesia",
+      "Kaligtasan sa lahat na",
+      "Dito tayo magsama-sama",
+      "",
+      "Ang Iglesia ng Dios lamang",
+      "Ang tanging katotohanan",
+      "Tinukoy na Dating Daan",
+      "Ang mga hindi kilala",
+      "Na mula sa ibang bayan",
+      "Ibabangon dating tunay",
+      "Sa malayong silanganan",
+      "Dito ay hinuhulaan",
+      "Mababangon Dating Bayan",
+      "Ngayo’y ibinabandila",
+      "Naming inyong kababayan",
+      "Sa Pilipinas na bayan",
+      "",
+      "Pilipinas, matuwa ka",
+      "Narito ang dating Iglesia",
+      "Kaligtasan sa lahat na",
+      "Dito tayo magsama-sama",
+      "",
+      "Kung ibig mapatunayan",
+      "Tunghan nati’y Kasulatan",
+      "Sinoma’y masasaksihan",
+      "Ang Iglesia’y isa lamang",
+      "Iglesia ng Dios kay Kristo",
+      "Hesus, Haligi’t Saligan",
+      "Ng buong katotohanan",
+      "Iba’t iba’y hindi tunay",
+      "Sa bulaang mangangaral",
+      "Ang layon ay magpayaman",
+      "H’wag kaming kagagalitan",
+      "Biblia ang nagsasaysay",
+      "",
+      "Pilipinas, matuwa ka",
+      "Narito ang dating Iglesia",
+      "Kaligtasan sa lahat na",
+      "Dito tayo magsama-sama",
+      "",
+      "Pilipinas, matuwa ka",
+      "Narito ang dating Iglesia",
+      "Kaligtasan sa lahat na",
+      "Dito tayo magsama-sama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #097 – PILIPINAS, MATUWA KA!",
+    "dhnId": "eV00LTBkAGiFzN26ZkYg",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2025-07-21T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #97",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

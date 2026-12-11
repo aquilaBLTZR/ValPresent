@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ISANG AWIT, ISANG TINIG (PORTUGUESE)",
+    "lines": [
+      "Uma canção, uma só voz do povo escolhido",
+      "Num coração e espírito para todo sempre",
+      "A Ti nós sujeitamos nossa força e pensamento",
+      "A Ti oferta toda irmandade",
+      "",
+      "Venham todos que foram chamados",
+      "Com alegria de coração cantarmos",
+      "Com tom de celebração, nossa voz de vitória",
+      "A Ele o Deus que mantém nossas vidas",
+      "",
+      "Unindo nossos corações e mentes",
+      "Pra Deus o Pai, ofertar louvores",
+      "Vamos todos nos unirmos pra um só podermos ser",
+      "Ação de graças ao Pai oferecer",
+      "",
+      "Uma canção, uma só voz do povo escolhido",
+      "Num coração e espírito para todo sempre",
+      "A Ti nós sujeitamos nossa força e pensamento",
+      "A Ti oferta toda irmandade",
+      "",
+      "Devemos até o fim perseverar",
+      "Pra vida eterna podermos alcançar",
+      "Pois o tempo do fim já se aproxima",
+      "A vida e força vamos ofertar",
+      "",
+      "Uma canção, uma só voz do povo escolhido",
+      "Num coração e espírito para todo sempre",
+      "A Ti nós sujeitamos nossa força e pensamento",
+      "A Ti oferta toda irmanda..de..",
+      "",
+      "Nossa promessa é ao Senhor servir",
+      "Eternamente na santa cidade (eternamente)",
+      "",
+      "Uma canção, uma só voz do povo escolhido",
+      "Num coração e espírito para todo sempre",
+      "A Ti nós sujeitamos nossa força e pensamento",
+      "A Ti oferta toda irmandade",
+      "",
+      "A Ti oferta toda irmandade",
+      "A Ti oferta toda irmandade"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ISANG AWIT, ISANG TINIG",
+    "dhnId": "DAbhv2P7ljFbftGgYCml",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-27T04:29:40.000Z",
+    "modified": "2026-11-06T04:26:19.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "UMA CANÇÃO, UMA SÓ VOZ",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGTITIPON (ENGLISH)",
+    "lines": [
+      "Let us all gather together",
+      "Come now, let’s meet with one accord",
+      "Let’s prepare to see each other",
+      "Let’s sing with grace and with glee unto the Lord",
+      "",
+      "It’s so good to see each other",
+      "There’s this joy that we feel so",
+      "Our dear love for one another",
+      "Beyond words and overflows",
+      "",
+      "Let us all gather together",
+      "Come now, let’s meet with one accord",
+      "Let’s prepare to see each other",
+      "Let’s sing with grace and with glee unto the Lord",
+      "",
+      "We have one intent and reason",
+      "We share one feeling sincere",
+      "With one goal we set our eyes on",
+      "To see our Father God above who loves us so dear (Loves us dear)",
+      "",
+      "Let us all gather together",
+      "Come now, let’s meet with one accord",
+      "Let’s prepare to see each other",
+      "Let’s sing with grace and with glee unto the Lord",
+      "",
+      "Let us all gather together",
+      "Come now, let’s meet with one accord",
+      "Let’s prepare to see each other",
+      "Let’s sing with grace and with glee unto the Lord",
+      "",
+      "Let’s prepare to meet with great cheer",
+      "Our Lord and Savior upon His return dear",
+      "In our meeting in the coming thousand years",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAGTITIPON",
+    "dhnId": "R2quiVs4l8EEFcIU2eOe",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-11-11T03:06:43.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GATHERING",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

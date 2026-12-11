@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #040 - AMANG BATIS NG KABUHAYAN",
+    "lines": [
+      "AMANG BATIS NG KABUHAYAN",
+      "",
+      "Dios Amang batis ng kabuhayan",
+      "Paraiso ng mga hirang",
+      "Sa mundo nitong kapighatian",
+      "Aliw sa hirap kalungkutan",
+      "",
+      "Si Kristo Hesus ay sinugo Mo",
+      "Ilaw sa madilim na mundo",
+      "Sa buhay ng tunay na Kristiano",
+      "Tinuruan sa Evangelio",
+      "",
+      "Si Kristo’y nagtiis ng parusa",
+      "Sa pagtubos sa ating sala",
+      "Dugo N’ya’y nabuhos sa Iglesia",
+      "Tayo’y matubos sa parusa",
+      "",
+      "Magtibay hanggang sa kawakasan",
+      "Hanggang wakas pasalamatan",
+      "Nasa atin ang tunay na buhay",
+      "Sa Iglesiang tunay na tunay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #040 - AMANG BATIS NG KABUHAYAN",
+    "dhnId": "BLA6HmO6n67OU5PUeyKt",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-08-21T08:30:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #40",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "HIMNO #40",
+      "AMANG BATIS NG KABUHAYAN",
+      "",
+      "I",
+      "Dios Amang batis ng kabuhayan",
+      "Paraiso ng mga hirang",
+      "Sa mundo nitong kapighatian",
+      "Aliw sa hirap kalungkutan",
+      "",
+      "II",
+      "Si Kristo Hesus ay sinugo Mo",
+      "Ilaw sa madilim na mundo",
+      "Sa buhay ng tunay na Kristiano",
+      "Tinuruan sa Evangelio",
+      "",
+      "III",
+      "Si Kristo’y nagtiis ng parusa",
+      "Sa pagtubos sa ating sala",
+      "Dugo N’ya’y nabuhos sa Iglesia",
+      "Tayo’y matubos sa parusa",
+      "",
+      "IV",
+      "Magtibay hanggang sa kawakasan",
+      "Hanggang wakas pasalamatan",
+      "Nasa atin ang tunay na buhay",
+      "Sa Iglesiang tunay na tunay",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

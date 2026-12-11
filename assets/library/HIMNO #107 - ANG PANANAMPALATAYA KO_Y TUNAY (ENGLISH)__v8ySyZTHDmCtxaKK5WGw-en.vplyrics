@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #107 - ANG PANANAMPALATAYA KO’Y TUNAY (ENGLISH)",
+    "lines": [
+      "OH HOW TRUE MY FAITH IS",
+      "",
+      "Oh how true the faith I hold fast in my heart",
+      "In the only true Church of the Living God",
+      "Where all those who in His kingdom do reside",
+      "Led by our Savior Jesus Christ",
+      "",
+      "It is... It is the true one",
+      "It is the true one... It is the true one",
+      "The one Church of God in our Lord Christ Jesus",
+      "The pillar and the ground... It is the true one",
+      "Of the truth from God... It is the true one",
+      "But worth of our trust without a doubt",
+      "",
+      "Now the promise of God to the faithful man",
+      "Jesus our Lord will be the one to grant",
+      "Let us strive to follow all that He commands",
+      "Till the end be steadfast in our stand",
+      "",
+      "It is... It is the true one",
+      "It is the true one... It is the true one",
+      "The one Church of God in our Lord Christ Jesus",
+      "The pillar and the ground... It is the true one",
+      "Of the truth from God... It is the true one",
+      "But worth of our trust without a doubt",
+      "",
+      "Let us cast all worries and all cares upon",
+      "Our Father God and His Begotten Son",
+      "We’ll be saved from legions of the enemy",
+      "Always follow His will fervently",
+      "",
+      "It is... It is the true one",
+      "It is the true one... It is the true one",
+      "The one Church of God in our Lord Christ Jesus",
+      "The pillar and the ground... It is the true one",
+      "Of the truth from God... It is the true one",
+      "But worth of our trust without a doubt",
+      "",
+      "Let us not be likened to a foolish man",
+      "Who built his house not on rock but on the sand",
+      "Unlike the foundation upon which we stand",
+      "Jesus Christ, the Father’s mighty hand",
+      "",
+      "It is... It is the true one",
+      "It is the true one... It is the true one",
+      "The one Church of God in our Lord Christ Jesus",
+      "The pillar and the ground... It is the true one",
+      "Of the truth from God... It is the true one",
+      "But worth of our trust without a doubt"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #107 - ANG PANANAMPALATAYA KO’Y TUNAY",
+    "dhnId": "v8ySyZTHDmCtxaKK5WGw",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-12-11T13:13:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #107",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

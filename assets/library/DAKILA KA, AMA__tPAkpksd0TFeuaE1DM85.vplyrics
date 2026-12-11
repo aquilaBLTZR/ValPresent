@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILA KA, AMA",
+    "lines": [
+      "Napakabuti Mo, Ama",
+      "Sa tulad kong nagkasala",
+      "Patawad Mo'y nadarama",
+      "",
+      "Ang 'Yong kamay sa'ki'y laging nakaalalay",
+      "Ganap na gumagabay sa'king buhay",
+      "",
+      "Dakila Ka, Ika'y tapat sa'Yong salita",
+      "Hindi nagsasawa sa'ki'y laging nakahandang umunawa",
+      "Ang pag-ibig Mo'y dalisay",
+      "Walang ibang makapapantay sa'Yong taglay",
+      "Ngayon at magpakailanman",
+      "Purihin Ka",
+      "Dakila Ka, Ama",
+      "",
+      "'Di na ako nangangamba",
+      "At 'di na rin luluha pa",
+      "Dahil kapiling Ka, Ama",
+      "",
+      "Sa puso ko ang Ngalan Mo'y nakaukit",
+      "Pasasalamat ko sa'Yo'y hanggang langit",
+      "",
+      "Dakila Ka, Ika'y tapat sa'Yong salita",
+      "Hindi nagsasawa sa'ki'y laging nakahandang umunawa",
+      "Ang pag-ibig Mo'y dalisay",
+      "Walang ibang makapapantay sa'Yong taglay",
+      "Ngayon at magpakailanman",
+      "Purihin Ka",
+      "Dakila Ka, Ama",
+      "",
+      "Lahat ay gagawin",
+      "Utos Mo'y susundin",
+      "Dahil dakila Ka, aking Ama",
+      "",
+      "Dakila Ka, Ika'y tapat sa 'Yong salita",
+      "Hindi nagsasawa sa'ki'y laging nakahandang umunawa",
+      "Ang pag-ibig Mo'y dalisay",
+      "Walang ibang makapapantay sa'Yong taglay",
+      "Ngayon at magpakailanman",
+      "Purihin Ka",
+      "Dakila Ka, Ama",
+      "",
+      "Dakila Ka",
+      "Dakila Ka",
+      "Dakila Ka",
+      "Ama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILA KA, AMA",
+    "dhnId": "tPAkpksd0TFeuaE1DM85",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-15T03:08:42.000Z",
+    "modified": "2026-02-15T03:08:42.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DAKILA KA, AMA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

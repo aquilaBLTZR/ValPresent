@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASASALAMATAN (Extended) (ENGLISH)",
+    "lines": [
+      "We will offer You thanks now until forevermore",
+      "Giving praise in singing to Your name with one accord",
+      "",
+      "Ahhh...",
+      "",
+      "We will offer You thanks now until forevermore",
+      "Giving praise in singing to Your name with one accord",
+      "Your honor we now proclaim, we glorify You, O Lord",
+      "Until the end of our lives, we’ll thank You and adore",
+      "",
+      "To You, our Father, we’ll offer our songs of praise",
+      "With whole heart and gladness, we worship to Your name",
+      "We’ll offer unto You, Lord, the joyful noise from our hearts",
+      "We will proclaim to all men Your kindness to us all",
+      "",
+      "We will offer You thanks now until forevermore",
+      "Giving praise in singing to Your name with one accord",
+      "Your honor we now proclaim, we glorify You, O Lord",
+      "Until the end of our lives, we’ll thank You and adore",
+      "",
+      "We’ll serve You, O Father, in every moment of our lives",
+      "At all times, day and night, we’ll praise Your righteous name",
+      "All of our lives and our strength is not enough to repay You",
+      "The only offering we can give is all our praise and thanks",
+      "",
+      "We will offer You thanks now until forevermore",
+      "Giving praise in singing to Your name with one accord",
+      "Your honor we now proclaim, we glorify You, O Lord",
+      "Until the end of our lives, we’ll thank You and adore",
+      "",
+      "Ahhh...",
+      "",
+      "We will offer You thanks",
+      "We will offer You thanks",
+      "",
+      "We will offer You thanks now until forevermore",
+      "Giving praise in singing to Your name with one accord",
+      "Your honor we now proclaim, we glorify You, O Lord",
+      "Until the end of our lives, we’ll thank You and adore",
+      "",
+      "We will offer You thanks now until forevermore",
+      "Giving praise in singing to Your name with one accord",
+      "Your honor we now proclaim, we glorify You, O Lord",
+      "Until the end of our lives, we’ll thank You and adore",
+      "",
+      "Forevermore",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PASASALAMATAN (Extended)",
+    "dhnId": "LF9vXYOe5JSlqFt0L7jl",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-08-18T09:43:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE WILL OFFER YOU THANKS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

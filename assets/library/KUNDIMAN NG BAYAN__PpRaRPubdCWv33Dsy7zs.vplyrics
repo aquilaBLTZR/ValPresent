@@ -1,0 +1,95 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KUNDIMAN NG BAYAN",
+    "lines": [
+      "Bayang hirang buhat sa silangan",
+      "Nagpipisan sa ‘Yong banal na ngalan",
+      "Nag-aalay ng dalangin",
+      "Tumatangis sa ‘Yo’y dumaraing",
+      "",
+      "Panambitan namin at hibik",
+      "Kaawaan kami at kupkupin",
+      "Pakiusap ay linisin",
+      "Ibisin Mo salang gumugupiling",
+      "",
+      "Pagmasdan Mo ang luha sa aming puso",
+      "Pahirin Mo ng awa at pag-ibig Mo",
+      "At dulutan ng pag-asa",
+      "Bayan Mo na sa ‘Yo’y naghihintay",
+      "",
+      "Hesus kung kami’y sakaling pumanaw",
+      "Ay ilakip Mo sa unang pagkabuhay",
+      "At doo’y makakapiling",
+      "Ang Ama na aming giliw",
+      "",
+      "Nahahandang magtiis ng hirap",
+      "Magpahanggang libing",
+      "Kung ito ang aming palad, aming tatanggapin",
+      "",
+      "At doo’y makakapiling",
+      "Ang Ama na aming giliw",
+      "",
+      "Nahahandang magtiis ng hirap",
+      "Magpahanggang libing",
+      "Kung ito ang aming palad, aming tatanggapin",
+      "",
+      "Kupkupin Mo kaming walang hanggan",
+      "Kupkupin Mo magpakailan pa man"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KUNDIMAN NG BAYAN",
+    "dhnId": "PpRaRPubdCWv33Dsy7zs",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KUNDIMAN NG BAYAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

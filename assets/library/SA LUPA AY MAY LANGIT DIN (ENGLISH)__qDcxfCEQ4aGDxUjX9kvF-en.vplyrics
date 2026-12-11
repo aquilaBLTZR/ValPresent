@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA LUPA AY MAY LANGIT DIN (ENGLISH)",
+    "lines": [
+      "Oftentimes, I cause You much suffering",
+      "And repay Your kindness with all my shortcomings",
+      "No one could ever blame You, Lord",
+      "For Your love is enough now and forevermore",
+      "",
+      "I knew and understood Your love so great",
+      "You never fail me nor forsake",
+      "Amidst my trouble and my pain",
+      "The first that I will call, O father, is Your name",
+      "",
+      "O Father dear, You, I’ll adore",
+      "and worship now and evermore",
+      "Each time I plead and pray, O Lord,",
+      "the name I’ll call always is Yours",
+      "Though there are hardships in this life",
+      "and there are times when sadness strikes",
+      "So long You’re there to see through",
+      "Then here on earth, there’s heaven too",
+      "",
+      "In the midst of my tears and sorrows",
+      "And in every moment that my spirit is troubled",
+      "Each time my heart worries and fears",
+      "I feel that Your are there to give comfort and cheer",
+      "",
+      "O Father dear, You, I’ll adore",
+      "and worship now and evermore",
+      "Each time I plead and pray, O Lord,",
+      "the name I’ll call always is Yours",
+      "Though there are hardships in this life,",
+      "and there are times when sadness strikes",
+      "So long You’re there to see me through",
+      "Then here on earth, there’s heaven too",
+      "",
+      "O Father dear, You, I’ll adore",
+      "and worship now and evermore",
+      "Each time I plead and pray, O Lord,",
+      "the name I’ll call always is Yours",
+      "Though there are hardships in this life,",
+      "and there are times when sadness strikes",
+      "So long You’re there to see me through",
+      "Then here on earth, there’s heaven too",
+      "",
+      "So long You’re there to see me through",
+      "Then here on earth, there’s heaven too",
+      "And in that coming life anew,",
+      "O Father, I’ll sing for You too"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA LUPA AY MAY LANGIT DIN",
+    "dhnId": "qDcxfCEQ4aGDxUjX9kvF",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-06T05:05:40.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ON EARTH, THERE’S HEAVEN TOO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

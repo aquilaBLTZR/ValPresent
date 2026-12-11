@@ -1,0 +1,138 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BUHAY KO’Y WALANG HANGGAN (Adaptation The Nearness of You)",
+    "lines": [
+      "Nalalapit na ang pag-asa",
+      "Ating pagkikita",
+      "Hesus, Makakapiling Ka na",
+      "",
+      "Mapaparam na mga luha",
+      "Lungkot, pagdurusa,",
+      "Sa ’Yo buhay ko’y walang hangga",
+      "",
+      "Sa Paraiso",
+      "Ligaya’y aawitin ko",
+      "Sa saliw ng himig Mo",
+      "Kaba ng puso ay wala na",
+      "Awit ko’y kay gandang tunay,",
+      "’Pagka’t naroroon Ka",
+      "At laging aawit sa ating Ama",
+      "",
+      "Sa Paraiso",
+      "Ligaya’y aawitin ko",
+      "Sa saliw ng himig Mo",
+      "Kaba ng puso ay wala na",
+      "Awit ko’y kay gandang tunay,",
+      "’Pagka’t naroroon Ka",
+      "At laging aawit sa ating Ama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BUHAY KO’Y WALANG HANGGAN (Adaptation The Nearness of You)",
+    "dhnId": "3E51pL8lv5pN73gj1uWa",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-14T00:00:00.000Z",
+    "modified": "2026-11-04T15:38:40.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BUHAY KO’Y WALANG HANGGAN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation “The Nearness of You”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 18,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "BUHAY KO’Y WALANG HANGGAN",
+      "(Adaptation The Nearness of You)",
+      "",
+      "I",
+      "Nalalapit na ang pag-asa",
+      "Ating pagkikita Hesus,",
+      "Makakapiling Ka na",
+      "",
+      "II",
+      "Mapaparam na mga luha",
+      "Lungkot, pagdurusa,",
+      "Sa ‘Yo buhay ko’y walang hangga",
+      "",
+      "CHORUS",
+      "Sa Paraiso",
+      "Ligaya’y aawitin ko",
+      "Sa saliw ng himig Mo",
+      "Kaba ng puso ay wala na",
+      "Awit ko’y kay gandang tunay,",
+      "‘Pagka’t naroroon Ka",
+      "At laging aawit sa ating Ama",
+      "",
+      "Instrumental",
+      "",
+      "CHORUS",
+      "Sa Paraiso",
+      "Ligaya’y aawitin ko",
+      "Sa saliw ng himig Mo",
+      "Kaba ng puso ay wala na",
+      "Awit ko’y kay gandang tunay,",
+      "‘Pagka’t naroroon Ka",
+      "At laging aawit sa ating Ama",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

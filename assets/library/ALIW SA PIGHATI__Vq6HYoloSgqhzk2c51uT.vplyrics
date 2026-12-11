@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALIW SA PIGHATI",
+    "lines": [
+      "Ngayon sa buhay pighati ay taglay",
+      "Dala’y lungkot ’di mawaring lumbay",
+      "May mga pagluha at pagdaramdam",
+      "Ngunit mayroong Dios na malalapitan",
+      "",
+      "Kay buti ng Panginoon ‘di S’ya nahuhuli",
+      "Sa Kanyang karunungan, tayo’y kinakandili",
+      "Anoman ang dumating, maging ang pighati",
+      "Dahil sa pag-ibig hindi magagapi",
+      "",
+      "Salamat sa Ama, puso’y tinamnan",
+      "Ng aral N’yang tanglaw sa ating lalakaran",
+      "Tunay na kat’wiran panatilihan",
+      "Dala ay aliw Espiritung Banal",
+      "",
+      "Kay buti ng Panginoon ‘di S’ya nahuhuli",
+      "Sa Kanyang karunungan, tayo’y kinakandili",
+      "Anoman ang dumating, maging ang pighati",
+      "Dahil sa pag-ibig, hindi magagapi",
+      "",
+      "Kaya kapatiran Salita Nya’y panghawakan",
+      "Puso’y buklurin sama-sama sa paglaban",
+      "Sulong ‘wag titigil gawang kabanalan",
+      "Sa Dios magtiwala, buhay ng makamtan",
+      "Sa Dios magtiwala, buhay ng makamtan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALIW SA PIGHATI",
+    "dhnId": "Vq6HYoloSgqhzk2c51uT",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-08T06:21:56.000Z",
+    "modified": "2026-08-13T03:30:51.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ALIW SA PIGHATI",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "ALIW SA PIGHATI",
+      "",
+      "Ngayon sa buhay pighati ay taglay",
+      "Dala’y lungkot ’di mawaring lumbay",
+      "May mga pagluha at pagdaramdam",
+      "Ngunit mayroong Dios na malalapitan",
+      "",
+      "Kay buti ng Panginoon ‘di S’ya nahuhuli",
+      "Sa Kan’yang karunungan, tayo’y kinakandili",
+      "Anoman ang dumating, maging ang pighati",
+      "Dahil sa pag-ibig hindi magagapi",
+      "",
+      "Salamat sa Ama, puso’y tinamnan",
+      "Ng aral N’yang tanglaw sa ating lalakaran",
+      "Tunay na kat’wiran panatilihan",
+      "Dala ay aliw Espiritung Banal",
+      "",
+      "Kay buti ng Panginoon ‘di S’ya nahuhuli",
+      "Sa Kan’yang karunungan, tayo’y kinakandili",
+      "Anoman ang dumating, maging ang pighati",
+      "Dahil sa pag-ibig, hindi magagapi",
+      "",
+      "Kaya kapatiran Salita Nya’y panghawakan",
+      "Puso’y buklurin sama-sama sa paglaban",
+      "Sulong ‘wag titigil gawang kabanalan",
+      "Sa Dios magtiwala, buhay ng makamtan",
+      "Sa Dios magtiwala, buhay ng makamtan",
+      ""
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

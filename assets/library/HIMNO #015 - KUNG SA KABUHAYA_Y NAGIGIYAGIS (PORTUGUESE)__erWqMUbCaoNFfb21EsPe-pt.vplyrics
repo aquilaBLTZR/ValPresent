@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #015 - KUNG SA KABUHAYA’Y NAGIGIYAGIS (PORTUGUESE)",
+    "lines": [
+      "SE A VIDA TE TRAZ MUITAS AFLIÇÕES",
+      "",
+      "Se a vida te traz muitas aflições",
+      "E os dias cheios de tribulações",
+      "Lembre-se da graça vinda lá do alto",
+      "Coração e mente terão conforto",
+      "",
+      "As escrituras devemos ler",
+      "Para a lei de Jesus obedecer",
+      "Pois no viver é a nossa guia",
+      "Graça e a bênção devem se lembrar",
+      "",
+      "Se o peso você não aguenta mais",
+      "Com os sofrimentos que a dor te traz",
+      "Lembre-se de que nós temos o Criador",
+      "Ele vai aliviar a sua dor",
+      "",
+      "As escrituras devemos ler",
+      "Para a lei de Jesus obedecer",
+      "Pois no viver é a nossa guia",
+      "Graça e a bênção devem se lembrar",
+      "",
+      "Se os teus amigos forem te odiar",
+      "Te rejeitam e querem te condenar",
+      "Só por causa que está na Igreja de Deus",
+      "Cristo Jesus é o amigo para todos nós",
+      "",
+      "As escrituras devemos ler",
+      "Para a lei de Jesus obedecer",
+      "Pois no viver é a nossa guia",
+      "Graça e a bênção devem se lembrar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #015 - KUNG SA KABUHAYA’Y NAGIGIYAGIS",
+    "dhnId": "erWqMUbCaoNFfb21EsPe",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:50:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #15",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

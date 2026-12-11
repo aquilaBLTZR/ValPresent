@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAY SA DAKILANG TUMAWAG (SPANISH)",
+    "lines": [
+      "Ahora cantaremos y nos celebramos",
+      "Hasta el Paraíso Te glorificamos",
+      "Eternamente",
+      "",
+      "Nosotros somos Tus siervos, estamos cantando",
+      "Nos regocijamos por Tu",
+      "alto llamamiento",
+      "De corazón serviremos",
+      "a Ti, oh Padre Dios",
+      "Hasta que lleguemos a Tu Paraíso",
+      "",
+      "Se siente la alegría",
+      "que no terminará",
+      "Porque Tú nos elegiste",
+      "y siempre nos salvas",
+      "Siempre Te ofrecemos con",
+      "himnos y cánticos",
+      "Para siempre jamás Te agradecemos",
+      "",
+      "Oh gracias porque Tú nos llamaste",
+      "Oh gracias por todo Tu amor",
+      "Pueblo somos Tuyo que Tú elegiste",
+      "Hasta el fin te adoraremos",
+      "",
+      "Por Tu bondad que sentimos,",
+      "nos regocijaremos",
+      "Porque nos has protegido",
+      "y nos has amado",
+      "Es por eso ofrecemos",
+      "acciones de gracias",
+      "Y alcanzaremos",
+      "la vida eterna",
+      "",
+      "Oh gracias porque Tú nos llamaste",
+      "Oh gracias por todo Tu amor",
+      "Pueblo somos Tuyo que Tú elegiste",
+      "Hasta el fin te adoraremos",
+      "",
+      "Aleluya, Aleluya",
+      "Para siempre",
+      "",
+      "Oh gracias porque Tú nos llamaste",
+      "Oh gracias por todo Tu amor",
+      "Pueblo somos Tuyo que Tú elegiste",
+      "Hasta el fin te adoraremos",
+      "",
+      "Hasta Tu pueblo celestial"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALAY SA DAKILANG TUMAWAG",
+    "dhnId": "yrljCB6sXIaOBwrFg20U",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-05-16T07:20:11.000Z",
+    "modified": "2026-09-08T13:09:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OFRENDA PARA EL GRAN CREADOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

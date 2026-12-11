@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILANMAN (IKA’Y PASASALAMATAN) (SPANISH)",
+    "lines": [
+      "Gracias por tu llamado",
+      "piedad mostraste a tu siervo",
+      "Mi vida pasada ya la has cambiado",
+      "sembraste la justicia en mi corazón",
+      "",
+      "Mi alma siempre Te anhela",
+      "siento tu amor en mi vida",
+      "Cuánta alegría cuando conmigo estás",
+      "todo soportaré si a mi lado Tú estás",
+      "",
+      "Por la eternidad",
+      "daré acciones de gracias",
+      "Por la eternidad",
+      "Tu nombre adorado será",
+      "Por la eternidad A Ti toda alabanza",
+      "porque toda tu gran bondad",
+      "es por la eternidad",
+      "",
+      "No quiero estar sin Ti jamás",
+      "necesito tu ayuda",
+      "Sólo a tu lado esta la alegría",
+      "Atiende a este siervo que pide tu ayuda",
+      "",
+      "Por la eternidad",
+      "daré acciones de gracias",
+      "Por la eternidad",
+      "Tu nombre adorado será",
+      "Por la eternidad A Ti toda alabanza",
+      "porque toda tu gran bondad",
+      "es por la eternidad",
+      "",
+      "Por la eternidad",
+      "daré acciones de gracias",
+      "Por la eternidad",
+      "Tu nombre adorado será",
+      "Por la eternidad A Ti toda alabanza",
+      "porque toda tu gran bondad",
+      "es por la eternidad",
+      "",
+      "Por la eternidad",
+      "daré acciones de gracias",
+      "Por la eternidad",
+      "Tu nombre adorado será",
+      "Por la eternidad A Ti toda alabanza",
+      "porque toda tu gran bondad",
+      "es por la eternidad",
+      "",
+      "Porque tu gran amor es por la eternidad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGPAKAILANMAN (IKA’Y PASASALAMATAN)",
+    "dhnId": "E3gbBm1Agq43Hmnavxy4",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-29T00:00:00.000Z",
+    "modified": "2026-11-11T04:25:34.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "POR LA ETERNIDAD",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

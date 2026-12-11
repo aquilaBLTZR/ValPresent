@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #112 – KUNG ATING NAMAMASDAN (SPANISH)",
+    "lines": [
+      "SI VAMOS A OBSERVAR",
+      "",
+      "Si vamos a observar",
+      "Todas las profecías",
+      "Las señales profetizadas",
+      "Vamos pues a preparar",
+      "Las obras de santidad",
+      "En nuestra manera de vida",
+      "",
+      "Ya viene el Señor Jesús... Señor Jesús",
+      "Y nos arrebatará... hombres de Dios",
+      "Todos Sus mandamientos",
+      "Plenamente guardemos",
+      "Para obtener la salvación",
+      "",
+      "Después de que suceda",
+      "Mil años comenzará",
+      "El Señor empezará a reinar",
+      "También nos concederá",
+      "el derecho a juzgar",
+      "Jueces seremos a los demás",
+      "",
+      "Ya viene el Señor Jesús... Señor Jesús",
+      "Y nos arrebatará... hombres de Dios",
+      "Todos Sus mandamientos",
+      "Plenamente guardemos",
+      "Para obtener la salvación",
+      "",
+      "En el Paraíso allá",
+      "La muerte no existe más",
+      "Ni sufrimientos, ni tristeza",
+      "No habrá más lágrimas",
+      "Ni habrá más ansiedad",
+      "Sino sólo la alegría",
+      "",
+      "Ya viene el Señor Jesús... Señor Jesús",
+      "Y nos arrebatará... hombres de Dios",
+      "Todos Sus mandamientos",
+      "Plenamente guardemos",
+      "Para obtener la salvación"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #112 – KUNG ATING NAMAMASDAN",
+    "dhnId": "7gnFAhI56iuooLKrv406",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-12-02T00:02:19.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #112",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

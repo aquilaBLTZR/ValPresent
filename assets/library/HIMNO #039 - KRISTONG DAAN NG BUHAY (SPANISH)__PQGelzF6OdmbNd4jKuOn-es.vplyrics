@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #039 - KRISTONG DAAN NG BUHAY (SPANISH)",
+    "lines": [
+      "CRISTO LA SENDA DE LA VIDA",
+      "",
+      "Cristo senda de la vida",
+      "La lumbrera de nuestra vida",
+      "El mayor de la hermandad",
+      "En la Iglesia de Dios santa",
+      "",
+      "Mi corazón inmundo",
+      "En su fondo hazlo nuevo",
+      "Mediante el mandamiento",
+      "Para poder ser renovado",
+      "",
+      "Cristo sufrió muchas penas",
+      "Por las transgresiones nuestras",
+      "Y murió por la Iglesia",
+      "Para quitarnos de la pena",
+      "",
+      "Eres la senda de la vida",
+      "Hacia al Padre Santo",
+      "Estar en el Paraíso",
+      "Es el deseo de la Iglesia",
+      "",
+      "Paraíso cuán hermoso",
+      "Varias cosas allí se verán",
+      "Piedritas tan preciosas",
+      "Oro puro en la carretera",
+      "",
+      "Las lágrimas no habrá más",
+      "Dolor, angustias, y tristezas",
+      "Allí la vida no cesa",
+      "La alegría será eterna"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #039 - KRISTONG DAAN NG BUHAY",
+    "dhnId": "PQGelzF6OdmbNd4jKuOn",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T03:28:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #39",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

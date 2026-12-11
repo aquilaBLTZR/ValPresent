@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #084 - IGLESIA NG DIOS KAY KRISTO HESUS (SPANISH)",
+    "lines": [
+      "LA IGLESIA DE DIOS EN CRISTO JESÚS",
+      "",
+      "La Iglesia de Dios en Cristo Jesús",
+      "La cual nos ha adoptado",
+      "Todo el que haya entrado",
+      "Será salvado por Jesús",
+      "",
+      "Jesús es nuestra guía (Nuestra guía en la)",
+      "En nuestra carrera (carrera)",
+      "La persona que está Dentro de Su muralla",
+      "No será condenada (así sea)",
+      "Él es quien que nos ayudará (que nos proteja)",
+      "En todas nuestras fallas y flaquezas",
+      "Que sigamos hasta el final",
+      "Iglesia verdadera",
+      "",
+      "Seamos firmes en nuestra lucha",
+      "Porque los otros nos perseguirán",
+      "Lucharemos con toda la fuerza",
+      "No caigamos víctimas",
+      "",
+      "Jesús es nuestra guía (Nuestra guía en la)",
+      "En nuestra carrera (carrera)",
+      "La persona que está Dentro de Su muralla",
+      "No será condenada (así sea)",
+      "Él es quien que nos ayudará (que nos proteja)",
+      "En todas nuestras fallas y flaquezas",
+      "Que sigamos hasta el final",
+      "Iglesia verdadera",
+      "",
+      "En el resto de nuestra vida",
+      "En la faz de la tierra complicada",
+      "En la Iglesia de Dios en Cristo Jesús",
+      "Sometidos estamos",
+      "",
+      "Jesús es nuestra guía (Nuestra guía en la)",
+      "En nuestra carrera (carrera)",
+      "La persona que está Dentro de Su muralla",
+      "No será condenada (así sea)",
+      "Él es quien que nos ayudará (que nos proteja)",
+      "En todas nuestras fallas y flaquezas",
+      "Que sigamos hasta el final",
+      "Iglesia verdadera"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #084 - IGLESIA NG DIOS KAY KRISTO HESUS",
+    "dhnId": "h8QrwsuT3dfvg26dJnHT",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-14T02:59:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #84",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

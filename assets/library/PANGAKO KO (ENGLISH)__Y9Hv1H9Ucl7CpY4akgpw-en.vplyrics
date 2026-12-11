@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGAKO KO (ENGLISH)",
+    "lines": [
+      "Right from the day that I have come to know You, dear",
+      "My heart has learned humility deep and sincere",
+      "In righteousness, my spirit became molded and",
+      "I received loving care from Your mighty hand",
+      "",
+      "O Father God, I promise You",
+      "now and forevermore",
+      "In my heart, only You, I’ll worship and adore",
+      "With You, my joy and happiness will never fade away",
+      "Never forsake me please, I plead to You and pray",
+      "",
+      "Now I so much desire to see You and to gaze",
+      "Upon the glorious beauty of Your lovely face",
+      "Help me get through the sorrow and the pain I feel",
+      "From suffering, save me; let my soul heal",
+      "",
+      "O Father God, I promise You",
+      "now and forevermore",
+      "In my heart, only You, I’ll worship and adore",
+      "With You, my joy and happiness will never fade away",
+      "Never forsake me please, I plead to You and pray",
+      "",
+      "Please help me and",
+      "have mercy on me, Father dear",
+      "Count every teardrop that I shed",
+      "Place gladness in its stead",
+      "",
+      "O Father God, I promise You",
+      "now and forevermore",
+      "In my heart, only You, I’ll worship and adore",
+      "With You, my joy and happiness will never fade away",
+      "Never forsake me please, I plead to You and pray",
+      "",
+      "O Father God, I promise You",
+      "now and forevermore",
+      "In my heart, only You, I’ll worship and adore",
+      "With You, my joy and happiness will never fade away",
+      "Never forsake me please, I plead to You and pray",
+      "",
+      "Never forsake me please, I plead to You and pray"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGAKO KO",
+    "dhnId": "Y9Hv1H9Ucl7CpY4akgpw",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-06T10:52:44.000Z",
+    "modified": "2026-11-11T03:41:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MY PROMISE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HESUS, TUNAY NA YAMAN (SPANISH)",
+    "lines": [
+      "Al caer la lluvia en Ti me refugio",
+      "siempre ahí estás Eres mi apoyo",
+      "Eres la alegría en pena y problemas",
+      "y estado en mi soledad Eres mi compañía",
+      "",
+      "Oh Amigo, Eres mi ayuda",
+      "en cada lucha no dejes que caiga",
+      "Confio Señor sin duda alguna",
+      "Jesús, verdadera riqueza",
+      "",
+      "En Ti la alegría jamás terminará",
+      "en el Paraíso la vida es sin final",
+      "En Ti yo espero, siempre y sin cesar",
+      "Tú nunca a mi me abandonarás",
+      "",
+      "Oh Amigo, Eres mi ayuda",
+      "en cada lucha no dejes que caiga",
+      "Confio Señor sin duda alguna",
+      "Jesús, verdadera riqueza",
+      "",
+      "En cada victoria Tú Eres la causa",
+      "En cada derrota Eres mi compañía",
+      "En mi corazón Eres la riqueza",
+      "Mi amigo leal por toda la eternidad",
+      "",
+      "Oh Amigo, Eres mi ayuda",
+      "en cada lucha no dejes que caiga",
+      "Confio Señor sin duda alguna",
+      "Jesús, verdadera riqueza"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HESUS, TUNAY NA YAMAN",
+    "dhnId": "YU1aYtNDtoy898i1zySH",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-23T00:00:00.000Z",
+    "modified": "2026-12-05T15:31:54.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "JESUS, VERDADERA RIQUEZA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

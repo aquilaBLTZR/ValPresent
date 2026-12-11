@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NAG-IISANG IKAW (ENGLISH)",
+    "lines": [
+      "It’s always You whom I seek night and day",
+      "It’s always You to whom I call and pray",
+      "Your grace is my hope I hold deep inside",
+      "I know I’ll never fail with You right by my side",
+      "",
+      "You are my joy whenever sorrow strikes",
+      "Your righteousness serves as my guiding light",
+      "I know that I shall never go astray",
+      "If You will be the One to always lead the way",
+      "",
+      "For always being there, I give You thanks",
+      "In solace, You’re my comfort and my strength",
+      "Though life can be so hard at times,",
+      "I know I’ll make it through",
+      "O Father God because of all the love from You",
+      "",
+      "When my heart’s in pain and tears fill my eyes",
+      "And when it feels I’m burdened deep inside",
+      "Then suddenly my load becomes so light",
+      "For there is always only You right by my side",
+      "",
+      "For always being there, I give You thanks",
+      "In solace, You’re my comfort and my strength",
+      "Though life can be so hard at times,",
+      "I know I’ll make it through",
+      "O Father God because of all the love from You",
+      "",
+      "Please never ever leave me on my own",
+      "For I have no one I can turn to and rely on",
+      "",
+      "For always being there, I give You thanks",
+      "In solace, You’re my comfort and my strength",
+      "Though life can be so hard at times,",
+      "I know I’ll make it through",
+      "O Father God because of all the love from You",
+      "",
+      "For always being there, I give You thanks",
+      "In solace, You’re my comfort and my strength",
+      "Though life can be so hard at times,",
+      "I know I’ll make it through",
+      "O Father God because of all the love from You",
+      "",
+      "O Father God because of all the love from You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NAG-IISANG IKAW",
+    "dhnId": "IPfYjXt0ojsqbk9KPBFe",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-31T00:00:00.000Z",
+    "modified": "2026-08-20T03:00:48.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ONE AND ONLY YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

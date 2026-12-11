@@ -7,7 +7,9 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - `electron/main.cjs` — desktop shell: splash window, maximized main window, and the two
   allowed pop-out windows (`?output=1` projector output, `?chroma=1` chroma output). All other popups are denied.
 - `electron/splash.html` — splash screen.
-- `assets/library/*.vplyrics` + `assets/library-index.js` — bundled lyrics library.
+- `assets/library/*.vplyrics` + `assets/library-index.js` — bundled lyrics library, imported from DHN Prompter.
+  The app's search uses a third copy embedded in `index.html` (`window.VPRESENTER_LIBRARY`); all three must match.
+  Refresh with the scripts in `tools/dhn-library` (see its README) — never hand-edit the embedded copy.
 - `assets/guide/1-10.webp` — starting-guide slides.
 - `.github/workflows/` — Windows build and GitHub Pages.
 

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DARATING NA SI HESUS, HALINA (SPANISH)",
+    "lines": [
+      "Regresará Jesús, nos vamos",
+      "Todos nosotros nos unamos",
+      "Celebrar y cantar a nuestro Dios",
+      "El cielo ya se ha preparado",
+      "Todos nosotros lo enfrentemos",
+      "Nuestro gozo que sobreabunda",
+      "",
+      "Los sufrimientos ya se desvanecerán",
+      "Las tribulaciones también se nos quitarán",
+      "Alegría eterna es lo que siempre sentimos",
+      "Es por eso Te rogamos Para no ser alejados",
+      "",
+      "Las pruebas se vuelven cada vez difíciles",
+      "Oh Padre Dios Grandioso, que Tú nos ayudes",
+      "Nuestras almas y corazones ya no quieren más",
+      "De regresar al pecar en los placeres",
+      "",
+      "Regresará Jesús, nos vamos",
+      "Todos nosotros nos unamos",
+      "Celebrar y cantar a nuestro Dios",
+      "El cielo ya se ha preparado",
+      "Todos nosotros lo enfrentemos",
+      "Nuestro gozo que sobreabunda",
+      "",
+      "Sabemos que su regreso no tardará",
+      "La venida del Señor ya está cerca",
+      "Su amor y su salvación Los experimentamos",
+      "Junto con Él alegría Eterna alcanzaremos",
+      "",
+      "Las pruebas se vuelven cada vez difíciles",
+      "Oh Padre Dios Grandioso, que Tú nos ayudes",
+      "Nuestras almas y corazones ya no quieren más",
+      "De regresar al pecar en los placeres",
+      "",
+      "Regresará Jesús, nos vamos",
+      "Todos nosotros nos unamos",
+      "Celebrar y cantar a nuestro Dios",
+      "El cielo ya se ha preparado",
+      "Todos nosotros lo enfrentemos",
+      "Nuestro gozo que sobreabunda",
+      "",
+      "Nuestro gozo que sobreabunda",
+      "Nuestro gozo que sobreabunda",
+      "Regresará Jesús, nos vamos",
+      "Celebrar y cantar a nuestro Dios",
+      "Regresará Jesús, nos vamos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DARATING NA SI HESUS, HALINA",
+    "dhnId": "xc7X2X37WZkHKnrwUsgs",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T03:58:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "REGRESARÁ JESÚS, NOS VAMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

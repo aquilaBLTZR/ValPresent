@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #088 – KAPATID KONG KRISTIYANO (ENGLISH)",
+    "lines": [
+      "MY DEAR CHRISTIAN BROTHER",
+      "",
+      "Let us all wave high and strong",
+      "Doctrines pure that for so long",
+      "Many twisted and have wronged",
+      "Used religion for ill gain",
+      "By preachers false that speak in vain",
+      "",
+      "Soldiers of the truth of God, let us altogether end",
+      "Teachings foolish and unjust, we have heard time and again",
+      "Cease from hearing and depart from commandments made by men",
+      "Follow the good law of Christ",
+      "And you will reach His Paradise",
+      "",
+      "Time has come, rise up from sleep",
+      "Our hearts in slumber deep",
+      "Stir up now, from resting keep",
+      "Righteousness, seek fervently",
+      "So we’ll saved eternally",
+      "",
+      "Soldiers of the truth of God, let us altogether end",
+      "Teachings foolish and unjust, we have heard time and again",
+      "Cease from hearing and depart from commandments made by men",
+      "Follow the good law of Christ",
+      "And you will reach His Paradise",
+      "",
+      "Let’s repent now with all faith",
+      "To Him, our hearts dedicate",
+      "Our lives are as grass that fades",
+      "Just like vapor, Jesus told",
+      "Soon all will end as God foretold",
+      "",
+      "Soldiers of the truth of God, let us altogether end",
+      "Teachings foolish and unjust, we have heard time and again",
+      "Cease from hearing and depart from commandments made by men",
+      "Follow the good law of Christ",
+      "And you will reach His Paradise"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #088 – KAPATID KONG KRISTIYANO",
+    "dhnId": "TZfrh2L3j1ZR3cyNl8KQ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-19T06:29:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #88",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

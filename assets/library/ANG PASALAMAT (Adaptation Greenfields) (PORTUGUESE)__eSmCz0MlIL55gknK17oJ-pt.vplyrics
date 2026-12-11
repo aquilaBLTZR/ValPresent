@@ -1,0 +1,100 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG PASALAMAT (Adaptation Greenfields) (PORTUGUESE)",
+    "lines": [
+      "Ação de graças é o prazer",
+      "Dos corações que aprenderam como amar",
+      "Através de Cristo que deu vida e ser",
+      "Levou os pecados só pra nos salvar",
+      "Livrou-nos das trevas deu luz em nosso viver",
+      "",
+      "Somos os pobres bem-aventurados",
+      "Por termos tesouro que é infinito",
+      "É uma riqueza sentirmos Teu carinho",
+      "Ao aprendermos Teu puro ensino",
+      "E a esperança de nós sermos salvos",
+      "",
+      "Nunca jamais nos esqueceremos",
+      "Ação de graças nós sempre Te daremos",
+      "Ofertaremos a vida que nós temos",
+      "Ó, santo Deus Pai, nós Lhe adoramos!",
+      "",
+      "Temos orado pra contigo estar",
+      "E que Tu possas sempre nos cuidar",
+      "Para da verdade jamais nos separar",
+      "E no Paraíso podermos habitar",
+      "Pai, Te pedimos que possas escutar",
+      "",
+      "Nunca jamais nos esqueceremos",
+      "Ação de graças nós sempre Te daremos",
+      "Ofertaremos a vida que nós temos",
+      "Ó, santo Deus Pai, nós Lhe adoramos!",
+      "",
+      "Temos orado pra contigo estar",
+      "E que Tu possas sempre nos cuidar",
+      "Para da verdade jamais nos separar",
+      "E no Paraíso podermos habitar",
+      "Pai, Te pedimos que possas escutar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG PASALAMAT (Adaptation Greenfields)",
+    "dhnId": "eSmCz0MlIL55gknK17oJ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-12-06T01:46:31.000Z",
+    "modified": "2026-11-04T15:26:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AÇÃO DE GRAÇAS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Greenfields)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

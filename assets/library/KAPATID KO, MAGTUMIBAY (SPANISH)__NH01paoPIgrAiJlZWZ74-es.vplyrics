@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAPATID KO, MAGTUMIBAY (SPANISH)",
+    "lines": [
+      "Aquí estamos siempre contigo",
+      "Con manos unidas para enfrentar al mundo",
+      "Pase lo que pase mientras vivamos",
+      "solo no estarás pues lucharemos",
+      "",
+      "La fuerza será para servirle",
+      "y andar en la Ley del piadoso Padre",
+      "Nuestra esperanza no vamos a perder",
+      "Ahí está Jesús con nosotros siempre",
+      "",
+      "Con firmeza hermano, permanece",
+      "en nuestro corazón amado eres",
+      "Juntos alzaremos las voces para ofrecer",
+      "alabanzas al dios de amor para siempre",
+      "",
+      "Vamos a dedicar la mayor alabanza",
+      "cantando al amado de nuestra alma",
+      "Dios el dueño es de nuestras vidas",
+      "En Él dejemos toda nuestra angustia",
+      "",
+      "Siempre amemos a la hermandad",
+      "un regalo es de Dios del Padre de bondad",
+      "Para siempre y sin cesar sirvamos con lealtad",
+      "y así alcanzar al fin vida eterna",
+      "",
+      "Con firmeza hermano, permanece",
+      "en nuestro corazón amado eres",
+      "Juntos alzaremos las voces para ofrecer",
+      "alabanzas al Dios de amor para siempre",
+      "",
+      "Con firmeza hermano, permanece",
+      "en nuestro corazón amado eres",
+      "Juntos alzaremos las voces para ofrecer",
+      "alabanzas al Dios de amor para siempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAPATID KO, MAGTUMIBAY",
+    "dhnId": "NH01paoPIgrAiJlZWZ74",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-20T00:00:00.000Z",
+    "modified": "2026-11-06T04:40:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CON FIRMEZA HERMANO, PERMANECE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

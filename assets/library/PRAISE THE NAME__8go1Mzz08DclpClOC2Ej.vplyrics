@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PRAISE THE NAME",
+    "lines": [
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "This is the moment that we are waiting for",
+      "To give thanks and praises and glorify the Lord",
+      "With one triumphant music",
+      "His name let us adore",
+      "O come let us sing to the Lord",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "Let us proclaim salvation to all men",
+      "And make His word known",
+      "And be heard across the whole land",
+      "",
+      "His wondrous works endureth",
+      "In all the things He has done",
+      "So give thanks and praise to the One",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore",
+      "",
+      "Praise the name of the Lord our God",
+      "All nations let us rejoice",
+      "Praise the name of the Lord our God",
+      "And shout with a joyful voice",
+      "",
+      "With whole heart and gladness",
+      "Let us sing to the Lord",
+      "And give thanks forevermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PRAISE THE NAME",
+    "dhnId": "8go1Mzz08DclpClOC2Ej",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-21T00:00:00.000Z",
+    "modified": "2025-03-21T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PRAISE THE NAME",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

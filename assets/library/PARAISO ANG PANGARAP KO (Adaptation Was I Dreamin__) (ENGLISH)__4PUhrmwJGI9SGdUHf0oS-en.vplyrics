@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PARAISO ANG PANGARAP KO (Adaptation Was I Dreamin’?) (ENGLISH)",
+    "lines": [
+      "To see You up there in Your Paradise is my dream dear to me",
+      "I trust constantly, someday, that it will come true finally",
+      "",
+      "Your Paradise (is my only dream)",
+      "Your Paradise (is my only dream)",
+      "Your Paradise",
+      "",
+      "Our hope is, we, the poor in His fold",
+      "Is to dream of what we don’t have or hold",
+      "Can’t be bought by men, be young or old",
+      "Through their silver or gold",
+      "",
+      "Oh the needy desire so many things",
+      "For quite often having next to nothing",
+      "So our fervent hope in all our days",
+      "Is to dream and wait for His mercy and grace",
+      "",
+      "That there will come a certain day",
+      "when we will cry no more",
+      "And all our troubles and our pains",
+      "and hardships will fade evermore",
+      "",
+      "Indeed my heart with conviction believes",
+      "That my one and only dream I’ll achieve",
+      "That in Paradise I’ll finally",
+      "Enjoy comfort and joy for eternity",
+      "",
+      "That there will come a certain day",
+      "when we will cry no more",
+      "And all our troubles and our pains",
+      "and hardships will fade evermore",
+      "",
+      "Indeed my heart with conviction believes",
+      "That my one and only dream I’ll achieve",
+      "That in Paradise I’ll finally",
+      "Enjoy comfort and joy for eternity",
+      "",
+      "Your Paradise (is my only dream)",
+      "Your Paradise (is my only dream)",
+      "Your Paradise is my only dream"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PARAISO ANG PANGARAP KO (Adaptation Was I Dreamin’?)",
+    "dhnId": "4PUhrmwJGI9SGdUHf0oS",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-21T00:00:00.000Z",
+    "modified": "2026-11-04T16:07:33.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MY DREAM OF PARADISE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Was I Dreamin’?”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

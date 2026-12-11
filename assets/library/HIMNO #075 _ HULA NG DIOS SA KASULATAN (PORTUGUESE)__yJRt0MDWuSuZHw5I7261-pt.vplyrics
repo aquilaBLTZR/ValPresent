@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #075 – HULA NG DIOS SA KASULATAN (PORTUGUESE)",
+    "lines": [
+      "NAS ESCRITURAS DEUS PROFETIZOU",
+      "",
+      "Nas escrituras Deus profetizou",
+      "Quando estiver perto o fim deste mundo",
+      "O céu e a terra desaparecerão",
+      "Então, as palavras de Deus todos verão",
+      "",
+      "Erga a Bandeira pro aviso proclamar",
+      "Pra todo o homem em todo lugar",
+      "Para os que não estão se importando",
+      "Para serem salvos da dor e do perigo",
+      "",
+      "Pois nós veremos essa profecia",
+      "É a ciência que aumentará",
+      "Muitos correrão de uma parte para outra",
+      "No céu ou na terra e também pelo mar",
+      "",
+      "Erga a Bandeira pro aviso proclamar",
+      "Pra todo o homem em todo lugar",
+      "Para os que não estão se importando",
+      "Para serem salvos da dor e do perigo",
+      "",
+      "O comportamento e atitude do homem",
+      "É estar vivendo em vícios e prazeres",
+      "Seus filhos teimosos se tornarão",
+      "Desobedientes a seus pais, serão",
+      "",
+      "Erga a Bandeira pro aviso proclamar",
+      "Pra todo o homem em todo lugar",
+      "Para os que não estão se importando",
+      "Para serem salvos da dor e do perigo",
+      "",
+      "Pois a razão pela qual as pessoas",
+      "Não se convertem pra seguir a Jesus",
+      "Pois eles se tornarão gananciosos",
+      "O motivo para esquecerem de Deus",
+      "",
+      "Erga a Bandeira pro aviso proclamar",
+      "Pra todo o homem em todo lugar",
+      "Para os que não estão se importando",
+      "Para serem salvos da dor e do perigo",
+      "",
+      "Venham então Dele chegue mais perto",
+      "Ovelhas de Deus desviadas do rebanho",
+      "De seus pecados venham se arrepender",
+      "Para alcançar a vida do Deus de amor",
+      "",
+      "Erga a Bandeira pro aviso proclamar",
+      "Pra todo o homem em todo lugar",
+      "Para os que não estão se importando",
+      "Para serem salvos da dor e do perigo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #075 – HULA NG DIOS SA KASULATAN",
+    "dhnId": "yJRt0MDWuSuZHw5I7261",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T04:18:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #75",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

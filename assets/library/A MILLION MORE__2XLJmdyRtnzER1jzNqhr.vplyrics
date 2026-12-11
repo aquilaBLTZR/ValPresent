@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "A MILLION MORE",
+    "lines": [
+      "How blessed am I, Oh Lord",
+      "For the secrets You revealed",
+      "How grateful am I, Oh Lord",
+      "That these mysteries unconcealed",
+      "",
+      "Though I’m worthless and You’re great,",
+      "You entrusted me Your faith",
+      "Unspeakable joy fills my heart",
+      "From Your mercy and grace",
+      "",
+      "A million thanks my Lord",
+      "From my heart, I will express",
+      "But I feel it’s not enough,",
+      "You deserve the very best",
+      "I’ll forever adore",
+      "These wondrous works of Yours",
+      "A million thanks my Lord",
+      "And then a million more",
+      "",
+      "How much more will I be praising You?",
+      "How much more will I sing?",
+      "If I reach the life You promised Lord",
+      "Where sadness is nothing",
+      "",
+      "How much more will I be thanking You,",
+      "When no amount will do?",
+      "I will give a million thanks",
+      "And a million more, my Lord",
+      "",
+      "A million thanks my Lord",
+      "From my heart, I will express",
+      "But I feel it’s not enough,",
+      "You deserve the very best",
+      "I’ll forever adore",
+      "These wondrous works of Yours",
+      "A million thanks my Lord",
+      "And then a million more",
+      "",
+      "A million thanks my Lord",
+      "From my heart, I will express",
+      "But I feel it’s not enough,",
+      "You deserve the very best",
+      "I’ll forever adore",
+      "These wondrous works of Yours",
+      "A million thanks my Lord",
+      "And then a million more",
+      "",
+      "A million thanks, my Lord",
+      "Until forevermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "A MILLION MORE",
+    "dhnId": "2XLJmdyRtnzER1jzNqhr",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-07-10T00:39:11.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "A MILLION MORE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

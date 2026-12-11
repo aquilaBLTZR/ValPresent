@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALK RIGHT BACK (Adaptation) (ENGLISH)",
+    "lines": [
+      "There’s this feeling that we just can’t ever describe",
+      "In our thanksgiving rite",
+      "Our hearts overflow with gladness we cannot hide",
+      "Making us forget hardships in life",
+      "",
+      "Beyong ordinary’s the feeling we have",
+      "Each time that we all sing to our dear Father above",
+      "And with us in singing praises",
+      "Is Your beloved Jesus",
+      "Father, hearken unto us",
+      "",
+      "O Father, we trust because of our dear Lord Jesus",
+      "That You will listen to us",
+      "And we know just what a Father feels in His heart",
+      "For His child whom he so dearly loves",
+      "",
+      "Beyong ordinary’s the feeling we have",
+      "Each time that we all sing to our dear Father above",
+      "And with us in singing praises",
+      "Is Your beloved Jesus",
+      "Father, hearken unto us",
+      "",
+      "Jesus, intercede for us",
+      "Father, hearken unto us"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALK RIGHT BACK (Adaptation)",
+    "dhnId": "F3M3AYQlMhKsC5VqXZZ6",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-23T03:13:23.000Z",
+    "modified": "2026-11-04T16:23:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WALK RIGHT BACK",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,83 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #106 - SA ATING PAGLAKAD (ENGLISH)",
+    "lines": [
+      "AS WE WALK",
+      "",
+      "Together, let’s walk, let us follow the way",
+      "Of righteousness, so we will not go astray",
+      "Mind what we do and let our steps be sure",
+      "Take heart for us to reach life with God evermore",
+      "",
+      "Let us not look back to our old ways and faults",
+      "And walk steadfastly to not stumble and fall",
+      "As we walk set our eyes upon the way",
+      "Thorns scattered about, watch each step that we take",
+      "",
+      "The sins that our souls bore so wearily then",
+      "Let’s strive to not be burdened with them again",
+      "That we may reach our dream of Paradise",
+      "Where hardships are all gone, tears are wiped from our eyes",
+      "",
+      "The City of God, wherein laughter abounds",
+      "And righteousness dwells, death is nowhere around",
+      "Troubles and heartaches, sorrows and fears",
+      "Have all been wiped away by our God Father Dear"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #106 - SA ATING PAGLAKAD",
+    "dhnId": "90l0v0DMhtXyHaCPQIOB",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-12-11T13:10:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #106",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

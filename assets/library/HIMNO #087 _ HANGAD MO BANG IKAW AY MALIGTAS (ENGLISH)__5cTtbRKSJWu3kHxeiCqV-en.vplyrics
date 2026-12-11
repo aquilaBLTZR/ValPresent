@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #087 – HANGAD MO BANG IKAW AY MALIGTAS (ENGLISH)",
+    "lines": [
+      "DO YOU DESIRE SALVATION",
+      "",
+      "Is it salvation you want in your life",
+      "Come now and draw near unto Jesus",
+      "Free from the power of sins and of lies",
+      "The remedy is Christ Jesus",
+      "",
+      "O Jesus, the keeper of my life",
+      "My Savior, full of might (full of might)",
+      "He was sent by our God on high",
+      "And redeemed the sins of mankind",
+      "",
+      "And if you want for your soul to be clean",
+      "Unto Christ Jesus, you must draw near",
+      "And for your triumph to be clearly seen",
+      "The answer is our Jesus dear",
+      "",
+      "O Jesus, the keeper of my life",
+      "My Savior, full of might (full of might)",
+      "He was sent by our God on high",
+      "And redeemed the sins of mankind",
+      "",
+      "The Lord Jesus is the chief cornerstone",
+      "Of the Church of God that you will join",
+      "You can be certain, the Scriptures have shown",
+      "Now we have no condemnation",
+      "",
+      "O Jesus, the keeper of my life",
+      "My Savior, full of might (full of might)",
+      "He was sent by our God on high",
+      "And redeemed the sins of mankind"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #087 – HANGAD MO BANG IKAW AY MALIGTAS",
+    "dhnId": "5cTtbRKSJWu3kHxeiCqV",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-20T00:59:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #87",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

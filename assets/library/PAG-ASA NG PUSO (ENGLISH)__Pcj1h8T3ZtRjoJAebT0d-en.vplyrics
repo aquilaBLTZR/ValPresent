@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-ASA NG PUSO (ENGLISH)",
+    "lines": [
+      "I feel genuine joy with You right by my side",
+      "Even when I am sad and wounded deep inside",
+      "And You’re the only One who’s always in my mind",
+      "I never will forget, not one moment in time",
+      "",
+      "I can’t hold back my tears,",
+      "my spirit feels so low",
+      "Your love’s my only joy",
+      "and comfort in sorrow",
+      "No, I will never change the promise that I made",
+      "Till I give my last breath, I’ll fight for it with faith",
+      "",
+      "The only hope of my whole heart is You",
+      "From sorrow, You’re my shield and my strength too",
+      "I’ll never fail with You, and evermore",
+      "Till I’m there in heaven I’ll love You and adore",
+      "",
+      "I thank You, my dear Love,",
+      "for being there always",
+      "I eagerly await the day I’ll see Your face",
+      "How sweet it is it rest",
+      "while I’m waiting for You",
+      "For nothing can compare",
+      "to Your love ever true",
+      "",
+      "But if my fate should be",
+      "that I keep on living",
+      "I pray You’ll be with me as long as I’m breathing",
+      "Because it’s only You whole I trust completely",
+      "To always understand and guide and comfort me",
+      "",
+      "The only hope of my whole heart is You",
+      "From sorrow, You’re my shield and my strength too",
+      "I’ll never fail with You, and evermore",
+      "Till I’m there in heaven I’ll love You and adore",
+      "",
+      "I pray, loving Father",
+      "To heal this pain I’m under",
+      "Please never forsake me forever",
+      "",
+      "The only hope of my whole heart is You",
+      "From sorrow, You’re my shield and my strength too",
+      "I’ll never fail with You, and evermore",
+      "Till I’m there in heaven I’ll love You and adore",
+      "",
+      "The great hope of my heart is always only You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-ASA NG PUSO",
+    "dhnId": "Pcj1h8T3ZtRjoJAebT0d",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-21T00:00:00.000Z",
+    "modified": "2026-11-11T03:47:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THE HOPE OF MY HEART",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

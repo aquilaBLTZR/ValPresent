@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #021 - KAPATID PUSO MO’Y LAKASAN (PORTUGUESE)",
+    "lines": [
+      "IRMÃOS, SEMPRE TENHAM CORAGEM",
+      "",
+      "Irmãos, sempre tenham coragem",
+      "Em toda nossa santa obra",
+      "Vamos orar noite e dia",
+      "A Deus, o nosso Pai Santíssimo",
+      "",
+      "Ó Pai nosso, amoroso",
+      "Abrace os Teus filhos Aqui em pranto",
+      "Aceite, ó Pai, as orações",
+      "Dos Teus servos que estão rogando",
+      "",
+      "Ó Pai, o Todo Poderoso",
+      "Agora imploramos a Ti",
+      "Para nós não nos desviarmos",
+      "Da vida eterna que queremos",
+      "",
+      "Ó Pai nosso, amoroso",
+      "Abrace os Teus filhos Aqui em pranto",
+      "Aceite, ó Pai, as orações",
+      "Dos Teus servos que estão rogando",
+      "",
+      "És nossa fortaleza, Jesus",
+      "Por favor, interceda por nós",
+      "Em todas as nossas orações feitas",
+      "Pra sermos ouvidos em Teu nome",
+      "",
+      "Ó Pai nosso, amoroso",
+      "Abrace os Teus filhos Aqui em pranto",
+      "Aceite, ó Pai, as orações",
+      "Dos Teus servos que estão rogando"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #021 - KAPATID PUSO MO’Y LAKASAN",
+    "dhnId": "FH7hZT2GTleUVhpnxux3",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:55:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #21",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

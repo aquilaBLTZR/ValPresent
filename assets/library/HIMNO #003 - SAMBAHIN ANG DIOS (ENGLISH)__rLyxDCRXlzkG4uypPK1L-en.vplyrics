@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #003 - SAMBAHIN ANG DIOS (ENGLISH)",
+    "lines": [
+      "WORSHIP GOD",
+      "",
+      "Worship the Lord God from our hearts in truth",
+      "And the Holy Spirit too",
+      "May peace reign throughout as we congregate",
+      "Ourselves wholly dedicate",
+      "",
+      "Come now for the Spirit waits",
+      "To give joy and comfort great",
+      "He’ll be sent from up above",
+      "Promised by the God of love",
+      "Sing with joy and pray, fervently believe",
+      "So the Spirit we’ll receive",
+      "",
+      "With our outmost care, serve God faithfully",
+      "Let our worship be worthy",
+      "To receive His grace, favor for our souls",
+      "Repent now of all our faults",
+      "",
+      "Come now for the Spirit waits",
+      "To give joy and comfort great",
+      "He’ll be sent from up above",
+      "Promised by the God of love",
+      "Sing with joy and pray, fervently believe",
+      "So the Spirit we’ll receive",
+      "",
+      "Let’s redeem the time, all the signs discern",
+      "Jesus Christ will soon return",
+      "And the recompense reserved by the Lord",
+      "With His glory, we’ll be clothed",
+      "",
+      "Come now for the Spirit waits",
+      "To give joy and comfort great",
+      "He’ll be sent from up above",
+      "Promised by the God of love",
+      "Sing with joy and pray, fervently believe",
+      "So the Spirit we’ll receive"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #003 - SAMBAHIN ANG DIOS",
+    "dhnId": "rLyxDCRXlzkG4uypPK1L",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:42:25.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #3",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

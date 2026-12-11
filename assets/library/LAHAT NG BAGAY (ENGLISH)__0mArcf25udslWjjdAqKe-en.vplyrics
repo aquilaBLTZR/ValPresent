@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAHAT NG BAGAY (ENGLISH)",
+    "lines": [
+      "How truly fast the days that pass by in my life",
+      "And I can see my outward man is losing might",
+      "But all throughout my days, I feel Your endless love",
+      "You deemed me worthy and have cared for me, O God",
+      "",
+      "Heavenly Father, everything is Yours",
+      "My borrowed life and strength, even my very soul",
+      "What I can offer You, O Lord",
+      "My song of praise and honor",
+      "Grateful to You forevermore",
+      "",
+      "Midnights that passed and turned into dawns in my life",
+      "All of the storms that with Your help I have survived",
+      "And each moment my heart felt sorrow deep inside",
+      "You took me by the hand and held on me so tight",
+      "",
+      "Heavenly Father, everything is Yours",
+      "My borrowed life and strength, even my very soul",
+      "What I can offer You, O Lord",
+      "My song of praise and honor",
+      "Grateful to You forevermore",
+      "",
+      "If I should be all on my own, I can’t go through",
+      "All trials and sorrow I’ll face, if without You",
+      "As my earthly body fades and weakens over time",
+      "My great hope is that You will still remain my guide",
+      "",
+      "Heavenly Father, everything is Yours",
+      "My borrowed life and strength, even my very soul",
+      "What I can offer You, O Lord",
+      "My song of praise and honor",
+      "My song of praise and honor",
+      "My song of praise and honor",
+      "Grateful to You forevermore",
+      "",
+      "Father, thank You forevermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LAHAT NG BAGAY",
+    "dhnId": "0mArcf25udslWjjdAqKe",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-31T00:00:00.000Z",
+    "modified": "2026-11-09T11:53:39.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ALL THINGS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

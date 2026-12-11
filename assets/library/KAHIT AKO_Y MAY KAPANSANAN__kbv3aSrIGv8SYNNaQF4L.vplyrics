@@ -1,0 +1,94 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KAHIT AKO'Y MAY KAPANSANAN",
+    "lines": [
+      "Dati ako’y hirap sa ‘king kapansanan",
+      "Madilim ang paligid at naging kalagayan",
+      "Ngunit ikaw ay aking nasumpungan",
+      "Ipinakita mo sa ‘kin ang maliwanag mong aral",
+      "",
+      "Ang pag-ibig Mo ay itinuro Mo",
+      "Naramdaman ko ang mabuting dulot nito",
+      "Ang aking natunghayan ay tunay na pagmamahal",
+      "Oh kay liwanag kahit ako’y may kapansanan",
+      "",
+      "Kahit na ako’y isang walang paningin",
+      "Iyong pinaranas ang paglingap Mo sa ‘kin",
+      "Karamay ko ang kapatirang pagkaganda-ganda",
+      "Nakita ng puso ang kat’wiran Mo, Ama",
+      "",
+      "Ang pag-ibig Mo ay itinuro Mo",
+      "Naramdaman ko ang mabuting dulot nito",
+      "Ang aking natunghayan ay tunay na pagmamahal",
+      "Oh kay liwanag kahit ako’y may kapansanan",
+      "",
+      "Hindi ko man masilayan ang ‘Yong mga lalang",
+      "Danas ko naman ang Iyong kabutihan",
+      "‘Pagkat ang ‘Yong liwanag sa ‘kin ay sumilay",
+      "Ang pag-asa sa ‘Yo ay nakamtan",
+      "",
+      "Ang pag-ibig Mo ay itinuro Mo",
+      "Naramdaman ko ang mabuting dulot nito",
+      "Ang aking natunghayan ay tunay na pagmamahal",
+      "",
+      "Oh kay liwanag, Ama",
+      "Oh kay liwanag, Ama",
+      "Ang puso kong ito’y may liwanag Mo, Ama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KAHIT AKO'Y MAY KAPANSANAN",
+    "dhnId": "kbv3aSrIGv8SYNNaQF4L",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-12T00:00:00.000Z",
+    "modified": "2025-01-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KAHIT AKO’Y MAY KAPANSANAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

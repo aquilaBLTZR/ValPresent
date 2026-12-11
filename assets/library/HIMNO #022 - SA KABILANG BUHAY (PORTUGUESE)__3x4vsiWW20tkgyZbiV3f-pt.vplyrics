@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #022 - SA KABILANG BUHAY (PORTUGUESE)",
+    "lines": [
+      "NA VIDA QUE VIRÁ",
+      "",
+      "Da terra eu não sou, sou peregrino aqui",
+      "A minha pátria está na vida que há por vir",
+      "E caminhar aqui por pouco tempo vou",
+      "Como o Deus de glória mandou",
+      "",
+      "Escutem a... Escutem a",
+      "Cristo Jesus... Cristo Jesus",
+      "Pois Sua lei que nos conduz",
+      "Se submetam e retornem a Cristo",
+      "Ele está esperando",
+      "",
+      "A vida antiga vamos deixá-la para trás",
+      "Éramos escravos das coisas mundanas",
+      "Nas coisas lá do céu ponha seu coração",
+      "Sede e fome lá não haverão",
+      "",
+      "Escutem a... Escutem a",
+      "Cristo Jesus... Cristo Jesus",
+      "Pois Sua lei que nos conduz",
+      "Se submetam e retornem a Cristo",
+      "Ele está esperando",
+      "",
+      "Quão agradável é podermos receber",
+      "A graça de Jesus que Ele prometeu",
+      "Lá haverá conforto e pura alegria",
+      "Porque a morte não existirá!",
+      "",
+      "Escutem a... Escutem a",
+      "Cristo Jesus... Cristo Jesus",
+      "Pois Sua lei que nos conduz",
+      "Se submetam e retornem a Cristo",
+      "Ele está esperando"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #022 - SA KABILANG BUHAY",
+    "dhnId": "3x4vsiWW20tkgyZbiV3f",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:58:10.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #22",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

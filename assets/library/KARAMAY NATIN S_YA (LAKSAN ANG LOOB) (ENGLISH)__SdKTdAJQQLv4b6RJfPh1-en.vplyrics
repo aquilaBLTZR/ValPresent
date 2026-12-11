@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KARAMAY NATIN S’YA (LAKSAN ANG LOOB) (ENGLISH)",
+    "lines": [
+      "Brother dear, your eyes cannot deny",
+      "What you feel and try to hide",
+      "The hardships and the sorrows",
+      "You always feel and bear inside",
+      "",
+      "But dear, know that you are not alone",
+      "For we too do bear sorrow",
+      "We always must remember",
+      "God’s mercy for us and His care",
+      "",
+      "Have courage strong, together let’s march on",
+      "The true God is there to help us carry on",
+      "For His lovingkindness for us all",
+      "Can never be fathomed evermore",
+      "",
+      "Let us all plead and express our tears",
+      "Before God our Father dear",
+      "For He will always care for",
+      "Us who are abased and poor",
+      "",
+      "Always keep this in your heart and mind",
+      "You are precious in our sight",
+      "Believe that we’ll remember",
+      "To think of you in our pray’rs",
+      "",
+      "Have courage strong, together let’s march on",
+      "The true God is there to help us carry on",
+      "For His lovingkindness for us all",
+      "Can never be fathomed evermore",
+      "",
+      "Have courage strong, together let’s march on",
+      "The true God is there to help us carry on",
+      "For His lovingkindness for us all",
+      "Can never be fathomed evermore",
+      "",
+      "Have courage strong, together let’s march on",
+      "The true God is there to help us carry on",
+      "For His lovingkindness for us all",
+      "Can never be fathomed evermore",
+      "",
+      "Can never be fathomed evermore",
+      "(Have courage strong, together let’s march on)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KARAMAY NATIN S’YA (LAKSAN ANG LOOB)",
+    "dhnId": "SdKTdAJQQLv4b6RJfPh1",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-11-07T08:30:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GOD HELPS US TO CARRY ON",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

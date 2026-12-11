@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #077 – SA DALUYON NG KABAGABAGAN (PORTUGUESE)",
+    "lines": [
+      "ONDA DE PREOCUPAÇÃO",
+      "",
+      "Há pessoas na onda de perturbação",
+      "E abundantes doutrinas de homens estão",
+      "De um lado pra outro buscando clamar",
+      "Quase todas as noites se pode escutar",
+      "",
+      "Verdadeira é a Igreja de Deus",
+      "Somente em Cristo Jesus",
+      "Pois este é o nome leal que está",
+      "Só na santa escritura",
+      "",
+      "Proibido ao homem que quer colocar",
+      "Fundamento além do que posto está",
+      "Pregadores que fazendo isto estarão",
+      "Em vão dando ensino e a adoração",
+      "",
+      "Verdadeira é a Igreja de Deus",
+      "Somente em Cristo Jesus",
+      "Pois este é o nome leal que está",
+      "Só na santa escritura",
+      "",
+      "A Igreja de Deus que é em Cristo Jesus",
+      "Pois é justa diante dos olhos de Deus",
+      "Todo aquele que deseja servir a Ele",
+      "Pra na Sua a Igreja entrar se esforce",
+      "",
+      "Verdadeira é a Igreja de Deus",
+      "Somente em Cristo Jesus",
+      "Pois este é o nome leal que está",
+      "Só na santa escritura"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #077 – SA DALUYON NG KABAGABAGAN",
+    "dhnId": "frxJegC39AMNu6BIUdMt",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-13T05:56:55.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #77",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

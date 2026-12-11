@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SI HESUS SAMBAHIN SA PUSO (Adaptation of “Mona Lisa”) (SPANISH)",
+    "lines": [
+      "Llevo una imagen dentro de mí",
+      "Y que nunca se desvanecerá",
+      "Esa imagen valiosa es de Cristo",
+      "A quién adoro con toda el alma",
+      "",
+      "Para siempre el amor Te dedico",
+      "Me alivias en todas mis tristezas",
+      "Ofrecerte alabanzas y cánticos",
+      "Nunca lo puedo olvidar",
+      "Porque Tú eres mi único amor",
+      "Oh Jesús eres mi alegría",
+      "",
+      "Me has dado alegría, amor puro",
+      "Hasta Tu sacrificio de vida",
+      "Has sufrido el castigo tan amargo",
+      "Para que alcance Tu promesa",
+      "",
+      "Fui sanado por Tu gran sacrificio",
+      "Me limpiaste de la iniquidad",
+      "Oh Jesús, escucha el cántico",
+      "Cantaré hasta la santa ciudad",
+      "Te voy a alabar con himnos",
+      "Hasta el Paraíso en los cielos",
+      "",
+      "Amor mío, Jesús mío"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SI HESUS SAMBAHIN SA PUSO (Adaptation of “Mona Lisa”)",
+    "dhnId": "UdWl96WJmjGPyTRs62mU",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-19T00:00:00.000Z",
+    "modified": "2026-11-04T16:13:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SIEMPRE ADORARÉ A JESÚS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Mona Lisa”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

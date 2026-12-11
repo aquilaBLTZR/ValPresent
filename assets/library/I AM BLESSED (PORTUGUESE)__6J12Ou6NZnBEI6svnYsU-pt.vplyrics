@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I AM BLESSED (PORTUGUESE)",
+    "lines": [
+      "Estava só, perdido e vazio",
+      "Vivia no escuro",
+      "A noite era sem fim",
+      "Até Te encontrar",
+      "Tua face tão brilhante",
+      "A vida iluminou",
+      "Me transformou",
+      "",
+      "A chance que deste a mim,",
+      "Eu sei que não mereço",
+      "Porém Tua graça me salvou",
+      "Também do laço libertou",
+      "Em Ti espero pela vida sem fim",
+      "Te agradeço, Te louvo",
+      "do mais profundo de mim",
+      "",
+      "Contigo, Senhor rejeitarei o mundo",
+      "Darei o meu melhor Toda a minha alma só para Ti",
+      "Amor assim não há",
+      "Que seja puro e divino",
+      "Igual ao Teu, Poderoso Deus",
+      "Portanto, abençoada sou",
+      "",
+      "O que não podem ver",
+      "Contigo em breve vai acontecer",
+      "",
+      "A chance que deste a mim,",
+      "Eu sei que não mereço",
+      "Porém Tua graça me salvou",
+      "Também do laço libertou",
+      "Em Ti espero pela vida sem fim",
+      "Te agradeço, Te louvo",
+      "do mais profundo de mim",
+      "",
+      "Te agradeço, Te louvo",
+      "do mais profundo de mim"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I AM BLESSED",
+    "dhnId": "6J12Ou6NZnBEI6svnYsU",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T04:12:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EU SOU ABENÇOADO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

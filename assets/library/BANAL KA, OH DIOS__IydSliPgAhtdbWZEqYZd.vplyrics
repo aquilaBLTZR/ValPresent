@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BANAL KA, OH DIOS",
+    "lines": [
+      "Magpakailan pa man aming papupurihan",
+      "At pararangalan ang banal Mong pangalan",
+      "Pagpapasalamat Ikaw ay aalayan",
+      "Pangako sa Iyo ng Iyong buong bayan",
+      "",
+      "Magpakailan pa man ay aming sasambahin",
+      "‘Di magmamaliw at Ika’y darakilain",
+      "Aalayan namin ng awit at dalangin",
+      "At ‘di magwawakas Ikaw ay pupurihin",
+      "",
+      "Banal Ka, Oh Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "Di masusuklian ang Iyong kabutihan",
+      "At tinawag kami sa ‘Yong katotohanan",
+      "Pag-ibig Mo sa ‘min ay wala ngang hangganan",
+      "Kaya’t nararapat naming pasalamatan",
+      "",
+      "Banal Ka, Oh Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "Banal Ka, Oh Dios walang hanggan ang pag-ibig Mo",
+      "At hindi magwawakas ang kadakilaan Mo",
+      "Aming sasambahin ang kaluwalhatian Mo",
+      "Pangako naming bayang hinirang Mo",
+      "",
+      "Pangako naming bayang hinirang Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BANAL KA, OH DIOS",
+    "dhnId": "IydSliPgAhtdbWZEqYZd",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BANAL KA, OH DIOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

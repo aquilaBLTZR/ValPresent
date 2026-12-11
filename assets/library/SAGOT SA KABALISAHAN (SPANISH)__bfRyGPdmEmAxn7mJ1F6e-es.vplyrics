@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAGOT SA KABALISAHAN (SPANISH)",
+    "lines": [
+      "Oh amigo ¿por qué ya perturbado estás?",
+      "por lo que te pondrás o de tu comida.",
+      "Deja que Dios todo te lo provea,",
+      "cualquier cosa buena en esta tierra.",
+      "",
+      "Mira en el cielo están las aves",
+      "vuelan y cantan libremente",
+      "no almacenan y tampoco siembra,",
+      "pero el Padre celestial las alimenta.",
+      "",
+      "Jamás te preocupes por tu vida,",
+      "qué comer o qué ropa vas a vestir.",
+      "El reino de Dios sea primero para ti",
+      "y todas las cosas han de venir.",
+      "",
+      "Aleluya, Aleluya.",
+      "",
+      "Mira y observa los lirios del campo.",
+      "Que son admirados por su belleza,",
+      "aunque es poco el tiempo de la hierba,",
+      "toda ella está siempre vestida.",
+      "",
+      "Jamás te preocupes por tu vida,",
+      "qué comer o qué ropa vas a vestir.",
+      "El reino de Dios sea primero para ti",
+      "y todas las cosas han de venir.",
+      "",
+      "Jamás te preocupes por tu vida,",
+      "qué comer o qué ropa vas a vestir.",
+      "El reino de Dios sea primero para ti",
+      "y todas las cosas han de venir.",
+      "",
+      "El reino de Dios sea primero para ti",
+      "y todas las cosas han de venir,",
+      "han de venir,",
+      "han de venir."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SAGOT SA KABALISAHAN",
+    "dhnId": "bfRyGPdmEmAxn7mJ1F6e",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-19T00:00:00.000Z",
+    "modified": "2026-11-07T02:41:11.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "REMEDIO A LA ANSIEDAD",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

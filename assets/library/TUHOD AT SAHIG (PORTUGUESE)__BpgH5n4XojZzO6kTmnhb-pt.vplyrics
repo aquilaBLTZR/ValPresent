@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TUHOD AT SAHIG (PORTUGUESE)",
+    "lines": [
+      "Se no coração você carrega",
+      "Um peso que não pode aguentar",
+      "Perdeu a direção, sem um porto seguro",
+      "O coração está preocupado",
+      "",
+      "A sua solidão te traz sofrimento",
+      "Por dentro está cheio de lamento",
+      "Perdendo a esperança aqui neste mundo",
+      "Buscando por cuidado e socorro",
+      "",
+      "Então entra no seu quarto e desabafe",
+      "Ao amoroso Deus, adore",
+      "Feche a sua porta e ore diante Dele",
+      "E pelo santo nome Dele, chame",
+      "",
+      "Deixe o joelho com o chão alinhados",
+      "No coração fale em segredo",
+      "E manifeste lá toda a sua angústia",
+      "Vá ao Criador pra suplicar",
+      "",
+      "Se do Senhor com fé você se aproxima",
+      "Com arrependimento e lágrima",
+      "Assim o seu pedido nunca falhará",
+      "Você vai sentir Ele escutar",
+      "",
+      "Então entra no seu quarto e desabafe",
+      "Ao amoroso Deus, adore",
+      "Feche a sua porta e ore diante Dele",
+      "E pelo santo nome Dele, chame",
+      "",
+      "Deixe o joelho com o chão alinhados",
+      "No coração fale em segredo",
+      "E manifeste lá toda a sua angústia",
+      "Vá ao Criador pra suplicar",
+      "",
+      "O joelho e o chão... se encontrarão",
+      "Orando ao amoroso... Pai nosso"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TUHOD AT SAHIG",
+    "dhnId": "BpgH5n4XojZzO6kTmnhb",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-28T00:00:00.000Z",
+    "modified": "2026-11-17T14:55:14.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "JOELHO E O CHÃO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

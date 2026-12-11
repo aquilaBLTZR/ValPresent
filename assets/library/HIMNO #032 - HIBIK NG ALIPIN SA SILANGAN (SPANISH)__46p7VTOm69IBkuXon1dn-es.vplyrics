@@ -1,0 +1,91 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #032 - HIBIK NG ALIPIN SA SILANGAN (SPANISH)",
+    "lines": [
+      "LA SÚPLICA DE TUS OVEJAS",
+      "",
+      "A Ti venimos, Tus ovejas",
+      "Contigo nos unimos",
+      "Tu nombre santo invocamos",
+      "Te suplicamos",
+      "Te cantamos alabanzas",
+      "Oh Dios, escúchalas",
+      "",
+      "Danos en nuestro culto",
+      "Doctrinas del Cordero",
+      "Para llegar al paraíso",
+      "que anhelamos",
+      "Límpianos de pecados",
+      "Sana nuestro corazón",
+      "",
+      "Oh nuestro Padre piadoso",
+      "Adóptanos con Tu amor",
+      "Escucha nuestra plegaria",
+      "Limpia nuestras lágrimas",
+      "La gracia y vida anhelada",
+      "Que nos las concedas",
+      "",
+      "Si nuestra vida llega a su fin",
+      "El mundo ha de perecer",
+      "Anhelamos ir contigo por siempre",
+      "Oh Dios amable",
+      "Contigo en la eternidad",
+      "cantaremos a Ti"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #032 - HIBIK NG ALIPIN SA SILANGAN",
+    "dhnId": "46p7VTOm69IBkuXon1dn",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-08-10T13:15:39.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #32",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

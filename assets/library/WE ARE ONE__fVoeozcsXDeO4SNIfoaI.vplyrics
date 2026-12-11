@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WE ARE ONE",
+    "lines": [
+      "This song is hard to sing",
+      "Because goodbyes are hard to say",
+      "But I know it's only for a time",
+      "We will meet again someday",
+      "",
+      "The song we've left unsung",
+      "Will keep ringing in my heart",
+      "Till the melodies keep echoing",
+      "And help me do my part",
+      "",
+      "To let the light of our love shine",
+      "For all the world to see",
+      "May your joy and laughter",
+      "Become a part of me",
+      "",
+      "And because I have known you",
+      "My life will never be quite the same",
+      "May your memories Live through me",
+      "",
+      "The time we've spent together",
+      "All the happiness and tears",
+      "All these many special moments",
+      "Will make memories through the years",
+      "",
+      "And when it's time to meet again",
+      "I'll know you by your name",
+      "For a friendship lasts for ever",
+      "And forever stays the same",
+      "",
+      "We are one, we are one",
+      "In the name of the lord",
+      "We are one in the spirit",
+      "We are one by God's love",
+      "",
+      "And because I have known you",
+      "My life will never be quite the same",
+      "May your memories Live through me",
+      "",
+      "Live through me"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WE ARE ONE",
+    "dhnId": "fVoeozcsXDeO4SNIfoaI",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2025-01-01T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE ARE ONE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

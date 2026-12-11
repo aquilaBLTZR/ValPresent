@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TUHOD AT SAHIG (SPANISH)",
+    "lines": [
+      "Si en lo profundo de ti, llevas una carga",
+      "Parece que no puedes aguantar",
+      "Te ves confundido, sin saber dónde andar",
+      "Estás inquieto por la ansiedad",
+      "",
+      "En tu soledad te sientes agobiado",
+      "Tu corazón está preocupado",
+      "Sin esperanza en este mundo",
+      "Buscando ayuda y cuidado",
+      "",
+      "Entra en tu aposento, y háblale",
+      "A Dios del amor, adórale",
+      "Al cerrar tu puerta, ora al Padre",
+      "E invoca Su santo nombre",
+      "",
+      "Que tus rodillas toquen el suelo",
+      "Habla en secreto por dentro",
+      "Haz que Él sepa toda tu ansiedad",
+      "A Dios el Creador suplicarás",
+      "",
+      "Si te acercarás con fe y confianza",
+      "Arrepintiéndote con lágrimas",
+      "Él no te fallará en la súplica",
+      "En el corazón tú lo sentirás",
+      "",
+      "Entra en tu aposento, y háblale",
+      "A Dios del amor, adórale",
+      "Al cerrar tu puerta, ora al Padre",
+      "E invoca Su santo nombre",
+      "",
+      "Que tus rodillas toquen el suelo",
+      "Habla en secreto por dentro",
+      "Haz que Él sepa toda tu ansiedad",
+      "A Dios el Creador suplicarás",
+      "",
+      "Póstrate ante Él de rodillas",
+      "Y luego suplica... Padre nuestro"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TUHOD AT SAHIG",
+    "dhnId": "BpgH5n4XojZzO6kTmnhb",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-28T00:00:00.000Z",
+    "modified": "2026-11-17T14:55:14.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "RODILLAS Y SUELO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

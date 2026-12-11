@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LET THE CHURCH OF GOD REJOICE",
+    "lines": [
+      "Let the Church of God rejoice",
+      "And come before the Lord,",
+      "with gladness and thanksgiving,",
+      "His greatness be adored,",
+      "Proclaim His loving kindness",
+      "with one triumphant voice,",
+      "with songs of joy and praises,",
+      "we’ll sing forevermore",
+      "",
+      "Come and gather now in His Name",
+      "Bearing the torch of glorious flame",
+      "Bringing salvation without shame",
+      "His words and greatness be proclaimed",
+      "",
+      "Let the Church of God rejoice",
+      "And come before the Lord,",
+      "with gladness and thanksgiving,",
+      "His greatness be adored,",
+      "Proclaim His loving kindness",
+      "with one triumphant voice,",
+      "with songs of joy and praises,",
+      "we’ll sing forevermore",
+      "",
+      "Give thanks to our King all you lands",
+      "In righteous ways, things He has done",
+      "Let His light shine upon all men",
+      "Follow the will of His command",
+      "",
+      "Let the Church of God rejoice",
+      "And come before the Lord,",
+      "with gladness and thanksgiving,",
+      "His greatness be adored,",
+      "Proclaim His loving kindness",
+      "with one triumphant voice,",
+      "with songs of joy and praises,",
+      "we’ll sing forevermore",
+      "",
+      "Hallelujah, hallelujah",
+      "Hallelujah, hallelujah",
+      "Hallelujah, hallelujah",
+      "Hallelujah",
+      "",
+      "Forever and ever",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LET THE CHURCH OF GOD REJOICE",
+    "dhnId": "NKUsRGCgptBVAsgD3Jhb",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-11T00:00:00.000Z",
+    "modified": "2026-10-14T06:07:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LET THE CHURCH OF GOD REJOICE",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

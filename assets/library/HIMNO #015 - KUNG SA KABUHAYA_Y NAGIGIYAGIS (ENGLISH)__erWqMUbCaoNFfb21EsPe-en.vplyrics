@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #015 - KUNG SA KABUHAYA’Y NAGIGIYAGIS (ENGLISH)",
+    "lines": [
+      "WHEN YOU ARE TROUBLED IN LIFE",
+      "",
+      "If you find that in your life you have no peace",
+      "If in every single day you’re not at ease",
+      "There’s a way for your heart and your mind to meet",
+      "Don’t forget you have a gift from God to keep",
+      "",
+      "Now go on and read His holy words",
+      "And the law of Jesus Christ, observe",
+      "Bear His cross for your whole life long",
+      "All His blessings and His mercy, oft recall",
+      "",
+      "If it seems you cannot bear the load much more",
+      "If your troubles and your sorrows lay in store",
+      "Don’t forget our Lord God is greater than all",
+      "And in Him, your heartaches will be gone for sure",
+      "",
+      "Now go on and read His holy words",
+      "And the law of Jesus Christ, observe",
+      "Bear His cross for your whole life long",
+      "All His blessings and His mercy, oft recall",
+      "",
+      "If your friends avoid you and have closed their doors",
+      "If you were rejected and esteemed no more",
+      "And the Church of God is why they hate you so",
+      "Don’t forget Christ Jesus, your friend evermore",
+      "",
+      "Now go on and read His holy words",
+      "And the law of Jesus Christ, observe",
+      "Bear His cross for your whole life long",
+      "All His blessings and His mercy, oft recall"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #015 - KUNG SA KABUHAYA’Y NAGIGIYAGIS",
+    "dhnId": "erWqMUbCaoNFfb21EsPe",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:50:41.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #15",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAM NIYA (ENGLISH)",
+    "lines": [
+      "If you can’t but feel there’s sadness deep inside",
+      "If it seems that the pain",
+      "in your heart won’t subside",
+      "Remember there’s a loving God,",
+      "a Father up on high",
+      "Watching over you close every day of your life",
+      "",
+      "So in nothing worry, never be troubled",
+      "To the Father in heaven,",
+      "just let your heart be heard",
+      "Worship Him and give praises, offer thanksgiving",
+      "For He is the One who’ll keep",
+      "your heart and mind with His peace",
+      "",
+      "Don’t let sadness win, don’t let it bring defeat",
+      "Don’t let go of the hope",
+      "that in your heart you keep",
+      "To His pure words and teachings,",
+      "hold fast with faith and love",
+      "You have a loving God",
+      "that you can call upon",
+      "",
+      "So in nothing worry, never be troubled",
+      "To the Father in heaven,",
+      "just let your heart be heard",
+      "Worship Him and give praises, offer thanksgiving",
+      "For He is the One who’ll keep",
+      "your heart and mind with His peace",
+      "",
+      "Hold on unto Him for He’s faithful and just",
+      "He’ll make all things happen for your good, just trust",
+      "If you’re losing your heart",
+      "and you’re worried and scared",
+      "Know that He can read your tears",
+      "and hear your prayer",
+      "",
+      "So in nothing worry, never be troubled",
+      "To the Father in heaven,",
+      "just let your heart be heard",
+      "Worship Him and give praises, offer thanksgiving",
+      "For He is the One who’ll keep",
+      "your heart and mind with His peace",
+      "",
+      "So in nothing worry, never be troubled",
+      "To the Father in heaven,",
+      "just let your heart be heard",
+      "Worship Him and give praises, offer thanksgiving",
+      "For He is the One who’ll keep",
+      "your heart and mind with His peace",
+      "",
+      "For God is most loving",
+      "and He Himself is love",
+      "What you can’t say in words You can trust He knows"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALAM NIYA",
+    "dhnId": "eVQcWo0OlCzVjFYyhURQ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-06T03:23:01.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HE KNOWS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

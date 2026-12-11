@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPAPASALAMAT (PORTUGUESE)",
+    "lines": [
+      "A Ti ações de graças nós oferecemos",
+      "Todos nós cantamos e também celebramos",
+      "Louvaremos para sempre",
+      "Apenas Teu santo nome",
+      "Até o fim desta vida",
+      "",
+      "Sempre lembrando em todos nossos dias",
+      "Que Tua bondade por nós é eterna",
+      "Amor puro e sincero dar",
+      "Nosso amor não desvanecerá",
+      "Até no céu, cidade santa",
+      "",
+      "Para Ti a irmandade canta alegremente",
+      "Com toda animação saudamos a verdade",
+      "Pertencem a Ti toda honra, louvor e glória",
+      "Nosso santo Pai",
+      "",
+      "No Teu paraíso santo e tão belo",
+      "Vai desaparecer toda a tristeza",
+      "Lá a morte não vai existir",
+      "Todo sofrimento irá sumir",
+      "Eternamente a alegria",
+      "",
+      "Para Ti a irmandade canta alegremente",
+      "Com toda animação saudamos a verdade",
+      "Pertencem a Ti toda honra, louvor e glória",
+      "Nosso santo Pai",
+      "",
+      "Para Ti a irmandade canta alegremente",
+      "Com toda animação saudamos a verdade",
+      "Pertencem a Ti toda honra, louvor e glória",
+      "Nosso santo Pai",
+      "",
+      "Nosso santo Pai",
+      "(Para Ti a irmandade canta alegremente)",
+      "Nosso santo Pai"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPAPASALAMAT",
+    "dhnId": "SASHIuLBfAlo5SHe87eJ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-08-18T09:29:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANÇÃO DE AÇÕES DE GRAÇAS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

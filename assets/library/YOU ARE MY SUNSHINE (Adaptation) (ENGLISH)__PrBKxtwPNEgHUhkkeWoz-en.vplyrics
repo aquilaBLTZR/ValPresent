@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "YOU ARE MY SUNSHINE (Adaptation) (ENGLISH)",
+    "lines": [
+      "For such a long time in darkness so deep",
+      "So soundly, we all lay asleep",
+      "Without a flicker of hope in our lives",
+      "Until all changed when You arrived",
+      "",
+      "You are the bright light that opened our eyes",
+      "Whom we now follow in our lives",
+      "In darkness, You are our great guide and light",
+      "And in sorrow, You’re our delight",
+      "",
+      "No, we will never depart from Your side",
+      "In You, we always will abide",
+      "Be it in laughter, be it in sorrow",
+      "Jesus, take me to where You’ll go",
+      "",
+      "The life I dream of in Paradise great",
+      "Please give hope unto my dear fate",
+      "Although unworthy, spare me a corner",
+      "Where my joy will be forever",
+      "",
+      "For such a long time in darkness so deep",
+      "So soundly, we all lay asleep",
+      "Without a flicker of hope in our lives",
+      "Until all changed when You arrived",
+      "",
+      "You are the bright light that opened our eyes",
+      "Whom we now follow in our lives",
+      "In darkness, You are our great guide and light",
+      "And in sorrow, You’re our delight",
+      "",
+      "No, we will never depart from Your side",
+      "In You, we always will abide",
+      "Be it in laughter, be it in sorrow",
+      "Jesus, take me to where You’ll go",
+      "",
+      "The life I dream of in Paradise great",
+      "Please give hope unto my dear fate",
+      "Although unworthy, spare me a corner",
+      "Where my joy will be forever",
+      "",
+      "Where my joy will be forever",
+      "Where my joy will be forever"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "YOU ARE MY SUNSHINE (Adaptation)",
+    "dhnId": "PrBKxtwPNEgHUhkkeWoz",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-14T00:00:00.000Z",
+    "modified": "2026-11-04T16:26:10.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "YOU ARE MY SUNSHINE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

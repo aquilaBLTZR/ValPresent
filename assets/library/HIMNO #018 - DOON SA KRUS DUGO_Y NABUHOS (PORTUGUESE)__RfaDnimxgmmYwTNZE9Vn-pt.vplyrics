@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #018 - DOON SA KRUS DUGO’Y NABUHOS (PORTUGUESE)",
+    "lines": [
+      "NA CRUZ O SEU SANGUE DERRAMOU",
+      "",
+      "Na cruz o seu sangue derramou",
+      "E nossos pecados redimiu",
+      "Por causa do grande amor de Deus",
+      "Enviou Jesus",
+      "",
+      "A Ele pois seja a glória",
+      "A Ele pois seja a glória",
+      "O sangue de Jesus nos liberta",
+      "A Ele pois seja a glória",
+      "",
+      "Nossos pecados que nos sufocam",
+      "Foram cobertos pelo seu amor",
+      "Nos esforcemos em adoração",
+      "Ao servir o Senhor",
+      "",
+      "A Ele pois seja a glória",
+      "A Ele pois seja a glória",
+      "O sangue de Jesus nos liberta",
+      "A Ele pois seja a glória",
+      "",
+      "Venham e vamos nos aproximar",
+      "Vamos ao santo Jesus adorar",
+      "Para que a vida nós tenhamos",
+      "Em seu nome santo",
+      "",
+      "A Ele pois seja a glória",
+      "A Ele pois seja a glória",
+      "O sangue de Jesus nos liberta",
+      "A Ele pois seja a glória"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #018 - DOON SA KRUS DUGO’Y NABUHOS",
+    "dhnId": "RfaDnimxgmmYwTNZE9Vn",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:55:06.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #18",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

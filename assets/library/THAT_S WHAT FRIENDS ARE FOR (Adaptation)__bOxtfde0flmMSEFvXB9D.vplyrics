@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THAT’S WHAT FRIENDS ARE FOR (Adaptation)",
+    "lines": [
+      "Hindi naranasan kailan man",
+      "Na mayro’ng kaibigang",
+      "Walang katulad magmahal",
+      "Ang karanasa’y nagturo",
+      "",
+      "Na kung ika’y gipit na at bigo",
+      "Lugmok na sa siphayo",
+      "Silang lahat naglalaho",
+      "Hanggang sa ‘king makilala",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara, I’m sure",
+      "Siya’y nagiisa",
+      "Nang ako’y wala nang",
+      "Malalapitan pa na iba",
+      "Ay dumating Siya",
+      "",
+      "Nang wala ng pagasa",
+      "Ang lahat gumuho na",
+      "Dahil sa madla kong sala",
+      "",
+      "Biglang sa puso ay nagliwanag",
+      "Mga aral Niyang wagas",
+      "Kirot sa puso’y lumunas",
+      "Di ko na malilimutan",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara, I’m sure",
+      "Siya’y nagiisa",
+      "Nang ako’y wala nang",
+      "Malalapitan pa na iba",
+      "Ay dumating Siya",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara, I’m sure",
+      "Siya’y nagiisa",
+      "Nang ako’y wala nang",
+      "Malalapitan pa na iba",
+      "Ay dumating Siya",
+      "",
+      "Si Hesus ang aking",
+      "Kaibigang walang kapara",
+      "Hesus, Ika’y nagiisa",
+      "Nang ako’y wala nang",
+      "Malalapitan pa na iba",
+      "",
+      "Natagpuan Ka"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THAT’S WHAT FRIENDS ARE FOR (Adaptation)",
+    "dhnId": "bOxtfde0flmMSEFvXB9D",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-08-25T13:11:26.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THAT'S WHAT FRIENDS ARE FOR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

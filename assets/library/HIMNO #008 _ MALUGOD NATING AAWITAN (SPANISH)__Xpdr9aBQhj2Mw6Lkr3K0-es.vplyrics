@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #008 – MALUGOD NATING AAWITAN (SPANISH)",
+    "lines": [
+      "CON GOZO VAMOS A CANTAR",
+      "",
+      "Con gozo vamos a cantar",
+      "A Jesús por Su gloria",
+      "Él salvará nuestra vida",
+      "Redimió la Iglesia",
+      "",
+      "Quién salvará a nosotros",
+      "(El Salvador Jesucristo)",
+      "Qué ha hecho",
+      "(Llevó la cruz)",
+      "Cuál es la razón",
+      "(Nos redimió)",
+      "En el cielo nos llevará",
+      "",
+      "Jesús, Él es nuestro mediador",
+      "Por nuestros pecados",
+      "Fue enviado por Dios el Padre",
+      "A los que siguen a Él",
+      "",
+      "Quién salvará a nosotros",
+      "(El Salvador Jesucristo)",
+      "Qué ha hecho",
+      "(Llevó la cruz)",
+      "Cuál es la razón",
+      "(Nos redimió)",
+      "En el cielo nos llevará",
+      "",
+      "Vamos ante Su presencia",
+      "Y Él nos purificará",
+      "Por Su sangre limpia y pura",
+      "Seremos salvos sin duda",
+      "",
+      "Quién salvará a nosotros",
+      "(El Salvador Jesucristo)",
+      "Qué ha hecho",
+      "(Llevó la cruz)",
+      "Cuál es la razón",
+      "(Nos redimió)",
+      "En el cielo nos llevará"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #008 – MALUGOD NATING AAWITAN",
+    "dhnId": "Xpdr9aBQhj2Mw6Lkr3K0",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-06T12:38:18.000Z",
+    "modified": "2026-11-03T08:38:15.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #8",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DARATING NA SI HESUS, HALINA (ENGLISH)",
+    "lines": [
+      "Jesus our Lord will be coming soon now",
+      "Let us rejoice and together shout loud",
+      "Sing to Him and let our praise resound",
+      "Heaven above is adorned and waiting",
+      "Everyone meet Him with cheering",
+      "Joy in our hearts is great and abounding",
+      "",
+      "All things we endure will all be gone someday",
+      "All our sorrows and our aches will fade away",
+      "And everlasting gladness we will feel in our hearts",
+      "So we always plead to God From Him, we won’t be apart",
+      "",
+      "Indeed we feel the trials we face all the more get tough",
+      "We pray always help us, Father God above",
+      "We do not wish for our heart and soul to once more be",
+      "Enslaved by sin and be bound to it eternally",
+      "",
+      "Jesus our Lord will be coming soon now",
+      "Let us rejoice and together shout loud",
+      "Sing to Him and let our praise resound",
+      "Heaven above is adorned and waiting",
+      "Everyone meet Him with cheering",
+      "Joy in our hearts is great and abounding",
+      "",
+      "We know and understand that it will not be long",
+      "His return in our time will not take so long",
+      "We will feel His love so strong And His great salvation",
+      "And from Him, we will attain joy that will go on and on",
+      "",
+      "Indeed we feel the trials we face all the more get tough",
+      "We pray always help us, Father God above",
+      "We do not wish for our heart and soul to once more be",
+      "Enslaved by sin and be bound to it eternally",
+      "",
+      "Jesus our Lord will be coming soon now",
+      "Let us rejoice and together shout loud",
+      "Sing to Him and let our praise resound",
+      "Heaven above is adorned and waiting",
+      "Everyone meet Him with cheering",
+      "Joy in our hearts is great and abounding",
+      "",
+      "Joy in our hearts is great and abounding",
+      "Joy in our hearts is great and abounding",
+      "Jesus our Lord will be coming soon now",
+      "Let us rejoice and together shout loud",
+      "Joy in our hearts is great and abounding"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DARATING NA SI HESUS, HALINA",
+    "dhnId": "xc7X2X37WZkHKnrwUsgs",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T03:58:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "JESUS IS COMING, LET’S ALL COME TOGETHER",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

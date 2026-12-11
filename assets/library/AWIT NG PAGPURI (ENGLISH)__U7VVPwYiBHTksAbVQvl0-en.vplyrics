@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPURI (ENGLISH)",
+    "lines": [
+      "With the load that I bear, the thought to quit is there",
+      "I feel ashamed to call upon Your name in pray’r",
+      "Because You know all my many faults and sins",
+      "Am I still worthy to be forgiven",
+      "",
+      "But when I heard Your voice, assuring and divine",
+      "Leading me to trust You with all heart and mind",
+      "Turn back from the sins and troubling my soul",
+      "And my holy first love, oftentimes, recall",
+      "",
+      "So once more Father God, to You, I sing with glee",
+      "A song of praise for You from this voice You gave me",
+      "Hoping You’ll receive this offering I sing",
+      "I pray You’ll hear me in heaven everlasting",
+      "",
+      "And with Your help, I will run with all haste",
+      "Finish my course and reach the end of this race",
+      "So long You’re here with me, I’ll end in victory",
+      "To be in Paradise for all eternity",
+      "",
+      "For all eternity",
+      "",
+      "So once more Father God, to You, I sing with glee",
+      "A song of praise for You from this voice You gave me",
+      "Hoping You’ll receive this offering I sing",
+      "I pray You’ll hear me in",
+      "I pray You’ll hear me in",
+      "",
+      "I pray You’ll hear me in heaven everlasting"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPURI",
+    "dhnId": "U7VVPwYiBHTksAbVQvl0",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-07T03:47:35.000Z",
+    "modified": "2026-12-07T11:59:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SONG OF PRAISE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

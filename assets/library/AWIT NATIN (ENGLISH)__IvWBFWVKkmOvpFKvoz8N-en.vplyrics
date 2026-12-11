@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NATIN (ENGLISH)",
+    "lines": [
+      "The love that You have taught us and our hearts understood",
+      "Is the love we have for the brotherhood",
+      "We can fulfill Your law, in love and hope and faith",
+      "If we’ll help hand in hand each other every day",
+      "",
+      "O Father please receive our humble offering",
+      "For Your righteousness, please use our whole being",
+      "And should we come to rest in this life we have here",
+      "We have hope in that life of endless joy and cheer",
+      "",
+      "O Father we will sing our plea and our pray’r",
+      "Our troubles ease away with Your grace and loving care",
+      "We entrust unto You the pain that we’re feeling",
+      "Please touch our heart, our mind and our being",
+      "",
+      "Our trust is that someday You’ll wipe our tears away",
+      "And there all sadness and all grief will fin’lly fade",
+      "The hope that’s in our hearts whenever we feel faint",
+      "That You, our Father God, will never fail to care",
+      "",
+      "O Father we will sing our plea and our pray’r",
+      "Our troubles ease away with Your grace and loving care",
+      "We entrust unto You the pain that we’re feeling",
+      "Please touch our heart, our mind and our being",
+      "",
+      "O Father we will sing our plea and our pray’r",
+      "Our troubles ease away with Your grace and loving care",
+      "We entrust unto You the pain that we’re feeling",
+      "Please touch our heart, our mind and our being"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NATIN",
+    "dhnId": "IvWBFWVKkmOvpFKvoz8N",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-13T00:00:00.000Z",
+    "modified": "2026-11-22T14:12:59.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OUR SONG",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 27,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

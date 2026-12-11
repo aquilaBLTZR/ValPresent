@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-IBIG NI KRISTO (Adaptation Tequila Little Time) (PORTUGUESE)",
+    "lines": [
+      "O amor é o principal",
+      "Na doutrina instruída",
+      "Esse amor vai acender",
+      "O Seu amor por nossa irmandade",
+      "",
+      "A nova lei de Cristo para nós",
+      "Que conhecida será pelos homens",
+      "São corações contendo amor sincero",
+      "É o sinal que somos Seus discípulos",
+      "Mais dedicação, total aplicação",
+      "O amor fraternal é a lei de Cristo",
+      "",
+      "A nossa luz constante brilhará",
+      "Pela dedicação de nossa obra",
+      "E o bem que todos vão testemunhar",
+      "Agradecerão nosso Deus Santo Pai",
+      "",
+      "A nova lei de Cristo para nós",
+      "Que conhecida será pelos homens",
+      "São corações contendo amor sincero",
+      "É o sinal que somos Seus discípulos",
+      "Mais dedicação, total aplicação",
+      "O amor fraternal é a lei de Cristo",
+      "",
+      "Mais dedicação, total aplicação",
+      "O amor fraternal é a lei de Cristo",
+      "",
+      "(A nova lei de Cristo para nós)",
+      "Que conhecida será pelos homens",
+      "São corações contendo amor sincero",
+      "É o sinal que somos Seus discípulos",
+      "Mais dedicação, total aplicação",
+      "O amor fraternal é a lei de Cristo",
+      "",
+      "O amor fraternal é a lei de Cristo",
+      "O amor fraternal é a lei de Cristo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-IBIG NI KRISTO (Adaptation Tequila Little Time)",
+    "dhnId": "UJ92p0FqidfaH1ASWtpI",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-04T00:00:00.000Z",
+    "modified": "2026-11-04T16:04:53.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "O AMOR DE CRISTO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 26,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

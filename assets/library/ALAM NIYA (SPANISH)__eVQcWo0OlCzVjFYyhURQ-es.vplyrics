@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAM NIYA (SPANISH)",
+    "lines": [
+      "Si en tu corazón no puedes evitar",
+      "que aparezca el dolor",
+      "y la tristeza",
+      "Recuerda que hay un Padre",
+      "y que Él te ama",
+      "Que siempre ve por ti y siempre te cuida",
+      "",
+      "Jamás te preocupes por cosa alguna",
+      "al Dios Padre dile",
+      "lo que deseas",
+      "adórale, alaba y a Él dale gracias",
+      "Porque tu pensamiento",
+      "y tu corazón los guardará",
+      "",
+      "No te dejes vencer de tristeza alguna",
+      "La esperanza tuya,",
+      "con fervor cuídala",
+      "A las puras doctrinas",
+      "te debes aferrar",
+      "Tú tienes a Dios",
+      "en quien puedes confiar",
+      "",
+      "Jamás te preocupes por cosa alguna",
+      "al Dios Padre dile",
+      "lo que deseas",
+      "adórale, alaba y a Él dale gracias",
+      "Porque tu pensamiento",
+      "y tu corazón los guardará",
+      "",
+      "Tu confianza en Dios échala",
+      "pues a Él aférrate y Él obrará",
+      "si tú te preocupas",
+      "y tu corazón falla",
+      "Cada lágrima tuya",
+      "Él no la ignorará",
+      "",
+      "Jamás te preocupes por cosa alguna",
+      "al Dios Padre dile",
+      "lo que deseas",
+      "adórale, alaba y a Él dale gracias",
+      "Porque tu pensamiento",
+      "y tu corazón los guardará",
+      "",
+      "Jamás te preocupes por cosa alguna",
+      "al Dios Padre dile",
+      "lo que deseas",
+      "adórale, alaba y a Él dale gracias",
+      "Porque tu pensamiento",
+      "y tu corazón los guardará",
+      "",
+      "El Señor Dios es amable,",
+      "y Él es tan dulce",
+      "aquello indecible, Él lo sabe ya."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALAM NIYA",
+    "dhnId": "eVQcWo0OlCzVjFYyhURQ",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-06T03:23:01.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ÉL LO SABE YA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

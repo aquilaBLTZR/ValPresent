@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #084 - IGLESIA NG DIOS KAY KRISTO HESUS (ENGLISH)",
+    "lines": [
+      "THE CHURCH OF GOD IN CHRIST JESUS",
+      "",
+      "The Church of the Lord God in Christ Jesus",
+      "Is the one that will keep and comfort us",
+      "And those who’ll enter here in faith can trust",
+      "To be saved by Christ Jesus",
+      "",
+      "Christ Jesus is our light and guide (Jesus is our light and guide)",
+      "As we walk in life (The path of life)",
+      "And all those well within the walls of His sheepfold",
+      "Won’t be judged as with the world (Truth be told)",
+      "Of our weakness and our sins (Of weakness and sin)",
+      "He will mediate for us, the Lord Jesus",
+      "Let’s remain elect of Christ our Lord",
+      "In the Church, His holy fold",
+      "",
+      "Let us fight the good fight with all our might",
+      "Persecutions abound here left and right",
+      "In our battle, be strong so we won’t be",
+      "Captives of the enemy",
+      "",
+      "Christ Jesus is our light and guide (Jesus is our light and guide)",
+      "As we walk in life (The path of life)",
+      "And all those well within the walls of His sheepfold",
+      "Won’t be judged as with the world (Truth be told)",
+      "Of our weakness and our sins (Of weakness and sin)",
+      "He will mediate for us, the Lord Jesus",
+      "Let’s remain elect of Christ our Lord",
+      "In the Church, His holy fold",
+      "",
+      "In the remaining days of our lives",
+      "In this world where there’s sorrow and there’s strife",
+      "In the holy Church of God in Jesus",
+      "Come now and let Him rule us",
+      "",
+      "Christ Jesus is our light and guide (Jesus is our light and guide)",
+      "As we walk in life (The path of life)",
+      "And all those well within the walls of His sheepfold",
+      "Won’t be judged as with the world (Truth be told)",
+      "Of our weakness and our sins (Of weakness and sin)",
+      "He will mediate for us, the Lord Jesus",
+      "Let’s remain elect of Christ our Lord",
+      "In the Church, His holy fold"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #084 - IGLESIA NG DIOS KAY KRISTO HESUS",
+    "dhnId": "h8QrwsuT3dfvg26dJnHT",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-14T02:59:03.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #84",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

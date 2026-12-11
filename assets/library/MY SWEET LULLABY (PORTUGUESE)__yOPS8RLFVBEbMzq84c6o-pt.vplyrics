@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MY SWEET LULLABY (PORTUGUESE)",
+    "lines": [
+      "Eu sempre me lembro",
+      "dos dias lindos",
+      "Você aqui cantado ao meu lado",
+      "Tua voz é tão doce",
+      "traz brisa tão leve que afasta problemas pra longe",
+      "",
+      "Quando as nuvens já estão cinza",
+      "tu sempre vens a mim pra me abraçar",
+      "Olho pro céu pra ao Pai suplicar",
+      "Graças dou por te guardar",
+      "Meu doce ninar",
+      "",
+      "Se não me sinto bem",
+      "te preocupas também",
+      "não dormes até eu melhorar",
+      "Enquanto eu cresço serei teu sorriso",
+      "Sorriso que me faz melhor",
+      "",
+      "Quando as nuvens já estão cinza",
+      "tu sempre vens a mim pra me abraçar",
+      "Olho pro céu pra ao Pai suplicar",
+      "Graças dou por te guardar",
+      "Meu doce ninar",
+      "",
+      "Me criou na fé ao passar dos anos",
+      "Teve paciência com os meus erros",
+      "Olho pro céu pra ao Pai suplicar",
+      "Graças dou por te guardar",
+      "Por ter você, a Deus eu vou louvar",
+      "Graças dou por te guardar",
+      "Meu doce ninar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MY SWEET LULLABY",
+    "dhnId": "yOPS8RLFVBEbMzq84c6o",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-08T04:55:30.000Z",
+    "modified": "2026-08-18T07:50:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MEU DOCE NINAR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 26,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

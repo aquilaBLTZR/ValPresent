@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #079 – SA PAGLAGANAP NG KASAMAAN (SPANISH)",
+    "lines": [
+      "LA MALDAD SE AUMENTA",
+      "",
+      "Mientras que la maldad se aumenta,",
+      "En la faz de la tierra",
+      "Se ha inclinada la humanidad,",
+      "En muchos placeres de la vida",
+      "",
+      "Mi hermano... mi hermano",
+      "Anuncia la... Anuncia la",
+      "Enseñanza... Enseñanza",
+      "Que salvará... Que salvará",
+      "Porque esta resolverá",
+      "El mal en la tierra",
+      "",
+      "Sigamos ondeando la bandera,",
+      "Aunque los otros nos ultrajan",
+      "Proclamemos la santa doctrina,",
+      "Para que cada uno la entienda",
+      "",
+      "Mi hermano... mi hermano",
+      "Anuncia la... Anuncia la",
+      "Enseñanza... Enseñanza",
+      "Que salvará... Que salvará",
+      "Porque esta resolverá",
+      "El mal en la tierra",
+      "",
+      "El buen ánimo es lo que tenemos,",
+      "Ya que pronto viene Jesús",
+      "A la puerta angosta entrémonos",
+      "Para que nosotros seamos salvos",
+      "",
+      "Mi hermano... mi hermano",
+      "Anuncia la... Anuncia la",
+      "Enseñanza... Enseñanza",
+      "Que salvará... Que salvará",
+      "Porque esta resolverá",
+      "El mal en la tierra",
+      "",
+      "Salvación y perdón son la meta,",
+      "Y nuestra expectativa",
+      "Dios tiene cosas preparadas",
+      "A los que reciban la enseñanza",
+      "",
+      "Mi hermano... mi hermano",
+      "Anuncia la... Anuncia la",
+      "Enseñanza... Enseñanza",
+      "Que salvará... Que salvará",
+      "Porque esta resolverá",
+      "El mal en la tierra"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #079 – SA PAGLAGANAP NG KASAMAAN",
+    "dhnId": "ydMTpEhhnQjjGYHs4x2o",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-07-21T00:00:00.000Z",
+    "modified": "2026-08-25T11:49:33.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #79",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

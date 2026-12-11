@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKILANG TUNGKULIN (ENGLISH)",
+    "lines": [
+      "From each and every corner of this world",
+      "You took us in and called us to be in Your church",
+      "You cleansed our hearts and minds, You gave us a new life",
+      "For You have chosen us for You and Jesus Christ",
+      "",
+      "And our great duty, we never will forget",
+      "To worship You and always give You thanks",
+      "We’ll offer unto You our songs of thanksgiving",
+      "O Father please accept our offering",
+      "",
+      "Now and forevermore we’ll offer You thanksgiving",
+      "And we will worship You our loving Lord and King",
+      "Until we reach Your Paradise, in heaven we will sing",
+      "Ever, we’ll praise Your holy name with thanksgiving",
+      "",
+      "We promise to remain and hold fast to Your words",
+      "And with much joy, we’ll worship You and serve",
+      "We vow to walk aright, be faithful till the end",
+      "That we may reach our dream: joy without end",
+      "",
+      "And our great duty, we never will forget",
+      "To worship You and always give You thanks",
+      "We’ll offer unto You our songs of thanksgiving",
+      "O Father please accept our offering",
+      "",
+      "Now and forevermore we’ll offer You thanksgiving",
+      "And we will worship You our loving Lord and King",
+      "Until we reach Your Paradise, in heaven we will sing",
+      "Ever, we’ll praise Your holy name with thanksgiving",
+      "",
+      "Now and forevermore we’ll offer You thanksgiving",
+      "And we will worship You our loving Lord and King",
+      "Until we reach Your Paradise, in heaven we will sing",
+      "Ever, we’ll praise Your holy name with thanksgiving",
+      "",
+      "Until we reach Your Paradise,",
+      "in heaven we will sing",
+      "Ever, we’ll praise Your holy name with thanksgiving",
+      "Praises, Thanksgiving..."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKILANG TUNGKULIN",
+    "dhnId": "g2WVCdiLdZfaQrKNrXf4",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-02T00:00:00.000Z",
+    "modified": "2026-11-22T14:53:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "GREAT DUTY",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

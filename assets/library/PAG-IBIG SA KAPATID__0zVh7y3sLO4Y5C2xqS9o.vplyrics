@@ -1,0 +1,90 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-IBIG SA KAPATID",
+    "lines": [
+      "May pag-ibig na dumadami",
+      "Nakakahawa sa sumasampalataya",
+      "Lumalaganap Nakikita",
+      "Nagliliwanag sa mata ng kapwa",
+      "",
+      "Pagkat ito ang turo ng Panginoong Jesus",
+      "Na dapat ganapin Kanyang mga utos",
+      "Pag-ibig na inibig sa atin ni Jesus",
+      "Na dapat masunod ng Kanyang mga lingkod",
+      "",
+      "Oh Pag-ibig sa kapatid",
+      "Ang pangunahing doktrina",
+      "Sa kapatiran ng Panginoong",
+      "Jesucristo",
+      "Sa Iglesia ng Dios ito ay sinusunod",
+      "Sa sinomang ibig dito ay pumasok",
+      "",
+      "Kayo ang ilaw ng sanglibutan",
+      "Ang isang bayan na natatayo sa ibabaw ng isang bundok ay hindi maitatago",
+      "",
+      "Ang pangunahing doktrina ng ating Panginoong Jesucristo sa kapatiran ay ang pag-ibig",
+      "",
+      "Oh Pag-ibig sa kapatid",
+      "Ang pangunahing doktrina",
+      "Sa kapatiran ng Panginoong",
+      "Jesucristo",
+      "Sa Iglesia ng Dios ito ay sinusunod",
+      "Sa sinomang ibig dito ay pumasok"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-IBIG SA KAPATID",
+    "dhnId": "0zVh7y3sLO4Y5C2xqS9o",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-04-12T00:00:00.000Z",
+    "modified": "2026-08-07T09:01:15.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PAG-IBIG SA KAPATID",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SAGOT SA KABALISAHAN (ENGLISH)",
+    "lines": [
+      "My friend whom I love so dear, why are you troubled",
+      "As to what you’ll eat and what you’ll drink tomorrow",
+      "Let the loving God be the One to provide",
+      "Whatsoever thing you’ll need on this earth and this life",
+      "",
+      "Look unto the sky and behold birds flying",
+      "Graceful and so carefree and sweetly singing",
+      "Truth is they don’t sow neither do they reap but then",
+      "They are being fed by our Father in heaven",
+      "",
+      "Don’t let your heart be troubled, worry not in life",
+      "What you’ll eat or what you’ll wear each day and each night",
+      "Instead, you must seek first God’s kingdom and righteousness",
+      "All good things in your life will come and you’ll be blessed",
+      "",
+      "Hallelujah, Hallelujah",
+      "",
+      "Likewise look at lilies arrayed in glory",
+      "So much so they’re envied for their charm and beauty",
+      "Or the lush green grass here today but gone tomorrow",
+      "All these are clothed by God tending them as they grow",
+      "",
+      "Don’t let your heart be troubled, worry not in life",
+      "What you’ll eat or what you’ll wear each day and each night",
+      "Instead, you must seek first God’s kingdom and righteousness",
+      "All good things in your life will come and you’ll be blessed",
+      "",
+      "Don’t let your heart be troubled, worry not in life",
+      "What you’ll eat or what you’ll wear each day and each night",
+      "Instead, you must seek first God’s kingdom and righteousness",
+      "All good things in your life will come and you’ll be blessed",
+      "",
+      "Instead, you must seek first God’s kingdom and righteousness",
+      "All good things in your life will come and you’ll be blessed",
+      "In your life, you’ll be blessed",
+      "In your life, you’ll be blessed"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SAGOT SA KABALISAHAN",
+    "dhnId": "bfRyGPdmEmAxn7mJ1F6e",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-19T00:00:00.000Z",
+    "modified": "2026-11-07T02:41:11.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SOLUTION TO WORRIES",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

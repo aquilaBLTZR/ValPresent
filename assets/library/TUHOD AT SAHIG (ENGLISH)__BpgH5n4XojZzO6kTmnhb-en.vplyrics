@@ -1,0 +1,99 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TUHOD AT SAHIG (ENGLISH)",
+    "lines": [
+      "If there’s a burden that you bear inside you",
+      "And if it seems you cannot make it through",
+      "Sometimes you feel confused, with nowhere to run to",
+      "And your heart is feeling restless too",
+      "",
+      "At times you are alone and you are hurting",
+      "And when your heart is overwhelmed and crying",
+      "When you feel you’re losing hope in this world you live in",
+      "When it’s help and comfort that you’re seeking",
+      "",
+      "Then you just go inside your room and you can talk to Him",
+      "Thank the loving God and worship Him",
+      "Then close and lock your door and begin to pray",
+      "Calling on His ever holy name",
+      "",
+      "So let your knees fall down and let them touch the ground",
+      "In secret talk to Him, let your heart out",
+      "There you can express all your pleas and cares",
+      "To the loving God who’ll hear your pray’r",
+      "",
+      "If you’ll call upon His name believing",
+      "And your soul’s so sorry you are crying",
+      "Then deep inside your heart, you will really feel",
+      "That as you pray, there is Someone who’ll hear",
+      "",
+      "Then you just go inside your room and you can talk to Him",
+      "Thank the loving God and worship Him",
+      "Then close and lock your door and begin to pray",
+      "Calling on His ever holy name",
+      "",
+      "So let your knees fall down and let them touch the ground",
+      "In secret talk to Him, let your heart out",
+      "There you can express all your pleas and cares",
+      "To the loving God who’ll hear your pray’r",
+      "",
+      "Let your knees fall down and touch the ground",
+      "Then let your heart resound our Father dear"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TUHOD AT SAHIG",
+    "dhnId": "BpgH5n4XojZzO6kTmnhb",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-28T00:00:00.000Z",
+    "modified": "2026-11-17T14:55:14.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "KNEES AND GROUND",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

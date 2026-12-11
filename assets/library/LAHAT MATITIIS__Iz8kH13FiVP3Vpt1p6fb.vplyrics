@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAHAT MATITIIS",
+    "lines": [
+      "Lahat ng hirap ay matitiis nitong puso",
+      "Upang makamtan ang buhay sa ‘Yong Paraiso",
+      "Aking maaabot kaluwalhatian Mo",
+      "Matutulad sa wangis at larawan Mo",
+      "",
+      "Ang bawat luhang papatak sa ‘king mga mata",
+      "Itulot Mong aking ipagpuri sa ‘Yo Ama",
+      "Ang pangako sa ‘Yo ay iibigin Ka",
+      "Hanggang langit sasambahin Kita",
+      "",
+      "Ngayon, ang araw ay dagling dumaratal",
+      "Paghihintay ko’y ‘di magtatagal",
+      "Magwawakas lahat yaring suliranin at panimdim",
+      "",
+      "Bukas ay ‘di ko ikinababahala",
+      "‘Pagka’t alam kong laging nariyan Ka",
+      "Sa kagipitan ay Ikaw ang pag-asa",
+      "Walang iba",
+      "",
+      "Lahat ng hirap ay matitiis nitong puso",
+      "Upang makamtan ang buhay sa ‘Yong Paraiso",
+      "Aking maaabot kaluwalhatian Mo",
+      "Matutulad sa wangis at larawan Mo",
+      "",
+      "Ang bawat luhang papatak sa ‘king mga mata",
+      "Itulot Mong aking ipagpuri sa ‘Yo Ama",
+      "Ang pangako sa ‘Yo ay iibigin Ka",
+      "Hanggang langit sasambahin Kita",
+      "",
+      "Ooh…",
+      "",
+      "At kung tila lahat ‘di na makayanan",
+      "Dalangin ko’y huwag Mong iiwanan",
+      "Oh Dios Ikaw ang tanging matatakbuhan at sandigan",
+      "",
+      "Lahat ng hirap ay matitiis nitong puso",
+      "Upang makamtan ang buhay sa ‘Yong Paraiso",
+      "Aking maaabot kaluwalhatian Mo",
+      "Matutulad sa wangis at larawan Mo",
+      "",
+      "Ang bawat luhang papatak sa ‘king mga mata",
+      "Itulot Mong aking ipagpuri sa ‘Yo Ama",
+      "Ang pangako sa ‘Yo ay iibigin Ka",
+      "Hanggang langit sasambahin Kita",
+      "",
+      "(Sasambahin Kita)",
+      "Hanggang langit sasambahin Kita",
+      "Sasambahin Kita"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LAHAT MATITIIS",
+    "dhnId": "Iz8kH13FiVP3Vpt1p6fb",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2025-01-16T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LAHAT MATITIIS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

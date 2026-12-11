@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (TANGING MAIAALAY) (PORTUGUESE)",
+    "lines": [
+      "O coração alegre",
+      "tem a fé que vem de Ti",
+      "Pois o Teu poder governa sobre mim",
+      "Misterios e doutrinas",
+      "tudo vêm de Ti, Senhor",
+      "São defesas para aonde a gente for",
+      "",
+      "Mesmo com perseguições",
+      "Milhares de tribulações",
+      "A Tua misericórdia",
+      "Nos dará vitória",
+      "",
+      "Pai, somos gratos",
+      "A única oferta somos gratos",
+      "pois Tu direcionas",
+      "Somos gratos, Pai, porque Tu és o nosso Senhor",
+      "Agradeceremos por Teu amor",
+      "",
+      "Retidão profunda",
+      "brilha na escuridão",
+      "Ela é riqueza sem comparação",
+      "Ouça a oração",
+      "e também nosso louvor",
+      "Cantaremos lá no céu a Ti, Senhor!",
+      "",
+      "Mesmo com perseguições",
+      "Milhares de tribulações",
+      "A Tua misericórdia",
+      "Nos dará vitória",
+      "",
+      "Pai, somos gratos",
+      "A única oferta somos gratos",
+      "pois Tu direcionas",
+      "Somos gratos, Pai, porque Tu és o nosso Senhor",
+      "Agradeceremos por Teu amor",
+      "",
+      "Mesmo com perseguições",
+      "Milhares de tribulações",
+      "A Tua misericórdia",
+      "Nos dará vitória",
+      "",
+      "Pai, somos gratos",
+      "A única oferta somos gratos",
+      "pois Tu direcionas",
+      "Somos gratos, Pai, porque Tu és o nosso Senhor",
+      "Agradeceremos por Teu amor",
+      "",
+      "Pai, somos gratos",
+      "A única oferta somos gratos",
+      "pois Tu direcionas",
+      "Somos gratos, Pai, porque Tu és o nosso Senhor",
+      "Agradeceremos por Teu amor"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA SALAMAT (TANGING MAIAALAY)",
+    "dhnId": "NsF64SsIT3qK5VFFo4uH",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-09-04T05:17:49.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PAI, SOMOS GRATOS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 38,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

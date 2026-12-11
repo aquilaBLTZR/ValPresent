@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALA NANG IBA (ENGLISH)",
+    "lines": [
+      "In my heart, there is this ache",
+      "In this life, tears we cannot escape",
+      "Here temptations thrive, persecutions stay",
+      "Father, I can’t make it through if You’ll leave me and forsake",
+      "",
+      "In this world, life can be so hard",
+      "Throbbing pain can sometimes fill the heart",
+      "But with every tear trickling down my face",
+      "I never fail to always call",
+      "upon Your ever holy name",
+      "",
+      "No, there is no one else I trust with all my heart",
+      "But only You, O Father God",
+      "The worries and the tears and troubles of my heart",
+      "Upon Your hands, O Lord of love, I leave and entrust",
+      "",
+      "And although this has been my fate",
+      "Often scorned and suff’ring people’s hate",
+      "I still hold on to the promise that You gave",
+      "A new heaven I’ll see someday",
+      "with Your mercy and Your grace",
+      "",
+      "No, there is no one else I trust with all my heart",
+      "But only You, O Father God",
+      "The worries and the tears and troubles of my heart",
+      "Upon Your hands, O Lord of love, I leave and entrust",
+      "",
+      "No, there is no one else I trust with all my heart",
+      "But only You, O Father God",
+      "The worries and the tears and troubles of my heart",
+      "Upon Your hands, O Lord of love,",
+      "",
+      "Upon Your hands, O Lord of love,",
+      "Upon Your hands, O Lord of love, I leave and entrust",
+      "Thanks, Father God"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALA NANG IBA",
+    "dhnId": "rSMrObf0W3Y5r7dyGCbX",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-11-11T02:55:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THERE IS NO ONE ELSE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

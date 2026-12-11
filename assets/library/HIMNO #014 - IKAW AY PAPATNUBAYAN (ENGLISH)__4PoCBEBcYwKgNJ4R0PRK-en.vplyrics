@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #014 - IKAW AY PAPATNUBAYAN (ENGLISH)",
+    "lines": [
+      "YOU WILL BE GUIDED CONSTANTLY",
+      "",
+      "Each moment of your daily life",
+      "You’ll be guided constantly",
+      "And you will have eternal life",
+      "If you keep His words dearly",
+      "",
+      "This is the doctrine undefiled (Of Jesus)",
+      "Blameless and pure in His sight (Of Jesus)",
+      "You’ll be saved if you will receive (You’ll be saved)",
+      "The true doctrine of Jesus",
+      "",
+      "Great sadness, you’ll prevail with ease",
+      "If you walk with Christ Jesus",
+      "And you will live your life in peace",
+      "If you are with Christ Jesus",
+      "",
+      "This is the doctrine undefiled (Of Jesus)",
+      "Blameless and pure in His sight (Of Jesus)",
+      "You’ll be saved if you will receive (You’ll be saved)",
+      "The true doctrine of Jesus",
+      "",
+      "You’ll merit life eternally",
+      "If you follow Christ Jesus",
+      "And reach Paradise of endless glee",
+      "If you will receive Jesus",
+      "",
+      "This is the doctrine undefiled (Of Jesus)",
+      "Blameless and pure in His sight (Of Jesus)",
+      "You’ll be saved if you will receive (You’ll be saved)",
+      "The true doctrine of Jesus"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #014 - IKAW AY PAPATNUBAYAN",
+    "dhnId": "4PoCBEBcYwKgNJ4R0PRK",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:32:10.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #14",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

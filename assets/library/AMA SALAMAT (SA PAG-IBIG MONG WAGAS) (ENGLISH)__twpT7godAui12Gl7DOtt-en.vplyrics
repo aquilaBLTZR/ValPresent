@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (SA PAG-IBIG MONG WAGAS) (ENGLISH)",
+    "lines": [
+      "In each passing day in this journey",
+      "We give our thanks and praise to You our Father dear",
+      "You care for our lives and our whole being",
+      "You comfort our hearts when we are suffering",
+      "",
+      "Though there are trying times we face in this life",
+      "Through grace, You have enlightened our hearts and our minds",
+      "We’ll hold fast to Your words each day of our lives",
+      "That someday we may reach Your promised Paradise",
+      "",
+      "We give thanks and praise unto You our Father dear",
+      "From perils You have saved us, Your endless love we feel",
+      "You guide us in our lives, give more than what we need",
+      "So we hope that You’ll hear our offering of thanks",
+      "Of this song of our praise unto Your holy name",
+      "",
+      "You know all our faults and all our sins",
+      "Forgive us, please, have mercy on our beings",
+      "We pray You’ll clean our hearts and our minds",
+      "That in the end we’ll be with You in Paradise",
+      "",
+      "We give thanks and praise unto You our Father dear",
+      "From perils You have saved us, Your endless love we feel",
+      "You guide us in our lives, give more than what we need",
+      "So we hope that You’ll hear our offering of thanks",
+      "Of this song of our praise unto Your holy name",
+      "",
+      "We give thanks and praise unto You our Father dear",
+      "From perils You have saved us, Your endless love we feel",
+      "You guide us in our lives, give more than what we need",
+      "So we hope that You’ll hear our offering of thanks",
+      "Of this song of our praise unto Your holy name",
+      "",
+      "So we hope that You’ll hear our offering of thanks",
+      "Of this song of our praise unto Your holy name"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA SALAMAT (SA PAG-IBIG MONG WAGAS)",
+    "dhnId": "twpT7godAui12Gl7DOtt",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-03-08T00:00:00.000Z",
+    "modified": "2026-08-28T17:59:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "FATHER, THANK YOU",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

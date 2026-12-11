@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AMA SALAMAT (TANGING MAIAALAY) (ENGLISH)",
+    "lines": [
+      "Our hearts are overflowing",
+      "with gladness from our faith in You",
+      "You’re the One who rules our minds and spirits too",
+      "The mysteries and teachings",
+      "we understand all come from You",
+      "Our strong defense against all troubles we go through",
+      "",
+      "Though persecutions come our way",
+      "If misery, we’ll face someday",
+      "We will end up in victory",
+      "with Your mercy and grace",
+      "",
+      "O holy Father,",
+      "we offer You thanks and praise, We thank You",
+      "for guiding us all of our days",
+      "We give You thanks ’cause You chose us as elect in Your fold",
+      "We give You thanks for being our Lord",
+      "",
+      "Your righteousness that’s so deep",
+      "A bright light where it’s dark and bleak",
+      "A treasure far beyond compare for us to keep",
+      "Our prayer and song sincere",
+      "Our deepest wish, we hope You’ll hear",
+      "To be with You in Paradise of endless cheer",
+      "",
+      "Though persecutions come our way",
+      "If misery, we’ll face someday",
+      "We will end up in victory",
+      "with Your mercy and grace",
+      "",
+      "O holy Father,",
+      "we offer You thanks and praise, We thank You",
+      "for guiding us all of our days",
+      "We give You thanks ’cause You chose us as elect in Your fold",
+      "We give You thanks for being our Lord",
+      "",
+      "Though persecutions come our way",
+      "If misery, we’ll face someday",
+      "We will end up in victory",
+      "with Your mercy and grace",
+      "",
+      "O holy Father,",
+      "we offer You thanks and praise, We thank You",
+      "for guiding us all of our days",
+      "We give You thanks ’cause You chose us as elect in Your fold",
+      "We give You thanks for being our Lord",
+      "",
+      "O holy Father,",
+      "we offer You thanks and praise, We thank You",
+      "for guiding us all of our days",
+      "We give You thanks ’cause You chose us as elect in Your fold",
+      "We give You thanks for being our Lord"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AMA SALAMAT (TANGING MAIAALAY)",
+    "dhnId": "NsF64SsIT3qK5VFFo4uH",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-09-04T05:17:49.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "FATHER, THANK YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 38,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

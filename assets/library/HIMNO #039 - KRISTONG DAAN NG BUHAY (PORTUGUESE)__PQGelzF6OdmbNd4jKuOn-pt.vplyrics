@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #039 - KRISTONG DAAN NG BUHAY (PORTUGUESE)",
+    "lines": [
+      "CRISTO, CAMINHO DA VIDA",
+      "",
+      "Cristo, a vida e o Verbo",
+      "É a luz de nossas vidas",
+      "O irmão primogênito",
+      "Em Sua Santa Igreja de Deus",
+      "",
+      "O coração de pecador",
+      "Troque por um que é de carne",
+      "Ate-o com Suas palavras",
+      "Para vivermos nova vida",
+      "",
+      "Cristo Jesus, Tu sofreste",
+      "Para redimir os pecados",
+      "Pelo Corpo a vida deste",
+      "Da punição fomos livrados",
+      "",
+      "És o caminho da vida",
+      "Para o Pai glorioso",
+      "Sua cidade, Paraíso",
+      "O sonho de Teus escolhidos",
+      "",
+      "Paraíso, tão perfeito",
+      "Tantas maravilhas veremos",
+      "Muitas pedras preciosas",
+      "As ruas são de ouro puro",
+      "",
+      "La não tem mais sofrimentos",
+      "Nem pranto e nem lágrimas",
+      "Lá, vida não acabará",
+      "Nem a alegria terminará"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #039 - KRISTONG DAAN NG BUHAY",
+    "dhnId": "PQGelzF6OdmbNd4jKuOn",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T03:28:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #39",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

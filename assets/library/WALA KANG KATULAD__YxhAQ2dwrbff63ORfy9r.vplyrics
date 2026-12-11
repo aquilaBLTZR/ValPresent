@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALA KANG KATULAD",
+    "lines": [
+      "Sa paggising napuputol ang anomang panaginip",
+      "At ang taong naghihintay umaalis ‘pag nainip",
+      "Kagustuha’y nagbabago, paghanga’y pwedeng mag-iba",
+      "",
+      "Lahat panandalian lamang talaga",
+      "",
+      "Nauubos ang salapi kapag ito’y ipinambili",
+      "Ang bago ay naluluma, ang pagtanda ay madali",
+      "Trabaho ay natatapos, katanyaga’y lumilipas",
+      "Ngunit kabutihan Mo’y hindi magwawakas",
+      "",
+      "Panginoon, walang Kang katulad",
+      "‘Di nagbabago, ang biyaya Mo’y sapat",
+      "Pag-ibig Mo’y walang hanggan",
+      "Ika’y ‘di mapapantayan",
+      "Panginoon, wala Kang katulad",
+      "",
+      "Maaaring malimutan ang taglay na karunungan",
+      "Paghina ng kalakasan ay ‘di maiiwasan",
+      "Ganda ay kumukupas, ang yaman ay maiiwan",
+      "Ngunit ang awa Mo’y magpakailan pa man",
+      "",
+      "Wala ngang matatagpuan na isang katulad Mo",
+      "Nananatili Kang tapat, banal, dakilang totoo",
+      "Marapat Ka na sambahin, ibigin ng buong puso",
+      "O Dios ang awit na ito’y para sa’Yo",
+      "REPEAT CHORUS except ‘wala Kang katulad’",
+      "REPEAT CHORUS except last line",
+      "",
+      "Panginoon, Panginoon, Panginoon",
+      "Wala Kang katulad (3x)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALA KANG KATULAD",
+    "dhnId": "YxhAQ2dwrbff63ORfy9r",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-14T07:08:07.000Z",
+    "modified": "2026-06-14T07:08:17.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WALA KANG KATULAD",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 9,
+        "text": "II",
+        "type": "section marker"
+      },
+      {
+        "line": 16,
+        "text": "CHORUS",
+        "type": "section marker"
+      },
+      {
+        "line": 24,
+        "text": "III",
+        "type": "section marker"
+      },
+      {
+        "line": 31,
+        "text": "IV",
+        "type": "section marker"
+      },
+      {
+        "line": 40,
+        "text": "CODA",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

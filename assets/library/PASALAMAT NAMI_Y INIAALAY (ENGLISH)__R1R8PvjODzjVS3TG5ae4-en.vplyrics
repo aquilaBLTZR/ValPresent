@@ -1,0 +1,116 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NAMI’Y INIAALAY (ENGLISH)",
+    "lines": [
+      "O Lord our God please hear our humble off’ring",
+      "This song of praise to You we gladly sing",
+      "Now with one voice our hearts unite and give thanks",
+      "To glorify Your ever holy name",
+      "",
+      "Now we’re off’ring unto You with our whole hearts",
+      "And with all our might and our entire lives",
+      "For what could we ever give for the great love that You bring",
+      "But to offer You our thanks and give You praise",
+      "",
+      "Our thanksgiving, we offer unto You",
+      "Until the end, until our lives are through",
+      "For what could we give in turn",
+      "For the love that You have shown",
+      "We give to You our heart and soul",
+      "Father Yours and Yours alone",
+      "Now and evermore",
+      "",
+      "Since we received Your holy words and teachings",
+      "Our hearts were changed and our whole beings",
+      "Now with one spirit we give You all our praises",
+      "And proclaim the glory of Your name",
+      "",
+      "Now we’re off’ring unto You with our whole hearts",
+      "And in truth all worship You, our Father God",
+      "Even in eternity",
+      "And in Your holy city",
+      "Your elect ones are going to serve You",
+      "",
+      "Our thanksgiving, we offer unto You",
+      "Until the end, until our lives are through",
+      "For what could we give in turn",
+      "For the love that You have shown",
+      "We give to You our heart and soul",
+      "Father Yours and Yours alone",
+      "Now and evermore",
+      "",
+      "We will sing to You with grace and with fervent joy",
+      "And worship You in truth, our God and Lord",
+      "",
+      "Our thanksgiving, we offer unto You",
+      "Until the end, until our lives are through",
+      "For what could we give in turn",
+      "For the love that You have shown",
+      "We give to You our heart and soul",
+      "Father Yours and Yours alone",
+      "Now and evermore",
+      "",
+      "Now and evermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PASALAMAT NAMI’Y INIAALAY",
+    "dhnId": "R1R8PvjODzjVS3TG5ae4",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-11T00:00:00.000Z",
+    "modified": "2026-12-11T09:35:13.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE OFFER OUR THANKSGIVING",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 42,
+        "text": "Interlude",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

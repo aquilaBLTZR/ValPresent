@@ -1,0 +1,95 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #023 - IKAW BA AY PUMASOK (ENGLISH)",
+    "lines": [
+      "DID YOU ENTER AND PROCEED",
+      "",
+      "Did you enter and proceed",
+      "Did you enter and proceed",
+      "In the holy Church of God",
+      "Your pastor Christ Jesus",
+      "",
+      "Take care of what you received",
+      "Hold fast to what you believed",
+      "He will guide you all your days",
+      "If you'll love Him for always",
+      "",
+      "The Lord Christ Jesus is King",
+      "His life's ever unceasing",
+      "A great help and friend indeed",
+      "Comfort to a heart aggrieved",
+      "",
+      "Offer your life unto Him",
+      "Use your riches to serve Him",
+      "Subject your wisdom to God",
+      "He'll shine in your mind and heart",
+      "",
+      "Inside the true Church of God",
+      "Your light is the Lord Jesus",
+      "The pastor that leads and guides",
+      "Weary souls with hearts contrite",
+      "",
+      "Lord Jesus, O help us please",
+      "In all our infirmities",
+      "Help us walk steadfastly",
+      "So we'll end in victory",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #023 - IKAW BA AY PUMASOK",
+    "dhnId": "Q2O58DAuUiqCacEFoMas",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-03T08:37:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #23",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

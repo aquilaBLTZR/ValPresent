@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW NGA",
+    "lines": [
+      "Sa ’Yo, oh Panginoon kami nanganganlong",
+      "’Di magigiba, ’di makikilos, Ikaw ang aming",
+      "saklolo",
+      "",
+      "Tinig ng pagtatagumpay ang hiyaw ng bayan",
+      "Ikaw ang aming Ama na makapangyarihan",
+      "Sa lahat ng saling lahi Ika’y nagliligtas",
+      "Ang una at huli, Ikaw nga at walang pagkupas",
+      "",
+      "Marami mang dumaang dusa’t kalumbayan",
+      "Kung paglilingkod ay may mga kahirapan",
+      "Aming kaaliwan ang Iyong salitang banal",
+      "Sumasagana sa bayan Mong minamahal",
+      "",
+      "Kaya’t umaapaw ang pagpapasalamat",
+      "(umaapaw pasalamat)",
+      "Dahil sa pagibig Mong walang katulad",
+      "(sa pagibig Mo)",
+      "Kadakilaan Mo ay aming isinisigaw",
+      "Dinggin, masdan pagpupuring may musika’t",
+      "sayaw",
+      "",
+      "Tinig ng pagtatagumpay ang hiyaw ng bayan",
+      "Ikaw ang aming Ama na makapangyarihan",
+      "Sa lahat ng saling lahi Ika’y nagliligtas",
+      "Ang una at huli, Ikaw nga at walang pagkupas",
+      "",
+      "Kung may suliranin pa na kababakahin",
+      "Hindi nga padadaig, tiyak kakayanin",
+      "Sa laban na ito kailanman ay magwawagi",
+      "Pagkat Ikaw, oh Dios ang S’yang aming",
+      "kakampi",
+      "",
+      "Tinig ng pagtatagumpay ang hiyaw ng bayan",
+      "Ikaw ang aming Ama na makapangyarihan",
+      "Sa lahat ng saling lahi Ika’y nagliligtas",
+      "Ang una at huli, Ikaw nga at walang pagkupas",
+      "",
+      "Magpapatuloy nang buong tapang",
+      "Sa mat’wid na pakikipaglaban",
+      "",
+      "Tinig ng pagtatagumpay ang hiyaw ng bayan",
+      "Ikaw ang aming Ama na makapangyarihan",
+      "Sa lahat ng saling lahi Ika’y nagliligtas",
+      "Ang una at huli, Ikaw nga at walang pagkupas",
+      "",
+      "Ang una at huli, Ikaw nga"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW NGA",
+    "dhnId": "o8NgDE2EaaqM1toXhwGx",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-29T00:00:00.000Z",
+    "modified": "2026-10-09T04:14:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "IKAW NGA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

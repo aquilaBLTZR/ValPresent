@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAG-IBIG NI KRISTO (Adaptation Tequila Little Time) (SPANISH)",
+    "lines": [
+      "El amor es lo mas grande",
+      "se nos dio como una orden",
+      "el amor debe ser ferviente",
+      "pues a la hermandad Su amor nos concede",
+      "",
+      "Un nuevo mandamiento de Cristo",
+      "por todo hombre sea conocido",
+      "ama de todo corazón",
+      "no hay que olvidar que somos Sus siervos",
+      "Hay que trabajar con diligencia",
+      "amar a la hermandad como ordenó Cristo",
+      "",
+      "Nuestra luz brillará aún mas",
+      "a través de nuestras obras y obediencia",
+      "si el bien a todos se les hará,",
+      "a Dios el Padre darán las gracias",
+      "",
+      "Un nuevo mandamiento de Cristo",
+      "por todo hombre sea conocido",
+      "ama de todo corazón",
+      "no hay que olvidar que somos Sus siervos",
+      "Hay que trabajar con diligencia",
+      "amar a la hermandad como ordenó Cristo",
+      "",
+      "Hay que trabajar con diligencia",
+      "amar a la hermandad como ordenó Cristo",
+      "",
+      "(Un nuevo mandamiento de Cristo)",
+      "por todo hombre sea conocido",
+      "ama de todo corazón",
+      "no hay que olvidar que somos Sus siervos",
+      "Hay que trabajar con diligencia",
+      "amar a la hermandad como ordenó Cristo",
+      "",
+      "amar a la hermandad como ordenó Cristo",
+      "amar a la hermandad como ordenó Cristo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAG-IBIG NI KRISTO (Adaptation Tequila Little Time)",
+    "dhnId": "UJ92p0FqidfaH1ASWtpI",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-04T00:00:00.000Z",
+    "modified": "2026-11-04T16:04:53.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MANDATO DE CRISTO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 26,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

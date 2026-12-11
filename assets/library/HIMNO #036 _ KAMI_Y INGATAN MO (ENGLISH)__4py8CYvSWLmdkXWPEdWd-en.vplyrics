@@ -1,0 +1,85 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #036 – KAMI’Y INGATAN MO (ENGLISH)",
+    "lines": [
+      "KEEP US SAFE, O LORD",
+      "",
+      "Keep our fragile hearts, O Lord God",
+      "In Your caring hands we trust",
+      "From the evil that surrounds us",
+      "Be safe always with Your love",
+      "",
+      "Give us strength to overcome",
+      "The temptations all around",
+      "Guide our steps until that day comes",
+      "‘Til we be with You, our God",
+      "",
+      "We beseech You, our Father",
+      "Here on earth while we sojourn",
+      "Light our path in great deep darkness",
+      "With Your word our whole life long",
+      "",
+      "And we vow to serve You through",
+      "In situations best or worst",
+      "With the help of Your Son Jesus",
+      "We’re Your worthless servants Lord",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #036 – KAMI’Y INGATAN MO",
+    "dhnId": "4py8CYvSWLmdkXWPEdWd",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-09-09T16:00:00.000Z",
+    "modified": "2026-11-29T19:04:12.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #36",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

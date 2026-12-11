@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #096 – ANG KRISTO’Y DIOS (SPANISH)",
+    "lines": [
+      "EL CRISTO ES DIOS",
+      "",
+      "La voz de Dios es dulzura",
+      "Y de los pecados nos limpiará",
+      "A la persona que se humilla",
+      "Dios responderá",
+      "",
+      "Acerquémonos a Cristo en verdad",
+      "Él es Verbo del Dios de la vida",
+      "Y es la palabra veraz",
+      "La cual nos salvará",
+      "",
+      "Cristo es Dios y no humano",
+      "En el principio era el Verbo",
+      "En la carne fue manifestado",
+      "Enviado al mundo",
+      "",
+      "Acerquémonos a Cristo en verdad",
+      "Él es Verbo del Dios de la vida",
+      "Y es la palabra veraz",
+      "La cual nos salvará",
+      "",
+      "Al Cristo no lo aceptan",
+      "Aquellos quienes adoran",
+      "La madera y la pintura",
+      "Que no pueden salvar",
+      "",
+      "Acerquémonos a Cristo en verdad",
+      "Él es Verbo del Dios de la vida",
+      "Y es la palabra veraz",
+      "La cual nos salvará",
+      "",
+      "Si deseas al Cristo genuino",
+      "Que a la tierra ha descendido",
+      "Recibe el evangelio",
+      "Cumple el mandamiento",
+      "",
+      "Acerquémonos a Cristo en verdad",
+      "Él es Verbo del Dios de la vida",
+      "Y es la palabra veraz",
+      "La cual nos salvará"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #096 – ANG KRISTO’Y DIOS",
+    "dhnId": "OsBVgTrB9js5YwVgeTV0",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-08-14T13:19:06.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #96",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

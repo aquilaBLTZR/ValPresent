@@ -1,0 +1,112 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PARAISO ANG PANGARAP KO (Adaptation Was I Dreamin’?) (SPANISH)",
+    "lines": [
+      "El verte allí en el paraíso Mí único sueño",
+      "Yo confio que esto Será hecho realidad",
+      "",
+      "Paraíso (lo que deseo)",
+      "Paraíso (lo que deseo)",
+      "Paraíso",
+      "",
+      "Somos pobres que siempre esperan",
+      "Y desean lo que no tenemos",
+      "Cosa que ningún hombre puede",
+      "Comprar con dinero",
+      "",
+      "Ya que falta, el pobre desea",
+      "Muchas cosas sobre esta vida",
+      "Por eso nuestra esperanza",
+      "Solo Tu amor y misericordia",
+      "",
+      "Que llegará un día en que",
+      "No lloraremos más",
+      "El dolor y la tristeza",
+      "También se desvanecerán",
+      "",
+      "Estoy firme en mi esperanza",
+      "Que mi sueño se realizará",
+      "Que allí en el paraíso",
+      "El Padre Señor me dará consuelo",
+      "",
+      "Que llegará un día en que",
+      "No lloraremos más",
+      "El dolor y la tristeza",
+      "También se desvanecerán",
+      "",
+      "Estoy firme en mi esperanza",
+      "Que mi sueño se realizará",
+      "Que allí en el paraíso",
+      "El Padre Señor me dará consuelo",
+      "",
+      "Paraíso (lo que deseo)",
+      "Paraíso (lo que deseo)",
+      "Paraíso lo que deseo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PARAISO ANG PANGARAP KO (Adaptation Was I Dreamin’?)",
+    "dhnId": "4PUhrmwJGI9SGdUHf0oS",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-21T00:00:00.000Z",
+    "modified": "2026-11-04T16:07:33.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PARAÍSO LO QUE DESEJO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Was I Dreamin’?”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

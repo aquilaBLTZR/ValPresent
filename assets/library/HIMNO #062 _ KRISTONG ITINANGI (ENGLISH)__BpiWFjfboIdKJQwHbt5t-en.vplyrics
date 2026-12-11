@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #062 – KRISTONG ITINANGI (ENGLISH)",
+    "lines": [
+      "SANCTIFIED IN JESUS CHRIST",
+      "",
+      "We offer Thee, God Almighty",
+      "Fruit of lips, songs of praise",
+      "Psalms and hymns we sing with grace",
+      "From our hearts we seek Thy Face",
+      "",
+      "Thine O God is the greatness",
+      "Thine O God is majesty",
+      "All the power and the glory",
+      "And the kingdom is of Thee",
+      "",
+      "We give thanks for all Thy kindness",
+      "Thy judgment and righteousness",
+      "Sacrifice of praise and glory",
+      "O Lord God we offer Thee",
+      "",
+      "Everlasting is Thy mercy",
+      "For the people that serve Thee",
+      "With faith and fear in their hearts",
+      "Righteous in Thy holy sight",
+      "",
+      "O how great Thy love, O Father",
+      "You called us unto Thy Church",
+      "From the wicked ways of our lives",
+      "Sanctified in Jesus Christ",
+      "",
+      "We give thanks for all Thy kindness",
+      "Thy judgment and righteousness",
+      "Sacrifice of praise and glory",
+      "O Lord God we offer Thee"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #062 – KRISTONG ITINANGI",
+    "dhnId": "BpiWFjfboIdKJQwHbt5t",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-19T03:41:47.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #62",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,143 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SALAMAT AMA",
+    "lines": [
+      "Isang bagong umaga, isang bagong pag-asa",
+      "Sa bawat pagmulat nitong mga mata",
+      "Lumilipas na magdamag, muling nagising ka",
+      "Laging magpasalamat sa ating Dios Ama",
+      "",
+      "Salamat sa bagong araw, salamat at nasilayan",
+      "Salamat at pag-ibig Mo, laging nararamdaman",
+      "Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan",
+      "",
+      "Kung ako ay sinasaway, minsa’y pinagwiwikaan",
+      "Kung ako ma’y hinahampas, ito’y Iyong pagmamahal",
+      "Kung ako ay itinutuwid sa ’king mga kamalian",
+      "Tinatanggap na may galak, ito’y pag-ibig na tunay",
+      "",
+      "Salamat sa bagong araw, salamat at nasilayan",
+      "Salamat at pag-ibig Mo, laging nararamdaman",
+      "Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan",
+      "",
+      "Dalangin ko sa tuwina, lagi akong kahabagan",
+      "Nangangakong magsisikap, landas Mo ay malakaran",
+      "Kapalarang nasumpungan aking pananatilihan",
+      "Salita Mo’y aking tanglaw, sa puso ay iingatan",
+      "",
+      "Salamat sa bagong araw, salamat at nasilayan",
+      "Salamat at pag-ibig Mo, laging nararamdaman",
+      "Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan",
+      "",
+      "Salamat Ama",
+      "(Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan)",
+      "Salamat Ama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SALAMAT AMA",
+    "dhnId": "Ykje27wUZDTfMS98uRdJ",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-07-01T02:54:59.000Z",
+    "modified": "2026-11-11T14:23:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SALAMAT AMA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "SALAMAT AMA",
+      "Composed by Kuya Daniel Razon",
+      "",
+      "Isang bagong umaga, isang bagong pag-asa",
+      "Sa bawat pagmulat nitong mga mata",
+      "Lumilipas na magdamag, muling nagising ka",
+      "Laging magpasalamat sa ating Dios Ama",
+      "",
+      "Salamat sa bagong araw, salamat at nasilayan",
+      "Salamat at pag-ibig Mo, laging nararamdaman",
+      "Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan",
+      "",
+      "Kung ako ay sinasaway, minsa’y pinagwiwikaan",
+      "Kung ako ma’y hinahampas, ito’y Iyong pagmamahal",
+      "Kung ako ay itinutuwid sa ’king mga kamalian",
+      "Tinatanggap na may galak, ito’y pag-ibig na tunay",
+      "",
+      "Salamat sa bagong araw, salamat at nasilayan",
+      "Salamat at pag-ibig Mo, laging nararamdaman",
+      "Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan",
+      "",
+      "Dalangin ko sa tuwina, lagi akong kahabagan",
+      "Nangangakong magsisikap, landas Mo ay malakaran",
+      "Kapalarang nasumpungan aking pananatilihan",
+      "Salita Mo’y aking tanglaw, sa puso ay iingatan",
+      "",
+      "Salamat sa bagong araw, salamat at nasilayan",
+      "Salamat at pag-ibig Mo, laging nararamdaman",
+      "Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan",
+      "",
+      "Salamat Ama",
+      "(Salamat ay iniaalay, sa lahat Mong kabutihan",
+      "Sa Iyo, Ama, ang papuri at lahat ng karangalan)",
+      "Salamat Ama",
+      ""
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

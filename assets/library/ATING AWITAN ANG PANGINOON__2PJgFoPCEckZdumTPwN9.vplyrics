@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ATING AWITAN ANG PANGINOON",
+    "lines": [
+      "Ating purihin ang ngalan N’yang banal",
+      "’Pagka’t dakila Kanyang pagmamahal",
+      "",
+      "Aleluya, Aleluya",
+      "Aleluya, Aleluya",
+      "",
+      "Ating purihin ang ngalan N’yang banal",
+      "’Pagka’t dakila Kanyang pagmamahal",
+      "’Pagka’t S’ya lamang ang tanging sandigan",
+      "At moog nating maaasahan",
+      "Sa buhay mo at buhay ko",
+      "",
+      "Aleluya, Aleluya",
+      "Aleluya, Aleluya",
+      "",
+      "Ating ialay pag-ibig na wagas",
+      "’Pagka’t sa sala tayo’y iniligtas",
+      "’Pagka’t Siya lang ang makapangyarihan",
+      "Sa lakas at buhay S’yang may tangan",
+      "Ngayon at magpakailanman",
+      "",
+      "Ipagdiwang ang dakilang araw",
+      "’Pagka’t ngayon ang araw ng kaligtasan",
+      "Purihin, purihin, purihin ang Dios",
+      "Pasalamatan, ibigin nating lubos",
+      "",
+      "Aleluya, Aleluya",
+      "Aleluya, Aleluya",
+      "",
+      "Ating ialay pag-ibig na wagas",
+      "’Pagka’t sa sala tayo’y iniligtas",
+      "’Pagka’t Siya lang ang makapangyarihan",
+      "Sa lakas at buhay S’yang may tangan",
+      "Ngayon at magpakailanman",
+      "",
+      "Ipagdiwang ang dakilang araw",
+      "’Pagka’t ngayon ang araw ng kaligtasan",
+      "Purihin, purihin, purihin ang Dios",
+      "Pasalamatan, ibigin nating lubos",
+      "",
+      "Aleluya, Aleluya, Aleluya, Aleluya",
+      "Aleluya, Aleluya, Aleluya, Aleluya",
+      "Aleluya, Aleluya, Aleluya, Aleluya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ATING AWITAN ANG PANGINOON",
+    "dhnId": "2PJgFoPCEckZdumTPwN9",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-11T00:00:00.000Z",
+    "modified": "2026-11-22T14:23:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ATING AWITAN ANG PANGINOON",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

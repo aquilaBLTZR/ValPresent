@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "WALANG MALIW (Adaptation Blue Bayou) (PORTUGUESE)",
+    "lines": [
+      "Nossa vida neste tempo agora",
+      "Há pobreza que foi profetizada",
+      "Os prazeres e as guerras se espalhariam",
+      "",
+      "Que iria esfriar o amor",
+      "De muitos aqui no mundo",
+      "Ao redor está perigoso, Oh quanta dor",
+      "",
+      "Vamos cuidado ter",
+      "meu irmão, se apegue",
+      "Nas doutrinas de Deus permaneça até",
+      "o fim firme",
+      "Nós, os escolhidos no último dia",
+      "O Pai vai nos curar",
+      "Encontraremos enfim",
+      "a real alegria na cidade santa",
+      "",
+      "O mundo enfim acabará",
+      "Pelo fogo consumido será",
+      "Naquele dia predeterminado",
+      "dissolvido será",
+      "",
+      "Que iria esfriar o amor",
+      "De muitos aqui no mundo",
+      "Ao redor está perigoso, Oh quanta dor",
+      "",
+      "Vamos cuidado ter",
+      "meu irmão, se apegue",
+      "Nas doutrinas de Deus permaneça até",
+      "o fim firme",
+      "Nós, os escolhidos no último dia",
+      "O Pai vai nos curar",
+      "Encontraremos enfim",
+      "a real alegria na cidade santa",
+      "",
+      "Lá no paraíso de Jesus",
+      "O caminho é de ouro puro",
+      "Oh quão lindo é o Seu santo povo",
+      "É inigualável",
+      "",
+      "Na nova Jerusalém",
+      "A alegria não terá fim"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "WALANG MALIW (Adaptation Blue Bayou)",
+    "dhnId": "2vTFkkpRuxI8os7ijnaI",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-04T16:21:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NÃO TERÁ FIM",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Blue Bayou)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 37,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

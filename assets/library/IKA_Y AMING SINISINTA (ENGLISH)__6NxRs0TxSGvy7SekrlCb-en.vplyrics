@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKA’Y AMING SINISINTA (ENGLISH)",
+    "lines": [
+      "The depth of Your love so pure and real",
+      "Is far beyond what we can feel",
+      "The wind that gently brushes our skin",
+      "Your warm and tender love, to us, it brings",
+      "",
+      "In our eyes, we cannot deny",
+      "The sparkle that they have — as stars on high",
+      "Our hearts are eager and rejoice always",
+      "To gaze upon the beauty of Your face",
+      "",
+      "Each moment we awake You’re sought with haste",
+      "By our hearts yearning for Your embrace",
+      "We can’t contain our joy and our glee",
+      "For You have loved us though we are lowly",
+      "Though we are lowly",
+      "",
+      "You are cherished and beloved, our God dear",
+      "We’ll always offer to You our love sincere",
+      "May You keep our lowly hearts in Your hands",
+      "Until forevermore we’ll offer without end",
+      "O hear the song in our hearts, we ask of You",
+      "Full of tenderness and love so sweet and true",
+      "It’s only You whom we will love and we’ll adore",
+      "With a love unfading forevermore",
+      "",
+      "La la la la....",
+      "",
+      "You are cherished and beloved, our God dear",
+      "We’ll always offer to You our love sincere",
+      "May You keep our lowly hearts in Your hands",
+      "Until forevermore we’ll offer without end",
+      "O hear the song in our hearts, we ask of You",
+      "Full of tenderness and love so sweet and true",
+      "It’s only You whom we will love and we’ll adore",
+      "With a love unfading forevermore",
+      "",
+      "You are cherished and beloved, our God dear",
+      "We’ll always offer to You our love sincere",
+      "May You keep our lowly hearts in Your hands",
+      "Until forevermore we’ll offer without end",
+      "O hear the song in our hearts, we ask of You",
+      "Full of tenderness and love so sweet and true",
+      "It’s only You whom we will love and we’ll adore",
+      "With a love unfading forevermore",
+      "",
+      "We thank You, O God!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKA’Y AMING SINISINTA",
+    "dhnId": "6NxRs0TxSGvy7SekrlCb",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-03T00:00:00.000Z",
+    "modified": "2026-12-09T07:42:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "YOU ARE BELOVED",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

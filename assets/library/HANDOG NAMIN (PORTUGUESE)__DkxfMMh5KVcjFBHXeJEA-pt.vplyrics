@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HANDOG NAMIN (PORTUGUESE)",
+    "lines": [
+      "Escuta, ó Deus, a nossa oferta",
+      "Puras canções e verdadeiras",
+      "Louvores e nas reverências",
+      "Oferecemos as nossas vidas",
+      "",
+      "És nossa única esperança",
+      "Será eterna nossa alegria",
+      "Temos confiança em Teu amor, Deus",
+      "A Ti nós sempre adoramos",
+      "",
+      "Agora Tu és o nosso guia",
+      "Que direciona as nossas vidas",
+      "Teu amor por nós sempre tão puro",
+      "Por isso temos ardente amor",
+      "",
+      "Escuta, ó Deus, a nossa oferta",
+      "Puras canções e verdadeiras",
+      "Louvores e nas reverências",
+      "Oferecemos as nossas vidas",
+      "",
+      "Ação de graças é infinita",
+      "Até chegarmos em Tua morada",
+      "No paraíso eternamente",
+      "Nos juntaremos para sempre",
+      "",
+      "Escuta, ó Deus, a nossa oferta",
+      "Puras canções e verdadeiras",
+      "Louvores e nas reverências",
+      "Oferecemos as nossas vidas",
+      "",
+      "Ó Pai, escuta nossas súplicas",
+      "Ó amado Deus",
+      "",
+      "Escuta, ó Deus, a nossa oferta",
+      "Puras canções e verdadeiras",
+      "Louvores e nas reverências",
+      "Oferecemos...",
+      "",
+      "Escuta, ó Deus, a nossa oferta",
+      "Puras canções e verdadeiras",
+      "Louvores e nas reverências",
+      "Oferecemos as nossas vidas",
+      "",
+      "Pra todo sempre somente a Ti!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HANDOG NAMIN",
+    "dhnId": "DkxfMMh5KVcjFBHXeJEA",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-21T04:21:09.000Z",
+    "modified": "2026-08-18T08:21:51.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OFERECEMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

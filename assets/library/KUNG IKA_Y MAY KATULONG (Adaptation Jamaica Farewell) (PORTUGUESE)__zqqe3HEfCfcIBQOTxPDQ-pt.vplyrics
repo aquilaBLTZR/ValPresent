@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "KUNG IKA’Y MAY KATULONG (Adaptation Jamaica Farewell) (PORTUGUESE)",
+    "lines": [
+      "Nós sempre sentimos estar em perigo",
+      "Corações preocupados, ó Pai ajuda-nós",
+      "",
+      "Esta vida é uma jornada",
+      "Como a imensidão que é o mar",
+      "Esteja então sempre preparado",
+      "Vai chegar o tempo do perigo mas se...",
+      "",
+      "Você tiver ajuda",
+      "no meio das ondas",
+      "do mal será libertado",
+      "se lançar ao Senhor o teu destino",
+      "Nós sempre sentimos estar em perigo",
+      "Corações preocupados, ó Pai ajuda-nós",
+      "",
+      "Tivemos acontecimentos",
+      "nos quais sofremos os fracassos",
+      "Mas em meio as frustrações",
+      "Ele trouxe alento aos corações mas se...",
+      "",
+      "Você tiver ajuda",
+      "no meio das ondas",
+      "do mal será libertado",
+      "se lançar ao Senhor o teu destino",
+      "Nós sempre sentimos estar em perigo",
+      "Corações preocupados, ó Pai ajuda-nós",
+      "",
+      "No novo céu não passaremos",
+      "por angústia e por sofrimentos",
+      "Peregrinos aqui na terra",
+      "E até o fim vamos perseverar mas se...",
+      "",
+      "Você tiver ajuda",
+      "no meio das ondas",
+      "do mal será libertado",
+      "se lançar ao Senhor o teu destino",
+      "Nós sempre sentimos estar em perigo",
+      "Corações preocupados, ó Pai ajuda-nós",
+      "",
+      "Nós sempre sentimos estar em perigo",
+      "Corações preocupados, ó Pai ajuda-nós"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "KUNG IKA’Y MAY KATULONG (Adaptation Jamaica Farewell)",
+    "dhnId": "zqqe3HEfCfcIBQOTxPDQ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-21T00:00:00.000Z",
+    "modified": "2026-12-07T12:21:20.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SE VOCÊ TIVER AJUDA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “Jamaica Farewell”)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

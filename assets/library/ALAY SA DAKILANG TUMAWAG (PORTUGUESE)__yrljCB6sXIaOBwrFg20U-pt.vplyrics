@@ -1,0 +1,109 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAY SA DAKILANG TUMAWAG (PORTUGUESE)",
+    "lines": [
+      "Agora nós cantamos com felicidade",
+      "Até no paraíso louvores para Ti",
+      "Para todo sempre",
+      "",
+      "Agora aqui estamos nós pra cantarmos a Ti",
+      "Com alegria nos corações",
+      "porque nos chamaste",
+      "Pra Te servir de coração",
+      "sempre adorando",
+      "Até nós alcançarmos o Teu paraíso",
+      "",
+      "Felicidade que nós",
+      "sentimos não acabará",
+      "Por nos chamar, nos escolher",
+      "e por nos salvar",
+      "Glorificamos com o nosso",
+      "amor verdadeiro",
+      "A nossa ação de graças a Ti oferecermos",
+      "",
+      "Te damos graças por nos chamar",
+      "Graças pela misericórdia",
+      "Povo eleito somos desde o oriente",
+      "Pra Te servir para todo sempre",
+      "",
+      "Por Teu grande amor por nós",
+      "estamos tão contentes",
+      "Porque de nós cuidaste",
+      "também nos amaste",
+      "Por isso ações de graças",
+      "nós viemos ofertar",
+      "Para a vida eterna",
+      "podermos alcançar",
+      "",
+      "Te damos graças por nos chamar",
+      "Graças pela misericórdia",
+      "Povo eleito somos desde o oriente",
+      "Pra Te servir para todo sempre",
+      "",
+      "Aleluia (Aleluia), Aleluia (Aleluia)",
+      "Para Todo sempre",
+      "",
+      "Te damos graças por nos chamar",
+      "Graças pela misericórdia",
+      "Povo eleito somos desde o oriente",
+      "Pra Te servir para todo sempre",
+      "",
+      "Até no céu a Tua santa cidade"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALAY SA DAKILANG TUMAWAG",
+    "dhnId": "yrljCB6sXIaOBwrFg20U",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-05-16T07:20:11.000Z",
+    "modified": "2026-09-08T13:09:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OFERTA AO GRANDIOSO QUE CHAMA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

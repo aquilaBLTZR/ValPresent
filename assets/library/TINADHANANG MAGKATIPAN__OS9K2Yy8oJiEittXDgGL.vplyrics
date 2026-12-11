@@ -1,0 +1,89 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TINADHANANG MAGKATIPAN",
+    "lines": [
+      "Ako'y may nakilalang isang dalagang mapagmahal",
+      "Mahinhing kumilos ang ugali matimtiman",
+      "Aking nadama tunay na kaligayahan",
+      "Tapat na pagsinta walang dungis kapintasan",
+      "",
+      "Ako’y may nakilalang isang binatang mapagmahal",
+      "Sa ‘king paghahanap siya ay aking natagpuan",
+      "Aking nadama tunay na kaligayahan",
+      "Tapat na pagsuyo malinis ang kaisipan",
+      "",
+      "Ang Cristong si Hesus ang binatang natagpuan",
+      "At ang kasintahan ay Iglesiang matimtiman",
+      "Sila’y pinagtipan ng Dios Amang makapangyarihan",
+      "Aking naramdaman lubos na pag-iibigan",
+      "",
+      "Ito’y pagmamahalan na walang katapusan",
+      "Hanggang kalangitan pag-ibig ay walang hanggan",
+      "Walang kasing palad sa kasalan maanyayahan",
+      "Ito’y pangarap ko sana’y aking masaksihan",
+      "",
+      "Ang Cristong si Hesus ang binatang natagpuan",
+      "At ang kasintahan ay Iglesiang matimtiman",
+      "Sila’y pinagtipan ng Dios Amang makapangyarihan",
+      "Aking naramdaman lubos na pag-iibigan",
+      "",
+      "Salamat sa Dios sa Iglesia ay pinisan",
+      "Ako ay nabilang sa tinadhanang magkatipan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "TINADHANANG MAGKATIPAN",
+    "dhnId": "OS9K2Yy8oJiEittXDgGL",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-13T12:55:10.000Z",
+    "modified": "2026-04-13T13:01:17.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TINADHANANG MAGKATIPAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

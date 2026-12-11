@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #090 – ANG KRISTO’Y DIOS (ENGLISH)",
+    "lines": [
+      "CHRIST IS GOD",
+      "",
+      "Jesus is God who took the form of man",
+      "Sent by the Father in heaven",
+      "To redeem my sins and let me not be damned",
+      "Through the pure blood of the Lamb",
+      "",
+      "Christ is the word, the seed from God",
+      "Hidden in great mystery",
+      "The high and wise understood not",
+      "So, “He’s just man,” they declare",
+      "",
+      "Christ the Word remains with our Lord Father God",
+      "And the Word itself is a God",
+      "Took the form of man when He came to this earth",
+      "Preaching God’s words to the world",
+      "",
+      "Christ is the word, the seed from God",
+      "Hidden in great mystery",
+      "The high and wise understood not",
+      "So, “He’s just man,” they declare",
+      "",
+      "This we truly and so easily can find",
+      "In the Bible, it is inscribed",
+      "Can be read by any man, woman, or child",
+      "Leaving no doubt in their mind",
+      "",
+      "Christ is the word, the seed from God",
+      "Hidden in great mystery",
+      "The high and wise understood not",
+      "So, “He’s just man,” they declare",
+      "",
+      "So you mustn’t for one moment ever doubt",
+      "That the Lord Christ is a true God",
+      "Christ is true so we must trust Him with our life",
+      "And not man who sins and lies",
+      "",
+      "Christ is the word, the seed from God",
+      "Hidden in great mystery",
+      "The high and wise understood not",
+      "So, “He’s just man,” they declare",
+      "",
+      "In the Book of Jeremiah, we can find",
+      "Chapter seventeen and verse five",
+      "Cursed be the man who puts his trust in man",
+      "Forever, he will be damned",
+      "",
+      "Christ is the word, the seed from God",
+      "Hidden in great mystery",
+      "The high and wise understood not",
+      "So, “He’s just man,” they declare"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #090 – ANG KRISTO’Y DIOS",
+    "dhnId": "NeMi2JhJPgBP9uNcBbZG",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-19T05:47:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #90",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,88 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "I JUST FALL IN LOVE (Adaptation)",
+    "lines": [
+      "Hesus na aking buhay",
+      "Sa lahat ng araw Ikaw ang patnubay",
+      "Lagi Mong iniingatan",
+      "Maging sa ‘king pag-iisa doon sa ibang bayan",
+      "",
+      "At ngayo’y nagpapasalamat",
+      "Tangi kong maibayad sa lahat ng bagay",
+      "Pasalamat ko, Ama sana’y Iyong pagdamutan",
+      "Lagi Kitang paglilingkuran",
+      "",
+      "Ako’y iningatang tunay",
+      "Sa ibang bayang na aking pinuntahan",
+      "Hinding-hindi malilimutan na laging handugan",
+      "Ang dakila Mong pangalan",
+      "",
+      "At ngayo’y nagpupuri sa ‘Yo",
+      "Oh Amang Banal mula sa ‘king puso",
+      "Ang aking samo sana’y lagi kaming patnubayan",
+      "Makamtan ang buhay walang hanggan",
+      "",
+      "Makapiling Ka sa Bayang Banal"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "I JUST FALL IN LOVE (Adaptation)",
+    "dhnId": "EtO9RLqOUBGosgja6RNu",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-20T00:00:00.000Z",
+    "modified": "2025-11-20T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I JUST FALL IN LOVE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Adaptation",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG AKING SINTA (Adaptation I Started A Joke) (SPANISH)",
+    "lines": [
+      "Oh mi amado,",
+      "esperanza en mi vida",
+      "En mi soledad, me pongo a pensar",
+      "",
+      "Cuando Él se fue,",
+      "Él prometió regresar",
+      "Yo Lo espero con gran paciencia",
+      "",
+      "Pena del corazón",
+      "Muy pronto terminará",
+      "Vendrá mi amado",
+      "El único que yo amo",
+      "",
+      "Si llego a morir durante mi espera",
+      "Me levantará en el día final",
+      "",
+      "Pena del corazón",
+      "Muy pronto terminará",
+      "Vendrá mi Jesús",
+      "El único que yo amo",
+      "",
+      "Si llego a morir durante mi espera",
+      "Me levantará en el día final",
+      "",
+      "En el día final",
+      "Para la vida eterna"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG AKING SINTA (Adaptation I Started A Joke)",
+    "dhnId": "qzArrbtegJ7ztNFGGRAb",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-04-09T09:41:17.000Z",
+    "modified": "2026-11-04T15:22:45.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "OH MI AMADO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation I Started A Joke)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

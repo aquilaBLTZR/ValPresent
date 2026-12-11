@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE REDEEMER (SPANISH)",
+    "lines": [
+      "Grande es el Señor, glorioso Su nombre",
+      "Los cielos cuentan todos Sus portentos",
+      "Que todos anuncien Sus bondades",
+      "Y toda creatura alabe con canciones",
+      "Aleluya, Aleluya",
+      "Gracias a Él por todas Sus obras",
+      "Aleluya, Aleluya",
+      "",
+      "Él es Dios, nuestro Rey, el Eterno Padre",
+      "Y por todo los siglos gloria sea a Su nombre",
+      "",
+      "Aleluya, Aleluya",
+      "",
+      "Él juzgará, Él juzgará",
+      "A vivos y muertos",
+      "Él juzgará a vivos y muertos",
+      "Él juzgará a vivos y muertos",
+      "",
+      "Y resucitarán los que murieron en la fe",
+      "Los justos serán exaltados",
+      "Y Dios gobernará",
+      "Que todos confiesen que El es Señor, Rey de reyes",
+      "Dios de Dioses por siempre y siempre",
+      "Y con justicia Él reinará",
+      "Grande es el Señor, grande es el Señor",
+      "Grande es Dios Su nombre glorioso",
+      "",
+      "Grande es Dios Su nombre glorioso",
+      "Los cielos cuentan todos Sus portentos",
+      "Que todos anuncien Sus bondades",
+      "Y toda creatura alabe con canciones",
+      "",
+      "Aleluya, Aleluya",
+      "Gracias a Él por todas Sus obras",
+      "Aleluya, Aleluya",
+      "Él es Dios, nuestro Rey, el Eterno Padre",
+      "Y por todos los siglos gloria sea a Su nombre",
+      "Aleluya, Aleluya",
+      "",
+      "Amén, Amén aleluya",
+      "Amén, Amén aleluya",
+      "",
+      "Amén"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THE REDEEMER",
+    "dhnId": "V3odW5edcBWkpsrxsfsb",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-10-30T07:48:48.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EL REDENTOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

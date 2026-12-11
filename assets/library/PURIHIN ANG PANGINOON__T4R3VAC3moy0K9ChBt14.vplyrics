@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN ANG PANGINOON",
+    "lines": [
+      "Purihin ang Panginoon",
+      "Magpahanggang sa habang panahon",
+      "Tayo ay magdiwang at pasalamatan",
+      "Ang pag-ibig N’ya sa ‘ti’y magpakailanman",
+      "",
+      "Magsumikap tayong lahat",
+      "Sa Kan’yang utos tayo’y magtapat",
+      "At panatilihan aral N’ya’t kat’wiran",
+      "Ngayon at hanggang magpakailan-kailanman",
+      "",
+      "Purihin, purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "Purihin, purihin ang Panginoon",
+      "Ngayon at sa habang panahon",
+      "",
+      "Ialay natin sa Kan’ya",
+      "Ang buong buhay at magagawa",
+      "Maglingkod sa t’wina sa Dios na dakila",
+      "Ibandila ang S’yang sumakop sa madla",
+      "",
+      "Palagi nating handugan",
+      "Kailanma’y ating pasalamatan",
+      "At pagpatuluyan itong kasakdalan",
+      "Upang makamtan ang buhay walang hanggan",
+      "",
+      "Purihin, purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "Purihin, purihin ang Panginoon",
+      "Ngayon at sa habang panahon",
+      "",
+      "Ang Kan’yang kadakilaan",
+      "Ay marapat pasalamatan",
+      "Purihin,purihin ang Panginoon",
+      "Sa lahat ng pagkakataon",
+      "",
+      "Purihin,purihin ang Panginoon",
+      "Ngayon at sa habang panahon",
+      "Ngayon at sa habang panahon",
+      "Ngayon at sa habang panahon"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PURIHIN ANG PANGINOON",
+    "dhnId": "T4R3VAC3moy0K9ChBt14",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-08-09T04:16:57.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PURIHIN ANG PANGINOON",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

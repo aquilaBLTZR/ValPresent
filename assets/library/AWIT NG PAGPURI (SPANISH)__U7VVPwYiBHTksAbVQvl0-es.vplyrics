@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPURI (SPANISH)",
+    "lines": [
+      "Quisiera rendirme por los sufrimientos",
+      "Me avergüenza invocarte, mi Señor",
+      "Por causa de los pecados que cometo",
+      "¿Será que Tú me podrás perdonar?",
+      "",
+      "Pero cuando escuché Tu santa voz, oh Dios",
+      "Que me conduce a confiar más en Ti",
+      "Quise dejar atrás todos los pecados",
+      "Y recordar el primer amor",
+      "",
+      "Por eso otra vez, Padre, Te alabo",
+      "Con cantos de gloria, Te ofrezco la voz",
+      "El sacrificio y fruto de labios",
+      "Por favor escucha, en el cielo",
+      "",
+      "Yo venceré con Tu ayuda",
+      "Y terminaré la carrera",
+      "Triunfaré si estás conmigo",
+      "Estaré contigo en Tu Paraíso",
+      "",
+      "En Tu paraíso",
+      "",
+      "Por eso otra vez, Padre, Te alabo",
+      "Con cantos de gloria, Te ofrezco la voz",
+      "El sacrificio y fruto se labios",
+      "Por favor escucha,",
+      "Por favor escucha,",
+      "",
+      "Por favor escucha, en Tu cielo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPURI",
+    "dhnId": "U7VVPwYiBHTksAbVQvl0",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-03-07T03:47:35.000Z",
+    "modified": "2026-12-07T11:59:50.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SONG OF PRAISE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

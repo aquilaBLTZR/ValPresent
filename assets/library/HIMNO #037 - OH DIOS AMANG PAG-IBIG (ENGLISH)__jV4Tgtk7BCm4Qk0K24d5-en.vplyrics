@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #037 - OH DIOS AMANG PAG-IBIG (ENGLISH)",
+    "lines": [
+      "O FATHER GOD OF LOVE",
+      "",
+      "O God of love, our Father",
+      "Behold Your servants please",
+      "For in Your name, we gather",
+      "Our worship unto Thee",
+      "",
+      "We, who before were sinners",
+      "You called unto Your fold",
+      "Hearken to our fervent pray'r",
+      "Have mercy on our souls",
+      "",
+      "O Jesus Christ, our Ruler",
+      "Please intercede for us all",
+      "Our worship to the Father",
+      "The stream of life, our Lord",
+      "",
+      "Your glory and Your honor",
+      "You never did love so",
+      "On the cross, You bore the stripes",
+      "We were the reason why",
+      "",
+      "We hope in our hearts dearly",
+      "That You'll bless us in life",
+      "O Father full of mercy",
+      "Jesus, the life and light",
+      "",
+      "Our shield and fortress mighty",
+      "Against our enemy",
+      "Hoping for that Paradise",
+      "Beyond our earthly life",
+      "",
+      "O Jesus Christ, our Ruler",
+      "Please intercede for us all",
+      "Our worship to the Father",
+      "The stream of life, our Lord",
+      "",
+      "Your glory and Your honor",
+      "You never did love so",
+      "On the cross, You bore the stripes",
+      "We were the reason why"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #037 - OH DIOS AMANG PAG-IBIG",
+    "dhnId": "jV4Tgtk7BCm4Qk0K24d5",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-10-15T12:01:31.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #37",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

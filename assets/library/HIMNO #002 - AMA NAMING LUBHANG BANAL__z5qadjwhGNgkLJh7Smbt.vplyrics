@@ -1,0 +1,116 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #002 - AMA NAMING LUBHANG BANAL",
+    "lines": [
+      "AMA NAMING LUBHANG BANAL",
+      "",
+      "Ama naming lubhang banal",
+      "Anak Mo’y kahabagan",
+      "Sa malaong pagkaligaw",
+      "Itinuro ang daan",
+      "Laking awa sa matamis Mong pala",
+      "Sa tuwina ay pakamting biyaya",
+      "",
+      "Nagpupuri’t pasalamat",
+      "Sa awa Mo at habag",
+      "Sa panganib ay iniligtas",
+      "Dahil sa Bugtong Mong Anak",
+      "Kaya Ama kami ay lingapin Mo",
+      "Alipin Mo na nangagsusumamo",
+      "",
+      "Utang na kikilalanin",
+      "Ama namin sa Iyo",
+      "Marawal na kabuhayan",
+      "Pinapaging dapat Mo",
+      "Kaya kupkop kaming nagbalik-loob",
+      "Patnubayan ng sumaparaiso"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #002 - AMA NAMING LUBHANG BANAL",
+    "dhnId": "z5qadjwhGNgkLJh7Smbt",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-08-10T22:49:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #2",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "HIMNO #2",
+      "AMA NAMING LUBHANG BANAL",
+      "",
+      "I",
+      "Ama naming lubhang banal",
+      "Anak Mo’y kahabagan",
+      "Sa malaong pagkaligaw",
+      "Itinuro ang daan",
+      "Laking awa sa matamis Mong pala",
+      "Sa tuwina ay pakamting biyaya",
+      "",
+      "II",
+      "Nagpupuri’t pasalamat",
+      "Sa awa Mo at habag",
+      "Sa panganib ay iniligtas",
+      "Dahil sa Bugtong Mong Anak",
+      "Kaya Ama kami ay lingapin Mo",
+      "Alipin Mo na nangagsusumamo",
+      "",
+      "III",
+      "Utang na kikilalanin",
+      "Ama namin sa Iyo",
+      "Marawal na kabuhayan",
+      "Pinapaging dapat Mo",
+      "Kaya kupkop kaming nagbalik-loob",
+      "Patnubayan ng sumaparaiso",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

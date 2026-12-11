@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PAG-ASA (ENGLISH)",
+    "lines": [
+      "Whenever winds and rains come battering away",
+      "Only Your name, O Father dear, we call upon and pray",
+      "Amidst the dark, You are our ever shining light",
+      "Your love for us is always our stronghold day and night",
+      "",
+      "All the darkness fades away with the bright light You bring",
+      "For You, O our God, are our hope unending",
+      "And in Your mighty hands, we entrust everything",
+      "We’ll serve You for as long as we’re all breathing",
+      "",
+      "For every teardrop, You bring us joy sincere",
+      "For every sorrow and for every ache and fear",
+      "Your holy name’s the one we always call upon",
+      "You’re our fortress strong whom we always lean on",
+      "",
+      "All the darkness fades away with the bright light You bring",
+      "For You, O our God, are our hope unending",
+      "And in Your mighty hands, we entrust everything",
+      "We’ll serve You for as long as we’re all breathing",
+      "",
+      "Though the world fades away and be no more",
+      "You’ll still remain unchanged evermore",
+      "your promise we count on and hold on to",
+      "Now and forever our true love will be You",
+      "",
+      "All the darkness fades away with the bright light You bring",
+      "For You, O our God, are our hope unending",
+      "And in Your mighty hands, we entrust everything",
+      "We’ll serve You for as long as we’re all breathing",
+      "",
+      "In hardship and in happiness, Father, You’re still the one",
+      "In sorrow and in pain, You’re the one we lean on",
+      "In our lives, there’s none, but only You",
+      "Now and forevermore our hope is You"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PAG-ASA",
+    "dhnId": "k3SojFVfWFv8huExv7f7",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-06T04:21:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "YOU ARE OUR HOPE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

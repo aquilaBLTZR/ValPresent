@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "NARAMDAMAN KITA (PORTUGUESE)",
+    "lines": [
+      "Sortudo sou por incluido estar",
+      "No povo de Deus na igreja que é tão bela",
+      "Que tem amor e que cuida uns dos outros",
+      "São sinais de Deus pra ser reconhecidos",
+      "",
+      "Admirando essas boas obras",
+      "nos lugares que a irmandade está",
+      "É inevitável sentir a alegria",
+      "que não consigo expressar em palavras",
+      "",
+      "Mas como explicar a alegria que eu sinto",
+      "se não consigo expressar o sentimento",
+      "Então a lágrima transborda em alegria",
+      "e eu só posso te agradecer, ó Pai",
+      "",
+      "Levando agua para aqueles que têm sede",
+      "e alimentos para aqueles que têm fome",
+      "São boas obras que não serão esquecidas",
+      "O nosso Pai compassivo lembrará",
+      "",
+      "Mesmo que na vida passemos dificuldades",
+      "há paz que reina no coração e mente",
+      "Então sentimos felicidade que transborda",
+      "Que é maior do que a imensidão da terra",
+      "",
+      "Mas como explicar a alegria que eu sinto",
+      "se não consigo expressar o sentimento",
+      "Então o lágrima transborda em alegria",
+      "e eu só posso te agradecer, ó Pai",
+      "",
+      "Te agradeço Deus porque me fez sentir",
+      "A fé que eu tenho em mim Tu me fez sentir",
+      "Sinto a esperança que Tu deste a mim",
+      "O Teu amor ó Deus também eu recebi",
+      "Graças a Ti Jesus por me fazer sentir",
+      "",
+      "Por me fazer sentir"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "NARAMDAMAN KITA",
+    "dhnId": "BStX46WCTNPie0l0W0UR",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-10T00:00:00.000Z",
+    "modified": "2026-08-18T09:16:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "POR ME FAZER SENTIR",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Sonny Catan",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

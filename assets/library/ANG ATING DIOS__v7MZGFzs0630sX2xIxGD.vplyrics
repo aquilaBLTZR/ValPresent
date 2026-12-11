@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG ATING DIOS",
+    "lines": [
+      "Kung may dumarating na mga pagsubok",
+      "Kung ang puso ay nababalot ng lungkot",
+      "Kung sa problema ay nalulunod",
+      "H’wag lilimutin na tayo ay may Dios",
+      "",
+      "Ang Dios ay Dios ng pag-ibig",
+      "Sa atin Siya ay nakiking",
+      "Batid Niya ang ating ligalig",
+      "Magtiwalang palagi, sa Kaniya’y manalig",
+      "",
+      "Kung nasasaktan at nahihirapan",
+      "Kung ang isip mo ay naguguluhan",
+      "Kung parang wala nang masusulingan",
+      "Ang ating Dios Ama ay laging nariyan",
+      "",
+      "Ang Dios ay Dios ng pag-ibig",
+      "Sa atin Siya ay nakiking",
+      "Batid Niya ang ating ligalig",
+      "Magtiwalang palagi, sa Kaniya’y manalig",
+      "",
+      "Ang Dios ang sagot, Siya ang gamot",
+      "Siya ay mabuti at magandang loob",
+      "Ang lahat sa lahat, Siya ang ating Dios",
+      "",
+      "Ang ating Dios",
+      "Ang Ating Dios"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ANG ATING DIOS",
+    "dhnId": "v7MZGFzs0630sX2xIxGD",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-07-03T15:13:30.000Z",
+    "modified": "2026-07-03T15:19:40.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ANG ATING DIOS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 24,
+        "text": "----",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

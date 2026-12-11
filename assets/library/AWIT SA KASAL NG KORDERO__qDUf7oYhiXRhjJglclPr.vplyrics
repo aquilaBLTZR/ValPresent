@@ -1,0 +1,86 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT SA KASAL NG KORDERO",
+    "lines": [
+      "Pinisan kami sa silanganan",
+      "Upang dakilain ang ’Yong pangalan",
+      "Iglesia kaming ’Yong hinirang",
+      "Upang ihayag ang ’Yong kadakilaan",
+      "",
+      "Ngayo’y nahahanda na makipag-isang dibdib",
+      "Sa Iyo, Oh Hesus naming ginigiliw",
+      "Sandali na pinakahihintay namin",
+      "Makapiling Ka sa Bayan ng tuwa’t aliw",
+      "",
+      "Kami’y nagtiis ng dusa’t hirap",
+      "Upang aming kamtin ang pinapangarap",
+      "Ngayon ang oras na hinihintay",
+      "At sasa Iyo kaming walang hanggan",
+      "",
+      "Ngayo’y nahahanda na makipag-isang dibdib",
+      "Sa Iyo, Oh Hesus naming ginigiliw",
+      "Sandali na pinakahihintay namin",
+      "Makapiling Ka sa Bayan ng tuwa’t aliw",
+      "",
+      "Ngayo’y nahahanda na makipag-isang dibdib",
+      "Sa Iyo, Oh Hesus naming ginigiliw",
+      "Sandali na pinakahihintay namin",
+      "Makapiling Ka sa Bayan ng tuwa’t aliw"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT SA KASAL NG KORDERO",
+    "dhnId": "qDUf7oYhiXRhjJglclPr",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-08T00:00:00.000Z",
+    "modified": "2026-10-07T23:50:13.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AWIT SA KASAL NG KORDERO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

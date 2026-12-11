@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #004 - TAYO BA’Y LINGKOD NI HESUS (ENGLISH)",
+    "lines": [
+      "O ARE WE SERVANTS OF JESUS",
+      "",
+      "O are we servants of Jesus",
+      "Let us all express our plea",
+      "And with tears, repent from our sins",
+      "In our hearts, turn back to Him",
+      "",
+      "Let us all grieve and shed our tears",
+      "In repentance, be sincere",
+      "All transgressions and wrongdoings",
+      "Of a life that is unclean",
+      "",
+      "Jesus was the one who suffered",
+      "For our sins that He did bear",
+      "Trespasses, let us do never",
+      "And repent to seek His care",
+      "",
+      "Let us all grieve and shed our tears",
+      "In repentance, be sincere",
+      "All transgressions and wrongdoings",
+      "Of a life that is unclean",
+      "",
+      "Let us all depart from our sins",
+      "Hind’ring us to do good things",
+      "Heed His voice, accept His calling",
+      "To be in His safekeeping",
+      "",
+      "Let us all grieve and shed our tears",
+      "In repentance, be sincere",
+      "All transgressions and wrongdoings",
+      "Of a life that is unclean"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #004 - TAYO BA’Y LINGKOD NI HESUS",
+    "dhnId": "AiS1co4u31sIjZyjlM7v",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-11-09T12:05:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #4",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

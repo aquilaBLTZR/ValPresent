@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PASALAMAT NG BUONG BAYAN (Buong Kapatiran)",
+    "lines": [
+      "Luwalhati",
+      "Luwalhati",
+      "Luwalhati sa kaitaasan",
+      "",
+      "Isang buong taon na naman ang nagdaan",
+      "Ang bawa’t isa’y nagsama-sama’t nangagpisan",
+      "At nag-aalay papuri sa Iyong kadakilaan",
+      "Ang bayan Mo na hinirang",
+      "",
+      "Ang bawa’t puso’y punung-puno ng kagalakan",
+      "Nag-aalay pagpapasalamat ang buong bayan",
+      "At naghahandog luwalhati sa Iyong katotohanan",
+      "Ang bayan Mo na hinirang",
+      "",
+      "Salamat na walang hanggan sa Iyong kadakilaan",
+      "Tanging igaganti sa ‘Yo ng Iyong buong bayan",
+      "Salamat na walang hanggan, Oh Dios sa ‘Yong kabutihan",
+      "Ihahayag sa buong mundo ang Iyong karangalan",
+      "Oh tanggapin Mo ang alay",
+      "Pasalamat ng buong kapatiran",
+      "",
+      "Salamat Oh Dios sa lahat ng Iyong pagliligtas",
+      "Sa pagkupkop Mo’t pagmamahal sa aming lahat",
+      "Ang wagas na ‘Yong paglingap ay hindi kalilimutan",
+      "Ng bayan Mo na hinirang",
+      "",
+      "Salamat na walang hanggan sa Iyong kadakilaan",
+      "Tanging igaganti sa ‘Yo ng Iyong buong bayan",
+      "Salamat na walang hanggan, Oh Dios sa ‘Yong kabutihan",
+      "Ihahayag sa buong mundo ang Iyong karangalan",
+      "Oh tanggapin Mo ang alay",
+      "Pasalamat ng buong kapatiran",
+      "",
+      "Ito ang araw na hinihintay",
+      "Lahat ay nagkakaisa’t nagpupugay",
+      "Sa ‘Yo Amang banal",
+      "",
+      "Salamat na walang hanggan sa Iyong kadakilaan",
+      "Tanging igaganti sa ‘Yo ng Iyong buong bayan",
+      "Salamat na walang hanggan, Oh Dios sa ‘Yong kabutihan",
+      "Ihahayag sa buong mundo ang Iyong karangalan",
+      "Oh tanggapin Mo ang alay",
+      "Pasalamat ng buong kapatiran"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PASALAMAT NG BUONG BAYAN (Buong Kapatiran)",
+    "dhnId": "V0wtpH67UD0WmU3RkC5L",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PASALAMAT NG BUONG BAYAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

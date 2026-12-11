@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THE REDEEMER (PORTUGUESE)",
+    "lines": [
+      "Grande Senhor, glorioso é Seu Nome",
+      "Os céus anunciam Suas maravilhas",
+      "Criação proclame Sua bondade",
+      "Em glória à Sua majestade cantamos louvores",
+      "Aleluia, Aleluia",
+      "Quão gratos somos por tudo que Ele fez",
+      "Aleluia, Aleluia",
+      "",
+      "É o nosso Deus, o grande Rei e nosso Pai eterno",
+      "Todo tempo nós daremos glória ao Seu nome",
+      "",
+      "Aleluia, Aleluia",
+      "",
+      "Julgará, Deus julgará",
+      "Os vivos e os mortos",
+      "Julgará, Deus julgará, os vivos e os mortos",
+      "Julgará, Deus julgará, os vivos e os mortos",
+      "",
+      "Os que morreram na fé serão ressuscitados",
+      "E todos os justos exaltados",
+      "Todos Deus vencerá",
+      "Toda língua dirá que és Senhor, o Rei dos reis",
+      "Deus dos deuses pra sempre e sempre",
+      "Porque Sua justiça prevalece",
+      "Grande é o Senhor, grande é o Senhor",
+      "Grande é o Senhor, glorioso é Seu Nome",
+      "",
+      "Grande é o Senhor, glorioso é Seu Nome",
+      "Os céus anunciam Suas maravilhas",
+      "Criação proclame Sua bondade",
+      "Em glória à Sua majestade cantamos louvores",
+      "",
+      "Aleluia, Aleluia",
+      "Quão gratos somos por tudo que Ele fez",
+      "Aleluia, Aleluia",
+      "É o nosso Deus, o grande Rei e nosso Pai eterno",
+      "Todo tempo nós daremos glória ao Seu nome",
+      "Aleluia, Aleluia",
+      "",
+      "Amém, amém, Aleluia",
+      "Amém, amém, Aleluia",
+      "",
+      "Amém"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THE REDEEMER",
+    "dhnId": "V3odW5edcBWkpsrxsfsb",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-10-30T07:48:48.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "O REDENTOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

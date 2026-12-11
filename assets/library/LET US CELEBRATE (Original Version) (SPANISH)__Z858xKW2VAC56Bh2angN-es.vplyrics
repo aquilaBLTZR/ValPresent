@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LET US CELEBRATE (Original Version) (SPANISH)",
+    "lines": [
+      "Celebramos este buen día",
+      "con alegría en el alma",
+      "Que toda la iglesia se regocije y glorifique al Señor",
+      "Este día tan especial cantamos una nueva canción",
+      "Da gracias a nuestro Dios para siempre",
+      "",
+      "Digamos al mundo de su amor y bondad",
+      "Porque somos santificados por sus santas palabras",
+      "Llenó nuestros corazones de amor y purificó nuestras almas",
+      "Ahora estamos unidos en Su iglesia, somos llamados",
+      "",
+      "Ven ante el Señor con cánticos de alegría",
+      "Somos bendecidos por su gracia y el amor que trae",
+      "Ofrezcámosle nuestra sabiduría, fuerza y amor",
+      "Sirva a Señor proclamando todas sus obras a todos los hombres",
+      "",
+      "Celebramos este buen día",
+      "con alegría en el alma",
+      "Que toda la iglesia se regocije y glorifique al Señor",
+      "Este día tan especial cantamos una nueva canción",
+      "Da gracias a nuestro Dios para siempre",
+      "",
+      "Mantengamos la fe siempre fuerte y ardiente",
+      "Todos los momentos de nuestras vidas luchan contra las dificultades que se avecinan",
+      "Prepara un espíritu limpio, un alma que está bien y justa",
+      "Cristo es nuestro fundamento todas nuestras obras sean firmes",
+      "",
+      "Celebramos este buen día",
+      "con alegría en el alma",
+      "Que toda la iglesia se regocije y glorifique al Señor",
+      "Este día tan especial cantamos una nueva canción",
+      "Da gracias a nuestro Dios para siempre",
+      "",
+      "Prepárate y echa todos nuestros miedos",
+      "Porque la venida de Cristo está cerca",
+      "está cerca",
+      "",
+      "Celebramos este buen día",
+      "con alegría en el alma",
+      "Que toda la iglesia se regocije y glorifique al Señor",
+      "Este día tan especial cantamos una nueva canción",
+      "Da gracias a nuestro Dios para siempre",
+      "",
+      "Da gracias a nuestro Dios para siempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LET US CELEBRATE (Original Version)",
+    "dhnId": "Z858xKW2VAC56Bh2angN",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-16T05:18:43.000Z",
+    "modified": "2026-10-23T13:29:22.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CELEBRAMOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

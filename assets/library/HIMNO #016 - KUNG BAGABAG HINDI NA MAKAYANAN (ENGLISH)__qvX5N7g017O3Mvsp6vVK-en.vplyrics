@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #016 - KUNG BAGABAG HINDI NA MAKAYANAN (ENGLISH)",
+    "lines": [
+      "IF YOU CAN’T BEAR YOUR TROUBLES ANYMORE",
+      "",
+      "If you can’t bear your troubles and your cares in life",
+      "For your soul’s been deceived by grave sins and by lies",
+      "You must always remember our God on high",
+      "He is ready to help and keep you all the time",
+      "",
+      "Come and follow Him, come and follow Him",
+      "Whosoever will heed His call, He’ll save from sin",
+      "Come and follow Him, come and follow Him",
+      "Christ Jesus is ready to help, He is just waiting",
+      "",
+      "If you’ll draw near to Him with your unyielding faith",
+      "You can trust to receive His blessings and His grace",
+      "For whoever has doubt will end up in despair",
+      "And his life shall be full of curses, hard to bear",
+      "",
+      "Come and follow Him, come and follow Him",
+      "Whosoever will heed His call, He’ll save from sin",
+      "Come and follow Him, come and follow Him",
+      "Christ Jesus is ready to help, He is just waiting",
+      "",
+      "If you promise to walk away from sin and pride",
+      "And you vow to sincerely follow Jesus Christ",
+      "You can trust all His promises here in this life",
+      "And in that life to come if you will walk aright",
+      "",
+      "Come and follow Him, come and follow Him",
+      "Whosoever will heed His call, He’ll save from sin",
+      "Come and follow Him, come and follow Him",
+      "Christ Jesus is ready to help, He is just waiting"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #016 - KUNG BAGABAG HINDI NA MAKAYANAN",
+    "dhnId": "qvX5N7g017O3Mvsp6vVK",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-09T00:00:00.000Z",
+    "modified": "2026-12-11T12:53:28.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HYMN #16",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

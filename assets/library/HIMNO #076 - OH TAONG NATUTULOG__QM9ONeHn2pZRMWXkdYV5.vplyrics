@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #076 - OH TAONG NATUTULOG",
+    "lines": [
+      "OH TAONG NATUTULOG",
+      "",
+      "Oh taong natutulog ay gumising",
+      "Ang puso mo ngayo’y pukawin",
+      "Ang kat’wiran ni Hesus ay hanapin",
+      "Nang h’wag kang malugmok sa dilim",
+      "",
+      "Halina Oh tao ng Dios… tao ng Dios",
+      "At kay Hesus ay sumunod… ay sumunod",
+      "Huwag patigasin ang iyong loob",
+      "Nang ang sala mo’y matubos… ay matubos",
+      "Ang salang nangakapipigil",
+      "Ibisin mo at lisanin… at lisanin",
+      "Halina ngayon at salungahin",
+      "Paraiso ay marating",
+      "",
+      "Kay Kristo Hesus tayo’y magkaisa",
+      "Sumunod sa Kan’yang anyaya",
+      "Ang lahat ng ating mga balisa",
+      "Aaliwin Niya tuwina",
+      "",
+      "Halina Oh tao ng Dios…tao ng Dios",
+      "At kay Hesus ay sumunod…ay sumunod",
+      "Huwag patigasin ang iyong loob",
+      "Nang ang sala mo’y matubos…ay matubos",
+      "Ang salang nangakapipigil",
+      "Ibisin mo at lisanin…at lisanin",
+      "Halina ngayon at salungahin",
+      "Paraiso ay marating",
+      "",
+      "Sa tawag ng Dios h’wag mag-alinlangan",
+      "‘Pagka’t S’yay mahabaging tunay",
+      "Sa tapat mong daing ay pakikinggan",
+      "Utos N’ya’y tuparin lamang",
+      "",
+      "Halina Oh tao ng Dios…tao ng Dios",
+      "At kay Hesus ay sumunod…ay sumunod",
+      "Huwag patigasin ang iyong loob",
+      "Nang ang sala mo’y matubos…ay matubos",
+      "Ang salang nangakapipigil",
+      "Ibisin mo at lisanin…at lisanin",
+      "Halina ngayon at salungahin",
+      "Paraiso ay marating"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #076 - OH TAONG NATUTULOG",
+    "dhnId": "QM9ONeHn2pZRMWXkdYV5",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2025-10-21T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #76",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

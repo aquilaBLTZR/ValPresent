@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGWAWAGI (ENGLISH)",
+    "lines": [
+      "Every one of us has battles we face",
+      "There are struggles and sorrows in our days",
+      "Some miss someone dearly, some are feeling faint",
+      "And from falling down, tears, we can’t restrain",
+      "",
+      "Now, there are midnights I find it hard to sleep",
+      "Sometimes my mind is tired and I am feeling weak",
+      "And my heart seems to be beating fast so suddenly",
+      "For when the morrow comes, there is no certainty",
+      "",
+      "But thankfully my mind and my spirit stirred in me",
+      "When I felt Your love abounding endlessly",
+      "And then all my worries at once did dissipate",
+      "Because our hope remains, You won’t leave us nor forsake",
+      "",
+      "We’ll end in victory if You’ll never leave our side",
+      "And if You will always help us in fighting our fight",
+      "We’ll never ever fail whatever comes our way",
+      "We hope to reach eternal life in Paradise someday",
+      "",
+      "We pray unto You please bear with us always",
+      "Our sins and shortcomings and ignorance each day",
+      "Whenever we fall down, please help us rise again",
+      "And don’t let us part from You till the very end",
+      "",
+      "We’ll end in victory if You’ll never leave our side",
+      "And if You will always help us in fighting our fight",
+      "We’ll never ever fail whatever comes our way",
+      "We hope to reach eternal life in Paradise someday",
+      "",
+      "We pray unto You please bear with us always",
+      "Our sins and shortcomings and ignorance each day",
+      "Whenever we fall down, please help us rise again",
+      "And don’t let us part from You till the very end",
+      "",
+      "For your unending love, we thank You, O Jesus",
+      "You’re the shining hope and great joy in life for us"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGWAWAGI",
+    "dhnId": "eNyhAKeIwVcbLPGs6Tfb",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-16T00:00:00.000Z",
+    "modified": "2026-11-06T04:58:17.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE’LL END IN VICTORY",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,119 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG MMC (Extended Version)",
+    "lines": [
+      "Kapag nalulungkot at nag-iisa",
+      "Hanap-hanap namin ang pagkanta",
+      "Kapag puso’y natitigib ng pangamba",
+      "Ito’y napapawi ng awit sa Kanya",
+      "",
+      "Kaya’t ibig nami’y sumasama",
+      "Sa pag-awit sa ’ting Dios Ama",
+      "Malayo, malapit saan man magpunta",
+      "Awit ng papuri lagi naming dala",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda",
+      "Hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Hindi baleng kami’y walang pera",
+      "Basta’t mayro’n lang sanang gitara",
+      "Gutom nami’y idadaan sa pagkanta",
+      "Hanggang kalangitan magkakasama",
+      "",
+      "At kung kayo ay mayro’ng problema",
+      "Ay h’wag mawawalan ng pag-asa",
+      "Itong aming awit may kat’wirang dala",
+      "Inyong unawai’t ito’y mahalaga",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda",
+      "Hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Kapatid ’di dapat na ikaw ay manghina",
+      "Buhay mo ay gamitin ng tama",
+      "Sa aral ng Ama manatili’t tumalima",
+      "Papahirin Niya ang ’yong luha",
+      "",
+      "Halina sa ami’y sumabay sa pagkanta",
+      "P’wede na rin kahit a cappella",
+      "Lungkot mawawala basta’t h’wag kang mahihiya",
+      "Umawit sa Amang darakila",
+      "",
+      "Ang aming ligaya ay pagluwalhati",
+      "Tinig namin ang munting bahagi",
+      "Hanggang sa pagtanda",
+      "Hanggang buhok ay pumuti",
+      "Kami ay aawit ng may ngiti",
+      "",
+      "Lungkot mawawala basta’t h’wag kang mahihiya",
+      "Umawit sa Amang darakila",
+      "Darakila",
+      "Pag-awit sa Ama aming ligaya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG MMC (Extended Version)",
+    "dhnId": "cU8l16AOyrd40amm4YcU",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-14T00:00:00.000Z",
+    "modified": "2026-11-06T03:33:06.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "AWIT NG MMC",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

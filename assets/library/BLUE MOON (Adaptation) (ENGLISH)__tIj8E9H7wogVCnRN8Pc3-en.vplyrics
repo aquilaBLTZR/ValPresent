@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BLUE MOON (Adaptation) (ENGLISH)",
+    "lines": [
+      "Today, O beloved Lord",
+      "May we find",
+      "Your favor and answer",
+      "",
+      "We will remain firm",
+      "The doctrines You gave",
+      "Our treasure in life",
+      "",
+      "We will never ever forget",
+      "To sing to Your name",
+      "With Your help and mercy, we will hold on",
+      "To the mystery of the truth",
+      "",
+      "Father, please have mercy on us",
+      "In our worries",
+      "Help us always",
+      "",
+      "We will never ever forget",
+      "To sing to Your name",
+      "With Your help and mercy, we will hold on",
+      "To the mystery of the truth",
+      "",
+      "Father, please have mercy on us",
+      "In our worries",
+      "Help us always",
+      "And in Paradise Your city",
+      "With You and Christ",
+      "Happiness will not fade away",
+      "",
+      "Happiness will not fade away",
+      "Happiness will not fade away"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "BLUE MOON (Adaptation)",
+    "dhnId": "tIj8E9H7wogVCnRN8Pc3",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-10-03T05:24:20.000Z",
+    "modified": "2026-11-04T15:28:07.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "BLUE MOON",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

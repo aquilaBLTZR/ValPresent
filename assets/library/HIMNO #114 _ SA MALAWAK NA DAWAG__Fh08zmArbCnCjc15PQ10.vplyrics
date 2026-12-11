@@ -1,0 +1,93 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #114 – SA MALAWAK NA DAWAG",
+    "lines": [
+      "SA MALAWAK NA DAWAG",
+      "",
+      "Sa malawak na dawag ng ating kabuhayan",
+      "Pawang lungkot, dusa’t kabagabagan",
+      "Ang tuwina’y kabaka sa ating kalagayan",
+      "Si Hesus ngayon ang aking Kanlungan",
+      "",
+      "Lapitan natin Siya sa tawag na mairog",
+      "Si Hesus ang Timbulan ng sa Kanya’y susunod",
+      "Anyaya’y pakinggan mo nang sa puso’y pumasok",
+      "Upang maging alagad Niyang lubos",
+      "",
+      "Sa malaking daluyong ng madlang kasalanan",
+      "Kalu’lwa ko’y bagabag araw-araw",
+      "Sa hapo ng isip ko sa madlang kalayawan",
+      "Si Hesus sa akin ngayo’y nag-akay",
+      "",
+      "Lapitan natin Siya sa tawag na mairog",
+      "Si Hesus ang Timbulan ng sa Kanya’y susunod",
+      "Anyaya’y pakinggan mo nang sa puso’y pumasok",
+      "Upang maging alagad Niyang lubos",
+      "",
+      "Si Kristong Timbulan ko ang Bato na Matibay",
+      "Na pamuksa Sa madlang kasamaan",
+      "Si Hesus ang Pastor ko taglay na kahinaan",
+      "Sa tuksong hindi kaya’y tutulungan",
+      "",
+      "Lapitan natin Siya sa tawag na mairog",
+      "Si Hesus ang Timbulan ng sa Kanya’y susunod",
+      "Anyaya’y pakinggan mo nang sa puso’y pumasok",
+      "Upang maging alagad Niyang lubos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #114 – SA MALAWAK NA DAWAG",
+    "dhnId": "Fh08zmArbCnCjc15PQ10",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-09-02T12:19:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #114",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

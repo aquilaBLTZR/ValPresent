@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HINDI NA LULUHA PANG MULI (ENGLISH)",
+    "lines": [
+      "In our lives on this earth, we can feel time and again",
+      "Hardships and heartaches we can’t avoid for certain",
+      "Trials we must go through as we go on sojourning",
+      "We’re bearing deep inside painful sorrow and suff’ring",
+      "",
+      "But when we felt in our hearts a great and holy love",
+      "From our hope evermore, Jesus Christ beloved",
+      "The life He promised us is our heart’s desire always",
+      "With endless joy, we’ll see it realized someday",
+      "",
+      "Every moment is peaceful — life in eternity",
+      "There is unending laughter and unfading glee",
+      "Ache and anguish are no more in Your loving embrace",
+      "Tears will no longer trickle down our face",
+      "",
+      "Should we fade this earth, we shall not refuse to give",
+      "Our might and our lives that from You we have received",
+      "To attain the true life in Your Paradise lovely",
+      "For with You we will see true joy eternally",
+      "",
+      "Every moment is peaceful — life in eternity",
+      "There is unending laughter and unfading glee",
+      "Ache and anguish are no more in Your loving embrace",
+      "Tears will no longer trickle down our face",
+      "",
+      "We thank You for Your kindness unending",
+      "For Your love so great and everlasting",
+      "",
+      "Every moment is peaceful — life in eternity",
+      "There is unending laughter and unfading glee",
+      "Ache and anguish are no more in Your loving embrace",
+      "Tears will no longer trickle",
+      "",
+      "Tears won’t fall from our face",
+      "Tears will no longer trickle down our face",
+      "In our dream Paradise now and always"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HINDI NA LULUHA PANG MULI",
+    "dhnId": "Xus5qHu1bz5qsj0YQpks",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-10-13T05:01:44.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NEVER WILL I CRY AGAIN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

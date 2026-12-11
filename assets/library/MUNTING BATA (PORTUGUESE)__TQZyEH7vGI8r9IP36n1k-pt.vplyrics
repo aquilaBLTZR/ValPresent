@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MUNTING BATA (PORTUGUESE)",
+    "lines": [
+      "Vamos todos nos ajuntar",
+      "Voz dos cordeiros ao Pai ofertar",
+      "",
+      "Criancinhas a festejar, a Ele celebrar",
+      "Na Igreja do Filho e do Pai nós vamos nos juntar",
+      "Cantaremos, louvaremos com toda animação",
+      "Damos glória para sempre com nossa gratidão",
+      "",
+      "Criancinhas, nosso louvor a Ele vamos dar",
+      "Ao juntar os nossos corações, unidos vamos lá",
+      "Ação de graças com alegria nós vamos celebrar",
+      "Além disso, não esqueçam de adorar ao Pai",
+      "",
+      "Cordeiros, venham cá, é hora de cantar",
+      "Ao nome de Deus louvar",
+      "A Sua verdade nós vamos proclamar",
+      "E declarar Sua doutrina",
+      "",
+      "Criancinhas devemos seguir no caminho antigo",
+      "Que nos leva em direção ao reino infinito",
+      "No Paraíso a alegria jamais acabará",
+      "Louvaremos, cantaremos a Ele sem cessar",
+      "",
+      "Cordeiros, venham cá, é hora de cantar",
+      "Ao nome de Deus louvar",
+      "A Sua verdade nós vamos proclamar",
+      "E declarar Sua doutrina",
+      "",
+      "Cordeiros, venham cá, é hora de cantar",
+      "Ao nome de Deus louvar",
+      "A Sua verdade nós vamos proclamar",
+      "E declarar Sua doutrina",
+      "",
+      "Cordeiros, Olé!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MUNTING BATA",
+    "dhnId": "TQZyEH7vGI8r9IP36n1k",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-11T09:01:59.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CRIANCINHAS, CORDEIROS, OLÉ",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

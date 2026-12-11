@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ATING AWITAN ANG PANGINOON (SPANISH)",
+    "lines": [
+      "Vamos a cantar a Su santo nombre",
+      "Porque Su amor siempre es grande",
+      "",
+      "Aleluya, Aleluya",
+      "Aleluya, Aleluya",
+      "",
+      "Vamos a cantar a Su santo nombre",
+      "Porque Su amor siempre es grande",
+      "Él es la única fortaleza",
+      "Y nuestra torre de confianza",
+      "En tu vida y mi vida",
+      "",
+      "Aleluya, Aleluya",
+      "Aleluya, Aleluya",
+      "",
+      "Ofrezcamos el amor puro",
+      "Del pecado fuimos redimidos",
+      "Porque Él es todopoderoso",
+      "La vida y la fuerza, Él posee",
+      "Ahora y para siempre",
+      "",
+      "El gran día, celebrémoslo",
+      "Ahora es el día de la salvación",
+      "Bendito, bendito, bendito sea Dios",
+      "Le demos gracias con amor profundo",
+      "",
+      "Aleluya, Aleluya",
+      "Aleluya, Aleluya",
+      "",
+      "Ofrezcamos el amor puro",
+      "Del pecado fuimos redimidos",
+      "Porque Él es todopoderoso",
+      "La vida y la fuerza, Él posee",
+      "Ahora y para siempre",
+      "",
+      "El gran día, celebrémoslo",
+      "Ahora es el día de la salvación",
+      "Bendito, bendito, bendito sea Dios",
+      "Le demos gracias con amor profundo",
+      "",
+      "Aleluya, Aleluya, Aleluya, Aleluya",
+      "Aleluya, Aleluya, Aleluya, Aleluya",
+      "Aleluya, Aleluya, Aleluya, Aleluya"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ATING AWITAN ANG PANGINOON",
+    "dhnId": "2PJgFoPCEckZdumTPwN9",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-11T00:00:00.000Z",
+    "modified": "2026-11-22T14:23:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CANTEMOS AL SEÑOR",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,113 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #090 – ANG KRISTO’Y DIOS (SPANISH)",
+    "lines": [
+      "CRISTO ES DIOS",
+      "",
+      "Cristo es Dios, en carne manifestó",
+      "Fue enviado al mundo",
+      "Para redimir todos mis pecados",
+      "Por la sangre del Cordero",
+      "",
+      "Cristo es la Palabra",
+      "En misterio fue oculta",
+      "Pero los sabios fallan",
+      "Al quitarle Su Divinidad",
+      "",
+      "El Cristo, Verbo estaba con Dios",
+      "Y el mismo Verbo es Dios",
+      "Desde el cielo a la tierra descendió",
+      "En la carne predicó",
+      "",
+      "Cristo es la Palabra",
+      "En misterio fue oculta",
+      "Pero los sabios fallan",
+      "Al quitarle Su Divinidad",
+      "",
+      "Verdaderamente se encontrará",
+      "En las Santas Escrituras",
+      "Cualquier hombre lo podría comprobar",
+      "Al leer la Biblia",
+      "",
+      "Cristo es la Palabra",
+      "En misterio fue oculta",
+      "Pero los sabios fallan",
+      "Al quitarle Su Divinidad",
+      "",
+      "Por lo tanto, hombre, no debes dudar",
+      "Cristo es Dios, y es verdad",
+      "Él merece toda nuestra confianza",
+      "Lejos de la mentira",
+      "",
+      "Cristo es la Palabra",
+      "En misterio fue oculta",
+      "Pero los sabios fallan",
+      "Al quitarle Su Divinidad",
+      "",
+      "En diecisiete cinco de Jeremías",
+      "La escritura es muy clara",
+      "Ay! del hombre que en hombre confiará",
+      "Salvación no la tendrá",
+      "",
+      "Cristo es la Palabra",
+      "En misterio fue oculta",
+      "Pero los sabios fallan",
+      "Al quitarle Su Divinidad"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #090 – ANG KRISTO’Y DIOS",
+    "dhnId": "NeMi2JhJPgBP9uNcBbZG",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-10T00:00:00.000Z",
+    "modified": "2026-08-19T05:47:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #90",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

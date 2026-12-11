@@ -1,0 +1,114 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "[BRO MARK] PAG-ASA NG PUSO & ALAY SA'YO MEDLEY",
+    "lines": [
+      "PAG-ASA NG PUSO",
+      "",
+      "Sa 'Yo nadarama ang tunay na ligaya",
+      "Kahit nasasaktan pagkatao'y sugatan",
+      "Ikaw lang palagi laman nitong isipan",
+      "Sa bawat sandali 'di ko malilimutan",
+      "",
+      "Luha'y 'di mapigil, diwa'y nalulumbay",
+      "Tanging pag-ibig Mo ang s'yang kaligayahan",
+      "Hindi magbabago sumpang binitiwan",
+      "Ipaglalaban ko hanggang kamatayan",
+      "",
+      "Tanging Ikaw pag-asa ng puso",
+      "Lakas at kalasag sa siphayo",
+      "Sa piling Mo'y hindi mabibigo",
+      "Hanggang langit Ikaw ang aking kasuyo",
+      "",
+      "ALAY SA'YO",
+      "",
+      "Gawa Mo ay 'di ko malirip",
+      "'Di maabot ng aking isip",
+      "Bawat oras bawat saglit",
+      "Binubulay sa 'king dibdib",
+      "",
+      "Nais ko ay masilayan",
+      "Ningning ng 'Yong kagandahan",
+      "Liwanag ng dakilang tala",
+      "At wangis ng Iyong mukha",
+      "",
+      "Mamahalin Kita 'yan ang aking pangako",
+      "Ikaw ang alaala ko laman nitong puso",
+      "Hanggang mundong ito ay maglaho",
+      "Pag ibig ko'y iaalay lamang Sa 'Yo",
+      "",
+      "Hirap ng kalooban",
+      "Dalangin ko'y lunasan",
+      "H'wag Mong pabayaan kailanman",
+      "",
+      "Tanging Ikaw pag-asa ng puso",
+      "Lakas at kalasag sa siphayo",
+      "",
+      "Hanggang mundong ito ay maglaho",
+      "Damdamin kong ito'y hindi magbabago",
+      "Pag ibig ko'y iaalay lamang Sa'Yo",
+      "",
+      "Tanging Ikaw",
+      "ang pag-asa ng puso"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "[BRO MARK] PAG-ASA NG PUSO & ALAY SA'YO MEDLEY",
+    "dhnId": "JZ0GHVBJBkOTt0HkNdEu",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-05-30T09:57:16.000Z",
+    "modified": "2026-05-30T09:57:16.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PAG-ASA NG PUSO &",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "ALAY SA 'YO MEDLEY",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

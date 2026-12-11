@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGINOON SAPAT KA (ENGLISH)",
+    "lines": [
+      "How delightful it is to praise and rejoice",
+      "And to offer, to glorify always",
+      "Oh nation, come now and gather together",
+      "With the desire to praise Him",
+      "",
+      "Every moment we feel",
+      "The love of our Father God",
+      "Who always reminds and guides us",
+      "For us to be with Him",
+      "",
+      "And so our hearts and minds are ready",
+      "Offering thanksgiving to You, Father",
+      "O Great God, accept our humble sacrifice",
+      "Of an eternal song of praise",
+      "",
+      "Alleluia, we worship only You",
+      "Alleluia, hope comes from You",
+      "Alleluia, we always carry with us Your righteousness",
+      "Alleluia, O Lord, You are sufficient",
+      "",
+      "The ministry is expanding",
+      "Brethren, let us work together",
+      "Let us hold on until",
+      "Salvation, eternal life",
+      "",
+      "And so our hearts and minds are ready",
+      "Offering thanksgiving to You, Father",
+      "O Great God, accept our humble sacrifice",
+      "Of an eternal song of praise",
+      "",
+      "Alleluia, we worship only You",
+      "Alleluia, hope comes from You",
+      "Alleluia, we always carry with us Your righteousness",
+      "Alleluia, O Lord, You are sufficient",
+      "",
+      "And so our hearts and minds are ready",
+      "Offering thanksgiving to You, Father",
+      "O Great God, accept our humble sacrifice",
+      "Of an eternal song of praise",
+      "",
+      "Alleluia, we worship only You",
+      "Alleluia, hope comes from You",
+      "Alleluia, we always carry with us Your righteousness",
+      "Alleluia, O Lord, You are sufficient",
+      "",
+      "Alleluia, we worship only You",
+      "Alleluia, hope comes from You",
+      "Alleluia, we always carry with us Your righteousness",
+      "Alleluia, O Lord, You are sufficient",
+      "",
+      "You are sufficient (Lord, Lord)"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGINOON SAPAT KA",
+    "dhnId": "7QsRoKm10py622DXHG8S",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-06-17T00:00:00.000Z",
+    "modified": "2026-10-21T12:11:32.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "LORD, YOU ARE SUFFICIENT",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 37,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

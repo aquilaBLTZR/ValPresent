@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HUWAG KANG SUSUKO",
+    "lines": [
+      "Minsan, nararamdaman",
+      "Ang hirap at kahinaan ng laman",
+      "Huwag mong kalimutan,",
+      "laging may masasandalan",
+      "'Di ba't may Dios na sa ati'y kalakasan?",
+      "",
+      "Huwag kang susuko, huwag kang titigil",
+      "sa anuman ay huwag magpapapigil",
+      "Lumapit ka sa Dios ng pag-ibig",
+      "Iyong pagtagpuin tuhod at sahig",
+      "",
+      "Huwag kang mawalan ng pag-asa",
+      "Tandaan, may pangako ang ating",
+      "Dios Ama Sa anumang paraa'y",
+      "'di pababayaan Ang Kanyang awa ay",
+      "magpakailanman",
+      "",
+      "Huwag kang susuko, huwag kang titigil",
+      "sa anuman ay huwag magpapapigil",
+      "Lumapit ka sa Dios ng pag-ibig",
+      "Iyong pagtagpuin tuhod at sahig",
+      "",
+      "Ang Dios ay tapat",
+      "sa Kanyang pangako",
+      "Magtiwala ka nang",
+      "buong puso",
+      "",
+      "Huwag kang susuko, huwag kang titigil",
+      "Sa anuman ay huwag magpapapigil",
+      "Lumapit ka sa Dios ng pag-ibig",
+      "Iyong pagtagpuin tuhod at sahig",
+      "",
+      "Ang Dios ay tapat—",
+      "huwag kang susuko"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HUWAG KANG SUSUKO",
+    "dhnId": "6qGe5QIsOA2CooPsoM4O",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-03T10:24:02.000Z",
+    "modified": "2026-06-03T10:24:02.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HUWAG KANG SUSUKO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

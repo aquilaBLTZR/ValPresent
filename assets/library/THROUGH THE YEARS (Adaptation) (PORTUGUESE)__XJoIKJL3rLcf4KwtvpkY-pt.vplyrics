@@ -1,0 +1,121 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THROUGH THE YEARS (Adaptation) (PORTUGUESE)",
+    "lines": [
+      "Buscando na memória eu não consigo",
+      "Lembrar se algum momento Eu tenho Te esquecido",
+      "Aqui em meu pensamento e coração",
+      "Sinto Teu amor e compaixão",
+      "Que traz alegria e toda a inspiração",
+      "",
+      "Ó Jesus, vou sempre Te amar",
+      "Com toda minha alma",
+      "Pois este amor jamais acabará",
+      "A promessa do coração é que",
+      "Se eu tiver que partir",
+      "Esperarei o dia do Meu Jesus",
+      "Meu amor",
+      "",
+      "O que eu fazia já me esqueci",
+      "Quem eu já segui e as coisas que ouvi",
+      "De Ti, tudo aprendi, eu reconheço",
+      "Não esperava precisar de Ti",
+      "Então mais tarde percebi",
+      "Que preciso mais de Ti",
+      "",
+      "Através Dos anos maus e bons",
+      "Sei que ficamos tão",
+      "Felizes por confiá-los em Suas mãos",
+      "Atraves de cada dia bom",
+      "Meu medo já passou",
+      "Prometo vou ficar, sempre ao Teu lado",
+      "O tempo todo",
+      "",
+      "Ó Jesus, vou sempre Te amar",
+      "Com toda minha alma",
+      "Pois este amor jamais acabará",
+      "A promessa do coração é que",
+      "Se eu tiver que partir",
+      "Esperarei o dia do Meu Jesus",
+      "Meu amor",
+      "",
+      "Ó Jesus, vou sempre Te amar",
+      "Com toda minha alma",
+      "Pois este amor jamais acabará",
+      "A promessa do coração é que",
+      "Se eu tiver que partir",
+      "Esperarei o dia do Meu Jesus",
+      "Eu prometo!"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "THROUGH THE YEARS (Adaptation)",
+    "dhnId": "XJoIKJL3rLcf4KwtvpkY",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-02-07T00:00:00.000Z",
+    "modified": "2026-11-06T03:11:15.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "THROUGH THE YEARS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 39,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

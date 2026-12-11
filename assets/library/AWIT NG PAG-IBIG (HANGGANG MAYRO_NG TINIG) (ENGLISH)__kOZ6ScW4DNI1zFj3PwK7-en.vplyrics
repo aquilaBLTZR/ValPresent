@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAG-IBIG (HANGGANG MAYRO’NG TINIG) (ENGLISH)",
+    "lines": [
+      "We’ll sing songs from our hearts",
+      "As long as we have voices",
+      "To You our Father God Sweet melodies of praises",
+      "When all things fade and are no more",
+      "Till there in heaven, Your name we’ll adore",
+      "And offer You our song of love forevermore",
+      "",
+      "I will remain Your servant, Lord",
+      "You’re my hope evermore",
+      "Though I may be reviled, reproached and cast aside",
+      "O Father, I’ll endure just to see You in Paradise",
+      "",
+      "But I can’t do it on my own",
+      "I know I can’t go on",
+      "To bear the hardships and the sorrows that I feel",
+      "I pray that You will cleanse my heart and soul, O Father dear",
+      "",
+      "We’ll sing songs from our hearts",
+      "As long as we have voices",
+      "To You our Father God Sweet melodies of praises",
+      "When all things fade and are no more",
+      "Till there in heaven, Your name we’ll adore",
+      "And offer You our song of love forevermore",
+      "",
+      "Father, we give You thanks and praise",
+      "You called us through Your grace",
+      "We, who were wicked then and are but poor and low",
+      "You chose us as Your people and kept us safe in Your fold",
+      "",
+      "What could we give to return Your",
+      "kindness forevermore",
+      "Except to always sing Your praises and proclaim",
+      "Your glory and to ever worship Your most holy name",
+      "",
+      "We’ll sing songs from our hearts",
+      "As long as we have voices",
+      "To You our Father God Sweet melodies of praises",
+      "When all things fade and are no more",
+      "Till there in heaven, Your name we’ll adore",
+      "And offer You our song of love forevermore",
+      "",
+      "We’ll offer our song of love in Paradise",
+      "In eternity, we’ll sing with our Lord Jesus Christ",
+      "",
+      "We’ll sing songs from our hearts",
+      "As long as we have voices",
+      "To You our Father God Sweet melodies of praises",
+      "When all things fade and are no more",
+      "Till there in heaven, Your name we’ll adore",
+      "And offer You our song of love forevermore",
+      "",
+      "And offer You our song of love forevermore",
+      "Forevermore"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAG-IBIG (HANGGANG MAYRO’NG TINIG)",
+    "dhnId": "kOZ6ScW4DNI1zFj3PwK7",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-07-04T10:32:43.000Z",
+    "modified": "2026-12-10T16:54:38.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SONG OF LOVE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

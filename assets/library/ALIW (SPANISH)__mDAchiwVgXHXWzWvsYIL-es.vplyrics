@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALIW (SPANISH)",
+    "lines": [
+      "cada vez que se pueden oír",
+      "Tus palabras calman mi ser",
+      "El ceño que suele fruncir",
+      "Desaparece al sonreír",
+      "",
+      "Las lágrimas menguan al fin",
+      "La esperanza puede persistir",
+      "Postrados todos orando así",
+      "Sentimos que Dios nos puede oír",
+      "",
+      "Consuelo sin fin",
+      "De nuestro Dios va a venir",
+      "Se amoroso Jesús",
+      "Y del Santo Espíritu",
+      "Juntos al sentir",
+      "La música latir",
+      "Damos gracias por siempre a Ti",
+      "",
+      "Pase lo que pase",
+      "Si hay problemas graves",
+      "La confianza permanece",
+      "Para el bien de los creyentes",
+      "",
+      "Consuelo sin fin",
+      "De nuestro Dios va a venir",
+      "Se amoroso Jesús",
+      "Y del Santo Espíritu",
+      "Juntos al sentir",
+      "La música latir",
+      "Damos gracias por siempre a Ti",
+      "",
+      "Lala lala lalalala Lala lala lala lala",
+      "Lalala lalala Lalala lala",
+      "",
+      "Consuelo sin fin",
+      "De nuestro Dios va a venir",
+      "Se amoroso Jesús",
+      "Y del Santo Espíritu",
+      "Juntos al sentir",
+      "La música latir",
+      "Acción de gracias",
+      "Acción de gracias",
+      "Acción de gracias para siempre"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALIW",
+    "dhnId": "mDAchiwVgXHXWzWvsYIL",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-24T03:41:09.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "CONSOLACIÓN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 20,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

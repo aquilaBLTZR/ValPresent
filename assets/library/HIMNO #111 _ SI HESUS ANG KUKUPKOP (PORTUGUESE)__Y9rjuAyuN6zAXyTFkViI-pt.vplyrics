@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #111 – SI HESUS ANG KUKUPKOP (PORTUGUESE)",
+    "lines": [
+      "JESUS VAI NOS ADOTAR",
+      "",
+      "Jesus Cristo é o único caminho",
+      "Para vida eterna alcançar",
+      "Em outro nome debaixo do céu",
+      "Tu não poderás encontrar",
+      "",
+      "Doutrina de Jesus",
+      "vamos aceitar",
+      "Vai nos adotar",
+      "Seguiremos a ela",
+      "Para nos salvar",
+      "",
+      "Permaneça sempre diligente",
+      "Ao buscar a tua salvação",
+      "Jesus Cristo é a verdade",
+      "Ele deve ser a fundação",
+      "",
+      "Doutrina de Jesus",
+      "vamos aceitar",
+      "Vai nos adotar",
+      "Seguiremos a ela",
+      "Para nos salvar",
+      "",
+      "Por Deus Pai Jesus foi enviado",
+      "Para os pecados redimir",
+      "Se em outro tu tens confiado",
+      "O inferno pode ser teu fim",
+      "",
+      "Doutrina de Jesus",
+      "vamos aceitar",
+      "Vai nos adotar",
+      "Seguiremos a ela",
+      "Para nos salvar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #111 – SI HESUS ANG KUKUPKOP",
+    "dhnId": "Y9rjuAyuN6zAXyTFkViI",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-09-01T15:25:43.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HINO #111",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,108 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "365 DAYS (PORTUGUESE)",
+    "lines": [
+      "Oro, Pai",
+      "Pra me ensinar",
+      "Os meus dias contar",
+      "E ao crescer",
+      "Quero saber",
+      "O rumo que devo ter",
+      "",
+      "(Ó meu Senhor) Eu sou grato por",
+      "Segundos e minutos de amor",
+      "(Ó meu Deus Pai) Perto estás",
+      "Me ouves clamar e também chorar",
+      "Trezentos e sessenta e cinco Dias, sou grato",
+      "",
+      "Sempre Tu",
+      "És minha Luz",
+      "Que brilha e reluz",
+      "No frio me esquenta",
+      "No calor, refresca",
+      "Um Pai que me ama",
+      "",
+      "(Ó meu Senhor) Eu sou grato por",
+      "Horas e dias de Teu amor",
+      "(Ó meu Deus Pai) Perto estás",
+      "Me ouves clamar e também chorar",
+      "Trezentos e sessenta e cinco Dias, sou grato",
+      "",
+      "Sortudo sou",
+      "Quando Te peço",
+      "Dás tudo melhor do que espero",
+      "As coisas boas",
+      "Que Tu me dás",
+      "Todas me fazem cantar",
+      "",
+      "(Ó meu Senhor) Eu sou grato por",
+      "Semanas e meses de amor",
+      "(Ó meu Deus Pai) Perto estás",
+      "Me ouves clamar e também chorar",
+      "Trezentos e sessenta e cinco Dias, sou grato",
+      "",
+      "Um ano todinho será, Pra graças Te dar",
+      "Até a vida eterna, Eu vou Te louvar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "365 DAYS",
+    "dhnId": "ZYgE5cltLDL05mcuIjIV",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T03:20:25.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "365 DIAS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 28,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

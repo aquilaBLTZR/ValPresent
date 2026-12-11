@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HESUS, LIGAYA NG PUSO (Adaptation Like Strangers) (SPANISH)",
+    "lines": [
+      "No cuento con nadie más",
+      "Me consuelas en dolor y pena",
+      "Me llenas el corazón",
+      "de esperanza, de alivio y de gozo",
+      "",
+      "Oh Jesús pido ayuda",
+      "líbrame de los afanes de la vida",
+      "Ruego que no me dejes nunca",
+      "Guíame hasta el final",
+      "A fin de quedarme en Tu Presencia",
+      "",
+      "Sincera acción de gracias",
+      "Solo te puedo dar por toda Tu Bondad",
+      "Te ofrezco a Ti mi vida",
+      "y toda mi alma",
+      "Son para Ti Jesús amor de mi vida",
+      "",
+      "Y a Tu Paraíso",
+      "llévame, soy Tu siervo",
+      "a fin de disfrutar la gloria Contigo",
+      "",
+      "Y a Tu Paraíso",
+      "llévame, soy Tu siervo",
+      "a fin de disfrutar la gloria Contigo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HESUS, LIGAYA NG PUSO (Adaptation Like Strangers)",
+    "dhnId": "G8MKqMNo0u3sBMFik0q7",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-04T15:54:36.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ME LLENAS EL CORAZÓN",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation Like Strangers)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

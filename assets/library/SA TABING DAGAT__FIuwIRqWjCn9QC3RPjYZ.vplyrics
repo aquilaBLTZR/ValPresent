@@ -1,0 +1,129 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA TABING DAGAT",
+    "lines": [
+      "Sa tabing dagat, kamay ay hawak",
+      "Ulo sa balikat, habang naglalakad",
+      "Habang nag-uusap, puso’y nagagalak Dating pangarap lang, ngayon ika’y kasama",
+      "",
+      "Sa tabing dagat, tayong dalawa",
+      "Dios ang saksi sa mga salita",
+      "Di ko inakalang masasabi nga",
+      "Dating pangarap lang, ngayon ika’y kasama",
+      "",
+      "Pusong guhit sa buhangin, pangalan nating dalawa",
+      "Tawa mong malakas, parang kanta sa umaga Nasanay na kong magising na lagi kang kasama Lalo na ngayon, tayo ay tumanda na",
+      "",
+      "Sa tabing dagat, tayong dalawa",
+      "Dios ang saksi sa mga salita",
+      "Di ko inakalang masasabi nga",
+      "Dating pangarap lang, ngayon ika’y kasama",
+      "",
+      "Kung bukas ay babagyo man",
+      "Dito ka lang sa aking dibdib",
+      "Kumapit tayo sa Dios na braso",
+      "’Wag na tayong bibitaw, ’wag tayong lalayo",
+      "",
+      "Sa tabing dagat, tayong dalawa",
+      "Dios ang saksi sa mga salita",
+      "Di ko inakalang masasabi nga",
+      "Dating pangarap lang ngayon ika’y kasama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA TABING DAGAT",
+    "dhnId": "FIuwIRqWjCn9QC3RPjYZ",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-11-29T17:53:02.000Z",
+    "modified": "2026-11-29T17:54:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SA TABING DAGAT",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "SA TABING DAGAT",
+      "",
+      "I",
+      "Sa tabing dagat, kamay ay hawak",
+      "Ulo sa balikat, habang naglalakad",
+      "Habang nag-uusap, puso’y nagagalak Dating pangarap lang, ngayon ika’y kasama",
+      "",
+      "CHORUS",
+      "Sa tabing dagat, tayong dalawa",
+      "Dios ang saksi sa mga salita",
+      "Di ko inakalang masasabi nga",
+      "Dating pangarap lang, ngayon ika’y kasama",
+      "",
+      "II",
+      "Pusong guhit sa buhangin, pangalan nating dalawa",
+      "Tawa mong malakas, parang kanta sa umaga Nasanay na kong magising na lagi kang kasama Lalo na ngayon, tayo ay tumanda na",
+      "",
+      "CHORUS",
+      "Sa tabing dagat, tayong dalawa",
+      "Dios ang saksi sa mga salita",
+      "Di ko inakalang masasabi nga",
+      "Dating pangarap lang, ngayon ika’y kasama",
+      "",
+      "BRIDGE",
+      "Kung bukas ay babagyo man",
+      "Dito ka lang sa aking dibdib",
+      "Kumapit tayo sa Dios na braso",
+      "’Wag na tayong bibitaw, ’wag tayong lalayo",
+      "",
+      "CHORUS",
+      "Sa tabing dagat, tayong dalawa",
+      "Dios ang saksi sa mga salita",
+      "Di ko inakalang masasabi nga",
+      "Dating pangarap lang ngayon ika’y kasama",
+      "",
+      "***",
+      ""
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

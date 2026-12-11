@@ -1,0 +1,97 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAGTITIPON (PORTUGUESE)",
+    "lines": [
+      "Vamos lá, ficar juntos",
+      "Vamos lá, reunirmos",
+      "Se preparem pro nosso encontro",
+      "Com alegria pra de coração cantarmos (com alegria vamos todos cantar)",
+      "",
+      "Nos encontrar nos faz felizes",
+      "Alegria nos corações",
+      "Dando amor um para outro",
+      "Sentimento transbordando (transbordando)",
+      "",
+      "Vamos lá, ficar juntos",
+      "Vamos lá, reunirmos",
+      "Se preparem pro nosso encontro",
+      "Com alegria pra de coração cantarmos (com alegria vamos todos cantar)",
+      "",
+      "Nós temos um só motivo",
+      "É um só o sentimento",
+      "E temos o mesmo desejo",
+      "Que é ver o nosso Deus que está nos amando",
+      "",
+      "Vamos lá, ficar juntos",
+      "Vamos lá, reunirmos",
+      "Se preparem pro nosso encontro",
+      "Com alegria pra de coração cantarmos (com alegria vamos todos cantar)",
+      "",
+      "Vamos lá, ficar juntos",
+      "Vamos lá, reunirmos",
+      "Se preparem pro nosso encontro",
+      "Com alegria pra de coração cantarmos (com alegria vamos todos cantar)",
+      "",
+      "Se preparem pra saúda-lo",
+      "Na vinda do nosso Senhor",
+      "Com Jesus na reunião no milênio",
+      "",
+      "Amém"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PAGTITIPON",
+    "dhnId": "R2quiVs4l8EEFcIU2eOe",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-20T00:00:00.000Z",
+    "modified": "2026-11-11T03:06:43.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "REUNIÃO",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

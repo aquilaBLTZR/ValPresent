@@ -1,0 +1,96 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DAKONG KANLUNGAN",
+    "lines": [
+      "Bagong taong lalang ng Dios sa kat’wiran",
+      "Bihis ay kabutiha’t katotohanan",
+      "Hinirang at pinisan at ginawang bayan",
+      "Ngayo’y tinatawag sa dakila N’yang ngalan",
+      "",
+      "Sumibol sa mga pulo sa silangan",
+      "Bayan ng Dios pinisa’t kinaawaan",
+      "Ngayo’y binabandila sa kalunuran",
+      "Mapipisan lingkod sa hilaga’t timugan",
+      "",
+      "Ang Iglesia ng Dios ay tapat at tunay",
+      "Si Kristo Hesus pastor na umaakay",
+      "Matibay ang Kanyang pinagsasaligan",
+      "Tanging sandiga’t laging maaasahan",
+      "",
+      "Pintuan ng langit ang S’yang turing dito",
+      "Bayang mapagtagumpay ‘di magugupo",
+      "Iglesia ng Dios ngalang itinawag dito",
+      "Daong ng kaligtasan tungong Paraiso",
+      "",
+      "Ang Iglesia ng Dios ay tapat at tunay",
+      "Si Kristo Hesus pastor na umaakay",
+      "Matibay ang Kanyang pinagsasaligan",
+      "Tanging sandiga’t laging maaasahan",
+      "",
+      "Iglesiang ikaliligtas ng mga tao",
+      "Ngayo’y binabandila sa buong mundo",
+      "",
+      "Ang Iglesia ng Dios ay tapat at tunay",
+      "Si Kristo Hesus pastor na umaakay",
+      "Matibay ang Kanyang pinagsasaligan",
+      "Tanging sandiga’t laging maaasahan",
+      "",
+      "Dakong kanlungan magpakailanman"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DAKONG KANLUNGAN",
+    "dhnId": "ZP8BKkDqA1u7Qz70Zfry",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DAKONG KANLUNGAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

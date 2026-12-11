@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG MMC (Original Version) (ENGLISH)",
+    "lines": [
+      "Whenever we are sad and we’re alone",
+      "To sing with grace is what we always long",
+      "And when it feels our hearts and have worries to the brim",
+      "Our feeling is relieved by songs and hymns to Him",
+      "",
+      "And so we always want to be a part",
+      "Of singing to our holy Father God",
+      "Wherever we may go, may it be near or far",
+      "We always have a song of praise in our hearts",
+      "",
+      "Our delight’s to give thank and glorify His name",
+      "And our small part is our voice He gave",
+      "Until we’re old and frail",
+      "Until all our hair turns gray",
+      "From our hearts we will sing with joy and grace",
+      "",
+      "And if we have no money, it’s okay",
+      "So long we’ve a guitar for us to play",
+      "We’ll get over our hunger as we sing with glee",
+      "Till we get to heaven, together, we’ll be",
+      "",
+      "Our delight’s to give thank and glorify His name",
+      "And our small part is our voice He gave",
+      "Until we’re old and frail",
+      "Until all our hair turns gray",
+      "From our hearts we will sing with joy and grace",
+      "",
+      "Our delight’s to give thank and glorify His name",
+      "And our small part is our voice He gave",
+      "Until we’re old and frail",
+      "Until all our hair turns gray",
+      "From our hearts we will sing with joy and grace",
+      "",
+      "Our delight’s to give thank and glorify His name",
+      "And our small part is our voice He gave",
+      "Until we’re old and frail",
+      "Until all our hair turns gray",
+      "From our hearts we will sing with joy and grace",
+      "",
+      "From our hearts we will sing with joy and grace",
+      "(with joy and grace)",
+      "(With joy and grace, with joy and grace)",
+      "To sing unto the Father is our delight"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG MMC (Original Version)",
+    "dhnId": "vcJuo7DBHMKc8PT1klkV",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-08-18T09:36:52.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "MMC SONG",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

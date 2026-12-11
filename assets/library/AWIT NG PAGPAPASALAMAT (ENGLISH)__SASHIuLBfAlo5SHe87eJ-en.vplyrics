@@ -1,0 +1,98 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "AWIT NG PAGPAPASALAMAT (ENGLISH)",
+    "lines": [
+      "For You we will offer our heartfelt thanksgiving",
+      "We'll all be rejoicing and every one will sing",
+      "We will give praise forevermore",
+      "To Your holy name, our loving God",
+      "Until our lives here are no more",
+      "",
+      "From now till forever, we'll keep remembering",
+      "How Your lovingkindness for us is unceasing",
+      "Eternally, we will adore",
+      "You with love unfading evermore",
+      "Until we reach Your home, our Lord",
+      "",
+      "All the brethren are rejoicing and joyously singing",
+      "With fervor we are honoring the truth and love You bring",
+      "All the glory and praise are Yours alone our holy Father",
+      "Now and forever",
+      "",
+      "There in Your wondrous and Your perfect Paradise",
+      "Tears will no longer be flowing from our eyes",
+      "Where there's no more death eternally",
+      "All the hardships gone entirely",
+      "Delight throughout eternity",
+      "",
+      "All the brethren are rejoicing and joyously singing",
+      "With fervor we are honoring the truth and love You bring",
+      "All the glory and praise are Yours alone our holy Father",
+      "Now and forever",
+      "",
+      "All the brethren are rejoicing and joyously singing",
+      "With fervor we are honoring the truth and love You bring",
+      "All the glory and praise are Yours alone our holy Father",
+      "Now and forever",
+      "",
+      "Our holy Father",
+      "(All the brethren are rejoicing and joyously singing)",
+      "Our holy Father"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "AWIT NG PAGPAPASALAMAT",
+    "dhnId": "SASHIuLBfAlo5SHe87eJ",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-16T00:00:00.000Z",
+    "modified": "2026-08-18T09:29:05.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SONG OF THANKSGIVING",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "OH AMANG GILIW (Adaptation My Way) (PORTUGUESE)",
+    "lines": [
+      "Eu sei Tu ordenaste",
+      "que vai chegar aquele dia",
+      "Servir a Ti é lutar",
+      "pra resistir muitos prazeres",
+      "A minha confiança",
+      "é que tem Deus que me acompanha",
+      "Que o meu coração Tu sempre cuides",
+      "",
+      "Ó Pai, oro a Ti,",
+      "salva o Teu servo humilde",
+      "Livra meu coração",
+      "do laço que um outro amor traz",
+      "A minha promessa é",
+      "que vou amar somente a Ti",
+      "Meu novo coração não mudará jamais",
+      "",
+      "Que o meu sonho se realize",
+      "De alcançar a Tua cidade",
+      "E lá estar contigo, Pai,",
+      "e com Jesus que também amo",
+      "Eu cantarei e louvarei,",
+      "Ó Pai amado",
+      "",
+      "Ó Pai, oro a Ti,",
+      "salva o Teu servo humilde",
+      "Livra meu coração",
+      "do laço que um outro amor traz",
+      "A minha promessa é",
+      "que vou amar somente a Ti",
+      "Meu novo coração não mudará jamais",
+      "",
+      "Que o meu sonho se realize",
+      "De alcançar a Tua cidade",
+      "E lá estar contigo, Pai,",
+      "e com Jesus que também amo",
+      "Eu cantarei e louvarei,",
+      "Ó Pai amado",
+      "",
+      "Ó Pai amado"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "OH AMANG GILIW (Adaptation My Way)",
+    "dhnId": "KXbFXRJGw6UAiG1B9DuD",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-10-16T15:06:46.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EU PROMETO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation My Way)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

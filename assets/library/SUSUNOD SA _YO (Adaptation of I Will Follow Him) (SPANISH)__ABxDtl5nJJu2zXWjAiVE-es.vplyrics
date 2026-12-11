@@ -1,0 +1,110 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SUSUNOD SA ‘YO (Adaptation of “I Will Follow Him”) (SPANISH)",
+    "lines": [
+      "Te seguiremos",
+      "Seguiremos Tu voluntad",
+      "Guardaremos Tu doctrina",
+      "Con todo corazón y alma",
+      "Hasta el final",
+      "",
+      "Te seguiremos",
+      "Seguiremos Tus mandamientos",
+      "Te agradeceremos",
+      "Tu nombre será alabado (Será servido)",
+      "Por los elegidos",
+      "",
+      "La gloria, La gloria, La gloria",
+      "La gloria a Tu nombre",
+      "La gloria, La gloria",
+      "",
+      "Te seguiremos",
+      "Seguiremos Tu voluntad",
+      "Guardaremos Tu doctrina",
+      "Con todo corazón y alma",
+      "Hasta el final",
+      "",
+      "Te seguiremos",
+      "Seguiremos Tus mandamientos",
+      "Te agradeceremos",
+      "Tu nombre será alabado (Será servido)",
+      "Por los elegidos",
+      "",
+      "La gloria",
+      "La gloria a Tu nombre",
+      "La gloria",
+      "La gloria a Tu nombre",
+      "La gloria, La gloria, La gloria",
+      "La gloria a Tu nombre",
+      "La gloria, La gloria",
+      "La gloria a Tu nombre",
+      "La gloria, La gloria",
+      "La gloria a Tu nombre",
+      "La gloria, La gloria",
+      "",
+      "Te agradeceremos",
+      "Tu nombre será alabado (Será servido)",
+      "Por los elegidos"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SUSUNOD SA ‘YO (Adaptation of “I Will Follow Him”)",
+    "dhnId": "ABxDtl5nJJu2zXWjAiVE",
+    "language": "es",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-20T04:22:58.000Z",
+    "modified": "2026-11-22T13:45:13.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "I WILL FOLLOW YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation of “I Will Follow Him”)",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

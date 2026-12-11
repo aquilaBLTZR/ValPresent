@@ -1,0 +1,152 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA PARAISONG LIGAYA (Adaptation End Of The World)",
+    "lines": [
+      "Darating ang kawakasan",
+      "Hindi matututulan",
+      "Kapatid ating paghandaan",
+      "Sa parusa’y h’wag madamay",
+      "",
+      "Si Hesus ang Siyang pag-asa",
+      "Magliligtas sa dusa",
+      "Pasakop upang ipagsama",
+      "Sa paraisong ligaya",
+      "",
+      "Gawang kabanala’y panatilihin",
+      "Ang puso’y maging mahabagin",
+      "Pasasalamat h’wag nating limutin",
+      "Nang sa langit makarating",
+      "",
+      "Aral N’ya’y ibiging tunay",
+      "Higit sa kayamanan",
+      "Magtipon gawang kabutihan",
+      "Wakas buhay walang hanggan",
+      "",
+      "Gawang kabanala’y panatilihin",
+      "Ang puso’y maging mahabagin",
+      "Pasasalamat h’wag nating limutin",
+      "Nang sa langit makarating",
+      "",
+      "Aral N’ya’y ibiging tunay",
+      "Higit sa kayamanan",
+      "Magtipon gawang kabutihan",
+      "Wakas buhay walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "SA PARAISONG LIGAYA (Adaptation End Of The World)",
+    "dhnId": "gZFDMOma3E6RENVR0HlY",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-01-16T08:09:31.000Z",
+    "modified": "2026-08-25T12:36:42.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SA PARAISONG LIGAYA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation End Of The World)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 22,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "alternateVersions": {
+    "blackPrompter": [
+      "SA PARAISONG LIGAYA",
+      "(Adaptation End Of The World)",
+      "",
+      "I",
+      "Darating ang kawakasan",
+      "Hindi matututulan",
+      "Kapatid ating paghandaan",
+      "Sa parusa’y h’wag madamay",
+      "",
+      "II",
+      "Si Hesus ang Siyang pag-asa",
+      "Magliligtas sa dusa",
+      "Pasakop upang ipagsama",
+      "Sa paraisong ligaya",
+      "",
+      "CHORUS",
+      "Gawang kabanala’y panatilihin",
+      "Ang puso’y maging mahabagin",
+      "Pasasalamat h’wag nating limutin",
+      "Nang sa langit makarating",
+      "",
+      "POST-CHORUS",
+      "Aral N’ya’y ibiging tunay",
+      "Higit sa kayamanan",
+      "Magtipon gawang kabutihan",
+      "Wakas buhay walang hanggan",
+      "",
+      "Instrumental",
+      "",
+      "CHORUS",
+      "Gawang kabanala’y panatilihin",
+      "Ang puso’y maging mahabagin",
+      "Pasasalamat h’wag nating limutin",
+      "Nang sa langit makarating",
+      "",
+      "POST-CHORUS",
+      "Aral N’ya’y ibiging tunay",
+      "Higit sa kayamanan",
+      "Magtipon gawang kabutihan",
+      "Wakas buhay walang hanggan",
+      "",
+      "***"
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

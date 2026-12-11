@@ -1,0 +1,102 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PUPURIHIN KA NG WALANG HANGGAN",
+    "lines": [
+      "Sa t’wing sasapit ang araw naming hinihintay",
+      "Nagagalak ang puso at ngayo’y nag-aalay",
+      "Ng awit ng pagpupuri sa ‘Yo, Amang banal",
+      "Pag-ibig na wagas sa puso ay bumubukal",
+      "",
+      "Sa bawat sandali ay aming nararamdaman",
+      "Mga paglingap Mo sa ‘mi'y ‘di matutumbasan",
+      "Pagkat hindi magmamaliw ang ‘Yong katapatan",
+      "Laging paka-iibigin, pasasalamatan",
+      "",
+      "Ikaw ang aming Dios magpakailan pa man",
+      "Ang laging pupurihin, paglilingkuran",
+      "Marapat sambahin at pasalamatan",
+      "Pagkat walang hanggan ang ‘Yong kabutihan",
+      "Magpakailan-kailanman ay aawitan",
+      "Hanggang sa bayan Mo ‘don sa kalangitan",
+      "",
+      "Kahit ano pa mang hirap aming pagdaanan",
+      "Pagpipilitan na tukdin banal Mong katwiran",
+      "Hanggang langit na bayan ay aming makamtan",
+      "Mananatili sa tungkulin na sinumpaan",
+      "",
+      "Ikaw ang aming Dios magpakailan pa man",
+      "Ang laging pupurihin, paglilingkuran",
+      "Marapat sambahin at pasalamatan",
+      "Pagkat walang hanggan ang ‘Yong kabutihan",
+      "Magpakailan-kailanman ay aawitan",
+      "Hanggang sa bayan Mo ‘don sa kalangitan",
+      "",
+      "Tanging Ikaw lang, Ikaw lang, O Amang banal",
+      "Ang S’yang aming pinakamamahal",
+      "",
+      "Ikaw ang aming Dios magpakailan pa man",
+      "Ang laging pupurihin, paglilingkuran",
+      "Marapat sambahin at pasalamatan",
+      "Pagkat walang hanggan ang ‘Yong kabutihan",
+      "Magpakailan-kailanman ay aawitan",
+      "Hanggang sa bayan Mo ‘don sa kalangitan",
+      "",
+      "Pupurihin Ka ng walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PUPURIHIN KA NG WALANG HANGGAN",
+    "dhnId": "P2dWB9Gq6jzQBZKKPfjP",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2025-08-12T00:00:00.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PUPURIHIN KA NG WALANG HANGGAN",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

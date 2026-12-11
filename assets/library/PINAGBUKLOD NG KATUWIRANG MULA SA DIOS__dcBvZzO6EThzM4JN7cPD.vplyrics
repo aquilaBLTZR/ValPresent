@@ -1,0 +1,104 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PINAGBUKLOD NG KATUWIRANG MULA SA DIOS",
+    "lines": [
+      "Tinig N’yang kay tamis nang aming marinig",
+      "Binihag N’ya ang puso namin at isip",
+      "Sa tawag N’yang matimyas, damdamin ay naantig",
+      "Kami’y tumalima, buong puso at isip",
+      "",
+      "Kami’y natuto na umawit",
+      "Magpuri sa Kanyang palagi",
+      "Bagong awit, himig ngayo’y namumutawi",
+      "Sa ‘ming mga labi",
+      "",
+      "Pinagbuklod ng katuwirang mula sa Dios",
+      "Kakayahang kaloob, ipaglilingkod ng lubos",
+      "Hanggang langit awitan nating may lugod",
+      "Purihin nati’t sambahin ang ating buhay na Dios",
+      "",
+      "Awit na papuri ang nais na awitin",
+      "Mula nang makilala Ka at tanggapin",
+      "Himig ng katuwiran ang nais na marinig",
+      "Nitong kaluluwang sa tinig Mo’y nananabik",
+      "",
+      "Kami’y natuto na umawit",
+      "Magpuri sa Kanyang palagi",
+      "Bagong awit, himig ngayo’y namumutawi",
+      "Sa ‘ming mga labi",
+      "",
+      "Pinagbuklod ng katuwirang mula sa Dios",
+      "Kakayahang kaloob, ipaglilingkod ng lubos",
+      "Hanggang langit awitan nating may lugod",
+      "Purihin nati’t sambahin ang ating buhay na Dios",
+      "",
+      "Kailanma’y purihin natin S’ya",
+      "Ngalan N’ya’y awitan tuwina",
+      "",
+      "Pinagbuklod ng katuwirang mula sa Dios",
+      "Kakayahang kaloob, ipaglilingkod ng lubos",
+      "Hanggang langit awitan nating may lugod",
+      "Purihin nati’t sambahin",
+      "(Purihin nati’t sambahin)",
+      "Purihin nati’t sambahin",
+      "",
+      "Ang ating buhay na Dios",
+      "Ang ating buhay na Dios"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PINAGBUKLOD NG KATUWIRANG MULA SA DIOS",
+    "dhnId": "dcBvZzO6EThzM4JN7cPD",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-11T00:00:00.000Z",
+    "modified": "2026-02-14T09:40:24.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PINAGBUKLOD NG KATUWIRANG MULA SA DIOS",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,106 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PURIHIN NATIN S’YA",
+    "lines": [
+      "Oh anong saya ng nararamdaman",
+      "Pagkat sumapit na ang takdang",
+      "Karawan bawat sandali ay makulay",
+      "Punong-puno ng pag-asa’t buhay",
+      "",
+      "Ito ang araw na ating pagaalay",
+      "Ng pasasalamat sa Dios amang buhay",
+      "Tungkulin na magpakailanman",
+      "Papurihan ka at parangalan",
+      "",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin",
+      "Wagas na pag-ibig sa Kanya ay ialay",
+      "Nating lingkod magpakailanman",
+      "",
+      "Purihin, purihin S’ya",
+      "Purihin, purihin natin S’ya",
+      "Purihin, purihin",
+      "Purihin natin S’ya",
+      "Purihin",
+      "",
+      "Sa araw na ito ay ipagdiriwang",
+      "At pararangalan banal mong pangalan",
+      "Hirap ay hindi alintana",
+      "Pagkat sapat kapiling ang Ama",
+      "",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin",
+      "Wagas na pag-ibig sa Kanya ay ialay",
+      "Nating lingkod magpakailanman",
+      "",
+      "Tayo’y magkaisa at magsama-sama",
+      "Ibandila aral katuwiran Niya",
+      "",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin",
+      "Ahhh...",
+      "",
+      "Purihin natin siya ng masiglang awitin",
+      "Hanggang kawakasan ating luwalhatiin",
+      "Wagas na pag-ibig sa Kanya ay ialay",
+      "Nating lingkod magpakailanman",
+      "Nating lingkod magpakailanman",
+      "Nating lingkod magpakailanman"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PURIHIN NATIN S’YA",
+    "dhnId": "of3sXeo2kS04x9lijFAF",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-07T10:54:47.000Z",
+    "modified": "2026-08-07T15:36:26.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "PURIHIN NATIN S’YA",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

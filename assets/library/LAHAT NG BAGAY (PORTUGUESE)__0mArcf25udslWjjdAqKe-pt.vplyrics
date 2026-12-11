@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAHAT NG BAGAY (PORTUGUESE)",
+    "lines": [
+      "Estes dias passam tão rapidamente",
+      "E o meu ser exterior se consome",
+      "Porém eu sinto Teu amor claramente",
+      "De mim cuidaste e justificaste",
+      "",
+      "Todas as coisas são Tuas, Pai",
+      "A vida, a força e a minh’alma",
+      "E o que posso ofertar",
+      "São ações de graças",
+      "Louvores à Tua glória",
+      "",
+      "Noites sombrias que passei em minha vida",
+      "Tempestades superei com Tua ajuda",
+      "Quando se aflige este meu coração",
+      "Tu estavas lá pra segurar a minha mão",
+      "",
+      "Todas as coisas são Tuas, Pai",
+      "A vida, a força e a minh’alma",
+      "E o que posso ofertar",
+      "São ações de graças",
+      "Louvores à Tua glória",
+      "",
+      "Se estiver sozinho, sei que não consigo",
+      "Enfrentar a provação e o sofrimento",
+      "Ao desfalecer o meu corpo de pó",
+      "Direciona a minha alma, Senhor",
+      "",
+      "Todas as coisas são Tuas, Pai",
+      "A vida, a força e a minh’alma",
+      "E o que posso ofertar",
+      "São ações de graças",
+      "São ações de graças",
+      "São ações de graças",
+      "Louvores à Tua glória",
+      "",
+      "Te agradeço, Pai, À Tua glória"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "LAHAT NG BAGAY",
+    "dhnId": "0mArcf25udslWjjdAqKe",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-31T00:00:00.000Z",
+    "modified": "2026-11-09T11:53:39.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TODAS AS COISAS",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

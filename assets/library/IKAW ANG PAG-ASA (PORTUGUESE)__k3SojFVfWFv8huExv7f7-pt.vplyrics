@@ -1,0 +1,101 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IKAW ANG PAG-ASA (PORTUGUESE)",
+    "lines": [
+      "Quando a chuva e o vento forte soprar",
+      "Só o Teu santo nome, Pai, vamos clamar",
+      "Tu és nosso farol em meio à escuridão",
+      "O Teu amor sempre é a nossa proteção",
+      "",
+      "Se dissipa a escuridão pela luz que carregas",
+      "Tu és o nosso Deus, a única esperança",
+      "No que Tu podes fazer é que nós confiamos",
+      "Te serviremos enquanto ainda respirarmos",
+      "",
+      "Em cada lágrima, Tu nos traz um sorriso",
+      "Todo ansiedade e todo sofrimento",
+      "O Teu santo nome invocaremos sempre",
+      "Tu és a fortaleza, és para todo sempre",
+      "",
+      "Se dissipa a escuridão pela luz que carregas",
+      "Tu és o nosso Deus, a única esperança",
+      "No que Tu podes fazer é que nós confiamos",
+      "Te serviremos enquanto ainda respirarmos",
+      "",
+      "Mesmo quando acabar esta terra",
+      "Ainda Tu permanecerás",
+      "Na tua promessa é a esperança",
+      "Tu és o amor que permanecerás",
+      "",
+      "Se dissipa a escuridão pela luz que carregas",
+      "Tu és o nosso Deus, a única esperança",
+      "No que Tu podes fazer é que nós confiamos",
+      "Te serviremos enquanto ainda respirarmos",
+      "",
+      "Na dir ou no conforto, ainda és o Pai",
+      "Na tristeza ou agonia, Tu és a confiança",
+      "Em toda nossa vida, nenhum outro haverá",
+      "Sempre Pai tu és a esperança"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "IKAW ANG PAG-ASA",
+    "dhnId": "k3SojFVfWFv8huExv7f7",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-06T04:21:37.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "TU ÉS A ESPERANÇA",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

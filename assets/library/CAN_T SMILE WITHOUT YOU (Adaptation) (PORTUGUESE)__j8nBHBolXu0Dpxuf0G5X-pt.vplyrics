@@ -1,0 +1,111 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "CAN'T SMILE WITHOUT YOU (Adaptation) (PORTUGUESE)",
+    "lines": [
+      "Jesus, não consigo viver sem Ti",
+      "Não aguento ficar sem Ti",
+      "Não dá pra cantar não dá pra sorrir",
+      "Parece difícil Tua vontade seguir",
+      "",
+      "Ouça minha oração",
+      "Segura o meu coração",
+      "Vem me apoiar na minha batalha",
+      "Sem Ti não dá pra continuar",
+      "",
+      "Tu vens a mim quando estou só",
+      "E esperança não tenho",
+      "És Salvador querido eu acredito",
+      "Tu estás perto estás ao meu lado",
+      "",
+      "Meu Jesus, não consigo viver sem Ti",
+      "Não aguento ficar sem Ti",
+      "Não dá pra cantar não dá pra sorrir,",
+      "Parece difícil Tua vontade seguir",
+      "",
+      "Ouça minha oração",
+      "Segura o meu coração",
+      "Vem me apoiar na minha batalha",
+      "Sem Ti não dá",
+      "",
+      "Meu coração diz",
+      "Que leva tempo pra gente ser feliz",
+      "Mesmo estando difícil",
+      "Ele não vai me abandonar",
+      "",
+      "Meu Jesus, não consigo viver sem Ti",
+      "Não aguento ficar sem Ti",
+      "Não dá pra cantar não dá pra sorrir,",
+      "Parece difícil Tua vontade seguir",
+      "",
+      "Ouça minha oração",
+      "Segura o meu coração",
+      "Vem me apoiar na minha batalha",
+      "Sem Ti não dá pra continuar"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "CAN'T SMILE WITHOUT YOU (Adaptation)",
+    "dhnId": "j8nBHBolXu0Dpxuf0G5X",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-06-06T05:48:04.000Z",
+    "modified": "2026-11-04T15:47:49.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "NÃO CONSIGO VIVER SEM TI",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "(Adaptation)",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 3,
+        "text": "Lyrics by Bro. Eli Soriano",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

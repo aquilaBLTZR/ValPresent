@@ -1,0 +1,118 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MAGPAKAILAN PA MAN (Tiwala Ng Puso Ay Ikaw) (PORTUGUESE)",
+    "lines": [
+      "Quando a tristeza chega no meu coração",
+      "E em minha mente entra a preocupação",
+      "Eu temo que ao acordar",
+      "e novamente despertar",
+      "E por perto não estar quando Te procurar",
+      "",
+      "Sem Ti não há nenhum motivo pra viver",
+      "Tu és a luz da minha vida, meu resplandecer",
+      "Pois sem a Tua direção,",
+      "caminharei na escuridão",
+      "Te dou agora e sempre,",
+      "ó Pai, adoração",
+      "",
+      "Eternamente, Pai",
+      "A minha confiança é em Ti",
+      "E pronto vou estar",
+      "Eu creio que Tu vais me ajudar",
+      "Se me deixares, sei",
+      "que nada consigo fazer",
+      "Porque está em Teu poder",
+      "o meu destino e o meu ser",
+      "",
+      "Sem Ti não há nenhum motivo pra viver",
+      "Tu és a luz da minha vida, meu resplandecer",
+      "Pois sem a Tua direção,",
+      "caminharei na escuridão",
+      "Te dou agora e sempre,",
+      "ó Pai, adoração",
+      "",
+      "Eternamente, Pai",
+      "A minha confiança é em Ti",
+      "E pronto vou estar",
+      "Eu creio que Tu vais me ajudar",
+      "Se me deixares, sei",
+      "que nada consigo fazer",
+      "Porque está em Teu poder",
+      "o meu destino e o meu ser",
+      "",
+      "No Paraíso eu quero estar",
+      "E oro que não vás me rejeitar",
+      "",
+      "Eternamente, Pai",
+      "A minha confiança é em Ti",
+      "E pronto vou estar",
+      "Eu creio que Tu vais me ajudar",
+      "Se me deixares, sei",
+      "que nada consigo fazer",
+      "Porque está em Teu poder",
+      "o meu destino e o meu ser",
+      "",
+      "Porque está em Teu poder o meu destino e o meu ser"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "MAGPAKAILAN PA MAN (Tiwala Ng Puso Ay Ikaw)",
+    "dhnId": "ad8Tmn5H1l2u56PP8Qts",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-08-12T00:00:00.000Z",
+    "modified": "2026-12-09T14:25:26.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ETERNAMENTE, PAI",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

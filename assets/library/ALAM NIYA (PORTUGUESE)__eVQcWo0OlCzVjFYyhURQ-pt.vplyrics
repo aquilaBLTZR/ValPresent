@@ -1,0 +1,120 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALAM NIYA (PORTUGUESE)",
+    "lines": [
+      "Se o coração não consegue evitar",
+      "Que tristezas e dor",
+      "venham te visitar",
+      "Só precisa se lembrar do Pai",
+      "que é cheio de amor",
+      "Ele olha por você seja aonde for",
+      "",
+      "Não ande ansiosa por coisa alguma",
+      "Busque ao Pai e apresenta",
+      "o seu pedido",
+      "Adore, louve e agradeça",
+      "Ele guardará o seu",
+      "coração e pensamento",
+      "",
+      "Não deixe a tristeza te desanimar",
+      "A esperança que há em você",
+      "se esforce em guardar",
+      "Na pura doutrina",
+      "firmeza deve ter",
+      "Pois o grandioso Deus",
+      "sempre vai te socorrer",
+      "",
+      "Não ande ansiosa por coisa alguma",
+      "Busque ao Pai e apresenta",
+      "o seu pedido",
+      "Adore, louve e agradeça",
+      "Ele guardará o seu",
+      "coração e pensamento",
+      "",
+      "Se a Ele entregar Ele que vai cuidar",
+      "Da ansiedade em ti, Nele se agarre",
+      "Se você se enfraquecer,",
+      "se você se preocupar",
+      "Cada lágrima que",
+      "cai de ti, Ele Sabe",
+      "",
+      "Não ande ansiosa por coisa alguma",
+      "Busque ao Pai e apresenta",
+      "o seu pedido",
+      "Adore, louve e agradeça",
+      "Ele guardará o seu",
+      "coração...",
+      "",
+      "Não ande ansiosa por coisa alguma",
+      "Busque ao Pai e apresenta",
+      "o seu pedido",
+      "Adore, louve e agradeça",
+      "Ele guardará o seu",
+      "coração e pensamento",
+      "",
+      "Deus é tão amoroso,",
+      "pois Ele é amor",
+      "Mesmo se não disser Ele já sabe.."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "ALAM NIYA",
+    "dhnId": "eVQcWo0OlCzVjFYyhURQ",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-19T00:00:00.000Z",
+    "modified": "2026-11-06T03:23:01.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "ELE SABE",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

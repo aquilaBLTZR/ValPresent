@@ -1,0 +1,116 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PRAY TO HIM (PORTUGUESE)",
+    "lines": [
+      "Quando vêm tribulações",
+      "E mergulhas em aflições",
+      "Se cometes transgressão",
+      "E te condena o teu coração",
+      "Irmão, se lembre do Deus de amor",
+      "Maior que tudo é o Criador",
+      "Toda tua preocupação",
+      "Sobre Ele lance em oração",
+      "",
+      "Mesmo ao sofrer e ao chorar",
+      "Basta Nele sempre confiar",
+      "Por que, irmão, se preocupar?",
+      "Tudo a Deus vamos entregar",
+      "Não vamos nos desesperar",
+      "Persevere sem desanimar",
+      "Pois Ele não vai nos deixar",
+      "Jurou jamais nos abandonar",
+      "",
+      "Se está pra baixo e se sente mal",
+      "Como se não houvesse esperança",
+      "Se a dor está te destruindo",
+      "Como se fosse difícil até respirar",
+      "Irmão, olha pra cima, pra Deus no alto",
+      "Ele responderá e mandará resposta",
+      "Peça e busque, e acharás",
+      "Ele guardará seu coração e mente",
+      "",
+      "Ore a Ele, ore por mim",
+      "Diante de Deus vamos nos ajoelhar",
+      "Ore a Ele, orarei por ti",
+      "Em toda provação Ele nos conduzirá",
+      "Se sente que está prestes a cair",
+      "Se apoie em Deus e ficará firme",
+      "Podemos confiar no nosso Deus no céu",
+      "Porque infinito é Seu amor",
+      "",
+      "Pray to Him, pray for me",
+      "Before our God let’s bend our knees",
+      "Pray to Him, I’ll pray for you",
+      "In all trials He’ll get us through",
+      "Não vamos nos desesperar",
+      "Persevere sem desanimar",
+      "Pois Ele não vai nos deixar",
+      "Jorou jamais nos abandonar",
+      "",
+      "To Father God, we can run to",
+      "He’s a refuge for me and you",
+      "Debaixo das asas nos acolhera",
+      "Em Seu nome nos guardará"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PRAY TO HIM",
+    "dhnId": "ag2ciQn6jlQRc958kk4O",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-11-24T12:23:33.000Z",
+    "modified": "2026-11-24T13:17:29.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "SOBRE ELE LANCE EM ORAÇÃO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 38,
+        "text": "Instrumental",
+        "type": "section marker"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

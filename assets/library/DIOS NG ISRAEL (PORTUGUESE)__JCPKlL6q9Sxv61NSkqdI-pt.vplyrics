@@ -1,0 +1,103 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "DIOS NG ISRAEL (PORTUGUESE)",
+    "lines": [
+      "É sempre a Ti, ó nosso Pai a quem louvaremos",
+      "Tua majestade para sempre adoraremos",
+      "",
+      "Oh Deus de Israel",
+      "Nosso Deus no oriente",
+      "E até o ocidente",
+      "Tua salvação está",
+      "Oferecemos graças",
+      "Por Teu grandioso nome",
+      "Por toda a Tua bondade Que nunca acabará",
+      "",
+      "É incomparável o Teu amor",
+      "Oh santo Pai nosso Senhor",
+      "Nos adquiriste e Te agradaste",
+      "De nós, servos humildes",
+      "",
+      "Nós cantaremos juntos",
+      "Para o Teu nome santo",
+      "Aqui e lá nos céus",
+      "Para sempre ao nosso Deus",
+      "Nós vamos adorar",
+      "Toda a Tua grandeza",
+      "Enquanto temos vida aqui",
+      "E até que acabe",
+      "",
+      "É incomparável o Teu amor",
+      "Oh santo Pai nosso Senhor",
+      "Nos adquiriste e Te agradaste",
+      "De nós, servos humildes",
+      "",
+      "Oh Deus de Israel",
+      "Nosso Deus no oriente",
+      "E até o ocidente",
+      "Tua salvação está",
+      "Oferecemos graças",
+      "Por Teu grandioso nome",
+      "Por toda a Tua bondade Que nunca acabará",
+      "",
+      "Por toda a Tua bondade Que nunca acabará",
+      "Oh Deus de Israel, o nosso Deus",
+      "Eternamente"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "DIOS NG ISRAEL",
+    "dhnId": "JCPKlL6q9Sxv61NSkqdI",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-01-01T00:00:00.000Z",
+    "modified": "2026-11-06T04:02:57.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "DEUS DE ISRAEL",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

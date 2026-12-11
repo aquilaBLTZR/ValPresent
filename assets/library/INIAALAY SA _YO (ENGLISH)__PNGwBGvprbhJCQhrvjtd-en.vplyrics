@@ -1,0 +1,115 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "INIAALAY SA ‘YO (ENGLISH)",
+    "lines": [
+      "As we gather together once again",
+      "Teardrops falling from our eyes begin",
+      "Repenting for our every fault and sin",
+      "We pray that we may still be forgiven",
+      "",
+      "Unto You we’re offering",
+      "A sincere song of praise and our thanksgiving",
+      "O Father dear, we offer You",
+      "Our strength and might and our whole lives too",
+      "We thank You for Your gift, O Lord",
+      "That we can’t express with our words",
+      "",
+      "And with Your help, we’ll rise with renewed might",
+      "To carry on in fighting the good fight",
+      "Though many years may pass in our lives",
+      "We will defend Your righteousness each time",
+      "",
+      "Unto You we’re offering",
+      "A sincere song of praise and our thanksgiving",
+      "O Father dear, we offer You",
+      "Our strength and might and our whole lives too",
+      "We thank You for Your gift, O Lord",
+      "That we can’t express with our words",
+      "",
+      "Because You, our Father God",
+      "Are the hope of our hearts",
+      "Always grant us mercy from above",
+      "",
+      "Unto You we’re offering",
+      "A sincere song of praise and our thanksgiving",
+      "O Father dear, we offer You",
+      "Our strength and might and our whole lives too",
+      "We thank You for Your gift, O Lord",
+      "That we can’t express with our words",
+      "",
+      "Unto You we’re offering",
+      "A sincere song of praise and our thanksgiving",
+      "O Father dear, we offer You",
+      "Our strength and might and our whole lives too",
+      "We thank You for Your gift, O Lord",
+      "That we can’t express with our words",
+      "",
+      "O Father dear, we offer You (Because You, our Father God)",
+      "Our strength and might and our whole lives too (Are the hope of our hearts)",
+      "We thank You for Your gift, O Lord (Always grant us mercy from)",
+      "That we can’t express with our words (Above)",
+      "",
+      "We give thanks for Your gift to us, O God"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "INIAALAY SA ‘YO",
+    "dhnId": "PNGwBGvprbhJCQhrvjtd",
+    "language": "en",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-11-05T00:00:00.000Z",
+    "modified": "2026-11-11T03:59:32.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "WE ARE OFFERING TO YOU",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Bro. Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

@@ -1,0 +1,107 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PANGAKO KO (PORTUGUESE)",
+    "lines": [
+      "Meu coração só aprendeu a se humilhar",
+      "Quando eu Te conheci, ó meu amor",
+      "Minh’alma foi moldada pela Tua justiça",
+      "Assim alcancei Teu cuidado, Senhor",
+      "",
+      "A Ti ó Pai, que és o único,",
+      "eu prometo",
+      "Que sempre Te adorarei de coração",
+      "A alegria não acabará ao Teu lado",
+      "Não me abandones é a minha oração",
+      "",
+      "Agora o meu desejo é poder Te ver",
+      "A beleza da Tua face quero contemplar",
+      "Por favor, me ajude em todo meu sofrer",
+      "Salve-me da minha miséria",
+      "",
+      "A Ti ó Pai, que és o único,",
+      "eu prometo",
+      "Que sempre Te adorarei de coração",
+      "A alegria não acabará ao Teu lado",
+      "Não me abandones é a minha oração",
+      "",
+      "Ó meu Pai",
+      "tenha compaixão, cuida de mim",
+      "Conte as minhas lágrimas",
+      "e troque-as por alegria",
+      "",
+      "A Ti ó Pai, que és o único,",
+      "eu prometo",
+      "Que sempre Te adorarei de coração",
+      "A alegria não acabará ao Teu lado",
+      "Não me abandones é a minha oração",
+      "",
+      "A Ti ó Pai, que és o único,",
+      "eu prometo",
+      "Que sempre Te adorarei de coração",
+      "A alegria não acabará ao Teu lado",
+      "Não me abandones é a minha oração",
+      "",
+      "Não me abandones é a minha oração"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "PANGAKO KO",
+    "dhnId": "Y9Hv1H9Ucl7CpY4akgpw",
+    "language": "pt",
+    "prompterStyle": "default_bg_style",
+    "created": "2026-02-06T10:52:44.000Z",
+    "modified": "2026-11-11T03:41:56.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "EU PROMETO",
+        "type": "header (title/credit)"
+      },
+      {
+        "line": 2,
+        "text": "Composed by Kuya Daniel Razon",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}

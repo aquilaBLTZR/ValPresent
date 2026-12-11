@@ -1,0 +1,105 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HIMNO #035 - OH AMANG WALANG KAPANTAY",
+    "lines": [
+      "OH AMANG WALANG KAPANTAY",
+      "",
+      "Oh Amang walang kapantay",
+      "Na Siyang Manlalalang",
+      "Kaluluwa nami’t buhay",
+      "Ikaw ang nagtatangan",
+      "",
+      "Kaya si Kristong pag-ibig",
+      "Sinugo Mo sa daigdig",
+      "Sa sala nami’y panlinis",
+      "Tutubos sa ligalig",
+      "",
+      "Ligalig ng sanlibutan",
+      "Lagi sa kalayawan",
+      "Mahirap at mayayaman",
+      "Marunong mga mangmang",
+      "",
+      "Kaya tao mag-isip ka",
+      "Samantalang may oras pa",
+      "Upang tayo’y iligtas N’ya",
+      "Sa lagim ng parusa",
+      "",
+      "Ang Salita ng Dios Ilaw",
+      "Tanglaw sa kadiliman",
+      "Alalay sa kahinaan",
+      "Sa ‘ting lupang katawan",
+      "",
+      "Kaya kami nananalig",
+      "Na kami ay mabibihis",
+      "Sa salang lumiligalig",
+      "Narito sa paligid",
+      "",
+      "Walang hapis, walang lungkot",
+      "Sa Bayang maalindog",
+      "Pawang aliw, pawang lugod",
+      "Na hindi matatapos",
+      "",
+      "Kamataya’y napawi na",
+      "Hirap dusa at balisa",
+      "Bagabag na bumabakla",
+      "Ligayang walang hangga",
+      "",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "DHN PROMPTER",
+    "location": "DHN Prompter (dhnprompter.web.app)",
+    "indexTitle": "HIMNO #035 - OH AMANG WALANG KAPANTAY",
+    "dhnId": "enEPtKBsE6HzexM6vc7n",
+    "language": "main",
+    "prompterStyle": "default_bg_style",
+    "created": "2025-10-21T00:00:00.000Z",
+    "modified": "2026-08-10T13:26:21.000Z"
+  },
+  "markerAudit": {
+    "removed": [
+      {
+        "line": 1,
+        "text": "HIMNO #35",
+        "type": "header (title/credit)"
+      }
+    ]
+  },
+  "exportedAt": "2026-12-11T15:35:39.182Z"
+}
