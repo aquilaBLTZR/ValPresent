@@ -1,7 +1,7 @@
-import fs from 'fs';import {connect,isMain,isOut,isChroma,sleep,rec,saveResults,targets} from './bt.mjs';import {DIR,REPO} from './bt.mjs';
+import fs from 'fs';import {connect,isMain,isOut,sleep,rec,saveResults,targets} from './bt.mjs';import {DIR,REPO} from './bt.mjs';
 const SONGS=['LAHAT NG BAGAY','HIMNO #000 - DOXOLOGIA','MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain)'];
 let m=await connect(isMain);
-const closeOuts=async()=>{for(const t of (await targets()).filter(t=>t.type==='page'&&(isOut(t.url)||isChroma(t.url)))){const c=await connect(u=>u===t.url);await c.ev('setTimeout(()=>window.close(),20);1');c.close()}await sleep(1000)};
+const closeOuts=async()=>{for(const t of (await targets()).filter(t=>t.type==='page'&&isOut(t.url))){const c=await connect(u=>u===t.url);await c.ev('setTimeout(()=>window.close(),20);1');c.close()}await sleep(1000)};
 await closeOuts();
 await m.ev(fs.readFileSync(DIR+'/setup.js','utf8'));await m.ev(fs.readFileSync(DIR+'/mkvid.js','utf8'));
 await m.ev(`__bt.load(${JSON.stringify(SONGS)})`);m.logs.length=0;
@@ -30,10 +30,10 @@ v=await vj();rec('D4','Add a corrupted MP4',r.ok===false&&okv(v),JSON.stringify(
 // D5 text file renamed to .mp4 / zero-byte
 r=await m.ev(`(async()=>{let a=await handleVJFile(new File(['hello'],'NOTES.mp4',{type:'video/mp4'}));let t1=$('#toast').textContent;let b=await handleVJFile(new File([],'EMPTY.mp4',{type:'video/mp4'}));return {a,b,t1,t2:$('#toast').textContent,n:S.vjLoops.length}})()`);
 rec('D5','Add a renamed text file and a 0-byte .mp4',r.a===false&&r.b===false,JSON.stringify(r));
-// D6 fill to 10 then add 11th
+// D6 fill to 50 (1.4.1 limit) then add a 51st; afterwards back to 10 loops for the checks below
 for(let i=0;i<8;i++)await m.ev(`__addLoop('FILL${i}.mp4','#${(i+2)}${i}${i}')`);
-r=await m.ev(`(async()=>{let ok=await __addLoop('ELEVEN.mp4','#fff');return {ok,n:S.vjLoops.length,toast:$('#toast').textContent}})()`);
-rec('D6','Add an 11th loop',r.ok===false&&r.n===10,JSON.stringify(r));
+r=await m.ev(`(async()=>{let b=await __mkvid('#345',500);while(S.vjLoops.length<50){if(!await handleVJFile(new File([b],'FILL '+(S.vjLoops.length+1)+'.mp4',{type:'video/mp4'}),'SINGLE LOOPS',true,false))break}let n50=S.vjLoops.length,ok=await __addLoop('FIFTY-ONE.mp4','#fff');let r={ok,n50,n:S.vjLoops.length,toast:$('#toast').textContent};S.vjLoops=S.vjLoops.slice(0,10);if(S.liveLoop>10)stopVJPlayback();renderLoops();save();return r})()`);
+rec('D6','Add a 51st loop (a song holds 50)',r.ok===false&&r.n50===50&&r.n===50,JSON.stringify(r));
 // D7 per-song loops: switch songs and back
 await m.key('4');await sleep(1200);const loopIdSong0=await m.ev('activeVJId()');
 await m.clickSel('#songs .song[data-song-index="1"]');await sleep(1500);

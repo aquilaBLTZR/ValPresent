@@ -1,13 +1,21 @@
-const { app, BrowserWindow, dialog } = require("electron");
+const { app, BrowserWindow, dialog, ipcMain, clipboard } = require("electron");
 const path = require("node:path");
+const { execFile } = require("node:child_process");
+const { createOverlayServer } = require("./overlay-server.cjs");
 
 const APP_ID = "com.valpresent.desktop";
 const INDEX_FILE = path.join(__dirname, "..", "index.html");
 let splashWindow;
 let mainWindow;
 let allowMainClose = false;
+let overlay = null;
 
 app.setAppUserModelId(APP_ID);
+
+// Keep drawing a window that another window covers completely. Chromium on Windows otherwise treats it as hidden:
+// VJ loops pause and lyric changes are not drawn, so an output captured in OBS behind the operator's window
+// (or an output on the same screen as the main window) would freeze.
+app.commandLine.appendSwitch("disable-features", "CalculateNativeWinOcclusion");
 
 // Only one copy may run. A second copy cannot open the saved playlist and VJ videos
 // (they are locked by the first one), so it would start empty. Bring the running one forward instead.
@@ -20,6 +28,26 @@ if (!isPrimaryInstance) {
     if (mainWindow.isMinimized()) mainWindow.restore();
     mainWindow.show();
     mainWindow.focus();
+  });
+}
+
+// VPresenter 1.3 and older have no lock, so the check above cannot see them. Look for their
+// program by name ("VPresenter 1.3.exe", ...). Installers ("...Setup.exe") do not match.
+function findOlderVPresenter() {
+  if (process.platform !== "win32") return Promise.resolve(null);
+  const own = path.basename(process.execPath).toLowerCase();
+  const tasklist = path.join(process.env.SystemRoot || "C:\\Windows", "System32", "tasklist.exe");
+  return new Promise(resolve => {
+    execFile(tasklist, ["/FO", "CSV", "/NH"], { windowsHide: true, timeout: 5000 }, (error, stdout) => {
+      if (error) return resolve(null);
+      for (const line of String(stdout).split(/\r?\n/)) {
+        const name = (line.match(/^"([^"]+)"/) || [])[1];
+        if (name && name.toLowerCase() !== own && /^(vpresenter|valpresent)( [\d.]+)?\.exe$/i.test(name)) {
+          return resolve(name.replace(/\.exe$/i, ""));
+        }
+      }
+      resolve(null);
+    });
   });
 }
 
@@ -60,7 +88,8 @@ function createMainWindow() {
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false,
-      sandbox: true
+      sandbox: true,
+      preload: path.join(__dirname, "preload.cjs")
     }
   });
 
@@ -71,9 +100,16 @@ function createMainWindow() {
   });
   mainWindow.loadFile(INDEX_FILE);
 
-  // Closing the main window also closes Project Output / Chroma Output. Ask first while one is open.
+  // Closing the main window also closes Project Output and stops the lyrics overlay in OBS / vMix.
+  // Ask first while an output window is open or an overlay is connected.
   mainWindow.on("close", event => {
-    if (allowMainClose || !outputWindowsOpen()) return;
+    if (allowMainClose) return;
+    const windowOpen = outputWindowsOpen();
+    const overlays = overlay ? overlay.clientCount() : 0;
+    if (!windowOpen && !overlays) return;
+    const detail = [];
+    if (windowOpen) detail.push("Closing VPresenter also closes the Project Output window, and the screen will go dark.");
+    if (overlays) detail.push("The lyrics overlay in OBS / vMix (" + overlays + " connected) will stop showing lyrics.");
     const choice = dialog.showMessageBoxSync(mainWindow, {
       type: "warning",
       buttons: ["Keep VPresenter open", "Close VPresenter"],
@@ -81,8 +117,8 @@ function createMainWindow() {
       cancelId: 0,
       noLink: true,
       title: "VPresenter",
-      message: "An output window is still open.",
-      detail: "Closing VPresenter also closes the Project Output / Chroma Output, and the screen will go dark."
+      message: windowOpen ? "An output window is still open." : "The lyrics overlay is still in use.",
+      detail: detail.join("\n")
     });
     if (choice === 0) event.preventDefault();
   });
@@ -90,15 +126,15 @@ function createMainWindow() {
   mainWindow.on("session-end", () => { allowMainClose = true; });
   mainWindow.on("closed", () => { mainWindow = null; });
 
-  // Allow the app's two local output windows as native Electron windows.
+  // Allow the app's local Project Output window as a native Electron window.
+  // (The lyrics overlay for OBS / vMix is not a window: see electron/overlay-server.cjs.)
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
     try {
       const target = new URL(url);
       const isLocalApp = target.protocol === "file:";
       const isProjectOutput = target.searchParams.get("output") === "1";
-      const isChromaOutput = target.searchParams.get("chroma") === "1";
 
-      if (isLocalApp && (isProjectOutput || isChromaOutput)) {
+      if (isLocalApp && isProjectOutput) {
         return {
           action: "allow",
           overrideBrowserWindowOptions: {
@@ -150,7 +186,39 @@ app.on("render-process-gone", (event, contents, details) => {
 });
 
 if (isPrimaryInstance) {
-  app.whenReady().then(() => {
+  // Started before "ready" so the process check runs while Electron is still starting up.
+  const olderCheck = findOlderVPresenter();
+  app.whenReady().then(async () => {
+    const older = await olderCheck;
+    if (older) {
+      dialog.showMessageBoxSync({
+        type: "warning",
+        buttons: ["OK"],
+        noLink: true,
+        title: "VPresenter",
+        message: older + " is already open.",
+        detail: "Only one VPresenter can run at a time. Use the one that is open, or close it and then open VPresenter again."
+      });
+      app.quit();
+      return;
+    }
+    // Lyrics overlay for OBS / vMix. Started with the app so a source in OBS connects without opening anything.
+    // --vp-overlay-port=N picks another port (the break tests use their own).
+    overlay = createOverlayServer({
+      indexFile: INDEX_FILE,
+      settingsFile: path.join(app.getPath("userData"), "overlay.json"),
+      port: Number(app.commandLine.getSwitchValue("vp-overlay-port")) || 0,
+      onStatus: status => {
+        if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("overlay:status", status);
+      }
+    });
+    const fromMainWindow = event => mainWindow && !mainWindow.isDestroyed() && event.sender === mainWindow.webContents;
+    ipcMain.on("overlay:publish", (event, message) => { if (fromMainWindow(event)) overlay.publish(message); });
+    ipcMain.handle("overlay:status", () => overlay.status());
+    ipcMain.handle("overlay:set-lan", (event, on) => fromMainWindow(event) ? overlay.setLan(on === true) : overlay.status());
+    ipcMain.handle("vp:copy-text", (event, text) => { if (fromMainWindow(event)) clipboard.writeText(String(text).slice(0, 1000)); });
+    overlay.start();
+
     createSplashWindow();
     createMainWindow();
 
@@ -159,6 +227,8 @@ if (isPrimaryInstance) {
     });
   });
 }
+
+app.on("will-quit", () => { if (overlay) overlay.close(); });
 
 app.on("window-all-closed", () => {
   if (process.platform !== "darwin") app.quit();

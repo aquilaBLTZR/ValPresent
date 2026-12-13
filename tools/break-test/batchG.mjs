@@ -1,9 +1,9 @@
-import fs from 'fs';import {connect,isMain,isOut,isChroma,sleep,rec,saveResults,targets} from './bt.mjs';import {DIR,REPO} from './bt.mjs';
+import fs from 'fs';import {execFileSync} from 'child_process';import {connect,isMain,isOut,sleep,rec,saveResults,targets} from './bt.mjs';import {DIR,REPO} from './bt.mjs';
 const SONGS=['LAHAT NG BAGAY','HIMNO #000 - DOXOLOGIA','MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain)'];
 let m=await connect(isMain);
 const setup=async()=>{await m.ev(fs.readFileSync(DIR+'/setup.js','utf8'))};
 const fresh=async()=>{await setup();await m.ev(`__bt.load(${JSON.stringify(SONGS)})`);m.logs.length=0;await sleep(300)};
-const closeOuts=async()=>{for(const t of (await targets()).filter(t=>t.type==='page'&&(isOut(t.url)||isChroma(t.url)))){const c=await connect(u=>u===t.url);await c.ev('setTimeout(()=>window.close(),20);1');c.close()}await sleep(1000)};
+const closeOuts=async()=>{for(const t of (await targets()).filter(t=>t.type==='page'&&isOut(t.url))){const c=await connect(u=>u===t.url);await c.ev('setTimeout(()=>window.close(),20);1');c.close()}await sleep(1000)};
 const st=()=>m.ev('__bt.state()');
 const editSong=async(idx,fn)=>{await m.ev(`openSongEditor(${idx})`);await sleep(150);await m.ev(`(()=>{let t=$('#lyrics');let L=t.value.split('\\n');(${fn})(L);t.value=L.join('\\n')})()`);await m.ev(`$('#save').click()`);await sleep(900)};
 await closeOuts();await fresh();
@@ -25,7 +25,7 @@ else rec('G3','Repeated chorus line',null,'song has no repeated line');
 s=await st();const g4=[s.live,s.text];await editSong(1,`L=>{L.splice(0,0,L[0])}`);s=await st();
 rec('G4','Edit a different song while one is live',s.live===g4[0]&&s.text===g4[1],JSON.stringify({live:s.live}));
 // G5 style survives restart unchanged (cleanStyle must not alter valid user settings)
-const custom={font:'Cinzel',bold:false,italic:true,shadow:true,shadowStrength:17,shadowColor:'#102030',glow:true,glowStrength:22,glowColor:'#aabbcc',outlineSize:4,outlineColor:'#ff0000',gradient:true,color:'#ffdf59',colorEnd:'#526bff',in:'POP',movement:'ZOOM OUT',out:'BLUR',reveal:'FULL',inDur:1200,movDur:2500,outDur:0,x:-33,y:27,size:185};
+const custom={font:'Cinzel',bold:false,italic:true,shadow:true,shadowStrength:17,shadowColor:'#102030',glow:true,glowStrength:22,glowColor:'#aabbcc',outlineSize:4,outlineColor:'#ff0000',gradient:true,color:'#ffdf59',colorEnd:'#526bff',in:'POP',movement:'ZOOM OUT',out:'BLUR DESCEND',reveal:'FULL',revealIn:'CHARACTER',revealOut:'WORD',inDur:1200,movDur:2500,outDur:0,x:-33,y:27,size:185};
 await m.ev(`Object.assign(S.style,${JSON.stringify(custom)});applyStyle();save()`);
 await m.call('Page.reload');await sleep(4500);await setup();
 const got=await m.ev('JSON.stringify(S.style)');const diff=Object.keys(custom).filter(k=>JSON.parse(got)[k]!==custom[k]);
@@ -49,7 +49,16 @@ for(let i=0;i<3;i++){await m.key('ArrowDown');await sleep(450)}
 const beforeCrash=await st();
 o.call('Page.crash');await sleep(9000);m.close();o.close();
 m=await connect(isMain);await setup();o=await connect(isOut);await sleep(2500);
-s=await st();const os=await o.ev(`({text:$('#outputText').textContent,op:getComputedStyle($('#outputText')).opacity,vj:activeVJId(),playing:!activeVJLayer().paused})`);
+s=await st();let os;for(let i=0;i<16;i++){os=await o.ev(`(()=>{const v=activeVJLayer();return {text:$('#outputText').textContent,op:getComputedStyle($('#outputText')).opacity,vj:activeVJId(),playing:!!v&&!v.paused,ready:v?v.readyState:-1,waitedMs:${i*500}}})()`);if(os.playing)break;await sleep(500)}
 const conn=await m.ev(`document.body.classList.contains('output-connected')`);
-rec('G7','Renderer crash: main and output reload and resume the same lyric and loop',s.text===beforeCrash.text&&os.text===s.text&&os.op==='1'&&os.playing&&!!os.vj&&conn,JSON.stringify({before:beforeCrash.text.slice(0,25),main:s.text.slice(0,25),out:os.text.slice(0,25),outOp:os.op,vj:!!os.vj,playing:os.playing,mainKnowsOutput:conn}));
+rec('G7','Renderer crash: main and output reload and resume the same lyric and loop',s.text===beforeCrash.text&&os.text===s.text&&os.op==='1'&&os.playing&&!!os.vj&&conn,JSON.stringify({before:beforeCrash.text.slice(0,25),main:s.text.slice(0,25),out:os.text.slice(0,25),outOp:os.op,vj:!!os.vj,playing:os.playing,ready:os.ready,waitedMs:os.waitedMs,mainKnowsOutput:conn}));
+// G8 an output completely covered by another window (e.g. Project Output captured in OBS while the operator's window
+// is on top of it, or a single-screen setup) must keep playing the loop and follow lyric changes.
+const coverPs=(...a)=>execFileSync('powershell',['-NoProfile','-ExecutionPolicy','Bypass','-File',DIR+'/cover.ps1',...a],{encoding:'utf8'}).trim();
+const rOut=coverPs('-Title','VPresent Project Output','-Mode','cover');await sleep(2500);
+const cprobe=`(()=>{const v=typeof activeVJLayer==='function'?activeVJLayer():null;return {vis:document.visibilityState,frames:v?v.getVideoPlaybackQuality().totalVideoFrames:null,paused:v?v.paused:null,text:$('#outputText').textContent,op:getComputedStyle($('#outputText')).opacity}})()`;
+const g8a=await o.ev(cprobe);await m.key('ArrowDown');await sleep(2500);
+s=await st();const g8b=await o.ev(cprobe);
+coverPs('-Title','VPresent Project Output','-Mode','restore','-Rect',rOut);
+rec('G8','Output completely covered by another window keeps playing and follows lyric changes',g8b.paused===false&&g8b.frames>g8a.frames&&g8b.text===s.text&&g8b.op==='1'&&s.badge==='ON OUTPUT',JSON.stringify({outVis:g8b.vis,loopPaused:g8b.paused,framesShown:g8b.frames-g8a.frames,badge:s.badge,main:s.text.slice(0,25),out:g8b.text.slice(0,25),outOp:g8b.op}));
 saveResults('resG.json');m.close();o.close();

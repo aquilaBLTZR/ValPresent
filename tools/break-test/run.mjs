@@ -1,5 +1,5 @@
 // Runs the VPresenter break tests against a throw-away profile.
-// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G]
+// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G H O]
 // The app is started with --user-data-dir=tools/break-test/.profile, so real playlists and VJ loops are never touched.
 import { spawn } from 'child_process';
 import fs from 'fs';
@@ -9,23 +9,27 @@ import { fileURLToPath } from 'url';
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(DIR, '..', '..');
 const PROFILE = path.join(DIR, '.profile');
+// Windows open on a non-primary screen and never take focus (see second-screen.cjs).
+const SECOND_SCREEN = ['-r', path.join(DIR, 'second-screen.cjs')];
 const PORT = '9333';
+// The app's lyrics overlay listens here during the tests (not the default 7350, which a running VPresenter may use).
+const OVERLAY_PORT = '7391';
 const exe = path.join(REPO, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
-const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G']).map(x => x.toUpperCase());
+const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'O']).map(x => x.toUpperCase());
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 if (!fs.existsSync(exe)) { console.error('Electron is missing: run "node node_modules/electron/install.js" first.'); process.exit(1); }
 try { await fetch(`http://127.0.0.1:${PORT}/json`); console.error(`Port ${PORT} is already in use; close the other debug session first.`); process.exit(1); } catch {}
 
 fs.rmSync(PROFILE, { recursive: true, force: true });
-const launch = () => spawn(exe, [REPO, `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`], { stdio: 'ignore' });
+const launch = () => spawn(exe, [...SECOND_SCREEN, REPO, `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`], { stdio: 'ignore' });
 const app = launch();
 for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${PORT}/json`); break; } catch { await sleep(500); } }
 await sleep(3000);
 fs.rmSync(path.join(DIR, 'results'), { recursive: true, force: true });
 // Fresh profile: mark the starting guide as seen (it would cover the controls), then reload.
 {
-  const page = (await (await fetch(`http://127.0.0.1:${PORT}/json`)).json()).find(p => p.type === 'page' && !/output=1|chroma=1/.test(p.url));
+  const page = (await (await fetch(`http://127.0.0.1:${PORT}/json`)).json()).find(p => p.type === 'page' && !/output=1/.test(p.url));
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise(r => ws.onopen = r);
   ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: "localStorage.setItem('vp-guide-seen-1.3','1');setTimeout(()=>location.reload(),50);1" } }));
@@ -35,7 +39,7 @@ fs.rmSync(path.join(DIR, 'results'), { recursive: true, force: true });
 const summary = [];
 // Shell check: a second launch on the same profile must hand over to the running copy and exit.
 {
-  const second = spawn(exe, [REPO, `--user-data-dir=${PROFILE}`], { stdio: 'ignore' });
+  const second = spawn(exe, [...SECOND_SCREEN, REPO, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`], { stdio: 'ignore' });
   const code = await Promise.race([new Promise(r => second.on('exit', c => r(c))), sleep(8000).then(() => 'still running')]);
   if (code === 'still running') second.kill();
   const ok = code === 0;
@@ -48,7 +52,7 @@ for (const b of batches) {
   if (!fs.existsSync(file)) { console.error('No batch ' + b); continue; }
   console.log(`\n=== Batch ${b}`);
   const code = await new Promise(r => {
-    const p = spawn(process.execPath, [file], { cwd: DIR, env: { ...process.env, BT_SAFE: '1', PORT }, stdio: 'inherit' });
+    const p = spawn(process.execPath, [file], { cwd: DIR, env: { ...process.env, BT_SAFE: '1', PORT, OVERLAY_PORT }, stdio: 'inherit' });
     const t = setTimeout(() => p.kill(), 8 * 60 * 1000);
     p.on('exit', c => { clearTimeout(t); r(c); });
   });

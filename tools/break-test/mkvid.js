@@ -7,5 +7,7 @@ window.__mkvid=async(color,ms=1500)=>{
   rec.start(200);await new Promise(r=>setTimeout(r,ms));rec.stop();await new Promise(r=>rec.onstop=r);clearInterval(raf);
   return new Blob(chunks,{type:'video/mp4'});
 };
+// The first recording in a freshly started app can come back empty: record again (up to 3 times).
+{const rec1=window.__mkvid;window.__mkvid=async(color,ms)=>{let b;for(let i=0;i<3;i++){b=await rec1(color,ms);if(b.size>0)return b}return b}}
 window.__addLoop=async(name,color)=>{let b=await __mkvid(color);return handleVJFile(new File([b],name,{type:'video/mp4'}))};
 'ok'

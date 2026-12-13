@@ -10,11 +10,12 @@ if (process.env.BT_SAFE !== '1') { console.error('Run the break tests through ru
 fs.mkdirSync(DIR + '/results', { recursive: true });
 export const PORT = process.env.PORT || 9333;
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
-export async function targets() { return (await fetch(`http://127.0.0.1:${PORT}/json`)).json(); }
-export async function connect(match) {
+export async function targets(port = PORT) { return (await fetch(`http://127.0.0.1:${port}/json`)).json(); }
+// port: another DevTools port, e.g. the headless browser that loads the overlay (overlay.mjs).
+export async function connect(match, port = PORT) {
   let page;
   for (let i = 0; i < 40 && !page; i++) {
-    const list = await targets();
+    const list = await targets(port);
     page = list.find(p => p.type === 'page' && match(p.url));
     if (!page) await sleep(250);
   }
@@ -29,10 +30,13 @@ export async function connect(match) {
     else if (m.method === 'Runtime.exceptionThrown') logs.push('EXC ' + (m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text));
     else if (m.method === 'Runtime.consoleAPICalled' && ['error', 'warning'].includes(m.params.type)) logs.push(m.params.type + ' ' + m.params.args.map(a => a.value ?? a.description).join(' '));
   };
-  const call = (method, params = {}) => new Promise(r => { const i = ++id; pend[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
+  // A closed connection (window or tab gone) answers every pending and later call with {closed: true}.
+  ws.onclose = () => { for (const k of Object.keys(pend)) { pend[k]({ closed: true }); delete pend[k]; } };
+  const call = (method, params = {}) => new Promise(r => { if (ws.readyState > 1) return r({ closed: true }); const i = ++id; pend[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
   await call('Runtime.enable'); await call('Page.enable');
   const ev = async expr => {
     const r = await call('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true });
+    if (r.closed) throw new Error('eval: connection closed');
     if (r.result?.exceptionDetails) throw new Error('eval: ' + (r.result.exceptionDetails.exception?.description || r.result.exceptionDetails.text));
     return r.result?.result?.value;
   };
@@ -61,9 +65,9 @@ export async function connect(match) {
   const shot = async file => { const s = await call('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync(file, Buffer.from(s.result.data, 'base64')); };
   return { ws, call, ev, key, click, clickSel, shot, logs, url: page.url, close: () => ws.close() };
 }
-export const isMain = u => u.endsWith('index.html') || /index\.html(\?|#|$)/.test(u) && !/output=1|chroma=1/.test(u);
+export const isMain = u => u.endsWith('index.html') || /index\.html(\?|#|$)/.test(u) && !/output=1/.test(u);
 export const isOut = u => u.includes('output=1');
-export const isChroma = u => u.includes('chroma=1');
+export const isOverlay = u => /^https?:\/\/[^/]+\/overlay\/?$/.test(u);
 
 // result recording
 export const results = [];

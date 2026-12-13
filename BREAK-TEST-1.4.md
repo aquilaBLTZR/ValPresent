@@ -4,16 +4,23 @@
 the fixes do not change features that already worked.
 
 **How:** the app was driven from scripts with real keyboard and mouse events through the Chrome DevTools Protocol.
-That covers the main window, Project Output and Chroma Output, with VJ loops recorded as real MP4 clips inside the app.
+That covers the main window, Project Output and the lyrics overlay for OBS / vMix (Chroma Output until it was replaced,
+see below), with VJ loops recorded as real MP4 clips inside the app.
 Test songs came from the app's own library (LAHAT NG BAGAY, HIMNO #000 - DOXOLOGIA, MILLENIAL REIGN,
 HIMNO #136 - AWIT SA ABULUYAN (MULTI-LANGUAGE) with 473 lines, PANANAMPALATAYA, PAG-ASA'T PAG-IBIG for very long lines).
 The scripts are in `tools/break-test` (run `node tools/break-test/run.mjs`).
 
-**Result:** 68 automated checks plus 3 manual checks of the close warning (Keep, Close, no output open).
-Before the fixes, 10 problems were found (table below; the placeholder part of #7 was found while fixing it).
+**Result:** 109 automated checks plus 3 manual checks of the close warning (Keep, Close, no output open).
+Before the fixes, 12 problems were found (table below; the placeholder part of #7 was found while fixing it, #11
+when the tests were moved to a second screen, and #12 while testing the new transitions).
 After the fixes, every check passes. The whole suite was re-run on a clean profile to check for regressions.
+21 of the checks (batch H) cover the transitions and REVEAL options added later in 1.4.
+12 more (batch O) cover the lyrics overlay for OBS / vMix that replaced Chroma Output.
+A few checks sample a transition at a fixed moment (e.g. 380 ms in). With another heavy program running (video editing
+was using 2–3 CPU cores during the last runs), one of them can fail now and then, a different one each time; it passes
+when that batch is run again.
 
-## What broke, ranked
+## What broke, ranked (#11 and #12 were found later and are listed last)
 
 | # | Severity | Scenario (realistic event situation) | What happened | Fixed |
 |---|---|---|---|---|
@@ -27,6 +34,8 @@ After the fixes, every check passes. The whole suite was re-run on a clean profi
 | 8 | Low | Saved data unreadable (disk/power problem) | Playlist started empty and the unreadable data was silently overwritten | Yes: a copy is kept and a warning is shown |
 | 9 | Low | Saved data from an older/partial version contains a malformed song | Startup crashed (empty lyric list, script error) | Yes |
 | 10 | Low | A `.vplyrics` file with out-of-range values (hand-edited or from another tool), e.g. a 10-minute transition | Next lyric stuck on WAIT; outline/glow sizes unlimited | Yes: values are clamped to the app's own slider ranges |
+| 11 | Medium | Chroma Output captured in OBS while the operator's window covers it, or an output on the same screen as the main window | Chromium treated the covered output as hidden: the VJ loop paused (0 frames drawn) and lyric changes were not drawn, so the capture froze | Yes |
+| 12 | High | Operator presses X (hide) right after Down, during a long transition-in, or presses Down while the hide is still fading | The lyric stayed on screen after X. Project Output stayed lit when X came within 250 ms of Down; Chroma Output kept the line until its transition-in ended, and after a main-window restart did not hide at all; Down during the fade left the main window half-visible marked ON OUTPUT and both outputs lit again. While fading out, the next line also flashed briefly | Yes |
 
 ## Fixes
 
@@ -35,13 +44,18 @@ All in `index.html` unless noted. Every fix is logged in the changelog at the to
 1. **Crash recovery** (`electron/main.cjs`): when a window's renderer dies, Electron reloads it, at most 3 times a minute.
    The playlist, live lyric, hidden/shown state and VJ loop come back from saved state, and the windows find each other again (fix 7).
    Tested: after a crash the main window and Project Output came back on the same lyric with the same loop playing.
-2. **Single copy** (`electron/main.cjs`): a second launch hands over to the running copy (restores and focuses it) and exits.
+2. **Only one VPresenter at a time** (`electron/main.cjs`): a second launch of 1.4 brings the open one to the front and exits.
+   If an older VPresenter (1.3 or earlier, which has no such lock) is already open, 1.4 does not start and says
+   "VPresenter 1.3 is already open. Only one VPresenter can run at a time." Installers running at the same time
+   (e.g. the installer's "Run VPresenter" box) are not mistaken for the app.
+   Tested: second 1.4 launch, a running 1.3, and running installers. Project Output and Chroma Output also stay single:
+   clicking them again, after a main-window restart or after a crash, never opens a second one.
 3. **Close warning** (`electron/main.cjs`): closing the main window while an output window is open asks
    "An output window is still open." with **Keep VPresenter open** (default) / **Close VPresenter**.
    There is no question when no output is open, and none when Windows shuts down.
 4. **Edit the live song:** the live line follows its text. With repeated lines (choruses) it stays on the same
    occurrence. If the live line itself was edited (typo fix), it stays at that position and shows the correction.
-5. **`.vpsong` import** keeps lyric position, size and all five transitions.
+5. **`.vpsong` import** keeps lyric position, size, every transition and the reveal settings.
 6. **Clicking the live song** in the playlist does nothing. Clicking another song switches as before.
 7. **Main window restart:** the main window sends nothing to the outputs until its saved state is loaded, then asks any open
    Project Output for its state and adopts its hidden/shown state.
@@ -50,16 +64,63 @@ All in `index.html` unless noted. Every fix is logged in the changelog at the to
 9. **Malformed songs** in saved data are repaired on load (name and lines made valid) instead of crashing.
 10. **One style check (`cleanStyle`)** for startup, song switch, `.vplyrics` and `.vpsong`: fonts must be in the font list, colours
     `#rrggbb`, sizes and durations clamped to the sliders' ranges (transitions 0–3000 ms, outline 0–10, glow/shadow 0–30,
-    position ±40 %, size 50–200 %). Valid settings are left exactly as they were (checked with all 24 settings
+    position ±40 %, size 50–200 %). Valid settings are left exactly as they were (checked with all 26 settings
     changed from default, across a restart and a song switch).
+11. **Covered outputs keep drawing** (`electron/main.cjs`): Chromium's covered-window detection (`CalculateNativeWinOcclusion`)
+    is turned off, so a completely covered output keeps playing its loop and showing lyric changes.
+    (`backgroundThrottling: false` alone was tried first and did not help.) A minimized window still stops drawing,
+    as before; OBS cannot capture a minimized window anyway.
+    Tested (G8): Project Output slid underneath the main window stays visible, the loop keeps playing, and it follows
+    the next lyric. The same check fails without the fix. (It also covered Chroma Output until that was replaced.)
+12. **X always hides everywhere.** Three causes, three fixes:
+    - Main window: X during a line change published "visible" with the next line before it marked itself as hiding.
+      Project Output held that text for 250 ms and then showed it at full opacity, after its own fade had ended.
+      It now marks itself hiding first. While the fade runs, every screen keeps the line that is fading out; the new
+      live line goes in once nothing shows (that was the brief flash of the next line).
+    - Main window: Down (or Up) while the hide was fading cancelled the fade without finishing the hide. It now changes
+      the line quietly and lets the hide finish. Z during the fade brings back the live line.
+    - Chroma Output ignored every update while its own transition ran, and only caught up from a 300 ms re-send that a
+      restarted main window does not run. "Hidden" now hides it at once, even mid-transition or mid-Gotham switch.
+    Project Output also drops a held "show this text" when a hide arrives.
+    Tested (C10–C15): X at 0, 120, 250 and 450 ms after Down; X during a 2.5 s transition-in (plain and CHARACTER);
+    Down while fading; X then Z; Down, X, Z; X, Down, Up; Gotham on; and after a main-window restart. Every window ends
+    hidden, no window shows the next line while fading, and Z shows the live line everywhere. 8 of these failed before.
+    The overlay that replaced Chroma Output uses the same receiving code, and C10–C15 now run against it.
+
+## Chroma Output replaced by the lyrics overlay for OBS / vMix
+
+After the break test, Chroma Output (a green-screen window that OBS had to capture and key) was replaced by
+**OVERLAY OUTPUT**: VPresenter serves the lyrics as a web page with a truly transparent background at
+`http://127.0.0.1:7350/overlay`. OBS adds it as a Browser source, vMix as a Web Browser input, with no key. Glow, shadow,
+blur and letter-by-letter reveals keep their soft edges, which a colour key cut off or fringed.
+
+- The page gets every change from the main window (text, style, show/hide, transitions, reveal, Gotham) and reconnects
+  by itself. Restarting the main window does not interrupt it.
+- If VPresenter closes or crashes, the lyric fades out after 1.5 s instead of freezing on the stream. When VPresenter
+  opens again, the overlay comes back by itself without a refresh in OBS / vMix.
+- After the first time, OBS / vMix on the same computer can start before VPresenter: the page loads from a saved copy
+  and waits. (Without this, a source that fails to load stays blank in OBS until it is refreshed by hand.)
+- The server only serves that page and its updates and accepts no commands. It listens on this computer only, unless
+  "Allow other computers" is turned on in the setup panel. If port 7350 is taken it uses the next free port, and the panel says so.
+- The main window shows whether an overlay is connected (a green dot on the button). Closing VPresenter while one
+  is connected asks first, as with Project Output.
+
+Tested in batch O (12 checks) and in C7, C10–C15, H9 and H11, with the overlay loaded in a separate headless browser as
+OBS loads it. The tests check the picture itself: only the lyric is drawn, the rest is fully transparent, and glow and shadow
+edges are partly transparent.
 
 ## Behaviour changes to be aware of
 
 - Clicking the song that is already live no longer jumps to its title. To go back to the title, click the title line
   in the lyric list, or press Up.
-- Closing the main window while an output is open now asks first.
-- Only one copy of VPresenter 1.4 can run at a time. VPresenter 1.3 and 1.4 keep their songs, loops and settings in the
-  same place (that is how 1.4 picks up 1.3 data), but 1.3 has no such lock: do not run 1.3 and 1.4 at the same time.
+- Closing the main window while an output window is open, or while an overlay is connected in OBS / vMix, now asks first.
+- Chroma Output and its green / blue background colour are gone; OVERLAY OUTPUT replaces them (Shift+G opens its setup).
+  The **G** button (Gotham font, plain fade) now applies to the overlay. OBS / vMix setups that captured the Chroma
+  Output window with a colour key need to be changed to the overlay address once.
+- Only one VPresenter runs at a time. Opening it again brings the open one to the front. If VPresenter 1.3 is open,
+  1.4 will not start until it is closed. The 1.4 installer has the same app ID and uninstall key as 1.3,
+  so it should replace 1.3 the way 1.3 replaced 1.2 (not yet checked with a 1.4 installer build). Songs, loops and settings
+  are kept because both use the same storage.
 
 ## What held up (no change needed)
 
@@ -69,17 +130,67 @@ All in `index.html` unless noted. Every fix is logged in the changelog at the to
   none of these change the output.
 - Deleting the live song mid-transition; digits with no VJ loops; editing a different song while one is live.
 - Outputs: sync during key mashing, Shift+F twice (still one window), close and reopen while hidden (no flash),
-  opening while hidden (no flash), Chroma + Project Output together, song switch, italic toggle.
+  opening while hidden (no flash), the overlay and Project Output together, song switch, italic toggle.
 - VJ loops: mashing 1–5 during FADE, interrupting a 3-second fade-to-black twice, deleting the live loop (with and without output),
-  corrupt MP4, a text file renamed `.mp4`, a 0-byte `.mp4`, an 11th loop (refused), per-song loops, and no double decoding while the output is open.
+  corrupt MP4, a text file renamed `.mp4`, a 0-byte `.mp4`, a 51st loop (refused; 1.4.1 raised the limit from 10 to 50), per-song loops, and no double decoding while the output is open.
 - Files: 220 songs × 10 loops saved and reloaded (16 MB of settings); bundled library `.vplyrics`; `.txt` with CRLF, BOM and section labels.
 - Library search with `(`, `[*+?`, `'`, curly apostrophes, accents, 300 characters; picking a library song while the editor has a draft.
 - Layout: all main controls reachable at the minimum window size (900×600) and at 1366×768.
+
+## 1.4.1 features (batch I)
+
+Batch I (22 checks) covers what 1.4.1 adds. Each one passed in the final run:
+
+- **Presets**: a style preset changes font, colours and effects but keeps position and size. An animation preset sets
+  in / out / reveal / movement, leaves the speeds alone, and shows IN / OUT speed sliders that drive the real transition
+  speed. There are 50 + 50 presets, all different and all valid, and together they use every transition and reveal.
+- **Previews**: the letter tiles animate only while hovered. Nothing runs while idle.
+- **Icons**: the header buttons are icons with names, and the Project Output tooltip shows its key. SHOW / HIDE keep
+  their text.
+- **Light mode**: text on all 103 visible controls reads at 4.5:1 contrast or better, and borders are 1.5–2 px.
+- **VJ loops**:
+  - A song holds 50 loops. A 51st is refused and ADD LOOP turns off.
+  - Ctrl / Shift selection works like lyric selection, and the right-click menu has every action.
+  - Deleting the selected loops keeps the live loop playing.
+  - Drag reorders loops, a selection moves as a group, the live loop follows, and no drag state is left behind.
+  - Delete all asks first, then stops playback and frees the videos.
+- **VJ LAYERS**:
+  - The layout puts a full-width deck at the bottom, and SINGLE puts everything back.
+  - On Project Output, a column plays every layer, and a layer whose slot in that column is empty is cleared.
+    Blend, opacity, bypass and solo all reach the output. The control window shows stills while the output is open.
+  - Loops drag from the library into slots, and slots can be moved or Ctrl-copied.
+  - Each song keeps its own composition.
+  - Closing the output plays the layers in the control window. Layout and composition survive a restart.
+- **Keyboard**:
+  - The defaults work.
+  - In the editor, changing a key asks before taking a key that is already used, and the old key stops working.
+  - Keys the app keeps (Ctrl+C) cannot be assigned, and Esc cancels capture, then closes.
+  - Presets can be saved, switched and restored, and they survive a restart.
+  - All LAYERS keys were exercised.
+  - Map mode binds a key with selected-layer routing, controls do not fire while mapping, and the key works afterwards.
+- No console errors.
+
+H14 (every lyric animation on the compositor) found one more main-thread animation in 1.4.1. When the transition is not a
+blur, the hidden pre-blurred copy of each piece was "animated" from opacity 0 to 0. Chromium does not put an animation that
+changes nothing on the compositor, so these ran on the main thread. The copy is now kept hidden without an animation.
+H14 also counted wrongly: the trace reuses ids, so several animations were merged into one record. It now starts a new record at
+every begin event (1067 animations checked, none on the main thread).
+
+The test helper that records sample videos (`mkvid.js`) now records again when the first recording in a freshly started
+app comes back empty. That happened once per fresh profile and made a loop import look like a failure.
+
+Batch D's limit check now fills a song to 50 loops and expects the 51st to be refused (it was the 11th).
 
 ## Not covered
 
 - Real projector hardware, multi-monitor moves and HDMI hot-plugging. Outputs were tested as windows at the
   sizes listed above.
+- OBS and vMix themselves. The overlay was loaded in headless Microsoft Edge, which uses Chromium like OBS's Browser
+  source and vMix's Web Browser input. The saved copy for starting before VPresenter relies on the browser keeping
+  its storage; it is not confirmed in OBS or vMix.
+- "Allow other computers" (the overlay on a second PC): listening on the network makes Windows Firewall ask, so it was
+  not run in the tests.
+- G8 checks that a covered Project Output keeps drawing, which is what a window capture records.
 - A real GPU or driver crash. A renderer crash was simulated with the DevTools `Page.crash` command, which
   takes the same recovery path.
 - Long-running stability (hours of playback with large 4K loops) and the built installer. These tests ran

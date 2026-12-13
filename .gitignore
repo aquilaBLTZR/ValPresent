@@ -8,3 +8,6 @@ Thumbs.db
 # break-test throw-away profile and results
 tools/break-test/.profile/
 tools/break-test/results/
+tools/break-test/.profile-overlay/
+tools/break-test/.overlay-browser/
+tools/break-test/.dev/
