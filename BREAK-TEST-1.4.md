@@ -10,11 +10,12 @@ Test songs came from the app's own library (LAHAT NG BAGAY, HIMNO #000 - DOXOLOG
 HIMNO #136 - AWIT SA ABULUYAN (MULTI-LANGUAGE) with 473 lines, PANANAMPALATAYA, PAG-ASA'T PAG-IBIG for very long lines).
 The scripts are in `tools/break-test` (run `node tools/break-test/run.mjs`).
 
-**Result:** 109 automated checks plus 3 manual checks of the close warning (Keep, Close, no output open).
+**Result:** 137 automated checks (112 for 1.4, 25 in batch I for 1.4.1) plus 3 manual checks of the close warning
+(Keep, Close, no output open).
 Before the fixes, 12 problems were found (table below; the placeholder part of #7 was found while fixing it, #11
 when the tests were moved to a second screen, and #12 while testing the new transitions).
 After the fixes, every check passes. The whole suite was re-run on a clean profile to check for regressions.
-21 of the checks (batch H) cover the transitions and REVEAL options added later in 1.4.
+24 of the checks (batch H) cover the transitions and REVEAL options added later in 1.4 (H13–H15 came with 1.4.1).
 12 more (batch O) cover the lyrics overlay for OBS / vMix that replaced Chroma Output.
 A few checks sample a transition at a fixed moment (e.g. 380 ms in). With another heavy program running (video editing
 was using 2–3 CPU cores during the last runs), one of them can fail now and then, a different one each time; it passes
@@ -139,14 +140,17 @@ edges are partly transparent.
 
 ## 1.4.1 features (batch I)
 
-Batch I (22 checks) covers what 1.4.1 adds. Each one passed in the final run:
+Batch I (25 checks) covers what 1.4.1 adds. Each one passed in the final run:
 
 - **Presets**: a style preset changes font, colours and effects but keeps position and size. An animation preset sets
   in / out / reveal / movement, leaves the speeds alone, and shows IN / OUT speed sliders that drive the real transition
   speed. There are 50 + 50 presets, all different and all valid, and together they use every transition and reveal.
 - **Previews**: the letter tiles animate only while hovered. Nothing runs while idle.
-- **Icons**: the header buttons are icons with names, and the Project Output tooltip shows its key. SHOW / HIDE keep
-  their text.
+- **Big preset view** (I23): the inline style tiles are larger and named. The big view shows 50 + 50 16:9 tiles with the
+  current lyric line. An animation plays while pointed at and stops on leave, and the one in use keeps playing. A click
+  applies the preset (inline tiles follow), and Esc closes the view.
+- **Icons**: the header buttons are icons with names, and the Project Output tooltip shows its key. All four icons are
+  different, and Output settings is a gear. SHOW / HIDE keep their text.
 - **Light mode**: text on all 103 visible controls reads at 4.5:1 contrast or better, and borders are 1.5–2 px.
 - **VJ loops**:
   - A song holds 50 loops. A 51st is refused and ADD LOOP turns off.
@@ -155,12 +159,22 @@ Batch I (22 checks) covers what 1.4.1 adds. Each one passed in the final run:
   - Drag reorders loops, a selection moves as a group, the live loop follows, and no drag state is left behind.
   - Delete all asks first, then stops playback and frees the videos.
 - **VJ LAYERS**:
-  - The layout puts a full-width deck at the bottom, and SINGLE puts everything back.
+  - SINGLE and LAYERS are separate modes. In LAYERS the loop grid is hidden and the VJ panel shows the layers along
+    the bottom, from the left edge of the window to the lyrics. The lyrics stay at the bottom right, with the same right
+    edge as in SINGLE. Playlist, settings and stage sit above the deck, and the stage is exactly where it is in SINGLE.
+    SINGLE is unchanged.
   - On Project Output, a column plays every layer, and a layer whose slot in that column is empty is cleared.
     Blend, opacity, bypass and solo all reach the output. The control window shows stills while the output is open.
-  - Loops drag from the library into slots, and slots can be moved or Ctrl-copied.
+  - Clicking an empty slot opens a picker. Choosing a loop fills the slot without playing it. Slots can be moved or
+    Ctrl-copied.
+  - Video files dropped on a slot (I25) become loops in that slot and the next ones. A column is added past the end, a
+    text file in the same drop is skipped, and the message says so.
+  - Columns linked to lyrics (I24): dragging a column number onto a lyric links it (badge COL n). Showing that lyric
+    plays the whole column in LAYERS and the column's Layer 1 clip in SINGLE. A lyric linked to a single loop plays it on
+    Layer 1 in LAYERS.
   - Each song keeps its own composition.
-  - Closing the output plays the layers in the control window. Layout and composition survive a restart.
+  - Closing the output plays the layers in the control window. Layout, composition and lyric column links survive a
+    restart.
 - **Keyboard**:
   - The defaults work.
   - In the editor, changing a key asks before taking a key that is already used, and the old key stops working.
@@ -168,6 +182,8 @@ Batch I (22 checks) covers what 1.4.1 adds. Each one passed in the final run:
   - Presets can be saved, switched and restored, and they survive a restart.
   - All LAYERS keys were exercised.
   - Map mode binds a key with selected-layer routing, controls do not fire while mapping, and the key works afterwards.
+    While a control is armed, its area is outlined and tagged ("MAPPING · VJ LAYERS") and the rest of the app dims. The
+    bar names what is being mapped, and after the key press it confirms "✓ M → VJ LAYERS › …".
 - No console errors.
 
 H14 (every lyric animation on the compositor) found one more main-thread animation in 1.4.1. When the transition is not a
@@ -175,6 +191,17 @@ blur, the hidden pre-blurred copy of each piece was "animated" from opacity 0 to
 changes nothing on the compositor, so these ran on the main thread. The copy is now kept hidden without an animation.
 H14 also counted wrongly: the trace reuses ids, so several animations were merged into one record. It now starts a new record at
 every begin event (1067 animations checked, none on the main thread).
+
+H15 (new) checks the italic crop fix. Project Output is shown at 1920×1080 with the VJ video hidden, and 8 italic, script
+and gradient presets are tried with WORD and CHARACTER on two lines each. Every bright pixel of the plain line must still
+be drawn (within 2 px) once the line is split into pieces. With the 1.4.1 piece code only the italic gradient preset (Dawn)
+lost ink, up to 2.4 % of the letter. Clipping the pieces back to their old boxes makes the check fail, at up to 8 %. With the
+fix, nothing is missing.
+
+H13 then caught a side effect of the first version of that fix. Glow / shadow / outline lines moved by 0.15–0.33 px at the
+end of an entry and the start of an exit, because enlarged pieces sat under the composited glow filter. The margin is now
+used only by pieces that paint a gradient (face and blur layers). The glow layer's pieces draw the solid start colour in
+their old boxes. Both glow cases, with and without a gradient, measure 0.000 px again.
 
 The test helper that records sample videos (`mkvid.js`) now records again when the first recording in a freshly started
 app comes back empty. That happened once per fresh profile and made a loop import look like a failure.

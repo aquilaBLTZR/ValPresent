@@ -17,11 +17,12 @@ const isBlur=mo=>mo.startsWith('BLUR');
 const probe=w=>w.ev(P);
 await closeOuts();await fresh();
 
-// H1 pieces are drawn exactly where the real letters are (plain and italic script + gradient)
+// H1 pieces are drawn exactly where the real letters are (plain and italic script + gradient); a piece box has an invisible
+// bleed (padding) around the letter, so its inner box is compared
 {const rows=[];let ok=true;
 for(const mode of ['WORD','CHARACTER'])for(const extra of [{italic:false,gradient:false,font:'Montserrat'},{italic:true,gradient:true,font:'Great Vibes'}]){
   await setStyle({...extra,in:'FADE',out:'FADE',revealIn:'FULL',revealOut:'FULL',inDur:0,outDur:0});await m.key('ArrowDown');await sleep(400);
-  const r=await m.ev(`(()=>{let t=$('#outputText'),node=t.querySelector('.lyric-face').firstChild,value=node.data,g=buildRevealSplit(t,'${mode}');if(!g)return {err:'no pieces'};let range=document.createRange(),worst=0,pos=0;for(const pieces of g){let p=pieces[pieces.length-1],label=p.dataset.rv,i=value.indexOf(label,pos);range.setStart(node,i);range.setEnd(node,i+label.length);pos=i+label.length;let a=range.getClientRects()[0],b=p.getBoundingClientRect();worst=Math.max(worst,Math.abs(a.left-b.left),Math.abs(a.top-b.top),Math.abs(a.width-b.width),Math.abs(a.height-b.height))}let res={pieces:g.length,worst:+worst.toFixed(2),same:g.map(p=>p[0].dataset.rv).join('')===value.replace(/\\s+/g,''),text:t.textContent===value};clearRevealSplit(t);res.cleared=!t.querySelector('.lyric-split')&&!t.classList.contains('reveal-split');return res})()`);
+  const r=await m.ev(`(()=>{let t=$('#outputText'),node=t.querySelector('.lyric-face').firstChild,value=node.data,g=buildRevealSplit(t,'${mode}');if(!g)return {err:'no pieces'};let range=document.createRange(),worst=0,pos=0;for(const pieces of g){let p=pieces[pieces.length-1],label=p.dataset.rv,i=value.indexOf(label,pos);range.setStart(node,i);range.setEnd(node,i+label.length);pos=i+label.length;let a=range.getClientRects()[0],r=p.getBoundingClientRect(),cs=getComputedStyle(p),k=r.width/(p.offsetWidth||1),pl=parseFloat(cs.paddingLeft)*k,pt=parseFloat(cs.paddingTop)*k,b={left:r.left+pl,top:r.top+pt,width:r.width-2*pl,height:r.height-2*pt};worst=Math.max(worst,Math.abs(a.left-b.left),Math.abs(a.top-b.top),Math.abs(a.width-b.width),Math.abs(a.height-b.height))}let res={pieces:g.length,worst:+worst.toFixed(2),same:g.map(p=>p[0].dataset.rv).join('')===value.replace(/\\s+/g,''),text:t.textContent===value};clearRevealSplit(t);res.cleared=!t.querySelector('.lyric-split')&&!t.classList.contains('reveal-split');return res})()`);
   const pass=!r.err&&r.worst<0.6&&r.same&&r.text&&r.cleared;ok=ok&&pass;rows.push(`${mode}${extra.italic?' italic+gradient':''}: ${r.err||r.pieces+' pieces, off by '+r.worst+'px'}`);}
 rec('H1','WORD/CHARACTER pieces sit exactly on the real letters (plain, italic script + gradient)',ok,rows.join('; '));}
 await setStyle({italic:false,gradient:false,font:'Montserrat'});
@@ -151,6 +152,24 @@ await m.ev(`if(S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep
  const lyric=[...an.values()].filter(r=>/lyric-piece|outputText/.test(r.node||'')&&!r.name&&!/color/.test(r.props||'')),failed=lyric.filter(r=>r.fail);
  rec('H14','Every lyric animation runs on the compositor (7 transitions x reveals, zoom on)',lyric.length>50&&!failed.length,lyric.length+' animations (both windows), '+failed.length+' on the main thread'+(failed.length?' '+JSON.stringify([...new Set(failed.map(r=>r.fail+' '+r.props+' '+(r.node||'').slice(0,90)))].slice(0,8)):''));
  await m.ev(`document.querySelectorAll('[class*=bt-]').forEach(e=>e.classList.remove('bt-main'));1`);}
+// H15 italic, script and gradient letters are not cropped when a line splits into pieces (the first frame of a WORD /
+// CHARACTER transition-in). Project Output at 1920x1080 with the VJ video hidden: every bright pixel of the plain line must
+// still be drawn (within 2 px) once the line is pieces. Before 1.4.1 each piece clipped the letter's overhang on the right.
+{const rows=[];let ok=true;
+ await o.call('Emulation.setDeviceMetricsOverride',{width:1920,height:1080,deviceScaleFactor:1,mobile:false});
+ await o.ev(`(()=>{let s=document.head.appendChild(Object.assign(document.createElement('style'),{id:'btFlat'}));s.textContent='.vj-output,#vpLayers{visibility:hidden!important}#outputScreen,body{background:#000!important}';return 1})()`);
+ const L=p=>(p[0]+p[1]+p[2])/3;
+ for(const si of [9,15,18,19,20,21,42,46])for(const mode of ['CHARACTER','WORD'])for(const live of [1,6]){
+  const name=await m.ev(`(()=>{cancelLyricMotion();S.song=0;Object.assign(S.style,vpStylePreset(VP_STYLE_PRESETS[${si}]),{in:'FADE',revealIn:'FULL',out:'FADE',revealOut:'FULL',movement:'STILL',inDur:0,outDur:0});applyStyle();save();S.live=${live};render();return VP_STYLE_PRESETS[${si}][0]})()`);await sleep(700);
+  const b=await o.ev(`(()=>{let b=$('#outputText').getBoundingClientRect();return [Math.max(0,Math.floor(b.left)-30),Math.max(0,Math.floor(b.top)-14),Math.ceil(b.width)+60,Math.ceil(b.height)+28]})()`);
+  const grab=async()=>{const r=await o.call('Page.captureScreenshot',{format:'png',clip:{x:b[0],y:b[1],width:b[2],height:b[3],scale:1}});return decodePng(Buffer.from(r.result.data,'base64'))};
+  await o.ev(`clearRevealSplit($('#outputText'));1`);await sleep(150);const P=await grab();
+  const built=await o.ev(`!!buildRevealSplit($('#outputText'),'${mode}')`);await sleep(200);const Q=await grab();await o.ev(`clearRevealSplit($('#outputText'));1`);
+  let ink=0,miss=0;const W=P.w,H=P.h,near=(x,y)=>{let best=0;for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++){const X=x+dx,Y=y+dy;if(X>=0&&Y>=0&&X<W&&Y<H)best=Math.max(best,L(Q.at(X,Y)))}return best};
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++)if(L(P.at(x,y))>150){ink++;if(near(x,y)<60)miss++}
+  const pass=built&&ink>1000&&miss<=Math.max(3,ink*.0005);ok=ok&&pass;if(!pass||live===6&&mode==='CHARACTER')rows.push(name+' '+mode+' line '+live+': '+miss+' of '+ink+' px missing'+(built?'':' (no pieces)')+(pass?'':' FAIL'));}
+ await o.ev(`document.getElementById('btFlat')?.remove();1`);await o.call('Emulation.clearDeviceMetricsOverride',{});
+ rec('H15','Italic / script / gradient letters are not cropped when the line splits for a WORD or CHARACTER transition (8 presets)',ok,rows.join('; '));}
 await setStyle({glow:false,shadow:false,outlineSize:0,in:'FADE',out:'FADE',revealIn:'FULL',revealOut:'FULL',inDur:300,outDur:300});
 const errs=[...m.logs,...o.logs,...c.logs].filter(l=>!/Electron Security Warning/.test(l));
 rec('H12','No errors in any window',!errs.length,errs.join(' | ').slice(0,300));

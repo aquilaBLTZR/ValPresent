@@ -7,9 +7,16 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   The 1.4.1 features (presets, letter previews, icons, light-mode contrast, VJ loop tools, VJ LAYERS, keyboard shortcuts)
   are one block just before `</body>`, between `<!-- VP141 BEGIN -->` and `<!-- VP141 END -->` (`#vp141Css`, `#vp141`).
   It runs after the main script and wraps main-script functions through `window.fn = wrapper(orig)` (top-level function
-  declarations are global properties, so calls inside the main script reach the wrapper). Keys go through
+  declarations are global properties, so calls inside the main script reach the wrapper). Wrappers do NOT reach code that
+  runs at main-script startup or listeners registered by function reference; those need a change in the main script itself
+  (e.g. `pruneLyricMap` keeps `'@col:'` lyric links). Keys go through
   `window.vpKeyDispatch` (command registry `VPK`, bindings in `S.keys` as differences from the defaults);
   layers state is `S.vjLayout` + `S.comp` (also saved per song in `settings.comp`), sent to Project Output as `vp-layers`.
+  SINGLE and LAYERS are exclusive. In LAYERS (`body.vp-layers-mode`) the layer grid (`#vpDeck`) replaces the loop grid in the
+  VJ panel, `.main` spans the full width so that panel runs along the bottom from the left edge to the lyrics (which keep
+  their bottom-right place), and playlist / settings / stage sit above it. The main script sizes the stage from `.main`'s
+  own box, so `.main` must keep a real box (no `display: contents`). A lyric linked to a whole column stores
+  `'@col:<colId>'` (`S.comp.colIds`) in the same lyric map as loop ids.
 - `electron/main.cjs` — desktop shell: splash window, maximized main window, and the one
   allowed pop-out window (`?output=1` Project Output). All other popups are denied.
   Also: only one VPresenter at a time (single-instance lock, plus a startup check that refuses to open while an older
