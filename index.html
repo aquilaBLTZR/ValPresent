@@ -424,7 +424,11 @@ const VPCLoop=(()=>{
      Abril Fatface, DM Serif Display, Marcellus, Cinzel Decorative, Pacifico, Satisfy, Parisienne, Kaushan Script, Caveat;
      loaded from Google Fonts like the others). Clicking an animation preset shows the speed: ONE slider, IN starts at the
      left end and slides right, OUT starts at the right end and slides left (0-3000 ms each, the fills show the fade-in /
-     fade-out like clip fade handles); it drives the TRANSITION-IN / -OUT sliders below. The panel folds away. Tiles are large (3 named style tiles per row, 2
+     fade-out like clip fade handles); it drives the TRANSITION-IN / -OUT sliders below. Under the slider: REVEAL IN on the
+     IN side (left, blue) and REVEAL OUT on the OUT side (right, orange), a divider in the gap, each with three small ABC
+     tiles (whole line, word by word, letter by letter) and the current choice named; they set the same reveal as the
+     transition editor and follow it (also in the big preset view). In light mode the speed slider keeps its blue IN and
+     orange OUT handles and fills (the light slider style no longer covers it). The panel folds away. Tiles are large (3 named style tiles per row, 2
      animation tiles per row); the expand button opens a big preset view beside the settings: 16:9 tiles showing the live
      lyric line in each look, animations played large with the real reveal (word by word, letter by letter) on hover, the
      one in use keeps playing; click to use, Esc or X closes.
@@ -443,8 +447,19 @@ const VPCLoop=(()=>{
      SINGLE and LAYERS are separate modes, never used together: in LAYERS the layer grid replaces the VJ loop grid inside
      the VJ panel, and that panel runs along the bottom of the window from the left edge to the lyrics. The lyrics keep
      their place at the bottom right (the splitter between deck and lyrics sets the lyrics width); playlist, lyrics
-     settings and stage sit above the deck, as tall as the stage. Clip slots are square (Resolume style; 60-120 px, sized from
-     the deck's height so every layer fits) with the name strip below. The deck toolbar keeps VPCODEC (convert MP4 / MOV
+     settings and stage sit above the deck, as tall as the stage. Clip slots are square, a fixed 64 px like Resolume (they no
+     longer grow with the deck), with the name strip below.
+     MOVE: drag a layer by the grip at its left edge (up / down) or a column number (sideways); a blue line shows where it
+     goes. A moved column keeps its clips and lyric links (badges show the new number); a moved layer keeps its clips and
+     name and is stacked in its new place on Project Output. Also in the right-click menus (Move layer up / down, Move
+     column left / right). RESIZE: drag the bottom edge of a layer's header to stretch its slots taller or shorter (40-160 px
+     tall, the width stays; Shift: every layer); double-click the edge for the original size. RESET (deck bar, or right-click the corner) puts
+     layers and columns back in their original order (the order before any drag; added / deleted ones are kept in step) and
+     size. Saved per song (layer h, comp.base).
+     UNDO / REDO: Ctrl+Z / Ctrl+Y (or Ctrl+Shift+Z) and the arrows in the deck bar undo and redo layer changes (slots,
+     layers, columns, order, size, names, blend, opacity, bypass, solo) and lyric edits in one timeline per song; playing
+     or stopping clips is not undone. Lyric edits had undo only; they now have redo too. Main-script change: the lyric
+     clipboard keys send Ctrl+Z / Ctrl+Y to window.vpHistory. The deck toolbar keeps VPCODEC (convert MP4 / MOV
      to .vpc), which the hidden loop grid had.
      The stage gives up height so every layer fits; each mode remembers its own stage height, and the stage splitter moves
      from the height on screen. The stage monitor shows one tile per layer. Project Output plays the layers; while it is
@@ -461,10 +476,22 @@ const VPCLoop=(()=>{
      layer. New LAYERS defaults: 1-0 play columns, Shift+1-0 play a clip on the selected layer, Alt+1-8 select a layer,
      Ctrl+Up / Down select the layer above / below, Ctrl+Left / Right opacity, B bypass, N solo, Del clear the layer,
      Shift+Del clear all, Shift+L switches SINGLE / LAYERS. Keys are physical keys, so Shift+1 stays Shift+1.
+     MAP MODE marks are yellow: every control that can be mapped has a dashed yellow outline (gold in light mode), and the
+     area ring, its tag and the MAP MODE bar are yellow too, so they never look like the app's own blue selected borders.
+     A picked control now really shows its thick solid gold outline (before, on columns, slots, transitions, durations and
+     the header buttons the dashed outline rule won, so only the glow showed), and the green "key set" flash shows on them.
      In MAP MODE the clicked control glows gold, the area it belongs to (VJ LAYERS, VJ LOOPS, VJ TRANSITIONS, LYRICS, TOP
      BAR, PLAYLIST) is outlined and tagged while the rest of the app dims, and a column / layer lights the slots it acts on.
      The bar says what is being mapped and its current key; pressing a key flashes the control green and the bar confirms
      it ("✓ Shift+B → VJ LAYERS › Bypass layer 2", and which command the key was moved from).
+     LYRIC KEYS FROM ANY CONTROL: the lyric keys (Up / Down, or the keys set for Next / Previous / First / Last lyric) change
+     the lyric whatever has focus: a slider (position, transition speed, opacity), the font list, a number box or a button.
+     Before, a clicked slider or list kept Up / Down for itself (the slider moved, the font changed). Not while the song /
+     lyrics editor or the Keyboard Customization window is open or in MAP MODE; in a text box, keys that type or move the
+     cursor (letters, digits, Space, Backspace, Left / Right, Home / End) still type, and the song search keeps Up / Down
+     while it lists songs, as does an open right-click menu.
+   - LYRICS SETTINGS: the transition editor (TRANSITION-IN, REVEAL-IN, MOVEMENT, TRANSITION-OUT) now sits right under LYRIC
+     POSITION, above FONT, for quicker access to custom transitions.
    - OPERATOR'S PREVIEW: while Project Output is open, the stage shows a live, smaller copy of the output window itself
      instead of the lyric text over still pictures of the loops, so the operator sees exactly what the screen shows:
      lyrics, every layer, blend modes and transitions. 30 fps, 16:9, no larger than the output window (a larger capture
@@ -865,7 +892,7 @@ if(!isOutputWindow&&!isChromaWindow){
   if(!['x','c','v','z','a','y','d'].includes(k)||!lyrOwns(e))return;e.stopImmediatePropagation();
   if(k==='v'){vHeld=!!e.repeat;return}
   if(k==='c'||k==='x'){if(e.repeat)return;copyPending=k;setTimeout(()=>{if(copyPending!==k)return;copyPending=null;copyFallback(k==='x')},90);return}
-  e.preventDefault();let s=song();if(!s)return;if(k==='d'){if(lyrSel.size)window.lyrDuplicate();else{e.stopImmediatePropagation()}return}if(k==='z')undoLyricEdit();else if(k==='a'){lyrSel=new Set(s.lines.map((_,i)=>i));lyrAnchor=0;paintSelection()}},true);
+  e.preventDefault();let s=song();if(!s)return;if(k==='d'){if(lyrSel.size)window.lyrDuplicate();else{e.stopImmediatePropagation()}return}if(k==='z'||k==='y'){let H=window.vpHistory;if(H)H[k==='y'||e.shiftKey?'redo':'undo']();else if(k==='z')undoLyricEdit()}else if(k==='a'){lyrSel=new Set(s.lines.map((_,i)=>i));lyrAnchor=0;paintSelection()}},true);
 
  
  const onCopy=cut=>e=>{if(!lyrOwns(e))return;copyPending=null;if(!lyrSel.size){msg(NOSEL);return}let clip=buildLyricClip();if(!clip)return;setClip(clip,e.clipboardData);e.preventDefault();if(cut)cutSel();else msg(clip.length+' lyric'+(clip.length>1?'s':'')+' copied')};
@@ -1006,9 +1033,9 @@ html[data-theme-light="1"] .app-header{background:var(--lt-panel)!important;bord
 html[data-theme-light="1"] .panel{background:var(--lt-panel)!important;border:1.5px solid var(--lt-line-soft)!important;box-shadow:0 1px 4px rgba(20,30,45,.13)!important}
 html[data-theme-light="1"] :is(.setting,.loop-group,.duration-card,.color-control,.vp-dlg .vp-sec,.lyrics-header .view-toggle){background:var(--lt-card)!important;border:1.5px solid var(--lt-line-soft)!important}
 html[data-theme-light="1"] .stage{background:var(--lt-card)!important;border:1.5px solid var(--lt-line-soft)!important}
-html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important;box-shadow:0 1px 0 rgba(20,30,45,.06)!important}
-html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(:disabled):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
-html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(button,.choice,.toggle,.pill,.duration-pick,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vp-cell):not(.vp-key):not(.vp-pre-tile){background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important;box-shadow:0 1px 0 rgba(20,30,45,.06)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(:disabled):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(button,.choice,.toggle,.pill,.duration-pick,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t){background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)!important}
 html[data-theme-light="1"] .lyric.pending{border-color:#b7791f!important;box-shadow:inset 0 0 0 1px #b7791f!important}
 html[data-theme-light="1"] :is(.panel,.app-header) button:disabled{opacity:.42!important}
 html[data-theme-light="1"] :is(.panel,.modal,.vp-dlg,.ui-pop) :is(input:not([type=range]):not([type=color]):not([type=checkbox]),select,textarea){background:#fff!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
@@ -1023,8 +1050,8 @@ html[data-theme-light="1"] .splitter:hover,html[data-theme-light="1"] .splitter.
 html[data-theme-light="1"] .lyrics-state{font-weight:800!important}
 html[data-theme-light="1"] .lyrics-state.visible{color:#0d6b3b!important}
 html[data-theme-light="1"] input[type=range]{accent-color:var(--lt-acc)}
-html[data-theme-light="1"] input[type=range]:not(.vpl-op input)::-webkit-slider-runnable-track{background:var(--lt-line)!important;height:4px!important;border-radius:2px}
-html[data-theme-light="1"] input[type=range]:not(.vpl-op input)::-webkit-slider-thumb{background:var(--lt-acc)!important;border:2px solid #fff!important;box-shadow:0 0 0 1.5px var(--lt-acc)!important}
+html[data-theme-light="1"] input[type=range]:not(.vpl-op input):not(.vp-sp2 input)::-webkit-slider-runnable-track{background:var(--lt-line)!important;height:4px!important;border-radius:2px}
+html[data-theme-light="1"] input[type=range]:not(.vpl-op input):not(.vp-sp2 input)::-webkit-slider-thumb{background:var(--lt-acc)!important;border:2px solid #fff!important;box-shadow:0 0 0 1.5px var(--lt-acc)!important}
 html[data-theme-light="1"] .swatch{border:1.5px solid var(--lt-line)!important}
 html[data-theme-light="1"] .swatch.on{outline:2.5px solid var(--lt-acc)!important;outline-offset:1px}
 html[data-theme-light="1"] ::-webkit-scrollbar-thumb{background:var(--lt-line)!important;border-radius:6px}
@@ -1155,6 +1182,36 @@ html[data-theme-light="1"] .vp-pb-tile.on .vp-pb-stage{border-color:var(--lt-acc
 .vp-sp2-track input:focus-visible{outline:2px solid #58a7ff;outline-offset:1px;border-radius:3px}
 [data-theme-light="1"] .vp-sp2-track::before{background:#c9d2de}
 [data-theme-light="1"] .vp-sp2-lab b{color:#1f5fae}[data-theme-light="1"] .vp-sp2-lab span:last-child b{color:#9a5a00}
+/* reveal-in (IN side, blue) and reveal-out (OUT side, orange) under the speed slider; the divider sits in the middle of the
+   gap between them; tiles are 30 px, a little smaller only when the panel is very narrow, and the current choice's name gives
+   way first (the labels never widen a group) */
+.vp-sp2-rv{display:flex;justify-content:space-between;align-items:stretch;gap:11px;margin-top:2px;padding-top:6px;border-top:1px solid #2a313b;container-type:inline-size}
+.vp-rv-div{flex:none;width:1px;background:#2a313b}
+.vp-rv{flex:1 1 0;display:flex;flex-direction:column;gap:4px}
+.vp-rv-out{align-items:flex-end}
+.vp-rv-lab{contain:inline-size;align-self:stretch;display:flex;gap:5px;align-items:baseline;font:800 8.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.05em;white-space:nowrap;overflow:hidden}
+.vp-rv-out .vp-rv-lab{justify-content:flex-end}
+.vp-rv-lab b{flex:none}
+.vp-rv-in .vp-rv-lab b{color:#8fc3ff}
+.vp-rv-out .vp-rv-lab b{color:#ffbf6b}
+.vp-rv-lab em{min-width:0;overflow:hidden;text-overflow:ellipsis;font-style:normal;font-weight:700;color:#9aa7b8}
+.vp-rv-row{display:flex;flex:none;gap:3px}
+.vp-rv-t{flex:none;display:flex;align-items:center;justify-content:center;width:clamp(22px,calc((100cqw - 36px) / 6),30px);height:20px;padding:0;border:1px solid #3c4a5c;border-radius:3px;background:#161b22;color:#c3cdda;cursor:pointer;overflow:hidden}
+.vp-rv-t .mp-stage.mp-word{width:auto;height:14px}
+.vp-rv-t .mp-word .mp-l{font-size:9px!important}
+.vp-rv-t .mp-word .mp-l.mp-gap{margin-left:2px}
+.vp-rv-t:hover{border-color:#5b6b80;color:#fff}
+.vp-rv-in .vp-rv-t.on{border-color:#58a7ff;background:#163a68;color:#fff}
+.vp-rv-out .vp-rv-t.on{border-color:#ffb057;background:#4d300d;color:#fff}
+.vp-rv-t:focus-visible{outline:2px solid #58a7ff;outline-offset:1px}
+[data-theme-light="1"] .vp-sp2-rv{border-top-color:#c9d2de}
+[data-theme-light="1"] .vp-rv-div{background:#c9d2de}
+[data-theme-light="1"] .vp-rv-in .vp-rv-lab b{color:#1f5fae}
+[data-theme-light="1"] .vp-rv-out .vp-rv-lab b{color:#9a5a00}
+[data-theme-light="1"] .vp-rv-lab em{color:#4a5566}
+[data-theme-light="1"] .vp-rv-t{background:var(--lt-btn,#fff);border:1.5px solid var(--lt-line,#b9c3d0);color:var(--lt-text,#1d2733)}
+[data-theme-light="1"] .vp-rv-in .vp-rv-t.on{background:#dcebff;border-color:#1f5fae;color:#0f2f57}
+[data-theme-light="1"] .vp-rv-out .vp-rv-t.on{background:#ffe9cc;border-color:#9a5a00;color:#4a2a00}
 /* ===== 1.4.1 VJ loop selection, reorder marks, menus ===== */
 #loopGroups .loop.sel{outline:2.5px solid #ffb84d;outline-offset:-2.5px;box-shadow:inset 0 0 0 40px rgba(255,184,77,.16)}
 #loopGroups .loop.drop-before{box-shadow:-4px 0 0 0 #58a7ff}
@@ -1345,9 +1402,32 @@ html[data-theme-light="1"] .vpl-pk-tile{border-color:var(--lt-line)!important}
 html[data-theme-light="1"] .vpl-pk-empty{color:var(--lt-muted)}
 .vpl-cell,.vpl-col{width:auto}
 
-/* square clip slots: --vpl-sq (picture) and --vpl-cw (slot width) come from vplFitCols */
-.vpl-cell{width:var(--vpl-cw,63px);height:calc(var(--vpl-sq,60px) + 18px)}
-.vpl-head{height:calc(var(--vpl-sq,60px) + 18px)}
+/* clip slots (Resolume size): 64 px wide (--vpl-sq), as tall as the layer's --sq (64 px = square unless the layer was
+   stretched); the picture fills the slot */
+.vpl-cell{width:var(--vpl-cw,67px);height:calc(var(--sq,64px) + 18px)}
+.vpl-head{height:calc(var(--sq,64px) + 18px);min-height:58px;padding-left:14px}
+.vpl-col{width:var(--vpl-cw,67px)}
+/* layer grip (drag to move the layer) and bottom edge (drag to resize it) */
+.vpl-grip{position:absolute;left:0;top:0;bottom:0;width:10px;cursor:grab;background:radial-gradient(circle,#5b6676 1px,transparent 1.4px) 2px 50%/4px 4px repeat-y;background-size:4px 4px;opacity:.8}
+.vpl-grip:hover{background-color:#26476f;opacity:1}
+.vpl-grip:active{cursor:grabbing}
+.vpl-rs{position:absolute;left:10px;right:0;bottom:-3px;height:7px;cursor:ns-resize;z-index:2}
+.vpl-rs::after{content:"";position:absolute;left:30%;right:30%;bottom:3px;height:2px;border-radius:1px;background:transparent}
+.vpl-head:hover .vpl-rs::after{background:#3d4a5c}
+.vpl-rs:hover::after,body.vpl-resizing .vpl-rs::after{background:#58a7ff!important;left:10%;right:10%}
+body.vpl-resizing,body.vpl-resizing *{cursor:ns-resize!important;user-select:none!important}
+/* where a moved layer / column goes */
+.vpl-head.vpl-ins-a{box-shadow:0 -3px 0 #58a7ff}
+.vpl-head.vpl-ins-b{box-shadow:0 3px 0 #58a7ff}
+.vpl-col.vpl-ins-a{box-shadow:-3px 0 0 #58a7ff}
+.vpl-col.vpl-ins-b{box-shadow:3px 0 0 #58a7ff}
+body.vpl-dragging-layer .vpl-head{cursor:grabbing}
+/* undo / redo / reset in the deck bar */
+.vpl-tools .vpl-hist{padding:0 7px}
+.vpl-tools button:disabled{opacity:.4;cursor:default}
+html[data-theme-light="1"] .vpl-grip{background-image:radial-gradient(circle,#8a96a8 1px,transparent 1.4px)}
+html[data-theme-light="1"] .vpl-grip:hover{background-color:var(--lt-acc-bg)}
+html[data-theme-light="1"] .vpl-head:hover .vpl-rs::after{background:var(--lt-line)}
 .vpl-cell>.vpl-strip{padding:0 4px!important}
 .vpl-tools .vpl-codec{color:#ffd89a}
 /* ===== 1.4.1 keyboard customization + map mode ===== */
@@ -1427,15 +1507,15 @@ html[data-theme-light="1"] .vpl-pk-empty{color:var(--lt-muted)}
 .vp-confirm button.primary{background:#1d63c9;border-color:#3d84e6;color:#fff}
 .vpl-map{display:inline-flex;align-items:center;gap:4px}
 /* map mode */
-body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]){outline:1.5px dashed #2fd0ff!important;outline-offset:-1.5px;cursor:crosshair!important}
-body.vp-map-mode .vpl-head{outline:1.5px dashed #2fd0ff;outline-offset:-1.5px;cursor:crosshair}
+body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f!important;outline-offset:-1.5px;cursor:crosshair!important}
+body.vp-map-mode .vpl-head:not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f;outline-offset:-1.5px;cursor:crosshair}
 body.vp-map-mode [data-vpk-key]:not(.vpl-head):not(.vpl-col):not(.vpl-cell){position:relative}
 body.vp-map-mode [data-vpk-key]::after{content:attr(data-vpk-key);position:absolute;right:1px;top:1px;z-index:6;padding:1px 3px;border-radius:2px;background:#ffd23f;color:#141414;font:800 8.5px/1.15 Montserrat,system-ui,sans-serif;letter-spacing:0;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}
 body.vp-map-mode .vpk-armed{outline:2.5px solid #ffd23f!important;outline-offset:-2.5px;animation:vpk-arm .9s ease-in-out infinite}
 @keyframes vpk-arm{50%{outline-color:#ff8a00}}
-.vpk-mapbar{position:fixed;left:50%;top:48px;transform:translateX(-50%);z-index:2147479000;display:flex;align-items:center;gap:12px;padding:8px 10px 8px 14px;background:#0f2540;border:1.5px solid #2fd0ff;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);color:#e8f6ff;font:600 11px/1.3 Montserrat,system-ui,sans-serif;max-width:94vw}
+.vpk-mapbar{position:fixed;left:50%;top:48px;transform:translateX(-50%);z-index:2147479000;display:flex;align-items:center;gap:12px;padding:8px 10px 8px 14px;background:#0f2540;border:1.5px solid #ffd23f;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);color:#e8f6ff;font:600 11px/1.3 Montserrat,system-ui,sans-serif;max-width:94vw}
 .vpk-mapbar[hidden]{display:none}
-.vpk-mapbar b{display:inline-flex;align-items:center;gap:6px;font:800 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#2fd0ff;white-space:nowrap}
+.vpk-mapbar b{display:inline-flex;align-items:center;gap:6px;font:800 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#ffd23f;white-space:nowrap}
 .vpk-mapmsg{min-width:0}
 .vpk-route{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
 .vpk-route>span{font:800 8.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.07em;color:#8fc6e6;margin-right:4px}
@@ -1465,9 +1545,9 @@ html[data-theme-light="1"] :is(.vpk-akey,.vpk-press,.vpk-dirty){color:#a35f00}
 
 /* map mode: the area being mapped and the result of a key press */
 body.vpk-zoning :is(.app-header,aside.sidebar,aside.settings,section.stage,.panel.controls,.panel.songlines):not(.vpk-zone){opacity:.3;filter:saturate(.3);transition:opacity .15s,filter .15s}
-.vpk-zone{box-shadow:0 0 0 2px #2fd0ff,0 0 24px rgba(47,208,255,.32)!important}
+.vpk-zone{box-shadow:0 0 0 2px #ffd23f,0 0 24px rgba(255,210,63,.3)!important}
 .vpk-rel{box-shadow:inset 0 0 0 2px rgba(255,210,63,.8)!important}
-.vpk-zonetag{position:fixed;z-index:2147478999;padding:3px 9px;border-radius:10px;background:#2fd0ff;color:#03131a;font:800 9px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.08em;pointer-events:none;box-shadow:0 3px 10px rgba(0,0,0,.45)}
+.vpk-zonetag{position:fixed;z-index:2147478999;padding:3px 9px;border-radius:10px;background:#ffd23f;color:#141414;font:800 9px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.08em;pointer-events:none;box-shadow:0 3px 10px rgba(0,0,0,.45)}
 body.vp-map-mode .vpk-armed{outline:3px solid #ffd23f!important;outline-offset:-3px;box-shadow:0 0 0 3px rgba(255,210,63,.35),0 0 18px rgba(255,210,63,.65)!important}
 body.vp-map-mode .vpk-flash{outline:3px solid #4fd17f!important;outline-offset:-3px;animation:vpk-flash 1.3s ease-out}
 body.vp-map-mode .vpk-flash-x{outline:3px solid #f0a53a!important;outline-offset:-3px;animation:vpk-flashx 1.3s ease-out}
@@ -1482,6 +1562,10 @@ body.vp-map-mode .vpk-flash[data-vpk-key]::after{animation:vpk-pop .6s ease-out;
 .vpk-mapbar.ok kbd{background:#4fd17f}
 .vpk-mapbar .vpk-ok{color:#4fd17f;font-weight:800}
 .vpk-mapbar small{opacity:.75}
+/* MAP MODE marks are yellow (the app's own selected / focus borders are blue), so what can be mapped never looks like a
+   normal selection; light mode uses a deeper gold that shows on light controls */
+html[data-theme-light="1"] body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline-color:#c98f00!important}
+html[data-theme-light="1"] .vpk-zone{box-shadow:0 0 0 2px #c98f00,0 0 24px rgba(201,143,0,.3)!important}
 /* operator's preview: a live copy of Project Output fills the stage's 16:9 screen instead of lyric text + thumbnails.
    The screen keeps the size and frame it has while Project Output is closed; the picture is cropped to the output's screen
    and, if that box is not 16:9 (a narrow window with "auto" resolution), sits in it on the screen's own background */
@@ -1558,6 +1642,8 @@ const VP_MOTION_TIPS={LEFT:{in:'Starts on the right and moves left',out:'Leaves 
 function vpMotionHidden(v,phase){let d=v.replace('BLUR','').trim(),t={opacity:0},x=0,y=0;if(d==='ASCEND')y=phase==='in'?40:-40;else if(d==='DESCEND')y=phase==='in'?-40:40;else if(d==='LEFT')x=phase==='in'?60:-60;else if(d==='RIGHT')x=phase==='in'?-60:60;let tr=[];if(x||y)tr.push('translate('+x+'%,'+y+'%)');if(v==='POP')tr.push('scale(.45)');if(tr.length)t.transform=tr.join(' ');if(v.startsWith('BLUR'))t.filter='blur(3px)';return t}
 function vpCssProps(o){return Object.entries(o).map(([k,v])=>k+':'+v).join(';')}
 (function(){if(!VP141.ui)return;let box=$('#lyricMotionControls');if(!box)return;
+ /* the transition editor sits right under LYRIC POSITION, above FONT, for quicker access */
+ let fontSet=$('#font')?.closest('.setting');if(fontSet&&fontSet.parentNode===box.parentNode&&fontSet.compareDocumentPosition(box)&Node.DOCUMENT_POSITION_FOLLOWING)box.after(fontSet);
  const MOT=['FADE','POP','ASCEND','DESCEND','LEFT','RIGHT','BLUR','BLUR ASCEND','BLUR DESCEND','BLUR LEFT','BLUR RIGHT'],key=v=>v.replace(/\s+/g,'-').toLowerCase();
  let css='';
  MOT.forEach(v=>['in','out'].forEach(ph=>{let hid=vpCssProps(vpMotionHidden(v,ph)),show='opacity:1;transform:none;filter:none',name='mp-'+ph+'-'+key(v);
@@ -1623,11 +1709,19 @@ const VP_MOTION_PRESETS=[
 function vpStylePreset(p){let[name,font,b,i,color,end,glow,outline,shadow]=p;return{font,bold:!!b,italic:!!i,color,gradient:!!end,colorEnd:end||S.style.colorEnd||'#3286d7',glow:!!glow,glowStrength:glow?glow[0]:S.style.glowStrength,glowColor:glow?glow[1]:S.style.glowColor,outlineSize:outline?outline[0]:0,outlineColor:outline?outline[1]:S.style.outlineColor,shadow:!!shadow,shadowStrength:shadow?shadow[0]:S.style.shadowStrength,shadowColor:shadow?shadow[1]:S.style.shadowColor}}
 /* one speed slider for both transitions: IN starts at the left end and slides right, OUT starts at the right end and slides
    left (each half of the track is 0-3000 ms); the fills show the fade-in and fade-out like the fade handles on a clip */
+/* under the speed slider: reveal-in on the IN side (left), reveal-out on the OUT side (right), the same three choices as the
+   transition editor (whole line, word by word, letter by letter) as small "ABC" tiles; a click presses the editor's button */
+const VP_RV=[['FULL','Full line','LINE'],['WORD','Word by word','WORD'],['CHARACTER','Letter by letter','LETTER']];
+function vpRvTiles(ph){return VP_RV.map(([v,n])=>{let g=v==='WORD'?[0,0,1]:v==='CHARACTER'?[0,1,2]:[0,0,0];
+ return '<button type="button" class="vp-rv-t mp-tile" data-rv="'+ph+'" data-v="'+v+'" data-mp="rv-'+ph+'-'+v.toLowerCase()+'" aria-pressed="false" title="Reveal '+ph+': '+n+'" aria-label="Reveal '+ph+': '+n+'"><span class="mp-stage mp-word">'
+  +['A','B','C'].map((c,i)=>'<span class="mp-l'+(v==='WORD'&&i===2?' mp-gap':'')+'" style="--i:'+g[i]+'">'+c+'</span>').join('')+'</span></button>'}).join('')}
 function vpSpeed2(){return '<div class="vp-sp2" role="group" aria-label="Transition speed: IN from the left end, OUT from the right end">'
  +'<div class="vp-sp2-lab"><span><b>IN</b> <output data-o="inDur"></output></span><span><output data-o="outDur"></output> <b>OUT</b></span></div>'
  +'<div class="vp-sp2-track"><i class="vp-sp2-fin"></i><i class="vp-sp2-fout"></i>'
  +'<input type="range" min="0" max="3000" step="25" data-sp="inDur" aria-label="Transition-in speed in milliseconds (slide right: slower)">'
- +'<input type="range" min="0" max="3000" step="25" data-sp="outDur" dir="rtl" aria-label="Transition-out speed in milliseconds (slide left: slower)"></div></div>'}
+ +'<input type="range" min="0" max="3000" step="25" data-sp="outDur" dir="rtl" aria-label="Transition-out speed in milliseconds (slide left: slower)"></div>'
+ +'<div class="vp-sp2-rv"><div class="vp-rv vp-rv-in" role="group" aria-label="Reveal in"><span class="vp-rv-lab"><b>REVEAL IN</b><em data-rvn="in"></em></span><span class="vp-rv-row">'+vpRvTiles('in')+'</span></div><i class="vp-rv-div" aria-hidden="true"></i>'
+ +'<div class="vp-rv vp-rv-out" role="group" aria-label="Reveal out"><span class="vp-rv-lab"><em data-rvn="out"></em><b>REVEAL OUT</b></span><span class="vp-rv-row">'+vpRvTiles('out')+'</span></div></div></div>'}
 function vpMotionPreset(p){return{in:p[1],revealIn:p[2],out:p[3],revealOut:p[4],movement:p[5]}}
 function vpStyleMatches(p){let x=S.style,[,font,b,i,color,end,glow,outline,shadow]=p;return x.font===font&&!!x.bold===!!b&&!!x.italic===!!i&&x.color===color&&!!x.gradient===!!end&&(!end||x.colorEnd===end)&&!!x.glow===!!glow&&(!glow||(+x.glowStrength===glow[0]&&x.glowColor===glow[1]))&&(+x.outlineSize||0)===(outline?outline[0]:0)&&(!outline||x.outlineColor===outline[1])&&!!x.shadow===!!shadow&&(!shadow||(+x.shadowStrength===shadow[0]&&x.shadowColor===shadow[1]))}
 function vpMotionMatches(p){let x=S.style;return x.in===p[1]&&x.revealIn===p[2]&&x.out===p[3]&&x.revealOut===p[4]&&x.movement===p[5]}
@@ -1661,8 +1755,12 @@ function vpMotionMatches(p){let x=S.style;return x.in===p[1]&&x.revealIn===p[2]&
   if(p[5]!=='STILL'){let z=p[5]==='ZOOM IN';anims.push(wrap.animate([{transform:'scale('+(z?1:1.2)+')'},{transform:'scale('+(z?1.2:1)+')'}],{duration:T,iterations:Infinity,easing:'linear'}))}
   b.__mpAnims=anims}
  /* speed sliders mirror the transition sliders below */
- const wireSpeed=el=>el.querySelectorAll('input').forEach(inp=>inp.addEventListener('input',()=>{let src=$('#'+inp.dataset.sp);if(src){src.value=inp.value;src.dispatchEvent(new Event('input',{bubbles:true}));src.dispatchEvent(new Event('change',{bubbles:true}))}else{S.style[inp.dataset.sp]=+inp.value;renderLyricMotionControls();save()}paintSpeed()}));wireSpeed(speed);
- function paintSpeed(){let a=+S.style.inDur||0,b=+S.style.outDur||0;all('.vp-sp2').forEach(w=>{w.querySelectorAll('input').forEach(inp=>inp.value=S.style[inp.dataset.sp]);w.querySelectorAll('output').forEach(o=>o.textContent=S.style[o.dataset.o]+' ms');w.style.setProperty('--sp-in',Math.min(1,a/3000));w.style.setProperty('--sp-out',Math.min(1,b/3000))})}
+ const wireSpeed=el=>{el.querySelectorAll('input').forEach(inp=>inp.addEventListener('input',()=>{let src=$('#'+inp.dataset.sp);if(src){src.value=inp.value;src.dispatchEvent(new Event('input',{bubbles:true}));src.dispatchEvent(new Event('change',{bubbles:true}))}else{S.style[inp.dataset.sp]=+inp.value;renderLyricMotionControls();save()}paintSpeed()}));
+  el.querySelectorAll('.vp-rv-t').forEach(t=>t.addEventListener('click',()=>{let k=t.dataset.rv==='in'?'revealIn':'revealOut',src=document.querySelector('#lyricMotionControls [data-motion="'+k+'"][data-value="'+t.dataset.v+'"]');
+   if(src)src.click();else{S.style[k]=t.dataset.v;applyStyle();save()}paintSpeed()}))};wireSpeed(speed);
+ function paintSpeed(){let a=+S.style.inDur||0,b=+S.style.outDur||0;all('.vp-sp2').forEach(w=>{w.querySelectorAll('input').forEach(inp=>inp.value=S.style[inp.dataset.sp]);w.querySelectorAll('output').forEach(o=>o.textContent=S.style[o.dataset.o]+' ms');w.style.setProperty('--sp-in',Math.min(1,a/3000));w.style.setProperty('--sp-out',Math.min(1,b/3000));
+  w.querySelectorAll('.vp-rv-t').forEach(t=>{let on=S.style[t.dataset.rv==='in'?'revealIn':'revealOut']===t.dataset.v;t.classList.toggle('on',on);t.setAttribute('aria-pressed',String(on))});
+  w.querySelectorAll('[data-rvn]').forEach(e=>{let v=S.style[e.dataset.rvn==='in'?'revealIn':'revealOut'];e.textContent=(VP_RV.find(r=>r[0]===v)||[,,''])[2]})})}
  let tab=S.presetTab==='motion'?'motion':'style';
  function setTab(t){tab=t;S.presetTab=t;box.dataset.tab=t;if(pb&&pbTab!==t){pbTab=t;pbBuild()}box.querySelectorAll('[data-pt]').forEach(x=>{x.classList.toggle('on',x.dataset.pt===t);x.setAttribute('aria-selected',String(x.dataset.pt===t))});if(t!=='motion')speed.classList.remove('show');paint()}
  box.querySelectorAll('[data-pt]').forEach(x=>x.onclick=()=>{if(box.classList.contains('folded'))fold(false);setTab(x.dataset.pt);save()});
@@ -1769,13 +1867,29 @@ function vpMoveLoops(ids,to){let liveId=S.vjLoops[S.liveLoop-1]?.id,moving=S.vjL
    lyric to the column (stored as '@col:<column id>' in the song's lyric map): in LAYERS the line plays the whole column, in SINGLE
    it plays the column's Layer 1 clip. A plain loop on a lyric plays on Layer 1 in LAYERS. The Project Output plays the layers;
    while it is open the control window shows still pictures only, like single mode. ===== */
-const VPL_BLENDS=[['normal','Alpha'],['plus-lighter','Add'],['screen','Screen'],['multiply','Multiply'],['overlay','Overlay'],['lighten','Lighten'],['darken','Darken'],['difference','Difference']],VPL_MAX_LAYERS=8,VPL_MAX_COLS=50,VPL_COL='@col:';
+const VPL_BLENDS=[['normal','Alpha'],['plus-lighter','Add'],['screen','Screen'],['multiply','Multiply'],['overlay','Overlay'],['lighten','Lighten'],['darken','Darken'],['difference','Difference']],VPL_MAX_LAYERS=8,VPL_MAX_COLS=50,VPL_COL='@col:',
+ /* clip slot picture: a fixed square like Resolume (it does not grow with the deck); a layer made taller or shorter stretches
+   its slots (same width, h is the picture height) */
+ VPL_SQ=64,VPL_SQMIN=40,VPL_SQMAX=160;
+const vplSq=L=>L&&L.h>=VPL_SQMIN&&L.h<=VPL_SQMAX?L.h:VPL_SQ;
+/* undo / redo state (see vplHistRec); declared early because the song-switch wrappers below use it */
+const VPH={past:[],future:[],last:null,song:null,mute:0,t:0};
+let vplUndoLyric0=()=>{};
+const vplHistFor=(list,s)=>{for(let i=list.length-1;i>=0;i--)if(list[i].s===s)return i;return -1};
 function vplUid(){return'L'+Math.random().toString(36).slice(2,10)}
-function vplNewLayer(cols){return{id:vplUid(),name:'',opacity:1,blend:'normal',bypass:false,solo:false,cells:Array(cols).fill(null),liveId:null,liveCol:null}}
+function vplNewLayer(cols){return{id:vplUid(),name:'',opacity:1,blend:'normal',bypass:false,solo:false,h:null,cells:Array(cols).fill(null),liveId:null,liveCol:null}}
 function vplDefaultComp(){return{cols:8,colIds:Array.from({length:8},()=>vplUid()),layers:[0,1,2].map(()=>vplNewLayer(8)),sel:0,liveCol:null}}
 function vplClean(c){if(!c||typeof c!=='object'||!Array.isArray(c.layers)||!c.layers.length)return vplDefaultComp();let cols=Math.max(1,Math.min(VPL_MAX_COLS,parseInt(c.cols,10)||8)),seen=new Set(),cseen=new Set(),colIds=Array.from({length:cols},(_,k)=>{let v=c.colIds?.[k];v=typeof v==='string'&&v.length<=24&&!cseen.has(v)?v:vplUid();cseen.add(v);return v});
- let layers=c.layers.slice(0,VPL_MAX_LAYERS).map(l=>{let id=typeof l?.id==='string'&&!seen.has(l.id)?l.id:vplUid();seen.add(id);let op=Number(l?.opacity);return{id,name:String(l?.name||'').slice(0,40),opacity:Number.isFinite(op)?Math.max(0,Math.min(1,op)):1,blend:VPL_BLENDS.some(b=>b[0]===l?.blend)?l.blend:'normal',bypass:!!l?.bypass,solo:!!l?.solo,cells:Array.from({length:cols},(_,k)=>typeof l?.cells?.[k]==='string'?l.cells[k]:null),liveId:typeof l?.liveId==='string'?l.liveId:null,liveCol:Number.isInteger(l?.liveCol)&&l.liveCol>=0&&l.liveCol<cols?l.liveCol:null}});
- return{cols,colIds,layers,sel:Math.max(0,Math.min(layers.length-1,parseInt(c.sel,10)||0)),liveCol:Number.isInteger(c.liveCol)&&c.liveCol>=0&&c.liveCol<cols?c.liveCol:null}}
+ let layers=c.layers.slice(0,VPL_MAX_LAYERS).map(l=>{let id=typeof l?.id==='string'&&!seen.has(l.id)?l.id:vplUid();seen.add(id);let op=Number(l?.opacity);return{id,name:String(l?.name||'').slice(0,40),opacity:Number.isFinite(op)?Math.max(0,Math.min(1,op)):1,blend:VPL_BLENDS.some(b=>b[0]===l?.blend)?l.blend:'normal',bypass:!!l?.bypass,solo:!!l?.solo,h:(()=>{let h=Math.round(Number(l?.h));return h>=VPL_SQMIN&&h<=VPL_SQMAX?h:null})(),cells:Array.from({length:cols},(_,k)=>typeof l?.cells?.[k]==='string'?l.cells[k]:null),liveId:typeof l?.liveId==='string'?l.liveId:null,liveCol:Number.isInteger(l?.liveCol)&&l.liveCol>=0&&l.liveCol<cols?l.liveCol:null}});
+ /* base: the order before any drag (RESET puts layers and columns back in it); vplBaseSync adds and removes ids */
+ let ids=a=>Array.isArray(a)?a.filter(x=>typeof x==='string'):null,base=c.base&&typeof c.base==='object'?{L:ids(c.base.L),C:ids(c.base.C)}:null;if(base&&(!base.L||!base.C))base=null;
+ let out={cols,colIds,layers,sel:Math.max(0,Math.min(layers.length-1,parseInt(c.sel,10)||0)),liveCol:Number.isInteger(c.liveCol)&&c.liveCol>=0&&c.liveCol<cols?c.liveCol:null,base};vplBaseSync(out);return out}
+/* keep the original order in step with layers / columns added or deleted (a new one goes after its neighbour) */
+function vplBaseSync(C=S.comp){let b=C.base||(C.base={L:C.layers.map(l=>l.id),C:C.colIds.slice()});
+ const sync=(arr,cur)=>{let set=new Set(cur);arr=arr.filter((x,i)=>set.has(x)&&arr.indexOf(x)===i);let have=new Set(arr);cur.forEach((x,i)=>{if(have.has(x))return;let k=-1;for(let j=i-1;j>=0;j--){let p=arr.indexOf(cur[j]);if(p>=0){k=p;break}}arr.splice(k+1,0,x);have.add(x)});return arr};
+ b.L=sync(b.L,C.layers.map(l=>l.id));b.C=sync(b.C,C.colIds)}
+function vplMoved(C=S.comp){let b=C.base;return !!b&&(b.L.join()!==C.layers.map(l=>l.id).join()||b.C.join()!==C.colIds.join())}
+function vplSized(C=S.comp){return C.layers.some(L=>L.h!=null&&L.h!==VPL_SQ)}
 function vplLayerName(L,i){return L.name||'Layer '+(i+1)}
 /* ---------- engine: one stack of layer elements inside #outputScreen (control window and Project Output) ---------- */
 const VPL={root:null,map:new Map()};
@@ -1816,11 +1930,18 @@ if(VP141.ui){
  S.vjLayout=S.vjLayout==='layers'?'layers':'single';S.comp=vplClean(S.comp);
  let po=window.publishOutput;window.publishOutput=function(){let r=po.apply(this,arguments);vplOutput();return r};
  let pss=window.persistSongSettings;window.persistSongSettings=function(){let r=pss.apply(this,arguments),c=song();if(c&&c.settings)c.settings.comp=JSON.parse(JSON.stringify(S.comp));return r};
- let rss=window.restoreSongSettings;window.restoreSongSettings=function(index){vplRestoring=true;let r;try{r=rss.apply(this,arguments)}finally{vplRestoring=false}S.comp=vplClean(S.songs[index]?.settings?.comp);if(vplOn()&&(S.liveLoop||vjPendingId))stopVJPlayback();vplRender();vplOutput();return r};
+ let rss=window.restoreSongSettings;window.restoreSongSettings=function(index){vplRestoring=true;let r;try{r=rss.apply(this,arguments)}finally{vplRestoring=false}S.comp=vplClean(S.songs[index]?.settings?.comp);if(vplOn()&&(S.liveLoop||vjPendingId))stopVJPlayback();vplRender();vplOutput();
+  /* undo history: start from this song's composition; lyric redo steps of other songs are dropped (their lyric undo was reset) */
+  VPH.future=VPH.future.filter(e=>e.k!=='lyr');VPH.song=S.songs[index];VPH.last=vplSnap();vplHistPaint();return r};
+ /* one undo / redo timeline: lyric edits (Ctrl+Z / Ctrl+Y from the main script's lyric keys) and layer changes */
+ vplUndoLyric0=window.undoLyricEdit;let cle=window.commitLyricEntries;
+ if(typeof cle==='function')window.commitLyricEntries=function(s){let r=cle.apply(this,arguments);VPH.past.push({k:'lyr',s});if(VPH.past.length>100)VPH.past.shift();VPH.future=VPH.future.filter(e=>e.s!==s);try{vplHistSync()}catch(e){}vplHistPaint();return r};
+ window.undoLyricEdit=function(){return vplUndo()};
+ window.vpHistory={undo:vplUndo,redo:vplRedo,state:()=>({past:VPH.past.filter(e=>e.s===song()).map(e=>e.k),future:VPH.future.filter(e=>e.s===song()).map(e=>e.k)})};
  let cvl=window.changeVJLoop;window.changeVJLoop=function(number){if(vplOn()){if(vplRestoring)return Promise.resolve();let l=S.vjLoops[number-1];if(l)vplPlayLoop(l.id);return Promise.resolve()}return cvl.apply(this,arguments)};
  if(outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='request'||e.data?.type==='output-closed')vplOutput()});
 }
-function vplCommit(){vplRender();save()}
+function vplCommit(){vplBaseSync();vplRender();vplHistRec();save()}
 function vplTrigger(li,col){let L=S.comp.layers[li];if(!L)return;let id=L.cells[col];S.comp.sel=li;if(!id){/* an empty slot fades its layer out to nothing (Resolume style), with the VJ transition */if(L.liveId||L.liveCol!=null){L.liveId=null;L.liveCol=null;vplCommit()}else vplRender();return}L.liveId=id;L.liveCol=col;vplCommit()}
 function vplTriggerColumn(col){if(col<0||col>=S.comp.cols)return;S.comp.layers.forEach(L=>{let id=L.cells[col]||null;L.liveId=id;L.liveCol=id?col:null});S.comp.liveCol=col;vplCommit()}
 function vplPlayLoop(id,li=S.comp.sel){let L=S.comp.layers[li];if(!L||!S.vjLoops.some(l=>l.id===id))return;let c=L.cells.indexOf(id);L.liveId=id;L.liveCol=c>=0?c:null;vplCommit()}
@@ -1835,7 +1956,49 @@ function vplInsertColumn(at){let C=S.comp;if(C.cols>=VPL_MAX_COLS){msg('Up to '+
 async function vplDeleteColumn(col){let C=S.comp;if(C.cols<=1)return;if(C.layers.some(L=>L.cells[col])&&!(await vpConfirm('Delete column '+(col+1)+'?','Its clips are removed from every layer. The VJ loops stay in the library.','DELETE')))return;C.cols--;let gone=VPL_COL+C.colIds.splice(col,1)[0],s=song();C.layers.forEach(L=>{L.cells.splice(col,1);if(L.liveCol===col)L.liveCol=null;else if(L.liveCol!==null&&L.liveCol>col)L.liveCol--});if(C.liveCol===col)C.liveCol=null;else if(C.liveCol!==null&&C.liveCol>col)C.liveCol--;
  if(s){let m=getLyricMap(s);for(const k of Object.keys(m))if(m[k]===gone)delete m[k];decorateLyrics()}vplCommit()}
 function vplSetCell(li,col,id){let L=S.comp.layers[li];if(!L||col<0||col>=S.comp.cols)return;if(L.liveCol===col&&L.cells[col]!==id)L.liveCol=null;L.cells[col]=id}
-window.vpLayersForget=ids=>{let set=new Set(ids);S.comp.layers.forEach(L=>{L.cells=L.cells.map(id=>set.has(id)?null:id);if(set.has(L.liveId)){L.liveId=null;L.liveCol=null}});vplRender()};
+/* ---------- order and size: layers and columns move by dragging (or the right-click menus) and RESET puts them back ---------- */
+const vplReorder=(n,from,to)=>{let o=[...Array(n).keys()];o.splice(to,0,o.splice(from,1)[0]);return o};
+function vplMoveLayer(from,to){let C=S.comp;to=Math.max(0,Math.min(C.layers.length-1,to));if(from===to||!C.layers[from])return;let sel=C.layers[C.sel];
+ /* an unnamed layer keeps its name when it moves (names are by position otherwise) */
+ let ord=vplReorder(C.layers.length,from,to);ord.forEach((old,i)=>{let L=C.layers[old];if(!L.name&&old!==i)L.name='Layer '+(old+1)});C.layers=ord.map(i=>C.layers[i]);C.sel=Math.max(0,C.layers.indexOf(sel));vplCommit();msg(vplLayerName(C.layers[to],to)+' moved')}
+function vplColOrder(ord){let C=S.comp,at=i=>ord.indexOf(i);C.colIds=ord.map(i=>C.colIds[i]);C.layers.forEach(L=>{L.cells=ord.map(i=>L.cells[i]);if(L.liveCol!=null)L.liveCol=at(L.liveCol)});if(C.liveCol!=null)C.liveCol=at(C.liveCol);if(typeof decorateLyrics==='function')decorateLyrics()}
+function vplMoveColumn(from,to){let C=S.comp;to=Math.max(0,Math.min(C.cols-1,to));if(from===to||from<0||from>=C.cols)return;vplColOrder(vplReorder(C.cols,from,to));vplCommit();msg('Column '+(from+1)+' moved to '+(to+1))}
+function vplSetHeight(li,h,commit=true){let C=S.comp,Ls=li==null?C.layers:[C.layers[li]].filter(Boolean);h=h==null?null:Math.round(Math.max(VPL_SQMIN,Math.min(VPL_SQMAX,h)));Ls.forEach(L=>L.h=h===VPL_SQ?null:h);if(commit){vplCommit();vplCapStage()}}
+function vplResetLayout(){let C=S.comp;vplBaseSync();if(!vplMoved()&&!vplSized()){msg('Layers and columns are already in their original order and size');return}let sel=C.layers[C.sel],pos=new Map(C.base.L.map((id,i)=>[id,i]));
+ C.layers=C.layers.slice().sort((a,b)=>pos.get(a.id)-pos.get(b.id));C.layers.forEach((L,i)=>{L.h=null;if(L.name==='Layer '+(i+1))L.name=''});C.sel=Math.max(0,C.layers.indexOf(sel));
+ let cp=new Map(C.base.C.map((id,i)=>[id,i]));vplColOrder([...Array(C.cols).keys()].sort((a,b)=>cp.get(C.colIds[a])-cp.get(C.colIds[b])));vplCommit();vplCapStage();msg('Layers and columns are back in their original order and size')}
+/* ---------- undo / redo: one timeline (per song) for lyric edits and layer changes; Ctrl+Z / Ctrl+Y (Ctrl+Shift+Z) ----------
+   A layer change is anything vplCommit saves that changes the composition itself (slots, layers, columns, order, height,
+   name, blend, opacity, bypass, solo); playing and stopping clips is not a change. Lyric edits keep the main script's own
+   undo (lyrUndo), with redo added here. */
+function vplColLinks(s){let m=getLyricMap(s),o={};for(const k of Object.keys(m))if(vplIsCol(m[k]))o[k]=m[k];return o}
+function vplSnap(){let C=S.comp,s=song();return JSON.stringify({cols:C.cols,colIds:C.colIds,base:C.base||null,layers:C.layers.map(L=>({id:L.id,name:L.name,opacity:L.opacity,blend:L.blend,bypass:L.bypass,solo:L.solo,h:L.h??null,cells:L.cells})),links:s?vplColLinks(s):{}})}
+function vplHistSync(){VPH.song=song();VPH.last=vplSnap()}
+function vplHistKey(a,b){try{let x=JSON.parse(a),y=JSON.parse(b);if(x.cols!==y.cols||x.layers.length!==y.layers.length)return'x';let d=[];y.layers.forEach((L,i)=>{let P=x.layers[i];if(P.id!==L.id){d.push('x');return}for(const k of['opacity','h'])if(P[k]!==L[k])d.push(k+':'+L.id);if(JSON.stringify({...P,opacity:0,h:0})!==JSON.stringify({...L,opacity:0,h:0}))d.push('x')});return d.length===1?d[0]:'x'}catch(e){return'x'}}
+function vplHistRec(){if(VPH.mute||!VP141.ui)return;let s=song(),now=vplSnap();if(VPH.song!==s||VPH.last==null){VPH.song=s;VPH.last=now;return}if(now===VPH.last)return;
+ let key=vplHistKey(VPH.last,now),t=Date.now(),top=VPH.past[VPH.past.length-1];
+ /* repeated nudges of one layer's opacity (keys) become one step */
+ if(!(key!=='x'&&top&&top.k==='comp'&&top.s===s&&top.key===key&&t-VPH.t<1500)){VPH.past.push({k:'comp',s,st:VPH.last,key});if(VPH.past.length>100)VPH.past.shift()}
+ VPH.future=VPH.future.filter(e=>e.s!==s);VPH.last=now;VPH.t=t;vplHistPaint()}
+function vplHistApply(st){let o=JSON.parse(st),C=S.comp,s=song(),live=new Map(C.layers.map(L=>[L.id,{id:L.liveId,col:L.liveCol!=null?C.colIds[L.liveCol]:null}])),cl=C.liveCol!=null?C.colIds[C.liveCol]:null,sel=C.layers[C.sel]?.id;
+ C.cols=o.cols;C.colIds=o.colIds.slice();C.base=o.base;
+ C.layers=o.layers.map(x=>{let p=live.get(x.id)||{},lc=p.col?C.colIds.indexOf(p.col):-1;return{...x,cells:x.cells.slice(),liveId:p.id||null,liveCol:lc>=0&&x.cells[lc]===p.id?lc:null}});
+ let ci=cl?C.colIds.indexOf(cl):-1;C.liveCol=ci>=0?ci:null;let si=C.layers.findIndex(L=>L.id===sel);C.sel=si>=0?si:Math.max(0,Math.min(C.sel,C.layers.length-1));
+ /* lyric links to columns: put back the ones a deleted column took, drop the ones whose column is gone again */
+ if(s){let m=getLyricMap(s),have=new Set(C.colIds);for(const k of Object.keys(m))if(vplIsCol(m[k])&&!have.has(m[k].slice(VPL_COL.length)))delete m[k];for(const[k,v]of Object.entries(o.links||{}))if(!m[k]&&have.has(v.slice(VPL_COL.length))&&+k<(s.lines||[]).length)m[k]=v}
+ VPH.mute++;try{vplCommit()}finally{VPH.mute--}VPH.last=vplSnap();VPH.song=s;if(typeof decorateLyrics==='function')decorateLyrics();vplCapStage()}
+function vplUndo(){let s=song();if(!s){msg('Nothing to undo.');return false}vplHistRec();
+ for(let i;(i=vplHistFor(VPH.past,s))>=0;){let e=VPH.past.splice(i,1)[0];
+  if(e.k==='lyr'){let u=lyrUndo[lyrUndo.length-1];if(!u||u.s!==s)continue;VPH.future.push({k:'lyr',s,snap:{lines:s.lines.slice(),map:{...getLyricMap(s)},live:S.live}});vplUndoLyric0();vplHistSync();vplHistPaint();return true}
+  VPH.future.push({k:'comp',s,st:vplSnap(),key:e.key});vplHistApply(e.st);vplHistPaint();msg('Undone (layers)');return true}
+ vplHistPaint();msg('Nothing to undo.');return false}
+function vplRedo(){let s=song();if(!s){msg('Nothing to redo.');return false}
+ for(let i;(i=vplHistFor(VPH.future,s))>=0;){let e=VPH.future.splice(i,1)[0];
+  if(e.k==='lyr'){lyrUndo.push({s,lines:s.lines.slice(),map:{...getLyricMap(s)},live:S.live});if(lyrUndo.length>50)lyrUndo.shift();VPH.past.push({k:'lyr',s});s.lines=e.snap.lines.slice();s.lyricLoops={...e.snap.map};if(pendingLyric===null)S.live=Math.max(0,Math.min(e.snap.live,s.lines.length-1));lyrSel.clear();lyrAnchor=null;save();render();vplHistSync();vplHistPaint();msg('Redone');return true}
+  VPH.past.push({k:'comp',s,st:vplSnap(),key:e.key});vplHistApply(e.st);vplHistPaint();msg('Redone (layers)');return true}
+ vplHistPaint();msg('Nothing to redo.');return false}
+function vplHistPaint(){let s=song(),bu=$('#vpDeck [data-vt=undo]'),br=$('#vpDeck [data-vt=redo]'),rs=$('#vpDeck [data-vt=reset]');if(bu)bu.disabled=vplHistFor(VPH.past,s)<0;if(br)br.disabled=vplHistFor(VPH.future,s)<0;if(rs)rs.disabled=!vplMoved()&&!vplSized()}
+window.vpLayersForget=ids=>{let set=new Set(ids);S.comp.layers.forEach(L=>{L.cells=L.cells.map(id=>set.has(id)?null:id);if(set.has(L.liveId)){L.liveId=null;L.liveCol=null}});vplRender();if(VPH.song===song())VPH.last=vplSnap()};
 window.vpLayers={on:vplOn,triggerColumn:vplTriggerColumn,trigger:vplTrigger,clearLayer:vplClearLayer,clearAll:vplClearAll,toggle:vplToggle,select:vplSelectLayer,nudge:vplNudgeOpacity,setLayout:m=>vplSetLayout(m),playLoop:vplPlayLoop,assignLyricColumn:(i,col)=>vplAssignLyricColumn(i,col),pick:(li,col)=>vplPicker(li,col,$('#vplGrid .vpl-cell[data-layer="'+li+'"][data-col="'+col+'"]')),importFiles:(files,li,col)=>vplImportFiles(files,li,col)};
 /* ---------- lyric links: a lyric can hold a column ('@col:<id>') as well as a VJ loop id ---------- */
 function vplIsCol(v){return typeof v==='string'&&v.startsWith(VPL_COL)}
@@ -1850,17 +2013,16 @@ function vplSetLayout(mode){if(!VP141.ui)return;mode=mode==='layers'?'layers':'s
 /* in LAYERS the stage gives up height when the deck would not fit under it (up to 55% of the window); the capped height is
    stored back as the stage ratio, so the stage splitter moves from the height on screen */
 /* deck height the stage leaves free: the bar, the column row and one row per layer with the smallest square slot (60 px + strip) */
-function vplNeedH(){return 186+Math.max(1,S.comp.layers.length)*81}
+/* deck height the stage leaves free: the bar, the column row and each layer row (its square + strip) */
+function vplNeedH(){return 186+S.comp.layers.reduce((n,L)=>n+vplSq(L)+21,0)}
 function vplCapStage(){if(!vplOn())return;vplStageX();let m=$('.main'),root=document.documentElement;if(!m)return;let mh=m.clientHeight,max=Math.round(mh-Math.min(mh*.55,vplNeedH())-14),cur=parseFloat(root.style.getPropertyValue('--stage-height'))||0;if(cur>max&&max>=106){root.style.setProperty('--stage-height',max+'px');let mw=m.clientWidth;if(mw>0)S.panes.stageRatio=(max-18)/mw}}
 /* LAYERS layout variables: the lyrics width (the splitter between deck and lyrics, S.panes.layersLyrW) and where the stage
    starts, so it stays where it is in SINGLE while .main runs the full width under the playlist and settings */
 function vplLyrWidth(){let w=Math.round(+S.panes?.layersLyrW||0);document.documentElement.style.setProperty('--vpl-lyr-w',w>=240?w+'px':'28%')}
 function vplStageX(){let app=$('.app'),st=$('aside.settings');if(!app||!st)return;let sp=$('#split-settings'),edge=sp&&sp.offsetWidth?sp.getBoundingClientRect().right:st.getBoundingClientRect().right,cs=getComputedStyle(app),gap=parseFloat(cs.columnGap)||0,left=app.getBoundingClientRect().left+(parseFloat(cs.paddingLeft)||0);document.documentElement.style.setProperty('--vpl-stage-x',Math.max(0,Math.round(edge+gap-left))+'px')}
-/* slot columns share the deck's width: as wide as fits (96-170px each), so a wide deck shows every column bigger */
-/* square clip slots (Resolume style): the picture is a square sized from the deck's height (60-120 px) so every layer fits,
-   the name strip sits below it; columns are as wide as the slots. Uses the scroll box's full height (scrollbar included) so a
-   scrollbar appearing does not change the size again. */
-function vplFitCols(){let sc=$('#vpDeck .vpl-scroll'),g=$('#vplGrid');if(!sc||!g||!S.comp)return;let L=Math.max(1,S.comp.layers.length),h=sc.getBoundingClientRect().height-24-3-4-10,sq=Math.max(60,Math.min(120,Math.floor((h-3*L)/L)-18));if(!(h>0))sq=60;g.style.setProperty('--vpl-sq',sq+'px');g.style.setProperty('--vpl-cw',(sq+3)+'px')}
+/* clip slots (Resolume style): a fixed square picture (VPL_SQ) with the name strip below; a resized layer stretches its slots
+   to its own height (L.h), the width stays */
+function vplFitCols(){let g=$('#vplGrid');if(!g||!S.comp)return;g.style.setProperty('--vpl-sq',VPL_SQ+'px');g.style.setProperty('--vpl-cw',(VPL_SQ+3)+'px')}
 function vplPlaceDeck(){let on=vplOn();document.body.classList.toggle('vp-layers-mode',on);let t=$('.panel.controls .vpl-ttl');if(t)t.textContent=on?'VJ LAYERS':'VJ LOOPS';vplLyrWidth();if(on)vplStageX();
  all('.vp-layout-toggle [data-layout]').forEach(b=>{let a=b.dataset.layout===S.vjLayout;b.classList.toggle('on',a);b.setAttribute('aria-pressed',String(a))});if(typeof renderVJStillMonitor==='function')renderVJStillMonitor();window.dispatchEvent(new Event('resize'))}
 function vplEsc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
@@ -1888,17 +2050,17 @@ async function vplImportFiles(files,li,col){let comp=S.comp,L=comp.layers[li];if
 function vplRender(){if(!VP141.ui)return;let g=$('#vplGrid');if(!g)return;let C=S.comp,known=new Map(S.vjLoops.map((l,i)=>[l.id,{l,n:i+1}])),anySolo=C.layers.some(l=>l.solo);
  C.layers.forEach(L=>{L.cells=L.cells.map(id=>id&&known.has(id)?id:null);if(L.liveId&&!known.has(L.liveId)){L.liveId=null;L.liveCol=null}});
  g.style.setProperty('--vpl-cols',C.cols);vplFitCols();let key=window.vpKeyLabel||(()=>''),h='<div class="vpl-corner"><button type="button" class="vpl-x" data-a="clear-all" title="Clear all layers'+(key('layers.clearAll')?' ('+key('layers.clearAll')+')':'')+'" aria-label="Clear all layers">X</button><span>COMPOSITION</span></div>';
- for(let c=0;c<C.cols;c++){let k=key('layers.column.'+(c+1));h+='<button type="button" class="vpl-col'+(C.liveCol===c?' live':'')+'" data-col="'+c+'" draggable="true" title="Play column '+(c+1)+(k?' ('+k+')':'')+' · drag onto a lyric to link it" aria-label="Play column '+(c+1)+'"><svg viewBox="0 0 24 24" width="9" height="9" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>'+(c+1)+'</button>'}
- for(let i=C.layers.length-1;i>=0;i--){let L=C.layers[i],now=L.liveId&&known.get(L.liveId),muted=anySolo&&!L.solo,nm=vplEsc(vplLayerName(L,i));
-  h+='<div class="vpl-head'+(C.sel===i?' sel':'')+(L.bypass?' bypassed':'')+(muted?' muted':'')+'" data-layer="'+i+'" role="group" aria-label="'+nm+'"><div class="vpl-row1"><button type="button" class="vpl-x" data-a="clear" title="Clear '+nm+'" aria-label="Clear '+nm+'">X</button><button type="button" class="vpl-b'+(L.bypass?' on':'')+'" data-a="bypass" title="Bypass: hide '+nm+' (it keeps playing)" aria-pressed="'+L.bypass+'">B</button><button type="button" class="vpl-s'+(L.solo?' on':'')+'" data-a="solo" title="Solo: show only soloed layers" aria-pressed="'+L.solo+'">S</button><span class="vpl-name" title="Click to select · double-click to rename">'+nm+'</span>'+(now?'<em class="vpl-now" title="Playing: '+vplEsc(now.l.name)+'">'+now.n+'</em>':'')+'</div>'
+ for(let c=0;c<C.cols;c++){let k=key('layers.column.'+(c+1));h+='<button type="button" class="vpl-col'+(C.liveCol===c?' live':'')+'" data-col="'+c+'" draggable="true" title="Play column '+(c+1)+(k?' ('+k+')':'')+' · drag sideways to move it · drag onto a lyric to link it" aria-label="Play column '+(c+1)+'"><svg viewBox="0 0 24 24" width="9" height="9" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>'+(c+1)+'</button>'}
+ for(let i=C.layers.length-1;i>=0;i--){let L=C.layers[i],now=L.liveId&&known.get(L.liveId),muted=anySolo&&!L.solo,nm=vplEsc(vplLayerName(L,i)),sq=' style="--sq:'+vplSq(L)+'px"';
+  h+='<div class="vpl-head'+(C.sel===i?' sel':'')+(L.bypass?' bypassed':'')+(muted?' muted':'')+'" data-layer="'+i+'"'+sq+' role="group" aria-label="'+nm+'"><span class="vpl-grip" draggable="true" title="Drag up or down to move '+nm+'" aria-hidden="true"></span><span class="vpl-rs" title="Drag to stretch '+nm+' taller or shorter (Shift: every layer) · double-click: original size" aria-hidden="true"></span><div class="vpl-row1"><button type="button" class="vpl-x" data-a="clear" title="Clear '+nm+'" aria-label="Clear '+nm+'">X</button><button type="button" class="vpl-b'+(L.bypass?' on':'')+'" data-a="bypass" title="Bypass: hide '+nm+' (it keeps playing)" aria-pressed="'+L.bypass+'">B</button><button type="button" class="vpl-s'+(L.solo?' on':'')+'" data-a="solo" title="Solo: show only soloed layers" aria-pressed="'+L.solo+'">S</button><span class="vpl-name" title="Click to select · double-click to rename">'+nm+'</span>'+(now?'<em class="vpl-now" title="Playing: '+vplEsc(now.l.name)+'">'+now.n+'</em>':'')+'</div>'
    +'<div class="vpl-row2"><select class="vpl-blend" data-a="blend" title="Blend mode" aria-label="Blend mode of '+nm+'">'+VPL_BLENDS.map(([v,t])=>'<option value="'+v+'"'+(L.blend===v?' selected':'')+'>'+t+'</option>').join('')+'</select><label class="vpl-op" title="Opacity of '+nm+'"><input type="range" min="0" max="100" step="1" value="'+Math.round(L.opacity*100)+'" data-a="opacity" aria-label="Opacity of '+nm+'" style="--v:'+Math.round(L.opacity*100)+'%"><output>'+Math.round(L.opacity*100)+'</output></label></div></div>';
   for(let c=0;c<C.cols;c++){let id=L.cells[c],k=id&&known.get(id),live=!!k&&L.liveId===id&&L.liveCol===c;
    let where=nm+', column '+(c+1);
-   h+='<div class="vpl-cell'+(k?'':' empty')+(live?' live':'')+(muted||L.bypass?' dim':'')+'" data-layer="'+i+'" data-col="'+c+'"'+(k?' draggable="true"':'')+'>'
+   h+='<div class="vpl-cell'+(k?'':' empty')+(live?' live':'')+(muted||L.bypass?' dim':'')+'" data-layer="'+i+'" data-col="'+c+'"'+sq+(k?' draggable="true"':'')+'>'
     +'<button type="button" class="vp-cell vpl-hit" title="'+(k?vplEsc(k.n+' · '+k.l.name)+' — click to play · drag to move (Ctrl copies)':'Empty slot — click to fade '+nm+' out to nothing')+'" aria-label="'+(k?'Play '+vplEsc(k.l.name)+', '+where:'Fade out '+nm+' (empty slot, column '+(c+1)+')')+'">'+(k?(k.l.thumbnail?'<img src="'+k.l.thumbnail+'" alt="" draggable="false">':'')+'<b>'+k.n+'</b>':'')+'</button>'
     +'<button type="button" class="vp-cell vpl-strip" title="'+(k?'Change the VJ loop in this slot':'Choose a VJ loop for this slot (or drop video files on it)')+'" aria-label="'+(k?'Change VJ loop: ':'Choose VJ loop: ')+where+'">'+(k?'<i>'+vplEsc(vplShort(k.l.name))+'</i>':'<span class="vpl-add">+ ADD</span>')+'</button></div>'}}
  /* rebuilt only when something in it changed (render() runs on every lyric change), never under an open rename box */
- if(g.__vplH!==h||g.querySelector('.vpl-rename')){g.innerHTML=h;g.__vplH=h}let lb=$('#vplCount');if(lb)lb.textContent=C.layers.length+' × '+C.cols;
+ if(g.__vplH!==h||g.querySelector('.vpl-rename')){g.innerHTML=h;g.__vplH=h}vplHistPaint();let lb=$('#vplCount');if(lb)lb.textContent=C.layers.length+' × '+C.cols;
  if(vplOn()&&typeof renderVJStillMonitor==='function')renderVJStillMonitor()}
 function vplDecorateLyrics(){let ll=$('#lyriclist'),s=song();if(!ll||!s)return;let map=getLyricMap(s),known=new Map(S.vjLoops.map((l,i)=>[l.id,{l,n:i+1}])),on=vplOn();
  [...ll.children].forEach((b,i)=>{let v=map[i],isCol=vplIsCol(v);b.classList.toggle('vpl-has-col',isCol);
@@ -1913,33 +2075,34 @@ function vplDecorateLyrics(){let ll=$('#lyriclist'),s=song();if(!ll||!s)return;l
     under the playlist and settings); transitions stay at the bottom */
  let title=ctl.querySelector('h3'),tn=title&&[...title.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(tn){let sp=document.createElement('span');sp.className='vpl-ttl';sp.textContent=tn.textContent.trim();tn.replaceWith(sp)}
  let deck=document.createElement('section');deck.id='vpDeck';deck.className='vp-deck';deck.setAttribute('aria-label','VJ layers');
- deck.innerHTML='<div class="vpl-bar"><span id="vplCount" class="vpl-count"></span><span class="vpl-hint">Click a clip to play it · an empty slot fades its layer out · the strip under a slot chooses its loop · drag a column number onto a lyric</span><div class="vpl-tools"><button type="button" data-vt="add-layer" title="Add a layer on top">'+vpIcon('plus',12)+' LAYER</button><button type="button" data-vt="add-col" title="Add a column">'+vpIcon('plus',12)+' COLUMN</button><button type="button" data-vt="clear-all" title="Clear all layers">'+vpIcon('x',12)+' CLEAR ALL</button><button type="button" data-vt="vpcodec" class="vpl-codec" title="VPCODEC: convert MP4 / MOV into playback-friendly .vpc loops">⚙ VPCODEC</button></div></div><div class="vpl-scroll"><div id="vplGrid" class="vpl-grid" role="grid" aria-label="Layer clips"></div></div>';
+ deck.innerHTML='<div class="vpl-bar"><span id="vplCount" class="vpl-count"></span><span class="vpl-hint">Click a clip to play it · an empty slot fades its layer out · the strip under a slot chooses its loop · drag a column number onto a lyric</span><div class="vpl-tools"><button type="button" data-vt="add-layer" title="Add a layer on top">'+vpIcon('plus',12)+' LAYER</button><button type="button" data-vt="add-col" title="Add a column">'+vpIcon('plus',12)+' COLUMN</button><button type="button" data-vt="clear-all" title="Clear all layers">'+vpIcon('x',12)+' CLEAR ALL</button><button type="button" data-vt="undo" class="vpl-hist" title="Undo (Ctrl+Z): lyric edits and layer changes" aria-label="Undo"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button><button type="button" data-vt="redo" class="vpl-hist" title="Redo (Ctrl+Y or Ctrl+Shift+Z)" aria-label="Redo"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button><button type="button" data-vt="reset" title="Put layers and columns back in their original order and size">↺ RESET</button><button type="button" data-vt="vpcodec" class="vpl-codec" title="VPCODEC: convert MP4 / MOV into playback-friendly .vpc loops">⚙ VPCODEC</button></div></div><div class="vpl-scroll"><div id="vplGrid" class="vpl-grid" role="grid" aria-label="Layer clips"></div></div>';
  if(title)title.after(deck);else ctl.prepend(deck);
  let th=[...ctl.children].find(h=>h.tagName==='H3'&&h!==title),dp=$('#durationPresets');
  if(th&&dp&&dp.parentElement===ctl){let w=document.createElement('div');w.className='vpl-trans';th.before(w);let n=th;while(n){let next=n.nextElementSibling;w.append(n);if(n===dp)break;n=next}}
  /* single / layers switch beside the panel title */
  let tg=document.createElement('span');tg.className='vp-layout-toggle';tg.setAttribute('role','group');tg.setAttribute('aria-label','VJ layout');tg.innerHTML='<button type="button" data-layout="single" title="SINGLE: one VJ loop at a time (classic)" aria-label="Single VJ loop layout">'+vpIcon('single',13)+'</button><button type="button" data-layout="layers" title="LAYERS: stack loops in layers with blend modes (advanced)" aria-label="Layers VJ layout">'+vpIcon('layers',13)+'</button>';title?.classList.add('vp-title-row');title?.append(tg);
  tg.addEventListener('click',e=>{let b=e.target.closest('[data-layout]');if(b)vplSetLayout(b.dataset.layout)});
- deck.querySelector('.vpl-tools').addEventListener('click',e=>{let b=e.target.closest('[data-vt]');if(!b)return;if(b.dataset.vt==='add-layer')vplAddLayer();else if(b.dataset.vt==='add-col')vplInsertColumn(S.comp.cols);else if(b.dataset.vt==='clear-all')vplClearAll();else if(b.dataset.vt==='vpcodec')$('#openVPCodec')?.click()});
+ deck.querySelector('.vpl-tools').addEventListener('click',e=>{let b=e.target.closest('[data-vt]');if(!b)return;if(b.dataset.vt==='add-layer')vplAddLayer();else if(b.dataset.vt==='add-col')vplInsertColumn(S.comp.cols);else if(b.dataset.vt==='clear-all')vplClearAll();else if(b.dataset.vt==='vpcodec')$('#openVPCodec')?.click();else if(b.dataset.vt==='undo')vplUndo();else if(b.dataset.vt==='redo')vplRedo();else if(b.dataset.vt==='reset')vplResetLayout()});
  /* in LAYERS the splitter between the deck and the lyrics sets the lyrics width (S.panes.layersLyrW) */
  let sl=$('#split-lower'),lyr=$('.panel.songlines'),lyrMax=()=>Math.max(240,($('section.lower')?.clientWidth||900)-6-16-420),setW=w=>{S.panes=S.panes||{};S.panes.layersLyrW=Math.round(Math.max(240,Math.min(lyrMax(),w)));vplLyrWidth()};
  if(sl){sl.addEventListener('pointerdown',e=>{if(!vplOn())return;e.preventDefault();e.stopImmediatePropagation();let x0=e.clientX,w0=lyr.getBoundingClientRect().width;sl.classList.add('dragging');const move=ev=>setW(w0-(ev.clientX-x0)),up=()=>{sl.classList.remove('dragging');removeEventListener('pointermove',move);removeEventListener('pointerup',up);save();dispatchEvent(new Event('resize'))};addEventListener('pointermove',move);addEventListener('pointerup',up)},true);
   sl.addEventListener('keydown',e=>{if(!vplOn()||(e.key!=='ArrowLeft'&&e.key!=='ArrowRight'))return;e.preventDefault();e.stopImmediatePropagation();setW(lyr.getBoundingClientRect().width+(e.key==='ArrowRight'?-16:16));save()},true)}
  let g=$('#vplGrid');if(window.ResizeObserver){let sc=deck.querySelector('.vpl-scroll');if(sc)new ResizeObserver(()=>vplFitCols()).observe(sc)}
- g.addEventListener('click',e=>{let t=e.target;if(t.closest('select,input,label.vpl-op'))return;let col=t.closest('.vpl-col');if(col){vplTriggerColumn(+col.dataset.col);return}let cell=t.closest('.vpl-cell');if(cell){let li=+cell.dataset.layer,c=+cell.dataset.col;if(t.closest('.vpl-strip'))vplPicker(li,c,cell);else vplTrigger(li,c);return}let x=t.closest('[data-a]'),head=t.closest('.vpl-head');
+ g.addEventListener('click',e=>{let t=e.target;if(t.closest('select,input,label.vpl-op,.vpl-rs,.vpl-grip'))return;let col=t.closest('.vpl-col');if(col){vplTriggerColumn(+col.dataset.col);return}let cell=t.closest('.vpl-cell');if(cell){let li=+cell.dataset.layer,c=+cell.dataset.col;if(t.closest('.vpl-strip'))vplPicker(li,c,cell);else vplTrigger(li,c);return}let x=t.closest('[data-a]'),head=t.closest('.vpl-head');
   if(x?.dataset.a==='clear-all'){vplClearAll();return}if(!head)return;let li=+head.dataset.layer;if(x?.dataset.a==='clear')vplClearLayer(li);else if(x?.dataset.a==='bypass')vplToggle(li,'bypass');else if(x?.dataset.a==='solo')vplToggle(li,'solo');else vplSelectLayer(li)});
- g.addEventListener('change',e=>{let head=e.target.closest('.vpl-head');if(!head)return;let L=S.comp.layers[+head.dataset.layer];if(!L)return;if(e.target.dataset.a==='blend'){L.blend=e.target.value;vplCommit()}else if(e.target.dataset.a==='opacity')save()});
+ g.addEventListener('change',e=>{let head=e.target.closest('.vpl-head');if(!head)return;let L=S.comp.layers[+head.dataset.layer];if(!L)return;if(e.target.dataset.a==='blend'){L.blend=e.target.value;vplCommit()}else if(e.target.dataset.a==='opacity'){vplHistRec();save()}});
  g.addEventListener('input',e=>{if(e.target.dataset.a!=='opacity')return;let head=e.target.closest('.vpl-head'),L=S.comp.layers[+head.dataset.layer];if(!L)return;L.opacity=Math.max(0,Math.min(1,+e.target.value/100));e.target.style.setProperty('--v',e.target.value+'%');e.target.nextElementSibling.textContent=e.target.value;vplOutput()});
  g.addEventListener('dblclick',e=>{let nm=e.target.closest('.vpl-name');if(!nm)return;let head=nm.closest('.vpl-head'),li=+head.dataset.layer,L=S.comp.layers[li],inp=document.createElement('input');inp.className='vpl-rename';inp.value=vplLayerName(L,li);inp.maxLength=40;nm.replaceWith(inp);inp.focus();inp.select();let done=false;const end=ok=>{if(done)return;done=true;if(ok){let v=inp.value.trim();L.name=v&&v!=='Layer '+(li+1)?v:''}vplCommit()};inp.addEventListener('keydown',ev=>{ev.stopPropagation();if(ev.key==='Enter')end(true);else if(ev.key==='Escape')end(false)});inp.addEventListener('blur',()=>end(true))});
  g.addEventListener('contextmenu',e=>{let t=e.target,cell=t.closest('.vpl-cell'),head=t.closest('.vpl-head'),col=t.closest('.vpl-col'),corner=t.closest('.vpl-corner');if(!cell&&!head&&!col&&!corner)return;e.preventDefault();e.stopPropagation();vplPickerClose();let C=S.comp,items=[];
   if(cell){let li=+cell.dataset.layer,c=+cell.dataset.col,L=C.layers[li],id=L.cells[c],at=()=>$('#vplGrid .vpl-cell[data-layer="'+li+'"][data-col="'+c+'"]');if(id)items.push({label:'Play',act:()=>vplTrigger(li,c)});items.push({label:id?'Change VJ loop…':'Choose VJ loop…',act:()=>vplPicker(li,c,at())},{label:'Add video files…',disabled:S.vjLoops.length>=50,act:()=>vplAddFiles(li,c)});if(id)items.push({label:'Remove clip',danger:true,act:()=>{vplSetCell(li,c,null);vplCommit()}});items.push({sep:true},{label:'Play column '+(c+1),act:()=>vplTriggerColumn(c)},{label:'Insert column before',act:()=>vplInsertColumn(c)},{label:'Insert column after',act:()=>vplInsertColumn(c+1)},{label:'Delete column '+(c+1),danger:true,disabled:C.cols<=1,act:()=>vplDeleteColumn(c)})}
-  else if(head){let li=+head.dataset.layer,L=C.layers[li];items.push({label:'Rename layer',act:()=>{vplRender();$('#vplGrid .vpl-head[data-layer="'+li+'"] .vpl-name')?.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}},{label:'Clear layer (stop)',act:()=>vplClearLayer(li)},{label:'Remove all clips from layer',danger:true,disabled:!L.cells.some(Boolean),act:()=>{L.cells=L.cells.map(()=>null);L.liveCol=null;vplCommit()}},{sep:true},{label:'Add layer above',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li+1)},{label:'Add layer below',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li)},{label:'Delete layer',danger:true,disabled:C.layers.length<=1,act:()=>vplDeleteLayer(li)})}
-  else if(col){let c=+col.dataset.col;items.push({label:'Play column '+(c+1),act:()=>vplTriggerColumn(c)},{label:'Remove all clips in column',danger:true,disabled:!C.layers.some(L=>L.cells[c]),act:()=>{C.layers.forEach((L,li)=>vplSetCell(li,c,null));vplCommit()}},{sep:true},{label:'Insert column before',act:()=>vplInsertColumn(c)},{label:'Insert column after',act:()=>vplInsertColumn(c+1)},{label:'Delete column',danger:true,disabled:C.cols<=1,act:()=>vplDeleteColumn(c)})}
-  else items.push({label:'Clear all layers',act:vplClearAll},{label:'Add layer',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer()},{label:'Add column',disabled:C.cols>=VPL_MAX_COLS,act:()=>vplInsertColumn(C.cols)});
+  else if(head){let li=+head.dataset.layer,L=C.layers[li];items.push({label:'Rename layer',act:()=>{vplRender();$('#vplGrid .vpl-head[data-layer="'+li+'"] .vpl-name')?.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}},{label:'Clear layer (stop)',act:()=>vplClearLayer(li)},{label:'Remove all clips from layer',danger:true,disabled:!L.cells.some(Boolean),act:()=>{L.cells=L.cells.map(()=>null);L.liveCol=null;vplCommit()}},{sep:true},{label:'Move layer up',disabled:li>=C.layers.length-1,act:()=>vplMoveLayer(li,li+1)},{label:'Move layer down',disabled:li<=0,act:()=>vplMoveLayer(li,li-1)},{label:'Original height',disabled:L.h==null,act:()=>vplSetHeight(li,null)},{sep:true},{label:'Add layer above',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li+1)},{label:'Add layer below',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li)},{label:'Delete layer',danger:true,disabled:C.layers.length<=1,act:()=>vplDeleteLayer(li)})}
+  else if(col){let c=+col.dataset.col;items.push({label:'Play column '+(c+1),act:()=>vplTriggerColumn(c)},{label:'Remove all clips in column',danger:true,disabled:!C.layers.some(L=>L.cells[c]),act:()=>{C.layers.forEach((L,li)=>vplSetCell(li,c,null));vplCommit()}},{sep:true},{label:'Move column left',disabled:c<=0,act:()=>vplMoveColumn(c,c-1)},{label:'Move column right',disabled:c>=C.cols-1,act:()=>vplMoveColumn(c,c+1)},{sep:true},{label:'Insert column before',act:()=>vplInsertColumn(c)},{label:'Insert column after',act:()=>vplInsertColumn(c+1)},{label:'Delete column',danger:true,disabled:C.cols<=1,act:()=>vplDeleteColumn(c)})}
+  else items.push({label:'Clear all layers',act:vplClearAll},{label:'Reset order and size',disabled:!vplMoved()&&!vplSized(),act:vplResetLayout},{label:'Add layer',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer()},{label:'Add column',disabled:C.cols>=VPL_MAX_COLS,act:()=>vplInsertColumn(C.cols)});
   vpMenu(e.clientX,e.clientY,items)});
  /* drag: slots to other slots (Ctrl/Alt copies), video files from Windows into slots, column numbers onto lyrics */
  let dragCell=null;const marks=()=>all('#vplGrid .drop-on').forEach(x=>x.classList.remove('drop-on')),endCol=()=>{VP141.dragCol=null;document.body.classList.remove('dragging-loop','vpl-dragging-col');all('.lyric.drop-over').forEach(x=>x.classList.remove('drop-over'))};
- g.addEventListener('dragstart',e=>{let cb=e.target.closest('.vpl-col');if(cb){VP141.dragCol=+cb.dataset.col;try{e.dataTransfer.effectAllowed='copy';e.dataTransfer.setData('application/x-vpresenter-column',String(VP141.dragCol))}catch(err){}document.body.classList.add('dragging-loop','vpl-dragging-col');return}
+ g.addEventListener('dragstart',e=>{let gp=e.target.closest('.vpl-grip');if(gp){let hd=gp.closest('.vpl-head');VP141.dragLayer=+hd.dataset.layer;try{e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('application/x-vpresenter-layer',String(VP141.dragLayer));e.dataTransfer.setDragImage(hd,12,12)}catch(err){}document.body.classList.add('vpl-dragging-layer');return}
+  let cb=e.target.closest('.vpl-col');if(cb){VP141.dragCol=+cb.dataset.col;try{e.dataTransfer.effectAllowed='copyMove';e.dataTransfer.setData('application/x-vpresenter-column',String(VP141.dragCol))}catch(err){}document.body.classList.add('dragging-loop','vpl-dragging-col');return}
   let cell=e.target.closest('.vpl-cell');if(!cell||cell.classList.contains('empty'))return;let li=+cell.dataset.layer,c=+cell.dataset.col;dragCell={li,c,id:S.comp.layers[li].cells[c]};try{e.dataTransfer.effectAllowed='copyMove';e.dataTransfer.setData('application/x-vpresenter-cell',dragCell.id)}catch(err){}});
  g.addEventListener('dragover',e=>{let cell=e.target.closest('.vpl-cell'),files=!dragCell&&!!e.dataTransfer?.types?.includes('Files');if(!cell||!(dragCell||VP141.dragLoops?.length||files))return;e.preventDefault();e.dataTransfer.dropEffect=files?'copy':dragCell&&!(e.ctrlKey||e.altKey)?'move':'copy';marks();cell.classList.add('drop-on')});
  g.addEventListener('dragleave',e=>{if(!e.relatedTarget||!g.contains(e.relatedTarget))marks()});
@@ -1948,6 +2111,24 @@ function vplDecorateLyrics(){let ll=$('#lyriclist'),s=song();if(!ll||!s)return;l
   let ids=VP141.dragLoops;if(!ids?.length){let f=e.dataTransfer?.files;if(f?.length){e.preventDefault();e.stopPropagation();vplImportFiles([...f],li,c)}return}
   e.preventDefault();e.stopPropagation();ids.slice(0,S.comp.cols-c).forEach((id,k)=>vplSetCell(li,c+k,id));if(ids.length>S.comp.cols-c)msg('Some loops did not fit in the row');document.dispatchEvent(new DragEvent('dragend'));vplCommit()});
  g.addEventListener('dragend',()=>{dragCell=null;marks()});
+ /* moving layers (drag the grip at the left of a layer) and columns (drag a column number sideways); a line shows where it goes */
+ const insClear=()=>all('#vplGrid .vpl-ins-a,#vplGrid .vpl-ins-b').forEach(x=>x.classList.remove('vpl-ins-a','vpl-ins-b')),endLayer=()=>{VP141.dragLayer=null;insClear();document.body.classList.remove('vpl-dragging-layer')};
+ const layerSlot=e=>{let el=e.target.closest('.vpl-head,.vpl-cell');if(!el)return null;let li=+el.dataset.layer,hd=g.querySelector('.vpl-head[data-layer="'+li+'"]'),r=(hd||el).getBoundingClientRect(),above=e.clientY<r.top+r.height/2;return{li,above,hd,slot:above?li+1:li}};
+ const colSlot=e=>{let cb=e.target.closest('.vpl-col');if(!cb)return null;let c=+cb.dataset.col,r=cb.getBoundingClientRect(),left=e.clientX<r.left+r.width/2;return{c,left,cb,slot:left?c:c+1}};
+ g.addEventListener('dragover',e=>{if(VP141.dragLayer!=null){let p=layerSlot(e);if(!p)return;e.preventDefault();e.dataTransfer.dropEffect='move';insClear();p.hd?.classList.add(p.above?'vpl-ins-a':'vpl-ins-b');return}
+  if(VP141.dragCol!=null){let p=colSlot(e);if(!p)return;e.preventDefault();e.dataTransfer.dropEffect='move';insClear();p.cb.classList.add(p.left?'vpl-ins-a':'vpl-ins-b')}});
+ g.addEventListener('drop',e=>{if(VP141.dragLayer!=null){let p=layerSlot(e),from=VP141.dragLayer;endLayer();if(!p)return;e.preventDefault();e.stopPropagation();vplMoveLayer(from,p.slot>from?p.slot-1:p.slot);return}
+  if(VP141.dragCol!=null){let p=colSlot(e),from=VP141.dragCol;if(!p)return;endCol();insClear();e.preventDefault();e.stopPropagation();vplMoveColumn(from,p.slot>from?p.slot-1:p.slot)}});
+ g.addEventListener('dragleave',e=>{if(!e.relatedTarget||!g.contains(e.relatedTarget))insClear()});
+ document.addEventListener('dragend',()=>{if(VP141.dragLayer!=null)endLayer();insClear()});
+ /* layer height: drag the bottom edge of a layer's header (Shift: every layer), double-click it for the original size */
+ g.addEventListener('pointerdown',e=>{let rs=e.target.closest('.vpl-rs');if(!rs||e.button!==0)return;e.preventDefault();e.stopPropagation();let li=+rs.closest('.vpl-head').dataset.layer,L=S.comp.layers[li];if(!L)return;
+  let every=e.shiftKey,y0=e.clientY,h0=vplSq(L),moved=false;document.body.classList.add('vpl-resizing');
+  const apply=h=>{(every?S.comp.layers.map((_,i)=>i):[li]).forEach(i=>{S.comp.layers[i].h=h===VPL_SQ?null:h;g.querySelectorAll('[data-layer="'+i+'"]').forEach(el=>el.style.setProperty('--sq',h+'px'))});vplFitCols()};
+  const move=ev=>{let h=Math.round(Math.max(VPL_SQMIN,Math.min(VPL_SQMAX,h0+ev.clientY-y0)));if(h!==h0)moved=true;apply(h)};
+  const up=()=>{removeEventListener('pointermove',move);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);document.body.classList.remove('vpl-resizing');if(moved){vplCommit();vplCapStage()}};
+  addEventListener('pointermove',move);addEventListener('pointerup',up);addEventListener('pointercancel',up)},true);
+ g.addEventListener('dblclick',e=>{let rs=e.target.closest('.vpl-rs');if(!rs)return;e.preventDefault();e.stopPropagation();vplSetHeight(+rs.closest('.vpl-head').dataset.layer,null)},true);
  document.addEventListener('dragend',()=>{if(VP141.dragCol!=null)endCol()});
  let ll=$('#lyriclist');if(ll){
   ll.addEventListener('dragover',e=>{if(VP141.dragCol==null)return;let t=e.target.closest('.lyric');if(!t)return;e.preventDefault();e.dataTransfer.dropEffect='copy';all('.lyric.drop-over').forEach(x=>x!==t&&x.classList.remove('drop-over'));t.classList.add('drop-over')});
@@ -1969,7 +2150,7 @@ function vplDecorateLyrics(){let ll=$('#lyriclist'),s=song();if(!ll||!s)return;l
   for(let i=C.layers.length-1;i>=0;i--){let L=C.layers[i],k=L.liveId&&known.get(L.liveId),off=L.bypass||(anySolo&&!L.solo),nm=vplLayerName(L,i),b=document.createElement('button');b.type='button';b.className='vj-multiview-tile vpl-mon-tile'+(C.sel===i?' active':'')+(off?' off':'');b.setAttribute('aria-label','Select '+nm+(k?', playing '+k.l.name:', empty'));b.title=nm+(k?' — '+k.n+' · '+k.l.name:' — nothing playing')+(L.bypass?' (bypassed)':'');
    if(k?.l.thumbnail){let img=document.createElement('img');img.src=k.l.thumbnail;img.alt='';b.append(img)}let lb=document.createElement('span');lb.className='vpl-mon-label';lb.textContent=nm+(k?' · '+k.n:'');b.append(lb);b.onclick=()=>vplSelectLayer(i);grid.append(b)}};
  let aps=window.applyPaneSizes;if(typeof aps==='function')window.applyPaneSizes=function(){let r=aps.apply(this,arguments);vplCapStage();return r};window.addEventListener('resize',vplCapStage);
- vplPlaceDeck();vplRender();vplCapStage();
+ vplPlaceDeck();vplRender();vplCapStage();vplHistSync();
  let rl=window.renderLoops;window.renderLoops=function(){let r=rl.apply(this,arguments);if(vplOn())vplRender();return r};
  decorateLyrics();
  if(vplOn())requestAnimationFrame(()=>{stopVJPlayback();vplOutput()})})();
@@ -2037,6 +2218,23 @@ function vpkApplied(){vpkReindex();try{vpIconTitles()}catch(e){}try{vplRender()}
 window.vpKeyDispatch=e=>{if(!VP141.ui)return false;if(document.querySelector('.modalbg.open,.vp-dlg-bg.open,.ui-pop.open,.vp-confirm-bg,#vpMenu,#vplPicker')||document.body.classList.contains('vp-map-mode'))return false;let s=vpkStroke(e);if(!s)return false;
  let ctx=window.vpLayers?.on()?'layers':'single',hits=(vpkIndex?.get(s)||[]).filter(c=>c.ctx==='any'||c.ctx===ctx);if(!hits.length)return false;e.preventDefault();e.stopImmediatePropagation();
  let c=hits.find(x=>x.ctx===ctx)||hits[0];if(e.repeat&&!c.repeat)return true;try{c.run(e)}catch(err){console.error('shortcut',c.id,err)}return true};
+/* Lyric switching keys win over whatever control has focus (a slider, a font list, a number box, a button): Up / Down or a
+   custom lyric key changes the lyric instead of moving a slider or changing a font. Not while the song / lyrics editor is
+   open, while keys are being set (Keyboard Customization window, MAP MODE), for keys that type or move the cursor in a text
+   box, or for Up / Down in an open list that uses them (the song search's results when it found songs, a right-click menu, which handles its keys
+   before this). */
+const VPK_LYR=new Set(['lyrics.next','lyrics.prev','lyrics.first','lyrics.last']);
+function vpkKeepsKey(el,s){if(!el||!el.closest)return false;let p=s.split('+'),c=p[p.length-1],mod=p.includes('Ctrl')||p.includes('Alt'),ud=/^(ArrowUp|ArrowDown|PageUp|PageDown)$/.test(c);
+ if(ud&&(el.closest('#libraryResults')||el.closest('#librarySearch')&&$('#libraryResults.open .library-result')))return true;
+ let t=el.closest('input,textarea,[contenteditable="true"],[contenteditable=""]');if(!t)return false;
+ if(t.tagName==='INPUT'&&!/^(text|search|number|url|email|tel|password)$/i.test(t.type||'text'))return false;
+ if(t.tagName!=='INPUT'&&ud)return true;if(/^(ArrowLeft|ArrowRight|Home|End|Backspace|Delete)$/.test(c))return true;
+ return!mod&&!/^(Arrow\w+|Page\w+|F\d+|Insert|Escape|Pause|PrintScreen)$/.test(c)}
+window.vpLyricKey=e=>{if(!VP141.ui||e.defaultPrevented)return false;if($('#modal')?.classList.contains('open')||$('#shortcutsModal')?.classList.contains('open')||document.body.classList.contains('vp-map-mode'))return false;
+ let s=vpkStroke(e);if(!s)return false;let ctx=window.vpLayers?.on()?'layers':'single',hits=(vpkIndex?.get(s)||[]).filter(c=>c.ctx==='any'||c.ctx===ctx),c=hits.find(x=>x.ctx===ctx)||hits[0];
+ if(!c||!VPK_LYR.has(c.id))return false;let el=e.target instanceof Element&&e.target!==document.body?e.target:document.activeElement;if(vpkKeepsKey(el,s))return false;
+ e.preventDefault();e.stopImmediatePropagation();if(e.repeat&&!c.repeat)return true;try{c.run(e)}catch(err){console.error('shortcut',c.id,err)}return true};
+window.addEventListener('keydown',e=>{window.vpLyricKey(e)},true);
 /* ---------- the Keyboard Customization window ---------- */
 const VPK_KB={main:[[['Escape',1.25],[null,.75],['F1'],['F2'],['F3'],['F4'],[null,.5],['F5'],['F6'],['F7'],['F8'],[null,.5],['F9'],['F10'],['F11'],['F12']],
  [['Backquote'],['Digit1'],['Digit2'],['Digit3'],['Digit4'],['Digit5'],['Digit6'],['Digit7'],['Digit8'],['Digit9'],['Digit0'],['Minus'],['Equal'],['Backspace',2]],

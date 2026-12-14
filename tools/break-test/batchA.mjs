@@ -50,8 +50,8 @@ rec('A8','Delete live song mid-transition',s.song===0&&s.text===s.expect&&!s.wai
 // A9 digits without loops
 await fresh();for(const k of '1234567890')await m.key(k);s=await settled(300);
 rec('A9','Press 0-9 with no VJ loops',m.logs.length===0,m.logs.join('|'));
-// A10 type in library search
-await fresh();await m.clickSel('#librarySearch');for(const k of 'zx12 ')await m.key(k);await m.key('ArrowDown');s=await settled(500);
+// A10 type in library search (Up / Down there change lyrics since 1.4.1 unless it lists songs: see I37)
+await fresh();await m.clickSel('#librarySearch');for(const k of 'zx12 ')await m.key(k);s=await settled(500);
 rec('A10','Type z,x,1,2 in library search',s.live===0&&s.visible,JSON.stringify({live:s.live,vis:s.visible}));
 await m.key('Escape');await m.ev(`$('#librarySearch').value='';$('#librarySearch').blur()`);
 // A11 typing in editor while modal open: arrows should not move output

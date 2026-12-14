@@ -10,7 +10,7 @@ Test songs came from the app's own library (LAHAT NG BAGAY, HIMNO #000 - DOXOLOG
 HIMNO #136 - AWIT SA ABULUYAN (MULTI-LANGUAGE) with 473 lines, PANANAMPALATAYA, PAG-ASA'T PAG-IBIG for very long lines).
 The scripts are in `tools/break-test` (run `node tools/break-test/run.mjs`).
 
-**Result:** 144 automated checks (112 for 1.4, 32 in batch I for 1.4.1) plus 3 manual checks of the close warning
+**Result:** 152 automated checks (112 for 1.4, 40 in batch I for 1.4.1) plus 3 manual checks of the close warning
 (Keep, Close, no output open).
 Before the fixes, 12 problems were found (table below; the placeholder part of #7 was found while fixing it, #11
 when the tests were moved to a second screen, and #12 while testing the new transitions).
@@ -140,7 +140,7 @@ edges are partly transparent.
 
 ## 1.4.1 features (batch I)
 
-Batch I (32 checks) covers what 1.4.1 adds. Each one passed in the final run:
+Batch I (40 checks) covers what 1.4.1 adds. Each one passed in the final run:
 
 - **Presets**: a style preset changes font, colours and effects but keeps position and size. An animation preset sets
   in / out / reveal / movement, leaves the speeds alone, and shows the speed slider that drives the real transition
@@ -166,7 +166,37 @@ Batch I (32 checks) covers what 1.4.1 adds. Each one passed in the final run:
   - SINGLE and LAYERS are separate modes. In LAYERS the loop grid is hidden and the VJ panel shows the layers along
     the bottom, from the left edge of the window to the lyrics. The lyrics stay at the bottom right, with the same right
     edge as in SINGLE. Playlist, settings and stage sit above the deck, and the stage is exactly where it is in SINGLE.
-    SINGLE is unchanged. Clip slots are square (I11), and the deck toolbar has VPCODEC, which opens the converter (I31).
+    SINGLE is unchanged. The deck toolbar has VPCODEC, which opens the converter (I31).
+  - Clip slots are a fixed 64 px square like Resolume (I33: 65 px measured with the border, and the same after the deck
+    was made taller).
+  - Moving (I34): dragging column 1's number onto the right half of column 3 moved it there with its clip, and the lyric
+    linked to it now shows COL 3. Dragging Layer 1's grip onto the top half of Layer 3 put it on top, still named
+    Layer 1, with its clip, and its picture is stacked above the others. A blue line marked the drop place both times.
+  - Resizing and RESET (I35): dragging the top layer's bottom edge 40 px down stretched its slots to 105 px tall, still
+    65 px wide, while the others stayed 65; Shift-dragging made every layer 49 px tall; double-clicking the edge gave
+    that layer 65 px again. RESET put
+    the layers and columns back in their first order and size (names, clips and the COL 1 lyric link included), and
+    then turned itself off.
+  - Undo / redo (I36), with real keys: after a lyric duplicate (Ctrl+D), a bypass, a column move and an opacity change,
+    four Ctrl+Z steps undid them newest first, and the clip that was playing kept playing throughout. Ctrl+Y redid the
+    lyric edit, Ctrl+Shift+Z the bypass, and the deck's undo / redo arrows undid and redid the bypass again.
+  - Lyrics settings order (I37): presets, lyric position, the transition editor, then font.
+  - MAP MODE colours (I40): column and slot headers, layer heads, VJ transitions, durations, SHOW and Project Output
+    all had a dashed yellow outline (gold in light mode); the area ring, its tag, the bar and the picked control's thick
+    solid outline (3 px, no longer hidden behind the dashed one) were yellow, and the selected duration button kept its blue border, in dark and light mode.
+  - Reveal under the speed slider (I39): REVEAL IN sits under the IN end and REVEAL OUT under the OUT end, at least 22 px
+    apart with the divider in the middle of the gap; the six ABC tiles are 30 x 20 px (a little narrower, never under
+    22 px, in a very narrow panel). Real clicks on "letter by letter" (in) and
+    "word by word" (out) set both reveals, named LETTER / WORD, and the transition editor showed the same; a change in
+    the editor showed on the tiles, the big preset view showed the same choices, and a click there worked too. In light
+    mode the chosen IN tile stays blue and the chosen OUT tile orange.
+  - Lyric keys from any control (I38), with real keys: Up / Down with focus on the position slider, the transition speed
+    slider, the font list and a number box moved the lyric and left the control's value as it was; a custom Next lyric
+    key (J) did the same on a slider and on the font list, but in the song search it typed "j" and the lyric stayed. The
+    search kept Down while it listed songs (it moved to the first song), the right-click menu kept it (it moved to the
+    next item), and with the song / lyrics editor or the Keyboard Customization window open the lyric did not move.
+    A10 (batch A) now types only letters, digits and Space in the song search, since Up / Down there change the lyric
+    when it lists no songs.
   - On Project Output, a column plays every layer, and a layer whose slot in that column is empty is cleared.
     Blend, opacity, bypass and solo all reach the output. The control window shows stills while the output is open.
   - Every slot has a strip under it (I26) with the clip name, or + ADD on an empty slot when pointed at. Clicking the

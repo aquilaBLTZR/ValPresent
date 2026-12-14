@@ -10,13 +10,20 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   declarations are global properties, so calls inside the main script reach the wrapper). Wrappers do NOT reach code that
   runs at main-script startup or listeners registered by function reference; those need a change in the main script itself
   (e.g. `pruneLyricMap` keeps `'@col:'` lyric links). Keys go through
-  `window.vpKeyDispatch` (command registry `VPK`, bindings in `S.keys` as differences from the defaults);
+  `window.vpKeyDispatch` (command registry `VPK`, bindings in `S.keys` as differences from the defaults); the lyric
+  commands (`lyrics.next/prev/first/last`) are caught earlier by `window.vpLyricKey` (window capture) so they work from any
+  focused control, except in the song / lyrics editor (`#modal`), the keyboard window, MAP MODE and text-typing keys;
   layers state is `S.vjLayout` + `S.comp` (also saved per song in `settings.comp`), sent to Project Output as `vp-layers`.
   SINGLE and LAYERS are exclusive. In LAYERS (`body.vp-layers-mode`) the layer grid (`#vpDeck`) replaces the loop grid in the
   VJ panel, `.main` spans the full width so that panel runs along the bottom from the left edge to the lyrics (which keep
   their bottom-right place), and playlist / settings / stage sit above it. The main script sizes the stage from `.main`'s
   own box, so `.main` must keep a real box (no `display: contents`). A lyric linked to a whole column stores
   `'@col:<colId>'` (`S.comp.colIds`) in the same lyric map as loop ids.
+  Undo / redo: one timeline per song (`VPH` in the layers code, `window.vpHistory`). Every `vplCommit` that changes the
+  composition itself is recorded (playing / stopping clips is not); lyric edits keep the main script's `lyrUndo` and get
+  redo. Change the composition through `vplCommit` so it can be undone. The main script's lyric clipboard keys send
+  Ctrl+Z / Ctrl+Y (Ctrl+Shift+Z) to `window.vpHistory`. Layers and columns can be moved and layers stretched (`L.h`, the slot height; slots keep their width);
+  `comp.base` keeps the original order for RESET.
   Operator's preview: while Project Output is open, the stage shows a live capture of the output window (`#vpProxy`,
   `body.vp-proxy-on`; the capture id comes from `vpDesktop.outputPreview`). Without the desktop app (browser / Pages
   version) the old stage view stays. The stage keeps its closed-output size and look while the preview is on, and the
