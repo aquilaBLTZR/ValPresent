@@ -15,6 +15,9 @@ const piecesOk=x=>x.want?(x.split&&x.cls&&x.labels===x.text.replace(/\s+/g,'')):
 const settled=x=>x.text===x.expect&&x.op==='1'&&x.running===0&&!x.pending&&piecesOk(x);
 const isBlur=mo=>mo.startsWith('BLUR');
 const probe=w=>w.ev(P);
+// Pixels of a box on a page: a full screenshot cropped here. While the control window's operator's preview captures Project
+// Output, Chromium returns a black image for a clipped DevTools screenshot of it (the window itself draws normally).
+const shotBox=async(w,box)=>{const r=await w.call('Page.captureScreenshot',{format:'png'});const p=decodePng(Buffer.from(r.result.data,'base64'));return {w:box[2],h:box[3],at:(x,y)=>p.at(Math.max(0,Math.min(p.w-1,x+box[0])),Math.max(0,Math.min(p.h-1,y+box[1])))}};
 await closeOuts();await fresh();
 
 // H1 pieces are drawn exactly where the real letters are (plain and italic script + gradient); a piece box has an invisible
@@ -122,7 +125,7 @@ await m.ev(`if(S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep
 // The animations are frozen at those instants on Project Output and the pixels compared (1.4.0 jumped up to half a pixel there).
 {const rows=[];let ok=true;
  await o.ev(`(()=>{let s=document.head.appendChild(Object.assign(document.createElement('style'),{id:'btFlat'}));s.textContent='.vj-output{visibility:hidden!important}#outputScreen,body{background:#000!important}';return 1})()`);
- const look=async box=>{await sleep(250);const r=await o.call('Page.captureScreenshot',{format:'png',clip:{x:box[0],y:box[1],width:box[2],height:box[3],scale:1}});const p=decodePng(Buffer.from(r.result.data,'base64'));let sum=0,sy=0,sx=0;for(let y=0;y<p.h;y++)for(let x=0;x<p.w;x++){const [r1,g,b]=p.at(x,y),v=(r1+g+b)/3;sum+=v;sy+=v*y;sx+=v*x}return {ink:sum,cy:sy/sum,cx:sx/sum}};
+ const look=async box=>{await sleep(250);const p=await shotBox(o,box);let sum=0,sy=0,sx=0;for(let y=0;y<p.h;y++)for(let x=0;x<p.w;x++){const [r1,g,b]=p.at(x,y),v=(r1+g+b)/3;sum+=v;sy+=v*y;sx+=v*x}return {ink:sum,cy:sy/sum,cx:sx/sum}};
  const diff=(p,q)=>Math.max(Math.abs(p.cx-q.cx),Math.abs(p.cy-q.cy))+'px/'+(Math.abs(p.ink-q.ink)/p.ink*100).toFixed(2)+'%';
  const same=(p,q)=>Math.abs(p.cx-q.cx)<.02&&Math.abs(p.cy-q.cy)<.02&&Math.abs(p.ink-q.ink)/p.ink<.002;
  for(const [fx,mo,out,rv] of [[{glow:false,shadow:false,outlineSize:0},'FADE','FADE','CHARACTER'],[{glow:false,shadow:false,outlineSize:0},'BLUR RIGHT','BLUR','CHARACTER'],[{glow:true,glowStrength:12,shadow:true,shadowStrength:8,outlineSize:2},'ASCEND','LEFT','WORD']]){
@@ -137,20 +140,30 @@ await m.ev(`if(S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep
   rows.push(mo+'/'+out+' '+rv+(fx.glow?' +glow/shadow/outline':'')+': entry end '+diff(end,rest)+', exit start '+diff(rest,leave)+(st.split?'':' (no pieces)')+(pass?'':' FAIL'));}
  await o.ev(`document.getElementById('btFlat')?.remove();1`);
  rec('H13','No jump when a letter-by-letter line comes to rest or starts to leave (pixel-identical)',ok,rows.join('; '));}
-// H14 every lyric animation runs on the compositor (blur used to animate a filter on the main thread: lag in both windows)
-{const evs=[];o.ws.addEventListener('message',e=>{const d=JSON.parse(e.data);if(d.method==='Tracing.dataCollected')evs.push(...d.params.value)});
+// H14 every lyric animation runs on the compositor (blur used to animate a filter on the main thread: lag in both windows).
+// While the operator's preview covers the control window's stage, that stage's lyric copy is not drawn (content-visibility),
+// so Chromium runs its animations on the main thread with nothing to paint: those are counted apart. A second pass with the
+// preview off checks the control window's own stage.
+{let evs=[];o.ws.addEventListener('message',e=>{const d=JSON.parse(e.data);if(d.method==='Tracing.dataCollected')evs.push(...d.params.value)});
  const tagWin=w=>`(()=>{if(!window.__btWin){window.__btWin=1;const A=Element.prototype.animate;Element.prototype.animate=function(k,opt){this.classList.add('bt-${w}');return A.call(this,k,opt)}}return 1})()`;
  await m.ev(tagWin('main'));await o.ev(tagWin('out'));
- await o.call('Tracing.start',{categories:'blink.animations',transferMode:'ReportEvents'});
- for(const [mo,rv] of [['BLUR RIGHT','CHARACTER'],['BLUR','FULL'],['BLUR ASCEND','WORD'],['POP','WORD'],['ASCEND','FULL'],['LEFT','CHARACTER'],['FADE','FULL']]){await setStyle({in:mo,revealIn:rv,inDur:500,out:mo,revealOut:rv,outDur:400,movement:'ZOOM IN'});await m.key('ArrowDown');await sleep(1250)}
- const done=new Promise(r=>o.ws.addEventListener('message',e=>{if(JSON.parse(e.data).method==='Tracing.tracingComplete')r()}));await o.call('Tracing.end');await done;
- // Trace ids are reused: each begin event starts a new animation record; later events with that id belong to it.
- const cur=new Map(),all=[];for(const e of evs){if(e.name!=='Animation')continue;const k=JSON.stringify(e.id2||e.id),d=e.args&&e.args.data;if(e.ph==='b'){const r={node:d&&d.nodeName,name:d&&d.displayName||''};cur.set(k,r);all.push(r)}const r=cur.get(k);if(!r)continue;if(d&&d.nodeName&&!r.node)r.node=d.nodeName;if(d&&d.compositeFailed){r.fail=d.compositeFailed;r.props=(d.unsupportedProperties||[]).join(',')}}
- const an={values:()=>all};
- // Colour transitions of the lyric list buttons share the trace (and Chrome can name the wrong element for them): lyric motion
- // only animates opacity / translate / transform / scale, so records about colour properties are not lyric motion.
- const lyric=[...an.values()].filter(r=>/lyric-piece|outputText/.test(r.node||'')&&!r.name&&!/color/.test(r.props||'')),failed=lyric.filter(r=>r.fail);
- rec('H14','Every lyric animation runs on the compositor (7 transitions x reveals, zoom on)',lyric.length>50&&!failed.length,lyric.length+' animations (both windows), '+failed.length+' on the main thread'+(failed.length?' '+JSON.stringify([...new Set(failed.map(r=>r.fail+' '+r.props+' '+(r.node||'').slice(0,90)))].slice(0,8)):''));
+ const pass=async list=>{evs=[];await o.call('Tracing.start',{categories:'blink.animations',transferMode:'ReportEvents'});
+  for(const [mo,rv] of list){await setStyle({in:mo,revealIn:rv,inDur:500,out:mo,revealOut:rv,outDur:400,movement:'ZOOM IN'});await m.key('ArrowDown');await sleep(1250)}
+  const done=new Promise(r=>o.ws.addEventListener('message',e=>{if(JSON.parse(e.data).method==='Tracing.tracingComplete')r()}));await o.call('Tracing.end');await done;
+  // Trace ids are reused: each begin event starts a new animation record; later events with that id belong to it.
+  const cur=new Map(),all=[];for(const e of evs){if(e.name!=='Animation')continue;const k=JSON.stringify(e.id2||e.id),d=e.args&&e.args.data;if(e.ph==='b'){const r={node:d&&d.nodeName,name:d&&d.displayName||''};cur.set(k,r);all.push(r)}const r=cur.get(k);if(!r)continue;if(d&&d.nodeName&&!r.node)r.node=d.nodeName;if(d&&d.compositeFailed){r.fail=d.compositeFailed;r.props=(d.unsupportedProperties||[]).join(',')}}
+  // Colour transitions of the lyric list buttons share the trace (and Chrome can name the wrong element for them): lyric motion
+  // only animates opacity / translate / transform / scale, so records about colour properties are not lyric motion.
+  return all.filter(r=>/lyric-piece|outputText/.test(r.node||'')&&!r.name&&!/color/.test(r.props||''))};
+ const desc=f=>JSON.stringify([...new Set(f.map(r=>r.fail+' '+r.props+' '+(r.node||'').slice(0,90)))].slice(0,8));
+ const covered=await m.ev(`document.body.classList.contains('vp-proxy-on')`);
+ const A=await pass([['BLUR RIGHT','CHARACTER'],['BLUR','FULL'],['BLUR ASCEND','WORD'],['POP','WORD'],['ASCEND','FULL'],['LEFT','CHARACTER'],['FADE','FULL']]);
+ const drawn=A.filter(r=>!(covered&&/bt-main/.test(r.node||''))),hidden=A.length-drawn.length,failA=drawn.filter(r=>r.fail);
+ await m.ev(`window.vpProxy?.stop?.();1`);await sleep(600);const uncovered=!(await m.ev(`document.body.classList.contains('vp-proxy-on')`));
+ const B=await pass([['BLUR RIGHT','CHARACTER'],['POP','WORD'],['ASCEND','FULL']]),mainB=B.filter(r=>/bt-main/.test(r.node||'')),failB=B.filter(r=>r.fail);
+ await m.ev(`(async()=>{let P=window.vpProxy;if(P&&P.start){P.want=true;await P.start()}return 1})()`);await sleep(1200);
+ rec('H14','Every lyric animation that is drawn runs on the compositor (7 transitions x reveals, zoom on; control window stage checked with the preview off)',covered&&drawn.length>50&&!failA.length&&uncovered&&mainB.length>20&&!failB.length,
+  'preview on: '+drawn.length+' drawn animations, '+failA.length+' on the main thread, '+hidden+' under the preview (not drawn)'+(failA.length?' '+desc(failA):'')+'; preview off: '+B.length+' ('+mainB.length+' in the control window), '+failB.length+' on the main thread'+(failB.length?' '+desc(failB):''));
  await m.ev(`document.querySelectorAll('[class*=bt-]').forEach(e=>e.classList.remove('bt-main'));1`);}
 // H15 italic, script and gradient letters are not cropped when a line splits into pieces (the first frame of a WORD /
 // CHARACTER transition-in). Project Output at 1920x1080 with the VJ video hidden: every bright pixel of the plain line must
@@ -162,7 +175,7 @@ await m.ev(`if(S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep
  for(const si of [9,15,18,19,20,21,42,46])for(const mode of ['CHARACTER','WORD'])for(const live of [1,6]){
   const name=await m.ev(`(()=>{cancelLyricMotion();S.song=0;Object.assign(S.style,vpStylePreset(VP_STYLE_PRESETS[${si}]),{in:'FADE',revealIn:'FULL',out:'FADE',revealOut:'FULL',movement:'STILL',inDur:0,outDur:0});applyStyle();save();S.live=${live};render();return VP_STYLE_PRESETS[${si}][0]})()`);await sleep(700);
   const b=await o.ev(`(()=>{let b=$('#outputText').getBoundingClientRect();return [Math.max(0,Math.floor(b.left)-30),Math.max(0,Math.floor(b.top)-14),Math.ceil(b.width)+60,Math.ceil(b.height)+28]})()`);
-  const grab=async()=>{const r=await o.call('Page.captureScreenshot',{format:'png',clip:{x:b[0],y:b[1],width:b[2],height:b[3],scale:1}});return decodePng(Buffer.from(r.result.data,'base64'))};
+  const grab=()=>shotBox(o,b);
   await o.ev(`clearRevealSplit($('#outputText'));1`);await sleep(150);const P=await grab();
   const built=await o.ev(`!!buildRevealSplit($('#outputText'),'${mode}')`);await sleep(200);const Q=await grab();await o.ev(`clearRevealSplit($('#outputText'));1`);
   let ink=0,miss=0;const W=P.w,H=P.h,near=(x,y)=>{let best=0;for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++){const X=x+dx,Y=y+dy;if(X>=0&&Y>=0&&X<W&&Y<H)best=Math.max(best,L(Q.at(X,Y)))}return best};

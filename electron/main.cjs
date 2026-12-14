@@ -9,6 +9,8 @@ let splashWindow;
 let mainWindow;
 let allowMainClose = false;
 let overlay = null;
+// The open Project Output window, for the operator's preview (a live copy of it on the main window's stage).
+let outputWindow = null;
 
 app.setAppUserModelId(APP_ID);
 
@@ -159,6 +161,13 @@ function createMainWindow() {
     // Do not allow arbitrary popups from the app.
     return { action: "deny" };
   });
+  mainWindow.webContents.on("did-create-window", (win, details) => {
+    try {
+      if (new URL(details.url).searchParams.get("output") !== "1") return;
+    } catch (error) { return; }
+    outputWindow = win;
+    win.on("closed", () => { if (outputWindow === win) outputWindow = null; });
+  });
 
   return mainWindow;
 }
@@ -217,6 +226,26 @@ if (isPrimaryInstance) {
     ipcMain.handle("overlay:status", () => overlay.status());
     ipcMain.handle("overlay:set-lan", (event, on) => fromMainWindow(event) ? overlay.setLan(on === true) : overlay.status());
     ipcMain.handle("vp:copy-text", (event, text) => { if (fromMainWindow(event)) clipboard.writeText(String(text).slice(0, 1000)); });
+    // Operator's preview: a capture id for the Project Output page that only the main window can use (valid 10 s),
+    // with the page size, so the capture is never larger than the page (a larger one makes Chromium render it at a higher
+    // resolution just for the capture).
+    // Project Output fullscreen. The output page sends its own fullscreen requests (double-click) here, through the main
+    // window's bridge: while the operator's preview captures the window, Chromium would show the page's HTML fullscreen
+    // "within the tab", drawn at the capture's small size and stretched over the screen. The window's real fullscreen
+    // (the same as F11) keeps the page at the screen's full resolution.
+    ipcMain.handle("vp:output-fullscreen", (event, on) => {
+      if (!fromMainWindow(event) || !outputWindow || outputWindow.isDestroyed()) return null;
+      const want = on === "toggle" ? !outputWindow.isFullScreen() : on === true;
+      if (outputWindow.isFullScreen() !== want) outputWindow.setFullScreen(want);
+      return want;
+    });
+    ipcMain.handle("vp:output-preview-source", event => {
+      if (!fromMainWindow(event) || !outputWindow || outputWindow.isDestroyed()) return null;
+      try {
+        const [width, height] = outputWindow.getContentSize();
+        return { id: outputWindow.webContents.getMediaSourceId(mainWindow.webContents), width, height };
+      } catch (error) { return null; }
+    });
     overlay.start();
 
     createSplashWindow();

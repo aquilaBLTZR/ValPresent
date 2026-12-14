@@ -10,7 +10,7 @@ Test songs came from the app's own library (LAHAT NG BAGAY, HIMNO #000 - DOXOLOG
 HIMNO #136 - AWIT SA ABULUYAN (MULTI-LANGUAGE) with 473 lines, PANANAMPALATAYA, PAG-ASA'T PAG-IBIG for very long lines).
 The scripts are in `tools/break-test` (run `node tools/break-test/run.mjs`).
 
-**Result:** 137 automated checks (112 for 1.4, 25 in batch I for 1.4.1) plus 3 manual checks of the close warning
+**Result:** 144 automated checks (112 for 1.4, 32 in batch I for 1.4.1) plus 3 manual checks of the close warning
 (Keep, Close, no output open).
 Before the fixes, 12 problems were found (table below; the placeholder part of #7 was found while fixing it, #11
 when the tests were moved to a second screen, and #12 while testing the new transitions).
@@ -140,13 +140,17 @@ edges are partly transparent.
 
 ## 1.4.1 features (batch I)
 
-Batch I (25 checks) covers what 1.4.1 adds. Each one passed in the final run:
+Batch I (32 checks) covers what 1.4.1 adds. Each one passed in the final run:
 
 - **Presets**: a style preset changes font, colours and effects but keeps position and size. An animation preset sets
-  in / out / reveal / movement, leaves the speeds alone, and shows IN / OUT speed sliders that drive the real transition
-  speed. There are 50 + 50 presets, all different and all valid, and together they use every transition and reveal.
+  in / out / reveal / movement, leaves the speeds alone, and shows the speed slider that drives the real transition
+  speed. There are 100 style + 50 animation presets, all different and all valid (every font is in the Font list, which
+  has 38 typefaces now), and together the animations use every transition and reveal.
+- **Speed slider** (I32): IN and OUT are one slider. IN runs left to right from the left end, OUT right to left from the
+  right end. Setting OUT to 1500 ms sets the real TRANSITION-OUT slider to 1500, the label reads 1500 ms and the OUT fill
+  covers half of its side.
 - **Previews**: the letter tiles animate only while hovered. Nothing runs while idle.
-- **Big preset view** (I23): the inline style tiles are larger and named. The big view shows 50 + 50 16:9 tiles with the
+- **Big preset view** (I23): the inline style tiles are larger and named. The big view shows 100 + 50 16:9 tiles with the
   current lyric line. An animation plays while pointed at and stops on leave, and the one in use keeps playing. A click
   applies the preset (inline tiles follow), and Esc closes the view.
 - **Icons**: the header buttons are icons with names, and the Project Output tooltip shows its key. All four icons are
@@ -162,11 +166,14 @@ Batch I (25 checks) covers what 1.4.1 adds. Each one passed in the final run:
   - SINGLE and LAYERS are separate modes. In LAYERS the loop grid is hidden and the VJ panel shows the layers along
     the bottom, from the left edge of the window to the lyrics. The lyrics stay at the bottom right, with the same right
     edge as in SINGLE. Playlist, settings and stage sit above the deck, and the stage is exactly where it is in SINGLE.
-    SINGLE is unchanged.
+    SINGLE is unchanged. Clip slots are square (I11), and the deck toolbar has VPCODEC, which opens the converter (I31).
   - On Project Output, a column plays every layer, and a layer whose slot in that column is empty is cleared.
     Blend, opacity, bypass and solo all reach the output. The control window shows stills while the output is open.
-  - Clicking an empty slot opens a picker. Choosing a loop fills the slot without playing it. Slots can be moved or
-    Ctrl-copied.
+  - Every slot has a strip under it (I26) with the clip name, or + ADD on an empty slot when pointed at. Clicking the
+    strip opens the loop picker. Choosing a loop fills the slot without playing it, and the strip of a playing slot does
+    not change what plays. Slots can be moved or Ctrl-copied (I13).
+  - Clicking an empty slot fades its layer out to nothing with the VJ transition (I26: the clip was at 52 % opacity
+    350 ms into a 1-second FADE, and gone after it).
   - Video files dropped on a slot (I25) become loops in that slot and the next ones. A column is added past the end, a
     text file in the same drop is skipped, and the message says so.
   - Columns linked to lyrics (I24): dragging a column number onto a lyric links it (badge COL n). Showing that lyric
@@ -175,6 +182,18 @@ Batch I (25 checks) covers what 1.4.1 adds. Each one passed in the final run:
   - Each song keeps its own composition.
   - Closing the output plays the layers in the control window. Layout, composition and lyric column links survive a
     restart.
+- **Operator's preview** (I27, I29): with Project Output open, the stage shows a live copy of the output window, filling
+  the stage screen, with no label. The test played a red clip, then a green one: the preview turned red, then green.
+  The capture is 16:9 and no larger than the output window (640×360 for a 784×411 test window), at most 1280×720.
+  The picture is cropped to the output's 16:9 screen: its edge rows and columns are red, not the black of the window's
+  sides. Closing the output turns the preview off, the stage shows the lyrics and layers again, and the stage screen
+  has exactly the box it had with the preview.
+- **Project Output fullscreen** (I30): double-clicking the output while the preview runs gives the window's own
+  fullscreen. The page is then the screen's full size (1920×1080 on the test screen; not the 640×360 capture size Chromium used for HTML fullscreen
+  while the window was captured), the preview follows the new size, and Esc goes back to the window.
+- **.vpc loops in a worker** (I28): a .vpc built in the test (256×144, 30 fps, compressed) plays from a worker. While
+  the shared main thread was blocked for 1 second, 31 frames still reached the screen (the old player showed 1).
+  Switching away ends the worker's video track. When the worker cannot run, the old player takes over and plays.
 - **Keyboard**:
   - The defaults work.
   - In the editor, changing a key asks before taking a key that is already used, and the old key stops working.
@@ -197,6 +216,33 @@ and gradient presets are tried with WORD and CHARACTER on two lines each. Every 
 be drawn (within 2 px) once the line is split into pieces. With the 1.4.1 piece code only the italic gradient preset (Dawn)
 lost ink, up to 2.4 % of the letter. Clipping the pieces back to their old boxes makes the check fail, at up to 8 %. With the
 fix, nothing is missing.
+
+The operator's preview changed how batch H looks at Project Output. While the control window captures the output window,
+Chromium returns a black picture for a *clipped* DevTools screenshot of that window. The window itself, a full screenshot
+and the preview all show the lyric. H13 and H15 now take a full screenshot and cut out the box themselves. H14 counts
+only animations that are drawn. The control window's copy of the lyric under the preview is not drawn, so Chromium runs
+its animations on the main thread with nothing to paint (534 in the last run, listed apart). A second pass with the
+preview off checks the control window's own stage (192 animations, all on the compositor).
+
+## Playback smoothness (1.4.1)
+
+These were measured with scripts in the output window (every frame each video showed, plus long tasks). Project Output
+was on a 75 Hz monitor, and the laptop panel was 144 Hz. The control window and Project Output share one main thread,
+so anything heavy in the control window can delay the output.
+
+- **.vpc loops**: the old player read, inflated and drew every frame on that shared thread. When the control window had
+  a 40 ms job every 300 ms, a .vpc loop stuttered 19 times in 8 seconds. Now a worker plays it: 0 stutters in the same
+  test, and frames keep coming even when the thread is blocked for a full second (I28).
+- **Lyric changes** were the biggest regular load. Each change cost about 128 ms of style work in the two windows, plus
+  37 ms of paint. Much of that was the copy of the lyric under the operator's preview, which nobody can see. While the
+  preview is on, that copy is no longer drawn (its timing still drives the transitions), the hidden thumbnails are not
+  rebuilt, and the layer grid is rebuilt only when something in it changed. After the change the cost was 39 ms of
+  style work and 19 ms of paint per lyric change, even with a heavier style (glow and letter-by-letter reveal).
+- **The preview capture** is no larger than the output window. A larger capture made Chromium draw the whole output
+  at 1.75× its size, only for the capture.
+- **Not fixed in the app:** Chromium paces every window to the main display (144 Hz here). Under load it drops to 72 Hz,
+  and a 60 fps clip shown at 72 Hz cannot show its frames evenly. The fix is outside the app: give the laptop screen and
+  the projector the same refresh rate (both 60 Hz, for example). The Intel GPU and the NVIDIA one gave similar results.
 
 H13 then caught a side effect of the first version of that fix. Glow / shadow / outline lines moved by 0.15–0.33 px at the
 end of an entry and the start of an exit, because enlarged pieces sat under the composited glow filter. The margin is now
