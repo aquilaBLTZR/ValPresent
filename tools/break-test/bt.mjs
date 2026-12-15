@@ -65,9 +65,12 @@ export async function connect(match, port = PORT) {
   const shot = async file => { const s = await call('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync(file, Buffer.from(s.result.data, 'base64')); };
   return { ws, call, ev, key, click, clickSel, shot, logs, url: page.url, close: () => ws.close() };
 }
-export const isMain = u => u.endsWith('index.html') || /index\.html(\?|#|$)/.test(u) && !/output=1/.test(u);
-export const isOut = u => u.includes('output=1');
+export const isMain = u => u.endsWith('index.html') || /index\.html(\?|#|$)/.test(u) && !/output=1|chroma=1/.test(u);
+export const isChroma = u => /index\.html\?(.*&)?chroma=1/.test(u);
+export const isOut = u => u.includes('output=1') && !/[?&]vj=1/.test(u); // Project Output (not VJ Loop Output)
+export const isVJ = u => u.includes('output=1') && /[?&]vj=1/.test(u);
 export const isOverlay = u => /^https?:\/\/[^/]+\/overlay\/?$/.test(u);
+export const isSubtitle = u => /^https?:\/\/[^/]+\/subtitle\/?$/.test(u);
 
 // result recording
 export const results = [];

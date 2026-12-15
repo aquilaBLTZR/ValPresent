@@ -1,9 +1,9 @@
-name: Build VPresenter 1.4 for Windows
+name: Build vPresenter 2.0 for Windows
 
 on:
   workflow_dispatch:
   push:
-    branches: [vpresenter-1.4]
+    branches: [vpresenter-2.0]
 
 permissions:
   contents: write
@@ -23,13 +23,23 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # The release tag and file names follow package.json's version. Installed copies update only to a higher version:
+      # bump it (npm version X.Y.Z --no-git-tag-version) for every build that should reach them.
+      - name: Read the version
+        id: ver
+        shell: pwsh
+        run: |
+          $v = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      # Also writes dist/latest.yml and the installer's .blockmap: the in-app updater (electron/updates.cjs) reads them.
       - name: Build Windows installer
         run: npx electron-builder --win nsis --publish never
 
       - name: Upload installer
         uses: actions/upload-artifact@v4
         with:
-          name: VPresenter-1.4-Windows-Installer
+          name: vPresenter-2.0-Windows-Installer
           path: dist/*.exe
           if-no-files-found: error
           retention-days: 30
@@ -38,15 +48,21 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force release | Out-Null
-          Copy-Item "dist/VPresenter 1.4 Setup 1.4.0.exe" "release/VPresenter-1.4-Setup.exe"
-          Compress-Archive -Path "release/VPresenter-1.4-Setup.exe" -DestinationPath "release/VPresenter-1.4-Windows.zip"
+          Copy-Item "dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe" "release/vPresenter-2.0-Setup.exe"
+          Compress-Archive -Path "release/vPresenter-2.0-Setup.exe" -DestinationPath "release/vPresenter-2.0-Windows.zip"
 
+      # latest.yml, vPresenter-Setup-<version>.exe and its .blockmap must stay in every release, unrenamed:
+      # installed copies look for them in the latest release. RELEASE-NOTES.md is shown in the app as "What's new".
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.4.0
-          name: VPresenter 1.4
-          body: "VPresenter 1.4 for Windows. Download VPresenter-1.4-Windows.zip, unzip it and run VPresenter-1.4-Setup.exe. If Windows SmartScreen warns, click More info, then Run anyway."
+          tag_name: v${{ steps.ver.outputs.version }}
+          name: vPresenter ${{ steps.ver.outputs.version }}
+          body_path: RELEASE-NOTES.md
+          make_latest: true
           files: |
-            release/VPresenter-1.4-Windows.zip
-            release/VPresenter-1.4-Setup.exe
+            dist/latest.yml
+            dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe
+            dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe.blockmap
+            release/vPresenter-2.0-Windows.zip
+            release/vPresenter-2.0-Setup.exe

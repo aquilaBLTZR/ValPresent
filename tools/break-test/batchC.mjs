@@ -1,4 +1,4 @@
-import fs from 'fs';import {connect,isMain,isOut,sleep,rec,saveResults,targets} from './bt.mjs';import {startBrowser} from './overlay.mjs';import {DIR,REPO} from './bt.mjs';
+import fs from 'fs';import {connect,isMain,isOut,sleep,rec,saveResults,targets} from './bt.mjs';import {startBrowser,overlayUrl} from './overlay.mjs';import {DIR,REPO} from './bt.mjs';
 const SONGS=['LAHAT NG BAGAY','HIMNO #000 - DOXOLOGIA','MILLENIAL REIGN (Adaptation Have You Ever Seen The Rain)'];
 let m=await connect(isMain);
 const setup=async()=>{await m.ev(fs.readFileSync(DIR+'/setup.js','utf8'))};
@@ -100,12 +100,14 @@ await top();await ensureShown();await sleep(400);b13=await m.ev(M);
 await m.key('x');await sleep(100);await m.key('ArrowDown');await sleep(80);await m.key('ArrowUp');await sleep(1500);q=await all3();p=hiddenAll(q)&&q.m.live===b13.live&&q.o.text===q.m.liveText&&q.c.text===q.m.liveText;ok=ok&&p;rows.push('X,Down,Up '+(p?'ok':[q.m.live,q.m.op,q.o.op,q.c.op].join('/')));
 await m.key('z');await sleep(1200);
 rec('C13','Quick X/Z/Down/Up sequences end in the right state everywhere',ok,rows.join('; '));
-// C14 Gotham on (the overlay changes lines by itself): Down, X quickly
+// C14 Subtitle Output (/subtitle: subtitle mode, changes lines by itself) and Chroma Output's subtitle mode on: Down, X quickly.
+// The subtitle page is its own window (each OBS / vMix browser source is its own visible page).
+const sub=await browser.openWindow(overlayUrl().replace(/\/overlay$/,'/subtitle'));await sleep(1500);
 await m.ev(`if(!S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep(800);
 await setStyle({in:'BLUR',inDur:1200,out:'FADE',outDur:300});
 await top();await ensureShown();await sleep(500);
-await m.key('ArrowDown');await sleep(80);await m.key('x');await sleep(1800);let g=await all3();
-rec('C14','Gotham on: Down then X hides every output',hiddenAll(g),JSON.stringify([g.m.op,g.o.op,g.c.op]));
+await m.key('ArrowDown');await sleep(80);await m.key('x');await sleep(1800);let g=await all3(),gs=await sub.ev(W);
+rec('C14','Subtitle mode: Down then X hides every output, Subtitle Output too',hiddenAll(g)&&gs.op==='0.00',JSON.stringify([g.m.op,g.o.op,g.c.op,gs.op]));sub.close();
 await m.key('z');await sleep(1500);await m.ev(`if(S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep(500);
 // C15 after the main window reloads (outputs stay open): X mid-entry still hides the overlay
 const keepLogs=m.logs.slice();await m.ev('setTimeout(()=>location.reload(),20);1');m.close();await sleep(4500);

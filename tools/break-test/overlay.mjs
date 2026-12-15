@@ -26,7 +26,19 @@ export async function startBrowser({ cdpPort = 9341, profile = path.join(DIR, '.
     await c.call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
     return c;
   }
-  return { proc, open, stop, cdpPort, profile };
+  // The same in its own window: a second tab in one window is a hidden page, where the browser pauses animations
+  // (each OBS / vMix browser source is its own visible page). Used when Lyrics Output and Subtitle Output run together.
+  async function openWindow(url) {
+    const first = (await targets(cdpPort)).find(t => t.type === 'page');
+    const b = await connect(u => u === first.url, cdpPort);
+    await b.call('Target.createTarget', { url, newWindow: true });
+    b.close();
+    const c = await connect(u => u === url, cdpPort);
+    await c.call('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
+    await c.call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
+    return c;
+  }
+  return { proc, open, openWindow, stop, cdpPort, profile };
 }
 
 // Alpha of the overlay picture: a PNG screenshot with a transparent background, decoded here (no image library).

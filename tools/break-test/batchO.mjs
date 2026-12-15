@@ -22,6 +22,8 @@ async function launch() {
   await sleep(2500);
   const m = await connect(isMain, CDP);
   await setup(m);
+  // 2.0: every start opens the Playlist Manager first; back to the open playlist, as its close button does
+  await m.ev("window.vpPlaylistManager&&vpPlaylistManager.close();1");
   return m;
 }
 // VPresenter closed (or crashed): the whole app process tree ends.
@@ -86,7 +88,7 @@ let o2;
   const during = []; for (let i = 0; i < 12; i++) { during.push(await o.ev(W)); await sleep(250); }
   m = await connect(isMain, CDP); await setup(m); await sleep(800);
   const st = await m.ev(M); await m.key('ArrowDown'); await sleep(1500); const after = await o.ev(W), mm = await m.ev(M);
-  rec('O6', 'Main window restart: overlay keeps the line on screen, then follows the next one', during.every(x => x.op === '1.00' && x.text === before.text) && st.clients === 1 && after.text === mm.text && after.op === '1.00' && after.text !== before.text, JSON.stringify({ during: [...new Set(during.map(x => x.op))], clients: st.clients, follows: after.text === mm.text }));
+  rec('O6', 'Main window restart: overlay keeps the line on screen, then follows the next one', during.every(x => x.op === '1.00' && x.text === before.text) && st.clients === 1 && after.text === mm.text && after.op === '1.00' && after.text !== before.text, JSON.stringify({ during: [...new Set(during.map(x => x.op))], clients: st.clients, follows: after.text === mm.text, kept: during.every(x => x.text === before.text), moved: after.text !== before.text, afterOp: after.op }));
 }
 // O7 closing VPresenter while an overlay is connected asks first (answered "Keep VPresenter open" by the test launcher)
 {
@@ -94,7 +96,7 @@ let o2;
   const sent = execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(DIR, 'cover.ps1'), '-Title', 'main', '-Mode', 'close', '-ProcessId', String(app.pid)], { encoding: 'utf8' }).trim();
   await sleep(1500);
   const d = dialogs().slice(n), still = await m.ev('1').catch(() => 0);
-  rec('O7', 'Closing VPresenter with an overlay connected asks first; Keep leaves it running', d.length === 1 && /overlay/i.test(d[0].message) && /1 connected/.test(d[0].detail) && still === 1, JSON.stringify({ sent, dialogs: d.map(x => x.message + ' / ' + x.detail) }));
+  rec('O7', 'Closing VPresenter with an overlay connected asks first; Keep leaves it running', d.length === 1 && /overlay|browser source/i.test(d[0].message) && /1 connected/.test(d[0].detail) && still === 1, JSON.stringify({ sent, dialogs: d.map(x => x.message + ' / ' + x.detail) }));
 }
 // O8 VPresenter closes (or crashes): the overlay fades the lyric out instead of freezing on it
 {
@@ -115,7 +117,7 @@ let o2;
   const offline = await o.ev(W).catch(e => ({ error: String(e) }));
   m = await launch();
   const back = await waitFor(async () => { const a = await o.ev(W), b = await m.ev(M); return { ok: a.op === '1.00' && a.text === b.text, a, b }; }, 10000);
-  rec('O10', 'Overlay loaded while VPresenter is closed: blank (transparent), then connects when VPresenter opens', offline.title === 'VPresenter Lyrics Overlay' && offline.op === '0.00' && back.ok, JSON.stringify({ offline, connectedAfterMs: back.ms }));
+  rec('O10', 'Overlay loaded while VPresenter is closed: blank (transparent), then connects when VPresenter opens', offline.title === 'vPresenter Lyrics Output' && offline.op === '0.00' && back.ok, JSON.stringify({ offline, connectedAfterMs: back.ms }));
 }
 // O11 the overlay port is taken by another program: VPresenter uses the next one and says so in the setup panel
 {

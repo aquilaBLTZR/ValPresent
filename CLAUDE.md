@@ -28,25 +28,187 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `body.vp-proxy-on`; the capture id comes from `vpDesktop.outputPreview`). Without the desktop app (browser / Pages
   version) the old stage view stays. The stage keeps its closed-output size and look while the preview is on, and the
   picture is cropped to the output's 16:9 screen (the output reports its size to `window.opener.vpProxy.geom`).
+  `.stage` is `isolation: isolate`, so the preview (`#vpProxy`, z-index 60) stays under dialogs, menus and messages
+  (New Song is z-index 5); in SINGLE `.main` makes no stacking context of its own (LAYERS gives it z-index 1).
   Do not use HTML fullscreen in the output window: while it is captured, Chromium shows it "within the tab" at the
   capture size. Its `requestFullscreen` is routed to the window's own fullscreen (`vpDesktop.outputFullscreen`). `.vpc` loops play from a worker (`VPCLoop.play` is replaced: OffscreenCanvas WebGL +
   `MediaStreamTrackGenerator`), so they keep playing while the shared main thread is busy; it falls back to the old
   main-thread player when that is not available.
-- `electron/main.cjs` — desktop shell: splash window, maximized main window, and the one
-  allowed pop-out window (`?output=1` Project Output). All other popups are denied.
+  1.4.2 (same block): the header is a menu bar (`nav.vpm-bar`, panels in `body > .vpm-layer`, `html.vpm-on` hides the
+  old `.top-actions` buttons, which stay in the page because the menus click them / call their functions). Submenus use the
+  triangle rule (`vpmTowards`). `vpmConfirm(title, html, yes)` (menu bar code) is the "are you sure" box for songs and playlists; do not
+  replace `window.vpConfirm` (the 1.4.1 box used by loops, layers and the keyboard editor). VPresenter Library
+  (`window.vpLibrary`): `S.playlists` + `S.playlistId`; the open playlist stays in `S.songs` / localStorage, the
+  others are in IndexedDB `VPresenterLibrary` (store `playlists`); `window.vpLibraryUses(id)` keeps loops used by a
+  closed playlist from being deleted. `.vplibrary` = magic `VPLIB001` + uint32 LE manifest length + JSON + media blobs.
+  Song files: `settings.layout` / `settings.preset` in .vpsong, `lyricsSettings.preset` / `.animation` in .vplyrics
+  (still format version 1). Chroma Output is back: `?chroma=1` (`isChromaWindow`), fed over BroadcastChannel
+  `vpresenter-13test-chroma-output` (`chromaBus` also publishes to the overlay); colour in `S.chromaColor`.
+  `S.chromaGotham` (SUBTITLE MODE, G) is Chroma Output's only: chromaBus messages carry it, but the web pages override it
+  (`isSubtitlePage`: `/subtitle` always, `/overlay` never), so the main window sends one set of line-change messages
+  (`switch` and `exit` with `switching`) and each receiver applies its own mode.
+  VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
+  Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
+  and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
+  The Subtitle Output dialog (`vpOpenSubtitleOutput`, `#subtitleModal`) holds the vMix data, the vMix title and the OBS
+  text file; the Lyrics Output dialog (`openOverlaySetup`) only the address and "Allow other computers".
+  Performance Check (`S.showPerf`) reads `vpDesktop.perf()` once a second.
+  2.0 (same block, files `v20`, `files`, `control`, `midi` in `.dev/feat`): the name is "vPresenter" wherever it shows
+  (storage keys, file formats and window names keep their old spelling). VPCodec: the converter page is `VPCODEC_SRC` in
+  the main script; the desktop app opens it in its own window (`vpDesktop.codecOpen`, `electron/vpcodec.cjs`), the browser
+  version in the old panel (CLOSE hides it, so a conversion goes on). Videos are added as loops through `vp20AddLoops`;
+  drops from Explorer and the file manager go through `vp20Import` (file manager drags carry `application/x-vp-files`).
+  Web Project Output / VJ Loop Output: `isWebOutput` (`/project`, `/vjloop` over http) uses `vpWebBus()` (Server-Sent
+  Events, opened at DOMContentLoaded so the 2.0 block has run) instead of the BroadcastChannel, and `loadVJMedia` fetches `/media/<id>`; the main window relays `outputBus`
+  messages to `vpDesktop.web.publish` while such a page is connected (`vpOpenWebOutput`, `#vp20WebModal`). In these pages a
+  `.vpc` is streamed: `loadVJMedia` returns a header-only stand-in (`__vpRemote`, answers `slice()`), the worker fetches the
+  frames with Range requests and starts on the first ones, finished downloads come back and are kept (768 MB LRU), and the
+  page's `requestAnimationFrame` paces the worker (`paced`, `{tick:1}`) instead of its timer; `VPCLoop.stats` counts it.
+  File manager: `#vpFiles` (`html.vpf-on` above 1100 px wide), state in localStorage `vp-files-2.0` (also `view`, `open`,
+  `sort` per side for the LIST view, whose rows carry `depth`: folders open in place). Its DESKTOP side starts on This PC
+  (`'::pc'`, `VPF_PC`): the Desktop folder (`desk`), then every drive (`drive`: fixed / external / removable / cd / ram);
+  those items are never renamed, deleted or dragged, and Up from a drive or the Desktop goes back to `'::pc'`. Its PROJECT
+  side is the open playlist's own folder, `Project\<playlist name>` (`vp:fm-project`; `vpfProject` when a playlist opens,
+  `vpfRenamed` when one is renamed, which renames its folder; the folder's name is the playlist meta's `dir`; a deleted
+  playlist's folder stays), and its tab shows the playlist's name; `vpFiles.roots().project` is that folder (`projects` the
+  Project folder itself). In LIST a folder
+  opens in place (double-click, Enter, triangle: `vpfToggle`), never on its own; only a row's icon and name (`.vpf-grab`) drag
+  it, the rest starts the selection box (`vpfBox`, also from empty space). Undo / redo of file actions: one timeline for
+  both sides (`VPF_H`, `vpfRecord` / `vpfHist`; kinds `mkdir`, `pairs` (rename / move / copy, `c` = a copy), `delete` with
+  the bin tokens). Its keys come first in the window keydown capture through `window.vpFilesKey`, and the main script's
+  lyric clipboard keys (`lyrOwns`) leave Ctrl+C / X / V / A / Z / Y to it while the focus is in it. In LAYERS it sits in the bottom row at the left (`--vpf-lw`, at most 30% of
+  the window; `section.lower` gets that margin and the lyrics column is capped at 42%) so the layers stay the widest. Wireless Control: `vpOpenControl` (`#vpControlModal`)
+  publishes `vpcState()` to `vpDesktop.control` and runs the phones' commands (`vpcCommand`). MIDI: `vpOpenMidi`
+  (`#vpMidiModal`), settings in `S.midi` (`device` by name, `map` by command id: `{k:'n|c|p|b:channel:number', s, dir}`);
+  commands are the `VPK` registry, plus `fader.*` (layer opacity); `vpMidi.testDevice(name)` feeds messages in tests.
+  MIDI MAP MODE (its button in MIDI Shortcuts, `data-onscreen`; no Settings item) is the keyboard MAP MODE (keys code, `vpkMap(on,'midi')`, `window.vpMidiMap`, `body.vp-midimap`) with
+  learning done by the MIDI code (`vpMidiArm`; `vpkMidiAssigned` reports back); a layer's opacity slider maps `fader.L<n>`.
+  Screen Output (file `screens` in `.dev/feat`, shell side `electron/screens.cjs`): Window > Project Output to Screen /
+  VJ Loop Output to Screen (`vpScreenMenu(kind)`, kind `project` / `vjloop`) sends that output straight to a screen, like
+  vMix's External Output / OBS's Fullscreen Projector. `vpScreenSend(kind, displayId)` asks the shell for the screen
+  (`vpDesktop.screens.send`: it closes that output's ordinary window, or moves the one already on a screen, which is not
+  reloaded), then opens the output page with `screen=1` (a new window name each time; no pointer: `html.vp-screen-out`).
+  One of each kind: `openProjectOutput` (main script) and `vpOpenVJOutput` do nothing but say where it is while it is on a
+  screen (`vpScreenBusy`). Status in `window.vpScreens` (`vp:screens` events: lost / back / guard notices); the last
+  screen per kind in `S.screenOut` (only marked in the menu; nothing opens by itself at start). Stretch to Fill: `S.outStretch`
+  (with a fixed size in `S.resolution`, e.g. Square LED) scales the output's canvas across and down separately
+  (`--res-sx` / `--res-sy`; the operator's preview draws it with `object-fit: fill`, so it keeps the true shape).
+  File manager thumbnails (file `files`): `vpDesktop.files.thumb(path, size)` (JPEG bytes from `electron/thumbs.cjs`),
+  kept per path + mtime in `VPF_TH`; icon sizes in `vpfState.zoom` (s / m / l), with `view` the four views of Ctrl + wheel.
+  With both sides shown, the divider `.vpf-mid` sets DESKTOP's share (`vpfState.split`, 0.1 to 0.9; `vpFiles.split(v)`); its
+  keys go through `vpFilesKey`, so the arrows never reach the lyric keys. The view buttons (`.vpf-views`, `data-view` list / icons) go
+  through `vpfSetZoom` (icons = the last icon size). LIST to an icon view goes through `vpfSwitchView`:
+  `vpfListPlace` picks the folder last worked in (the focused row's folder) and `vpfRowPath` spells its path as shown (folders
+  open in place since a refresh are listed under their lower-case key).
+  The live lyric is kept in the middle of `#lyriclist` (LIST and GRID) by `vpFollowLyric` (main script, called from
+  `render`, which keeps the list's scroll across its redraw so a new line glides from where the list was); the phone page (`control.html`) does the same with its own `center()`, and never scrolls as a page (only
+  `#lines`, `#loops`, `#grid` scroll).
+  Updates (file `update`): `window.vpUpdate` (`open(check)`, `state()`, the Help item's label), the title-bar pill
+  `.vpu-pill` and the update window `#vpmUpdates`, fed by `vpDesktop.update` (`electron/updates.cjs`). Before RESTART &
+  UPDATE it asks with `vpmConfirm` when `vpDesktop.update.busy()` (the main window's close warning, `closeCost`) says
+  something would be cut off.
+  Playlist Manager (file `pm`): the start screen. At each start of the app (not after a reload or the crash auto-reload:
+  sessionStorage `vp-pm-shown`) a fixed window in the middle (`#vpPM` > `.vppm-win`, z-index 4 under the title bar,
+  `html.vp-pm-on`; the rest of `.app` is `inert`) lists every playlist (`vlibAll`); the starting guide waits behind it.
+  Only IMPORT…, NEW PLAYLIST and OPEN are buttons; Open / Rename / Duplicate / Save / Delete are on the right-click menu
+  (`vpMenu`) and keys (Enter, F2, Ctrl+D, Ctrl+S, Delete). Its keys come first (`pmKey`, window capture): every key but
+  typing stops there, and `vpLyricKey`, `vpFilesKey` and `vpKeyDispatch` do nothing while it is open, except the
+  `PM_CMDS` commands (`playlist.manager`, Shift+P, toggles it; File > Playlist Manager…). Playlists carry dates in
+  `S.playlists`: `c` made, `o` last opened (`vlibSwitch`, closing the manager), `t` modified (the render wrapper,
+  `vlibSigOf`); `vlibDuplicate` copies one (its loops are shared). View, sort and size in localStorage `vp-pm-2.0`.
+  `window.vpPlaylistManager` (`open`, `close`, `isOpen`, `newPlaylist`, `state()`). The books icon next to PLAYLIST
+  (`.vlib-btn`) opens it; its right-click opens the old short library list (`vlibOpenPanel`). File > New Playlist asks in
+  the manager (name and aspect ratio). Aspect ratio per playlist: each playlist's meta has `res` (as `S.resolution`) and
+  `stretch` (as `S.outStretch`); the open playlist's are `S.resolution` / `S.outStretch` themselves, copied into its meta by
+  the `outputSettingsChanged` wrapper (library code), and `vlibSwitch` applies the other's (`vlibApplyShape`). Change the
+  size only through `outputSettingsChanged` (Output Settings and the Screen Output menu do). `.vplibrary` files carry them
+  in `playlist`; playlists from before take the size in use (`vlibShape`).
+- `electron/main.cjs` — desktop shell: splash window, maximized main window, and the
+  allowed pop-out windows (`?output=1` Project Output, `?output=1&vj=1` VJ Loop Output, `?chroma=1` Chroma Output; with
+  `screen=1` only right after `vp:screen-send`, as a Screen Output: see `electron/screens.cjs`).
+  All other popups are denied.
   Also: only one VPresenter at a time (single-instance lock, plus a startup check that refuses to open while an older
   `VPresenter 1.x.exe` without the lock is running), auto-reload of a crashed window (main and output share one renderer process),
   covered windows keep drawing (`CalculateNativeWinOcclusion` off, so OBS capture of a covered Project Output does not freeze),
+  drawing on the faster of two graphics chips (`force_high_performance_gpu`, unless `gpu.json` in the profile says
+  `{"gpu":"saving"}` or `--vp-gpu=saving`; `vp:gpu` / `vp:gpu-set`, the Settings item shows only with two chips),
   and a warning before closing the main window while an output window is open or an overlay is connected.
-  It keeps track of the open Project Output window and gives only the main window a capture id for it
+  It keeps track of the open Project Output window (not VJ Loop Output) and gives only the main window a capture id for it
   (`vp:output-preview-source`, for the operator's preview), and switches that window's fullscreen for it
-  (`vp:output-fullscreen`).
-- `electron/overlay-server.cjs` — lyrics overlay for OBS / vMix (OVERLAY OUTPUT; it replaced Chroma Output in 1.4):
-  a read-only local web server, `http://127.0.0.1:7350/overlay` by default (next free port if busy;
-  `--vp-overlay-port=N` overrides). It serves `index.html`, which sees that address and runs as a transparent,
-  lyrics-only output fed by Server-Sent Events. "Allow other computers" (`overlay.json` in the profile) listens on the network.
-- `electron/preload.cjs` — `window.vpDesktop` bridge for the main window (overlay publish/status, copy to clipboard,
-  Project Output capture id for the operator's preview, Project Output fullscreen).
+  (`vp:output-fullscreen`). It also runs VPCodec's window, the file manager's file access and Wireless Control (below),
+  and asks before closing while VPCodec converts or controllers are connected.
+  The main window is frameless (`frame:false`); the page draws minimize / maximize / close (`vp:win`, state sent back as
+  `vp:win-state`). `vp:perf` returns CPU / RAM of the app's
+  processes and GPU memory from the Windows "GPU Process Memory" counters, read by a PowerShell helper that runs only while
+  Performance Check asks (it stops 6 s after the last call).
+- `electron/overlay-server.cjs` — Lyrics Output and Subtitle Output for OBS / vMix (Lyrics Output was OVERLAY OUTPUT; it
+  replaced Chroma Output in 1.4, which came back in 1.4.2 as its own window):
+  a read-only local web server, `http://127.0.0.1:7350/overlay` (Lyrics Output) and `/subtitle` (Subtitle Output) by
+  default (next free port if busy; `--vp-overlay-port=N` overrides). Both serve `index.html`, which sees that address and
+  runs as a transparent, lyrics-only output fed by Server-Sent Events (`/overlay/events`, `?kind=subtitle` from the
+  subtitle page). Status: `clients` = all pages (the main window re-sends its snapshot while any is connected),
+  `lyricsClients` / `subtitleClients` per page, `subtitle` / `networkSubtitle` its addresses. "Allow other computers" (`overlay.json` in the profile) listens on the network.
+  vMix data source: `/data/lyrics.json`, `.xml`, `.txt` (the current lyric, empty while hidden). SAVE THE vMIX TITLE (`vpGtTitle`
+  in the 1.4.2 block) writes a GT title (`.gtzip`: a stored, uncompressed zip like vMix's own) whose text fades on each change
+  (`DataChangeOut` / `DataChangeIn` storyboards); a XAML title cannot animate a text change. Optional OBS text file
+  `vPresenter Lyrics.txt` in `Documents\vPresenter` (`--vp-text-dir=DIR` overrides; the setting is in `overlay.json`).
+  2.0: `/project` and `/vjloop` (Project Output / VJ Loop Output for a browser source) also serve `index.html`, fed by
+  `/output/events` (SSE; `/output/request` asks the main window for a snapshot; the cached last state is dropped when the
+  last such page goes, so a later page never starts on an old loop) and `/media/<id>` (loop files, with
+  Range, read from the main window's IndexedDB in pieces). Status adds `projectClients` / `vjloopClients`.
+- `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
+  converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
+  `Documents\vPresenter\vpcodecs` when that folder is read-only.
+- `electron/files.cjs` — the file manager: This PC (`'::pc'`: the Desktop folder, then every drive letter that answers,
+  checked every 2 s while it or a folder on a drive is shown; types and labels from `Win32_LogicalDisk`, a USB hard disk is
+  "external" (`MSFT_Disk` BusType 7); network drives are left out) and `Documents\vPresenter\Project` (one folder per
+  playlist, made or renamed by `vp:fm-project`; those folders count as top folders, which the file manager never renames,
+  deletes or drags); listing (items
+  Windows hides are left out, from `dir /a:h`), watching, new folder, rename, delete (Recycle Bin), copy / move, and undo: a deleted item's token (`vp:fm-restore`) points at
+  its `$R` item and `$I` record in the drive's `$Recycle.Bin\<SID>` (found right after `shell.trashItem` from the records that
+  are new and name that path), `vp:fm-move-to` puts items at exact names, `vp:fm-rmdir` removes an empty new folder. Inside a
+  folder given by the test switches (decided per item) Delete moves items to `fm-test-bin` in the profile instead (a
+  stand-in SD card or USB stick: removed directly, as a real one has no Recycle Bin). Never changed from here: Windows, the program
+  folders, ProgramData, AppData, a drive itself, the system items at a drive's top, and Users / the profile / Desktop /
+  Documents / Downloads / Music / Pictures / Videos themselves. Test switches: `--vp-desktop-dir`, `--vp-project-dir`,
+  `--vp-drives-dir` (its folders stand in for drives; "SD" or "USB" in a name = removable, "External" = external). With
+  `--vp-desktop-dir` alone the DESKTOP side is that one folder (no drive list).
+- `electron/screens.cjs` — Screen Output: the screens (`screen.getAllDisplays`: name, pixel size, refresh rate, which one
+  has the controls) and an output window on a screen: no frame, not in the taskbar or Alt-Tab, not focusable, always on
+  top, no rounded corners, exactly the screen's bounds (set again after 300 ms for screens with other scaling). When its
+  screen goes away it is hidden (Windows would move it over the controls) and shown there again when it returns (same
+  id, else same name); a size change is followed; the main window is moved off a screen that shows an output; a hidden
+  one still counts for the close warning. Chromium times every window to the primary screen's refresh (measured: a
+  window on the 75 Hz monitor ran at the laptop's 144 Hz), so a screen with another rate is marked in the menu.
+  Test switch `--vp-test-screens`: three stand-in screens inside the main window's screen (real screen events are then
+  ignored) and `vp:screens-test` (remove / add / resize / move-main / bounds).
+- `electron/thumbs.cjs` + `thumbs-preload.cjs` — the file manager's thumbnails, made in a hidden helper window with its own
+  process (Windows' `nativeImage.createThumbnailFromPath` blocks the thread that calls it for up to a second, and the main
+  process also feeds OBS / vMix and the phones); .vpc loops are decoded there (DXT1, the frame a quarter in). It starts for the
+  first thumbnail and closes after a minute without work; one that hangs (10 s) or crashes is replaced.
+- `electron/control-rtc.cjs` + `control-rtc-preload.cjs` + `control-rtc.html` — Wireless Control's live preview: a hidden
+  helper window (own process; a local page, as capture needs a secure page) captures Project Output, or the main window cropped
+  to the stage (`chromeMediaSource: "tab"` with `getMediaSourceId`), crops it with insertable streams and sends it to each phone
+  over WebRTC (no ICE servers; `WebRtcHideLocalIpsWithMdns` is off so phones get real addresses). Signalling: the phone POSTs
+  its offer to `/<key>/rtc` and gets the answer. `control:rtc-stats` reports each connection (tests).
+- `electron/control-server.cjs` + `control.html` — Wireless Control: its own server, only while it is on
+  (`control.json` in the profile: on / off and the three secret link words), default port 7380 (next free;
+  `--vp-control-port`), listening on the network (`--vp-control-host=127.0.0.1` keeps it on this computer, as tests
+  do). Links `/<key>` (Full / Lyric / VJ Loop Control), one device each (held 2 minutes after it goes away), `/hello`,
+  `/events` (state), `/cmd` (checked against the link), `/rtc` (the live preview's WebRTC offer / answer), `/preview` (JPEG
+  stream of Project Output, or of the stage: the fallback for a phone without WebRTC),
+  `/thumb/<id>`.
+- `electron/updates.cjs` — updates, as vSplits does them: electron-updater reads the GitHub releases of
+  aquilaBLTZR/ValPresent (`build.publish` in package.json writes `app-update.yml`; the release needs `latest.yml`,
+  `vPresenter-Setup-<version>.exe` and its `.blockmap`, unrenamed). Checks 8 s after start and every 4 hours, downloads in
+  the background (`%LOCALAPPDATA%\vpresenter-updater`), installs on Restart & Update (`quitAndInstall`, silent, opens
+  again; `beforeInstall` lets the main window close without its warning) or at the next close. Only the packaged app; the
+  portable .exe only links to the download page (`updatePage` in package.json). IPC `vp:update-*`, state sent as `vp:update`.
+  Test switches: `--vp-update-feed=<url>` (a generic feed, also from the source folder) and `--vp-update-cache=<dir>`; a test
+  copy never installs (no install on quit, Restart & Update only sets `installRequested`).
+- `electron/preload.cjs` — `window.vpDesktop` bridge for the main window (overlay publish/status, text file, copy to
+  clipboard, Project Output capture id for the operator's preview, Project Output fullscreen, window buttons, perf;
+  2.0: `codecOpen`, `pathFor`, `readFile`, `web`, `files`, `control`, `gpu`, `setGpu`, `screens`, `update`).
 - `electron/splash.html` — splash screen.
 - `assets/library/*.vplyrics` + `assets/library-index.js` — bundled lyrics library, imported from DHN Prompter.
   The app's search uses a third copy embedded in `index.html` (`window.VPRESENTER_LIBRARY`); all three must match.
@@ -55,6 +217,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - `.github/workflows/` — Windows build and GitHub Pages.
 - `tools/break-test` — scripted event-scenario tests (`node tools/break-test/run.mjs`); report in `BREAK-TEST-1.4.md`.
   The overlay checks load it in headless Microsoft Edge (as OBS would), so they need Edge installed.
+  On the development machine the 1.4.1 / 1.4.2 / 2.0 block is edited as separate files in `tools/break-test/.dev/feat`
+  (git-ignored; `index.html` is the committed copy) and spliced in with `node inject.cjs` there.
 
 ## Commands
 - `npm ci` then `npm start` — run the app.
@@ -70,20 +234,34 @@ Use real lines from the bundled library for test text, never invented lyrics.
 Test launches must not open on the user's primary screen or take focus: `run.mjs` loads
 `tools/break-test/second-screen.cjs` with `electron -r <full path>` (a bare relative path does not load).
 It also stops message boxes from showing (they are logged to `bt-dialogs.json` in the test profile).
-Test launches also use their own overlay port (`--vp-overlay-port`, 7391+), never the default 7350.
+Test launches also use their own overlay port (`--vp-overlay-port`, 7391+), never the default 7350, and pass
+`--vp-text-dir` inside the test profile so Lyrics Output's OBS text file never lands in the user's Documents.
 Do not turn on "Allow other computers" in tests: listening on the network makes Windows Firewall ask the user.
+For the same reason tests pass `--vp-control-host=127.0.0.1` (Wireless Control on this computer only) and their own
+`--vp-control-port`. They also pass `--vp-desktop-dir`, `--vp-project-dir` and `--vp-drives-dir` inside the test profile, so
+the file manager never touches the user's Desktop, Documents or drives (deletes there go to `fm-test-bin` in the test profile, never the Recycle Bin).
+And `--vp-test-screens`: Screen Output only sees stand-in screens inside the test screen, so no real screen is covered.
+And `--vp-update-feed` / `--vp-update-cache`: updates come from a stand-in feed on this computer (`updatefeed.mjs`, filler bytes,
+never an installer) into the test profile, never `%LOCALAPPDATA%\vpresenter-updater`, and a test copy never installs.
+Tests run the source folder, not the packaged build (`dist/win-unpacked`): `second-screen.cjs` is loaded with
+`electron -r`, which the packaged exe is not started with.
 
 ## Versioning
 Version strings to bump for a release: `package.json` (`version`, `build.productName`, `build.nsis.shortcutName`)
 and `package-lock.json` (use `npm version X.Y.Z --no-git-tag-version`); `index.html` (`<title>`, `.brand`,
 `#vpGuide` aria-label, `VP_VERSION`, changelog at the top of the main script); `electron/splash.html`;
-`.github/workflows/build-windows.yml` (branch, file names, tag). The splash image `assets/splash.png` has the
+`.github/workflows/build-windows.yml` (branch, workflow and artifact names; the tag, release title and installer name
+follow package.json's version). The splash image `assets/splash.png` has the
 version number in the picture; a new one comes from the brand kit (`D:\MCGI\VPRESENTER\BRAND KIT`).
-Branches are per version (`vpresenter-1.3`, `vpresenter-1.4`).
+Branches are per version (`vpresenter-1.3`, `vpresenter-1.4`, `vpresenter-2.0`).
 
-Do NOT rename the storage keys when bumping (localStorage `vp-html-1.3-v1`, `vp-guide-seen-1.3`, IndexedDB name,
-BroadcastChannels): users would lose their songs, loops and settings on upgrade.
+Do NOT rename the storage keys when bumping (localStorage `vp-html-1.3-v1`, `vp-guide-seen-1.3`, `vp-files-2.0`,
+IndexedDB name, BroadcastChannels): users would lose their songs, loops and settings on upgrade.
 
 Pushing to the version branch triggers the release workflow, which publishes a GitHub Release.
+Installed copies (2.0 and later) update themselves from the latest release: every build that should reach them needs a
+higher version (`npm version X.Y.Z --no-git-tag-version`; the same version again is not offered), and its "What's new" is
+`RELEASE-NOTES.md` (the release text, shown in the update window). The workflow marks the release as latest
+(`make_latest`): a later release from an older branch without `latest.yml` would break the update check.
 
 Log changes in the changelog comment at the top of the main `<script>` in `index.html`.

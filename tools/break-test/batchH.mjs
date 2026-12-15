@@ -1,6 +1,6 @@
 // Batch H: transitions (LEFT / RIGHT / BLUR variants) and REVEAL (FULL / WORD / CHARACTER, set separately for in and out),
 // on the main window, on Project Output and on the overlay (OBS / vMix). Lyric text comes from the bundled library.
-import fs from 'fs';import {connect,isMain,isOut,sleep,rec,saveResults,targets,DIR} from './bt.mjs';import {startBrowser,decodePng} from './overlay.mjs';
+import fs from 'fs';import {connect,isMain,isOut,sleep,rec,saveResults,targets,DIR} from './bt.mjs';import {startBrowser,decodePng,overlayUrl} from './overlay.mjs';
 const SONGS=['LAHAT NG BAGAY','HIMNO #000 - DOXOLOGIA'];
 const MOTIONS=['FADE','ASCEND','DESCEND','POP','BLUR','LEFT','RIGHT','BLUR LEFT','BLUR RIGHT','BLUR ASCEND','BLUR DESCEND'];
 let m=await connect(isMain);
@@ -115,11 +115,14 @@ await m.key('ArrowDown');await sleep(250);
 const ox=await o.ev(`(()=>{let sp=$('#outputText .lyric-split');if(!sp)return null;let ps=[...sp.children[0].children],delays=ps.map(p=>p.getAnimations()[0]?.effect.getTiming().delay),words=ps.map(p=>p.dataset.word),same=true;ps.forEach((p,i)=>ps.forEach((q,j)=>{if(words[i]===words[j]&&delays[i]!==delays[j])same=false}));return {mode:sp.__mode,text:$('#outputText').textContent,same,delays:new Set(delays).size,words:new Set(words).size}})()`);
 await sleep(2600);const oe=await probe(o),me=await probe(m);
 rec('H10','WORD exit cutting into a CHARACTER entry leaves word by word, then the next line is clean',!!ox&&ox.mode==='CHARACTER'&&ox.text===oldText&&ox.same&&ox.delays===ox.words&&oe.split===oe.want&&oe.op==='1'&&oe.text===me.text,JSON.stringify({ox,next:[oe.split,oe.op,oe.text===me.text]}));
-// H11 the overlay with Gotham on keeps its plain fade; Project Output still reveals
+// H11 Subtitle Output (/subtitle, its own window like each OBS / vMix source) keeps its plain fade; Project Output and
+// Lyrics Output still reveal, also with Chroma Output's subtitle mode on (it is for Chroma Output only)
+const sc=await browser.openWindow(overlayUrl().replace(/\/overlay$/,'/subtitle'));await sleep(1500);
 await m.ev(`if(!S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep(800);
 await setStyle({in:'LEFT',revealIn:'CHARACTER',inDur:1200,out:'FADE',revealOut:'FULL',outDur:0});await sleep(500);
-await m.key('ArrowDown');await sleep(450);const og=await probe(o),cg=await probe(c);await sleep(1500);const cge=await probe(c),mge=await probe(m);
-rec('H11','Gotham on: the overlay keeps FULL, Project Output reveals',og.split&&!cg.split&&cge.op==='1'&&cge.text===mge.text,JSON.stringify({out:og.split,overlay:cg.split}));
+await m.key('ArrowDown');await sleep(450);const og=await probe(o),cg=await probe(c),sg=await probe(sc);await sleep(1500);const sge=await probe(sc),cge=await probe(c),mge=await probe(m);
+rec('H11','Subtitle Output keeps FULL; Project Output and Lyrics Output reveal',og.split&&cg.split&&!sg.split&&sge.op==='1'&&sge.text===mge.text&&cge.op==='1'&&cge.text===mge.text,JSON.stringify({out:og.split,lyrics:cg.split,subtitle:sg.split,subEnd:[sge.op,sge.text===mge.text]}));
+sc.close();
 await m.ev(`if(S.chromaGotham){$('#chromaGothamToggle').click()};1`);await sleep(500);
 // H13 the two moments a piece line could jump: its entry animations ending (pieces come to rest) and its exit starting.
 // The animations are frozen at those instants on Project Output and the pixels compared (1.4.0 jumped up to half a pixel there).

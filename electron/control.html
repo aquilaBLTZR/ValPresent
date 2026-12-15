@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101216">
+<meta name="referrer" content="no-referrer">
+<title>vPresenter · __VP_ROLE_NAME__</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+/* vPresenter Wireless Control (2.0): the page phones, tablets and other computers open. Served by
+   electron/control-server.cjs, which puts this link's role (full / lyrics / vj) into the page. */
+:root{--bg:#101216;--panel:#181b21;--well:#0c0e12;--line:#2a3039;--text:#e6e9ee;--muted:#8d96a5;--acc:#58a7ff;--live:#34d27b;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+/* one screen that never scrolls as a page (2.0): PREV / NEXT stay where the thumb is; only the lyrics and the loops scroll,
+   inside their own box, and the lyrics keep the live line in the middle */
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;display:flex;flex-direction:column}
+button,select,input{font:inherit;color:inherit}
+button{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;touch-action:manipulation}
+button:active{transform:scale(.97)}
+header{position:relative;z-index:5;flex:none;display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:rgba(16,18,22,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header b{font-weight:800;letter-spacing:.02em}
+header .role{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(88,167,255,.4);border-radius:20px;padding:3px 8px}
+header .who{margin-left:auto;font-size:12px;color:var(--muted);max-width:40vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#dot{width:9px;height:9px;border-radius:50%;background:#555;flex:none}#dot.on{background:var(--live)}#dot.wait{background:#e9b949}
+.card{max-width:420px;margin:12vh auto 0;padding:20px;text-align:center;overflow:auto}
+.card p{color:var(--muted)}
+.card input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--well);margin:6px 0 12px;text-align:center}
+.card button{width:100%;background:var(--acc);border-color:var(--acc);color:#05101f;font-weight:800;letter-spacing:.06em}
+main{flex:1;min-height:0;width:100%;padding:8px 10px calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;max-width:1200px;margin:0 auto}
+main>*{flex:none}
+main>*{min-width:0}
+.ctl button,.tabs button{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pv{position:relative;aspect-ratio:16/9;align-self:center;justify-self:center;width:auto;max-width:100%;height:min(calc((100vw - 20px)*.5625),30vh);height:min(calc((100vw - 20px)*.5625),30dvh);background:#000;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.pv img,.pv video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+.pv img[hidden],.pv video[hidden]{display:none}
+.pv.live span::after{content:" \00b7  LIVE";color:#4ade80}
+.pv span{position:absolute;left:8px;top:6px;font-size:10px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.75);text-shadow:0 1px 3px #000}
+.row{display:flex;gap:8px}
+select{flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.tabs{display:none;gap:6px}
+.tabs button{flex:1;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+.tabs button.on{color:var(--acc);border-color:rgba(88,167,255,.55);background:rgba(88,167,255,.1)}
+body[data-role=full] .tabs{display:flex}
+body[data-role=full][data-tab=lyrics] #vj,body[data-role=full][data-tab=vj] #lyrics{display:none}
+body[data-role=lyrics] #vj,body[data-role=vj] #lyrics{display:none}
+h2{margin:2px 2px 6px;font-size:11px;letter-spacing:.12em;color:var(--muted);font-weight:800;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+h2 i{font-style:normal;color:var(--text);letter-spacing:0;text-transform:none;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#lyrics,#vj{flex:1;min-height:0;display:flex;flex-direction:column}
+#lyrics>*,#vj>*{flex:none}
+#lines,#loops,#grid{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;align-content:start}
+.ctl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:6px}
+.ctl button{font-weight:800;letter-spacing:.06em;padding:14px 6px}
+.ctl.one{grid-template-columns:1fr}
+#vis.off{color:#ffb4b4;border-color:rgba(255,120,120,.45)}
+#lines{list-style:none;margin:0;padding:0 0 4px;display:grid;gap:4px}
+#lines button{width:100%;text-align:left;padding:7px 10px;font-size:14px;line-height:1.28;border-radius:8px;white-space:pre-line}
+#lines button.live{border-color:var(--live);background:rgba(52,210,123,.12)}
+#lines.hidden button.live{border-style:dashed;background:none}
+#lines li.gap{height:6px}
+#loops{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px}
+.tile{position:relative;padding:0;aspect-ratio:16/10;overflow:hidden;border-radius:9px;background:#1d2129}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile b{position:absolute;left:5px;top:4px;font-size:11px;background:rgba(0,0,0,.6);border-radius:4px;padding:1px 5px}
+.tile span{position:absolute;left:0;right:0;bottom:0;font-size:10.5px;padding:10px 5px 3px;background:linear-gradient(transparent,rgba(0,0,0,.75));text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile.live{outline:3px solid var(--live);outline-offset:-3px}
+#grid{display:grid;gap:6px;overflow-x:auto}
+.lr{display:grid;gap:5px;align-items:stretch}
+.lr .ln{font-size:11px;font-weight:700;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center;padding:0 4px;border-radius:8px;background:var(--well)}
+.lr .tile.empty{background:var(--well);border-style:dashed}
+.colh{font-size:12px;font-weight:800;padding:8px 4px}
+.msg{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#2a3140;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.msg.on{opacity:1}
+[hidden]{display:none!important}
+@media(min-width:900px){
+ body[data-role=full] .tabs{display:none}
+ body[data-role=full] main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);align-items:stretch}
+ body[data-role=full] .pv,body[data-role=full] .row{grid-column:1/-1}
+ body[data-role=full][data-tab] #vj,body[data-role=full][data-tab] #lyrics{display:flex}
+ .pv{height:min(calc((100vw - 20px)*.5625),40vh);height:min(calc((100vw - 20px)*.5625),40dvh)}
+}
+</style>
+</head>
+<body data-role="__VP_ROLE__" data-tab="lyrics">
+<header><span id="dot"></span><b>vPresenter</b><span class="role">__VP_ROLE_NAME__</span><span class="who" id="who"></span></header>
+<section class="card" id="join" hidden>
+ <p id="joinText">Name this device, so the operator knows who is connected.</p>
+ <input id="name" maxlength="40" autocomplete="off" aria-label="Device name">
+ <button id="go" type="button">CONNECT</button>
+</section>
+<main id="app" hidden>
+ <div class="pv"><video id="pvv" autoplay playsinline muted disablepictureinpicture hidden></video><img id="pv" alt="Project Output preview"><span>PROJECT OUTPUT</span></div>
+ <div class="row"><select id="pl" aria-label="Playlist"></select><select id="song" aria-label="Song"></select></div>
+ <nav class="tabs"><button type="button" data-tab="lyrics" class="on">LYRICS</button><button type="button" data-tab="vj">VJ LOOPS</button></nav>
+ <section id="lyrics">
+  <div class="ctl"><button type="button" id="prev">‹ PREV</button><button type="button" id="vis">HIDE</button><button type="button" id="next">NEXT ›</button></div>
+  <h2>LYRICS <i id="title"></i></h2>
+  <ol id="lines"></ol>
+ </section>
+ <section id="vj">
+  <div class="ctl"><button type="button" id="vprev">‹ PREV</button><button type="button" id="vstop">STOP</button><button type="button" id="vnext">NEXT ›</button></div>
+  <h2 id="vjh">VJ LOOPS</h2>
+  <div id="loops"></div>
+  <div id="grid" hidden></div>
+ </section>
+</main>
+<div class="msg" id="msg"></div>
+<script>
+(function(){
+const $=s=>document.querySelector(s),ROLE=document.body.dataset.role,BASE=location.pathname.replace(/\/+$/,'');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+let device=localStorage.getItem('vp-control-device');
+if(!device||!/^[\w-]{8,64}$/.test(device)){device=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');localStorage.setItem('vp-control-device',device)}
+const guess=()=>{let u=navigator.userAgent;if(/iPad/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1)return'iPad';if(/iPhone/.test(u))return'iPhone';if(/Android/.test(u))return/Mobile/.test(u)?'Android phone':'Android tablet';if(/Windows/.test(u))return'Windows computer';if(/Mac/.test(u))return'Mac';return'Device'};
+let S=null,es=null,released=false,lastLive=-1,lastSong=-1,msgT=0;
+/* the live lyric in the middle of the list: only the list scrolls, never the page (false while the list is not shown) */
+function center(box,el,jump){let b=box.getBoundingClientRect(),r=el.getBoundingClientRect();if(!b.height||!r.height)return false;
+ let top=Math.max(0,Math.min(box.scrollHeight-box.clientHeight,box.scrollTop+(r.top-b.top)-(box.clientHeight-r.height)/2));
+ if(Math.abs(top-box.scrollTop)>1)box.scrollTo({top,behavior:jump?'auto':'smooth'});return true}
+const say=t=>{let m=$('#msg');m.textContent=t;m.classList.add('on');clearTimeout(msgT);msgT=setTimeout(()=>m.classList.remove('on'),2200)};
+const dot=c=>{$('#dot').className=c||''};
+async function hello(){
+ let name=localStorage.getItem('vp-control-name')||'';
+ let r;try{r=await fetch(BASE+'/hello',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({device,name}),cache:'no-store'})}catch(e){dot('wait');setTimeout(hello,2500);return}
+ let j={};try{j=await r.json()}catch(e){}
+ if(!j.ok){$('#app').hidden=true;$('#join').hidden=false;
+  $('#joinText').textContent=j.reason==='busy'?'This link is in use by '+j.by+'. Ask the operator to disconnect it, then try again.':j.reason==='other'?'This device already uses the '+j.by+' link. One link per device.':'Could not connect.';
+  $('#go').textContent='TRY AGAIN';dot('');return}
+ released=false;$('#who').textContent=j.name;$('#join').hidden=true;$('#app').hidden=false;connect()}
+function connect(){if(es)es.close();dot('wait');
+ es=new EventSource(BASE+'/events?device='+device);
+ es.onopen=()=>dot('on');
+ es.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(err){return}
+  if(m.type==='released'){released=true;es.close();es=null;liveOff();$('#pv').removeAttribute('src');$('#app').hidden=true;$('#join').hidden=false;
+   $('#joinText').textContent=m.why==='renewed'?'The operator made a new link. Ask for the new one.':m.why==='off'?'Wireless control was turned off.':'The operator disconnected this device.';$('#go').textContent='CONNECT AGAIN';dot('');return}
+  S=m;render()};
+ es.onerror=()=>{dot('wait');if(es&&es.readyState===2){es.close();es=null;if(!released)setTimeout(hello,2000)}};
+ let pv=$('#pv');pv.onerror=()=>setTimeout(()=>{if(!released&&!pc)pv.src=BASE+'/preview?device='+device+'&t='+Date.now()},3000);pictures(true);live()}
+/* The preview: live video (WebRTC, 30 frames a second, straight from the computer over this network) once it connects;
+   until then, and on a phone or network where it cannot, the picture stream (about 3 a second). */
+let pc=null,liveT=0,liveTries=0;
+function pictures(on){let pv=$('#pv');if(on){pv.hidden=false;if(!pv.getAttribute('src'))pv.src=BASE+'/preview?device='+device+'&t='+Date.now()}else{pv.hidden=true;pv.removeAttribute('src')}}
+function liveOff(){clearTimeout(liveT);let p=pc;pc=null;if(p)try{p.close()}catch(e){}let v=$('#pvv');v.hidden=true;v.srcObject=null;$('.pv').classList.remove('live')}
+async function live(){liveOff();if(released||!window.RTCPeerConnection)return;
+ let p=pc=new RTCPeerConnection({iceServers:[]}),v=$('#pvv');
+ const fail=()=>{if(p!==pc)return;liveOff();if(!released){pictures(true);liveTries++;liveT=setTimeout(live,Math.min(30000,3000*liveTries))}};
+ let tr=p.addTransceiver('video',{direction:'recvonly'});
+ /* H.264 first: phones decode it in hardware (smoother, less battery); VP8 if this one cannot */
+ try{let rank=c=>/h264/i.test(c.mimeType)?(/packetization-mode=1/.test(c.sdpFmtpLine||'')?(/42e01f/i.test(c.sdpFmtpLine||'')?0:1):2):/vp8/i.test(c.mimeType)?3:/rtx|red|ulpfec|flexfec/i.test(c.mimeType)?9:4;tr.setCodecPreferences(RTCRtpReceiver.getCapabilities('video').codecs.slice().sort((a,b)=>rank(a)-rank(b)))}catch(e){}
+ p.ontrack=e=>{v.srcObject=e.streams&&e.streams[0]||new MediaStream([e.track]);v.play().catch(()=>{})};
+ p.onconnectionstatechange=()=>{if(p!==pc)return;let s=p.connectionState;clearTimeout(liveT);
+  if(s==='connected'){liveTries=0;v.hidden=false;pictures(false);$('.pv').classList.add('live')}
+  else if(s==='failed'||s==='closed')fail();
+  else if(s==='disconnected')liveT=setTimeout(()=>{if(p===pc&&p.connectionState!=='connected')fail()},5000)};
+ try{await p.setLocalDescription(await p.createOffer());
+  await new Promise(r=>{if(p.iceGatheringState==='complete')return r();let t=setTimeout(r,1500);p.addEventListener('icegatheringstatechange',()=>{if(p.iceGatheringState==='complete'){clearTimeout(t);r()}})});
+  if(p!==pc)return;
+  let r=await fetch(BASE+'/rtc',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({device,sdp:p.localDescription.sdp}),cache:'no-store'});
+  let j=await r.json().catch(()=>({}));if(p!==pc)return;if(!j.ok||!j.sdp)throw new Error('no answer');
+  await p.setRemoteDescription({type:'answer',sdp:j.sdp});
+  liveT=setTimeout(()=>{if(p===pc&&p.connectionState!=='connected')fail()},8000);
+ }catch(e){fail()}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!released&&$('#app')&&!$('#app').hidden&&(!pc||pc.connectionState!=='connected'))live()});
+async function cmd(action,extra){try{let r=await fetch(BASE+'/cmd',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({device,action,...(extra||{})}),cache:'no-store'});if(r.status===409){released=true;hello()}else if(!r.ok)say('Not allowed on this link.')}catch(e){say('Not connected.')}}
+function fill(sel,list,cur){let html=list.map((o,i)=>'<option value="'+esc(o.v)+'"'+(o.v===cur?' selected':'')+'>'+esc(o.t)+'</option>').join('');if(sel.dataset.h!==html){sel.dataset.h=html;sel.innerHTML=html}sel.value=cur}
+function render(){if(!S)return;
+ fill($('#pl'),(S.playlists||[]).map(p=>({v:p.id,t:p.name})),S.playlistId);
+ fill($('#song'),(S.songs||[]).map((n,i)=>({v:String(i),t:(i+1)+'. '+n})),String(S.song));
+ if(!(S.songs||[]).length)fill($('#song'),[{v:'-1',t:'No songs'}],'-1');
+ $('#title').textContent=S.title||'';
+ let ol=$('#lines'),lines=S.lines||[],sig=S.song+'|'+lines.join('\u0001');
+ if(ol.dataset.sig!==sig){ol.dataset.sig=sig;ol.innerHTML=lines.map((t,i)=>'<li><button type="button" data-i="'+i+'">'+esc(t||' ')+'</button></li>').join('')||'<li style="color:var(--muted);padding:8px">No song loaded.</li>'}
+ ol.classList.toggle('hidden',!S.visible);
+ ol.querySelectorAll('button').forEach(b=>b.classList.toggle('live',+b.dataset.i===S.live));
+ if(S.live!==lastLive||S.song!==lastSong){let b=ol.querySelector('button.live');if(!b||(!document.hidden&&center(ol,b,S.song!==lastSong))){lastLive=S.live;lastSong=S.song}}
+ let vis=$('#vis');vis.textContent=S.visible?'HIDE':'SHOW';vis.classList.toggle('off',!S.visible);
+ let layers=S.layout==='layers';$('#loops').hidden=layers;$('#grid').hidden=!layers;$('#vjh').textContent=layers?'VJ LAYERS':'VJ LOOPS';
+ $('#vprev').hidden=$('#vnext').hidden=layers;$('#vstop').parentNode.classList.toggle('one',layers);$('#vstop').textContent=layers?'CLEAR ALL':'STOP';
+ if(!layers){let box=$('#loops'),sig2=(S.loops||[]).map(l=>l.id+':'+l.name).join('|');
+  if(box.dataset.sig!==sig2){box.dataset.sig=sig2;box.innerHTML=(S.loops||[]).map((l,i)=>'<button type="button" class="tile" data-n="'+(i+1)+'" title="'+esc(l.name)+'">'+(l.thumb?'<img alt="" loading="lazy" src="'+BASE+'/thumb/'+encodeURIComponent(l.id)+'">':'')+'<b>'+(i+1)+'</b><span>'+esc(l.name)+'</span></button>').join('')||'<p style="color:var(--muted)">No VJ loops.</p>'}
+  box.querySelectorAll('.tile').forEach(t=>t.classList.toggle('live',+t.dataset.n===S.liveLoop))}
+ else{let g=$('#grid'),C=S.comp||{layers:[],cols:0},cols=C.cols||0,tmpl='64px repeat('+cols+',minmax(78px,1fr))';
+  let by=new Map((S.loops||[]).map(l=>[l.id,l])),sig3=JSON.stringify(C)+'|'+(S.loops||[]).length;
+  if(g.dataset.sig!==sig3){g.dataset.sig=sig3;
+   let head='<div class="lr" style="grid-template-columns:'+tmpl+'"><span></span>'+Array.from({length:cols},(_,c)=>'<button type="button" class="colh" data-col="'+c+'">▸ '+(c+1)+'</button>').join('')+'</div>';
+   let rows=C.layers.map((L,li)=>({L,li})).reverse().map(({L,li})=>'<div class="lr" style="grid-template-columns:'+tmpl+'"><button type="button" class="ln" data-clear="'+li+'" title="Clear this layer">'+esc(L.name)+'</button>'+
+    L.cells.map((id,c)=>{let l=id&&by.get(id);return '<button type="button" class="tile'+(l?'':' empty')+(L.liveCol===c&&l?' live':'')+'" data-layer="'+li+'" data-col="'+c+'">'+(l&&l.thumb?'<img alt="" loading="lazy" src="'+BASE+'/thumb/'+encodeURIComponent(l.id)+'">':'')+(l?'<span>'+esc(l.name)+'</span>':'')+'</button>'}).join('')+'</div>').join('');
+   g.innerHTML=head+rows}}}
+$('#go').onclick=()=>{let n=$('#name').value.trim()||guess();localStorage.setItem('vp-control-name',n);hello()};
+$('#name').value=localStorage.getItem('vp-control-name')||guess();
+$('#name').addEventListener('keydown',e=>{if(e.key==='Enter')$('#go').click()});
+$('#pl').onchange=e=>cmd('playlist',{id:e.target.value});
+$('#song').onchange=e=>{let i=+e.target.value;if(i>=0)cmd('song',{index:i})};
+$('#lines').addEventListener('click',e=>{let b=e.target.closest('button[data-i]');if(b)cmd('lyric',{index:+b.dataset.i})});
+$('#prev').onclick=()=>cmd('prev');$('#next').onclick=()=>cmd('next');$('#vis').onclick=()=>cmd(S&&S.visible?'hide':'show');
+$('#vprev').onclick=()=>cmd('vjprev');$('#vnext').onclick=()=>cmd('vjnext');$('#vstop').onclick=()=>cmd('vjstop');
+$('#loops').addEventListener('click',e=>{let t=e.target.closest('.tile');if(t)cmd('loop',{index:+t.dataset.n})});
+$('#grid').addEventListener('click',e=>{let t=e.target.closest('[data-layer]'),h=e.target.closest('[data-col]:not([data-layer])'),c=e.target.closest('[data-clear]');
+ if(t)cmd('cell',{layer:+t.dataset.layer,col:+t.dataset.col});else if(h)cmd('column',{col:+h.dataset.col});else if(c)cmd('clearlayer',{layer:+c.dataset.clear})});
+document.querySelector('.tabs').addEventListener('click',e=>{let b=e.target.closest('[data-tab]');if(!b)return;document.body.dataset.tab=b.dataset.tab;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));lastSong=-2;render()});
+addEventListener('resize',()=>{let b=$('#lines button.live');if(b)center($('#lines'),b,true)});
+if(localStorage.getItem('vp-control-name'))hello();else $('#join').hidden=false;
+})();
+</script>
+</body>
+</html>

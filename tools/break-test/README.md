@@ -1,4 +1,4 @@
-# VPresenter break tests
+# vPresenter break tests
 
 Scripted "try to break it" tests based on things that happen at real events: key mashing during
 transitions, editing the live song, outputs closed and reopened mid-show, corrupt files, a crashed
@@ -13,9 +13,14 @@ node tools/break-test/run.mjs
 Run a subset with batch letters: `node tools/break-test/run.mjs A C`.
 
 `run.mjs` starts the app from this checkout with its **own throw-away profile** (`tools/break-test/.profile`,
-wiped at every run) and a debugging port (9333), runs the batches, then closes the app. Results go to
+wiped at every run) and a debugging port (9333), runs the batches, then closes the app. Lyrics Output's OBS text file goes
+into that profile too (`--vp-text-dir`), never into Documents. Results go to
 `tools/break-test/results/`. The batch scripts refuse to run on their own (without `run.mjs`).
 The app's lyrics overlay listens on port 7391 during the tests (`--vp-overlay-port`), not the default 7350.
+Wireless Control listens on 127.0.0.1:7385 only (`--vp-control-host`, `--vp-control-port`), so Windows Firewall never asks,
+and the file manager's Desktop and Project folders are `fm-desktop` and `fm-project` in the test profile
+(`--vp-desktop-dir`, `--vp-project-dir`), and its drives are the folders in `fm-drives` (`--vp-drives-dir`), never your
+Desktop, Documents or drives.
 
 All test windows open on a screen other than the primary one and do not take keyboard focus
 (`second-screen.cjs`, loaded with `electron -r`), so you can keep working on the main screen. The main window takes the
@@ -26,8 +31,11 @@ test profile and answers with the default button.
 
 The lyrics overlay (OBS / vMix) is loaded the way OBS loads it: in a separate browser, here **Microsoft Edge in headless
 mode** (`overlay.mjs`, own throw-away profile `tools/break-test/.overlay-browser`), so nothing opens on screen.
+When two pages run at once (Lyrics Output and Subtitle Output), `openWindow` gives each its own window: a second tab in
+one window is a hidden page, and the browser pauses its animations.
 Batch O starts its own VPresenter (profile `tools/break-test/.profile-overlay`, ports 9335 and 7392) because it closes
-and reopens the app.
+and reopens the app. Batch N does too (profile `tools/break-test/.profile-start`, ports 9337, 7393 and 7386), to test
+the Playlist Manager on a real first start, a reload, a crash and a new start.
 Close any older VPresenter (1.3 or earlier) first: 1.4 refuses to start while one is open.
 
 Some checks sample a transition at a fixed moment. With another heavy program running (e.g. video editing), one of them
@@ -45,21 +53,28 @@ Test VJ loops are small MP4 clips recorded inside the app, so no video files are
 |---|---|
 | A | Keyboard and playlist: key mashing, hide/show spam, Space/Enter on focused buttons, editing/deleting the live song, typing in search and editor, 473-line song, long lines |
 | B | Saving and files: big playlist, corrupt or malformed saved data, extreme `.vplyrics` values, `.vpsong`/`.vplyrics` round trips, bundled library file, `.txt` import with CRLF/BOM |
-| C | Project Output and the overlay: sync, double open, close/reopen while hidden, main window restart, song switch, X (hide) at awkward moments (during a line change, a long entry, Down while fading, Gotham on, after a main window restart) |
+| C | Project Output and the overlay: sync, double open, close/reopen while hidden, main window restart, song switch, X (hide) at awkward moments (during a line change, a long entry, Down while fading, subtitle mode with Subtitle Output open, after a main window restart) |
 | D | VJ loops: rapid switching, interrupted fade-to-black, deleting the live loop, corrupt/fake/empty MP4, 51st loop, per-song loops, with output open |
 | F | Library search with odd characters, editor guards, controls at 900×600 and 1366×768 |
 | G | Fix checks: live-song edits, settings kept across restart, hidden state after restart, renderer crash recovery, output keeps drawing while covered |
 | H | Transitions and REVEAL: every transition with FULL / WORD / CHARACTER in and out, pieces placed on the real letters, interrupted and mashed transitions, X/Z and style changes mid-reveal, saved/per-song/.vpsong settings, Project Output and the overlay (Gotham keeps FULL), no jump when a piece line comes to rest or starts to leave (glow / outline included), every lyric animation on the compositor, italic / script / gradient letters not cropped when a line splits (H15) |
 | I | 1.4.1 features: style and animation presets (100 style looks with 25 more typefaces, 50 animations, one IN / OUT speed slider, big preset view), letter previews only while hovered, icon buttons (all different, Output settings a gear), light-mode contrast (4.5:1 on every control), 50 loops, loop multi-select / right-click menu / drag reorder / delete all, VJ LAYERS (SINGLE / LAYERS exclusive, deck along the bottom left of the lyrics, columns and clips on Project Output, blend / opacity / bypass / solo, slot strips and picker, empty slot fades the layer out, video files dropped on slots, slot drags, columns linked to lyrics in both modes, per-song compositions, restart), operator's preview of Project Output on the stage (cropped to the output picture, same stage box as without it), Project Output fullscreen at full resolution while previewed, fixed-size square layer slots and VPCODEC in LAYERS, moving layers and columns by dragging, layer height, RESET, undo / redo of layer changes and lyric edits (Ctrl+Z / Ctrl+Y), the transition editor above Font, lyric keys from any focused control, reveal in / out under the speed slider, yellow MAP MODE marks, .vpc loops played from a worker (and its fallback), keyboard shortcuts (defaults, editor, conflicts, reserved keys, presets, LAYERS keys, map mode with area highlight and key confirmation) |
+| J | 1.4.2 features: the menu bar (words, top-down menus and submenus, triangle rule, keyboard, commands, MAP MODE on menu commands, "are you sure" boxes for deleting a song or playlist), window buttons, the VPresenter Library (add, switch, reload, `.vplibrary` save / load, delete and loop cleanup), `.vpsong` layout and presets, `.vplyrics` preset and animation, Chroma Output (colours, follows the lyrics, does not save) and its Subtitle mode (Arial, hard drop shadow), Lyrics Output and Subtitle Output side by side (two pages, own looks, own counts), the trimmed Lyrics Output window, Subtitle Output data for vMix (JSON / XML / text), the vMix title and the OBS text file, VJ Loop Output (loop only, LAYERS, not taken for Project Output), Performance Check, light mode |
+| K | 2.0 features: name and version, VPCodec in its own window (keeps converting while closed, `vpcodecs` folder next to each video, ADD ALL TO VJ LOOPS), real file drops from Explorer (video on the VJ panel and on a layer slot, `.txt` opens the editor), Project Output and VJ Loop Output as web pages (headless Edge), the file manager (Desktop listing, keys, new folder, Desktop to Project copy and move inside Project, watcher, rename, delete with confirm, folder dragged into the app with the converted `.vpc` preferred), Wireless Control (two headless Edge "phones": connect, commands, song switch, one device per link and one link per device, Lyric Control refuses VJ commands, disconnect, new link, off), MIDI shortcuts with a test controller (detect and confirm, note, CC button, CC toggle, program change, encoder direction, other controller ignored, conflicts, fader and pitch-bend opacity, Escape); the phones' live video preview (about 30 frames a second) and its picture-stream fallback; the phone page at a phone's size (never scrolls, compact rows, live line in the middle) |
+| L | 2.0 fixes: the file manager's LIST view (columns, sort, folders opened in place, Right / Left, new folder in a row, the watcher in an open folder, each side's own view), its LAYERS place (bottom left, the layers the widest, splitter up to 30%, hidden rail), High-Performance Graphics (the faster chip by default, the Settings item writes `gpu.json` in the test profile, Performance Check names the chip), MIDI MAP MODE (test controller: pad, fader on a layer's opacity, Backspace, no controller chosen, the MIDI Shortcuts button, no Settings item), web VJ Loop Output with `.vpc` loops in headless Edge (streamed, paced, kept for switching back, a new page starts on the current loop), and the DESKTOP side's drive list with stand-in drives (`--vp-drives-dir`: This PC, a drive opened, an SD card plugged in and pulled out, what cannot be changed, delete on a card, hidden items), and the finishing touches (LIST opens folders in place on double-click / Enter, the selection box, undo / redo of new folder, rename, delete from the stand-in bin `fm-test-bin`, move and copy, the file manager's own Ctrl+C / Ctrl+V / Ctrl+A) |
+| M | 2.0 Screen Output, with stand-in screens inside the test screen (`--vp-test-screens`): the Window menu's screen lists (size, refresh rate, the controls' screen off, another refresh rate marked), filling a screen with no window around it (always on top, never focused), no pointer, the operator's preview, the lyric following, one Project Output at a time, the screen going away and coming back, a size change, what is refused, the refresh-rate warning, moving to another screen without a reload, the controls kept off an output's screen, the close warning while an output waits, Off; and the operator's preview staying under the New Song box in SINGLE; Stretch to Fill (Square LED on a wide screen); the file manager's thumbnails (.mp4, picture, a .vpc decoded with its colours right), icon sizes and hover preview; the live lyric kept in the middle (LIST and GRID); the DESKTOP / PROJECT divider (drag, presets, keys, LAYERS); LIST to icons keeping the folder; updates from a stand-in feed (`updatefeed.mjs`: background download into the test profile, pill, Help, update window, RESTART & UPDATE asking first; nothing installs) |
+| N | 2.0 Playlist Manager (the start screen): shown first at a fresh start (fixed window in the middle, the app dimmed and inert, the starting guide waiting behind it), Esc back to the playlist, Shift+P, the app's keys blocked behind it, tiles (first line, songs, loops, dates, CURRENT), search by song, the pointer going through a playlist's songs, arrows / Enter / double-click to open, the right-click menu (Rename with F2, Duplicate, Delete asking first), NEW PLAYLIST, LIST view and sorting, Ctrl + wheel sizes, a `.vplibrary` dropped on it (with its aspect ratio), dialogs and messages above it, the books icon (click: the manager, right-click: the short list), File > New Playlist, each playlist's own aspect ratio (Square LED in one, 16:9 in another, NEW PLAYLIST with Portrait, Duplicate), the file manager's PROJECT side as the open playlist's own folder (named in its tab, a file in one playlist's folder not in another's, renamed with the playlist, kept when it is deleted), not shown again after a reload or a crash but shown at the next start (with the playlist's own ratio and folder) |
 | O | Lyrics overlay for OBS / vMix: what the server answers (read-only, this computer only), starts hidden, true transparency (only the lyric is drawn, soft edges partly transparent), connected count, two overlays, main window restart, close warning, VPresenter closed (lyric fades out) and reopened (reconnects by itself), overlay loaded while VPresenter is closed, busy port |
 | E | (in `run.mjs`) a second launch hands over to the running copy |
 
 ## Not covered automatically
 
-"Allow other computers" (overlay on another PC): listening on the network makes Windows Firewall ask, so it is not run
-here. Check it by hand on two computers.
+"Allow other computers" (overlay on another PC) and Wireless Control from a real phone: listening on the network makes
+Windows Firewall ask, so they are not run here. Check them by hand with a second device on the same network.
+MIDI is tested with a test controller (`vpMidi.testDevice`) that feeds messages through the same code as a real port;
+check a real controller by hand once.
 
 ## Manual check: closing the main window while an output is open
 
 `closetest.ps1` sends the same message as clicking the main window's X and answers the warning
-(`-Choice "Keep VPresenter open"` or `-Choice "Close VPresenter"`). Start the app and open Project Output first.
+(`-Choice "Keep vPresenter open"` or `-Choice "Close vPresenter"`). Start the app and open Project Output first.

@@ -1,21 +1,61 @@
-# VPresenter
+# vPresenter
 
 Lyrics presenter and VJ software for MCGI Productions — a Windows desktop app (Electron).
 
-Current version: **1.4.0** (in development on branch `vpresenter-1.4`). Full 1.3 feature list: [FEATURES-1.3.md](FEATURES-1.3.md).
+Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3 feature list: [FEATURES-1.3.md](FEATURES-1.3.md).
 
 ## What it does
 - **Songs** — playlist, built-in library from DHN Prompter (536 songs + 949 translations; see `tools/dhn-library`), text editor with Auto-separate, Remove Markers and .txt import.
-  Save/load lyrics as `.vplyrics` or whole songs (settings + loops) as `.vpsong`.
+  Save/load lyrics with their look and animation as `.vplyrics`, or whole songs (every setting, loops, layers and layout) as `.vpsong`.
+- **Playlist Manager** — the first thing vPresenter shows each time it opens: a window in the middle with every playlist
+  (its first song's first line and loop picture, move the pointer across it to see its songs; its aspect ratio), search by
+  playlist or song, sort, grid or list. Double-click or OPEN to open one, NEW PLAYLIST to start one (name and aspect
+  ratio), IMPORT… for a `.vplibrary` file; right-click a playlist to rename, duplicate, save or delete it. The books icon
+  next to PLAYLIST, File > Playlist Manager… and Shift+P bring it back.
+- **Aspect ratio per playlist** — the output size in Output Settings (and Stretch to Fill) belongs to the open playlist, so a
+  Square LED playlist stays square while the others keep 16:9.
+- **vPresenter Library** — several playlists; right-click the books icon next to PLAYLIST for the short list: ADD PLAYLIST,
+  click a playlist to open it, right-click to save it as one `.vplibrary` file or delete it, double-click its name to rename it.
 - **Lyrics** — show, hide and step through lines live; List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
 - **Styling** — 13 fonts, outline, shadow, gradient, colours, size and position; separate entrance, movement and exit animations with their own speeds,
   previewed on a letter while hovered. 50 style presets and 50 animation presets (speed set separately).
-- **VJ loops** — up to 50 loops per song (MP4, MOV, `.vpc`) up to 1 GB each, built-in VPCodec converter, Fade / Cut / Fade-to-black transitions,
+- **VJ loops** — up to 50 loops per song (MP4, MOV, `.vpc`) up to 1 GB each, built-in VPCodec converter (its own window that keeps converting when closed;
+  files go to a `vpcodecs` folder next to each video, with ADD TO VJ LOOPS), Fade / Cut / Fade-to-black transitions,
   loops assigned to lyric lines, multi-select, drag to reorder, and a visual size/position editor.
 - **VJ LAYERS** — a Resolume-style composition: layers with blend modes, opacity, bypass and solo; columns of clip slots;
   drag loops into slots; one composition per song. SINGLE (one loop at a time) stays the classic layout.
-- **Output** — Project Output window, lyrics overlay for OBS / vMix, resolution presets and custom sizes (4K / LED-safe text scaling).
+- **Output** — Project Output window, VJ Loop Output (the loop only, no lyrics), Chroma Output (lyrics on a flat key colour, with
+  Subtitle Mode in its colour square), Lyrics Output for OBS / vMix (transparent browser source in the lyric's own look),
+  Subtitle Output (a second browser source, always Arial with a hard drop shadow, plus the vMix data source, a vMix title
+  that fades between lines and the OBS text file), Project Output and VJ Loop Output as browser sources too (the globe in the
+  Window menu), Project Output and VJ Loop Output straight on a screen (Window > Project Output to Screen, like vMix's
+  External Output and OBS's Fullscreen Projector: no window around it, no mouse pointer, and back by itself when an LED
+  processor or cable drops the signal; Stretch to Fill for an LED wall of another shape, such as a square one), resolution
+  presets and custom sizes (4K / LED-safe text scaling).
+- **File manager** — under the playlist (in LAYERS at the bottom left, beside the VJ layers): DESKTOP shows This PC, your
+  Desktop and every drive (C:, D:, and any SSD, hard disk, USB stick or SD card as soon as it is plugged in; all kept up
+  to date; Windows and program folders are never changed from here), and the open playlist's own folder (its tab carries the playlist's name: every playlist has its own folder in
+  Documents\vPresenter\Project, renamed with the playlist and kept when the playlist is deleted), one at a time or side by side (drag the line between them to give either side more room), as icons
+  (each side has a List and an Icons button) as thumbnails (pictures, videos and .vpc loops show what is in them; Small, Medium and Large icons, Ctrl + mouse wheel)
+  or as a list whose folders open in place (double-click; rest the pointer on a video to see it bigger; back in icons it
+  opens the folder you were working in), with Explorer's keys and right-click menu, a selection box
+  (drag over items) and Undo / Redo (Ctrl+Z / Ctrl+Y) for new folder, rename, move, copy and delete. Drag videos, lyrics (.txt),
+  songs and playlists from it, or from Explorer, straight into vPresenter.
+- **Wireless Control** — phones, tablets or other computers on the same network control vPresenter from a link (Control
+  menu): Full Control, Lyric Control and VJ Loop Control, one device each, all with playlists, songs and a live preview of
+  Project Output (video at 30 frames a second over the local network). The page fits the phone's screen, so PREV / NEXT
+  never move, and the live lyric stays in the middle of the list (as it does in the app), with the next lines below it.
+- **MIDI shortcuts** — Settings > MIDI Shortcuts: confirm the controller, then LEARN any command (pads, buttons, toggles,
+  foot switches, faders, knobs and encoders); faders set the layer opacity. Its MIDI MAP MODE button: click a control on screen, then
+  press a pad or move a fader to assign it.
+- **Graphics** — on laptops with two graphics chips vPresenter draws on the faster one (Settings > High-Performance
+  Graphics). The web versions of Project Output and VJ Loop Output stream .vpc loops and pace them to the browser
+  source's own frame timing, for smoother playback in vMix and OBS.
+- **Menus** — File / Edit / Window / Control / Settings / Show / Help menu bar with its own minimize / maximize / close buttons; Show > Performance Check
+  shows the CPU, RAM and VRAM vPresenter uses and its frames per second.
 - **Look** — Dark, Classic, Light or Custom theme; resizable panels; 10-slide starting guide.
+- **Updates** — the installed app tells you when a new version is out, downloads it in the background and installs it when
+  you click Restart & Update (or the next time you close it); it never restarts by itself. Help > Check for Updates.
 
 ## Keyboard
 Defaults below. Every shortcut can be changed in Keyboard Customization (Shift+S) or with MAP MODE (click a control, press a key).
@@ -27,8 +67,10 @@ Defaults below. Every shortcut can be changed in Keyboard Customization (Shift+S
 | 1–9, 0 | VJ loop 1–10 (SINGLE) · play column 1–10 (LAYERS) |
 | Q / W / E | FADE / CUT / F-T-B |
 | A / S / D | Transition duration preset |
-| Shift+F / Shift+G | Project Output / Overlay Output (OBS / vMix) |
+| Shift+F / Shift+G | Project Output / Lyrics Output (OBS / vMix) |
+| F11 | Full screen (desktop app) |
 | Shift+D | Add a song |
+| Shift+P | Playlist Manager |
 | Shift+S | Keyboard Customization |
 | Shift+L | Switch SINGLE / LAYERS |
 | Shift+1–0 | LAYERS: play the clip in column 1–10 on the selected layer |
@@ -49,5 +91,7 @@ If `node_modules/electron/dist/electron.exe` is missing after `npm ci` (npm skip
 Build the Windows installer locally with `npm run dist:win` (output in `dist/`).
 
 ## Releases
-`.github/workflows/build-windows.yml` builds the installer on every push to `vpresenter-1.4` and publishes it as the
-GitHub Release `v1.4.0` (zip + exe). `.github/workflows/pages.yml` deploys the repository root to GitHub Pages.
+`.github/workflows/build-windows.yml` builds the installer on every push to `vpresenter-2.0` and publishes it as the
+GitHub Release `v<version>` (from package.json), with the zip for a first install and `latest.yml`, `vPresenter-Setup-<version>.exe`
+and its `.blockmap` for the installed copies' updates. Raise the version for every build that should reach them; the
+release text (and the app's "What's new") is `RELEASE-NOTES.md`. `.github/workflows/pages.yml` deploys the repository root to GitHub Pages.

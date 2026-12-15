@@ -55,10 +55,10 @@ rec('G7','Renderer crash: main and output reload and resume the same lyric and l
 // G8 an output completely covered by another window (e.g. Project Output captured in OBS while the operator's window
 // is on top of it, or a single-screen setup) must keep playing the loop and follow lyric changes.
 const coverPs=(...a)=>execFileSync('powershell',['-NoProfile','-ExecutionPolicy','Bypass','-File',DIR+'/cover.ps1',...a],{encoding:'utf8'}).trim();
-const rOut=coverPs('-Title','VPresent Project Output','-Mode','cover');await sleep(2500);
+const rOut=coverPs('-Title','vPresenter Project Output','-Mode','cover');await sleep(2500);
 const cprobe=`(()=>{const v=typeof activeVJLayer==='function'?activeVJLayer():null;return {vis:document.visibilityState,frames:v?v.getVideoPlaybackQuality().totalVideoFrames:null,paused:v?v.paused:null,text:$('#outputText').textContent,op:getComputedStyle($('#outputText')).opacity}})()`;
 const g8a=await o.ev(cprobe);await m.key('ArrowDown');await sleep(2500);
 s=await st();const g8b=await o.ev(cprobe);
-coverPs('-Title','VPresent Project Output','-Mode','restore','-Rect',rOut);
+coverPs('-Title','vPresenter Project Output','-Mode','restore','-Rect',rOut);
 rec('G8','Output completely covered by another window keeps playing and follows lyric changes',g8b.paused===false&&g8b.frames>g8a.frames&&g8b.text===s.text&&g8b.op==='1'&&s.badge==='ON OUTPUT',JSON.stringify({outVis:g8b.vis,loopPaused:g8b.paused,framesShown:g8b.frames-g8a.frames,badge:s.badge,main:s.text.slice(0,25),out:g8b.text.slice(0,25),outOp:g8b.op}));
 saveResults('resG.json');m.close();o.close();

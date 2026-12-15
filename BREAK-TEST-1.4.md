@@ -10,7 +10,7 @@ Test songs came from the app's own library (LAHAT NG BAGAY, HIMNO #000 - DOXOLOG
 HIMNO #136 - AWIT SA ABULUYAN (MULTI-LANGUAGE) with 473 lines, PANANAMPALATAYA, PAG-ASA'T PAG-IBIG for very long lines).
 The scripts are in `tools/break-test` (run `node tools/break-test/run.mjs`).
 
-**Result:** 152 automated checks (112 for 1.4, 40 in batch I for 1.4.1) plus 3 manual checks of the close warning
+**Result:** 293 automated checks (112 for 1.4, 40 in batch I for 1.4.1, 28 in batch J for 1.4.2, 38 in batch K, 35 in batch L, 21 in batch M and 19 in batch N for 2.0) plus 3 manual checks of the close warning
 (Keep, Close, no output open).
 Before the fixes, 12 problems were found (table below; the placeholder part of #7 was found while fixing it, #11
 when the tests were moved to a second screen, and #12 while testing the new transitions).
@@ -20,6 +20,12 @@ After the fixes, every check passes. The whole suite was re-run on a clean profi
 A few checks sample a transition at a fixed moment (e.g. 380 ms in). With another heavy program running (video editing
 was using 2–3 CPU cores during the last runs), one of them can fail now and then, a different one each time; it passes
 when that batch is run again.
+Once, in a full run during the 1.4.2 work, batch H lost its place partway: the live line went back to 0 and a song
+was missing, so the rest of H failed. It did not happen again, in H on its own or in the next full run (178 of 178), and
+the cause was not found.
+The last full run, for 2.0, passed 292 of 293. The one that failed, N16, was a fault in the check itself (it read the
+PROJECT side without showing it, and only the side on view is watched); the check was fixed afterwards but not run again.
+The alignment changes (title bar logo, playlist header, LYRIC POSITION) came after that run.
 
 ## What broke, ranked (#11 and #12 were found later and are listed last)
 
@@ -107,7 +113,8 @@ blur and letter-by-letter reveals keep their soft edges, which a colour key cut 
   is connected asks first, as with Project Output.
 
 Tested in batch O (12 checks) and in C7, C10–C15, H9 and H11, with the overlay loaded in a separate headless browser as
-OBS loads it. The tests check the picture itself: only the lyric is drawn, the rest is fully transparent, and glow and shadow
+OBS loads it. Since 1.4.2 the subtitle-mode parts of C14 and H11 use Subtitle Output (`/subtitle`), opened in its own
+window next to Lyrics Output, as each OBS / vMix source is its own page. The tests check the picture itself: only the lyric is drawn, the rest is fully transparent, and glow and shadow
 edges are partly transparent.
 
 ## Behaviour changes to be aware of
@@ -254,6 +261,292 @@ only animations that are drawn. The control window's copy of the lyric under the
 its animations on the main thread with nothing to paint (534 in the last run, listed apart). A second pass with the
 preview off checks the control window's own stage (192 animations, all on the compositor).
 
+## 1.4.2 features (batch J)
+
+Batch J (28 checks) covers what 1.4.2 adds. Each one passed in the final run:
+
+- **Menu bar** (J1–J6): the header is File / Edit / Window / Settings / Show / Help in words, with no icons. Every
+  menu opens top-down under its title. The File categories (Import, Save as.., Delete) open their own top-down
+  submenus beside them (Import includes Load Playlist). Window has Project Output, VJ Loop Output, Chroma Output,
+  Lyrics Output and Subtitle Output. A click opens a menu, hovering another title while one is open switches to it, and Escape or a
+  click outside closes it. Arrows, Enter and Escape work, and the lyric keys do not move the lyric while a menu is open.
+  Every command opens its window: About (with the version), the three Help placeholders, Keyboard Settings, Output
+  Settings, Themes, Lyrics Output and Subtitle Output.
+- **Triangle rule** (J4): a diagonal mouse path from Import to the bottom of its submenu passes over "Save as.." on
+  the way. The Import submenu stays open the whole time. Moving straight down onto "Save as.." still switches to it.
+- **"Are you sure"** (J7, J11): Delete Current Song, Delete Song and Delete Playlist ask in the app first. Cancel keeps
+  the song or playlist.
+- **VPresenter Library** (J8–J12, J25): the library shows only ADD PLAYLIST, with no other buttons or help text.
+  ADD PLAYLIST opens a clean, empty playlist under the new name. A click on a playlist opens it and the library stays
+  open. Switching back brings the first playlist's songs, look and loop links back, with the loop video still there.
+  Both playlists and the open one survive a reload. Right-click on a playlist gives Save Playlist and Delete Playlist.
+  Save Playlist writes one `.vplibrary` (header `VPLIB001`) with the songs, settings, loop links and loop videos.
+  Loading it adds "Playlist 1 (2)" with everything back. Delete Playlist asks first. Deleting a playlist removes its
+  loop videos, but keeps any that another playlist still uses. Deleting the last playlist leaves a new empty
+  "Playlist 1". Double-clicking a playlist's name, in the library or next to PLAYLIST, renames it in place.
+- **Song files** (J13, J14): a `.vplyrics` names its look preset (or none) and spells out the animation (in / out,
+  reveal, speeds, movement). Loading it brings them back. A hand-made file with only the animation block still gets
+  that animation. A `.vpsong` saved in LAYERS opens in LAYERS, with its layer composition, a lyric linked to a whole
+  column, and the preset names.
+- **Chroma Output** (J15, J17): it opens from the Window menu with lyrics only on green, then blue, then a custom
+  colour typed in the box that the colour square on its menu item opens. It follows line changes and hide, and closes cleanly. Its own save does not touch the
+  playlist in storage; only the main window saves.
+- **Subtitle mode (G)** (J16): Chroma Output's own switch, in the colour square's box (not a Window menu item). Arial,
+  with a drop shadow straight down-right (same x and y offset, 0 blur). Project Output keeps the normal look.
+- **Lyrics Output and Subtitle Output** (J26, J27): two web pages for OBS / vMix, `/overlay` and `/subtitle`, open
+  at the same time in headless Edge, each in its own window. Lyrics Output keeps the lyric's own look and Subtitle
+  Output is always Arial with the hard shadow, with Chroma Output's Subtitle Mode off and on. The server counts each
+  page apart and the Window menu shows a dot for each. The Lyrics Output window has only its address (with COPY) and
+  "Allow other computers": no subtitle switch, no vMix data, no how-to text. The Subtitle Output window has its own
+  address, the vMix data, the vMix title and the OBS text file, and no switch of its own.
+- **Subtitle Output for vMix and OBS** (J18–J20): `/data/lyrics.json`, `.xml` and `.txt` give the current library line,
+  empty while hidden. The XML is escaped (`&` and `<` tested by adding them to a real line for one check). The OBS
+  text file follows the lyric, is empty while hidden, and stops changing when turned off. In the tests it is written
+  inside the test profile (`--vp-text-dir`), never in Documents. SAVE THE vMIX TITLE gives a vMix GT title (`.gtzip`).
+  The test reads the zip with node's own CRC: the entries are stored like vMix's own titles, in the same order, with
+  the right CRCs. Inside is a text field "Lyric" in Arial Bold with a 0-blur drop shadow down-right, and fades out and
+  in on every text change (0.3 s).
+- **VJ Loop Output** (J28): opened from the Window menu, it plays the live loop with the lyric hidden, follows a loop
+  change, and in LAYERS plays the layer composition. The main window does not take it for Project Output: with only
+  VJ Loop Output open the main window is not "output connected" and the lyrics stay on; Project Output opened next to it
+  shows the lyric as usual and stays connected after VJ Loop Output closes.
+- **Performance Check** (J21): CPU, RAM and VRAM in percent and the frames per second, in the header; unticking it
+  hides them. On this laptop the app ran on the Intel GPU, which has no memory of its own. VRAM first read 0 % because only
+  memory on a graphics card was counted; it now counts the shared GPU memory when the app uses none on a card.
+- **Light mode** (J22): menus, submenus and the library panel are light with dark text.
+- **MAP MODE on the menus** (J24): the commands moved off the header into menus, so MAP MODE now works on menu
+  items too. A click on Window > Chroma Output arms it without running it, the next key becomes its key, and the menu
+  shows the new key. Plain menu items (Help > About) do nothing while mapping. The open menu sits above the MAP MODE
+  bar, which covered it at first.
+
+Behaviour change in 1.4.2: Subtitle Mode (G) no longer changes Lyrics Output. An OBS / vMix source that used Lyrics
+Output with Subtitle Mode on needs the Subtitle Output address (`/subtitle`) instead.
+
+Found and fixed while building 1.4.2:
+- A `.vpsong` saved in LAYERS opened in SINGLE. Loading a song saves it once, and that save wrote the current layout
+  over the one in the file before it was read. The layout is now read while the file is checked.
+- The test helper's main-window matcher also matched the new Chroma Output window (`?chroma=1`). It now leaves out
+  both output windows (`isChroma` added).
+- The first vMix title was a XAML title, and vMix cut between lines: XAML titles cannot animate a text change. It is
+  now a GT title with `DataChangeOut` / `DataChangeIn` fades, in the format of the GT titles that come with vMix.
+- The menu bar replaced `window.vpConfirm` (the 1.4.1 "are you sure" box) with its own box, so deleting a loop
+  waited for a button that was never there (batch I stopped). The menu bar now keeps its own box (`vpmConfirm`) and
+  leaves the 1.4.1 one alone.
+- With Lyrics Output and Subtitle Output open as two tabs of one headless browser, the first page's lyric stayed at
+  opacity 0: a tab that is not in front is a hidden page, and the browser pauses its animations. Not an app problem
+  (each OBS / vMix source is its own visible page); the test helper now opens each page in its own window
+  (`openWindow` in `overlay.mjs`).
+- Older checks that used the header icon buttons were updated: F4 / F5 now look for the menu titles and the close
+  button at 900×600 and 1366×768, and I5 checks the menu bar instead of the icons.
+
+## 2.0 features (batch K)
+
+Batch K (35 checks) covers what 2.0 adds. Its test files are made in the page (two short MP4 clips) and written to the
+file manager's Desktop folder, which is inside the test profile (`--vp-desktop-dir`); the lyric file is SA ISANG ARAW
+LANG from the bundled library. Wireless Control listens on 127.0.0.1 only during the tests.
+
+- **Name and version** (K1): the title and the brand read vPresenter 2.0, `VP_VERSION` is 2.0.0.
+- **VPCodec** (K2–K5): the VPCodec button opens its own window (no panel in the page). With two videos queued, CLOSE
+  hides the window and the conversion goes on, with the progress on the VPCodec button. Each .vpc (header "VPC1") is
+  written to a `vpcodecs` folder next to its own video (two different folders here). ADD ALL TO VJ LOOPS adds both.
+- **Drag and drop from Explorer** (K6–K8, real file drops through `Input.dispatchDragEvent`): a video on the VJ panel
+  becomes a loop and the panel lights up while dragging; a .txt opens the lyric editor with its text; a video on an
+  empty layer slot fills that slot.
+- **Web Project Output / VJ Loop Output** (K9–K11, headless Edge): both pages connect and are counted; /project shows the
+  live line and the live loop (video playing), /vjloop the same loop with the lyric hidden.
+- **File manager** (K12–K19): Desktop lists its folder; arrow keys move the file selection, not the lyric;
+  Ctrl+Shift+N makes a folder named in place; side by side, a drag from Desktop to Project copies and a drag onto a
+  folder inside Project moves; a file added on disk shows up by itself; double-clicking the name renames; Delete asks,
+  then deletes; a folder dragged onto the VJ panel adds its video (the converted .vpc from its `vpcodecs` folder in place
+  of the original, see below).
+- **Wireless Control** (K20–K27, two headless Edge windows as phones): three links on this computer; a phone gets the
+  song's lines, the loops and the preview, and the operator sees its name; it changes the line, the next line, the loop
+  and the song; a second device is turned away from a link in use, and the first device cannot take a second link;
+  Lyric Control has no VJ part and its VJ commands are refused (403); DISCONNECT tells the phone, NEW LINK makes the old
+  address answer 404; turning it off stops the server.
+- **MIDI shortcuts** (K28–K34, a test controller that feeds bytes through the same code as a real port): the controller
+  lights up with its message (Note 36) and is confirmed; a learned note runs Next lyric; a CC button fires once per press
+  (not on release) and a CC toggle on every press; a program change plays loop 2; an encoder learned turning right steps
+  only when turned right; another controller is ignored; learning a control already in use moves it (with a message);
+  a CC fader and a pitch-bend fader set layer opacities (0, 0.5, 1) and the value is saved; Escape stops learning.
+
+Found and changed while testing 2.0:
+- A folder whose videos were already converted would have been added twice (the video and its .vpc). A folder now brings
+  the .vpc in place of a video that has one in its `vpcodecs` folder.
+- The phone preview captured the operator's dialogs when they covered the stage; it now keeps the last picture while a
+  dialog or menu is over the stage. With Project Output open it is cropped to the output's 16:9 picture.
+- The phone page grew wider than a phone with long song names; the controls now fit 390 px.
+- Escape did not stop MIDI learning unless the focus was inside the dialog; it now works from anywhere.
+- I25 (1.4.1) caught a change from the new drop handling: files dropped on a layer slot together with a .txt opened the
+  text in the lyric editor and lost the slot's "(1 skipped)" message. A layer slot takes videos only again, as in 1.4.1;
+  .txt, songs and playlists still load when dropped anywhere else.
+
+## 2.0 fixes (batch L)
+
+Batch L (35 checks) covers the fixes asked for after the first 2.0 build. Its folder "L Songs" (with "Week 1" inside, and
+lyrics from the bundled library) is made in the test profile's Desktop folder; the two .vpc loops are made by the script
+(solid colours, 2 s at 30 fps). The drives are folders in the test profile standing in for drives (`--vp-drives-dir`):
+"Local Disk (C)" and "Data (D)", and "SD Card (E)", which the checks make and remove to plug a card in and pull it out.
+
+- **LIST view** (L1–L7): the list button turns a side into rows with Name / Size (Type and Modified when it is wide
+  enough) and closed triangles on folders; a column click sorts by it, again the other way, folders first; the triangle
+  opens a folder in place (its items follow it one level in) and the open folder is saved; Right opens and then steps in,
+  Left goes back and then closes, the lyric does not move; a file written into an open folder shows up under it;
+  Ctrl+Shift+N names the new folder in its row; Project keeps its icons.
+- **LAYERS place** (L8–L10): the file manager at the bottom left, the layers next to it in the same row and wider than
+  both it and the lyrics, playlist and settings as tall as the stage; its splitter widens it up to 30% of the window;
+  dragged to the edge it becomes a rail (40 px at most) and the layers grow; its button brings it back.
+- **High-Performance Graphics** (L11–L13): with two graphics chips the app draws on the faster one (WebGL names it);
+  the Settings item is checked, turning it off writes `{"gpu":"saving"}` to `gpu.json` in the test profile and says it
+  applies at the next start, turning it on again writes "performance"; Performance Check reports the chip.
+- **MIDI MAP MODE** (L14–L19, the test controller): from the Settings menu, click Show lyrics, press a pad: learned, with
+  an N40 badge; letter keys do not map, Backspace removes; after leaving, the pad shows the lyrics; in LAYERS a layer's
+  opacity slider learns a CC fader, which then sets 0.5 and 1; without a chosen controller it asks for one and arms
+  nothing; MIDI Shortcuts > MIDI MAP MODE closes the dialog and starts the mode, and the Settings menu no longer has its
+  own MIDI Map Mode item (the mode starts from the MIDI Shortcuts dialog, L14 too).
+- **Web VJ Loop Output with .vpc** (L20–L22, headless Edge): the loop is streamed (`VPCLoop.stats.remote`) and paced by
+  the page, at 24 frames a second or more (requestVideoFrameCallback); switching to the other loop takes under 2 s and back
+  under 1.5 s from the kept download; with the page closed, the main window changes the loop, and a new page shows only
+  the current loop from its first moment (the server used to replay the old one).
+  L20 also caught a race now and then: when the page's first loop message came in before the 2.0 block had run, that
+  loop was downloaded whole (`remote` 0, `paced` 1). The page now opens its event stream only once it is fully parsed.
+  The drive checks caught one more: a listing that came back after a newer one (the LIST switch, then This PC) showed
+  the folder that was left; an older answer is now dropped.
+- **DESKTOP drives** (L23–L28): DESKTOP starts on This PC, with the Desktop first and then every drive with its type,
+  none of them draggable, Up and New folder off; a drive opens (This PC > Data (D)) and Up from it comes back; an SD card
+  plugged in shows up by itself as a Removable Disk within 3.5 s, and pulled out while open the panel goes back to This
+  PC; a drive cannot be renamed, deleted or given a folder at This PC, and its menu has only Open and Show in Explorer;
+  Delete on the card warns that it has no Recycle Bin, then deletes; at a drive's top, System Volume Information,
+  $RECYCLE.BIN and a folder with the hidden attribute are not listed, and System Volume Information cannot be renamed.
+- **Finishing touches** (L29–L34, the Project side in LIST): a double-click on a folder (or Enter) opens it in place, the
+  folder shown stays the same and the other folders stay beside it, and again closes it. The selection box: dragged from
+  the blank part of a row over two rows it selects both, Ctrl+box takes one off, in icons from empty space it selects all
+  it covers, and a click on empty space clears. Undo / Redo: a new folder named right away is one step (Undo removes it,
+  Redo makes it with its name); a rename goes back and forth with Ctrl+Z, Ctrl+Y and Ctrl+Shift+Z (the redo arrow names
+  it); Delete moves the file to the test profile's stand-in Recycle Bin and Undo puts it back, Redo deletes it again; a
+  move into a folder goes back and again; Undo of a Desktop-to-Project copy removes only the copy; when an item has the
+  name again, Undo says so and keeps the step, which works once the name is free. Ctrl+C, Ctrl+V and Ctrl+A now work in
+  the file manager: the lyric clipboard keys used to take them whenever the focus was not in a text field (found while
+  adding Ctrl+Z; nothing had checked them by keyboard before).
+  The real Recycle Bin was checked once outside the app, with the file manager's own handlers: a scratch file in the
+  repository's ignored `.dev` folder on D: was deleted (to the Recycle Bin, record found in 169 ms), put back (and its
+  bin record removed), and a second put-back of the same item was refused.
+- Older checks updated for 2.0 (the app changed on purpose, the checks did not test anything less): I5 and J2 (the
+  Control menu and MIDI Shortcuts), J6, J15, J20 and O10 (the name vPresenter in titles and file names), I11 (the file
+  manager now sits under the playlist and settings, so it is the file manager that meets the stage's bottom edge), I31
+  (VPCodec opens its own window in the desktop app), K12 (DESKTOP now starts on This PC; its Desktop entry lists the
+  Desktop folder), L26 (a drive's menu says Expand instead of Open in LIST, where folders open in place), J2 (no MIDI Map
+  Mode item in Settings; the Window menu now has Project Output to Screen and VJ Loop Output to Screen), J27 (it now waits up to 8 s for the closed Lyrics / Subtitle Output pages to drop off and records
+  how long it took, 0.25 s when run; in two full runs they were still counted at its old single check 1.5 s after the
+  browser was stopped) and O6 (it now also prints which part failed: it failed once in four runs of batch O, with every
+  part it printed then correct). In the full run with batch M, H3 failed once (one Down arrow did not move the lyric, so the
+  next line never came; Screen Output does not touch the lyric keys) and passed when batches H and J were run again and O7 (the close warning now says "browser source", since Project
+  Output and VJ Loop Output can be browser sources too).
+
+Not covered automatically: a real phone on the network (needs the Windows Firewall question), a real MIDI controller,
+and a real SD card or USB drive being plugged in (the checks use stand-in folders). The real drive list of the
+development laptop was read once, outside the app and read-only: C: Local Disk, D: New Volume and H: (a USB 3.0
+hard disk) as External Disk, with no hidden or system items at the top of C:.
+
+## 2.0 Screen Output (batch M)
+
+Batch M (21 checks) covers Project Output and VJ Loop Output sent straight to a screen (Window > Project Output to
+Screen / VJ Loop Output to Screen), the way vMix's External Output and OBS's Fullscreen Projector do it. The screens
+are stand-ins (`--vp-test-screens`): three areas of the test screen, a 60 Hz "Laptop screen" (the main screen, where
+the controls are), a 60 Hz "Test LED" and a 75 Hz "Test TV", so no real screen is covered.
+
+- The menu lists every screen with its pixel size and refresh rate; the controls' screen cannot be picked; a screen
+  whose rate differs from the main screen is marked, and its tip says loops can judder there and what to set.
+- On a screen the output fills it exactly, is always on top, never takes the focus and shows no mouse pointer; the
+  operator's preview shows it and the lyric follows the operator.
+- Project Output (Shift+F) and VJ Loop Output do not open a second copy while theirs is on a screen.
+- The screen going away (a pulled cable, an LED processor restarted): the output hides and waits instead of landing on
+  the controls, and comes back on that screen, the same page, when it returns. A size change is followed.
+- Refused: the controls' screen, and a screen that already shows the other output. Picking another screen moves the
+  output without reloading it. vPresenter's own window put on an output's screen is moved back to a free one.
+- Closing vPresenter while an output waits for its screen asks first; Off closes it; sending Project Output to a
+  screen replaces an open Project Output window.
+- M14: the operator's preview stays under the New Song box in SINGLE. Found by hand while trying Screen Output: since
+  1.4.1 the preview (z-index 60) was drawn over any dialog, menu or message that overlapped the stage in SINGLE (in
+  LAYERS the middle column has its own z-index, which kept it in). The stage now isolates its layers. The check makes
+  the preview take clicks for a moment and reads which element is on top where the two overlap; with the fix turned off
+  it finds the preview.
+- A full run after the Screen Output work and this fix passed every check (265 of 265).
+- M15: Stretch to Fill. A Square LED picture (1080 x 1080) on the wide stand-in LED keeps its shape with black bars, fills
+  the whole screen with Stretch to Fill, and goes back; the screen menu has both, and Output Settings the box and the size.
+- M16: the file manager's thumbnails. An .mp4 made in the page, a picture and a .vpc written by the test (left half red,
+  right half blue) all get thumbnails, made in the helper process (a hidden page of its own); the .vpc one has red on the
+  left and blue on the right, so its DXT1 frames are decoded the right way round. Ctrl + wheel and the right-click menu change
+  the icon size, and in LIST the hover preview shows the loop's size, rate and length. Item text stays the file name (an
+  earlier try wrote the MP4 / VPC mark as text, which batch K read as part of the names).
+- Measured while building it: Windows' thumbnailer took 135-750 ms for a video's first thumbnail and blocks the thread
+  that calls it, so it runs in the helper; the main process never paused more than 13 ms meanwhile.
+- Wireless Control's live preview (batch K): K36 counts the frames a headless Edge "phone" shows, about 29-30 a second
+  (H.264, from the helper process) where the picture stream sent about 3; K37 checks that a phone without WebRTC still gets
+  the picture stream and that DISCONNECT ends the live video. Not covered: real phones (iPhone Safari, Android Chrome) on
+  Wi-Fi; the test phone is on this computer.
+- K38: the phone page at a phone's size (390 x 844): after ten NEXT presses the page has not scrolled, NEXT is where it
+  was, the rows are compact (34 px) and the live line is in the middle of the list.
+- M17: the app's lyrics keep the live line in the middle, in LIST and in GRID (the first line leaves the list at the top).
+- M18: the DESKTOP / PROJECT divider, with real mouse events: dragged to 70% (saved), the right-click presets, the arrow
+  keys (which do not move the lyric: the lyric keys are caught first at window level, so the divider's keys go through the
+  file manager's own key handler), double-click evens them, and in LAYERS the sides are stacked with the same share.
+- M19: LIST to an icon view (by the Icons button, which then is the lit one) opens the folder last opened in place, or the folder of the item last clicked (still
+  selected; by Ctrl + wheel), and a closed folder at the top keeps the top folder.
+- M20: updates from a stand-in feed (`updatefeed.mjs`: latest.yml for 2.0.1 and filler bytes, served slowly on this
+  computer): the background download into the test profile, the title-bar pill, the message, Help's Restart to Update, the
+  update window (notes as text), and RESTART & UPDATE asking first while Project Output is open; the test copy only
+  records the install. Not covered: the real GitHub release and the installer replacing the app (a first 2.0.x release
+  with latest.yml is needed; a local `--publish never` build checked the files: latest.yml, the installer, its .blockmap
+  and app-update.yml pointing at the ValPresent releases).
+- A full run after these revisions passed every check (274 of 274); batch M passed again (21 of 21) after the last
+  change (the lyric list keeps its scroll across a redraw, so a new line glides from where the list was).
+- L23 failed when batch L ran on its own: an empty folder returned before the list's view classes were set, so the list
+  kept LIST's look in icon view. Fixed (the classes are set first); L passes alone and in the full run.
+
+Why the refresh-rate mark: a vPresenter window on the 75 Hz monitor of the development laptop updated 145 times a
+second, the rate of the laptop's own 144 Hz screen (the main screen). Chromium times every window to the main screen,
+so on an LED wall at 60 Hz next to a 144 Hz laptop screen the loops judder; setting the laptop screen to 60 Hz too
+removes most of it (the two screens still run on separate clocks).
+
+Not covered automatically: a real screen being unplugged and plugged in again (the real events go through the same
+code as the stand-ins' remove / add), screens with different scaling (the bounds are set again 300 ms later for that
+case), and a real LED processor.
+
+## 2.0 Playlist Manager (batch N)
+
+Batch N (19 checks) covers the Playlist Manager, the window vPresenter now shows first each time it opens. Like batch O it
+runs its own vPresenter, so it can test real starts: a fresh profile, a reload, a renderer crash and a new start.
+
+- N1–N2: at a fresh start the manager comes first: a fixed window in the middle, under the title bar, with the rest of the
+  app dimmed and inert (nothing of it answers a click around the window) and only IMPORT…, NEW PLAYLIST and OPEN as buttons.
+  The starting guide waits behind it and shows after Esc.
+- N3: found while writing the batch: with the manager open, X still hid the lyrics. The app's shortcut handler listens on
+  the document before the manager's own element sees a key, and the manager only stopped the keys it used. Now every key
+  but typing stops at the manager, and the shortcut dispatcher, like the lyric and file manager keys, does nothing while it
+  is open (Shift+P still closes it).
+- N4–N8: the tiles (the first song's first line, songs, loops, "Opened Today", CURRENT, the open playlist first), search by
+  a song title, the pointer across a picture going through the songs, arrows and Enter, double-click, clicks around the
+  window doing nothing.
+- N9–N11: the right-click menu (Open, Rename, Duplicate, Save Playlist…, Delete Playlist…; Esc closes only the menu), F2
+  renaming in place, Duplicate, Delete asking first (Cancel keeps it), NEW PLAYLIST asking for a name.
+- N12: LIST view with its dates and sorting, Ctrl + wheel sizes, all remembered. Found here: the first song change after a
+  start did not count as a change (the songs drawn before the 2.0 block ran were not taken as the starting point); fixed.
+  Playlists from before 2.0 have no dates yet, so their cells show a dash until they are opened or changed.
+- N13: a `.vplibrary` dropped on the manager is added and selected, with the aspect ratio it was saved with; Help > About
+  and messages show above it.
+- N14: the books icon next to PLAYLIST opens the manager (its right-click the short library list); File > New Playlist
+  opens the manager's NEW PLAYLIST box. Found by batch J: the library list was to show only ADD PLAYLIST, and a PLAYLIST
+  MANAGER button added there was taken out again.
+- N15: each playlist keeps its own aspect ratio: Square LED (stretched) set in one playlist through the same path as
+  Output Settings, another playlist opens on its own 16:9 and the first comes back on 1:1 (checked on the stage's canvas);
+  the tiles show 1:1 and 16:9; NEW PLAYLIST with Portrait opens on 9:16 and leaves the others alone; Duplicate keeps it.
+- N16–N17: the file manager's PROJECT side is the open playlist's own folder (Project\<playlist name>), named in its tab: a
+  file put in one playlist's folder is not in another's and is there again on going back; renaming the playlist renames its
+  folder (the file kept); deleting a playlist asks first and says its folder stays.
+- N18: a reload and a renderer crash (the automatic reload) go straight back to the playlist; a new start shows the manager
+  again with the last opened playlist selected, on its own aspect ratio and folder.
+
 ## Playback smoothness (1.4.1)
 
 These were measured with scripts in the output window (every frame each video showed, plus long tasks). Project Output
@@ -293,7 +586,18 @@ Batch D's limit check now fills a song to 50 loops and expects the 51st to be re
   its storage; it is not confirmed in OBS or vMix.
 - "Allow other computers" (the overlay on a second PC): listening on the network makes Windows Firewall ask, so it was
   not run in the tests.
+- The vMix data source and title, and the OBS text source, inside vMix and OBS themselves. The tests check what
+  VPresenter serves and writes. vMix's own data source panel and title designer were not driven. The `.gtzip` title
+  was compared with the GT titles that come with vMix 28 and opened with .NET's zip, package and XML readers, but it was
+  not loaded in vMix itself.
+- Maximize / restore and Full Screen (F11) of the main window. The test launcher keeps the window to part of the
+  second screen on purpose, so it replaces maximize, and full screen would cover that screen. Minimize and close were
+  not pressed either (close is covered by the close warning checks).
+- VRAM depends on the Windows "GPU Process Memory" counters. On Windows in another language their names differ, and
+  VRAM shows as unknown.
 - G8 checks that a covered Project Output keeps drawing, which is what a window capture records.
+- VJ Loop Output and Project Output open together both play the loops in the shared renderer process. Their frame
+  pacing with both open was not measured.
 - A real GPU or driver crash. A renderer crash was simulated with the DevTools `Page.crash` command, which
   takes the same recovery path.
 - Long-running stability (hours of playback with large 4K loops) and the built installer. These tests ran

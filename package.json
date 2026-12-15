@@ -1,8 +1,9 @@
 {
   "name": "vpresenter",
-  "version": "1.4.0",
-  "description": "VPresenter desktop presentation and VJ application",
+  "version": "2.0.0",
+  "description": "vPresenter desktop presentation and VJ application",
   "main": "electron/main.cjs",
+  "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases/latest",
   "author": "ValPresent",
   "license": "UNLICENSED",
   "scripts": {
@@ -16,7 +17,7 @@
   },
   "build": {
     "appId": "com.valpresent.desktop",
-    "productName": "VPresenter 1.4",
+    "productName": "vPresenter 2.0",
     "directories": {
       "output": "dist"
     },
@@ -44,8 +45,19 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "VPresenter 1.4"
+      "shortcutName": "vPresenter 2.0",
+      "artifactName": "vPresenter-Setup-${version}.${ext}"
     },
-    "icon": "assets/icon.ico"
+    "icon": "assets/icon.ico",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "aquilaBLTZR",
+        "repo": "ValPresent"
+      }
+    ]
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
   }
 }

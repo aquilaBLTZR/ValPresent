@@ -2,8 +2,8 @@
 # covered, as when an operator's window covers a captured Chroma Output, and puts it back afterwards.
 # Nothing is activated, so keyboard focus stays where it is.
 # Also used by check O7 (batchO.mjs): -Mode close sends the main window a normal close request, as its X button does.
-#   cover.ps1 -Title "VPresent Project Output" -Mode cover            -> prints the window's original "L,T,W,H"
-#   cover.ps1 -Title "VPresent Project Output" -Mode restore -Rect "L,T,W,H"
+#   cover.ps1 -Title "vPresenter Project Output" -Mode cover            -> prints the window's original "L,T,W,H"
+#   cover.ps1 -Title "vPresenter Project Output" -Mode restore -Rect "L,T,W,H"
 #   cover.ps1 -Title main -Mode close -ProcessId 1234      -> closes that VPresenter's main window (WM_CLOSE)
 param([Parameter(Mandatory)][string]$Title, [ValidateSet('cover', 'restore', 'close')][string]$Mode = 'cover', [string]$Rect, [int]$ProcessId = 0)
 

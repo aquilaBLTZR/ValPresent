@@ -1,22 +1,44 @@
 // Lyrics overlay for OBS and vMix: a small read-only web server in the desktop shell.
 //
-//   GET /overlay          the overlay page: index.html, which sees this address and runs as a lyrics-only output
-//                         with a truly transparent background (OBS Browser Source, vMix Web Browser input)
-//   GET /overlay/events   lyric updates from the main window, as Server-Sent Events (the page reconnects by itself)
-//   GET /overlay-sw.js    service worker: keeps a copy of the page so OBS can load it while VPresenter is closed;
-//                         the page then waits and connects when VPresenter starts
+//   GET /overlay          Lyrics Output: index.html, which sees this address and runs as a lyrics-only output
+//                         with a truly transparent background (OBS Browser Source, vMix Web Browser input), in the
+//                         lyric's own style
+//   GET /subtitle         Subtitle Output: the same page, always in subtitle mode (Arial, hard drop shadow, plain fade)
+//   GET /overlay/events   lyric updates from the main window, as Server-Sent Events (the page reconnects by itself;
+//                         the subtitle page adds ?kind=subtitle, so the two are counted apart)
+//   GET /overlay-sw.js    service worker: keeps a copy of the page so OBS can load it while vPresenter is closed;
+//                         the page then waits and connects when vPresenter starts
+//   GET /data/lyrics.json the lyric on screen now (empty while lyrics are hidden), for a vMix Data Source (JSON):
+//   GET /data/lyrics.xml    [{"Lyric": "..."}], the same as XML (rows //row) and as plain text
+//   GET /data/lyrics.txt
+//   (The matching vMix title, Arial with a hard drop shadow, is saved from the Subtitle Output window.)
+//   GET /project          2.0: Project Output in a browser (lyrics and VJ loops), the same page as the Project Output
+//   GET /vjloop             window; /vjloop is VJ Loop Output (no lyrics). The main window's output messages reach them
+//   GET /output/events      as Server-Sent Events (?kind=project or vjloop); /output/request asks the main window to
+//   GET /output/request     send everything again (as an output window does when it opens)
+//   GET /media/<id>       a VJ loop's video, read from the main window's loop store (Range requests for <video>)
 //
-// It serves nothing else and accepts no commands. By default it listens on this computer only (127.0.0.1).
+// OBS text: with "OBS text file" on (Subtitle Output window, saved in overlay.json) the lyric on screen is also written to
+// Documents\vPresenter\vPresenter Lyrics.txt for an OBS Text (GDI+) source with "Read from file".
+//
+// It serves nothing else and accepts no commands (/output/request only asks for the current state again). By default it listens on this computer only (127.0.0.1).
 // "Allow other computers" (saved in overlay.json in the profile folder) makes it listen on the network as well.
 const http = require("node:http");
 const fs = require("node:fs");
 const os = require("node:os");
+const path = require("node:path");
+
+const TEXT_FILE_NAME = "vPresenter Lyrics.txt";
+const xmlEscape = s => String(s).replace(/[<>&'"]/g, c => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" })[c]);
 
 const DEFAULT_PORT = 7350;
 const PORT_TRIES = 10;
 const MAX_BACKLOG = 1 << 20; // a client that has not read 1 MB of updates is gone; drop it
+const WEB_BACKLOG = 8 << 20; // the browser Project Output gets larger messages (the layer composition)
+const MEDIA_CHUNK = 4 << 20; // a loop's video is read from the main window in pieces of 4 MB
 
-const SERVICE_WORKER = `// VPresenter lyrics overlay: network first, the last good copy of the page when VPresenter is closed.
+const SERVICE_WORKER = `// vPresenter Lyrics / Subtitle Output: network first, the last good copy of the page when vPresenter is closed
+// (both addresses are the same page, which reads its own address).
 const CACHE = 'vpresenter-overlay';
 self.addEventListener('install', event => {
   self.skipWaiting();
@@ -25,7 +47,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
-  if (event.request.method !== 'GET' || url.origin !== self.location.origin || !/^\\/overlay\\/?$/.test(url.pathname)) return;
+  if (event.request.method !== 'GET' || url.origin !== self.location.origin || !/^\\/(overlay|subtitle)\\/?$/.test(url.pathname)) return;
   event.respondWith(fetch(event.request).then(response => {
     if (response.ok) { const copy = response.clone(); caches.open(CACHE).then(cache => cache.put('/overlay', copy)); }
     return response;
@@ -45,41 +67,89 @@ function lanAddresses() {
   return list.sort((a, b) => rank(a) - rank(b));
 }
 
-function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
+function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir, onWebRequest, readMedia }) {
   const preferredPort = port || DEFAULT_PORT;
-  let settings = { lan: false };
+  let settings = { lan: false, textFile: false };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
   settings.lan = settings.lan === true;
+  settings.textFile = settings.textFile === true && !!textDir;
+  const textFilePath = textDir ? path.join(textDir, TEXT_FILE_NAME) : "";
+  let lyric = "";
+  let textWritten = null;
+  let textError = "";
+  const saveSettings = () => { try { fs.writeFileSync(settingsFile, JSON.stringify(settings)); } catch {} };
+  function writeTextFile() {
+    if (!settings.textFile || textWritten === lyric) return;
+    const value = lyric;
+    try {
+      fs.mkdirSync(textDir, { recursive: true });
+      fs.writeFileSync(textFilePath, value, "utf8");
+      textWritten = value;
+      if (textError) { textError = ""; changed(); }
+    } catch (e) {
+      if (textError !== e.message) { textError = e.message; changed(); }
+    }
+  }
 
   let server = null;
   let boundPort = 0;
   let error = "";
   let lastSync = null;
   const clients = new Set();
+  const subtitleClients = new Set(); // the ones that are Subtitle Output pages (also in clients)
+  // 2.0 browser Project Output / VJ Loop Output pages (not in clients: they are not lyric overlays)
+  const webClients = new Map(); // res -> "project" | "vjloop"
+  const lastWeb = new Map(); // message type -> its latest JSON, for a page that connects later
+  const webCount = kind => [...webClients.values()].filter(k => k === kind).length;
 
   function status() {
     const local = boundPort ? `http://127.0.0.1:${boundPort}/overlay` : "";
+    const subtitle = boundPort ? `http://127.0.0.1:${boundPort}/subtitle` : "";
+    const base = boundPort ? `http://127.0.0.1:${boundPort}/data/` : "";
     return {
+      data: base ? { json: base + "lyrics.json", xml: base + "lyrics.xml", text: base + "lyrics.txt" } : null,
+      textFile: settings.textFile,
+      textFilePath,
+      textError,
       running: !!boundPort,
       port: boundPort,
       preferredPort,
       local,
+      subtitle,
       network: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/overlay`) : [],
+      networkSubtitle: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/subtitle`) : [],
+      project: boundPort ? `http://127.0.0.1:${boundPort}/project` : "",
+      vjloop: boundPort ? `http://127.0.0.1:${boundPort}/vjloop` : "",
+      networkProject: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/project`) : [],
+      networkVjloop: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/vjloop`) : [],
+      projectClients: webCount("project"),
+      vjloopClients: webCount("vjloop"),
       lan: settings.lan,
-      clients: clients.size,
+      clients: clients.size, // every connected page (Lyrics Output and Subtitle Output)
+      lyricsClients: clients.size - subtitleClients.size,
+      subtitleClients: subtitleClients.size,
       error
     };
   }
   const changed = () => { try { onStatus && onStatus(status()); } catch {} };
 
   function dropClient(res) {
+    if (webClients.delete(res)) {
+      try { res.end(); } catch {}
+      // The main window sends to the web only while a page is connected, so what is kept here gets old once the last
+      // page goes; a page that connects later would start the old loop. It asks the main window for the state anyway.
+      if (!webClients.size) lastWeb.clear();
+      changed();
+      return;
+    }
     if (!clients.delete(res)) return;
+    subtitleClients.delete(res);
     try { res.end(); } catch {}
     changed();
   }
 
   function send(res, data) {
-    if (res.writableLength > MAX_BACKLOG) { res.destroy(); dropClient(res); return; }
+    if (res.writableLength > (webClients.has(res) ? WEB_BACKLOG : MAX_BACKLOG)) { res.destroy(); dropClient(res); return; }
     res.write(data);
   }
 
@@ -94,7 +164,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
       res.writeHead(302, { Location: "/overlay" });
       return res.end();
     }
-    if (url.pathname === "/overlay" || url.pathname === "/overlay/") {
+    if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(url.pathname)) {
       fs.readFile(indexFile, (err, html) => {
         if (err) { res.writeHead(500); return res.end(); }
         res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
@@ -102,9 +172,54 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
       });
       return;
     }
+    if (url.pathname === "/favicon.ico") {
+      // the vPresenter icon for browsers that ask for it (the page itself also names an SVG icon)
+      fs.readFile(path.join(path.dirname(indexFile), "assets", "icon.ico"), (err, ico) => {
+        if (err) { res.writeHead(404); return res.end(); }
+        res.writeHead(200, { "Content-Type": "image/x-icon", "Cache-Control": "max-age=86400" });
+        res.end(req.method === "HEAD" ? undefined : ico);
+      });
+      return;
+    }
     if (url.pathname === "/overlay-sw.js") {
       res.writeHead(200, { "Content-Type": "text/javascript; charset=utf-8", "Cache-Control": "no-store" });
       return res.end(req.method === "HEAD" ? undefined : SERVICE_WORKER);
+    }
+    if (url.pathname.startsWith("/data/")) {
+      const name = url.pathname.slice(6);
+      const types = {
+        "lyrics.json": ["application/json", () => JSON.stringify([{ Lyric: lyric }])],
+        "lyrics.xml": ["application/xml", () => `<?xml version="1.0" encoding="utf-8"?>\n<lyrics><row><Lyric>${xmlEscape(lyric)}</Lyric></row></lyrics>\n`],
+        "lyrics.txt": ["text/plain", () => lyric]
+      };
+      const t = types[name];
+      if (t) {
+        res.writeHead(200, { "Content-Type": t[0] + "; charset=utf-8", "Cache-Control": "no-store" });
+        return res.end(req.method === "HEAD" ? undefined : t[1]());
+      }
+    }
+    if (url.pathname === "/output/events" && req.method === "GET") {
+      req.socket.setNoDelay(true);
+      req.socket.setKeepAlive(true, 10000);
+      req.socket.setTimeout(0);
+      res.writeHead(200, { "Content-Type": "text/event-stream; charset=utf-8", "Cache-Control": "no-store", Connection: "keep-alive" });
+      res.write("retry: 1000\n\n");
+      for (const data of lastWeb.values()) res.write(`data: ${data}\n\n`);
+      webClients.set(res, url.searchParams.get("kind") === "vjloop" ? "vjloop" : "project");
+      req.on("close", () => dropClient(res));
+      res.on("error", () => dropClient(res));
+      changed();
+      try { onWebRequest && onWebRequest(); } catch {}
+      return;
+    }
+    if (url.pathname === "/output/request") {
+      try { onWebRequest && onWebRequest(); } catch {}
+      res.writeHead(204, { "Cache-Control": "no-store" });
+      return res.end();
+    }
+    if (url.pathname.startsWith("/media/") && readMedia) {
+      serveMedia(req, res, decodeURIComponent(url.pathname.slice(7)));
+      return;
     }
     if (url.pathname === "/overlay/events" && req.method === "GET") {
       req.socket.setNoDelay(true);
@@ -114,6 +229,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
       res.write("retry: 1000\n\n");
       if (lastSync) res.write(`data: ${lastSync}\n\n`);
       clients.add(res);
+      if (url.searchParams.get("kind") === "subtitle") subtitleClients.add(res);
       req.on("close", () => dropClient(res));
       res.on("error", () => dropClient(res));
       changed();
@@ -121,6 +237,39 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
     }
     res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     res.end("Not found");
+  }
+
+  // A loop's video, piece by piece from the main window. Answers Range requests, so a <video> can start before the
+  // whole file has arrived.
+  async function serveMedia(req, res, id) {
+    if (!/^[\w.-]{1,120}$/.test(id)) { res.writeHead(404); return res.end(); }
+    let info;
+    try { info = await readMedia(id); } catch { info = null; }
+    if (!info || !(info.size >= 0)) { res.writeHead(404, { "Cache-Control": "no-store" }); return res.end(); }
+    const size = info.size;
+    let start = 0, end = size - 1, code = 200;
+    const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || "");
+    if (range && size) {
+      if (range[1] === "") { start = Math.max(0, size - Number(range[2])); }
+      else { start = Number(range[1]); if (range[2] !== "") end = Math.min(size - 1, Number(range[2])); }
+      if (start > end || start >= size) { res.writeHead(416, { "Content-Range": `bytes */${size}` }); return res.end(); }
+      code = 206;
+    }
+    const headers = { "Content-Type": info.type || "application/octet-stream", "Accept-Ranges": "bytes", "Cache-Control": "no-store", "Content-Length": size ? end - start + 1 : 0 };
+    if (code === 206) headers["Content-Range"] = `bytes ${start}-${end}/${size}`;
+    res.writeHead(code, headers);
+    if (req.method === "HEAD" || !size) return res.end();
+    let gone = false;
+    res.on("close", () => { gone = true; });
+    for (let at = start; at <= end && !gone;) {
+      let part;
+      try { part = await readMedia(id, at, Math.min(end + 1, at + MEDIA_CHUNK)); } catch { part = null; }
+      if (!part || !part.data || !part.data.byteLength) break;
+      const buf = Buffer.from(part.data.buffer, part.data.byteOffset, part.data.byteLength);
+      at += buf.length;
+      if (!res.write(buf)) await new Promise(r => { res.once("drain", r); res.once("close", r); });
+    }
+    res.end();
   }
 
   function listen(host, ports) {
@@ -158,8 +307,10 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
   }
 
   function stop() {
-    for (const res of [...clients]) { try { res.end(); } catch {} }
+    for (const res of [...clients, ...webClients.keys()]) { try { res.end(); } catch {} }
     clients.clear();
+    webClients.clear();
+    subtitleClients.clear();
     if (!server) return Promise.resolve();
     const s = server;
     server = null;
@@ -170,25 +321,48 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus }) {
   }
 
   // Keep-alive comments: a client that went away is noticed when a write fails.
-  const ping = setInterval(() => { for (const res of [...clients]) send(res, ": ping\n\n"); }, 15000);
+  const ping = setInterval(() => { for (const res of [...clients, ...webClients.keys()]) send(res, ": ping\n\n"); }, 15000);
   ping.unref();
 
   return {
     start,
     status,
     clientCount: () => clients.size,
+    webCount: () => webClients.size,
+    // Project Output messages for the browser pages (the latest of each kind is kept for pages that connect later)
+    publishOutput(message) {
+      if (!message || typeof message !== "object" || typeof message.type !== "string") return;
+      let data;
+      try { data = JSON.stringify(message); } catch { return; }
+      if (message.type === "sync" || message.type === "vp-layers") lastWeb.set(message.type, data);
+      for (const res of [...webClients.keys()]) send(res, `data: ${data}\n\n`);
+    },
     publish(message) {
       if (!message || typeof message !== "object") return;
       let data;
       try { data = JSON.stringify(message); } catch { return; }
-      if (message.type === "sync") lastSync = data;
+      if (message.type === "sync") {
+        lastSync = data;
+        lyric = message.visible ? String(message.text || "").replace(/[ \t]+/g, " ").trim() : "";
+        writeTextFile();
+      }
       for (const res of [...clients]) send(res, `data: ${data}\n\n`);
+    },
+    // OBS text file on / off. Turning it on writes the lyric on screen now, so OBS finds the file at once.
+    setTextFile(on) {
+      settings.textFile = on === true && !!textDir;
+      saveSettings();
+      textWritten = null;
+      textError = "";
+      writeTextFile();
+      changed();
+      return status();
     },
     async setLan(on) {
       on = on === true;
       if (on === settings.lan && server) return status();
       settings.lan = on;
-      try { fs.writeFileSync(settingsFile, JSON.stringify(settings)); } catch {}
+      saveSettings();
       const keep = boundPort;
       await stop();
       boundPort = keep;

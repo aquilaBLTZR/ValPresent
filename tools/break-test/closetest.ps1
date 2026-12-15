@@ -1,4 +1,4 @@
-param([string]$Choice = 'Keep VPresenter open')
+param([string]$Choice = 'Keep vPresenter open')
 # Sends WM_CLOSE (same as clicking X) to the VPresenter main window, then answers the warning.
 Add-Type @"
 using System;using System.Runtime.InteropServices;
@@ -15,7 +15,7 @@ function Find-Dialog {
   }
   return $null
 }
-$mainEl = Get-AppWindows | Where-Object { $_.Current.Name -eq 'VPresenter 1.4' } | Select-Object -First 1
+$mainEl = Get-AppWindows | Where-Object { $_.Current.Name -match '^vPresenter \d' } | Select-Object -First 1
 if (-not $mainEl) { "main window not found"; return }
 "windows before: " + ((Get-AppWindows | ForEach-Object { $_.Current.Name }) -join ' | ')
 [void][WMX]::PostMessage([IntPtr]$mainEl.Current.NativeWindowHandle, 0x0010, [IntPtr]::Zero, [IntPtr]::Zero)
