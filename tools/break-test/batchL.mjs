@@ -23,8 +23,10 @@ await ev(fs.readFileSync(DIR+'/setup.js','utf8'));
 await ev(`vpkClose&&vpkClose(true);vpLayers.setLayout('single');1`);
 await ev(`__bt.load(${JSON.stringify(SONGS)})`);await ev('document.activeElement?.blur?.()');
 m.logs.length=0;await sleep(400);
+/* the PROJECT side is the open playlist's own folder (2.0; an empty library has none): a real playlist open, then its folder */
+await ev(`(async()=>{if(!vpLibrary.list().some(p=>p.open))await vlibAdd('File Tests');await new Promise(r=>setTimeout(r,900));return 1})()`);
 const roots=await ev(`window.vpDesktop.files.roots()`);
-const DESK=roots.desktopDir||roots.desktop,PROJ=roots.project,PROFILE=path.dirname(DESK),inProfile=p=>/bt-profile|break-test/i.test(p);
+const DESK=roots.desktopDir||roots.desktop,PROJ=(await ev(`vpFiles.roots().project`))||roots.project,PROFILE=path.dirname(DESK),inProfile=p=>/bt-profile|break-test/i.test(p);
 if(!inProfile(DESK)||!inProfile(PROJ)){rec('L0','File manager folders are in the test profile',false,DESK+' | '+PROJ);saveResults('resL.json');process.exit(1)}
 const R=sel=>`(()=>{let e=document.querySelector(${JSON.stringify(sel)});if(!e||!e.offsetParent)return null;let r=e.getBoundingClientRect();return{l:r.left,t:r.top,r:r.right,b:r.bottom,w:r.width,h:r.height}})()`;
 
@@ -46,6 +48,8 @@ await sleep(800);
  const focused=()=>ev(`(()=>{let P=vpFiles.pane('desktop');return P.items[P.focusI]?.name||''})()`);
  await ev(`(()=>{let f=document.getElementById('vpFiles');if(vpFiles.state().both)f.querySelector('.vpf-both').click();if(vpFiles.state().folded)f.querySelector('.vpf-fold').click();f.querySelector('.vpf-tabs [data-root=desktop]').click();return 1})()`);await sleep(500);
  await ev(`vpFiles.go('desktop',${JSON.stringify(DESK)});1`);await sleep(600);
+ /* PROJECT in icons (LIST is the default since 2.0), so L7 can see each side keep its own view */
+ await ev(`vpfSetZoom(vpFiles.pane('project'),'m');1`);await sleep(300);
  await ev(`(()=>{if(!document.querySelector('${pane} .vpf-list.rows'))document.querySelector('${pane} .vpf-views [data-view=list]').click();return 1})()`);await sleep(700);
  let r=await ev(`({rows:!!document.querySelector('${pane} .vpf-list.rows'),hdr:[...document.querySelectorAll('${pane} .vpf-hdr button')].filter(b=>getComputedStyle(b).display!=='none').map(b=>b.dataset.sort),on:document.querySelector('${pane} .vpf-views [data-view=list]').classList.contains('on')&&!document.querySelector('${pane} .vpf-views [data-view=icons]').classList.contains('on'),role:document.querySelector('${pane} .vpf-list').getAttribute('role')})`);
  let rs=await rows(),set=rs.find(x=>x.name==='L Songs'),lyr=rs.find(x=>x.name==='SA ISANG ARAW LANG.txt');
@@ -79,7 +83,7 @@ await sleep(800);
  fs.rmSync(path.join(DESK,'Rehearsal'),{recursive:true,force:true});
  await ev(`document.querySelector('#vpFiles .vpf-tabs [data-root=project]').click();1`);await sleep(500);
  const proj=await ev(`({rows:!!document.querySelector('#vpFiles .vpf-pane[data-root=project] .vpf-list.rows'),icons:document.querySelectorAll('#vpFiles .vpf-pane[data-root=project] .vpf-item:not(.vpf-row)').length})`);
- rec('L7','Each side keeps its own view (Project still shows icons)',!proj.rows,JSON.stringify(proj));
+ rec('L7','Each side keeps its own view (Project, set to icons, still shows icons)',!proj.rows,JSON.stringify(proj));
  await ev(`document.querySelector('#vpFiles .vpf-tabs [data-root=desktop]').click();document.activeElement?.blur?.();1`);await sleep(400)}
 
 /* ---------- L8-L10 LAYERS: file manager at the bottom left, layers in the middle (widest), lyrics on the right ---------- */

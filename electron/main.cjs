@@ -1,4 +1,4 @@
-const { app, BrowserWindow, dialog, ipcMain, clipboard, shell } = require("electron");
+const { app, BrowserWindow, dialog, ipcMain, clipboard, shell, screen } = require("electron");
 const path = require("node:path");
 const os = require("node:os");
 const { execFile, spawn } = require("node:child_process");
@@ -32,6 +32,11 @@ function brandWindow(win) {
 }
 app.on("browser-window-created", (event, win) => brandWindow(win));
 let splashWindow;
+// The splash (2.0) stays 7 s: its pictures fade every 2 s and its loading lines name what really starts behind it.
+// --vp-splash-ms=N changes that (the break tests' second-screen.cjs passes 0, so a test start is not slowed down).
+const SPLASH_MS = (() => { const v = app.commandLine.getSwitchValue("vp-splash-ms"); return v !== "" && Number.isFinite(+v) ? Math.max(0, +v) : 7000; })();
+let splashShownAt = 0;
+let overlayStarting = null; // Lyrics Output's start (its port goes to the splash)
 let mainWindow;
 let allowMainClose = false;
 let overlay = null;
@@ -221,7 +226,9 @@ function findOlderVPresenter() {
       if (error) return resolve(null);
       for (const line of String(stdout).split(/\r?\n/)) {
         const name = (line.match(/^"([^"]+)"/) || [])[1];
-        if (name && name.toLowerCase() !== own && /^(vpresenter|valpresent)( [\d.]+)?\.exe$/i.test(name)) {
+        // 2.0 and later share the profile and the lock, so only 1.x names count ("vPresenter 2.0.exe" is not older)
+        const major = +((String(name).match(/ (\d+)\./) || [])[1] || 1);
+        if (name && name.toLowerCase() !== own && major < 2 && /^(vpresenter|valpresent)( [\d.]+)?\.exe$/i.test(name)) {
           return resolve(name.replace(/\.exe$/i, ""));
         }
       }
@@ -246,8 +253,17 @@ function createSplashWindow() {
     }
   });
 
-  splashWindow.once("ready-to-show", () => splashWindow.show());
+  splashWindow.once("ready-to-show", () => { splashShownAt = Date.now(); splashWindow.show(); });
   splashWindow.on("closed", () => { splashWindow = null; });
+  // what the loading lines report: songs in the lyrics library, the graphics chip, Lyrics Output's port, the screens
+  splashWindow.webContents.once("did-finish-load", async () => {
+    const info = {};
+    try { info.screens = screen.getAllDisplays().length; } catch {}
+    try { info.songs = require("node:fs").readdirSync(path.join(__dirname, "..", "assets", "library")).filter(f => /\.vplyrics$/i.test(f)).length; } catch {}
+    try { const g = await gpuInfo(); info.gpu = { name: g.name, count: g.count, choice: g.choice }; } catch {}
+    try { const st = await overlayStarting; info.overlay = (st && st.port) || 0; } catch { info.overlay = 0; }
+    if (splashWindow && !splashWindow.isDestroyed()) splashWindow.webContents.executeJavaScript("window.vpSplashInfo && vpSplashInfo(" + JSON.stringify(info) + ")").catch(() => {});
+  });
   splashWindow.loadFile(path.join(__dirname, "splash.html"));
 }
 
@@ -300,11 +316,18 @@ function createMainWindow() {
     }
   });
 
-  mainWindow.maximize();
+  // It loads hidden behind the splash, already at its final size (maximize() would show it now), and is maximized and
+  // shown once it is ready and the splash has had its 7 s; then the splash closes.
+  try { mainWindow.setBounds(screen.getDisplayMatching(mainWindow.getBounds()).workArea); } catch {}
   if (screens) screens.watchMain(mainWindow);
   mainWindow.once("ready-to-show", () => {
-    if (splashWindow && !splashWindow.isDestroyed()) splashWindow.close();
-    mainWindow.show();
+    const left = splashWindow && !splashWindow.isDestroyed() ? SPLASH_MS - (Date.now() - (splashShownAt || Date.now())) : 0;
+    setTimeout(() => {
+      if (!mainWindow || mainWindow.isDestroyed()) return;
+      mainWindow.maximize();
+      mainWindow.show();
+      if (splashWindow && !splashWindow.isDestroyed()) splashWindow.close();
+    }, Math.max(0, left));
   });
   mainWindow.loadFile(INDEX_FILE);
 
@@ -514,7 +537,7 @@ if (isPrimaryInstance) {
         return { id: outputWindow.webContents.getMediaSourceId(mainWindow.webContents), width, height };
       } catch (error) { return null; }
     });
-    overlay.start();
+    overlayStarting = overlay.start();
 
     // VPCodec (2.0) in its own window, and files the main window reads (converted loops, the file manager).
     codec = createCodec({

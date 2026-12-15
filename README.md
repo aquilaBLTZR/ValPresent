@@ -10,7 +10,7 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
 - **Playlist Manager** — the first thing vPresenter shows each time it opens: a window in the middle with every playlist
   (its first song's first line and loop picture, move the pointer across it to see its songs; its aspect ratio), search by
   playlist or song, sort, grid or list. Double-click or OPEN to open one, NEW PLAYLIST to start one (name and aspect
-  ratio), IMPORT… for a `.vplibrary` file; right-click a playlist to rename, duplicate, save or delete it. The books icon
+  ratio; a new vPresenter starts with no playlist, so this is the first step), IMPORT… for a `.vplibrary` file; right-click a playlist to rename, duplicate, save or delete it. The books icon
   next to PLAYLIST, File > Playlist Manager… and Shift+P bring it back.
 - **Aspect ratio per playlist** — the output size in Output Settings (and Stretch to Fill) belongs to the open playlist, so a
   Square LED playlist stays square while the others keep 16:9.
@@ -18,7 +18,8 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   click a playlist to open it, right-click to save it as one `.vplibrary` file or delete it, double-click its name to rename it.
 - **Lyrics** — show, hide and step through lines live; List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
 - **Styling** — 13 fonts, outline, shadow, gradient, colours, size and position; separate entrance, movement and exit animations with their own speeds,
-  previewed on a letter while hovered. 50 style presets and 50 animation presets (speed set separately).
+  previewed on a letter while hovered. 50 style presets and 50 animation presets (speed set separately), in their own
+  Presets column next to Lyrics Settings on a wide window (inside Lyrics Settings on a narrow one).
 - **VJ loops** — up to 50 loops per song (MP4, MOV, `.vpc`) up to 1 GB each, built-in VPCodec converter (its own window that keeps converting when closed;
   files go to a `vpcodecs` folder next to each video, with ADD TO VJ LOOPS), Fade / Cut / Fade-to-black transitions,
   loops assigned to lyric lines, multi-select, drag to reorder, and a visual size/position editor.
@@ -32,12 +33,12 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   External Output and OBS's Fullscreen Projector: no window around it, no mouse pointer, and back by itself when an LED
   processor or cable drops the signal; Stretch to Fill for an LED wall of another shape, such as a square one), resolution
   presets and custom sizes (4K / LED-safe text scaling).
-- **File manager** — under the playlist (in LAYERS at the bottom left, beside the VJ layers): DESKTOP shows This PC, your
+- **File manager** — under the playlist, Lyrics Settings and Presets, half the window high (drag its top edge to change it; in LAYERS at the bottom left, beside the VJ layers): DESKTOP shows This PC, your
   Desktop and every drive (C:, D:, and any SSD, hard disk, USB stick or SD card as soon as it is plugged in; all kept up
   to date; Windows and program folders are never changed from here), and the open playlist's own folder (its tab carries the playlist's name: every playlist has its own folder in
   Documents\vPresenter\Project, renamed with the playlist and kept when the playlist is deleted), one at a time or side by side (drag the line between them to give either side more room), as icons
   (each side has a List and an Icons button) as thumbnails (pictures, videos and .vpc loops show what is in them; Small, Medium and Large icons, Ctrl + mouse wheel)
-  or as a list whose folders open in place (double-click; rest the pointer on a video to see it bigger; back in icons it
+  or as a list (the default) whose folders open in place (double-click; rest the pointer on a video to see it bigger; back in icons it
   opens the folder you were working in), with Explorer's keys and right-click menu, a selection box
   (drag over items) and Undo / Redo (Ctrl+Z / Ctrl+Y) for new folder, rename, move, copy and delete. Drag videos, lyrics (.txt),
   songs and playlists from it, or from Explorer, straight into vPresenter.
@@ -51,9 +52,13 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
 - **Graphics** — on laptops with two graphics chips vPresenter draws on the faster one (Settings > High-Performance
   Graphics). The web versions of Project Output and VJ Loop Output stream .vpc loops and pace them to the browser
   source's own frame timing, for smoother playback in vMix and OBS.
-- **Menus** — File / Edit / Window / Control / Settings / Show / Help menu bar with its own minimize / maximize / close buttons; Show > Performance Check
+- **Menus** — File / Edit / Window / Control / Settings / Show / Walkthrough / Help menu bar with its own minimize / maximize / close buttons; Show > Performance Check
   shows the CPU, RAM and VRAM vPresenter uses and its frames per second.
-- **Look** — Dark, Classic, Light or Custom theme; resizable panels; 10-slide starting guide.
+- **Look** — Dark, Classic, Light or Custom theme; resizable panels.
+- **Walkthrough** — a hands-on run-through inside the real app, in the Walkthrough menu. The Basic Walkthrough (started when
+  vPresenter opens, until it is finished) runs one song from start to finish: a new playlist, a song from the library,
+  the file manager and a VJ loop dragged from it, Project Output, going live, the lyric keys, a look, and saving the song, lyrics and playlist. The Full Walkthrough covers
+  every feature, chapter by chapter. A spotlight shows one part at a time and you do each thing yourself; skip it at any time.
 - **Updates** — the installed app tells you when a new version is out, downloads it in the background and installs it when
   you click Restart & Update (or the next time you close it); it never restarts by itself. Help > Check for Updates.
 

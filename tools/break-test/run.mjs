@@ -1,5 +1,5 @@
 // Runs the VPresenter break tests against a throw-away profile.
-// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G H I J O]
+// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G H I J K L M P N O]
 // The app is started with --user-data-dir=tools/break-test/.profile, so real playlists and VJ loops are never touched.
 import { spawn } from 'child_process';
 import fs from 'fs';
@@ -23,7 +23,7 @@ const OVERLAY_PORT = '7391';
 // a test copy never installs anything (electron/updates.cjs).
 const UPDATE_PORT = 7394;
 const exe = path.join(REPO, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
-const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O']).map(x => x.toUpperCase());
+const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'N', 'O']).map(x => x.toUpperCase());
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 if (!fs.existsSync(exe)) { console.error('Electron is missing: run "node node_modules/electron/install.js" first.'); process.exit(1); }
@@ -37,12 +37,12 @@ const app = launch();
 for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${PORT}/json`); break; } catch { await sleep(500); } }
 await sleep(3000);
 fs.rmSync(path.join(DIR, 'results'), { recursive: true, force: true });
-// Fresh profile: mark the starting guide as seen (it would cover the controls), then reload.
+// Fresh profile: keep the walkthrough from starting by itself (it would cover the controls), then reload.
 {
   const page = (await (await fetch(`http://127.0.0.1:${PORT}/json`)).json()).find(p => p.type === 'page' && !/output=1/.test(p.url));
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise(r => ws.onopen = r);
-  ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: "localStorage.setItem('vp-guide-seen-1.3','1');setTimeout(()=>location.reload(),50);1" } }));
+  ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: "localStorage.setItem('vp-walk-2.0',JSON.stringify({basic:'test',full:'test',start:false}));setTimeout(()=>location.reload(),50);1" } }));
   await sleep(500); ws.close(); await sleep(4000);
 }
 

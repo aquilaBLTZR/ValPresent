@@ -22,6 +22,9 @@ dialog.showMessageBoxSync = (win, options) => {
   return o.defaultId || 0;
 };
 
+// The splash stays 7 s in normal use (its loading lines); tests open the main window as soon as it is ready.
+if (!app.commandLine.hasSwitch("vp-splash-ms")) app.commandLine.appendSwitch("vp-splash-ms", "0");
+
 function targetArea() {
   const primary = screen.getPrimaryDisplay();
   const other = screen.getAllDisplays().find(display => display.id !== primary.id);

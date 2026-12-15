@@ -13,6 +13,12 @@
 // feed (M20: downloaded into the test profile, never installed).
 // Song text comes from the bundled library.
 import fs from 'fs';import path from 'path';import {connect,isMain,isOut,isVJ,sleep,rec,saveResults,targets,DIR} from './bt.mjs';
+import zlib from 'zlib';
+/* a 320 × 125 PNG picture for the thumbnail check (2.0 has no PNG in assets any more) */
+const mkPng=(file,w=320,h=125)=>{const chunk=(t,d)=>{const l=Buffer.alloc(4);l.writeUInt32BE(d.length);const td=Buffer.concat([Buffer.from(t),d]);const c=Buffer.alloc(4);c.writeUInt32BE(zlib.crc32(td)>>>0);return Buffer.concat([l,td,c])};
+ const hd=Buffer.alloc(13);hd.writeUInt32BE(w,0);hd.writeUInt32BE(h,4);hd[8]=8;hd[9]=2;const raw=Buffer.alloc((w*3+1)*h);
+ for(let y=0;y<h;y++){raw[y*(w*3+1)]=0;for(let x=0;x<w;x++){let o=y*(w*3+1)+1+x*3,t=x/(w-1);raw[o]=Math.round(10+235*t);raw[o+1]=Math.round(98+147*t);raw[o+2]=Math.round(200+55*t)}}
+ fs.writeFileSync(file,Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]),chunk('IHDR',hd),chunk('IDAT',zlib.deflateSync(raw)),chunk('IEND',Buffer.alloc(0))]))};
 // a .vpc loop with known colours (DXT1 blocks of one colour each: left half red, right half blue), for its thumbnail
 function vpcFile(file){const w=64,h=36,n=4,bw=w/4,bh=h/4,frame=Buffer.alloc(w*h/2);
  for(let by=0;by<bh;by++)for(let bx=0;bx<bw;bx++){const o=(by*bw+bx)*8,c=bx<bw/2?0xF800:0x001F;frame.writeUInt16LE(c,o);frame.writeUInt16LE(c,o+2)}
@@ -191,7 +197,7 @@ await m.ev(`vpDesktop.screens.test({op:'resize',id:${LED.id},width:${LED.w},heig
   await ev(fs.readFileSync(DIR+'/mkvid.js','utf8'));
   const roots=await J(`vpDesktop.files.roots()`),DIRT=path.join(roots.desktopDir||roots.desktop,'Thumbs');fs.mkdirSync(DIRT,{recursive:true});
   const b64=await ev(`(async()=>{let b=await __mkvid('#15803d',1200);let a=new Uint8Array(await b.arrayBuffer()),s='';for(let i=0;i<a.length;i+=32768)s+=String.fromCharCode(...a.subarray(i,i+32768));return btoa(s)})()`);
-  fs.writeFileSync(path.join(DIRT,'Green Loop.mp4'),Buffer.from(b64,'base64'));fs.copyFileSync(path.join(DIR,'..','..','assets','splash.png'),path.join(DIRT,'Splash.png'));vpcFile(path.join(DIRT,'Red Blue.vpc'));
+  fs.writeFileSync(path.join(DIRT,'Green Loop.mp4'),Buffer.from(b64,'base64'));mkPng(path.join(DIRT,'Splash.png'));vpcFile(path.join(DIRT,'Red Blue.vpc'));
   // the file manager open on its DESKTOP side (an earlier batch may leave it folded, or on PROJECT)
   await ev(`(()=>{let f=document.getElementById('vpFiles');if(vpFiles.state().folded)f.querySelector('.vpf-fold').click();if(!vpFiles.state().both)f.querySelector('.vpf-tabs [data-root=desktop]').click();return 1})()`);await sleep(500);
   await ev(`(async()=>{let P=vpfPanes.desktop;vpfState.view.desktop='icons';vpfState.zoom.desktop='m';await vpfGo(P,${JSON.stringify(DIRT)});return 1})()`);

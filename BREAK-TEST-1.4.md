@@ -10,7 +10,7 @@ Test songs came from the app's own library (LAHAT NG BAGAY, HIMNO #000 - DOXOLOG
 HIMNO #136 - AWIT SA ABULUYAN (MULTI-LANGUAGE) with 473 lines, PANANAMPALATAYA, PAG-ASA'T PAG-IBIG for very long lines).
 The scripts are in `tools/break-test` (run `node tools/break-test/run.mjs`).
 
-**Result:** 293 automated checks (112 for 1.4, 40 in batch I for 1.4.1, 28 in batch J for 1.4.2, 38 in batch K, 35 in batch L, 21 in batch M and 19 in batch N for 2.0) plus 3 manual checks of the close warning
+**Result:** 310 automated checks (112 for 1.4, 40 in batch I for 1.4.1, 28 in batch J for 1.4.2, 38 in batch K, 35 in batch L, 21 in batch M, 16 in batch P and 20 in batch N for 2.0) plus 3 manual checks of the close warning
 (Keep, Close, no output open).
 Before the fixes, 12 problems were found (table below; the placeholder part of #7 was found while fixing it, #11
 when the tests were moved to a second screen, and #12 while testing the new transitions).
@@ -25,7 +25,16 @@ was missing, so the rest of H failed. It did not happen again, in H on its own o
 the cause was not found.
 The last full run, for 2.0, passed 292 of 293. The one that failed, N16, was a fault in the check itself (it read the
 PROJECT side without showing it, and only the side on view is watched); the check was fixed afterwards but not run again.
-The alignment changes (title bar logo, playlist header, LYRIC POSITION) came after that run.
+The alignment changes (title bar logo, playlist header, LYRIC POSITION), the splash and the walkthrough came after that run;
+batches P and N were run on their own after the walkthrough (32 of 32 passed, with N16 fixed), and again after it was
+reworked into a hands-on run of a whole song (34 of 34; P twice more on its own, 15 of 15 each time), and after the
+file manager step, the start in SINGLE and the removal of the 1.3 starting guide (P 16 of 16, N 19 of 19).
+After the empty library, the file manager at half the window in LIST, the Presets column and the 40 / 60 stage: F 6 of 6,
+I 40 of 40 and P 16 of 16; N19 (the new layout check) passed. Checks that still expected the old defaults were brought up
+to date (I5 and J1: the Walkthrough menu; I11: the playlist runs down to the file manager; J12: the last playlist leaves
+the library empty; K12-K19 switch to icons first and, like L, use the open playlist's folder; L7: PROJECT set to icons;
+M: its test picture is made by the batch, as assets/splash.png is gone), and Esc now closes an empty Playlist Manager (N2).
+That re-run was stopped during batch J (I 40 of 40, J 8 of 8 so far); J, K, L, M and N were not run again since.
 
 ## What broke, ranked (#11 and #12 were found later and are listed last)
 
@@ -282,8 +291,8 @@ Batch J (28 checks) covers what 1.4.2 adds. Each one passed in the final run:
   Both playlists and the open one survive a reload. Right-click on a playlist gives Save Playlist and Delete Playlist.
   Save Playlist writes one `.vplibrary` (header `VPLIB001`) with the songs, settings, loop links and loop videos.
   Loading it adds "Playlist 1 (2)" with everything back. Delete Playlist asks first. Deleting a playlist removes its
-  loop videos, but keeps any that another playlist still uses. Deleting the last playlist leaves a new empty
-  "Playlist 1". Double-clicking a playlist's name, in the library or next to PLAYLIST, renames it in place.
+  loop videos, but keeps any that another playlist still uses. Deleting the last playlist leaves the library
+  empty (2.0: nothing listed, no name next to PLAYLIST), and a song added then makes "Playlist 1". Double-clicking a playlist's name, in the library or next to PLAYLIST, renames it in place.
 - **Song files** (J13, J14): a `.vplyrics` names its look preset (or none) and spells out the animation (in / out,
   reveal, speeds, movement). Loading it brings them back. A hand-made file with only the animation block still gets
   that animation. A `.vpsong` saved in LAYERS opens in LAYERS, with its layer composition, a lyric linked to a whole
@@ -515,12 +524,16 @@ case), and a real LED processor.
 
 ## 2.0 Playlist Manager (batch N)
 
-Batch N (19 checks) covers the Playlist Manager, the window vPresenter now shows first each time it opens. Like batch O it
+Batch N (20 checks) covers the Playlist Manager, the window vPresenter now shows first each time it opens. Like batch O it
 runs its own vPresenter, so it can test real starts: a fresh profile, a reload, a renderer crash and a new start.
 
 - N1–N2: at a fresh start the manager comes first: a fixed window in the middle, under the title bar, with the rest of the
   app dimmed and inert (nothing of it answers a click around the window) and only IMPORT…, NEW PLAYLIST and OPEN as buttons.
-  The starting guide waits behind it and shows after Esc.
+  The library is empty ("No playlists yet", 0 playlists, OPEN off, no name next to PLAYLIST): 2.0 no longer makes a
+  "Playlist 1" of its own.
+  The Basic Walkthrough starts on top of it (its welcome card) and a real click on Skip walkthrough ends it (saved as
+  skipped; its "Don't show this when vPresenter opens" box is there, unticked); the 1.3 starting guide is gone (removed
+  in 2.0 with its slides), and nothing comes up after Esc.
 - N3: found while writing the batch: with the manager open, X still hid the lyrics. The app's shortcut handler listens on
   the document before the manager's own element sees a key, and the manager only stopped the keys it used. Now every key
   but typing stops at the manager, and the shortcut dispatcher, like the lyric and file manager keys, does nothing while it
@@ -545,7 +558,53 @@ runs its own vPresenter, so it can test real starts: a fresh profile, a reload, 
   file put in one playlist's folder is not in another's and is there again on going back; renaming the playlist renames its
   folder (the file kept); deleting a playlist asks first and says its folder stays.
 - N18: a reload and a renderer crash (the automatic reload) go straight back to the playlist; a new start shows the manager
-  again with the last opened playlist selected, on its own aspect ratio and folder.
+  again with the last opened playlist selected, on its own aspect ratio and folder. LAYERS stays through the reload and the
+  crash, and the new start opens in SINGLE; the Basic Walkthrough, skipped in N1 and not finished, starts again, and its
+  "Don't show this when vPresenter opens" box is saved.
+- N19: the layout on a 1920 × 1080 screen (emulated): Playlist, Lyrics Settings and Presets are three columns on top, the
+  file manager under all three is half the window high and in LIST, the preview takes 40% of the right side and the VJ
+  loops and lyrics 60%; LAYERS keeps the three columns with its stage after Presets; at 1120 px wide the presets go back
+  into Lyrics Settings.
+- N20: no script errors.
+
+## 2.0 Walkthrough (batch P)
+
+Batch P (16 checks) drives the walkthrough as a new user would, with real clicks and keys, a song from the bundled library
+(A SONG IN OUR HEARTS) and a test video dropped as from Explorer (made in the page, written to the test profile's desktop
+folder). Saving is caught before the Save As box (the file names are recorded).
+
+- P1: the Walkthrough menu sits between Show and Help with Basic and Full; Basic opens on a welcome card in the middle
+  whose buttons line up (same top, 36 px, Start's arrow beside the word: found from a screenshot, the arrow had dropped
+  below the word because the button's class `main` picked up the app's `.main` rule, a flex column; the walkthrough's
+  classes now all start with `vpw-`); a click anywhere on the app reaches the guard, the window buttons still work.
+- P2–P3: only the books icon takes a click; the Playlist Manager opens and NEW PLAYLIST is ringed while the rest of the
+  manager still works; CANCEL on the name goes back a step; a name and CREATE make the playlist, close the manager and
+  start "Find a song" with the focus in the search.
+- P4: typing a title (the lit part grows over the results), opening the song (CANCEL goes back with nothing added) and
+  SAVE AND EXIT each move the walkthrough on.
+- P5: "Your files" (before the loop) lights the file manager; double-clicking a folder in it (LIST: it opens in place)
+  moves on, and the loop step's card says to drag a video from the file manager.
+- P6: a video dropped on the slides (guarded) is refused; one dragged from the file manager onto the loop panel is added, and clicking it plays it.
+- P7: the Window menu's items are ringed above the menu with the card clear of it; Project Output opens the output.
+- P8: a click on a slide, ↓, X and Z each move it on, with the slide live, the next one, hidden and shown again.
+- P9: a dialog opened during a step (Output Settings) lifts the spotlight and takes clicks; closing it brings it back.
+- P10–P11: a preset moves on to saving; the song's right-click menu opens clear of the card (found in the dev copy: the card
+  covered it; the card now keeps clear of the popups a step names and of open menus); Save song, Save lyrics and, from the
+  Playlist Manager's right-click menu, Save Playlist… each save their file (.vpsong, .vplyrics, .vplibrary) and move on.
+- P12–P14: the end card's Full Walkthrough saves Basic as done and starts Full; chapters (1 / 9), Skip chapter, Back to the
+  chapter before; the card's × saves Full as skipped and leaves nothing behind.
+- P15: Basic starts by itself at a start with nothing saved and after a skip, not once it is done or with "Don't show this
+  when vPresenter opens" ticked, and never on a plain reload.
+
+The Full Walkthrough was also run end to end in the dev copy (LAYERS) by a script: all 51 steps moved on from real clicks,
+keys and menus, with no errors. Found on the way and fixed: Themes opens the look picker (not a submenu), so that step now
+opens it and closes it; a click on a slide or a column could be missed when the list or deck redrew between press and
+release (now taken from the press); the deck tools step only took a new column (now a new layer too); where the card does
+not fit beside the lit part it narrows, and where a popup sits in the middle of the lit part (the slot picker) it moves to
+the free place nearest it; the card's buttons stay together when its footer has to wrap; messages stay under the card.
+
+Also found while trying the first version: a key cap could wrap away from its bracket ("( / Shift+S )"); key caps in
+brackets now stay together.
 
 ## Playback smoothness (1.4.1)
 

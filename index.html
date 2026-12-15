@@ -268,36 +268,7 @@ html[data-theme-light="1"] .lyriclist.grid-mode .lyric-text{color:var(--text)!im
 @keyframes vpPasted{from{filter:brightness(2.2);box-shadow:0 0 0 3px #58a7ff}to{filter:none}}.lyric.pasted{animation:vpPasted .9s ease-out}
 .toast{pointer-events:none!important}
 .sel-tools{display:flex;gap:3px;margin-right:6px;align-self:center}.sel-tools button{padding:3px 7px;font:700 9px system-ui,sans-serif;letter-spacing:.05em;border-radius:3px;background:var(--panel2);color:var(--text);border:1px solid var(--line);cursor:pointer}.sel-tools button:hover:not(:disabled){border-color:var(--blue-hi)}.sel-tools button:disabled{opacity:.38;cursor:default}
-</style><script>(function(){try{var q=location.search;if(/[?&](output|chroma)=1/.test(q)||location.protocol!=='file:'&&/^\/overlay\/?$/.test(location.pathname))return;if(localStorage.getItem('vp-guide-seen-1.3')==='1')return;document.documentElement.classList.add('vp-guide-on')}catch(e){}})();</script><style id="vpGuideCss">
-#vpGuide{position:fixed;inset:0;z-index:2147483000;background:linear-gradient(90deg,#0054b1,#00abff);display:none;user-select:none;-webkit-user-select:none;overflow:hidden}
-html.vp-guide-on #vpGuide{display:block}
-#vpGuide .gs{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .28s ease;pointer-events:none}
-#vpGuide .gs.on{opacity:1;pointer-events:auto}
-#vpGuide .gs img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;cursor:pointer;-webkit-user-drag:none}
-#vpGuide .gdots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px;z-index:2}
-#vpGuide .gdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.38);cursor:pointer;transition:.2s}
-#vpGuide .gdots i.on{background:#fff;width:22px;border-radius:5px}
-#vpGuide .gdots i:hover{background:rgba(255,255,255,.8)}
-#vpGuide .gskip{position:absolute;top:14px;right:18px;z-index:2;color:#fff;font:600 12px system-ui,sans-serif;letter-spacing:.06em;opacity:.7;cursor:pointer;background:rgba(255,255,255,.14);border-radius:99px;padding:6px 14px;border:0}
-#vpGuide .gskip:hover{opacity:1;background:rgba(255,255,255,.26)}
 </style></head><body>
-<div id="vpGuide" aria-label="vPresenter 2.0 starting guide"></div>
-<script>
-/* ===== Starting guide: shown once on first launch, then never again ===== */
-(function(){var root=document.documentElement,box=document.getElementById('vpGuide');if(!box||!root.classList.contains('vp-guide-on'))return;
- var N=10,cur=0,slides=[],dots=[],done=false;
- function finish(){if(done)return;done=true;try{localStorage.setItem('vp-guide-seen-1.3','1')}catch(e){}box.style.transition='opacity .35s';box.style.opacity='0';setTimeout(function(){root.classList.remove('vp-guide-on');box.remove();document.removeEventListener('keydown',key,true)},360)}
- function abort(){root.classList.remove('vp-guide-on');box.remove()}/* images missing (e.g. plain HTML copy): skip without marking as seen */
- function show(i){if(i<0)return;if(i>=N){finish();return}cur=i;slides.forEach(function(s,k){s.classList.toggle('on',k===i)});dots.forEach(function(d,k){d.classList.toggle('on',k===i)})}
- function key(e){if(done||root.classList.contains('vp-pm-on'))return;/* 2.0: the Playlist Manager comes first; the guide waits behind it */var k=e.key;if(k==='ArrowRight'||k==='Enter'||k===' '||k==='PageDown'){show(cur+1)}else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){show(cur-1)}else if(k==='Escape'){finish()}else return;e.preventDefault();e.stopPropagation()}
- var first=new Image();first.onerror=abort;first.onload=function(){
-  for(var i=1;i<=N;i++){(function(i){var s=document.createElement('div');s.className='gs';var im=document.createElement('img');im.alt='Slide '+i+' of '+N;im.draggable=false;im.src=i===1?first.src:'assets/guide/'+i+'.webp';im.addEventListener('click',function(){show(cur+1)});s.appendChild(im);box.appendChild(s);slides.push(s)})(i)}
-  var skip=document.createElement('button');skip.className='gskip';skip.textContent='SKIP';skip.onclick=finish;box.appendChild(skip);
-  var dd=document.createElement('div');dd.className='gdots';for(var j=0;j<N;j++){(function(j){var d=document.createElement('i');d.onclick=function(){show(j)};dd.appendChild(d);dots.push(d)})(j)}box.appendChild(dd);
-  document.addEventListener('keydown',key,true);show(0)};
- first.src='assets/guide/1.webp';
-})();
-</script>
 <div class="app"><header class="app-header"><div class="brand-lockup"><img class="brand-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDQ4IDIwNDgiPgo8ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImJnIiBjeD0iNTAlIiBjeT0iNDglIiByPSI3NiUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzA3ODllZCIvPjxzdG9wIG9mZnNldD0iLjUyIiBzdG9wLWNvbG9yPSIjMDA2MmJkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDczYzhkIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSIyMDQ4IiBoZWlnaHQ9IjIwNDgiIHJ4PSIxOTAiIGZpbGw9InVybCgjYmcpIi8+CjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0gMTQzMyAzMTAgTCAxMzk1IDMxNCBMIDEzNTkgMzIzIEwgMTMxMyAzNDEgTCAxMjQ5IDM4NCBMIDEyMDkgNDI0IEwgMTE3NCA0NzYgTCAxMTQ4IDUzOCBMIDExMzkgNTc5IEwgMTEzNSA2NDcgTCAxMTQ0IDcwNyBMIDExNjUgNzY1IEwgMTIwMSA4MjUgTCAxMjM1IDg2MyBMIDEyODggOTAzIEwgMTM1MSA5MzMgTCAxNDA0IDk0NiBMIDE0NjYgOTUwIEwgMTUwMiA5NDcgTCAxNTQ3IDkzOCBMIDE2MDEgOTE3IEwgMTY1OCA4ODEgTCAxNjk5IDg0MiBMIDE3MjAgODE1IEwgMTc0NSA3NzMgTCAxNzYzIDcyOSBMIDE3NzYgNjY4IEwgMTc3NyA2MDEgTCAxNzY3IDU0NSBMIDE3NDYgNDg4IEwgMTcxNSA0MzcgTCAxNjY3IDM4NCBMIDE2MDMgMzQxIEwgMTU1NSAzMjMgTCAxNTE4IDMxNCBMIDE0ODIgMzEwIFoiLz4KPHBhdGggZmlsbD0iI2ZmZiIgZD0iTSA0NDcgMzMyIEwgMzk5IDM2MiBMIDM0OSA0MDggTCAzMTUgNDU3IEwgMjg4IDUyNSBMIDI4MCA1NzYgTCAyODAgNjI0IEwgMjg0IDY1MSBMIDMwMSA3MDYgTCAzMjQgNzU1IEwgNTY1IDEyMDMgTCA3MjMgMTUwNyBMIDc3MSAxNTkzIEwgODAxIDE2MzYgTCA4MzcgMTY3MiBMIDg2NiAxNjkzIEwgOTE5IDE3MTkgTCA5NjcgMTczMyBMIDk5NSAxNzM3IEwgMTA0NiAxNzM3IEwgMTA3OCAxNzMzIEwgMTEzOCAxNzE1IEwgMTE2NCAxNzAyIEwgMTIxNSAxNjY3IEwgMTIzOCAxNjQ0IEwgMTI3MiAxNTk4IEwgMTUxNSAxMTgzIEwgMTUxNiAxMTczIEwgMTUwNyAxMTcwIEwgMTQ3NSAxMTkwIEwgMTQyNiAxMjA3IEwgMTM5NyAxMjEyIEwgMTM0MyAxMjEyIEwgMTMxMiAxMjA3IEwgMTI3NyAxMTk1IEwgMTIyMyAxMTYzIEwgMTE5MSAxMTMyIEwgMTE1MiAxMDc0IEwgODY0IDUyMyBMIDgxNiA0NDAgTCA3NzkgMzkzIEwgNzQ1IDM2MiBMIDcyMSAzNDYgTCA2ODMgMzI3IEwgNjQzIDMxNCBMIDYwOSAzMDkgTCA1MjcgMzEwIEwgNDk4IDMxNSBaIi8+Cjwvc3ZnPg==" alt=""><div class="brand">vPresenter 2.0</div></div><div class="top-actions"><button class="action dark" id="projectOutput" type="button" title="Open the project output window (Shift+F)">PROJECT OUTPUT</button><button class="action dark" id="outputSettings" type="button" title="Output resolution and universal VJ loop size">OUTPUT SETTINGS</button><button class="action dark" id="overlayOutput" type="button" title="Transparent lyrics for OBS and vMix">OVERLAY OUTPUT<span class="ov-dot" aria-hidden="true"></span></button><button class="chroma-font-button" id="chromaGothamToggle" type="button" title="Gotham font and fade-only motion on the overlay (OBS / vMix)" aria-label="Toggle Gotham font on the overlay" aria-pressed="false">G</button><button class="action dark" id="openShortcuts" type="button">SHORTCUTS · ⇧S</button><button class="action dark ui-look-btn" id="uiLook" type="button" aria-haspopup="true" aria-expanded="false" aria-label="UI look" title="UI look"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div></header>
 <aside class="panel sidebar"><div class="side-title">PLAYLIST</div><div class="library-search"><input id="librarySearch" type="search" placeholder="Search song library…" aria-label="Search song library" aria-controls="libraryResults" aria-expanded="false" autocomplete="off"><div class="library-results" id="libraryResults" role="listbox" aria-label="Library songs"></div></div><div class="songs" id="songs"></div><button class="add" id="new">＋ Add Songs</button><button class="add load-songs" id="loadSongsButton">⇧ Load Songs</button><button class="add load-vplyrics" id="loadVPLyrics" type="button">＋ Load .vplyrics</button></aside><div class="splitter vertical" id="split-playlist" role="separator" aria-label="Resize playlist" aria-orientation="vertical" tabindex="0"></div>
 
@@ -582,6 +553,41 @@ const VPCLoop=(()=>{
    - ALIGNMENT: the title bar's logo now stands right above the playlist's books icon (same left edge, same size); the dot
      before the playlist's name sits halfway; LYRIC POSITION keeps each slider with its own label and CENTER POSITION
      spans the block.
+   - WALKTHROUGH (new menu, between Show and Help): Basic Walkthrough and Full Walkthrough, a hands-on run-through of the
+     real app in place of a video tutorial. A spotlight lights one part at a time and a large card beside it says what it is
+     in a line or two; under "Your turn" the user does it in the app and the walkthrough moves on by itself. Only the lit
+     part takes clicks and drops (a step can open more of the app: the Playlist Manager window, the loop panel, the file
+     manager, a menu it asks for); the window buttons always work; a dialog the user opens lifts the spotlight until it
+     closes; the card keeps clear of the menus and popups a step asks for. Basic (12 steps) runs one song from start to
+     finish: a new playlist (name it, CREATE), a song from the library (open, SAVE AND EXIT), the file manager (open the
+     folder with the videos), a VJ loop dragged from it and played, Window > Project Output, a slide live, the next line, hide and show, a preset, then saving the song
+     (.vpsong), the lyrics (.vplyrics) and the playlist (.vplibrary) from their right-click menus. It starts by itself each
+     time vPresenter opens until it is finished (its welcome card has "Don't show this when vPresenter opens"), on top of
+     the Playlist Manager, and ends on an offer of the Full Walkthrough: every feature
+     in 9 chapters (playlists, songs, slides, the lyric look, VJ loops in SINGLE and LAYERS, outputs, the file manager,
+     control, settings and help), each tried the same way (open it, use it, close it). Skip walkthrough, Skip chapter, Back
+     and Next everywhere; a step already done shows a check mark. It replaces the 10-slide starting guide from 1.3, which is
+     removed (its code and its slides, assets/guide).
+   - VJ LAYOUT: each start of the app opens in SINGLE, the simpler view; LAYERS keeps its composition (Shift+L). A reload
+     or the crash auto-reload keeps the layout in use.
+   - EMPTY LIBRARY: a new vPresenter starts with no playlist ("No playlists yet" in the Playlist Manager, OPEN off), so the
+     first thing to do is NEW PLAYLIST. Behind it the app keeps a stand-in playlist (auto in S.playlists): not listed, no
+     folder, its name not counted, dropped when another playlist opens; a song added or a name given makes it a real one
+     ("Playlist 1"). Deleting the last playlist leaves the library empty again (it no longer makes a new "Playlist 1").
+     Songs from 1.x still become "Playlist 1".
+   - FILE MANAGER SIZE AND VIEW: it is half the window high until its divider is dragged (vpfState.h 0; the old saved
+     default 260 counts as not set), and LIST is the default view (ICONS when it was chosen).
+   - PRESETS COLUMN: on a wide window the presets are a panel of their own, a third column after the playlist and Lyrics
+     Settings (#vpPresetsPanel, html.vpp-col, its splitter sets S.panes.presets, 200-420 px); the file manager runs under
+     all three. When the stage side would get narrower than 560 px they go back into Lyrics Settings, as before.
+   - STAGE SIZE: the preview takes 40% of the right side and the VJ loops and lyrics 60% until the stage splitter is
+     dragged (S.panes.stageRatio 0 = this share of the height; a dragged size is kept as before). Every copy starts once
+     on the new share (S.panes.v20). The stage splitter and its arrow keys start from the size shown.
+   - FIX: the check for an older vPresenter still running counted "vPresenter 2.0.exe" as older (only 1.x names count:
+     2.0 and later share the lock), so a test copy could not start beside the installed 2.0.
+   - SPLASH: the 2.0 pictures from the brand kit (assets/splash, nine WebP files; assets/splash.png is gone), a random
+     one fading in every 2 s, and a 7-second loading bar whose lines name what really starts (graphics chip, .vpc and
+     video decoders, lyrics library, Lyrics Output port, screens, the playlist). The main window opens after it.
    - UPDATES (as in vSplits): the installed app checks the GitHub releases shortly after it opens and every 4 hours,
      downloads a new version in the background (a pill in the title bar shows it, then "Update x.y.z ready") and installs it
      on RESTART & UPDATE, or by itself the next time vPresenter is closed; it never restarts on its own during a service.
@@ -883,8 +889,8 @@ function vpWebBus(){let bus=new EventTarget();bus.onmessage=null;bus.postMessage
 /* Dialog key guard: registered FIRST so no app shortcut (lyric nav, Shift+arrows, Ctrl+Z ...) fires while an Output dialog is open. */
 window.addEventListener('keydown',e=>{let d=document.querySelector('.vp-dlg-bg.open,.ui-pop.open');if(!d)return;if(e.key==='Escape')d.classList.remove('open');if(e.target.closest?.('.vp-ws')&&window.__vpWsKey?.(e))e.preventDefault();e.stopImmediatePropagation()},true);
 
-const DEFAULT_STYLE={font:'Montserrat',bold:true,italic:false,shadow:false,shadowStrength:8,shadowColor:'#000000',glow:false,glowStrength:10,glowColor:'#69b7ff',outlineSize:0,outlineColor:'#000000',gradient:false,color:'#ffffff',colorEnd:'#3286d7',in:'FADE',movement:'STILL',out:'FADE',reveal:'FULL',revealIn:'FULL',revealOut:'FULL',inDur:300,movDur:800,outDur:300,x:0,y:0,size:100};const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],key='vp-html-1.3-v1';const STYLE_MOTIONS=['FADE','ASCEND','DESCEND','POP','BLUR','LEFT','RIGHT','BLUR LEFT','BLUR RIGHT','BLUR ASCEND','BLUR DESCEND'],REVEAL_MODES=['FULL','WORD','CHARACTER'];function cleanStyle(src){src=src&&typeof src==='object'?src:{};let st={...DEFAULT_STYLE},fonts=new Set(all('#font option').map(o=>o.value)),col=(v,d)=>typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v)?v:d,num=(v,d,a,b)=>{let n=Number(v);return v!==''&&v!==null&&Number.isFinite(n)?Math.max(a,Math.min(b,n)):d};if(typeof src.font==='string'&&(fonts.has(src.font)||!fonts.size))st.font=src.font;['bold','italic','shadow','glow','gradient'].forEach(k=>{if(typeof src[k]==='boolean')st[k]=src[k]});['color','colorEnd','glowColor','outlineColor','shadowColor'].forEach(k=>st[k]=col(src[k],st[k]));st.glowStrength=num(src.glowStrength,st.glowStrength,0,30);st.outlineSize=num(src.outlineSize,st.outlineSize,0,10);st.shadowStrength=num(src.shadowStrength,st.shadowStrength,0,30);st.in=STYLE_MOTIONS.includes(src.in)?src.in:st.in;st.out=STYLE_MOTIONS.includes(src.out)?src.out:st.out;st.movement=['STILL','ZOOM IN','ZOOM OUT'].includes(src.movement)?src.movement:st.movement;st.inDur=num(src.inDur,st.inDur,0,3000);st.movDur=num(src.movDur,st.movDur,0,3000);st.outDur=num(src.outDur,st.outDur,0,3000);st.x=num(src.x,0,-40,40);st.y=num(src.y,0,-40,40);st.size=num(src.size,100,50,200);st.reveal='FULL';st.revealIn=REVEAL_MODES.includes(src.revealIn)?src.revealIn:'FULL';st.revealOut=REVEAL_MODES.includes(src.revealOut)?src.revealOut:'FULL';return st}let S={songs:[],song:0,live:0,liveLoop:null,transition:'FADE',vjLoops:[],vjDurations:[300,500,1000],durationIndex:0,panes:{playlist:220,settings:250,controls:280,stageRatio:.5625,monitorWidth:60},style:{...DEFAULT_STYLE},chromaGotham:false};
-const seededSongs=[{name:'SONG 1',lines:['TEXT 1','TEXT 2','TEXT 3','TEXT 4','TEXT 5']},{name:'SONG 2',lines:['Add lyrics here']},{name:'SONG 3',lines:['Add lyrics here']}];let vpLoadProblem='',vpBooted=false;try{let raw=isOverlayPage?null:localStorage.getItem(key),old=null;try{old=JSON.parse(raw)}catch(e){if(raw){try{localStorage.setItem(key+'-unreadable',raw)}catch(err){}vpLoadProblem='vPresenter could not read the saved playlist and settings, so it started empty. A copy of the unreadable data was kept (storage key "'+key+'-unreadable").'}}if(old&&typeof old==='object')S={...S,...old,panes:{...S.panes,...(old.panes&&typeof old.panes==='object'?old.panes:{})},style:{...S.style,...(old.style&&typeof old.style==='object'?old.style:{})}}}catch(e){}S.songs=Array.isArray(S.songs)?S.songs.filter(x=>x&&typeof x==='object').map(x=>({...x,name:String(x.name||'SONG').trim()||'SONG',lines:Array.isArray(x.lines)?x.lines.filter(l=>typeof l==='string'):[]})):[];S.song=Number.isInteger(S.song)&&S.song>=0&&S.song<S.songs.length?S.song:0;S.live=Number.isInteger(S.live)&&S.live>=0?S.live:0;S.style=cleanStyle(S.style);S.chromaGotham=!!S.chromaGotham;if(S.songs.length===3&&S.songs.every((song,i)=>JSON.stringify(song)===JSON.stringify(seededSongs[i])))S.songs=[];S.vjLoops=Array.isArray(S.vjLoops)?S.vjLoops.slice(0,50):[];let legacyVJLoops=S.vjLoops.map(loop=>({...loop})),legacyVJLoopsMigrated=false;S.liveLoop=S.vjLoops.length?(Number.isInteger(S.liveLoop)&&S.liveLoop>0&&S.liveLoop<=S.vjLoops.length?S.liveLoop:1):null;S.vjDurations=Array.isArray(S.vjDurations)&&S.vjDurations.length===3?S.vjDurations.map(x=>Math.max(1,Math.min(60000,parseInt(x,10)||300))):[300,500,1000];S.durationIndex=Math.max(0,Math.min(2,parseInt(S.durationIndex,10)||0));S.panes={playlist:220,settings:250,controls:280,stageRatio:.5625,monitorWidth:42,...S.panes};if(!STYLE_MOTIONS.includes(S.style.in))S.style.in='FADE';if(!STYLE_MOTIONS.includes(S.style.out))S.style.out='FADE';S.style.reveal='FULL';if(!REVEAL_MODES.includes(S.style.revealIn))S.style.revealIn='FULL';if(!REVEAL_MODES.includes(S.style.revealOut))S.style.revealOut='FULL';if(!['STILL','ZOOM IN','ZOOM OUT'].includes(S.style.movement))S.style.movement='STILL';const clampMotionMs=(value,fallback)=>{let n=Number(value);return Number.isFinite(n)?Math.max(0,Math.min(3000,n)):fallback};S.style.inDur=clampMotionMs(S.style.inDur,300);S.style.movDur=clampMotionMs(S.style.movDur,800);S.style.outDur=clampMotionMs(S.style.outDur,300);delete S.style.lyricPreset;delete S.style.animationSpeed;if(!['FADE','CUT','FTB'].includes(S.transition))S.transition='FADE';delete S.preview;delete S.queued;delete S.loops;const queryParams=new URLSearchParams(location.search);const isOutputWindow=queryParams.get('output')==='1'||isWebOutput,isChromaWindow=isOverlayPage||queryParams.get('chroma')==='1',isVJOutput=isOutputWindow&&(queryParams.get('vj')==='1'||/^\/vjloop/.test(location.pathname));if(isOutputWindow){document.body.classList.add('output-mode');document.title=isVJOutput?'vPresenter VJ Loop Output':'vPresenter Project Output';if(isVJOutput)document.body.classList.add('vj-only-output')}if(isOverlayPage){document.documentElement.classList.add('overlay-mode');document.body.classList.add('chroma-mode','overlay-mode');if(isSubtitlePage)document.body.classList.add('subtitle-page');document.title=isSubtitlePage?'vPresenter Subtitle Output':'vPresenter Lyrics Output'}else if(isChromaWindow){document.body.classList.add('chroma-mode','chroma-window');document.title='vPresenter Chroma Output'}const outputBus=isWebOutput?vpWebBus():typeof BroadcastChannel!=='undefined'&&!isChromaWindow?new BroadcastChannel('vpresenter-13-output'):null,overlayBridge=!isOutputWindow&&!isChromaWindow&&window.vpDesktop&&window.vpDesktop.overlay||null,chromaChannel=typeof BroadcastChannel!=='undefined'&&!isOverlayPage&&!isOutputWindow?new BroadcastChannel('vpresenter-13test-chroma-output'):null,vjOutputMark=(()=>{if(isVJOutput&&outputBus){const post=outputBus.postMessage.bind(outputBus);outputBus.postMessage=m=>post(m&&typeof m==='object'?{...m,vjOnly:true}:m)}return 1})(),chromaBus=isChromaWindow?null:{postMessage(message){if(message&&message.type==='sync')message={...message,chromaColor:S.chromaColor};try{overlayBridge&&overlayBridge.publish(message)}catch(error){}try{chromaChannel&&chromaChannel.postMessage(message)}catch(error){}}};/* chromaBus: main window -> Lyrics Output (through the desktop app) and the Chroma Output window (BroadcastChannel) */let lyricChange=0,lyricsVisible=true,lyricsHiding=false,lyricTransitionPending=false,pendingLyric=null,lyricHideHoldText=null,vjChange=0,vjPendingId=null,mediaDbPromise=null,editingSong=null;
+const DEFAULT_STYLE={font:'Montserrat',bold:true,italic:false,shadow:false,shadowStrength:8,shadowColor:'#000000',glow:false,glowStrength:10,glowColor:'#69b7ff',outlineSize:0,outlineColor:'#000000',gradient:false,color:'#ffffff',colorEnd:'#3286d7',in:'FADE',movement:'STILL',out:'FADE',reveal:'FULL',revealIn:'FULL',revealOut:'FULL',inDur:300,movDur:800,outDur:300,x:0,y:0,size:100};const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],key='vp-html-1.3-v1';const STYLE_MOTIONS=['FADE','ASCEND','DESCEND','POP','BLUR','LEFT','RIGHT','BLUR LEFT','BLUR RIGHT','BLUR ASCEND','BLUR DESCEND'],REVEAL_MODES=['FULL','WORD','CHARACTER'];function cleanStyle(src){src=src&&typeof src==='object'?src:{};let st={...DEFAULT_STYLE},fonts=new Set(all('#font option').map(o=>o.value)),col=(v,d)=>typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v)?v:d,num=(v,d,a,b)=>{let n=Number(v);return v!==''&&v!==null&&Number.isFinite(n)?Math.max(a,Math.min(b,n)):d};if(typeof src.font==='string'&&(fonts.has(src.font)||!fonts.size))st.font=src.font;['bold','italic','shadow','glow','gradient'].forEach(k=>{if(typeof src[k]==='boolean')st[k]=src[k]});['color','colorEnd','glowColor','outlineColor','shadowColor'].forEach(k=>st[k]=col(src[k],st[k]));st.glowStrength=num(src.glowStrength,st.glowStrength,0,30);st.outlineSize=num(src.outlineSize,st.outlineSize,0,10);st.shadowStrength=num(src.shadowStrength,st.shadowStrength,0,30);st.in=STYLE_MOTIONS.includes(src.in)?src.in:st.in;st.out=STYLE_MOTIONS.includes(src.out)?src.out:st.out;st.movement=['STILL','ZOOM IN','ZOOM OUT'].includes(src.movement)?src.movement:st.movement;st.inDur=num(src.inDur,st.inDur,0,3000);st.movDur=num(src.movDur,st.movDur,0,3000);st.outDur=num(src.outDur,st.outDur,0,3000);st.x=num(src.x,0,-40,40);st.y=num(src.y,0,-40,40);st.size=num(src.size,100,50,200);st.reveal='FULL';st.revealIn=REVEAL_MODES.includes(src.revealIn)?src.revealIn:'FULL';st.revealOut=REVEAL_MODES.includes(src.revealOut)?src.revealOut:'FULL';return st}let S={songs:[],song:0,live:0,liveLoop:null,transition:'FADE',vjLoops:[],vjDurations:[300,500,1000],durationIndex:0,panes:{playlist:220,settings:250,controls:280,stageRatio:0,monitorWidth:60},style:{...DEFAULT_STYLE},chromaGotham:false};
+const seededSongs=[{name:'SONG 1',lines:['TEXT 1','TEXT 2','TEXT 3','TEXT 4','TEXT 5']},{name:'SONG 2',lines:['Add lyrics here']},{name:'SONG 3',lines:['Add lyrics here']}];let vpLoadProblem='',vpBooted=false;try{let raw=isOverlayPage?null:localStorage.getItem(key),old=null;try{old=JSON.parse(raw)}catch(e){if(raw){try{localStorage.setItem(key+'-unreadable',raw)}catch(err){}vpLoadProblem='vPresenter could not read the saved playlist and settings, so it started empty. A copy of the unreadable data was kept (storage key "'+key+'-unreadable").'}}if(old&&typeof old==='object')S={...S,...old,panes:{...S.panes,...(old.panes&&typeof old.panes==='object'?old.panes:{})},style:{...S.style,...(old.style&&typeof old.style==='object'?old.style:{})}}}catch(e){}S.songs=Array.isArray(S.songs)?S.songs.filter(x=>x&&typeof x==='object').map(x=>({...x,name:String(x.name||'SONG').trim()||'SONG',lines:Array.isArray(x.lines)?x.lines.filter(l=>typeof l==='string'):[]})):[];S.song=Number.isInteger(S.song)&&S.song>=0&&S.song<S.songs.length?S.song:0;S.live=Number.isInteger(S.live)&&S.live>=0?S.live:0;S.style=cleanStyle(S.style);S.chromaGotham=!!S.chromaGotham;if(S.songs.length===3&&S.songs.every((song,i)=>JSON.stringify(song)===JSON.stringify(seededSongs[i])))S.songs=[];S.vjLoops=Array.isArray(S.vjLoops)?S.vjLoops.slice(0,50):[];let legacyVJLoops=S.vjLoops.map(loop=>({...loop})),legacyVJLoopsMigrated=false;S.liveLoop=S.vjLoops.length?(Number.isInteger(S.liveLoop)&&S.liveLoop>0&&S.liveLoop<=S.vjLoops.length?S.liveLoop:1):null;S.vjDurations=Array.isArray(S.vjDurations)&&S.vjDurations.length===3?S.vjDurations.map(x=>Math.max(1,Math.min(60000,parseInt(x,10)||300))):[300,500,1000];S.durationIndex=Math.max(0,Math.min(2,parseInt(S.durationIndex,10)||0));S.panes={playlist:220,settings:250,controls:280,stageRatio:0,monitorWidth:42,...S.panes};if(!S.panes.v20){S.panes.v20=1;S.panes.stageRatio=0;delete S.panes.stageRatio_single;delete S.panes.stageRatio_layers}if(!STYLE_MOTIONS.includes(S.style.in))S.style.in='FADE';if(!STYLE_MOTIONS.includes(S.style.out))S.style.out='FADE';S.style.reveal='FULL';if(!REVEAL_MODES.includes(S.style.revealIn))S.style.revealIn='FULL';if(!REVEAL_MODES.includes(S.style.revealOut))S.style.revealOut='FULL';if(!['STILL','ZOOM IN','ZOOM OUT'].includes(S.style.movement))S.style.movement='STILL';const clampMotionMs=(value,fallback)=>{let n=Number(value);return Number.isFinite(n)?Math.max(0,Math.min(3000,n)):fallback};S.style.inDur=clampMotionMs(S.style.inDur,300);S.style.movDur=clampMotionMs(S.style.movDur,800);S.style.outDur=clampMotionMs(S.style.outDur,300);delete S.style.lyricPreset;delete S.style.animationSpeed;if(!['FADE','CUT','FTB'].includes(S.transition))S.transition='FADE';delete S.preview;delete S.queued;delete S.loops;const queryParams=new URLSearchParams(location.search);const isOutputWindow=queryParams.get('output')==='1'||isWebOutput,isChromaWindow=isOverlayPage||queryParams.get('chroma')==='1',isVJOutput=isOutputWindow&&(queryParams.get('vj')==='1'||/^\/vjloop/.test(location.pathname));if(isOutputWindow){document.body.classList.add('output-mode');document.title=isVJOutput?'vPresenter VJ Loop Output':'vPresenter Project Output';if(isVJOutput)document.body.classList.add('vj-only-output')}if(isOverlayPage){document.documentElement.classList.add('overlay-mode');document.body.classList.add('chroma-mode','overlay-mode');if(isSubtitlePage)document.body.classList.add('subtitle-page');document.title=isSubtitlePage?'vPresenter Subtitle Output':'vPresenter Lyrics Output'}else if(isChromaWindow){document.body.classList.add('chroma-mode','chroma-window');document.title='vPresenter Chroma Output'}const outputBus=isWebOutput?vpWebBus():typeof BroadcastChannel!=='undefined'&&!isChromaWindow?new BroadcastChannel('vpresenter-13-output'):null,overlayBridge=!isOutputWindow&&!isChromaWindow&&window.vpDesktop&&window.vpDesktop.overlay||null,chromaChannel=typeof BroadcastChannel!=='undefined'&&!isOverlayPage&&!isOutputWindow?new BroadcastChannel('vpresenter-13test-chroma-output'):null,vjOutputMark=(()=>{if(isVJOutput&&outputBus){const post=outputBus.postMessage.bind(outputBus);outputBus.postMessage=m=>post(m&&typeof m==='object'?{...m,vjOnly:true}:m)}return 1})(),chromaBus=isChromaWindow?null:{postMessage(message){if(message&&message.type==='sync')message={...message,chromaColor:S.chromaColor};try{overlayBridge&&overlayBridge.publish(message)}catch(error){}try{chromaChannel&&chromaChannel.postMessage(message)}catch(error){}}};/* chromaBus: main window -> Lyrics Output (through the desktop app) and the Chroma Output window (BroadcastChannel) */let lyricChange=0,lyricsVisible=true,lyricsHiding=false,lyricTransitionPending=false,pendingLyric=null,lyricHideHoldText=null,vjChange=0,vjPendingId=null,mediaDbPromise=null,editingSong=null;
 function mediaDB(){if(mediaDbPromise)return mediaDbPromise;mediaDbPromise=new Promise((resolve,reject)=>{let req=indexedDB.open('VPresenterMedia13',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('loops'))req.result.createObjectStore('loops')};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});return mediaDbPromise}
 function storeVJMedia(id,file){return mediaDB().then(db=>new Promise((resolve,reject)=>{let tx=db.transaction('loops','readwrite');tx.objectStore('loops').put(file,id);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)}))}
 function loadVJMedia(id){if(isWebOutput)return fetch('/media/'+encodeURIComponent(id),{cache:'no-store'}).then(r=>r.ok?r.blob():null);return mediaDB().then(db=>new Promise((resolve,reject)=>{let req=db.transaction('loops','readonly').objectStore('loops').get(id);req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>reject(req.error)}))}function deleteVJMedia(id){return mediaDB().then(db=>new Promise((resolve,reject)=>{let tx=db.transaction('loops','readwrite');tx.objectStore('loops').delete(id);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)}))}
@@ -983,7 +989,7 @@ $('#lyricMotionControls').onclick=e=>{let b=e.target.closest('[data-motion]');if
 $('#colors').onclick=e=>{let b=e.target.closest('[data-c]');if(!b)return;S.style.color=b.dataset.c;S.style.gradient=false;applyStyle();save()};
 const markerLine=/^\s*[\[(]?\s*(?:(?:REPEAT|REPRISE)\s+)?(?:INTRO|VERSE|STANZA|CHORUS|PRE[- ]?CHORUS|POST[- ]?CHORUS|BRIDGE|CODA|OUTRO|REFRAIN|HOOK|INTERLUDE|INSTRUMENTAL|BREAKDOWN|TAG|ENDING)(?:\s*(?:[IVXLCDM]+|\d+|X\s*\d+))?(?:\s*\(\s*(?:REPEAT|\d+|X\s*\d+)\s*\))?\s*[\])]?(?:\s*[:.\-–—])?\s*$/i;const romanOnly=/^\s*[IVXLCDM]+\s*$/i;function cleanSongLines(value){return value.replace(/\r/g,'').split('\n').map(line=>line.trim()).filter(line=>line&&!markerLine.test(line)&&!romanOnly.test(line))}S.songs.forEach(item=>{if(item&&Array.isArray(item.lines))item.lines=standardSongLines(String(item.name||'SONG'),item.lines.join('\n'))});S.live=Math.max(0,Math.min(S.live,(song()?.lines.length||1)-1));$('#removeMarkers').onclick=()=>{$('#lyrics').value=cleanSongLines($('#lyrics').value).join('\n').replace(/\n{3,}/g,'\n\n').trim();msg('Section labels and numbering removed.')};
 document.addEventListener('keydown',e=>{if(isOutputWindow||isChromaWindow)return;if(e.key==='Escape'){if($('#shortcutsModal').classList.contains('open')){$('#shortcutsModal').classList.remove('open');e.preventDefault();e.stopImmediatePropagation();return}if($('#songMenu').classList.contains('open')||$('#loopMenu').classList.contains('open')){closeSongMenu();$('#loopMenu').classList.remove('open');return}}if(e.key==='Enter'&&$('#modal').classList.contains('open')&&!$('#shortcutsModal').classList.contains('open')&&document.activeElement!==$('#lyrics')){e.preventDefault();e.stopImmediatePropagation();saveSong();return}let eventTarget=e.target instanceof Element?e.target:null,typingTarget=eventTarget?.closest('#librarySearch,#libraryResults,input,textarea,select,[contenteditable="true"]'),active=document.activeElement,typing=typingTarget||active?.matches('input,textarea,select,[contenteditable="true"]');if(typing)return;if(window.vpKeyDispatch){window.vpKeyDispatch(e);return}if(e.shiftKey&&e.key.toLowerCase()==='f'){e.preventDefault();e.stopImmediatePropagation();openProjectOutput();return}if(e.shiftKey&&e.key.toLowerCase()==='g'){e.preventDefault();e.stopImmediatePropagation();openOverlaySetup();return}if(e.shiftKey&&e.key.toLowerCase()==='s'){e.preventDefault();e.stopImmediatePropagation();$('#shortcutsModal').classList.add('open');return}if(e.shiftKey&&e.key.toLowerCase()==='d'){e.preventDefault();e.stopImmediatePropagation();beginNewSong();return}let k=e.key.toLowerCase(),handled=false;if(k==='z'){showLyrics();handled=true}else if(k==='x'){hideLyrics();handled=true}else if(k==='arrowdown'&&song()){let base=pendingLyric===null?S.live:pendingLyric;showLyric(Math.min(base+1,song().lines.length-1));handled=true}else if(k==='arrowup'&&song()){let base=pendingLyric===null?S.live:pendingLyric;showLyric(Math.max(base-1,0));handled=true}else{let transition={q:'FADE',w:'CUT',e:'FTB'}[k];if(transition){S.transition=transition;all('[data-t]').forEach(x=>x.classList.toggle('selected',x.dataset.t===transition));save();handled=true}else{let durationIndex={a:0,s:1,d:2}[k];if(durationIndex!==undefined){S.durationIndex=durationIndex;renderDurations();save();handled=true}else if(/^[0-9]$/.test(e.key)){let n=e.key==='0'?10:+e.key;changeVJLoop(n);handled=true}}}if(handled){e.preventDefault();e.stopImmediatePropagation()}},true);
-function applyPaneSizes(){let width=window.innerWidth,p=Math.max(210,Math.min(360,+S.panes.playlist||220)),s=Math.max(230,Math.min(360,+S.panes.settings||250)),c=Math.max(180,Math.min(420,+S.panes.controls||280));if(width>1100){let cap=width-72-420;s=Math.min(s,cap-210);p=Math.min(p,cap-s);p=Math.max(210,p);s=Math.max(230,s)}else if(width>700){let sideBudget=Math.max(302,width-36-320);s=Math.max(160,Math.min(s,sideBudget/2));p=Math.max(130,Math.min(p,sideBudget-s))}S.panes.playlist=p;S.panes.settings=s;S.panes.controls=c;let root=document.documentElement;root.style.setProperty('--playlist-width',p+'px');root.style.setProperty('--settings-width',s+'px');root.style.setProperty('--controls-width',c+'px');let main=$('.main'),mw=main.clientWidth||Math.max(300,window.innerWidth-500),mh=main.clientHeight||Math.max(500,window.innerHeight-20),maxContent=Math.max(88,mh-42-24-6-130-18),content=Math.min(Math.max(88,mw*(+S.panes.stageRatio||.5625)),maxContent);root.style.setProperty('--stage-height',(content+18)+'px')}function bindPaneSplitter(id,key,min,max,sign=1,bounds=null){let el=$('#'+id);el.addEventListener('pointerdown',e=>{if(id!=='split-lower'&&window.innerWidth<=1100)return;e.preventDefault();let x=e.clientX,start=+S.panes[key],value=start;el.classList.add('dragging');const move=ev=>{let [lo,hi]=bounds?bounds():[min,max];value=Math.max(lo,Math.min(hi,start+(ev.clientX-x)*sign));S.panes[key]=value;applyPaneSizes()};const end=()=>{el.classList.remove('dragging');window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',end);save()};window.addEventListener('pointermove',move);window.addEventListener('pointerup',end,{once:true})});el.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();let direction=e.key==='ArrowRight'?1:-1;let [lo,hi]=bounds?bounds():[min,max];S.panes[key]=Math.max(lo,Math.min(hi,+S.panes[key]+direction*10*sign));applyPaneSizes();save()})}function bindVJMonitorSplitter(){let el=$('#vjMonitorSplitter');if(!el)return;const update=value=>{let stage=$('.stage'),max=Math.max(180,stage.clientWidth-260),width=Math.max(150,Math.min(max,value));S.panes.monitorWidth=width/stage.clientWidth*100;document.documentElement.style.setProperty('--vj-monitor-width',S.panes.monitorWidth+'%')};document.documentElement.style.setProperty('--vj-monitor-width',(Number(S.panes.monitorWidth)||42)+'%');el.addEventListener('pointerdown',e=>{if(!document.body.classList.contains('output-connected'))return;e.preventDefault();let start=e.clientX,stage=$('.stage'),initial=stage.clientWidth*(Number(S.panes.monitorWidth)||42)/100;el.classList.add('dragging');const move=ev=>update(initial+start-ev.clientX);const end=()=>{el.classList.remove('dragging');window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',end);save()};window.addEventListener('pointermove',move);window.addEventListener('pointerup',end,{once:true})});el.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();let stage=$('.stage'),delta=e.key==='ArrowLeft'?10:-10;update(stage.clientWidth*(Number(S.panes.monitorWidth)||42)/100+delta);save()})}function bindStageSplitter(){let el=$('#split-stage');el.addEventListener('pointerdown',e=>{if(window.innerWidth<=700&&!document.body.classList.contains('output-connected'))return;e.preventDefault();let y=e.clientY,start=+S.panes.stageRatio||.5625,mw=$('.main').clientWidth;el.classList.add('dragging');const move=ev=>{let mh=$('.main').clientHeight,max=Math.max(88,mh-42-24-6-130-18),height=Math.max(88,Math.min(max,mw*start+ev.clientY-y));S.panes.stageRatio=height/mw;applyPaneSizes()};const end=()=>{el.classList.remove('dragging');window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',end);save()};window.addEventListener('pointermove',move);window.addEventListener('pointerup',end,{once:true})});el.addEventListener('keydown',e=>{if(e.key!=='ArrowUp'&&e.key!=='ArrowDown')return;if(window.innerWidth<=700&&!document.body.classList.contains('output-connected'))return;e.preventDefault();let mw=$('.main').clientWidth,delta=(e.key==='ArrowDown'?10:-10)/mw;S.panes.stageRatio=Math.max(88/mw,Math.min(.9,(+S.panes.stageRatio||.5625)+delta));applyPaneSizes();save()})}function initPaneSplitters(){applyPaneSizes();bindPaneSplitter('split-playlist','playlist',210,360,1,()=>[210,Math.min(360,window.innerWidth-72-420-S.panes.settings)]);bindPaneSplitter('split-settings','settings',230,360,1,()=>[230,Math.min(360,window.innerWidth-72-420-S.panes.playlist)]);bindPaneSplitter('split-lower','controls',180,420,1,()=>[180,Math.min(420,$('.lower').clientWidth-6-16-240)]);bindStageSplitter();bindVJMonitorSplitter();window.addEventListener('resize',applyPaneSizes)}
+function applyPaneSizes(){let width=window.innerWidth,p=Math.max(210,Math.min(360,+S.panes.playlist||220)),s=Math.max(230,Math.min(360,+S.panes.settings||250)),c=Math.max(180,Math.min(420,+S.panes.controls||280));if(width>1100){let cap=width-72-420;s=Math.min(s,cap-210);p=Math.min(p,cap-s);p=Math.max(210,p);s=Math.max(230,s)}else if(width>700){let sideBudget=Math.max(302,width-36-320);s=Math.max(160,Math.min(s,sideBudget/2));p=Math.max(130,Math.min(p,sideBudget-s))}S.panes.playlist=p;S.panes.settings=s;S.panes.controls=c;let root=document.documentElement;root.style.setProperty('--playlist-width',p+'px');root.style.setProperty('--settings-width',s+'px');root.style.setProperty('--controls-width',c+'px');let main=$('.main'),mw=main.clientWidth||Math.max(300,window.innerWidth-500),mh=main.clientHeight||Math.max(500,window.innerHeight-20),maxContent=Math.max(88,mh-42-24-6-130-18),content=Math.min(Math.max(88,+S.panes.stageRatio>0?mw*S.panes.stageRatio:mh*.4-40),maxContent);root.style.setProperty('--stage-height',(content+18)+'px')}function bindPaneSplitter(id,key,min,max,sign=1,bounds=null){let el=$('#'+id);el.addEventListener('pointerdown',e=>{if(id!=='split-lower'&&window.innerWidth<=1100)return;e.preventDefault();let x=e.clientX,start=+S.panes[key],value=start;el.classList.add('dragging');const move=ev=>{let [lo,hi]=bounds?bounds():[min,max];value=Math.max(lo,Math.min(hi,start+(ev.clientX-x)*sign));S.panes[key]=value;applyPaneSizes()};const end=()=>{el.classList.remove('dragging');window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',end);save()};window.addEventListener('pointermove',move);window.addEventListener('pointerup',end,{once:true})});el.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();let direction=e.key==='ArrowRight'?1:-1;let [lo,hi]=bounds?bounds():[min,max];S.panes[key]=Math.max(lo,Math.min(hi,+S.panes[key]+direction*10*sign));applyPaneSizes();save()})}function bindVJMonitorSplitter(){let el=$('#vjMonitorSplitter');if(!el)return;const update=value=>{let stage=$('.stage'),max=Math.max(180,stage.clientWidth-260),width=Math.max(150,Math.min(max,value));S.panes.monitorWidth=width/stage.clientWidth*100;document.documentElement.style.setProperty('--vj-monitor-width',S.panes.monitorWidth+'%')};document.documentElement.style.setProperty('--vj-monitor-width',(Number(S.panes.monitorWidth)||42)+'%');el.addEventListener('pointerdown',e=>{if(!document.body.classList.contains('output-connected'))return;e.preventDefault();let start=e.clientX,stage=$('.stage'),initial=stage.clientWidth*(Number(S.panes.monitorWidth)||42)/100;el.classList.add('dragging');const move=ev=>update(initial+start-ev.clientX);const end=()=>{el.classList.remove('dragging');window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',end);save()};window.addEventListener('pointermove',move);window.addEventListener('pointerup',end,{once:true})});el.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();let stage=$('.stage'),delta=e.key==='ArrowLeft'?10:-10;update(stage.clientWidth*(Number(S.panes.monitorWidth)||42)/100+delta);save()})}function bindStageSplitter(){let el=$('#split-stage');el.addEventListener('pointerdown',e=>{if(window.innerWidth<=700&&!document.body.classList.contains('output-connected'))return;e.preventDefault();let y=e.clientY,mw=$('.main').clientWidth,start=(parseFloat(document.documentElement.style.getPropertyValue('--stage-height'))-18)/mw||.5625;el.classList.add('dragging');const move=ev=>{let mh=$('.main').clientHeight,max=Math.max(88,mh-42-24-6-130-18),height=Math.max(88,Math.min(max,mw*start+ev.clientY-y));S.panes.stageRatio=height/mw;applyPaneSizes()};const end=()=>{el.classList.remove('dragging');window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',end);save()};window.addEventListener('pointermove',move);window.addEventListener('pointerup',end,{once:true})});el.addEventListener('keydown',e=>{if(e.key!=='ArrowUp'&&e.key!=='ArrowDown')return;if(window.innerWidth<=700&&!document.body.classList.contains('output-connected'))return;e.preventDefault();let mw=$('.main').clientWidth,delta=(e.key==='ArrowDown'?10:-10)/mw;S.panes.stageRatio=Math.max(88/mw,Math.min(.9,((parseFloat(document.documentElement.style.getPropertyValue('--stage-height'))-18)/mw||.5625)+delta));applyPaneSizes();save()})}function initPaneSplitters(){applyPaneSizes();bindPaneSplitter('split-playlist','playlist',210,360,1,()=>[210,Math.min(360,window.innerWidth-72-420-S.panes.settings)]);bindPaneSplitter('split-settings','settings',230,360,1,()=>[230,Math.min(360,window.innerWidth-72-420-S.panes.playlist)]);bindPaneSplitter('split-lower','controls',180,420,1,()=>[180,Math.min(420,$('.lower').clientWidth-6-16-240)]);bindStageSplitter();bindVJMonitorSplitter();window.addEventListener('resize',applyPaneSizes)}
 if(song())restoreSongSettings(S.song);initPaneSplitters();
 render();renderDurations();renderShortcutHelp();if(!song()&&S.liveLoop)changeVJLoop(S.liveLoop);vpBooted=true;if(isOutputWindow&&outputBus)outputBus.postMessage({type:'request'});else if(!isChromaWindow&&outputBus)outputBus.postMessage({type:'main-hello'});if(vpLoadProblem&&!isOutputWindow&&!isChromaWindow)setTimeout(()=>alert(vpLoadProblem),800);
 
@@ -1437,6 +1443,26 @@ html[data-theme-light="1"] .vp-pb-tile.on .vp-pb-stage{border-color:var(--lt-acc
 [data-theme-light="1"] .vp-rv-t{background:var(--lt-btn,#fff);border:1.5px solid var(--lt-line,#b9c3d0);color:var(--lt-text,#1d2733)}
 [data-theme-light="1"] .vp-rv-in .vp-rv-t.on{background:#dcebff;border-color:#1f5fae;color:#0f2f57}
 [data-theme-light="1"] .vp-rv-out .vp-rv-t.on{background:#ffe9cc;border-color:#9a5a00;color:#4a2a00}
+
+/* 2.0: the presets as their own column on a wide window (html.vpp-col): playlist | Lyrics Settings | Presets | stage */
+#vpPresetsPanel,#split-presets{display:none}
+html.vpp-col .app{grid-template-columns:minmax(145px,var(--playlist-width,220px)) 6px minmax(160px,var(--settings-width,250px)) 6px minmax(200px,var(--presets-width,260px)) 6px minmax(0,1fr)}
+html.vpp-col .app>aside.sidebar{grid-column:1;grid-row:2}
+html.vpp-col .app>#split-playlist{grid-column:2;grid-row:2}
+html.vpp-col .app>aside.settings{grid-column:3;grid-row:2}
+html.vpp-col .app>#split-settings{grid-column:4;grid-row:2}
+html.vpp-col .app>#vpPresetsPanel{display:flex;grid-column:5;grid-row:2}
+html.vpp-col .app>#split-presets{display:block;grid-column:6;grid-row:2}
+html.vpp-col body:not(.vp-layers-mode) .app>main.main{grid-column:7}
+html.vpp-col body.vp-layers-mode .app>:is(#vpPresetsPanel,#split-presets){z-index:3}
+html.vpf-on.vpp-col body:not(.vp-layers-mode) .app>:is(#vpFiles,#vpFilesSplit){grid-column:1/6}
+#vpPresetsPanel{flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+/* aside.settings rules of the main script and LAYERS must not move it */
+html.vpp-col body.vp-layers-mode .app>#vpPresetsPanel{grid-column:5;grid-row:2}
+#vpPresetsPanel .vp-presets{flex:1;min-height:0}
+#vpPresetsPanel .vp-pre-head .caption,#vpPresetsPanel .vp-pre-fold{display:none}
+#vpPresetsPanel .vp-pre-body,#vpPresetsPanel .vp-presets.folded .vp-pre-body{display:flex;flex-direction:column;flex:1;min-height:0}
+#vpPresetsPanel .vp-pre-grid{max-height:none;flex:1;min-height:0;align-content:start}
 /* ===== 1.4.1 VJ loop selection, reorder marks, menus ===== */
 #loopGroups .loop.sel{outline:2.5px solid #ffb84d;outline-offset:-2.5px;box-shadow:inset 0 0 0 40px rgba(255,184,77,.16)}
 #loopGroups .loop.drop-before{box-shadow:-4px 0 0 0 #58a7ff}
@@ -2009,7 +2035,7 @@ html[data-theme-light="1"] [data-vpc-prog]::after{color:#0b7a46}
 .position-setting .choices{grid-template-columns:minmax(0,1fr);margin-top:12px}
 /* ===== 2.0 FILE MANAGER (files.js): a row under the playlist and Lyrics Settings; .main spans every row ===== */
 #vpFiles,#vpFilesSplit{display:none}
-html.vpf-on .app{grid-template-rows:38px minmax(0,1fr) 6px var(--vpf-h,260px)}
+html.vpf-on .app{grid-template-rows:38px minmax(0,1fr) 6px var(--vpf-h,50vh)}
 html.vpf-on .app>main.main{grid-row:2/-1}
 html.vpf-on .app>#vpFilesSplit{display:block;grid-column:1/4;grid-row:3}
 html.vpf-on .app>#vpFiles{display:flex;grid-column:1/4;grid-row:4}
@@ -2267,7 +2293,6 @@ html.vp-screen-out,html.vp-screen-out *{cursor:none!important}
 /* ===== 2.0 Playlist Manager (the start screen): a fixed window in the middle, as in DaVinci Resolve, over the dimmed app
    (inert meanwhile), under the title bar so its menus and window buttons stay. Below every dialog, menu and message
    (z-index 4; the app's dialogs start at 5). ===== */
-html.vp-pm-on #vpGuide{display:none!important}
 .vppm{position:fixed;left:0;right:0;bottom:0;top:38px;z-index:4;display:none;align-items:center;justify-content:center;background:rgba(4,6,9,.72);color:var(--text,#e3e2dc);font:13px/1.35 system-ui,"Segoe UI",sans-serif}
 .vppm.open{display:flex}
 .vppm-win{position:relative;display:flex;flex-direction:column;width:min(1120px,calc(100% - 64px));height:min(720px,calc(100% - 48px));border-radius:10px;overflow:hidden;background:var(--bg,#0c0d0f);border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4)}
@@ -2370,6 +2395,74 @@ html[data-theme-light="1"] .vppm-views button.on,html[data-theme-light="1"] .vpp
 html[data-theme-light="1"] .vppm-tile.sel,html[data-theme-light="1"] .vppm-row.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
 html[data-theme-light="1"] .vppm .action:not(.vppm-open){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
 html[data-theme-light="1"] .vppm .action:not(.vppm-open):not(:disabled):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
+/* ===== 2.0 Walkthrough: a spotlight on one part of the app and a card that explains it. The dim, the click guard and the
+   card sit under the menus (z-index 100000) and over everything else; the ring is over the menus too (it marks items in an
+   open menu). #vpWalk itself is not positioned, so each part keeps its own z-index. A dialog that is not the lit part lifts
+   them (walk.js). ===== */
+#vpWalk{pointer-events:none;font:14.5px/1.5 system-ui,"Segoe UI",sans-serif;color:var(--text,#e3e2dc)}
+#vpWalk.vpw-out>*{opacity:0!important;transition:opacity .25s}
+.vpw-dim,.vpw-block{position:fixed;inset:0}
+.vpw-dim{z-index:99990}.vpw-block{z-index:99991}.vpw-card{z-index:99992}.vpw-ring{z-index:100001}
+.vpw-dim{background:rgba(2,5,10,.62);transition:opacity .25s}
+.vpw-block{pointer-events:auto;cursor:default}
+.vpw-dim.off,.vpw-ring.off{opacity:0}
+.vpw-block.off{display:none}
+.vpw-ring{position:fixed;left:0;top:0;border-radius:9px;border:2px solid #58a7ff;box-shadow:0 0 0 4px rgba(88,167,255,.22),0 0 26px rgba(88,167,255,.35);transition:opacity .25s;animation:vpwPulse 1.8s ease-in-out infinite}
+.vpw-ring.nudge{animation:vpwNudge .45s ease-out 2}
+@keyframes vpwPulse{50%{box-shadow:0 0 0 7px rgba(88,167,255,.12),0 0 34px rgba(88,167,255,.5)}}
+@keyframes vpwNudge{50%{box-shadow:0 0 0 12px rgba(88,167,255,.4),0 0 40px rgba(88,167,255,.7)}}
+.vpw-card{position:fixed;left:0;top:0;width:400px;max-width:calc(100vw - 24px);box-sizing:border-box;pointer-events:auto;background:var(--panel,#16181c);border:1px solid var(--line,#2a2d33);border-top:4px solid #58a7ff;border-radius:12px;box-shadow:0 20px 56px rgba(0,0,0,.6);padding:16px 18px 16px;transition:left .28s ease,top .28s ease,opacity .2s;user-select:none;-webkit-user-select:none}
+.vpw-card.vpw-init{visibility:hidden;transition:none}
+.vpw-card.nudge{animation:vpwShake .35s ease}
+@keyframes vpwShake{20%{transform:translateX(-5px)}45%{transform:translateX(5px)}70%{transform:translateX(-3px)}}
+.vpw-card.wide{width:460px}
+.vpw-head{display:flex;align-items:center;gap:10px;height:24px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted,#8d9099)}
+.vpw-head b{color:#58a7ff;font-weight:700}
+.vpw-head .vpw-k{min-width:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vpw-nw{white-space:nowrap}
+.vpw-head .vpw-n{flex:none;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.vpw-x{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin:0 -6px 0 0;padding:0;border:0;border-radius:6px;background:none;color:var(--muted,#8d9099);cursor:pointer}
+.vpw-x svg{width:13px;height:13px}
+.vpw-x:hover{background:rgba(127,127,127,.18);color:var(--text,#e3e2dc)}
+.vpw-prog{height:4px;margin:10px 0 12px;border-radius:2px;background:rgba(127,127,127,.2);overflow:hidden}
+.vpw-prog i{display:block;height:100%;background:#58a7ff;border-radius:2px;transition:width .3s}
+.vpw-card h3{margin:0 0 6px;font-size:20px;line-height:1.25;font-weight:700;color:var(--text,#e3e2dc);letter-spacing:0;text-transform:none}
+.vpw-text{color:var(--text,#e3e2dc);opacity:.9}
+.vpw-text b{opacity:1}
+.vpw-text ul{margin:8px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center}
+.vpw-text li{display:contents}
+.vpw-card kbd{display:inline-block;min-width:1.6em;padding:0 6px;border:1px solid var(--line,#3a3e45);border-bottom-width:2px;border-radius:5px;background:rgba(127,127,127,.12);font:600 12.5px/1.55 system-ui,"Segoe UI",sans-serif;text-align:center;color:var(--text,#e3e2dc);white-space:nowrap;vertical-align:1px}
+.vpw-do{display:flex;align-items:flex-start;gap:10px;margin-top:12px;padding:11px 13px;border-radius:9px;background:rgba(88,167,255,.13);border:1px solid rgba(88,167,255,.4);font-size:15px;line-height:1.45}
+.vpw-do .vpw-dot{flex:none;width:10px;height:10px;margin-top:6px;border-radius:50%;background:#58a7ff;animation:vpwDot 1.2s ease-in-out infinite}
+@keyframes vpwDot{50%{opacity:.25}}
+.vpw-do span{min-width:0}
+.vpw-do em{display:block;font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#58a7ff;font-weight:700;margin-bottom:2px}
+.vpw-do.ok{background:rgba(46,184,104,.14);border-color:rgba(46,184,104,.45)}
+.vpw-do.ok .vpw-dot{background:#2eb868;animation:none}
+.vpw-do.ok em{color:#2eb868;margin:0}
+/* the footer: every button the same height and centred on one line (drawn arrows, not text glyphs) */
+.vpw-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;min-height:36px}
+.vpw-foot .vpw-sp{flex:1}
+/* the buttons stay together; when the card is too narrow for one row they take their own, on the right */
+.vpw-btns{display:flex;gap:8px;margin-left:auto}
+.vpw-btn,.vpw-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;box-sizing:border-box;height:36px;margin:0;line-height:1;white-space:nowrap;cursor:pointer;vertical-align:middle}
+.vpw-btn{min-width:84px;padding:0 15px;border-radius:8px;border:1px solid var(--line,#3a3e45);background:transparent;color:var(--text,#e3e2dc);font:600 13.5px system-ui,"Segoe UI",sans-serif}
+.vpw-btn svg{flex:none;width:8px;height:12px}
+.vpw-btn:hover{background:rgba(127,127,127,.16)}
+.vpw-btn.vpw-main{background:#2f7fe0;border-color:#2f7fe0;color:#fff}
+.vpw-btn.vpw-main:hover{background:#3b8df0;border-color:#3b8df0}
+.vpw-link{border:0;background:none;padding:0 4px;color:var(--muted,#8d9099);font:13px system-ui,"Segoe UI",sans-serif}
+.vpw-link:hover{color:var(--text,#e3e2dc);text-decoration:underline}
+.vpw-card.center{width:500px;padding:22px 24px 20px}
+.vpw-card.center h3{font-size:25px;margin-bottom:10px}
+.vpw-card.center .vpw-text{font-size:15.5px}
+.vpw-card.center .vpw-foot{margin-top:20px}
+/* messages stay readable over the dim while the walkthrough runs, under the card (never over its buttons) */
+html.vpw-on .toast{z-index:99991}
+/* the welcome card's "Don't show this when vPresenter opens" */
+.vpw-start{display:flex;align-items:center;gap:8px;margin-top:14px;color:var(--muted,#8d9099);font-size:13px;cursor:pointer;user-select:none;width:max-content}
+.vpw-start input{width:16px;height:16px;margin:0;accent-color:#2f7fe0;cursor:pointer}
+.vpw-start:hover{color:var(--text,#e3e2dc)}
 </style><script id="vp141">
 /* ===== 1.4.1: shared helpers for the 1.4.1 features (icons, presets, VJ loop tools, layers, keyboard) ===== */
 const VP141={ui:!isOutputWindow&&!isChromaWindow&&!isOverlayPage};
@@ -2607,6 +2700,22 @@ function vpMotionMatches(p){let x=S.style;return x.in===p[1]&&x.revealIn===p[2]&
 
  let ap=window.applyStyle;window.applyStyle=function(){ap.apply(this,arguments);paint()};
  fold(!!S.presetsFolded);setTab(tab)})();
+
+/* 2.0: on a wide window the presets are a panel of their own, a third column after the playlist and Lyrics Settings
+   (#vpPresetsPanel, html.vpp-col; its splitter sets S.panes.presets). When the stage side would get narrower than 560 px
+   the box goes back into Lyrics Settings, under its title, as before. */
+(function(){if(!VP141.ui)return;let box=$('#lyricPresets'),set=$('.panel.settings'),sp=$('#split-settings'),root=document.documentElement;if(!box||!set||!sp)return;
+ let pan=document.createElement('aside');pan.className='panel settings vpp-panel';/* .settings: the same padding, title and inner styles as Lyrics Settings */pan.id='vpPresetsPanel';pan.setAttribute('aria-label','Presets');pan.innerHTML='<h3>PRESETS</h3>';
+ let spl=document.createElement('div');spl.className='splitter vertical';spl.id='split-presets';spl.setAttribute('role','separator');spl.setAttribute('aria-label','Resize the presets');
+ sp.after(pan,spl);S.panes=S.panes||{};if(!(+S.panes.presets>0))S.panes.presets=260;
+ const place=()=>{let w=innerWidth,p=+S.panes.playlist||220,s=+S.panes.settings||250,pw=Math.round(Math.max(200,Math.min(420,+S.panes.presets||260)));
+  let on=w>1100&&w-p-s-pw-50>=560;root.classList.toggle('vpp-col',on);root.style.setProperty('--presets-width',pw+'px');
+  if(on&&box.parentNode!==pan)pan.append(box);else if(!on&&box.parentNode!==set){let h=set.querySelector('h3');if(h)h.after(box);else set.prepend(box)}};
+ let ap=window.applyPaneSizes;if(typeof ap==='function')window.applyPaneSizes=function(){place();return ap.apply(this,arguments)};
+ /* the main script's own resize listener runs first (by reference): size again when the column comes or goes */
+ addEventListener('resize',()=>{let was=root.classList.contains('vpp-col');place();if(was!==root.classList.contains('vpp-col'))try{applyPaneSizes()}catch(e){}});
+ try{applyPaneSizes()}catch(e){place()}
+ try{bindPaneSplitter('split-presets','presets',200,420)}catch(e){}})();
 /* ===== 1.4.1: VJ loop tools. Up to 50 loops per song. Ctrl+click / Shift+click / right-click select several (like lyrics),
    right-click menu: delete the selected loops, select all, delete all. Drag loops to change their order (a selection moves together;
    dropping on a lyric still assigns the loop to it). ===== */
@@ -2721,6 +2830,11 @@ function vplPayload(){let known=new Set(S.vjLoops.map(l=>l.id));return{type:'vp-
 function vplOutput(){if(!VP141.ui)return;let p=vplPayload();vplApply(p,{thumbs:outputConnected,thumb:id=>S.vjLoops.find(l=>l.id===id)?.thumbnail||''});try{if(outputBus&&vpBooted)outputBus.postMessage(p)}catch(e){}}
 if(VP141.ui){
  S.vjLayout=S.vjLayout==='layers'?'layers':'single';S.comp=vplClean(S.comp);
+ /* 2.0: each start of the app opens in SINGLE, the simpler view; LAYERS keeps its composition (Shift+L brings it back).
+    Not after a reload or the crash auto-reload (sessionStorage), so a service in LAYERS stays in LAYERS. */
+ let vplStart=false;try{vplStart=!sessionStorage.getItem('vp-layout-start');sessionStorage.setItem('vp-layout-start','1')}catch(e){}
+ if(vplStart&&S.vjLayout==='layers'){S.panes=S.panes||{};let r0=+S.panes.stageRatio;if(r0>0)S.panes.stageRatio_layers=r0;else delete S.panes.stageRatio_layers;S.vjLayout='single';
+  let r1=+S.panes.stageRatio_single;S.panes.stageRatio=r1>0?r1:0;if(typeof applyPaneSizes==='function')applyPaneSizes();try{save()}catch(e){}}
  let po=window.publishOutput;window.publishOutput=function(){let r=po.apply(this,arguments);vplOutput();return r};
  let pss=window.persistSongSettings;window.persistSongSettings=function(){let r=pss.apply(this,arguments),c=song();if(c&&c.settings)c.settings.comp=JSON.parse(JSON.stringify(S.comp));return r};
  let rss=window.restoreSongSettings;window.restoreSongSettings=function(index){vplRestoring=true;let r;try{r=rss.apply(this,arguments)}finally{vplRestoring=false}S.comp=vplClean(S.songs[index]?.settings?.comp);if(vplOn()&&(S.liveLoop||vjPendingId))stopVJPlayback();vplRender();vplOutput();
@@ -2800,7 +2914,7 @@ function vplAssignLyricColumn(i,col){let s=song();if(!s||!Number.isInteger(i)||i
 /* ---------- layout + grid UI ---------- */
 function vplSetLayout(mode){if(!VP141.ui)return;mode=mode==='layers'?'layers':'single';if(S.vjLayout===mode)return;vplPickerClose();S.panes=S.panes||{};
  /* each layout keeps its own stage height: the layers deck needs more room under the stage than the loop library */
- let r0=+S.panes.stageRatio;if(r0>0)S.panes['stageRatio_'+S.vjLayout]=r0;S.vjLayout=mode;let r1=+S.panes['stageRatio_'+mode];if(r1>0)S.panes.stageRatio=r1;
+ let r0=+S.panes.stageRatio;if(r0>0)S.panes['stageRatio_'+S.vjLayout]=r0;else delete S.panes['stageRatio_'+S.vjLayout];S.vjLayout=mode;let r1=+S.panes['stageRatio_'+mode];S.panes.stageRatio=r1>0?r1:0;
  if(mode==='layers')stopVJPlayback();renderLoops();vplPlaceDeck();vplRender();if(typeof applyPaneSizes==='function')applyPaneSizes();decorateLyrics();save();
  msg(mode==='layers'?'VJ LAYERS on — Layer 1 is at the bottom':'Single VJ loop mode')}
 /* in LAYERS the stage gives up height when the deck would not fit under it (up to 55% of the window); the capped height is
@@ -2812,7 +2926,7 @@ function vplCapStage(){if(!vplOn())return;vplStageX();let m=$('.main'),root=docu
 /* LAYERS layout variables: the lyrics width (the splitter between deck and lyrics, S.panes.layersLyrW) and where the stage
    starts, so it stays where it is in SINGLE while .main runs the full width under the playlist and settings */
 function vplLyrWidth(){let w=Math.round(+S.panes?.layersLyrW||0);document.documentElement.style.setProperty('--vpl-lyr-w',w>=240?w+'px':'28%')}
-function vplStageX(){let app=$('.app'),st=$('aside.settings');if(!app||!st)return;let sp=$('#split-settings'),edge=sp&&sp.offsetWidth?sp.getBoundingClientRect().right:st.getBoundingClientRect().right,cs=getComputedStyle(app),gap=parseFloat(cs.columnGap)||0,left=app.getBoundingClientRect().left+(parseFloat(cs.paddingLeft)||0);document.documentElement.style.setProperty('--vpl-stage-x',Math.max(0,Math.round(edge+gap-left))+'px')}
+function vplStageX(){let app=$('.app'),st=$('aside.settings');if(!app||!st)return;let sp=$('#split-presets');if(!sp||!sp.offsetWidth)sp=$('#split-settings');let edge=sp&&sp.offsetWidth?sp.getBoundingClientRect().right:st.getBoundingClientRect().right,cs=getComputedStyle(app),gap=parseFloat(cs.columnGap)||0,left=app.getBoundingClientRect().left+(parseFloat(cs.paddingLeft)||0);document.documentElement.style.setProperty('--vpl-stage-x',Math.max(0,Math.round(edge+gap-left))+'px')}
 /* clip slots (Resolume style): a fixed square picture (VPL_SQ) with the name strip below; a resized layer stretches its slots
    to its own height (L.h), the width stays */
 function vplFitCols(){let g=$('#vplGrid');if(!g||!S.comp)return;g.style.setProperty('--vpl-sq',VPL_SQ+'px');g.style.setProperty('--vpl-cw',(VPL_SQ+3)+'px')}
@@ -3528,8 +3642,12 @@ function vlibIds(songs){let set=new Set();(songs||[]).forEach(s=>{(s&&s.settings
 window.vpLibraryUses=id=>{for(const [pid,set] of vlibMedia)if(pid!==S.playlistId&&set.has(id))return true;return false};
 const vlibMeta=id=>(S.playlists||[]).find(p=>p.id===id);
 const vlibNewId=()=>'pl-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);
-function vlibName(base){let names=new Set((S.playlists||[]).map(p=>p.name.toLowerCase()));base=String(base||'').trim().slice(0,80)||'Playlist';if(!names.has(base.toLowerCase()))return base;for(let n=2;;n++){let t=base+' ('+n+')';if(!names.has(t.toLowerCase()))return t}}
-function vlibNextName(){for(let n=(S.playlists||[]).length+1;;n++){let t='Playlist '+n;if(!(S.playlists||[]).some(p=>p.name.toLowerCase()===t.toLowerCase()))return t}}
+/* 2.0: a new library is empty. The app still needs an open playlist behind it (everything works on S.songs), so that one
+   is a stand-in (auto): not listed, no folder, its name not counted, and dropped when another playlist opens. A song added
+   to it or a name given makes it a real playlist. Songs from 1.x become a real "Playlist 1". */
+const vlibReal=()=>(S.playlists||[]).filter(p=>!p.auto);
+function vlibName(base){let names=new Set(vlibReal().map(p=>p.name.toLowerCase()));base=String(base||'').trim().slice(0,80)||'Playlist';if(!names.has(base.toLowerCase()))return base;for(let n=2;;n++){let t=base+' ('+n+')';if(!names.has(t.toLowerCase()))return t}}
+function vlibNextName(){let real=vlibReal();for(let n=real.length+1;;n++){let t='Playlist '+n;if(!real.some(p=>p.name.toLowerCase()===t.toLowerCase()))return t}}
 function vlibCount(id){return id===S.playlistId?S.songs.length:(vlibMeta(id)?.n||0)}
 /* 2.0: each playlist has its own output size (aspect ratio) and Stretch to Fill, in its meta as res / stretch. The open
    playlist's are S.resolution / S.outStretch (Output Settings, the Screen Output menu), copied into its meta on every
@@ -3541,27 +3659,28 @@ function vlibApplyShape(m){if(!m||!m.res)return;let r=cleanRes(m.res),st=m.stret
 function vlibRatio(r){r=cleanRes(r);if(r.preset==='auto')return'16:9';let g=(a,b)=>b?g(b,a%b):a,d=g(r.w,r.h),a=r.w/d,b=r.h/d;if(a===8&&b===5)return'16:10';return a<=32&&b<=32?a+':'+b:r.w+' \u00d7 '+r.h}
 /* Open another playlist: the open one is stored in the library first, then the other one becomes S.songs. */
 async function vlibSwitch(id){if(id===S.playlistId||vlibBusy||!vlibMeta(id))return false;vlibBusy=true;
- try{persistSongSettings();let curMeta=vlibMeta(S.playlistId),cur={id:S.playlistId,name:curMeta?curMeta.name:'Playlist',songs:JSON.parse(JSON.stringify(S.songs)),song:S.song};
-  await vlibPut(cur);if(curMeta)curMeta.n=cur.songs.length;let rec=await vlibGet(id)||{id,songs:[],song:0};
-  vlibMedia.set(cur.id,vlibIds(cur.songs));vlibMedia.delete(id);
+ try{persistSongSettings();let curMeta=vlibMeta(S.playlistId),cur={id:S.playlistId,name:curMeta?curMeta.name:'Playlist',songs:JSON.parse(JSON.stringify(S.songs)),song:S.song},drop=!!(curMeta&&curMeta.auto&&!cur.songs.length);
+  if(!drop)await vlibPut(cur);if(curMeta)curMeta.n=cur.songs.length;let rec=await vlibGet(id)||{id,songs:[],song:0};
+  if(!drop)vlibMedia.set(cur.id,vlibIds(cur.songs));vlibMedia.delete(id);
   S.songs=Array.isArray(rec.songs)?rec.songs.filter(x=>x&&typeof x==='object'&&Array.isArray(x.lines)):[];S.song=Number.isInteger(rec.song)&&rec.song>=0&&rec.song<S.songs.length?rec.song:0;S.live=0;S.playlistId=id;
+  if(drop){S.playlists=S.playlists.filter(p=>p!==curMeta);vlibDel(cur.id).catch(()=>{})}
   cancelLyricMotion();
   if(S.songs.length)restoreSongSettings(S.song);
   else{stopVJPlayback();S.vjLoops=[];S.liveLoop=null;S.style={...DEFAULT_STYLE};S.transition='FADE';S.durationIndex=0;S.vjDurations=[300,500,1000];try{S.comp=vplClean(null);vplRender();vplOutput()}catch(e){}}
   vlibMeta(id).o=Date.now();vlibSig={id:'',sig:''};vlibApplyShape(vlibMeta(id));
   render();save();vlibPaint();if(window.vpFilesPlaylist)vpFilesPlaylist();msg('Playlist: '+vlibMeta(id).name);return true}
  catch(e){console.error(e);msg('Could not open that playlist: '+(e.message||e));return false}finally{vlibBusy=false}}
-async function vlibAdd(name,open=true,shape){let id=vlibNewId(),rec={id,name:vlibName(name||vlibNextName()),songs:[],song:0},now=Date.now(),sh=shape&&shape.res?{res:cleanRes(shape.res),stretch:shape.stretch===true}:vlibShape();await vlibPut(rec);S.playlists.push({id,name:rec.name,n:0,c:now,t:now,...sh});save();if(open)await vlibSwitch(id);vlibPaint();return id}
-async function vlibRemove(id){let meta=vlibMeta(id);if(!meta||vlibBusy)return false;let n=vlibCount(id);
+async function vlibAdd(name,open=true,shape,auto){let id=vlibNewId(),rec={id,name:auto?'Playlist':vlibName(name||vlibNextName()),songs:[],song:0},now=Date.now(),sh=shape&&shape.res?{res:cleanRes(shape.res),stretch:shape.stretch===true}:vlibShape();await vlibPut(rec);S.playlists.push({id,name:rec.name,n:0,c:now,t:now,...sh,...(auto?{auto:true}:{})});save();if(open)await vlibSwitch(id);vlibPaint();return id}
+async function vlibRemove(id){let meta=vlibMeta(id);if(!meta||vlibBusy)return false;if(meta.auto){msg('There is no playlist to delete.');return false}let n=vlibCount(id);
  if(!await vpmConfirm('DELETE PLAYLIST','Delete the playlist <b>'+vlibEsc(meta.name)+'</b>'+(n?' and its '+n+' song'+(n>1?'s':''):'')+' from the vPresenter Library?<br>This cannot be undone. To keep a copy, save it first (SAVE PLAYLIST).'+(meta.dir?'<br>Its folder of files ('+vlibEsc(meta.dir)+') stays in the Project folder.':''),'DELETE PLAYLIST'))return false;
- if(id===S.playlistId){let other=S.playlists.find(p=>p.id!==id);if(other){if(!await vlibSwitch(other.id))return false}else{await vlibAdd(vlibName('Playlist 1'));if(S.playlistId===id)return false}}
+ if(id===S.playlistId){let other=vlibReal().find(p=>p.id!==id);if(other){if(!await vlibSwitch(other.id))return false}else{await vlibAdd('',true,undefined,true);if(S.playlistId===id)return false}}
  let rec=await vlibGet(id),ids=vlibIds(rec&&rec.songs);S.playlists=S.playlists.filter(p=>p.id!==id);vlibMedia.delete(id);await vlibDel(id);save();
  for(const m of ids)if(!mediaIsReferenced(m)){try{await deleteVJMedia(m)}catch(e){}}vlibPaint();msg('Playlist "'+meta.name+'" deleted');return true}
-function vlibRename(id,name){let meta=vlibMeta(id);name=String(name||'').trim().slice(0,80);if(!meta||!name||name===meta.name)return;meta.name=S.playlists.some(p=>p.id!==id&&p.name.toLowerCase()===name.toLowerCase())?vlibName(name):name;
- save();if(id!==S.playlistId)vlibGet(id).then(r=>{if(r){r.name=meta.name;return vlibPut(r)}}).catch(()=>{});vlibPaint();if(window.vpFilesRenamed)vpFilesRenamed(id)}
+function vlibRename(id,name){let meta=vlibMeta(id);name=String(name||'').trim().slice(0,80);if(!meta||!name||name===meta.name&&!meta.auto)return;let was=!!meta.auto;delete meta.auto;meta.name=vlibReal().some(p=>p.id!==id&&p.name.toLowerCase()===name.toLowerCase())?vlibName(name):name;
+ if(was&&id===S.playlistId&&window.vpFilesPlaylist)vpFilesPlaylist();save();if(id!==S.playlistId)vlibGet(id).then(r=>{if(r){r.name=meta.name;return vlibPut(r)}}).catch(()=>{});vlibPaint();if(window.vpFilesRenamed)vpFilesRenamed(id)}
 /* 2.0: a copy of a playlist under a new name; its loop videos are shared, not copied (vpLibraryUses keeps them while
    either playlist uses them) */
-async function vlibDuplicate(id){let meta=vlibMeta(id);if(!meta||vlibBusy)return null;let songs=JSON.parse(JSON.stringify(await vlibSongsOf(id))),nid=vlibNewId(),name=vlibName(meta.name+' (copy)'),now=Date.now();
+async function vlibDuplicate(id){let meta=vlibMeta(id);if(!meta||meta.auto||vlibBusy)return null;let songs=JSON.parse(JSON.stringify(await vlibSongsOf(id))),nid=vlibNewId(),name=vlibName(meta.name+' (copy)'),now=Date.now();
  await vlibPut({id:nid,name,songs,song:0});S.playlists.push({id:nid,name,n:songs.length,c:now,t:now,...vlibShapeOf(id)});vlibMedia.set(nid,vlibIds(songs));save();vlibPaint();msg('Playlist "'+name+'" made');return nid}
 /* ---------- .vplibrary ---------- */
 async function vlibSongsOf(id){if(id===S.playlistId){persistSongSettings();return JSON.parse(JSON.stringify(S.songs))}let r=await vlibGet(id);return r&&Array.isArray(r.songs)?r.songs:[]}
@@ -3591,10 +3710,10 @@ async function vlibImport(file){if(!file||file.size<12||!/\.vplibrary$/i.test(fi
  catch(err){for(const id of stored){try{await deleteVJMedia(id)}catch(e){}}throw err}}
 /* ---------- panel ---------- */
 const VLIB_IC='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.2 5.2l3.8-1 3 15.3-3.8 1z" transform="translate(-1 0)"/></svg>';
-function vlibPaint(){let lab=document.querySelector('.vlib-name');if(lab){let m=vlibMeta(S.playlistId);lab.textContent=m?m.name:'';lab.title='Double-click to rename'}
+function vlibPaint(){let lab=document.querySelector('.vlib-name');if(lab){let m=vlibMeta(S.playlistId);lab.textContent=m&&!m.auto?m.name:'';lab.title='Double-click to rename'}
  if(!vlibPanel||!vlibPanel.classList.contains('open'))return;let list=vlibPanel.querySelector('.vlib-list'),inp=list.querySelector('.vlib-input');if(inp){if(document.activeElement===inp)return;/* not while a name is being typed */if(inp.__commit){inp.__commit();return}}
  let foc=document.activeElement&&document.activeElement.closest?.('.vlib-row')?.dataset.id;
- list.innerHTML=S.playlists.map(p=>{let n=vlibCount(p.id),on=p.id===S.playlistId;return'<div class="vlib-row'+(on?' active':'')+'" role="option" tabindex="0" aria-selected="'+on+'" data-id="'+p.id+'"><span class="vlib-mark">'+(on?'●':'')+'</span><span class="vlib-n">'+vlibEsc(p.name)+'</span><span class="vlib-c">'+n+' song'+(n===1?'':'s')+'</span></div>'}).join('');
+ list.innerHTML=vlibReal().map(p=>{let n=vlibCount(p.id),on=p.id===S.playlistId;return'<div class="vlib-row'+(on?' active':'')+'" role="option" tabindex="0" aria-selected="'+on+'" data-id="'+p.id+'"><span class="vlib-mark">'+(on?'●':'')+'</span><span class="vlib-n">'+vlibEsc(p.name)+'</span><span class="vlib-c">'+n+' song'+(n===1?'':'s')+'</span></div>'}).join('');
  if(foc)list.querySelector('.vlib-row[data-id="'+foc+'"]')?.focus()}
 /* a playlist row: click opens it, double-click on its name renames it, right-click: save / delete */
 function vlibRowMenu(row,x,y){let id=row.dataset.id;if(!vlibMeta(id))return;vpMenu(x,y,[{label:'Save Playlist…',act:()=>vlibExport(id).catch(e=>msg(e.message||'Could not save the playlist.'))},{sep:true},{label:'Delete Playlist…',danger:true,act:()=>vlibRemove(id).catch(e=>msg(e.message||'Could not delete the playlist.'))}])}
@@ -3625,12 +3744,13 @@ function vlibRenameOpen(){let lab=document.querySelector('.vlib-name');if(!lab)r
 /* File > Import > Load Playlist: a .vplibrary goes into the library (it is not opened) */
 function vlibPickFile(){let i=document.createElement('input');i.type='file';i.accept='.vplibrary';i.onchange=async()=>{let f=i.files&&i.files[0];if(!f)return;msg('Loading the playlist…');try{await vlibImport(f)}catch(err){msg(err.message||'Could not load that library file.')}};i.click()}
 window.vpLibrary={open:vlibOpenPanel,close:vlibClosePanel,add:()=>vlibAdd().then(()=>{vlibOpenPanel();let r=vlibPanel.querySelector('.vlib-row[data-id="'+S.playlistId+'"]');if(r)vlibStartRename(r)}),
- removeActive:()=>vlibRemove(S.playlistId),switchTo:vlibSwitch,exportPlaylist:id=>vlibExport(id||S.playlistId),importFile:vlibImport,pickFile:vlibPickFile,renameOpen:vlibRenameOpen,duplicate:vlibDuplicate,list:()=>S.playlists.map(p=>({...p,n:vlibCount(p.id),open:p.id===S.playlistId})),ready:null};
+ removeActive:()=>vlibRemove(S.playlistId),switchTo:vlibSwitch,exportPlaylist:id=>vlibExport(id||S.playlistId),importFile:vlibImport,pickFile:vlibPickFile,renameOpen:vlibRenameOpen,duplicate:vlibDuplicate,list:()=>vlibReal().map(p=>({...p,n:vlibCount(p.id),open:p.id===S.playlistId})),ready:null};
 /* ---------- start ---------- */
 (function(){if(!VP141.ui)return;
- if(!Array.isArray(S.playlists)||!S.playlists.length)S.playlists=[{id:vlibNewId(),name:'Playlist 1',n:S.songs.length}];
- let seen=new Set();S.playlists=S.playlists.filter(p=>p&&typeof p.id==='string'&&!seen.has(p.id)&&seen.add(p.id)).map(p=>{let q={id:p.id,name:String(p.name||'Playlist').trim().slice(0,80)||'Playlist',n:Number.isInteger(p.n)?p.n:0};for(const k of ['c','o','t'])if(Number.isFinite(p[k])&&p[k]>0)q[k]=p[k];if(p.res&&typeof p.res==='object'){q.res=cleanRes(p.res);q.stretch=p.stretch===true}if(typeof p.dir==='string'&&p.dir)q.dir=p.dir.slice(0,120);return q});
+ if(!Array.isArray(S.playlists)||!S.playlists.length)S.playlists=[{id:vlibNewId(),name:S.songs.length?'Playlist 1':'Playlist',n:S.songs.length,...(S.songs.length?{}:{auto:true})}];
+ let seen=new Set();S.playlists=S.playlists.filter(p=>p&&typeof p.id==='string'&&!seen.has(p.id)&&seen.add(p.id)).map(p=>{let q={id:p.id,name:String(p.name||'Playlist').trim().slice(0,80)||'Playlist',n:Number.isInteger(p.n)?p.n:0};for(const k of ['c','o','t'])if(Number.isFinite(p[k])&&p[k]>0)q[k]=p[k];if(p.res&&typeof p.res==='object'){q.res=cleanRes(p.res);q.stretch=p.stretch===true}if(typeof p.dir==='string'&&p.dir)q.dir=p.dir.slice(0,120);if(p.auto===true)q.auto=true;return q});
  if(!S.playlistId||!vlibMeta(S.playlistId))S.playlistId=S.playlists[0].id;
+ {let m=vlibMeta(S.playlistId);if(m&&m.auto&&S.songs.length){delete m.auto;m.name=vlibNextName()}}
  /* playlists from before 2.0 take the size in use now; the open one's is S.resolution itself */
  for(const p of S.playlists)if(!p.res||p.id===S.playlistId)Object.assign(p,vlibShape());
  let osc=window.outputSettingsChanged;if(typeof osc==='function')window.outputSettingsChanged=function(){let r=osc.apply(this,arguments),m=vlibMeta(S.playlistId);if(m){Object.assign(m,vlibShape());vlibPaint()}return r};
@@ -3643,7 +3763,7 @@ window.vpLibrary={open:vlibOpenPanel,close:vlibClosePanel,add:()=>vlibAdd().then
  let lk=window.vpLyricKey;if(typeof lk==='function')window.vpLyricKey=function(e){if(e.target&&e.target.closest&&e.target.closest('.vlib-pop,.vlib-input'))return false;return lk.apply(this,arguments)};
  window.vpLibrary.ready=vlibAll().then(all=>{for(const r of all||[]){if(!r||r.id===S.playlistId)continue;let m=vlibMeta(r.id);if(!m){if(Array.isArray(r.songs)&&r.songs.length){S.playlists.push({id:r.id,name:vlibName(r.name||'Recovered playlist'),n:r.songs.length,...vlibShape()});m=vlibMeta(r.id)}else continue}m.n=Array.isArray(r.songs)?r.songs.length:0;vlibMedia.set(r.id,vlibIds(r.songs))}vlibPaint()}).catch(e=>console.error('vPresenter Library:',e));
  /* the open playlist's song count follows the playlist */
- let rd=window.render;if(typeof rd==='function')window.render=function(){let r=rd.apply(this,arguments);let m=vlibMeta(S.playlistId);if(m){m.n=S.songs.length;let sig=vlibSigOf();if(vlibSig.id===S.playlistId&&vlibSig.sig!==sig)m.t=Date.now();vlibSig={id:S.playlistId,sig}}if(vlibPanel&&vlibPanel.classList.contains('open'))vlibPaint();return r};
+ let rd=window.render;if(typeof rd==='function')window.render=function(){let r=rd.apply(this,arguments);let m=vlibMeta(S.playlistId);if(m){m.n=S.songs.length;if(m.auto&&S.songs.length){let nm=vlibNextName(),now=Date.now();delete m.auto;m.name=nm;m.c=m.c||now;m.o=now;save();vlibPaint();if(window.vpFilesPlaylist)vpFilesPlaylist()}let sig=vlibSigOf();if(vlibSig.id===S.playlistId&&vlibSig.sig!==sig)m.t=Date.now();vlibSig={id:S.playlistId,sig}}if(vlibPanel&&vlibPanel.classList.contains('open'))vlibPaint();return r};
  /* the main script drew the songs before this block ran: that is the starting point, so the first change counts */
  vlibSig={id:S.playlistId,sig:vlibSigOf()}})();
 /* ===== 2.0 WIRELESS CONTROL (main window): the Control menu and dialog, the state the phones see, and their commands.
@@ -3654,7 +3774,7 @@ let vpcStatus=null,vpcModal=null,vpcLast='',vpcThumbSig='',vpcStageSig='';
 function vpcOk(){return!!window.vpDesktop?.control&&!(typeof isOutputWindow!=='undefined'&&(isOutputWindow||isChromaWindow))&&!(typeof isOverlayPage!=='undefined'&&isOverlayPage)}
 /* what the phones see: playlists, songs, the song's lines, the live line, the loops, the layers */
 function vpcState(){let s=song(),L=S.vjLayout==='layers'&&S.comp?S.comp:null,known=new Set(S.vjLoops.map(l=>l.id));
- return JSON.stringify({playlists:(S.playlists||[]).map(p=>({id:p.id,name:p.name})),playlistId:S.playlistId||'',songs:S.songs.map(x=>x.name),song:s?S.song:-1,title:s?s.name:'',
+ return JSON.stringify({playlists:(S.playlists||[]).filter(p=>!p.auto).map(p=>({id:p.id,name:p.name})),playlistId:S.playlistId||'',songs:S.songs.map(x=>x.name),song:s?S.song:-1,title:s?s.name:'',
   lines:s?s.lines.slice(0,400):[],live:s?S.live:-1,visible:!!(lyricsVisible&&!lyricsHiding),layout:L?'layers':'single',
   loops:S.vjLoops.map(l=>({id:l.id,name:l.name,thumb:!!l.thumbnail})),liveLoop:Number(S.liveLoop)||0,
   comp:L?{cols:L.cols,layers:L.layers.map((x,i)=>({name:vplLayerName(x,i),cells:x.cells.map(id=>id&&known.has(id)?id:null),liveCol:x.liveId?x.liveCol:null}))}:null})}
@@ -3870,7 +3990,7 @@ window.vpMidi={
  learning:()=>vpmiLearnState&&{id:vpmiLearnState.id,k:vpmiLearnState.k}};
 /* the confirmed controller works from the start, without opening the dialog */
 if(vpmiOk()&&vpmiState().device)setTimeout(vpmiRequest,1500);
-/* ===== 1.4.2: menu bar (File / Edit / Window / Settings / Show / Help) in place of the header buttons, the window's own
+/* ===== 1.4.2: menu bar (File / Edit / Window / Control / Settings / Show / Walkthrough / Help) in place of the header buttons, the window's own
    minimize / maximize / close buttons (the desktop window has no frame, so they stay on screen in full screen) and the
    performance check. The old header buttons stay in the page, hidden: the menus press them, so their handlers and keyboard
    shortcuts keep working. Submenus use the triangle rule: while the pointer heads for an open submenu it may cross the
@@ -3918,6 +4038,7 @@ function vpmModel(){const L=window.vpLibrary;return[
  {id:'settings',label:'Settings',items:[{label:'Output Settings',cmd:'output.settings',run:()=>$('#outputSettings').click()},'-',{label:'Keyboard Settings',cmd:'help.shortcuts',run:()=>vpkOpen()},{label:'MIDI Shortcuts',cmd:'settings.midi',run:()=>window.vpOpenMidi&&vpOpenMidi()},'-',{label:'Themes',run:()=>$('#uiLook').click()},
   '-',{label:'High-Performance Graphics',if:()=>!!vpmGpu&&vpmGpu.count>1,on:()=>!!vpmGpu&&vpmGpu.next!=='saving',get tip(){return vpmGpu?'Now drawing on: '+(vpmGpu.name||'unknown')+'. On: the faster graphics chip. Off: Windows chooses (power saving). Applies the next time vPresenter starts.':''},run:()=>vpmGpuToggle()}]},
  {id:'show',label:'Show',items:[{label:'Performance Check',cmd:'show.performance',on:()=>vpmPerfOn,run:()=>vpmPerf(!vpmPerfOn)},...(VPM_DESK?['-',{label:'Full Screen',cmd:'show.fullscreen',on:()=>!!vpmWinState.fullscreen,run:()=>vpmWin('fullscreen')}]:[])]},
+ {id:'walk',label:'Walkthrough',items:[{label:'Basic Walkthrough',tip:'The essentials, in the real app',run:()=>window.vpWalkthrough&&vpWalkthrough.start('basic')},{label:'Full Walkthrough',tip:'Every part of vPresenter, chapter by chapter',run:()=>window.vpWalkthrough&&vpWalkthrough.start('full')}]},
  {id:'help',label:'Help',items:[{label:'About vPresenter',run:vpmAbout},{label:window.vpUpdate?vpUpdate.menuLabel():'Check for Updates\u2026',hint:window.vpUpdate?vpUpdate.menuHint():'',run:()=>window.vpUpdate?vpUpdate.open(true):vpmSoon('vpmUpdates','vPRESENTER UPDATE','Updates')},{label:'Documentation',run:()=>vpmSoon('vpmDocs','DOCUMENTATION','Documentation')},{label:'How to Use vPresenter',run:()=>vpmSoon('vpmHowTo','HOW TO USE vPRESENTER','How to use vPresenter')}]}]}
 function vpmItems(list,panel){panel.innerHTML='';list=list.filter(it=>it==='-'||!it.if||it.if());while(list[list.length-1]==='-')list.pop();list.forEach(it=>{if(it==='-'){let s=document.createElement('div');s.className='vpm-sep';s.setAttribute('role','separator');panel.append(s);return}
  let b=document.createElement('button');b.type='button';b.className='vpm-item'+(it.sub?' vpm-has-sub':'');b.setAttribute('role',it.on?'menuitemcheckbox':'menuitem');b.tabIndex=-1;
@@ -4166,8 +4287,10 @@ const vpfDriveOf=p=>{let k=vpfKey(p);return vpfDrives.filter(d=>{let dk=vpfKey(d
 const vpfIcon=(it,k)=>it.desk?VPF_ICON.desk:it.drive?(VPF_ICON['drive_'+it.drive]||VPF_ICON.drive_fixed):vpfThumbable(it,k)?vpfThumbHtml(it,k):VPF_ICON[k]||VPF_ICON.file;
 const vpfUse=it=>it.drive&&it.size?Math.max(0,Math.min(100,Math.round((1-it.free/it.size)*100))):0;
 const vpfDriveTip=it=>it.name+'\n'+(it.size?vpfSize(it.free)+' free of '+vpfSize(it.size):'');
-let vpfState={root:'desktop',both:false,h:260,lw:0,folded:false,split:.5,dir:{},view:{},open:{},sort:{},zoom:{}};
+let vpfState={root:'desktop',both:false,h:0,lw:0,folded:false,split:.5,dir:{},view:{},open:{},sort:{},zoom:{}};
 try{vpfState={...vpfState,...JSON.parse(localStorage.getItem(VPF_KEY)||'{}')}}catch(e){}
+/* 2.0: its height is half the window until it is dragged (h 0); 260 was the old default, saved with everything else */
+if(vpfState.h===260)vpfState.h=0;
 for(const k of ['view','open','sort','dir','zoom'])if(!vpfState[k]||typeof vpfState[k]!=='object')vpfState[k]={};
 const vpfSave=()=>{try{localStorage.setItem(VPF_KEY,JSON.stringify(vpfState))}catch(e){}};
 let vpfRoots=null,vpfEl=null,vpfClip=null,vpfDrag=null,vpfMenuEl=null;
@@ -4177,7 +4300,7 @@ const vpfSame=(a,b)=>String(a||'').replace(/[\\/]+$/,'').toLowerCase()===String(
 const vpfKind=it=>it.dir?'dir':VPF_VIDEO.test(it.name)?'video':/\.txt$/i.test(it.name)?'lyrics':/\.(vpsong|vplyrics|vplibrary)$/i.test(it.name)?'song':VPF_IMG.test(it.name)?'image':'file';
 const vpfUrl=p=>'file:///'+String(p).replace(/\\/g,'/').split('/').map(encodeURIComponent).join('/').replace(/^([A-Za-z])%3A/,'$1:');
 const vpfKey=p=>String(p||'').replace(/[\\/]+$/,'').toLowerCase();
-const vpfView=P=>vpfState.view[P.root]==='list'?'list':'icons';
+const vpfView=P=>vpfState.view[P.root]==='icons'?'icons':'list';/* LIST is the default */
 /* icon sizes (2.0): Small (the 1.x size), Medium (the default) and Large; with List these are the four views, in this order
    for Ctrl + mouse wheel, as in Explorer. The right-click menu on empty space has them too. */
 const VPF_ZOOMS=['list','s','m','l'];
@@ -4268,13 +4391,14 @@ function vpfGo(P,dir){if(!dir)return Promise.resolve();P.dir=dir;P.kids=new Map(
 /* a folder name from a playlist name (Windows' rules), not used by another playlist */
 function vpfDirName(name){let n=String(name||'').replace(/[\\/:*?"<>|\u0000-\u001f]/g,'-').replace(/[. ]+$/g,'').trim().slice(0,100)||'Playlist';if(/^(con|prn|aux|nul|com\d|lpt\d)(\..*)?$/i.test(n))n+='_';return n}
 function vpfDirFor(m,fresh){if(m.dir&&!fresh)return m.dir;let taken=new Set((S.playlists||[]).filter(p=>p!==m&&p.dir).map(p=>p.dir.toLowerCase())),b=vpfDirName(m.name),n=b;for(let i=2;taken.has(n.toLowerCase());i++)n=b+' ('+i+')';return n}
-function vpfProjName(){let m=typeof vlibMeta==='function'&&vlibMeta(S.playlistId);return m?m.name:'Project'}
+function vpfProjName(){let m=typeof vlibMeta==='function'&&vlibMeta(S.playlistId);return m&&!m.auto?m.name:'Project'}
 function vpfLabel(){if(!vpfEl)return;let n=vpfProjName(),P=vpfPanes.project,t=vpfEl.querySelector('.vpf-tabs [data-root=project]'),g=vpfEl.querySelector('.vpf-pane[data-root=project] .vpf-tag');
  if(t){t.textContent=n;t.title=n+'\u2019s own folder'+(P&&P.base?': '+P.base:'')}if(g)g.textContent=n}
 /* the PROJECT side goes to the open playlist's folder (made if needed); go: start at its top even when it is the same */
 async function vpfProject(go){let P=vpfPanes.project,id=S.playlistId,m=vlibMeta(id),D=window.vpDesktop;vpfLabel();if(!P||!m||!D?.files?.project)return;
- let r;try{r=await D.files.project(vpfDirFor(m),'',true)}catch(e){console.error('vPresenter files:',e);return}
- if(S.playlistId!==id)return;if(m.dir!==r.name){m.dir=r.name;save()}
+ /* no playlist yet (the library's stand-in): the Project folder itself */
+ let r;if(m.auto){if(!vpfRoots||!vpfRoots.project)return;r={path:vpfRoots.project}}else try{r=await D.files.project(vpfDirFor(m),'',true)}catch(e){console.error('vPresenter files:',e);return}
+ if(S.playlistId!==id)return;if(!m.auto&&m.dir!==r.name){m.dir=r.name;save()}
  let moved=!vpfSame(P.base,r.path);P.base=r.path;vpfLabel();
  if(moved||go){P.dir=r.path;P.items=[];P.kids=new Map();P.open=new Set();P.sel=new Set();P.anchor=-1;P.focusI=-1;vpfState.dir.project=P.dir;vpfState.open.project=[];vpfSave();vpfWatch();await vpfList(P,true)}}
 /* a renamed playlist: its folder (if it has one) takes the new name */
@@ -4486,7 +4610,7 @@ function vpfLayout(){if(!vpfEl)return;let app=document.querySelector('.app');if(
  vpfEl.querySelectorAll('.vpf-tabs [data-root]').forEach(b=>{let on=vpfState.both||b.dataset.root===vpfState.root;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
  vpfEl.querySelector('.vpf-both').classList.toggle('on',!!vpfState.both);vpfEl.querySelector('.vpf-both').setAttribute('aria-pressed',String(!!vpfState.both));
  vpfEl.querySelector('.vpf-fold').title=vpfState.folded?'Show the file manager':'Hide the file manager';
- let h=vpfState.folded?32:Math.max(90,Math.min(vpfState.h|0||260,Math.round(innerHeight*.7)));app.style.setProperty('--vpf-h',h+'px');
+ let h=vpfState.folded?32:Math.max(90,Math.min(vpfState.h|0||Math.round(innerHeight*.5),Math.round(innerHeight*.7)));app.style.setProperty('--vpf-h',h+'px');
  /* LAYERS: its width at the bottom left, at most 30% of the window so the VJ layers stay the widest part */
  let lw=vpfState.folded?34:Math.round(Math.max(220,Math.min(vpfState.lw||innerWidth*.22,innerWidth*.3)));app.style.setProperty('--vpf-lw',lw+'px');
  let sp=vpfEl.parentNode?.querySelector('#vpFilesSplit');if(sp)sp.setAttribute('aria-orientation',vpfSide()?'vertical':'horizontal');vpfSplitApply();
@@ -4521,7 +4645,7 @@ async function vpfStart(){const D=window.vpDesktop;if(!D?.files||typeof isOutput
  let app=document.querySelector('.app');if(!app)return;
  try{vpfRoots=await D.files.roots()}catch(e){return}
  /* PROJECT starts in the open playlist's own folder */
- let pdir=vpfRoots.project;try{let m=vlibMeta(S.playlistId);if(m&&D.files.project){let r=await D.files.project(vpfDirFor(m),'',true);if(m.dir!==r.name){m.dir=r.name;save()}pdir=r.path}}catch(e){console.error('vPresenter files:',e)}
+ let pdir=vpfRoots.project;try{let m=vlibMeta(S.playlistId);if(m&&!m.auto&&D.files.project){let r=await D.files.project(vpfDirFor(m),'',true);if(m.dir!==r.name){m.dir=r.name;save()}pdir=r.path}}catch(e){console.error('vPresenter files:',e)}
  let sec=document.createElement('section');sec.id='vpFiles';sec.className='panel vpf';sec.setAttribute('aria-label','File manager');
  sec.innerHTML='<div class="vpf-head"><div class="vpf-tabs" role="tablist"><button type="button" role="tab" data-root="desktop">DESKTOP</button><button type="button" role="tab" data-root="project">PROJECT</button></div>'+
   '<button type="button" class="vpf-undo" disabled title="Nothing to undo" aria-label="Undo"><svg viewBox="0 0 16 16"><path d="M5.5 3.5 2.5 6.5l3 3"/><path d="M2.5 6.5h7a4 4 0 0 1 0 8H7"/></svg></button>'+
@@ -4692,7 +4816,7 @@ function pmSize(id){let r=vlibShapeOf(id).res,p=RES_PRESETS.find(x=>x[0]===r.pre
 function pmWhen(t){if(!t)return'';let d=new Date(t),now=new Date(),day0=new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime(),time=d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
  if(t>=day0)return'Today, '+time;if(t>=day0-864e5)return'Yesterday, '+time;return d.toLocaleDateString([],{month:'short',day:'numeric',year:'numeric'})+', '+time}
 function pmItems(){let q=pmQuery.trim().toLowerCase(),out=[];
- for(const p of S.playlists||[]){let songs=pmSongs(p.id),hit='';if(q&&!p.name.toLowerCase().includes(q)){let s=songs.find(x=>String(x&&x.name||'').toLowerCase().includes(q));if(!s)continue;hit=s.name}out.push({p,songs,hit,cur:p.id===S.playlistId})}
+ for(const p of S.playlists||[]){if(p.auto)continue;let songs=pmSongs(p.id),hit='';if(q&&!p.name.toLowerCase().includes(q)){let s=songs.find(x=>String(x&&x.name||'').toLowerCase().includes(q));if(!s)continue;hit=s.name}out.push({p,songs,hit,cur:p.id===S.playlistId})}
  let k=pmState.sort,v=x=>k==='name'?x.p.name.toLowerCase():k==='songs'?x.songs.length:k==='created'?x.p.c||0:k==='modified'?x.p.t||0:(x.p.o||0)||(x.cur?9e15:0);
  out.sort((a,b)=>{let A=v(a),B=v(b);if(k==='name')return A.localeCompare(B,undefined,{numeric:true});return(B-A)||a.p.name.localeCompare(b.p.name,undefined,{numeric:true})});return out}
 function pmLoad(){clearTimeout(pmLoadT);return Promise.resolve(window.vpLibrary&&vpLibrary.ready).catch(()=>{}).then(()=>vlibAll()).then(all=>{pmRecs=new Map((all||[]).filter(r=>r&&r.id).map(r=>[r.id,r]));if(pmIsOpen())pmPaint()}).catch(e=>console.error('Playlist Manager:',e))}
@@ -4718,7 +4842,7 @@ function pmBuild(){pm=document.createElement('div');pm.id='vpPM';pm.className='v
  const grid=pm.querySelector('.vppm-grid'),search=pm.querySelector('.vppm-search input'),sort=pm.querySelector('.vppm-sort');
  sort.value=pmState.sort;sort.onchange=()=>{pmState.sort=sort.value;pmSave();pmPaint()};
  search.addEventListener('input',()=>{pmQuery=search.value;pmPaint()});
- search.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();if(search.value){search.value='';pmQuery='';pmPaint()}else pmFocusSel()}else if(e.key==='ArrowDown'||e.key==='Enter'){e.preventDefault();let first=pm.querySelector('[data-id]');if(first&&(!pmSel||!pm.querySelector('[data-id="'+pmSel+'"]')))pmSelect(first.dataset.id);if(e.key==='Enter'&&pmQuery&&pmSel)pmOpenPl(pmSel);else pmFocusSel()}});
+ search.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();if(search.value){search.value='';pmQuery='';pmPaint()}else if(pm.querySelector('.vppm-grid [data-id]'))pmFocusSel();else pmClose()/* nothing listed (an empty library): Esc closes, as from a tile */}else if(e.key==='ArrowDown'||e.key==='Enter'){e.preventDefault();let first=pm.querySelector('[data-id]');if(first&&(!pmSel||!pm.querySelector('[data-id="'+pmSel+'"]')))pmSelect(first.dataset.id);if(e.key==='Enter'&&pmQuery&&pmSel)pmOpenPl(pmSel);else pmFocusSel()}});
  pm.querySelector('.vppm-views').onclick=e=>{let b=e.target.closest('[data-view]');if(!b||b.dataset.view===pmState.view)return;pmState.view=b.dataset.view;pmSave();pmPaint();pmFocusSel()};
  /* keys inside the manager never reach the app behind */
  pm.addEventListener('keydown',e=>e.stopPropagation());
@@ -4756,16 +4880,16 @@ function pmRow(x){let t=document.createElement('div'),n=x.songs.length,i=Math.mi
 function pmPaint(){if(!pmIsOpen())return;let grid=pm.querySelector('.vppm-grid'),ren=pm.querySelector('.vlib-input');if(ren&&document.activeElement===ren)return;
  if(S.playlistId)try{persistSongSettings()}catch(e){}
  let items=pmItems(),hadFocus=pm.contains(document.activeElement)&&document.activeElement.closest?.('[data-id]'),top=grid.scrollTop;
- if(!pmSel||!vlibMeta(pmSel))pmSel=S.playlistId;if(items.length&&!items.some(x=>x.p.id===pmSel))pmSel=items[0].p.id;
+ if(!pmSel||!vlibMeta(pmSel))pmSel=S.playlistId;if(!items.some(x=>x.p.id===pmSel))pmSel=items.length?items[0].p.id:null;
  grid.className='vppm-grid '+(pmState.view==='list'?'list':'tiles z-'+pmState.size);grid.innerHTML='';
  if(pmState.view==='list'){let h=document.createElement('div');h.className='vppm-head';h.innerHTML=[['name','Name'],['songs','Songs'],[null,'Loops'],[null,'Aspect'],['opened','Last Opened'],['modified','Modified']].map(([k,l])=>k?'<button type="button" data-sort="'+k+'" class="'+(pmState.sort===k?'on':'')+'">'+l+'</button>':'<span>'+l+'</span>').join('');h.insertAdjacentHTML('afterbegin','<span></span>');grid.append(h)}
  for(const x of items)grid.append(pmState.view==='list'?pmRow(x):pmTile(x));
- let none=pm.querySelector('.vppm-none');none.hidden=!!items.length;if(!items.length)none.textContent=pmQuery?'No playlist or song matches “'+pmQuery.trim()+'”.':'No playlists yet.';
- let total=(S.playlists||[]).length;pm.querySelector('.vppm-count').textContent=pmPlural(total,'playlist')+(pmQuery?' · '+items.length+' shown':'');
+ let none=pm.querySelector('.vppm-none');none.hidden=!!items.length;if(!items.length)none.textContent=pmQuery?'No playlist or song matches “'+pmQuery.trim()+'”.':'No playlists yet. Click NEW PLAYLIST to make one.';
+ let total=(S.playlists||[]).filter(p=>!p.auto).length;pm.querySelector('.vppm-count').textContent=pmPlural(total,'playlist')+(pmQuery?' · '+items.length+' shown':'');
  pm.querySelectorAll('.vppm-views [data-view]').forEach(b=>{let on=b.dataset.view===pmState.view;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});
- let cur=vlibMeta(S.playlistId);pm.querySelector('[data-a="close"]').title='Close (Esc): back to '+(cur?cur.name:'the open playlist');
+ let cur=vlibMeta(S.playlistId);pm.querySelector('[data-a="close"]').title='Close (Esc)'+(cur&&!cur.auto?': back to '+cur.name:'');
  grid.scrollTop=top;pmSelPaint();if(hadFocus)pmFocusSel();pmPaintBusy()}
-function pmSelPaint(){if(!pm)return;pm.querySelectorAll('.vppm-grid [data-id]').forEach(t=>{let on=t.dataset.id===pmSel;t.classList.toggle('sel',on);t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1})}
+function pmSelPaint(){if(!pm)return;pm.querySelectorAll('.vppm-grid [data-id]').forEach(t=>{let on=t.dataset.id===pmSel;t.classList.toggle('sel',on);t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1});{let ob=pm.querySelector('[data-a="open"]'),m=pmSel&&vlibMeta(pmSel);if(ob)ob.disabled=!m||!!m.auto}}
 function pmPaintBusy(){if(!pm)return;let o=pm.querySelector('.vppm-open');if(o){o.disabled=pmBusy||!pmSel;o.textContent=pmBusy?'OPENING…':'OPEN';let p=vlibMeta(pmSel);o.title=p?(p.id===S.playlistId?'Back to ':'Open ')+p.name+' (Enter)':''}pm.classList.toggle('busy',pmBusy)}
 /* ---------- selection and keys ---------- */
 function pmSelect(id,focus){if(!vlibMeta(id))return;pmSel=id;pmSelPaint();pmPaintBusy();let el=pm.querySelector('.vppm-grid [data-id="'+id+'"]');if(el){el.scrollIntoView({block:'nearest'});if(focus)el.focus({preventScroll:true})}}
@@ -4839,4 +4963,378 @@ window.vpPlaylistManager={open:pmOpen,close:pmClose,isOpen:pmIsOpen,newPlaylist:
 /* the first thing vPresenter shows when it starts (not after a reload in the same run) */
 let first=true;try{first=!sessionStorage.getItem('vp-pm-shown');sessionStorage.setItem('vp-pm-shown','1')}catch(e){}
 if(first)pmOpen()})();
+/* ===== 2.0: WALKTHROUGH — a run-through of the real app while it runs, like the first level of a game: a spotlight on one
+   part at a time and a short card. Almost every step is "Your turn": the user does it in the app and the walkthrough moves
+   on by itself. BASIC runs one whole song: make a playlist, find a song, add and play a VJ loop, open Project Output, go
+   live with the keys, pick a look, save the song, its lyrics and the playlist. FULL goes through every feature, chapter by
+   chapter (Skip chapter), the same hands-on way. Both can be stopped at any moment and run again from the Walkthrough menu.
+   BASIC starts by itself when vPresenter starts (on top of the Playlist Manager) until it has been finished or skipped once;
+   finishing it offers FULL. Not after a reload or the crash auto-reload (sessionStorage 'vp-walk-shown').
+   The dim (.vpw-dim) and the click guard (.vpw-block) cover everything but the lit part and the step's other usable parts
+   (`also`: clip-path holes, e.g. the file manager to drag a video from, or the song menu); the window's own minimize /
+   maximize / close stay usable. They sit under the menus. A dialog, the Playlist Manager, a confirm box or MAP MODE that is
+   not the lit part lifts them until it closes, so whatever the user opens can be used. Clicks on the card never reach the
+   app (window capture), so an open menu stays open while a step explains it.
+   Saving is noticed through exportSong / exportLyrics / vlibExport (wrapped here, they only count).
+   It replaces 1.3's starting guide (the slides): that is closed (as its SKIP would) when the main window starts.
+   State: localStorage 'vp-walk-2.0' {basic, full: 'done' | 'skipped'}. window.vpWalkthrough {start(kind), stop(), state()}. ===== */
+(function(){if(!VP141.ui)return;
+const WK_KEY='vp-walk-2.0',WK_RUN='vp-walk-shown';
+const wkEsc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+function wkState(){try{let s=JSON.parse(localStorage.getItem(WK_KEY)||'{}');return s&&typeof s==='object'?s:{}}catch(e){return{}}}
+function wkMark(kind,v){let s=wkState();s[kind]=v;s[kind+'At']=Date.now();try{localStorage.setItem(WK_KEY,JSON.stringify(s))}catch(e){}}
+/* a command's key as the user has set it (Keyboard Settings), as a key cap; pk: the same in brackets, or nothing */
+function wkK(id,fb){let k='';try{k=window.vpKeyLabel?vpKeyLabel(id):''}catch(e){}k=k||fb||'';return k?'<kbd>'+wkEsc(k)+'</kbd>':''}
+const pk=(id,fb)=>{let k=wkK(id,fb);return k?' ('+k+')':''};
+const wkKeys=s=>s.split(' ').map(k=>'<kbd>'+wkEsc(k)+'</kbd>').join(' ');
+/* saving is noticed by counting calls (the steps "save the song / lyrics / playlist") */
+const wkCalls={song:0,lyrics:0,playlist:0};
+[['exportSong','song'],['exportLyrics','lyrics'],['vlibExport','playlist']].forEach(([f,k])=>{let o=window[f];if(typeof o==='function')window[f]=function(){wkCalls[k]++;return o.apply(this,arguments)}});
+
+/* ---------- what is on screen ---------- */
+function wkShown(el){if(!el||!el.isConnected)return false;let r=el.getBoundingClientRect();if(r.width<2||r.height<2)return false;
+ for(let e=el;e&&e!==document.body;e=e.parentElement){let c=getComputedStyle(e);if(c.display==='none'||c.visibility==='hidden'||+c.opacity===0)return false}return true}
+/* the part of an element that can be seen: cut by the panels that scroll or clip it, and by the window */
+function wkBox(el){let r=el.getBoundingClientRect(),a={l:r.left,t:r.top,r:r.right,b:r.bottom};
+ if(getComputedStyle(el).position!=='fixed')for(let p=el.parentElement;p&&p!==document.body;p=p.parentElement){let c=getComputedStyle(p);
+  if(c.overflowX!=='visible'||c.overflowY!=='visible'){let q=p.getBoundingClientRect();a.l=Math.max(a.l,q.left);a.t=Math.max(a.t,q.top);a.r=Math.min(a.r,q.right);a.b=Math.min(a.b,q.bottom)}
+  if(c.position==='fixed')break}
+ a.l=Math.max(a.l,0);a.t=Math.max(a.t,0);a.r=Math.min(a.r,innerWidth);a.b=Math.min(a.b,innerHeight);return a.r-a.l>2&&a.b-a.t>2?a:null}
+function wkEls(t){if(!t)return[];try{if(typeof t==='function')t=t()}catch(e){return[]}
+ return[].concat(t).flatMap(x=>typeof x==='string'?[...document.querySelectorAll(x)]:x?[x]:[]).filter(wkShown)}
+const wkTargets=st=>wkEls(st&&st.t);
+function wkUnion(els){let u=null;for(const e of els){let b=wkBox(e);if(!b)continue;u=u?{l:Math.min(u.l,b.l),t:Math.min(u.t,b.t),r:Math.max(u.r,b.r),b:Math.max(u.b,b.b)}:b}return u}
+/* something the user opened that is not the lit part: a dialog, the Playlist Manager, a confirm box, MAP MODE */
+function wkForeign(els){let b=document.body.classList;if(b.contains('vp-map-mode')||b.contains('vp-midimap'))return true;
+ for(const L of document.querySelectorAll('.modalbg.open,[aria-modal="true"],#vpPM.open,.vp-confirm-bg')){if(wkRoot&&wkRoot.contains(L))continue;
+  if(els.some(t=>L.contains(t)||t.contains(L)))continue;if(wkShown(L))return true}return false}
+/* bring a part that is scrolled away into its panel's view (only the panel that scrolls it, never the page) */
+function wkReveal(el){if(!el)return;for(let p=el.parentElement;p&&p!==document.body;p=p.parentElement){let c=getComputedStyle(p);
+ if(/(auto|scroll)/.test(c.overflowY)&&p.scrollHeight>p.clientHeight+2){let a=el.getBoundingClientRect(),b=p.getBoundingClientRect();
+  if(a.top<b.top||a.bottom>b.bottom)p.scrollBy({top:a.height>b.height||a.top<b.top?a.top-b.top-10:a.bottom-b.bottom+10,behavior:'smooth'});return}}}
+
+/* ---------- app helpers for the steps ---------- */
+const wq=s=>document.querySelector(s);
+const pmOpen=()=>!!(window.vpPlaylistManager&&vpPlaylistManager.isOpen());
+const pmState=()=>{try{return vpPlaylistManager.state()||{}}catch(e){return{}}};
+const askOpen=()=>pmOpen()&&wkShown(wq('#vpPM .vppm-askbox'));
+const plCount=()=>{try{return vpLibrary.list().length}catch(e){return 0}};
+const edOpen=()=>!!wq('#modal.open');
+const hasSong=()=>!!(S.songs&&S.songs[S.song]&&(S.songs[S.song].lines||[]).length);
+const curSong=()=>wq('#songs .song.active');
+const layers=()=>S.vjLayout==='layers';
+const fmOn=()=>wkShown(wq('#vpFiles'));
+const fmSig=()=>{try{return ['desktop','project'].map(r=>{let P=window.vpFiles&&vpFiles.pane(r);return P?P.dir+'|'+[...(P.open||[])].join(','):''}).join('#')}catch(e){return''}};
+const dlgOpen=sel=>wkShown(wq(sel));
+const kbOpen=()=>wkShown(wq('#shortcutsModal'));
+const outOn=()=>document.body.classList.contains('output-connected');
+/* loops: how many there are plus how many layer slots hold one (either grows when one is added) */
+const loopSig=()=>S.vjLoops.length+((S.comp&&S.comp.layers)||[]).reduce((n,L)=>n+(L.cells||[]).filter(Boolean).length,0);
+const playing=()=>layers()?!!(S.comp&&(S.comp.liveCol!=null||S.comp.layers.some(L=>L.liveId))):S.liveLoop!=null;
+const playSig=()=>JSON.stringify([S.vjLayout,S.liveLoop,S.comp&&S.comp.liveCol,((S.comp&&S.comp.layers)||[]).map(L=>L.liveId+':'+L.liveCol)]);
+const deckSig=()=>S.comp?S.comp.cols+'x'+S.comp.layers.length:'';
+const hitDeck=c=>{c.p=playSig();wkOn(c,'#vpDeck','mousedown',e=>{if(e.button===0&&(e.target.closest('.vpl-col')||e.target.closest('.vpl-cell:not(.empty) .vpl-hit')))c.hit=true})};
+const played=c=>!!c.hit||(playing()&&playSig()!==c.p);
+const bypassSig=()=>((S.comp&&S.comp.layers)||[]).map(L=>L.bypass?1:0).join('');
+const linkCount=()=>{try{return Object.keys(getLyricMap(S.songs[S.song])).length}catch(e){return 0}};
+const menuTop=id=>wq('.vpm-top[data-menu="'+id+'"]');
+const menuIs=id=>typeof vpmTop!=='undefined'&&!!vpmTop&&vpmTop.dataset.menu===id;
+const menuPanel=()=>wq('.vpm-layer .vpm-panel.vpm-root');
+const subOpen=()=>[...document.querySelectorAll('.vpm-layer .vpm-panel.vpm-subpanel.open')].some(wkShown);
+function openMenu(id){let t=menuTop(id);if(!t||menuIs(id))return;try{vpmOpenTop(t,false)}catch(e){}}
+function closeMenu(){try{if(typeof vpmTop!=='undefined'&&vpmTop)vpmClose()}catch(e){}}
+const menuItems=(...labels)=>()=>{let p=menuPanel();return p?[...p.querySelectorAll('.vpm-item')].filter(b=>labels.some(l=>(b.querySelector('.vpm-label')?.textContent||'').trim().startsWith(l))):[]};
+/* the menu title until it is open, then the named items */
+const viaMenu=(id,...labels)=>()=>menuIs(id)?menuItems(...labels)():menuTop(id);
+/* a step that explains a menu: opens it and keeps it open */
+const inMenu=id=>({enter:()=>openMenu(id),keep:()=>openMenu(id),leave:closeMenu});
+function wkOn(ctx,sel,type,fn){let el=typeof sel==='string'?wq(sel):sel;if(!el)return;el.addEventListener(type,fn,true);(ctx.off||(ctx.off=[])).push(()=>el.removeEventListener(type,fn,true))}
+/* a plain click on a slide (the press: the list may be redrawn before the release), or the live slide changing */
+const hitLyric=c=>{c.l0=S.live;wkOn(c,'#lyriclist','mousedown',e=>{if(e.button===0&&e.target.closest('.lyric')&&!e.shiftKey&&!e.ctrlKey&&!e.metaKey)c.hit=true})};
+const wentLive=c=>!!c.hit||S.live!==c.l0;
+const focusSearch=()=>{let i=wq('#librarySearch');if(i&&!edOpen())setTimeout(()=>{try{i.focus()}catch(e){}},60)};
+/* hide, then show again (keys or the buttons) */
+const hideShow={enter:c=>{c.h=!lyricsVisible},keep:c=>{if(!lyricsVisible)c.h=true},done:c=>c.h&&lyricsVisible};
+/* a real song of the library for the search example */
+function wkExample(){let L=typeof libraryEntries!=='undefined'?libraryEntries:[],e=L.find(x=>/^A SONG IN OUR HEARTS$/i.test(x.title))||L.find(x=>(x.lines||[]).length>8)||L[0];
+ return e?String(e.title).replace(/\s*\(.*$/,'').toLowerCase():''}
+const libCount=()=>{let n=typeof libraryEntries!=='undefined'?libraryEntries.length:0;return n?n.toLocaleString('en-US'):'Many'};
+const findAct=ex=>()=>wq('#libraryResults.open .library-result')?'Click a song to open it.':'Type a title in the search box'+(ex?', like <i>'+wkEsc(ex)+'</i>':'')+'.';
+
+/* ---------- the steps ----------
+   {t: the lit part (selector / element / list / function), also: other parts that stay usable (not ringed), title, text
+    (html or function), act: "Your turn" (html or function of ctx), done(ctx): true when the turn is done ('back': go back a
+    step), opt(): the turn may be passed with Next (e.g. a loop is already there), when(): false skips the step,
+    enter / keep / leave(ctx), ch: chapter (FULL), kind: 'intro' | 'end', at: preferred side for the card, inside: {c: 'tr' |
+    'br' | ..., y} where it goes when there is no room beside the lit part, away: popups the card keeps clear of (e.g. a
+    menu the user opens beside the lit part), nc: not counted (part of the step before it;
+    'next': of the step after it), pad, wide} */
+function wkBasic(){const ex=wkExample();return[
+ {kind:'intro',title:'Welcome to vPresenter',text:'Let’s run one song from start to finish, in the real app. It takes about three minutes.<br><br>When you see <b>Your turn</b>, do it and we move on by ourselves.'},
+ /* playlist */
+ {nc:'next',when:()=>!pmOpen(),t:'.vlib-btn',title:'Open your playlists',text:'A playlist holds the songs and loops for one service.',act:()=>'Click the books icon'+pk('playlist.manager','Shift+P')+'.',done:pmOpen},
+ {t:'#vpPM [data-a=new]',also:'#vpPM .vppm-win',title:'Make a playlist',text:'Start a fresh one for today’s service.',act:'Click <b>NEW PLAYLIST</b>.',done:()=>askOpen()||!pmOpen(),at:'above'},
+ {nc:1,when:askOpen,t:'#vpPM .vppm-askbox',title:'Name it',text:'Each playlist keeps its own screen shape.',act:'Type a name, then click <b>CREATE</b>.',
+  enter:c=>{c.n=plCount()},done:c=>plCount()>c.n&&!pmOpen()?true:pmOpen()&&!askOpen()?'back':false},
+ /* song */
+ {t:['#librarySearch','#libraryResults.open'],title:'Find a song',text:()=>'The library has '+libCount()+' songs. Search by title.',act:findAct(ex),enter:focusSearch,done:edOpen},
+ {nc:1,when:edOpen,t:'#modal .modal',title:'Check the lyrics',text:'Each line becomes one slide.',act:'Click <b>SAVE AND EXIT</b>.',
+  enter:c=>{c.n=S.songs.length},done:c=>edOpen()?false:S.songs.length>c.n?true:'back'},
+ /* files, then the loop */
+ {when:fmOn,t:'#vpFiles',title:'Your files',text:'The file manager shows this computer inside vPresenter: <b>DESKTOP</b> is your PC and its drives, <b>PROJECT</b> is this playlist’s own folder.',
+  act:'Open the folder that has your videos: double-click it.',opt:()=>true,enter:c=>{c.s=fmSig()},done:c=>fmSig()!==c.s,at:'right'},
+ {t:()=>layers()?'.panel.controls':['#addloop','#addfolder','#loopGroups'],also:['.panel.controls','#vpFiles','#vplPicker'],away:'#vplPicker',title:'Add a VJ loop',text:'Videos play behind the lyrics.',
+  act:()=>fmOn()?(layers()?'Drag a video from the file manager onto a slot. (<b>+ ADD</b> under a slot works too.)':'Drag a video from the file manager onto the VJ loop panel. (<b>＋ ADD LOOP</b> works too.)'):
+   layers()?'Drag a video onto a slot (from Windows), or click <b>+ ADD</b> under a slot.':'Click <b>＋ ADD LOOP</b> and pick a video, or drag one in from Windows.',
+  opt:()=>S.vjLoops.length>0,enter:c=>{c.n=loopSig()},done:c=>loopSig()>c.n,at:'above'},
+ {nc:1,when:()=>S.vjLoops.length>0,t:()=>layers()?'#vpDeck':'#loopGroups',title:'Play it',text:()=>layers()?'A slot plays one clip; a number above the slots plays its whole column.':'The loop plays behind the lyric.',
+  act:()=>layers()?'Click a filled slot.':'Click the loop.',opt:playing,enter:c=>{if(layers())hitDeck(c);else c.p=playSig()},done:played,at:'above'},
+ /* output */
+ {t:viaMenu('window','Project Output'),title:'Put it on the big screen',text:'Project Output is the picture for the projector or TV.',
+  act:()=>'Open <b>Window › Project Output</b>'+pk('output.project','Shift+F')+'. It opens full size: drag it to the projector, then come back here.',done:outOn,at:'right'},
+ /* live */
+ {when:hasSong,t:'.panel.songlines',also:'.stage',title:'Go live',text:'Click a slide to put it on the screen. The stage shows what the audience sees.',act:'Click a slide.',enter:hitLyric,done:wentLive},
+ {when:hasSong,t:'.panel.songlines',title:'Next line',text:'The arrow keys work from anywhere, except while you type.',act:()=>'Press '+wkK('lyrics.next','↓')+'. '+wkK('lyrics.prev','↑')+' goes back.',enter:c=>{c.l=S.live},done:c=>S.live!==c.l},
+ {t:'.lyrics-visibility',title:'Hide and show',text:'Hide the words between songs; the loop keeps playing.',act:()=>'Press '+wkK('lyrics.hide','X')+', then '+wkK('lyrics.show','Z')+'.',...hideShow,at:'left'},
+ {t:'#lyricPresets',title:'Pick a look',text:'One click restyles the lyric.',act:'Click a preset.',enter:c=>wkOn(c,'#lyricPresets','click',e=>{if(e.target.closest('.vp-pre-tile'))c.hit=true}),done:c=>!!c.hit},
+ /* save */
+ {when:hasSong,t:()=>curSong()||'#songs',also:'#songMenu',away:'#songMenu',title:'Save the song',text:'A <b>.vpsong</b> file keeps the lyrics, the look and the loops together.',act:'Right-click the song, then click <b>Save song</b>.',enter:c=>{c.n=wkCalls.song},done:c=>wkCalls.song>c.n},
+ {when:hasSong,t:()=>curSong()||'#songs',also:'#songMenu',away:'#songMenu',title:'Save the lyrics',text:'A <b>.vplyrics</b> file is just the words, to share or edit.',act:'Right-click the song, then click <b>Save lyrics</b>.',enter:c=>{c.n=wkCalls.lyrics},done:c=>wkCalls.lyrics>c.n},
+ {t:()=>pmOpen()?'#vpPM .vppm-win':'.vlib-btn',title:'Save the playlist',text:'A <b>.vplibrary</b> file holds the whole playlist: songs, loops and looks. Keep it as a backup or take it to another computer.',
+  act:()=>pmOpen()?'Right-click your playlist, then click <b>Save Playlist…</b>':'Open the Playlist Manager: click the books icon'+pk('playlist.manager','Shift+P')+'.',enter:c=>{c.n=wkCalls.playlist},done:c=>wkCalls.playlist>c.n,inside:{c:'tr',y:58}},
+ {kind:'end',title:'You ran a whole song!',text:'Playlist, song, loop, output, keys, look and saving: that’s a service.<br><br>The <b>Full Walkthrough</b> covers every other feature, the same hands-on way.',enter:()=>{if(pmOpen())vpPlaylistManager.close()}}]}
+
+function wkFull(){const ex=wkExample(),P='Playlists',G='Songs',D='Slides',L='The lyric look',V='VJ loops',U='Outputs',F='File manager',C='Control',H='Settings and help';return[
+ {kind:'intro',title:'Full Walkthrough',text:'Every feature of vPresenter, chapter by chapter, and you try each one.<br><br><b>Skip chapter</b> jumps ahead; you can stop at any time.',enter:()=>{if(pmOpen())vpPlaylistManager.close()}},
+ /* playlists */
+ {ch:P,t:'.vlib-btn',title:'The Playlist Manager',text:()=>'Every playlist in one place. '+wkK('playlist.manager','Shift+P')+' and File › Playlist Manager… open it too.',act:'Click the books icon.',done:pmOpen},
+ {ch:P,when:pmOpen,t:'#vpPM input[placeholder^="Search"]',also:'#vpPM .vppm-win',title:'Search',text:'Finds a playlist by its name, or by a song inside it.',act:'Type in the search box.',done:()=>!!pmState().query,at:'below'},
+ {ch:P,when:pmOpen,t:['#vpPM [data-view]','#vpPM .vppm-sort'],also:'#vpPM .vppm-win',title:'View and sort',text:()=>'Tiles or a list, sorted your way. '+wkKeys('Ctrl')+' + mouse wheel sizes the tiles.',act:'Switch to the other view.',enter:c=>{c.v=pmState().view},done:c=>pmState().view!==c.v,at:'below'},
+ {ch:P,when:pmOpen,t:'#vpPM .vppm-win',title:'The playlist menu',text:'Right-click a playlist: <b>Open</b>, <b>Rename</b> (F2), <b>Duplicate</b> (Ctrl+D), <b>Save Playlist…</b> (Ctrl+S), <b>Delete</b>.',act:'Right-click a playlist.',done:()=>wkShown(wq('.vp-menu')),inside:{c:'tr',y:58}},
+ {ch:P,when:pmOpen,t:'#vpPM .vppm-foot',also:'#vpPM .vppm-win',title:'New, open, import',text:'<b>NEW PLAYLIST</b> asks for a name and a screen shape. <b>OPEN</b> or a double-click switches playlists. <b>IMPORT…</b> loads a .vplibrary file.',act:'Press <kbd>Esc</kbd> until the manager closes.',done:()=>!pmOpen(),at:'above'},
+ {ch:P,t:'.vlib-btn',also:'.vlib-pop',away:'.vlib-pop',title:'Quick switch',text:'Right-click the books icon for a short list: switch playlists in one click.',act:'Right-click the books icon.',done:()=>wkShown(wq('.vlib-pop.open')),leave:()=>{try{vlibClosePanel()}catch(e){}}},
+ {ch:P,t:()=>menuTop('file'),title:'The File menu',text:'Songs and playlists in and out.',act:'Open the <b>File</b> menu.',done:()=>menuIs('file'),at:'right'},
+ {ch:P,t:menuPanel,...inMenu('file'),title:'Import and save',text:'<b>Import</b>: songs (.vpsong), lyrics (.vplyrics) or playlists (.vplibrary). <b>Save as..</b>: the open song. <b>Delete</b>: the song or the playlist.',act:'Point at <b>Import</b> to open its list.',done:subOpen,at:'right'},
+ /* songs */
+ {ch:G,t:['#librarySearch','#libraryResults.open'],title:'The song library',text:()=>libCount()+' songs built in. Search by title; '+wkKeys('↓')+' and <kbd>Enter</kbd> work too.',act:findAct(ex),enter:focusSearch,done:edOpen},
+ {ch:G,when:edOpen,t:'#modal .modal',title:'The song editor',text:'One line is one slide. <b>AUTO-SEPARATE</b> splits pasted verses into lines, <b>REMOVE MARKERS</b> deletes labels like CHORUS, <b>IMPORT .TXT</b> reads a text file.',act:'Click <b>SAVE AND EXIT</b> (or <b>CANCEL</b>).',done:()=>!edOpen()},
+ {ch:G,t:'#new',title:'Write your own',text:'<b>＋ Add Songs</b> opens an empty editor: type or paste any lyrics.',act:()=>'Press '+wkK('song.new','Shift+D')+' (or click it), then <b>CANCEL</b>.',keep:c=>{if(edOpen())c.seen=true},done:c=>!!c.seen&&!edOpen()},
+ {ch:G,t:['#loadSongsButton','#loadVPLyrics'],title:'Song files',text:'<b>⇧ Load Songs</b> brings in .vpsong files: lyrics, look and loops. <b>＋ Load .vplyrics</b> brings in the words only.'},
+ {ch:G,t:'#songs',also:'#songMenu',away:'#songMenu',title:'The song menu',text:'Drag songs to change the order. Right-click one to <b>Save lyrics</b>, <b>Save song</b>, <b>Edit song</b> or <b>Delete song</b>.',act:'Right-click a song.',done:()=>wkShown(wq('#songMenu.open')),leave:()=>{try{closeSongMenu()}catch(e){}}},
+ /* slides */
+ {ch:D,when:hasSong,t:'.panel.songlines',also:'.stage',title:'Go live',text:'A click puts a slide on the output; the live one is lit.',act:'Click a slide.',enter:hitLyric,done:wentLive},
+ {ch:D,when:hasSong,t:'.panel.songlines',title:'Move through the song',text:()=>wkK('lyrics.next','↓')+' next, '+wkK('lyrics.prev','↑')+' back. They work from anywhere except while you type.',act:()=>'Press '+wkK('lyrics.next','↓')+' twice.',enter:c=>{c.l=S.live},done:c=>Math.abs(S.live-c.l)>=2},
+ {ch:D,when:hasSong,t:['#lyrTools','.panel.songlines'],title:'Select slides',text:()=>'Shift+click or Ctrl+click selects without going live; '+wkKeys('Ctrl+A')+' selects all. Copy, cut, paste or duplicate them here or with '+wkKeys('Ctrl+C Ctrl+X Ctrl+V Ctrl+D')+'; '+wkKeys('Ctrl+Z')+' undoes.',
+  act:'Shift+click two slides.',done:()=>typeof lyrSel!=='undefined'&&lyrSel&&lyrSel.size>1,at:'left'},
+ {ch:D,t:'#lyricViewToggle',title:'List or grid',text:'LIST shows lines of text; GRID shows small frames with each slide’s loop behind it.',act:'Switch to the other view.',enter:c=>{c.v=S.lyricView},done:c=>S.lyricView!==c.v,at:'left'},
+ {ch:D,t:'.lyrics-visibility',title:'Hide and show',text:'The label says ON OUTPUT, HIDDEN, or WAIT during a transition.',act:'Click <b>HIDE</b>, then <b>SHOW</b>.',...hideShow,at:'left'},
+ {ch:D,t:'.stage',title:'The stage',text:()=>'Exactly what the output shows.'+(wkShown(wq('#vjStillMonitor'))?' Beside it: every VJ loop at a glance.':'')+' While Project Output is open, it shows the real output window.',at:'below'},
+ {ch:D,t:'.panel.songlines',wide:1,title:'Keys for the service',text:()=>{let r=[['lyrics.next','Next slide','↓'],['lyrics.prev','Previous slide','↑'],['lyrics.show','Show the lyric','Z'],['lyrics.hide','Hide the lyric','X'],['lyrics.first','First slide'],['lyrics.last','Last slide'],['vj.transition.fade','Loop transition FADE / CUT / F-T-B','Q'],['output.project','Project Output','Shift+F'],['layout.toggle','SINGLE / LAYERS','Shift+L'],['playlist.manager','Playlist Manager','Shift+P']].filter(x=>wkK(x[0],x[2]));
+  return 'Change any of them in Settings › Keyboard Settings'+pk('help.shortcuts','Shift+S')+'.<ul>'+r.map(x=>'<li><span>'+(x[0]==='vj.transition.fade'?wkK('vj.transition.fade','Q')+' '+wkK('vj.transition.cut','W')+' '+wkK('vj.transition.ftb','E'):wkK(x[0],x[2]))+'</span><span>'+x[1]+'</span></li>').join('')+'</ul>'},at:'left'},
+ /* the lyric look */
+ {ch:L,t:'#lyricPresets',title:'Style presets',text:'<b>Aa</b>: font, colour, glow and outline in one click. The square button shows big tiles, the last one folds them away. Each song keeps its own look.',act:'Click the <b>Aa</b> tab, then a preset.',
+  enter:c=>wkOn(c,'#lyricPresets','click',e=>{if(e.target.closest('.vp-pre-tile')&&wq('#lyricPresets [data-pt=style].on'))c.hit=true}),done:c=>!!c.hit},
+ {ch:L,t:'#lyricPresets',title:'Animation presets',text:'The next tab: how lines come in, move and go out.',act:'Click the animation tab, then a preset.',
+  enter:c=>wkOn(c,'#lyricPresets','click',e=>{if(e.target.closest('.vp-pre-tile')&&wq('#lyricPresets [data-pt=motion].on'))c.hit=true}),done:c=>!!c.hit},
+ {ch:L,t:'.position-setting',title:'Position and size',text:'X and Y move the lyric; SIZE scales it.',act:'Drag a slider, then click <b>CENTER POSITION</b>.',
+  enter:c=>{wkOn(c,'.position-setting','input',()=>{c.m=true});wkOn(c,'.position-setting','click',e=>{if(c.m&&e.target.closest('#centerLyricPosition'))c.hit=true})},done:c=>!!c.hit},
+ {ch:L,t:'#lyricMotionControls',title:'Transitions',text:'How a line comes in and goes out, how long it takes, all at once or word by word or letter by letter, and a slow zoom while it shows.',act:'Pick a different <b>IN</b> transition.',enter:c=>{c.v=S.style&&S.style.in},done:c=>!!S.style&&S.style.in!==c.v},
+ {ch:L,t:()=>[wq('#font')?.closest('.setting'),wq('.style-tools')],title:'Font and colour',text:'Font, bold, italic, shadow and glow; a swatch, your own colour or a <b>GRADIENT</b>; the sliders set the glow, outline and shadow.',act:'Click a colour swatch (white puts it back).',enter:c=>{c.v=S.style&&S.style.color},done:c=>!!S.style&&S.style.color!==c.v},
+ /* VJ loops */
+ {ch:V,t:'.vp-layout-toggle',title:'SINGLE or LAYERS',text:'<b>SINGLE</b> plays one loop at a time. <b>LAYERS</b> stacks loops like a VJ mixer.',act:()=>'Press '+wkK('layout.toggle','Shift+L')+' twice: there and back.',enter:c=>{c.v=S.vjLayout},keep:c=>{if(S.vjLayout!==c.v)c.sw=true},done:c=>!!c.sw&&S.vjLayout===c.v,at:'above'},
+ {ch:V,when:()=>!layers(),t:['#addloop','#addfolder','#loopGroups'],also:['.panel.controls','#vpFiles'],title:'Add loops',text:'<b>＋ ADD LOOP</b> adds videos, <b>▣ ADD FOLDER</b> a whole folder; or drag them in from the file manager or Windows.',act:'Add a loop.',opt:()=>S.vjLoops.length>0,enter:c=>{c.n=S.vjLoops.length},done:c=>S.vjLoops.length>c.n,at:'above'},
+ {ch:V,when:()=>!layers()&&S.vjLoops.length>0,t:'#loopGroups',title:'Play a loop',text:'The transition below decides how it changes. Right-click a loop for more; drag loops to reorder them.',act:'Click a loop.',opt:playing,enter:c=>{c.p=playSig()},done:c=>playing()&&playSig()!==c.p,at:'above'},
+ {ch:V,when:layers,t:'#vpDeck',also:['#vplPicker','#vpFiles'],away:'#vplPicker',title:'Fill a slot',text:'Each row is a layer (the top one is drawn on top), each column a scene. <b>+ ADD</b> picks a loop for a slot, or drop videos on it.',act:'Click <b>+ ADD</b> under a slot and pick a loop.',opt:()=>loopSig()>0,enter:c=>{c.n=loopSig()},done:c=>loopSig()>c.n,at:'above'},
+ {ch:V,when:()=>layers()&&loopSig()>0,t:'#vpDeck .vpl-col',also:'#vpDeck',title:'Play a column',text:'A number plays its whole column; a slot plays just its clip.',act:()=>'Click a column number, or press '+wkK('layers.column.1','1')+'.',opt:playing,enter:hitDeck,done:played,at:'above'},
+ {ch:V,when:layers,t:()=>[...document.querySelectorAll('#vpDeck .vpl-head')].filter(wkShown)[0],title:'Layer controls',text:'<b>X</b> clears, <b>B</b> bypasses, <b>S</b> solos. The menu sets the blend mode, the slider the opacity. Double-click a name to rename it; right-click for more.',
+  act:'Click <b>B</b> on a layer, then click it again.',enter:c=>{c.b=bypassSig()},keep:c=>{if(bypassSig()!==c.b)c.sw=true},done:c=>!!c.sw&&bypassSig()===c.b,pad:4},
+ {ch:V,when:layers,t:'#vpDeck .vpl-tools',title:'Deck tools',text:()=>'<b>MAP KEYS</b> gives any control a key. <b>LAYER</b> and <b>COLUMN</b> add more, <b>CLEAR ALL</b>'+pk('layers.clearAll','Shift+Del')+' stops everything, <b>RESET</b> puts the original order back.',
+  act:'Click <b>COLUMN</b> (or <b>LAYER</b>), then undo it with ↶.',enter:c=>{c.n=deckSig()},keep:c=>{if(deckSig()!==c.n)c.add=true},done:c=>!!c.add&&deckSig()===c.n,at:'above'},
+ {ch:V,t:['#transitions','#durationPresets'],title:'Loop transitions',text:()=>'How one loop changes to the next: <b>FADE</b>, <b>CUT</b> or <b>F-T-B</b> (through black), '+wkK('vj.transition.fade','Q')+' '+wkK('vj.transition.cut','W')+' '+wkK('vj.transition.ftb','E')+', and how long. Type in a time’s box to change it.',
+  act:c=>'Pick another transition, then <b>'+wkEsc(c.v||'FADE')+'</b> again.',enter:c=>{c.v=S.transition},keep:c=>{if(S.transition!==c.v)c.sw=true},done:c=>!!c.sw&&S.transition===c.v,at:'above'},
+ {ch:V,t:'.panel.songlines',also:()=>layers()?'#vpDeck':'#loopGroups',title:'Loops follow the lyrics',text:()=>(layers()?'Drag a clip or a column number':'Drag a loop')+' onto a slide: that slide brings its loop with it. A badge shows the link; its × removes it.',
+  act:'Drag one onto a slide.',opt:()=>loopSig()===0,enter:c=>{c.n=linkCount()},done:c=>linkCount()>c.n,at:'left'},
+ {ch:V,t:['#openVPCodec','#vpDeck .vpl-codec'],title:'VPCodec',text:'Turns MP4 and MOV videos into .vpc loops, which play smoothly with little work for the computer. It keeps converting while you work.'},
+ /* outputs */
+ {ch:U,t:()=>menuTop('window'),title:'The outputs',text:'Everything vPresenter sends out.',act:'Open the <b>Window</b> menu.',done:()=>menuIs('window'),at:'right'},
+ {ch:U,t:menuItems('Project Output'),...inMenu('window'),title:'Project Output',text:()=>'The main output'+pk('output.project','Shift+F')+': double-click it for full screen. <b>…to Screen</b> sends it straight to a screen or LED wall, with no window to move.',at:'right'},
+ {ch:U,t:menuItems('VJ Loop Output','Chroma Output'),...inMenu('window'),title:'Loops only, and keying',text:'<b>VJ Loop Output</b>: the loops without the lyric. <b>Chroma Output</b>: the lyric on a key colour for a vision mixer (the box beside it sets the colour).',at:'right'},
+ {ch:U,t:viaMenu('window','Lyrics Output','Subtitle Output'),title:'For OBS and vMix',text:'<b>Lyrics Output</b> and <b>Subtitle Output</b> give a web address for a browser source: see-through, lyric only. The globe beside Project and VJ Loop Output does the same for them.',
+  act:c=>c.seen?'Have a look, then close it.':'Open <b>Window › Lyrics Output</b>.',keep:c=>{if(dlgOpen('#overlayModal.open'))c.seen=true},done:c=>!!c.seen&&!dlgOpen('#overlayModal.open'),at:'right'},
+ {ch:U,t:viaMenu('settings','Output Settings'),title:'Output size',text:'16:9, Square LED, portrait and more. Each playlist keeps its own.',
+  act:c=>c.seen?'Have a look, then close it.':'Open <b>Settings › Output Settings</b>.',keep:c=>{if(dlgOpen('#outputSettingsDialog.open'))c.seen=true},done:c=>!!c.seen&&!dlgOpen('#outputSettingsDialog.open'),at:'right'},
+ /* file manager */
+ {ch:F,when:fmOn,t:'#vpFiles',title:'The file manager',text:'<b>DESKTOP</b>: your Desktop and every drive. The playlist’s tab: its own folder in Documents › vPresenter › Project. Drag videos from here onto a slot or the loops.',
+  act:'Switch a side to icons, then back to the list.',enter:c=>{c.k=0;wkOn(c,'#vpFiles','click',e=>{if(e.target.closest('[data-view]'))c.k++})},done:c=>c.k>=2,at:'right'},
+ {ch:F,when:fmOn,t:'#vpFiles .vpf-head',also:'#vpFiles',title:'Working with files',text:()=>'Undo and redo, one side or both, fold it away. '+wkKeys('Ctrl')+' + mouse wheel sizes the icons; Delete sends to the Recycle Bin.',
+  act:'Click the two-sides button twice.',enter:c=>{c.k=0;wkOn(c,'#vpFiles','click',e=>{if(e.target.closest('.vpf-both'))c.k++})},done:c=>c.k>=2,at:'right'},
+ /* control */
+ {ch:C,t:()=>menuTop('control'),title:'Control from a phone',text:'Phones on the same Wi-Fi run vPresenter, with a live preview.',act:'Open the <b>Control</b> menu.',done:()=>menuIs('control'),at:'right'},
+ {ch:C,t:menuPanel,...inMenu('control'),title:'Wireless Control',text:'<b>Wireless Control…</b> turns it on and shows three links, one phone each: <b>Full Control</b>, <b>Lyric Control</b> (lyrics only) and <b>VJ Loop Control</b> (loops only).',at:'right'},
+ {ch:C,t:()=>kbOpen()?[]:viaMenu('settings','Keyboard Settings')(),title:'Your own keys',text:'Give any command your own key; keys already in use are marked.',
+  act:c=>c.seen?'Close it with <kbd>Esc</kbd>.':'Press '+wkK('help.shortcuts','Shift+S')+', or open <b>Settings › Keyboard Settings</b>.',keep:c=>{if(kbOpen())c.seen=true},done:c=>!!c.seen&&!kbOpen(),at:'right'},
+ {ch:C,t:menuItems('MIDI Shortcuts'),...inMenu('settings'),title:'MIDI',text:'Run commands from a MIDI controller; its faders move the layers’ opacity. <b>MIDI MAP MODE</b> learns each pad or fader as you touch it.',at:'right'},
+ /* settings and help */
+ {ch:H,t:()=>W&&W.ctx&&W.ctx.seen&&dlgOpen('#uiPop.open')?'#uiPop':viaMenu('settings','Themes','High-Performance')(),away:'#uiPop',title:'Themes and graphics',text:'<b>Themes</b>: Dark, Classic, Light or your own colour. <b>High-Performance Graphics</b> uses the faster graphics chip, on computers that have two.',
+  act:c=>c.seen?'Try a look if you like, then click outside to close it.':'Open <b>Settings › Themes</b>.',keep:c=>{if(dlgOpen('#uiPop.open'))c.seen=true},done:c=>!!c.seen&&!dlgOpen('#uiPop.open'),at:'right'},
+ {ch:H,t:viaMenu('show','Performance Check'),title:'Performance Check',text:'CPU, memory, graphics memory and frames per second, live.',act:c=>c.on?'Now turn it off the same way.':'Open <b>Show › Performance Check</b>.',keep:c=>{if(S.showPerf)c.on=true},done:c=>!!c.on&&!S.showPerf,at:'right'},
+ {ch:H,t:()=>[menuPanel(),menuTop('walk')],...inMenu('help'),title:'Help',text:'<b>About vPresenter</b>, and <b>Check for Updates…</b>: vPresenter updates itself, and a pill in the title bar says when an update is ready. The <b>Walkthrough</b> menu runs these tours again.',at:'right'},
+ {kind:'end',title:'That’s all of vPresenter',text:'You’ve tried every part of it. Both walkthroughs stay in the <b>Walkthrough</b> menu.'}]}
+const WK_LISTS={basic:wkBasic,full:wkFull},WK_NAMES={basic:'Basic Walkthrough',full:'Full Walkthrough'};
+/* drawn arrows and cross (text glyphs sit off-centre in the buttons) */
+const WK_SVG={back:'<svg viewBox="0 0 8 12" aria-hidden="true"><path d="M6.5 1 1.5 6l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ next:'<svg viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ x:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2 2 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'};
+const wkB=(a,label,main,arrow)=>'<button type="button" class="vpw-btn'+(main?' vpw-main':'')+'" data-a="'+a+'">'+(arrow==='back'?WK_SVG.back:'')+'<span>'+label+'</span>'+(arrow==='next'?WK_SVG.next:'')+'</button>';
+const wkL=(a,label)=>'<button type="button" class="vpw-link" data-a="'+a+'">'+label+'</button>';
+
+/* ---------- engine ---------- */
+let wkRoot=null,wkDim=null,wkBlock=null,wkRing=null,wkCard=null,W=null,wkRaf=0,wkTick=0,wkCur=null,wkLast={};
+function wkBuild(){wkRoot=document.createElement('div');wkRoot.id='vpWalk';
+ wkRoot.innerHTML='<div class="vpw-dim"></div><div class="vpw-block"></div><div class="vpw-ring off"></div><div class="vpw-card vpw-init" role="dialog" aria-label="vPresenter walkthrough" aria-live="polite"></div>';
+ document.body.append(wkRoot);[wkDim,wkBlock,wkRing,wkCard]=wkRoot.children;wkLast={};
+ wkCard.addEventListener('mousedown',e=>e.preventDefault());/* never takes the focus (the lyric keys keep working) */
+ wkCard.addEventListener('click',wkClick);
+ wkCard.addEventListener('change',e=>{let b=e.target.closest('[data-start]');if(!b)return;let s=wkState();s.start=!b.checked;try{localStorage.setItem(WK_KEY,JSON.stringify(s))}catch(err){}});
+ wkBlock.addEventListener('mousedown',e=>{e.preventDefault();wkNudge()});
+ wkBlock.addEventListener('contextmenu',e=>e.preventDefault());
+ /* files dragged over the guarded part are refused (never imported or opened by the window) */
+ wkBlock.addEventListener('dragover',e=>{e.preventDefault();e.stopPropagation();if(e.dataTransfer)e.dataTransfer.dropEffect='none'});
+ wkBlock.addEventListener('drop',e=>{e.preventDefault();e.stopPropagation();wkNudge()})}
+/* clicks on the card never reach the app: an open menu stays open, a context menu or the library list is not closed */
+window.addEventListener('pointerdown',e=>{if(wkCard&&wkCard.contains(e.target))e.stopPropagation()},true);
+function wkNudge(){for(const el of [wkRing,wkCard]){el.classList.remove('nudge');void el.offsetWidth;el.classList.add('nudge')}}
+function wkStart(kind,auto){if(!WK_LISTS[kind])return;if(W)wkStop(null);
+ try{sessionStorage.setItem(WK_RUN,'1')}catch(e){}
+ try{vpMenuClose()}catch(e){}closeMenu();
+ wkBuild();W={kind,auto:!!auto,steps:WK_LISTS[kind](),i:-1,ctx:null};wkCur=null;
+ document.documentElement.classList.add('vpw-on');wkGo(0,1);
+ if(!wkRaf)wkRaf=requestAnimationFrame(wkFrame);if(!wkTick)wkTick=setInterval(wkStep,120)}
+function wkLeave(){if(!W||!W.ctx)return;let st=W.steps[W.i],c=W.ctx;W.ctx=null;(c.off||[]).forEach(f=>{try{f()}catch(e){}});if(st&&st.leave)try{st.leave(c)}catch(e){}}
+const wkOk=st=>{try{return!st.when||!!st.when()}catch(e){return false}};
+function wkDone(st,c){try{return st.done(c)}catch(e){return false}}
+const wkOpt=st=>{try{return!!(st.opt&&st.opt())}catch(e){return false}};
+function wkGo(i,dir){if(!W)return;let L=W.steps;wkLeave();
+ while(i>=0&&i<L.length&&!wkOk(L[i]))i+=dir;
+ if(i<0){i=0;while(i<L.length&&!wkOk(L[i]))i++}
+ if(i>=L.length){wkStop('done');return}
+ W.i=i;let st=L[i],c=W.ctx={};
+ try{st.enter&&st.enter(c)}catch(e){console.warn('walkthrough',e)}
+ /* a turn that is already done when the step starts (e.g. after Back) shows ✓ and waits for Next */
+ if(st.done)c.was=wkDone(st,c)===true;
+ let el=wkTargets(st)[0];if(el)wkReveal(el);
+ wkPaint()}
+function wkStep(){if(!W||!W.ctx)return;let st=W.steps[W.i],c=W.ctx;
+ if(st.keep&&!(W.hold>Date.now()))try{st.keep(c)}catch(e){}
+ if(!c.ok&&(typeof st.act==='function'||st.opt)){let a=wkAct(st,c);if(a!==c.actHtml||wkOpt(st)!==c.opt)wkPaint()}
+ if(!st.done||c.ok)return;
+ let d=wkDone(st,c);
+ if(d==='back'){wkGo(W.i-1,-1);return}
+ if(d===true&&!c.was){c.ok=true;wkPaint();setTimeout(()=>{if(W&&W.ctx===c)wkGo(W.i+1,1)},650)}
+ else if(d!==true&&c.was){c.was=false;wkPaint()}}/* undone again: now it waits for the turn */
+/* a key cap stays with its brackets: "(Shift+S)" never breaks after "(" */
+const wkNw=h=>String(h).replace(/\((<kbd>[^<]*<\/kbd>(?:\s*<kbd>[^<]*<\/kbd>)*)\)/g,'<span class="vpw-nw">($1)</span>');
+function wkAct(st,c){try{return wkNw(typeof st.act==='function'?st.act(c):st.act||'')}catch(e){return''}}
+function wkText(st){try{return wkNw(typeof st.text==='function'?st.text():st.text||'')}catch(e){return''}}
+/* the step number: counted steps only; a step marked nc shares the number of the step before it ('next': after it) */
+function wkNum(L,i){const isC=x=>!!x&&!x.kind&&!x.nc;let counted=L.filter(isC),k=i;
+ if(!isC(L[i])){let d=L[i].nc==='next'?1:-1;while(k>=0&&k<L.length&&!isC(L[k]))k+=d;if(!isC(L[k])){k=i;while(k>=0&&k<L.length&&!isC(L[k]))k-=d}}
+ return[Math.max(1,counted.indexOf(L[k])+1),counted.length]}
+function wkPaint(){if(!W||!W.ctx)return;let st=W.steps[W.i],c=W.ctx,L=W.steps,n=L.filter(wkOk).indexOf(st)+1,last=st.kind==='end';
+ let chs=[...new Set(L.filter(s=>s.ch).map(s=>s.ch))],chNext=st.ch?L.slice(W.i+1).find(s=>s.ch&&s.ch!==st.ch&&wkOk(s)):null;
+ let [num,tot]=wkNum(L,W.i),act=st.done?wkAct(st,c):'',ok=c.ok||c.was,opt=c.opt=wkOpt(st);c.actHtml=act;
+ let h='<div class="vpw-head"><span class="vpw-k"><b>'+(st.ch?'Full':WK_NAMES[W.kind])+'</b>'+(st.ch?' · '+wkEsc(st.ch):'')+'</span>'+(st.kind?'':'<span class="vpw-n"'+(st.ch?' title="Chapter"':'')+'>'+(st.ch?(chs.indexOf(st.ch)+1)+' / '+chs.length:num+' / '+tot)+'</span>')+
+  '<button type="button" class="vpw-x" data-a="skip" title="Skip the walkthrough" aria-label="Skip the walkthrough">'+WK_SVG.x+'</button></div>'+
+  '<div class="vpw-prog"><i style="width:'+Math.round(100*W.i/Math.max(1,L.length-1))+'%"></i></div>'+
+  '<h3>'+wkEsc(st.title)+'</h3><div class="vpw-text">'+wkText(st)+'</div>'+
+  (st.kind==='intro'&&W.kind==='basic'?'<label class="vpw-start"><input type="checkbox" data-start'+(wkState().start===false?' checked':'')+'><span>Don’t show this when vPresenter opens</span></label>':'')+
+  (st.done?'<div class="vpw-do'+(ok?' ok':'')+'"><i class="vpw-dot"></i><span>'+(ok?'<em>✓ Done</em>':'<em>Your turn</em>'+act)+'</span></div>':'')+'<div class="vpw-foot">';
+ if(st.kind==='intro')h+=wkL('skip','Skip walkthrough')+'<span class="vpw-sp"></span><span class="vpw-btns">'+wkB('next','Start',1,'next');
+ else if(last&&W.kind==='basic')h+=wkB('back','Back',0,'back')+'<span class="vpw-sp"></span><span class="vpw-btns">'+wkB('finish','Not now')+wkB('full','Full Walkthrough',1,'next');
+ else if(last)h+=wkB('back','Back',0,'back')+'<span class="vpw-sp"></span><span class="vpw-btns">'+wkB('finish','Finish',1);
+ else h+=wkL('skip','Skip walkthrough')+(chNext?wkL('chapter','Skip chapter'):'')+'<span class="vpw-sp"></span><span class="vpw-btns">'+
+  (n>1?wkB('back','Back',0,'back'):'')+(st.done&&!ok&&!opt?wkB('next','Skip step',0):wkB('next','Next',1,'next'));
+ wkCard.innerHTML=h+'</span></div>';wkCard.style.width='';wkCard.classList.remove('vpw-narrow');wkLast.nat=0;wkCard.classList.toggle('center',!!st.kind);wkCard.classList.toggle('wide',!!st.wide);wkLast.card=null;
+ wkCard.dataset.step=W.kind+':'+W.i;wkCard.dataset.ok=ok?'1':''}
+function wkClick(e){let b=e.target.closest('[data-a]');if(!b||!W)return;let a=b.dataset.a,st=W.steps[W.i];W.hold=Date.now()+300;
+ if(a==='next')wkGo(W.i+1,1);
+ else if(a==='back')wkGo(W.i-1,-1);
+ else if(a==='chapter'){let j=W.steps.findIndex((s,k)=>k>W.i&&s.ch&&s.ch!==st.ch);wkGo(j<0?W.steps.length-1:j,1)}
+ else if(a==='skip'){let k=W.kind;wkStop('skipped');if(k==='basic')try{msg('The walkthrough is in the Walkthrough menu whenever you want it.')}catch(e){}}
+ else if(a==='finish'){let k=W.kind;wkStop('done');if(k==='basic')try{msg('The Full Walkthrough is in the Walkthrough menu whenever you want it.')}catch(e){}}
+ else if(a==='full'){wkStop('done');wkStart('full')}}
+function wkStop(result){if(!W)return;let k=W.kind;wkLeave();W=null;if(result)wkMark(k,result);
+ cancelAnimationFrame(wkRaf);wkRaf=0;clearInterval(wkTick);wkTick=0;document.documentElement.classList.remove('vpw-on');
+ let r=wkRoot;wkRoot=wkDim=wkBlock=wkRing=wkCard=null;if(r){r.classList.add('vpw-out');setTimeout(()=>r.remove(),260)}}
+/* the spotlight: rounded holes cut out of a full-window layer, even-odd (holes that overlap are merged first) */
+function wkMerge(boxes){let a=boxes.filter(Boolean).map(b=>({...b})),hit=(p,q)=>p.l<q.r&&q.l<p.r&&p.t<q.b&&q.t<p.b;
+ for(let again=true;again;){again=false;for(let i=0;i<a.length&&!again;i++)for(let j=i+1;j<a.length;j++)if(hit(a[i],a[j])){let p=a[i],q=a[j];a[i]={l:Math.min(p.l,q.l),t:Math.min(p.t,q.t),r:Math.max(p.r,q.r),b:Math.max(p.b,q.b)};a.splice(j,1);again=true;break}}
+ return a}
+function wkPath(holes){let w=innerWidth,h=innerHeight,p='M0 0H'+w+'V'+h+'H0Z';const f=v=>Math.round(v*10)/10;
+ for(const r of wkMerge(holes)){let x=r.l,y=r.t,W2=r.r-r.l,H2=r.b-r.t,c=Math.max(0,Math.min(9,W2/2,H2/2));
+  p+='M'+f(x+c)+' '+f(y)+'H'+f(x+W2-c)+'A'+f(c)+' '+f(c)+' 0 0 1 '+f(x+W2)+' '+f(y+c)+'V'+f(y+H2-c)+'A'+f(c)+' '+f(c)+' 0 0 1 '+f(x+W2-c)+' '+f(y+H2)+'H'+f(x+c)+'A'+f(c)+' '+f(c)+' 0 0 1 '+f(x)+' '+f(y+H2-c)+'V'+f(y+c)+'A'+f(c)+' '+f(c)+' 0 0 1 '+f(x+c)+' '+f(y)+'Z'}
+ return 'path(evenodd, "'+p+'")'}
+/* the window's own minimize / maximize / close (not the menu titles, which are .vpm-x too) */
+const wkWinBtns=()=>wkUnion([...document.querySelectorAll('.vpm-x:not(.vpm-title)')].filter(wkShown));
+function wkSet(el,prop,v){if(wkLast[prop+el.className.split(' ')[0]]===v)return;wkLast[prop+el.className.split(' ')[0]]=v;el.style[prop]=v}
+const wkPad=(b,p)=>b&&{l:Math.max(0,b.l-p),t:Math.max(0,b.t-p),r:Math.min(innerWidth,b.r+p),b:Math.min(innerHeight,b.b+p)};
+function wkFrame(){wkRaf=0;if(!W||!wkRoot)return;wkRaf=requestAnimationFrame(wkFrame);
+ let st=W.steps[W.i];if(!st)return;
+ let els=wkTargets(st),goal=els.length?wkPad(wkUnion(els),st.pad??6):null,mode;
+ let also=wkEls(st.also).filter(e=>!els.includes(e)).map(e=>wkPad(wkBox(e),2)).filter(Boolean);
+ if(st.kind)mode='center';else if(wkForeign(els.concat(wkEls(st.also))))mode='lift';else if(goal)mode='spot';else mode='free';
+ let cx=innerWidth/2,cy=innerHeight/2;
+ if(mode==='spot'){if(!wkCur)wkCur={l:cx,t:cy,r:cx,b:cy};for(const q of ['l','t','r','b']){let d=goal[q]-wkCur[q];wkCur[q]=Math.abs(d)<.4?goal[q]:wkCur[q]+d*.24}}
+ else if(mode==='center')wkCur={l:cx,t:cy,r:cx,b:cy};
+ let win=wkWinBtns();
+ wkSet(wkDim,'clipPath',mode==='spot'?wkPath([wkCur,...also]):'none');
+ wkDim.classList.toggle('off',mode==='lift'||mode==='free');
+ wkSet(wkBlock,'clipPath',wkPath(mode==='spot'?[goal,win,...also]:[win]));
+ wkBlock.classList.toggle('off',mode==='lift'||mode==='free');
+ wkRing.classList.toggle('off',mode!=='spot');
+ if(mode==='spot')wkSet(wkRing,'transform','translate('+Math.round(wkCur.l)+'px,'+Math.round(wkCur.t)+'px)'),wkSet(wkRing,'width',Math.round(wkCur.r-wkCur.l)+'px'),wkSet(wkRing,'height',Math.round(wkCur.b-wkCur.t)+'px');
+ /* the card keeps clear of the step's popups and of open menus (both sit above it) */
+ let aw=goal?wkEls(st.away).concat([...document.querySelectorAll('.vpm-layer .vpm-panel')].filter(wkShown)).map(wkBox).filter(Boolean):[];
+ wkPlace(st,mode,aw.length?aw.reduce((u,b)=>({l:Math.min(u.l,b.l),t:Math.min(u.t,b.t),r:Math.max(u.r,b.r),b:Math.max(u.b,b.b)}),goal):goal,aw,goal)}
+/* the card: beside the lit part (st.at first, then right, left, below, above), never over it when it fits */
+function wkPlace(st,mode,g,aw,goal){aw=aw||[];let W2=innerWidth,H2=innerHeight,m=12,gap=16,top0=44,x,y;
+ /* the sides are tried at the card's own width (wkLast.nat while it is narrowed) */
+ let cw=wkLast.nat||wkCard.offsetWidth,ch=wkCard.offsetHeight;
+ const clampX=v=>Math.max(m,Math.min(W2-cw-m,v)),clampY=v=>Math.max(top0,Math.min(H2-ch-m,v));
+ const narrow=w=>{if(w){if(!wkLast.nat)wkLast.nat=wkCard.offsetWidth;if(wkCard.style.width!==w+'px'){wkCard.style.width=w+'px';wkCard.classList.add('vpw-narrow')}cw=wkCard.offsetWidth;ch=wkCard.offsetHeight}
+  else if(wkLast.nat){wkCard.style.width='';wkCard.classList.remove('vpw-narrow');wkLast.nat=0;cw=wkCard.offsetWidth;ch=wkCard.offsetHeight}};
+ if(mode==='center'||(mode==='free'&&!g)){narrow(0);x=(W2-cw)/2;y=mode==='center'?(H2-ch)/2:H2-ch-40}
+ else if(mode==='lift'){narrow(0);x=m+4;y=H2-ch-m-4}
+ else{const side=()=>({right:[g.r+gap,clampY((g.t+g.b)/2-ch/2),g.r+gap+cw<=W2-m],left:[g.l-gap-cw,clampY((g.t+g.b)/2-ch/2),g.l-gap-cw>=m],
+   below:[clampX((g.l+g.r)/2-cw/2),g.b+gap,g.b+gap+ch<=H2-m],above:[clampX((g.l+g.r)/2-cw/2),g.t-gap-ch,g.t-gap-ch>=top0]});
+  let o=side(),pick=[st.at,'right','left','below','above'].filter(Boolean).find(s=>o[s][2]);
+  if(pick)narrow(0);
+  else{/* no room for the whole card: a narrower one (at least 300 px) beside the lit part, before going over it */
+   let ra=W2-m-(g.r+gap),la=g.l-gap-m,best=Math.floor(Math.max(ra,la));
+   if(best>=300){narrow(best);o=side();pick=ra>=la?'right':'left';o[pick][0]=pick==='right'?g.r+gap:g.l-gap-cw}else narrow(0)}
+  /* still no room: inside the lit part, in the corner the step names (default bottom right) */
+  let ins=st.inside||{c:'br'};
+  const corner=c=>[c[1]==='l'?clampX(g.l+14):clampX(g.r-cw-14),c[0]==='t'?clampY(g.t+(ins.y||14)):clampY(g.b-ch-14)],
+   covers=p=>aw.some(b=>p[0]<b.r&&p[0]+cw>b.l&&p[1]<b.b&&p[1]+ch>b.t);
+  /* over the lit part, the first corner that leaves its popups (a menu, a picker) uncovered */
+  if(pick){x=o[pick][0];y=o[pick][1]}else{let p=[ins.c,'bl','br','tl','tr'].map(corner).find(p=>!covers(p));
+   /* every corner covers a popup (one in the middle of the lit part): the free place nearest the lit part that covers least of it */
+   if(!p&&aw.length){const gb=goal||g,over=(a,b)=>Math.max(0,Math.min(a.r,b.r)-Math.max(a.l,b.l))*Math.max(0,Math.min(a.b,b.b)-Math.max(a.t,b.t));
+    const gx=(gb.l+gb.r)/2,gy=(gb.t+gb.b)/2;let best=1/0;
+    for(let yy=top0;yy<=H2-ch-m;yy+=24)for(let xx=m;xx<=W2-cw-m;xx+=24){let r={l:xx,t:yy,r:xx+cw,b:yy+ch};
+     let sc=aw.reduce((a,b)=>a+over(r,b),0)*1000+over(r,gb)+10*Math.hypot(xx+cw/2-gx,yy+ch/2-gy);if(sc<best){best=sc;p=[xx,yy]}}}
+   p=p||corner(ins.c);x=p[0];y=p[1]}}
+ let key=Math.round(x)+','+Math.round(y);if(wkLast.card===key)return;wkLast.card=key;wkCard.style.left=Math.round(x)+'px';wkCard.style.top=Math.round(y)+'px';
+ /* the first place is taken at once (it may start while the window is still hidden behind the splash), later ones glide */
+ if(wkCard.classList.contains('vpw-init')){let el=wkCard;requestAnimationFrame(()=>el.classList.remove('vpw-init'))}}
+addEventListener('resize',()=>{if(W)wkLast.card=null});
+
+/* ---------- start ---------- */
+window.vpWalkthrough={start:k=>wkStart(k==='full'?'full':'basic'),stop:()=>wkStop(null),
+ state:()=>({...wkState(),running:W?W.kind:null,step:W?W.i:-1,id:W?W.kind+':'+W.i:'',title:W&&W.steps[W.i]?W.steps[W.i].title:'',ok:!!(W&&W.ctx&&(W.ctx.ok||W.ctx.was)),
+  steps:W?W.steps.length:0,mode:wkRoot?(wkRing&&!wkRing.classList.contains('off')?'spot':wkDim&&wkDim.classList.contains('off')?'lift':'dim'):''})};
+let first=true;try{first=!sessionStorage.getItem(WK_RUN)}catch(e){}
+/* Basic starts at each start of the app (not after a reload) until it is finished, unless its welcome card's box is ticked */
+let ws0=wkState();if(first&&ws0.basic!=='done'&&ws0.start!==false)setTimeout(()=>{if(!W)wkStart('basic',true)},400);
+})();
 </script><!-- VP141 END --></body></html>

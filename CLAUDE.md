@@ -14,7 +14,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   commands (`lyrics.next/prev/first/last`) are caught earlier by `window.vpLyricKey` (window capture) so they work from any
   focused control, except in the song / lyrics editor (`#modal`), the keyboard window, MAP MODE and text-typing keys;
   layers state is `S.vjLayout` + `S.comp` (also saved per song in `settings.comp`), sent to Project Output as `vp-layers`.
-  SINGLE and LAYERS are exclusive. In LAYERS (`body.vp-layers-mode`) the layer grid (`#vpDeck`) replaces the loop grid in the
+  SINGLE and LAYERS are exclusive. Each start of the app opens in SINGLE (sessionStorage `vp-layout-start`: not after a
+  reload or the crash auto-reload); the composition is kept for LAYERS. The stage takes 40% of `.main`'s height until its
+  splitter is dragged (`S.panes.stageRatio` 0; a dragged size is a ratio of `.main`'s width, as before; `S.panes.v20` resets
+  it once). On a wide window the presets (`#lyricPresets`) are their own column, `#vpPresetsPanel` (`html.vpp-col`, class
+  `panel settings` for its look; `S.panes.presets` from `#split-presets`) after Lyrics Settings, while the stage side keeps
+  560 px; else they go back into Lyrics Settings (presets code, which wraps `applyPaneSizes`). In LAYERS (`body.vp-layers-mode`) the layer grid (`#vpDeck`) replaces the loop grid in the
   VJ panel, `.main` spans the full width so that panel runs along the bottom from the left edge to the lyrics (which keep
   their bottom-right place), and playlist / settings / stage sit above it. The main script sizes the stage from `.main`'s
   own box, so `.main` must keep a real box (no `display: contents`). A lyric linked to a whole column stores
@@ -40,7 +45,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   replace `window.vpConfirm` (the 1.4.1 box used by loops, layers and the keyboard editor). VPresenter Library
   (`window.vpLibrary`): `S.playlists` + `S.playlistId`; the open playlist stays in `S.songs` / localStorage, the
   others are in IndexedDB `VPresenterLibrary` (store `playlists`); `window.vpLibraryUses(id)` keeps loops used by a
-  closed playlist from being deleted. `.vplibrary` = magic `VPLIB001` + uint32 LE manifest length + JSON + media blobs.
+  closed playlist from being deleted. A new library is empty: the open playlist is then a stand-in (`auto` in its meta:
+  not listed by `vpLibrary.list()` / the managers / Wireless Control, no folder, its name not counted, dropped by
+  `vlibSwitch` when another opens; a song (the render wrapper) or a name (`vlibRename`) makes it real); deleting the last
+  playlist makes a new stand-in. `.vplibrary` = magic `VPLIB001` + uint32 LE manifest length + JSON + media blobs.
   Song files: `settings.layout` / `settings.preset` in .vpsong, `lyricsSettings.preset` / `.animation` in .vplyrics
   (still format version 1). Chroma Output is back: `?chroma=1` (`isChromaWindow`), fed over BroadcastChannel
   `vpresenter-13test-chroma-output` (`chromaBus` also publishes to the overlay); colour in `S.chromaColor`.
@@ -64,7 +72,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `.vpc` is streamed: `loadVJMedia` returns a header-only stand-in (`__vpRemote`, answers `slice()`), the worker fetches the
   frames with Range requests and starts on the first ones, finished downloads come back and are kept (768 MB LRU), and the
   page's `requestAnimationFrame` paces the worker (`paced`, `{tick:1}`) instead of its timer; `VPCLoop.stats` counts it.
-  File manager: `#vpFiles` (`html.vpf-on` above 1100 px wide), state in localStorage `vp-files-2.0` (also `view`, `open`,
+  File manager: `#vpFiles` (`html.vpf-on` above 1100 px wide; half the window high while `vpfState.h` is 0, LIST unless
+  `view` says `icons`), state in localStorage `vp-files-2.0` (also `view`, `open`,
   `sort` per side for the LIST view, whose rows carry `depth`: folders open in place). Its DESKTOP side starts on This PC
   (`'::pc'`, `VPF_PC`): the Desktop folder (`desk`), then every drive (`drive`: fixed / external / removable / cd / ram);
   those items are never renamed, deleted or dragged, and Up from a drive or the Desktop goes back to `'::pc'`. Its PROJECT
@@ -109,7 +118,7 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   something would be cut off.
   Playlist Manager (file `pm`): the start screen. At each start of the app (not after a reload or the crash auto-reload:
   sessionStorage `vp-pm-shown`) a fixed window in the middle (`#vpPM` > `.vppm-win`, z-index 4 under the title bar,
-  `html.vp-pm-on`; the rest of `.app` is `inert`) lists every playlist (`vlibAll`); the starting guide waits behind it.
+  `html.vp-pm-on`; the rest of `.app` is `inert`) lists every playlist (`vlibAll`); the Basic Walkthrough starts on top of it (each start until it is finished).
   Only IMPORT…, NEW PLAYLIST and OPEN are buttons; Open / Rename / Duplicate / Save / Delete are on the right-click menu
   (`vpMenu`) and keys (Enter, F2, Ctrl+D, Ctrl+S, Delete). Its keys come first (`pmKey`, window capture): every key but
   typing stops there, and `vpLyricKey`, `vpFilesKey` and `vpKeyDispatch` do nothing while it is open, except the
@@ -123,12 +132,31 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   the `outputSettingsChanged` wrapper (library code), and `vlibSwitch` applies the other's (`vlibApplyShape`). Change the
   size only through `outputSettingsChanged` (Output Settings and the Screen Output menu do). `.vplibrary` files carry them
   in `playlist`; playlists from before take the size in use (`vlibShape`).
-- `electron/main.cjs` — desktop shell: splash window, maximized main window, and the
+  Walkthrough (file `walk`): the Walkthrough menu (between Show and Help: Basic / Full) and `window.vpWalkthrough`
+  (`start('basic'|'full')`, `stop()`, `state()`: `running`, `step`, `title`, `ok`, `mode` spot / lift / dim). Steps are lists
+  in `wkBasic` / `wkFull` (Full's carry a chapter, `ch`): `t` the part to light (selector, element, list or function), `done(ctx)`
+  for a "Your turn" step (true moves on, `'back'` goes back), `when` (skipped when false), `enter` / `keep` / `leave` (menu steps
+  open their menu with `inMenu(id)`, or light the menu title until it is open with `viaMenu(id, ...labels)`), `nc` (not counted:
+  shares the number of the counted step before it, `'next'` the one after), `also` (more holes in the dim and guard, not
+  ringed), `away` (popups the card keeps clear of; open menu bar menus always count), `opt()` (Next instead of Skip step).
+  The saves are counted by wrappers on `exportSong` / `exportLyrics` / `vlibExport` (`wkCalls`). The card goes beside the lit
+  part, narrower (down to 300 px) if it must, else in a corner of it that covers no popup, else the free place nearest it.
+  Its classes all start with `vpw-`: a bare common name picks up the app's own rules (a button class `main` got `.main`'s
+  flex column). `#vpWalk` is not positioned: dim 99990, click guard 99991 (a `clip-path` hole over the lit part and the
+  window buttons; it refuses drops too), card 99992, all under the menus (100000), the ring 100001 over them; messages
+  (`.toast`) 99991; a visible dialog that is not the lit part (`wkForeign`) lifts the dim and guard. The card never takes the focus.
+  Saved in localStorage `vp-walk-2.0` (`basic` / `full`: `done` or `skipped`; `start:false` from the welcome card's "Don't
+  show this when vPresenter opens"); Basic starts by itself at each start of the app (once per run: sessionStorage
+  `vp-walk-shown`) until `basic` is `done`, unless `start` is false. Basic's "Your files" step (only while the file manager
+  is shown) comes before the loop, which is then dragged from the file manager. Tests set `vp-walk-2.0` to
+  `{basic:'test',full:'test',start:false}` (run.mjs, batch O, `.dev/dev.mjs`) so it never covers the app.
+- `electron/main.cjs` — desktop shell: splash window (7 s, `SPLASH_MS`; `--vp-splash-ms=N`; the main window loads hidden
+  behind it at its final size and is maximized and shown after it), maximized main window, and the
   allowed pop-out windows (`?output=1` Project Output, `?output=1&vj=1` VJ Loop Output, `?chroma=1` Chroma Output; with
   `screen=1` only right after `vp:screen-send`, as a Screen Output: see `electron/screens.cjs`).
   All other popups are denied.
   Also: only one VPresenter at a time (single-instance lock, plus a startup check that refuses to open while an older
-  `VPresenter 1.x.exe` without the lock is running), auto-reload of a crashed window (main and output share one renderer process),
+  `VPresenter 1.x.exe` without the lock is running; 2.x names do not count, so a test copy starts beside the installed one), auto-reload of a crashed window (main and output share one renderer process),
   covered windows keep drawing (`CalculateNativeWinOcclusion` off, so OBS capture of a covered Project Output does not freeze),
   drawing on the faster of two graphics chips (`force_high_performance_gpu`, unless `gpu.json` in the profile says
   `{"gpu":"saving"}` or `--vp-gpu=saving`; `vp:gpu` / `vp:gpu-set`, the Settings item shows only with two chips),
@@ -209,11 +237,14 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - `electron/preload.cjs` — `window.vpDesktop` bridge for the main window (overlay publish/status, text file, copy to
   clipboard, Project Output capture id for the operator's preview, Project Output fullscreen, window buttons, perf;
   2.0: `codecOpen`, `pathFor`, `readFile`, `web`, `files`, `control`, `gpu`, `setGpu`, `screens`, `update`).
-- `electron/splash.html` — splash screen.
+- `electron/splash.html` — splash screen (960 × 375): the pictures `assets/splash/1-9.webp` (1920 × 750, from the brand
+  kit's `2.0 Splash` zip; they share the same blue panel) in a random order, a new one fading in every 2 s, and a 7 s
+  loading bar whose lines name what really starts (live checks on this PC: graphics chip, DXT1 for .vpc loops, H.264 /
+  H.265 decoding; the shell sends `vpSplashInfo`: library songs, chip, Lyrics Output port, screens; the playlist from
+  localStorage, read only).
 - `assets/library/*.vplyrics` + `assets/library-index.js` — bundled lyrics library, imported from DHN Prompter.
   The app's search uses a third copy embedded in `index.html` (`window.VPRESENTER_LIBRARY`); all three must match.
   Refresh with the scripts in `tools/dhn-library` (see its README) — never hand-edit the embedded copy.
-- `assets/guide/1-10.webp` — starting-guide slides.
 - `.github/workflows/` — Windows build and GitHub Pages.
 - `tools/break-test` — scripted event-scenario tests (`node tools/break-test/run.mjs`); report in `BREAK-TEST-1.4.md`.
   The overlay checks load it in headless Microsoft Edge (as OBS would), so they need Edge installed.
@@ -233,6 +264,7 @@ Anything that changes songs, loops or settings while testing must run with its o
 Use real lines from the bundled library for test text, never invented lyrics.
 Test launches must not open on the user's primary screen or take focus: `run.mjs` loads
 `tools/break-test/second-screen.cjs` with `electron -r <full path>` (a bare relative path does not load).
+It also passes `--vp-splash-ms=0`, so a test start does not wait out the 7 s splash.
 It also stops message boxes from showing (they are logged to `bt-dialogs.json` in the test profile).
 Test launches also use their own overlay port (`--vp-overlay-port`, 7391+), never the default 7350, and pass
 `--vp-text-dir` inside the test profile so Lyrics Output's OBS text file never lands in the user's Documents.
@@ -249,13 +281,13 @@ Tests run the source folder, not the packaged build (`dist/win-unpacked`): `seco
 ## Versioning
 Version strings to bump for a release: `package.json` (`version`, `build.productName`, `build.nsis.shortcutName`)
 and `package-lock.json` (use `npm version X.Y.Z --no-git-tag-version`); `index.html` (`<title>`, `.brand`,
-`#vpGuide` aria-label, `VP_VERSION`, changelog at the top of the main script); `electron/splash.html`;
+`VP_VERSION`, changelog at the top of the main script); `electron/splash.html`;
 `.github/workflows/build-windows.yml` (branch, workflow and artifact names; the tag, release title and installer name
-follow package.json's version). The splash image `assets/splash.png` has the
-version number in the picture; a new one comes from the brand kit (`D:\MCGI\VPRESENTER\BRAND KIT`).
+follow package.json's version). The splash pictures `assets/splash/*.webp` have the
+version number in the picture; new ones come from the brand kit (`D:\MCGI\VPRESENTER\BRAND KIT`).
 Branches are per version (`vpresenter-1.3`, `vpresenter-1.4`, `vpresenter-2.0`).
 
-Do NOT rename the storage keys when bumping (localStorage `vp-html-1.3-v1`, `vp-guide-seen-1.3`, `vp-files-2.0`,
+Do NOT rename the storage keys when bumping (localStorage `vp-html-1.3-v1`, `vp-guide-seen-1.3`, `vp-files-2.0`, `vp-pm-2.0`, `vp-walk-2.0`,
 IndexedDB name, BroadcastChannels): users would lose their songs, loops and settings on upgrade.
 
 Pushing to the version branch triggers the release workflow, which publishes a GitHub Release.

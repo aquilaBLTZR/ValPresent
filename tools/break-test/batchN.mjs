@@ -28,7 +28,7 @@ const VK = { ArrowRight: [39, 'ArrowRight'], ArrowLeft: [37, 'ArrowLeft'], Arrow
 const press = async (m, k, mods = 0) => { const [vk, code] = VK[k]; await m.call('Input.dispatchKeyEvent', { type: k === 'Enter' ? 'keyDown' : 'rawKeyDown', key: k, code, windowsVirtualKeyCode: vk, modifiers: mods, ...(k === 'Enter' ? { text: '\r', unmodifiedText: '\r' } : {}) }); await m.call('Input.dispatchKeyEvent', { type: 'keyUp', key: k, code, windowsVirtualKeyCode: vk, modifiers: mods }); };
 const typeText = (m, t) => m.call('Input.insertText', { text: t });
 const ST = `JSON.stringify((()=>{let s=vpPlaylistManager.state(),g=document.getElementById('vpGuide');return {...s,pmOn:document.documentElement.classList.contains('vp-pm-on'),
-  guideOn:document.documentElement.classList.contains('vp-guide-on'),guideShown:!!g&&getComputedStyle(g).display!=='none',cur:S.playlistId,curName:(S.playlists.find(p=>p.id===S.playlistId)||{}).name,
+  guideOn:document.documentElement.classList.contains('vp-guide-on'),guideShown:!!g&&getComputedStyle(g).display!=='none',guideEl:!!g,layout:S.vjLayout,walk:vpWalkthrough.state().running,cur:S.playlistId,curName:(S.playlists.find(p=>p.id===S.playlistId)||{}).name,
   names:s.shown.map(id=>(S.playlists.find(p=>p.id===id)||{}).name),songs:S.songs.map(x=>x.name),live:S.live,inert:!!document.querySelector('.app>main.main[inert]'),focus:document.activeElement?.closest?.('[data-id]')?.dataset.id||document.activeElement?.className||''}})())`;
 const st = async m => JSON.parse(await m.ev(ST));
 const nameOf = (s, id) => s.names[s.shown.indexOf(id)];
@@ -39,25 +39,36 @@ let m = await launch();
 const logs = [];
 const keepLogs = () => logs.push(...m.logs);
 
-// N1 a fresh start: the Playlist Manager is the first thing shown, a fixed window in the middle over the dimmed app
+// N1 a fresh start: the Playlist Manager is the first thing shown, a fixed window in the middle over the dimmed app, and the
+// Basic Walkthrough starts on top of it (its welcome card, with an unticked "Don't show this when vPresenter opens"); 1.3's starting
+// guide is gone (the walkthrough replaces it)
 {
+  await sleep(800);
   const s = await st(m);
+  const w = JSON.parse(await m.ev('JSON.stringify(vpWalkthrough.state())'));
+  const welcome = await m.ev(`document.querySelector('#vpWalk .vpw-card h3')?.textContent||''`);
+  const box = await m.ev(`(()=>{let i=document.querySelector('#vpWalk .vpw-start input[data-start]');return !!i&&!i.checked})()`);
+  // 2.0: a new library is empty: nothing listed, its message, OPEN off, no name next to PLAYLIST
+  const empty = JSON.parse(await m.ev(`JSON.stringify({n:vpLibrary.list().length,none:document.querySelector('#vpPM .vppm-none')?.textContent||'',noneShown:!document.querySelector('#vpPM .vppm-none')?.hidden,open:!!document.querySelector('#vpPM [data-a=open]')?.disabled,side:document.querySelector('.vlib-name')?.textContent,count:document.querySelector('#vpPM .vppm-count')?.textContent})`));
+  // Skip walkthrough, with a real click on the card (its message, where to find it again, is not part of the manager check)
+  await m.clickSel('#vpWalk .vpw-card .vpw-foot [data-a=skip]'); await sleep(600);
+  const w2 = JSON.parse(await m.ev('JSON.stringify(vpWalkthrough.state())')), gone = await m.ev(`!document.getElementById('vpWalk')&&!document.documentElement.classList.contains('vpw-on')`);
   const g = JSON.parse(await m.ev(`JSON.stringify((()=>{let w=document.querySelector('.vppm-win').getBoundingClientRect(),b=document.getElementById('vpPM').getBoundingClientRect(),hd=document.querySelector('.app-header').getBoundingClientRect().bottom,through=new Set();
-    for(let x=4;x<innerWidth;x+=30)for(let y=hd+4;y<innerHeight;y+=30){if(x>w.left&&x<w.right&&y>w.top&&y<w.bottom)continue;let el=document.elementFromPoint(x,y);if(el&&el.id!=='vpPM')through.add(el.id||el.className||el.tagName)}
+    for(let x=4;x<innerWidth;x+=30)for(let y=hd+4;y<innerHeight;y+=30){if(x>w.left&&x<w.right&&y>w.top&&y<w.bottom)continue;let el=document.elementFromPoint(x,y);if(el&&el.id!=='vpPM'&&!el.closest('.toast'))through.add(el.id||el.className||el.tagName)}
     let hit=document.elementFromPoint(innerWidth-20,Math.round(hd/2));
     return {l:Math.round(w.left-b.left),r:Math.round(b.right-w.right),t:Math.round(w.top-b.top),bo:Math.round(b.bottom-w.bottom),w:Math.round(w.width),h:Math.round(w.height),top:Math.round(b.top),hd:Math.round(hd),through:[...through],titleBar:!!hit&&!!hit.closest('.app-header'),
       buttons:[...document.querySelectorAll('#vpPM .vppm-foot button.action')].map(x=>x.textContent.trim()),resize:getComputedStyle(document.querySelector('.vppm-win')).resize}})())`));
   const ok = s.open && s.pmOn && s.inert && Math.abs(g.l - g.r) <= 2 && Math.abs(g.t - g.bo) <= 2 && g.top === g.hd && !g.through.length && g.titleBar && g.resize === 'none' &&
-    JSON.stringify(g.buttons) === JSON.stringify(['IMPORT…', 'NEW PLAYLIST', 'OPEN']) && s.guideOn && !s.guideShown && s.focus === s.cur;
-  rec('N1', 'First start: the Playlist Manager is shown first, a fixed window in the middle over the dimmed (inert) app, under the title bar; only IMPORT / NEW PLAYLIST / OPEN; the starting guide waits behind it; the open playlist is selected', ok, JSON.stringify({ s, g }));
+    JSON.stringify(g.buttons) === JSON.stringify(['IMPORT…', 'NEW PLAYLIST', 'OPEN']) && !s.guideOn && !s.guideEl && box && empty.n === 0 && !s.shown.length && empty.noneShown && /^No playlists yet/.test(empty.none) && empty.open && empty.side === '' && empty.count === '0 playlists' &&
+    w.running === 'basic' && w.step === 0 && welcome === 'Welcome to vPresenter' && w2.basic === 'skipped' && !w2.running && gone;
+  rec('N1', 'First start: the Playlist Manager is shown first, a fixed window in the middle over the dimmed (inert) app, under the title bar; only IMPORT / NEW PLAYLIST / OPEN; the library is empty ("No playlists yet", 0 playlists, OPEN off, no name next to PLAYLIST); the Basic Walkthrough starts on top of it (welcome card, "Don\'t show this when vPresenter opens" unticked) and Skip walkthrough ends it (saved as skipped); the old 1.3 starting guide is gone', ok, JSON.stringify({ s, g, w: { running: w.running, step: w.step, welcome }, box, empty, w2: { basic: w2.basic, running: w2.running }, gone }));
 }
-// N2 closing it (Esc) goes back to the open playlist; then the starting guide shows (one Esc closes only the manager)
+// N2 closing it (Esc) goes back to the open playlist; neither the walkthrough nor the old starting guide comes up afterwards
 {
-  await press(m, 'Escape'); await sleep(400);
+  await press(m, 'Escape'); await sleep(700);
   const s = await st(m);
-  await press(m, 'Escape'); await sleep(700); // now the guide's own Esc (finish)
-  const seen = await m.ev(`localStorage.getItem('vp-guide-seen-1.3')`);
-  rec('N2', 'Esc closes the manager (back to the open playlist, the app no longer inert), then the waiting starting guide shows; the next Esc finishes the guide', !s.open && !s.pmOn && !s.inert && s.guideShown && seen === '1', JSON.stringify({ s, seen }));
+  const w = JSON.parse(await m.ev('JSON.stringify(vpWalkthrough.state())')), root = await m.ev(`!!document.getElementById('vpWalk')`);
+  rec('N2', 'Esc closes the manager (back to the open playlist, the app no longer inert); no walkthrough and no starting guide come up afterwards', !s.open && !s.pmOn && !s.inert && !s.guideShown && !w.running && !root, JSON.stringify({ s, w: w.running, root }));
 }
 // three playlists with songs from the library: N Sunday Service (open), N Midweek Service, N Thanksgiving Service
 const titles = JSON.parse(await m.ev(`JSON.stringify(libraryEntries.filter(e=>e.lines.length>8&&!/LAHAT NG BAGAY|DOXOLOGIA/i.test(e.title)).slice(20,23).map(e=>e.title))`));
@@ -278,9 +289,11 @@ await m.ev(`vpPlaylistManager.open();1`); await sleep(500);
     r.tab === 'N Vertical LED' && path.normalize(r.base) === path.join(PROJ, 'N Vertical LED') && r.items.includes('N Order of Service.txt') && r.dir === 'N Vertical LED' && !onDisk.old && onDisk.now &&
     /Its folder of files \(N Sunday Service\) stays in the Project folder/.test(ask), JSON.stringify({ r, onDisk, ask }));
 }
-// N18 a reload and a renderer crash (the app reloads itself) do not bring the manager back; only a new start does
+// N18 a reload and a renderer crash (the app reloads itself) do not bring the manager back; only a new start does. The VJ
+// layout stays LAYERS through a reload and a crash; a new start opens in SINGLE. Basic was skipped, not finished, so the new
+// start brings it back; ticking "Don't show this when vPresenter opens" is saved
 {
-  await m.ev(`vpPlaylistManager.close();1`); await sleep(300);
+  await m.ev(`vpPlaylistManager.close();vpLayers.setLayout('layers');1`); await sleep(300);
   const cur = (await st(m)).cur;
   await m.ev(`setTimeout(()=>location.reload(),30);1`); keepLogs(); m.close(); await sleep(3500);
   m = await connect(isMain, CDP); await setup(m);
@@ -290,17 +303,44 @@ await m.ev(`vpPlaylistManager.open();1`); await sleep(500);
   const afterCrash = await st(m);
   await sleep(2500); keepLogs(); m.close(); quit(); await sleep(1500);
   m = await launch();
+  await sleep(800);
   const afterStart = await st(m);
+  await m.clickSel('#vpWalk .vpw-start input[data-start]'); await sleep(200);
+  const optOut = await m.ev(`vpWalkthrough.state().start===false`);
+  await m.clickSel('#vpWalk .vpw-card .vpw-foot [data-a=skip]'); await sleep(600);
   const keptFiles = JSON.parse(await m.ev(`JSON.stringify({tab:document.querySelector('#vpFiles .vpf-tabs [data-root=project]')?.textContent,base:vpFiles.pane('project').base})`));
   const keptShape = await m.ev(`S.resolution.preset+'/'+(S.playlists.find(p=>p.id===S.playlistId)||{}).res?.preset+'/'+(S.playlists.find(p=>p.id==='${ids.a}')||{}).res?.preset`);
-  rec('N18', 'A reload or a renderer crash (automatic reload) goes straight back to the playlist; closing and opening vPresenter shows the manager again, with the last opened playlist selected and CURRENT (and its own aspect ratio and folder)',
-    !afterReload.open && !afterCrash.open && afterCrash.cur === cur && afterStart.open && afterStart.cur === cur && afterStart.sel === cur && afterStart.focus === cur && !afterStart.guideOn && keptShape === 'port/port/square' && keptFiles.tab === 'N Vertical LED' && path.normalize(keptFiles.base) === path.join(PROFILE, 'fm-project', 'N Vertical LED'), JSON.stringify({ keptShape, keptFiles, afterReload: afterReload.open, afterCrash: [afterCrash.open, afterCrash.cur], afterStart, cur }));
+  rec('N18', 'A reload or a renderer crash (automatic reload) goes straight back to the playlist; closing and opening vPresenter shows the manager again, with the last opened playlist selected and CURRENT (and its own aspect ratio and folder); LAYERS stays through the reload and the crash, a new start opens in SINGLE; the new start brings back the skipped Basic Walkthrough and its "Don\'t show" box is saved',
+    !afterReload.open && !afterCrash.open && afterCrash.cur === cur && afterReload.layout === 'layers' && afterCrash.layout === 'layers' && afterStart.layout === 'single' && afterStart.walk === 'basic' && optOut && afterStart.open && afterStart.cur === cur && afterStart.sel === cur && afterStart.focus === cur && !afterStart.guideOn && keptShape === 'port/port/square' && keptFiles.tab === 'N Vertical LED' && path.normalize(keptFiles.base) === path.join(PROFILE, 'fm-project', 'N Vertical LED'), JSON.stringify({ keptShape, keptFiles, afterReload: [afterReload.open, afterReload.layout], afterCrash: [afterCrash.open, afterCrash.cur, afterCrash.layout], optOut, afterStart, cur }));
 }
-// N19 no script errors
+// N19 the layout on a 1920 × 1080 screen: Playlist, Lyrics Settings and Presets side by side on top, the file manager under
+// them (half the window, LIST), the preview 40% of the right side and the VJ loops and lyrics 60%; LAYERS keeps the three
+// columns (the stage after Presets); on a narrow window the presets go back into Lyrics Settings
+{
+  const G = `JSON.stringify((()=>{let r=s=>{let e=document.querySelector(s);if(!e)return null;let b=e.getBoundingClientRect();return {l:Math.round(b.left),r:Math.round(b.right),t:Math.round(b.top),h:Math.round(b.height)}};
+    return {col:document.documentElement.classList.contains('vpp-col'),inPanel:!!document.querySelector('#vpPresetsPanel #lyricPresets'),inSettings:!!document.querySelector('aside.settings:not(#vpPresetsPanel) #lyricPresets'),
+      side:r('aside.sidebar'),set:r('aside.settings:not(#vpPresetsPanel)'),pre:r('#vpPresetsPanel'),main:r('main.main'),stage:r('main.main>section.stage'),lower:r('main.main>section.lower'),files:r('#vpFiles'),
+      list:!!document.querySelector('#vpFiles .vpf-pane[data-root=desktop] .vpf-list.rows'),ih:innerHeight}})())`;
+  await m.ev(`vpLayers.setLayout('single');1`);
+  await m.call('Emulation.setDeviceMetricsOverride', { width: 1920, height: 1032, deviceScaleFactor: 1, mobile: false }); await sleep(1000);
+  const a = JSON.parse(await m.ev(G));
+  await m.ev(`vpLayers.setLayout('layers');1`); await sleep(800);
+  const L = JSON.parse(await m.ev(G));
+  await m.ev(`vpLayers.setLayout('single');1`);
+  await m.call('Emulation.setDeviceMetricsOverride', { width: 1120, height: 900, deviceScaleFactor: 1, mobile: false }); await sleep(1000);
+  const n = JSON.parse(await m.ev(G));
+  await m.call('Emulation.clearDeviceMetricsOverride', {}); await sleep(700);
+  const three = x => !!(x.side && x.set && x.pre && x.side.r < x.set.l && x.set.r < x.pre.l && x.pre.t === x.set.t);
+  const share = a.stage.h / a.main.h, low = a.lower.h / a.main.h;
+  const ok = a.col && a.inPanel && three(a) && a.pre.r < a.main.l && a.files.l === a.side.l && Math.abs(a.files.r - a.pre.r) <= 2 && Math.abs(a.files.h - a.ih / 2) <= 4 && a.list &&
+    share > 0.35 && share < 0.42 && low > 0.56 && low < 0.63 && L.col && L.inPanel && three(L) && L.stage.l > L.pre.r && !n.col && n.inSettings && !(n.pre && n.pre.h);
+  rec('N19', 'At 1920 × 1080: Playlist, Lyrics Settings and Presets are three columns on top, the file manager under them is half the window high and in LIST, the preview takes 40% of the right side and the VJ loops and lyrics 60%; LAYERS keeps the three columns (its stage after Presets); a narrow window puts the presets back into Lyrics Settings', ok, JSON.stringify({ a, L, n, share: +share.toFixed(3), low: +low.toFixed(3) }));
+}
+// N20 no script errors
 {
   keepLogs();
   const errs = logs.filter(l => /^EXC|^error/.test(l) && !/favicon|net::ERR/.test(l));
-  rec('N19', 'No script errors', errs.length === 0, errs.join(' | ').slice(0, 600));
+  rec('N20', 'No script errors', errs.length === 0, errs.join(' | ').slice(0, 600));
 }
 m.close(); quit(); await sleep(1000);
 fs.rmSync(PROFILE, { recursive: true, force: true });

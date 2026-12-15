@@ -33,7 +33,7 @@ async function waitFor(fn, ms) { const t0 = Date.now(); let v; while (Date.now()
 
 fs.rmSync(PROFILE, { recursive: true, force: true });
 let m = await launch();
-await m.ev("localStorage.setItem('vp-guide-seen-1.3','1');setTimeout(()=>location.reload(),50);1"); m.close(); await sleep(3500);
+await m.ev("localStorage.setItem('vp-walk-2.0',JSON.stringify({basic:'test',full:'test',start:false}));setTimeout(()=>location.reload(),50);1"); m.close(); await sleep(3500);
 m = await connect(isMain, CDP); await setup(m);
 await m.ev(`__bt.load(${JSON.stringify(SONGS)})`); await m.ev('document.activeElement?.blur?.()');
 const keepLogs = [];

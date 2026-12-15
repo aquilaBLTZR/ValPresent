@@ -21,8 +21,10 @@ await ev(`(async()=>{for(const [c,n] of [['#1d4ed8','Blue.mp4'],['#b91c1c','Red.
 m.logs.length=0;await sleep(400);
 const toast=()=>ev(`document.getElementById('toast').textContent`);
 /* test files in the file manager's Desktop folder (inside the test profile) */
+/* the PROJECT side is the open playlist's own folder (2.0; an empty library has none): a real playlist open, then its folder */
+await ev(`(async()=>{if(!vpLibrary.list().some(p=>p.open))await vlibAdd('File Tests');await new Promise(r=>setTimeout(r,900));return 1})()`);
 const roots=await ev(`window.vpDesktop.files.roots()`);
-const DESK=roots.desktopDir||roots.desktop,PROJ=roots.project,inProfile=p=>/bt-profile|break-test/i.test(p);
+const DESK=roots.desktopDir||roots.desktop,PROJ=(await ev(`vpFiles.roots().project`))||roots.project,inProfile=p=>/bt-profile|break-test/i.test(p);
 if(!inProfile(DESK)||!inProfile(PROJ)){rec('K0','File manager folders are in the test profile',false,DESK+' | '+PROJ);saveResults('resK.json');process.exit(1)}
 const mkfile=async(color,file)=>{const b64=await ev(`(async()=>{let b=await __mkvid(${JSON.stringify(color)},1200);let a=new Uint8Array(await b.arrayBuffer()),s='';for(let i=0;i<a.length;i+=32768)s+=String.fromCharCode(...a.subarray(i,i+32768));return btoa(s)})()`);fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,Buffer.from(b64,'base64'))};
 await mkfile('#15803d',path.join(DESK,'Test Loop A.mp4'));await mkfile('#7c3aed',path.join(DESK,'Loops 2026','Test Loop B.mp4'));
@@ -86,6 +88,8 @@ const drop=async(sel,files)=>{const r=await ev(`(()=>{let e=document.querySelect
  await sleep(1500)}
 
 /* ---------- K12-K19 file manager ---------- */
+/* written for the icon view (LIST, the default since 2.0, is batch L's and N19's): both sides switch to ICONS first */
+await ev(`(()=>{for(const r of ['desktop','project']){let P=vpFiles.pane(r);if(P&&typeof vpfSetZoom==='function')vpfSetZoom(P,'m')}return 1})()`);await sleep(600);
 {const names=r=>ev(`[...document.querySelectorAll('#vpFiles .vpf-pane[data-root=${r}] .vpf-item')].map(e=>e.querySelector('.vpf-name,.vpf-rename')?.value||e.textContent)`);
  const key=async(k,mods=0)=>{await m.key(k,mods);await sleep(250)};
  const focusList=r=>ev(`document.querySelector('#vpFiles .vpf-pane[data-root=${r}] .vpf-list').focus();1`);
