@@ -9,7 +9,7 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     publish: message => ipcRenderer.send("overlay:publish", message),
     status: () => ipcRenderer.invoke("overlay:status"),
     setLan: on => ipcRenderer.invoke("overlay:set-lan", on === true),
-    // OBS text file (Documents\vPresenter\vPresenter Lyrics.txt) on / off, and show it in Explorer.
+    // OBS text file (C:\Users\<name>\vPresenter\vPresenter Lyrics.txt) on / off, and show it in Explorer.
     setTextFile: on => ipcRenderer.invoke("overlay:set-text-file", on === true),
     showTextFile: () => ipcRenderer.invoke("vp:show-text-file"),
     onStatus: callback => { ipcRenderer.on("overlay:status", (event, status) => callback(status)); }
@@ -47,7 +47,7 @@ contextBridge.exposeInMainWorld("vpDesktop", {
       });
     }
   },
-  // File manager (2.0, electron/files.cjs): Desktop and Documents\vPresenter\Project.
+  // File manager (2.0, electron/files.cjs): Desktop and C:\Users\<name>\vPresenter\Project.
   files: {
     roots: () => ipcRenderer.invoke("vp:fm-roots"),
     // the open playlist's own folder in the Project folder (made when make; renamed from old)

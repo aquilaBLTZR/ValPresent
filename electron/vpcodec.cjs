@@ -2,14 +2,15 @@
 // therefore does not slow the main window or the output windows, and it keeps going when the converter is closed:
 // CLOSE only hides the window. Each video is written while it converts, into a "vpcodecs" folder next to the video
 // (like DaVinci Resolve's proxy files), first as "<name>.vpc.part", renamed to "<name>.vpc" when it is complete.
-// If that folder cannot be written (a read-only drive), the file goes to Documents\vPresenter\vpcodecs instead.
+// If that folder cannot be written (a read-only drive, or a folder Windows Security's Controlled folder access guards:
+// Desktop, Documents, Pictures, Videos, Music), the file goes to C:\Users\<name>\vPresenter\vpcodecs instead.
 // The converter page is the one built into index.html (VPCODEC_SRC); the main window sends it when VPCodec opens.
 const { BrowserWindow, ipcMain, shell, app } = require("electron");
 const fs = require("node:fs");
 const fsp = fs.promises;
 const path = require("node:path");
 
-function createCodec({ getMainWindow, icon, preload, documentsDir }) {
+function createCodec({ getMainWindow, icon, preload, fallbackDir }) {
   let win = null;
   let quitting = false;
   let seq = 0;
@@ -64,16 +65,20 @@ function createCodec({ getMainWindow, icon, preload, documentsDir }) {
     win.loadURL("data:text/html;charset=utf-8;base64," + Buffer.from(String(html || ""), "utf8").toString("base64"));
   }
 
+  // The .part file is opened here: a folder can pass an access check and still refuse the write (Controlled folder
+  // access answers only when a file is written), so the spare folder is used whenever opening it next to the video fails.
   async function outFolder(src) {
+    const name = path.basename(src, path.extname(src)) + ".vpc";
     const local = path.join(path.dirname(src), "vpcodecs");
     try {
       await fsp.mkdir(local, { recursive: true });
-      await fsp.access(local, fs.constants.W_OK);
-      return { dir: local, fallback: false };
+      const fh = await fsp.open(path.join(local, name + ".part"), "w");
+      return { dir: local, fallback: false, fh };
     } catch {
-      const dir = path.join(documentsDir(), "vpcodecs");
+      const dir = path.join(fallbackDir(), "vpcodecs");
       await fsp.mkdir(dir, { recursive: true });
-      return { dir, fallback: true };
+      const fh = await fsp.open(path.join(dir, name + ".part"), "w");
+      return { dir, fallback: true, fh };
     }
   }
 
@@ -81,10 +86,9 @@ function createCodec({ getMainWindow, icon, preload, documentsDir }) {
     if (!fromCodec(event)) throw new Error("not allowed");
     src = String(src || "");
     if (!path.isAbsolute(src) || !(await fsp.stat(src)).isFile()) throw new Error("The video file was not found.");
-    const { dir, fallback } = await outFolder(src);
+    const { dir, fallback, fh } = await outFolder(src);
     const out = path.join(dir, path.basename(src, path.extname(src)) + ".vpc");
     const part = out + ".part";
-    const fh = await fsp.open(part, "w");
     const id = ++seq;
     jobs.set(id, { fh, part, out });
     return { id, out, dir, fallback };

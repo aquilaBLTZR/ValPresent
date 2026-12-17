@@ -11,4 +11,5 @@ tools/break-test/results/
 tools/break-test/.profile-overlay/
 tools/break-test/.profile-start/
 tools/break-test/.overlay-browser/
+tools/break-test/.overlay-browser-q/
 tools/break-test/.dev/

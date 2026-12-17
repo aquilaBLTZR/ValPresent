@@ -22,7 +22,7 @@ const ITEM=l=>`[...document.querySelectorAll('.vpm-layer .vpm-panel.open .vpm-it
 const openSub=()=>ev(`(()=>{let b=document.querySelector('.vpm-layer .vpm-item.vpm-sub-open');return b?b.querySelector('.vpm-label').textContent:''})()`);
 const openTop=()=>ev(`document.querySelector('.vpm-top.open .vpm-title')?.textContent||''`);
 async function menu(l){await ev(`vpmClose();1`);let t=await R(TITLE(l));await click(t.cx,t.cy);await sleep(150)}
-async function swatch(){await menu('Window');let s=await R(`document.querySelector('.vpm-layer .vpm-panel.open .vpm-swatch')`);if(!s)return false;await click(s.cx,s.cy);await sleep(400);return true}
+async function swatch(){await menu('Output');let s=await R(`document.querySelector('.vpm-layer .vpm-panel.open .vpm-swatch')`);if(!s)return false;await click(s.cx,s.cy);await sleep(400);return true}
 async function subtitleBox(){await swatch();let c=await R(`document.querySelector('#chromaModal.open #vpChromaSub')`);if(c)await click(c.cx,c.cy);await sleep(300);await ev(`document.querySelectorAll('.modalbg.open [data-modal-close]').forEach(b=>b.click());1`);await sleep(200);return !!c}
 /* a playlist row in the library panel (opens the panel first) */
 async function libRow(id){if(!await ev(`!!document.querySelector('.vlib-pop.open')`)){let t=await R('document.querySelector(".vlib-btn")');await rclick(t.cx,t.cy);/* 2.0: the click opens the Playlist Manager */await sleep(250)}return R(`document.querySelector('.vlib-row[data-id="${id}"]')`)}
@@ -40,10 +40,10 @@ await ev(`__bt.load(${JSON.stringify(SONGS)})`);await ev('document.activeElement
   oldHidden:getComputedStyle(document.querySelector('.top-actions')).display==='none',win:[...document.querySelectorAll('.vpm-win button')].map(b=>b.getAttribute('aria-label')||b.title),
   drag:getComputedStyle(document.querySelector('.app-header')).webkitAppRegion,barDrag:getComputedStyle(document.querySelector('.vpm-bar')).webkitAppRegion,winDrag:getComputedStyle(document.querySelector('.vpm-win')).webkitAppRegion,
   winRight:Math.round(innerWidth-document.querySelector('.vpm-win').getBoundingClientRect().right)})`));
- rec('J1','The header is a menu bar in words (File, Edit, Window, Control, Settings, Show, Walkthrough, Help; no icons), the old header buttons are gone, and the window has its own minimize / maximize / close at the right edge; the header drags the window, the menus and buttons do not',
-  r.titles.join()==='File,Edit,Window,Control,Settings,Show,Walkthrough,Help'&&r.icons===0&&r.oldHidden&&r.win.length===3&&/Minimize/.test(r.win[0])&&/Close/.test(r.win[2])&&r.winRight<=2&&r.drag==='drag'&&r.barDrag==='no-drag'&&r.winDrag==='no-drag',JSON.stringify(r));}
+ rec('J1','The header is a menu bar in words (File, Edit, Output, Control, Settings, Show, Walkthrough, Help; no icons), the old header buttons are gone, and the window has its own minimize / maximize / close at the right edge; the header drags the window, the menus and buttons do not',
+  r.titles.join()==='File,Edit,Output,Control,Settings,Show,Walkthrough,Help'&&r.icons===0&&r.oldHidden&&r.win.length===3&&/Minimize/.test(r.win[0])&&/Close/.test(r.win[2])&&r.winRight<=2&&r.drag==='drag'&&r.barDrag==='no-drag'&&r.winDrag==='no-drag',JSON.stringify(r));}
 
-{const want={File:['Playlist Manager…','New Playlist','Import','Save as..','Delete'],/* 2.0: the Playlist Manager first */Edit:['Edit Song…','Delete Song…'],Window:['Project Output','Project Output to Screen','VJ Loop Output','VJ Loop Output to Screen','Chroma Output','Lyrics Output','Subtitle Output'],
+{const want={File:['Playlist Manager…','New Playlist','Import','Save as..','Delete'],/* 2.0: the Playlist Manager first */Edit:['Edit Song…','Delete Song…'],Output:['Project Output','Project Output to Screen','VJ Loop Output','VJ Loop Output to Screen','Chroma Output','Lyrics Output','Subtitle Output'],
   Control:['Wireless Control…','Full Control','Lyric Control','VJ Loop Control'],Settings:['Output Settings','Keyboard Settings','MIDI Shortcuts','Themes',...((await ev(`window.vpDesktop.gpu().then(g=>g.count)`))>1?['High-Performance Graphics']:[])],/* 2.0: MIDI MAP MODE is in MIDI Shortcuts; High-Performance Graphics with two graphics chips */Show:['Performance Check','Full Screen'],Help:['About vPresenter','Check for Updates…','Documentation','How to Use vPresenter']};
  const subs={Import:['Add Song…','Load Lyrics…','Load Playlist…'],'Save as..':['Save Song…','Save Lyric…'],Delete:['Delete Current Song…','Delete Playlist…']};
  let got={},bad=[];
@@ -56,9 +56,9 @@ await ev(`__bt.load(${JSON.stringify(SONGS)})`);await ev('document.activeElement
  await ev(`vpmClose();1`);
  rec('J2','Every menu lists its options top-down under its title, with the File categories (Import, Save as.., Delete) opening their own top-down submenus beside them',!bad.length,bad.length?bad.join(' ; ').slice(0,600):JSON.stringify(got).slice(0,400));}
 
-{await menu('File');let a=await openTop();let e=await R(TITLE('Edit'));await mv(e.cx,e.cy);await sleep(250);let b=await openTop();let w=await R(TITLE('Window'));await mv(w.cx,w.cy);await sleep(250);let c=await openTop();
+{await menu('File');let a=await openTop();let e=await R(TITLE('Edit'));await mv(e.cx,e.cy);await sleep(250);let b=await openTop();let w=await R(TITLE('Output'));await mv(w.cx,w.cy);await sleep(250);let c=await openTop();
  await key('Escape');let d=await openTop();await menu('Help');let s=await R('[...document.querySelectorAll(".panel.settings h2,.panel.settings h3,.panel.settings .panel-title")][0]||document.querySelector(".panel.settings")');await click(s.x+8,s.y+6);let e2=await openTop();
- rec('J3','A click opens a menu; while one is open, hovering another title switches to it; Escape and a click outside close it',a==='File'&&b==='Edit'&&c==='Window'&&d===''&&e2==='',JSON.stringify({a,b,c,d,e2}));}
+ rec('J3','A click opens a menu; while one is open, hovering another title switches to it; Escape and a click outside close it',a==='File'&&b==='Edit'&&c==='Output'&&d===''&&e2==='',JSON.stringify({a,b,c,d,e2}));}
 
 {await menu('File');let imp=await R(ITEM('Import'));await mv(imp.x+30,imp.cy);await sleep(250);let s1=await openSub();let sub=await R(`document.querySelector('.vpm-subpanel.open')`);
  let p0={x:imp.x+30,y:imp.cy},p1={x:sub.x+4,y:sub.b-6},crossed=[],held=true;
@@ -79,8 +79,8 @@ await ev(`__bt.load(${JSON.stringify(SONGS)})`);await ev('document.activeElement
  await pick('Settings','Keyboard Settings');r.keys=await ev(`!!document.querySelector('#shortcutsModal.open')`);await ev(`vpkClose(true);1`);await sleep(200);
  await pick('Settings','Output Settings');r.out=await ev(`!!document.querySelector('#outputSettingsDialog.open')`);await ev(`document.querySelector('#outputSettingsDialog')?.classList.remove('open');1`);
  await pick('Settings','Themes');r.themes=await ev(`[...document.querySelectorAll('.ui-pop')].some(p=>p.getBoundingClientRect().height>40&&getComputedStyle(p).visibility!=='hidden'&&getComputedStyle(p).display!=='none')`);await key('Escape');await ev(`document.body.click();1`);
- await pick('Window','Lyrics Output');r.lyr=await ev(`!!document.querySelector('#overlayModal.open')`);await ev(`document.querySelector('#overlayModal [data-modal-close]')?.click();document.querySelector('#overlayModal')?.classList.remove('open');1`);
- await pick('Window','Subtitle Output');r.sub=await ev(`!!document.querySelector('#subtitleModal.open')`);await ev(`document.querySelector('#subtitleModal')?.classList.remove('open');1`);
+ await pick('Output','Lyrics Output');r.lyr=await ev(`!!document.querySelector('#overlayModal.open')`);await ev(`document.querySelector('#overlayModal [data-modal-close]')?.click();document.querySelector('#overlayModal')?.classList.remove('open');1`);
+ await pick('Output','Subtitle Output');r.sub=await ev(`!!document.querySelector('#subtitleModal.open')`);await ev(`document.querySelector('#subtitleModal')?.classList.remove('open');1`);
  rec('J6','Menu commands open their windows: About (shows the version), Check for Updates (the update window), the two Help placeholders, Keyboard Settings, Output Settings, Themes, Lyrics Output, Subtitle Output',r.about==='vPresenter '+await ev('VP_VERSION')&&r['Check for Updates']==='vPRESENTER UPDATE'&&r.Documentation&&r['How to Use vPresenter']&&r.keys&&r.out&&r.themes&&r.lyr&&r.sub,JSON.stringify(r));}
 
 {await ev(`openOverlaySetup();1`);await sleep(500);let r=JSON.parse(await ev(`JSON.stringify((()=>{let m=document.querySelector('#overlayModal');return{steps:!!m.querySelector('.ov-steps'),help:[...m.querySelectorAll('p')].filter(p=>p.offsetParent&&p.textContent.trim()).length,extra:!!m.querySelector('#vpLyrSub,#vpLyrData,[type=checkbox]:not(#overlayLan)'),url:m.querySelector('#overlayUrl').value,copy:!!m.querySelector('#overlayUrl').closest('.ov-url-row').querySelector('button'),lan:m.querySelector('#overlayLan').parentElement.innerText.trim(),state:m.querySelector('#overlayState').textContent,words:m.querySelector('.modal').innerText.split(/\\s+/).length}})())`));
@@ -166,15 +166,15 @@ await ev(`__bt.load(${JSON.stringify(SONGS)})`);await sleep(400);
  let colId=await ev(`(()=>{let L=S.vjLoops.at(-1);vplSetCell(0,0,L.id);vplCommit();getLyricMap(song())[2]='@col:'+S.comp.colIds[0];persistSongSettings();save();return S.comp.colIds[0]})()`);await sleep(300);
  let wantP=JSON.parse(await ev(`JSON.stringify(vpsPresetNames(S.style))`));await ev(`__dl.length=0;exportSong(S.song)`);await sleep(900);await ev(`vpLayers.setLayout('single');1`);await sleep(300);
  let r=JSON.parse(await ev(`(async()=>{let d=__dl.pop();let b=await (await fetch(d.href)).blob();let n=new DataView(await b.slice(8,12).arrayBuffer()).getUint32(0,true);let man=JSON.parse(await b.slice(12,12+n).text());
-  await importSongPackage(new File([b],d.name));let s=song();return JSON.stringify({fileLayout:man.settings.layout,filePreset:man.settings.preset,layers:vpLayers.on(),name:s.name,slot:!!S.comp.layers[0].cells[0],col:String(getLyricMap(s)[2]||'').startsWith('@col:'),colOk:S.comp.colIds.includes(String(getLyricMap(s)[2]||'').slice(5))})})()`));
+  await importSongPackage(new File([b],d.name));await new Promise(r=>setTimeout(r,250));let asked=!!document.getElementById('vplLockAsk');document.querySelector('#vplLockAsk .vpl-lock-yes')?.click();await new Promise(r=>setTimeout(r,400));let s=song();return JSON.stringify({fileLayout:man.settings.layout,filePreset:man.settings.preset,asked,layers:vpLayers.on(),name:s.name,slot:!!S.comp.layers[0].cells[0],col:String(getLyricMap(s)[2]||'').startsWith('@col:'),colOk:S.comp.colIds.includes(String(getLyricMap(s)[2]||'').slice(5))})})()`));
  await ev(`vpLayers.setLayout('single');1`);
- rec('J14','A .vpsong keeps the VJ layout it was made in (LAYERS; loading it switches to LAYERS), the layer composition, column lyric links and the preset names',r.fileLayout==='layers'&&r.filePreset&&wantP.look&&r.filePreset.look===wantP.look&&r.filePreset.motion===wantP.motion&&r.layers&&r.slot&&r.col&&r.colOk,JSON.stringify(r));}
+ rec('J14','A .vpsong keeps the VJ layout it was made in (LAYERS; loading it in a SINGLE playlist asks first, then switches to LAYERS), the layer composition, column lyric links and the preset names',r.fileLayout==='layers'&&r.asked&&r.filePreset&&wantP.look&&r.filePreset.look===wantP.look&&r.filePreset.motion===wantP.motion&&r.layers&&r.slot&&r.col&&r.colOk,JSON.stringify(r));}
 await ev(`__bt.load(${JSON.stringify(SONGS)})`);await sleep(400);
 
 /* ---------- Subtitle mode, Chroma Output ---------- */
 const FACE=`JSON.stringify((()=>{let t=document.querySelector('#outputText'),f=t&&(t.querySelector('.lyric-face')||t);let cs=getComputedStyle(t),fl=getComputedStyle(f).filter;let n=(fl.match(/-?[\\d.]+px/g)||[]).map(parseFloat);return{text:t.textContent,font:cs.fontFamily,filter:fl,dx:n[0],dy:n[1],blur:n[2],op:cs.opacity,bg:getComputedStyle(document.body).backgroundColor,title:document.title}})())`;
 {await ev(`persistSongSettings();S.song=0;S.live=1;cancelLyricMotion();restoreSongSettings(0);render();save();1`);await sleep(600);
- await pick('Window','Chroma Output');await sleep(3000);let c=await connect(isChroma);await sleep(1200);
+ await pick('Output','Chroma Output');await sleep(3000);let c=await connect(isChroma);await sleep(1200);
  let a=JSON.parse(await c.ev(FACE));let line=await ev('song().lines[S.live]');
  await ev(`vpSetChromaColor('#0000ff');1`);await sleep(700);let b=JSON.parse(await c.ev(FACE));
  let sw=await swatch();await ev(`(()=>{let i=document.querySelector('#chromaHex');i.value='#ff00ff';i.dispatchEvent(new Event('change',{bubbles:true}))})();1`);await sleep(700);let cc=JSON.parse(await c.ev(FACE));await ev(`document.querySelectorAll('.modalbg.open [data-modal-close]').forEach(b=>b.click());1`);
@@ -233,7 +233,7 @@ const FACE=`JSON.stringify((()=>{let t=document.querySelector('#outputText'),f=t
  const good=x=>x.lp.text===x.line&&x.sp.text===x.line&&x.lp.op==='1.00'&&x.sp.op==='1.00'&&x.lp.font===x.font&&/^Arial/.test(x.sp.font)&&x.sp.dx>0&&x.sp.dx===x.sp.dy&&!x.sp.blur;
  try{const base='http://127.0.0.1:'+OV,lp=await br.openWindow(base+'/overlay'),sp=await br.openWindow(base+'/subtitle');await sleep(2000);
   r.n=JSON.parse(await ev(`JSON.stringify({all:overlayStatus.clients,lyrics:overlayStatus.lyricsClients,subtitle:overlayStatus.subtitleClients})`));
-  await menu('Window');r.dots=[await ev(`${ITEM('Lyrics Output')}?.querySelector('.vpm-dot')?.title`),await ev(`${ITEM('Subtitle Output')}?.querySelector('.vpm-dot')?.title`)];await ev(`vpmClose();1`);
+  await menu('Output');r.dots=[await ev(`${ITEM('Lyrics Output')}?.querySelector('.vpm-dot')?.title`),await ev(`${ITEM('Subtitle Output')}?.querySelector('.vpm-dot')?.title`)];await ev(`vpmClose();1`);
   await ev(`vpToggleSubtitle(false);if(!lyricsVisible)showLyrics();showLyric(2);1`);await sleep(1800);r.off=await both(lp,sp);
   await ev(`vpToggleSubtitle(true);showLyric(3);1`);await sleep(1800);r.on=await both(lp,sp);
   await ev(`vpToggleSubtitle(false);1`);lp.close();sp.close()}finally{br.stop()}
@@ -247,7 +247,7 @@ const FACE=`JSON.stringify((()=>{let t=document.querySelector('#outputText'),f=t
  /* two loops of its own (the library checks above delete the playlists that had loops) */
  await ev(`(async()=>{if(!S.songs.length)await __bt.load(${JSON.stringify(SONGS)});if(S.vjLoops.length<1)await __addLoop('Red.mp4','#b91c1c');if(S.vjLoops.length<2)await __addLoop('Green.mp4','#15803d');return S.vjLoops.length})()`);await sleep(600);
  await ev(`vpLayers.setLayout('single');if(!lyricsVisible)showLyrics();changeVJLoop(1);1`);await sleep(1500);/* (loop numbers start at 1) */
- await pick('Window','VJ Loop Output');await sleep(3500);let v=await connect(isVJ);await sleep(1500);
+ await pick('Output','VJ Loop Output');await sleep(3500);let v=await connect(isVJ);await sleep(1500);
  r.a=JSON.parse(await v.ev(VJS));await sleep(700);r.moved=JSON.parse(await v.ev(VJS)).t!==r.a.t;r.mainA=await mainSt();
  r.loop0=await ev('S.vjLoops[0].id');await ev(`changeVJLoop(2);1`);await sleep(2500);r.sw=JSON.parse(await v.ev(VJS)).ids;r.loop1=await ev('S.vjLoops[1].id');
  await ev(`openProjectOutput();1`);await sleep(3500);let o=await connect(isOut);await sleep(1200);
@@ -256,7 +256,7 @@ const FACE=`JSON.stringify((()=>{let t=document.querySelector('#outputText'),f=t
  r.afterVJ={...await mainSt(),po:(await targets()).some(t=>t.type==='page'&&isOut(t.url))};
  /* LAYERS: the layer composition plays there too */
  await ev(`(()=>{vpLayers.setLayout('layers');let C=S.comp,L=C.layers[0];C.layers.forEach(x=>{x.cells.fill(null);x.liveId=null;x.liveCol=null;x.opacity=1;x.blend='normal';x.bypass=false;x.solo=false});L.cells[0]=S.vjLoops[0].id;vplCommit();document.querySelector('#vplGrid .vpl-cell[data-layer="0"][data-col="0"] .vpl-hit').click();return 1})()`);await sleep(1500);
- await pick('Window','VJ Loop Output');await sleep(3500);v=await connect(isVJ);await sleep(2000);r.L=JSON.parse(await v.ev(VJS));
+ await pick('Output','VJ Loop Output');await sleep(3500);v=await connect(isVJ);await sleep(2000);r.L=JSON.parse(await v.ev(VJS));
  await v.ev('setTimeout(()=>window.close(),20);1');v.close();await o.ev('setTimeout(()=>window.close(),20);1');o.close();await sleep(1500);
  await ev(`vpLayers.setLayout('single');1`);await sleep(500);r.left=(await targets()).filter(t=>t.type==='page'&&(isVJ(t.url)||isOut(t.url))).length;
  rec('J28','VJ Loop Output (Window menu) plays the VJ loop full screen without the lyrics, follows loop changes and LAYERS, and is not taken for Project Output: opening or closing it leaves Project Output and the lyrics as they were',
@@ -278,13 +278,13 @@ const FACE=`JSON.stringify((()=>{let t=document.querySelector('#outputText'),f=t
  rec('J22','Light mode: menus, submenus and the library panel are light with dark text',r.root>0.8&&r.sub>0.8&&r.text<90&&lib>0.8,JSON.stringify({r,lib}));}
 
 /* ---------- MAP MODE on the menus ---------- */
-{await ev(`S.keys={};vpkApplied();vpkMap(true);1`);await sleep(300);await menu('Window');let r={};let it=await R(ITEM('Chroma Output'));await click(it.x+30,it.cy);
+{await ev(`S.keys={};vpkApplied();vpkMap(true);1`);await sleep(300);await menu('Output');let r={};let it=await R(ITEM('Chroma Output'));await click(it.x+30,it.cy);
  r.open=await openTop();r.armed=await ev(`document.querySelector('.vpk-armed')?.dataset.vpkCmd||''`);r.tag=await ev(`document.getElementById('vpkZoneTag')?.textContent||''`);r.win=(await targets()).filter(t=>t.type==='page'&&isChroma(t.url)).length;
  await key('KeyC');await sleep(300);r.key=await ev(`vpKeyLabel('output.chroma')`);r.shown=await ev(`${ITEM('Chroma Output')}?.querySelector('.vpm-key').textContent`);
  await menu('Help');let ab=await R(ITEM('About vPresenter'));await click(ab.x+30,ab.cy);r.plainRan=await ev(`!!document.querySelector('.modalbg.open')`);
  await ev(`document.querySelectorAll('.modalbg.open [data-modal-close]').forEach(b=>b.click());vpkMap(false);vpmClose();S.keys={};vpkApplied();save();1`);await sleep(200);
  rec('J24','MAP MODE works on the menus: a click on a menu command (Window > Chroma Output) arms it without running it, the next key is its new key and the menu shows it; plain menu items (Help > About) do nothing while mapping',
-  r.open==='Window'&&r.armed==='output.chroma'&&r.tag==='MAPPING · MENUS'&&r.win===0&&r.key==='C'&&r.shown==='C'&&!r.plainRan,JSON.stringify(r));}
+  r.open==='Output'&&r.armed==='output.chroma'&&r.tag==='MAPPING · MENUS'&&r.win===0&&r.key==='C'&&r.shown==='C'&&!r.plainRan,JSON.stringify(r));}
 
 const errs=m.logs.filter(l=>!/Electron Security Warning/.test(l));
 rec('J23','No errors in the control window',!errs.length,errs.join(' | ').slice(0,300));

@@ -5,6 +5,11 @@ const { execFile, spawn } = require("node:child_process");
 const { createOverlayServer } = require("./overlay-server.cjs");
 const { createCodec } = require("./vpcodec.cjs");
 const { createFiles } = require("./files.cjs");
+// vPresenter's own folder for files it makes (playlist folders, the OBS text file, VPCodec's spare folder):
+// C:\Users\<name>\vPresenter. Not Documents: Windows Security's Controlled folder access (ransomware protection)
+// stops apps it does not know from writing into Documents, Desktop, Pictures, Videos and Music, and the user's own
+// folder itself is not one of those.
+const vpHomeDir = () => path.join(app.getPath("home"), "vPresenter");
 const { createControlServer } = require("./control-server.cjs");
 const { createControlRtc } = require("./control-rtc.cjs");
 const { createScreens } = require("./screens.cjs");
@@ -470,7 +475,7 @@ if (isPrimaryInstance) {
       indexFile: INDEX_FILE,
       settingsFile: path.join(app.getPath("userData"), "overlay.json"),
       // OBS text file (Lyrics Output > OBS text): written only after it is turned on. --vp-text-dir moves it (tests).
-      textDir: app.commandLine.getSwitchValue("vp-text-dir") || path.join(app.getPath("documents"), "vPresenter"),
+      textDir: app.commandLine.getSwitchValue("vp-text-dir") || vpHomeDir(),
       port: Number(app.commandLine.getSwitchValue("vp-overlay-port")) || 0,
       onStatus: status => {
         if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("overlay:status", status);
@@ -544,11 +549,11 @@ if (isPrimaryInstance) {
       getMainWindow: () => mainWindow,
       icon: APP_ICON,
       preload: path.join(__dirname, "vpcodec-preload.cjs"),
-      documentsDir: () => path.join(app.getPath("documents"), "vPresenter")
+      fallbackDir: vpHomeDir
     });
     ipcMain.handle("vp:codec-open", (event, html) => { if (fromMainWindow(event)) codec.open(html); });
-    // File manager (2.0): the Desktop and Documents\vPresenter\Project in the panel under the playlist.
-    files = createFiles({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow });
+    // File manager (2.0): the Desktop and the vPresenter Project folder in the panel under the playlist.
+    files = createFiles({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow, homeDir: vpHomeDir });
     ipcMain.handle("vp:read-file", async (event, file) => {
       if (!fromMainWindow(event)) throw new Error("not allowed");
       file = String(file || "");

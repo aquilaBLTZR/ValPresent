@@ -19,7 +19,7 @@
 //   GET /media/<id>       a VJ loop's video, read from the main window's loop store (Range requests for <video>)
 //
 // OBS text: with "OBS text file" on (Subtitle Output window, saved in overlay.json) the lyric on screen is also written to
-// Documents\vPresenter\vPresenter Lyrics.txt for an OBS Text (GDI+) source with "Read from file".
+// C:\Users\<name>\vPresenter\vPresenter Lyrics.txt (it was in Documents\vPresenter before: see main.cjs, vpHomeDir) for an OBS Text (GDI+) source with "Read from file".
 //
 // It serves nothing else and accepts no commands (/output/request only asks for the current state again). By default it listens on this computer only (127.0.0.1).
 // "Allow other computers" (saved in overlay.json in the profile folder) makes it listen on the network as well.

@@ -23,7 +23,7 @@ const OVERLAY_PORT = '7391';
 // a test copy never installs anything (electron/updates.cjs).
 const UPDATE_PORT = 7394;
 const exe = path.join(REPO, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
-const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'N', 'O']).map(x => x.toUpperCase());
+const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'Q', 'N', 'O']).map(x => x.toUpperCase());
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 if (!fs.existsSync(exe)) { console.error('Electron is missing: run "node node_modules/electron/install.js" first.'); process.exit(1); }

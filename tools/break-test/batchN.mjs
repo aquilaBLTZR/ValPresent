@@ -290,7 +290,7 @@ await m.ev(`vpPlaylistManager.open();1`); await sleep(500);
     /Its folder of files \(N Sunday Service\) stays in the Project folder/.test(ask), JSON.stringify({ r, onDisk, ask }));
 }
 // N18 a reload and a renderer crash (the app reloads itself) do not bring the manager back; only a new start does. The VJ
-// layout stays LAYERS through a reload and a crash; a new start opens in SINGLE. Basic was skipped, not finished, so the new
+// layout stays LAYERS through a reload, a crash and a new start (2.0.1: LAYERS stays on in the playlist). Basic was skipped, not finished, so the new
 // start brings it back; ticking "Don't show this when vPresenter opens" is saved
 {
   await m.ev(`vpPlaylistManager.close();vpLayers.setLayout('layers');1`); await sleep(300);
@@ -310,8 +310,8 @@ await m.ev(`vpPlaylistManager.open();1`); await sleep(500);
   await m.clickSel('#vpWalk .vpw-card .vpw-foot [data-a=skip]'); await sleep(600);
   const keptFiles = JSON.parse(await m.ev(`JSON.stringify({tab:document.querySelector('#vpFiles .vpf-tabs [data-root=project]')?.textContent,base:vpFiles.pane('project').base})`));
   const keptShape = await m.ev(`S.resolution.preset+'/'+(S.playlists.find(p=>p.id===S.playlistId)||{}).res?.preset+'/'+(S.playlists.find(p=>p.id==='${ids.a}')||{}).res?.preset`);
-  rec('N18', 'A reload or a renderer crash (automatic reload) goes straight back to the playlist; closing and opening vPresenter shows the manager again, with the last opened playlist selected and CURRENT (and its own aspect ratio and folder); LAYERS stays through the reload and the crash, a new start opens in SINGLE; the new start brings back the skipped Basic Walkthrough and its "Don\'t show" box is saved',
-    !afterReload.open && !afterCrash.open && afterCrash.cur === cur && afterReload.layout === 'layers' && afterCrash.layout === 'layers' && afterStart.layout === 'single' && afterStart.walk === 'basic' && optOut && afterStart.open && afterStart.cur === cur && afterStart.sel === cur && afterStart.focus === cur && !afterStart.guideOn && keptShape === 'port/port/square' && keptFiles.tab === 'N Vertical LED' && path.normalize(keptFiles.base) === path.join(PROFILE, 'fm-project', 'N Vertical LED'), JSON.stringify({ keptShape, keptFiles, afterReload: [afterReload.open, afterReload.layout], afterCrash: [afterCrash.open, afterCrash.cur, afterCrash.layout], optOut, afterStart, cur }));
+  rec('N18', 'A reload or a renderer crash (automatic reload) goes straight back to the playlist; closing and opening vPresenter shows the manager again, with the last opened playlist selected and CURRENT (and its own aspect ratio and folder); LAYERS stays through the reload, the crash and a new start (it stays on in the playlist); the new start brings back the skipped Basic Walkthrough and its "Don\'t show" box is saved',
+    !afterReload.open && !afterCrash.open && afterCrash.cur === cur && afterReload.layout === 'layers' && afterCrash.layout === 'layers' && afterStart.layout === 'layers' && afterStart.walk === 'basic' && optOut && afterStart.open && afterStart.cur === cur && afterStart.sel === cur && afterStart.focus === cur && !afterStart.guideOn && keptShape === 'port/port/square' && keptFiles.tab === 'N Vertical LED' && path.normalize(keptFiles.base) === path.join(PROFILE, 'fm-project', 'N Vertical LED'), JSON.stringify({ keptShape, keptFiles, afterReload: [afterReload.open, afterReload.layout], afterCrash: [afterCrash.open, afterCrash.cur, afterCrash.layout], optOut, afterStart, cur }));
 }
 // N19 the layout on a 1920 × 1080 screen: Playlist, Lyrics Settings and Presets side by side on top, the file manager under
 // them (half the window, LIST), the preview 40% of the right side and the VJ loops and lyrics 60%; LAYERS keeps the three

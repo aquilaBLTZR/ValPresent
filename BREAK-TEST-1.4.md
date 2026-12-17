@@ -606,6 +606,48 @@ the free place nearest it; the card's buttons stay together when its footer has 
 Also found while trying the first version: a key cap could wrap away from its bracket ("( / Shift+S )"); key caps in
 brackets now stay together.
 
+## 2.0.1 features (batch Q)
+
+Batch Q (10 checks) runs in a playlist of its own with a song from the bundled library (LAHAT NG BAGAY) and test videos
+made in the page; the browser output is loaded in headless Edge, as OBS would.
+
+- Q1: the menu bar reads File, Edit, Output, Control, Settings, Show, Walkthrough, Help.
+- Q2: in LIST, with two rows selected, a press on a selected row's size or date (away from its icon and name) keeps both
+  selected and makes the row draggable, only while pressed; on an unselected row it still starts a selection box.
+  (L30 found that the first version also did this with a single selected row, where a press on the row's blank part must
+  still start a selection box; it now needs several rows selected, as asked.)
+- Q3: a click on LAYERS opens the box next to the click (focus on CANCEL, no "don't show again"); Esc cancels; SWITCH TO
+  LAYERS hides SINGLE and marks the playlist; Shift+L keeps LAYERS and says so; a new playlist opens in SINGLE; going back
+  brings LAYERS with the playlist's loops.
+- Q3b: SINGLE playlist (one loop playing) → LAYERS playlist → back: each keeps its loops and the SINGLE loop plays again.
+  Found by Q3 in its first run and fixed: opening a playlist set its layout through `vplSetLayout`, which saves, and
+  `save()` wrote the loops still in use (the other playlist's, here none) into the opening playlist's song before its own
+  were restored, so its loops were lost. The layout is now set without saving (`nosave`); `vlibSwitch` saves once loaded.
+  Setting the layout after the restore instead would have stopped a SINGLE playlist's loop when coming from LAYERS.
+- Q4: the EFFECTS tab lists 34 effects; Invert dragged onto a clip is added, the clip gets its FX mark and Effects
+  Settings shows its card.
+- Q5: Project Output draws the live clip's effects: the blue loop inverted is yellow; a Chroma Key on that yellow makes it
+  see-through and keeps the inverted (black) box. Note: Chroma Key works on colour only (as OBS's does), so with a dull key
+  colour and the default similarity (0.4) black and white are keyed too; the test uses 0.2, users lower Similarity. Flash
+  and Blackout cover the VJ picture in the output and go away.
+- Q6: a clip's effects go with it when it is dragged, Ctrl+drag copies them, another loop in the slot drops them, undo
+  brings them back.
+- Q7: MIDI (test device): Momentary on while held, Toggle following the control, a Note switching once per press (its
+  Note Off ignored), a fader switching past the middle; a Program Change set to a column command plays that column, one
+  set to nothing plays the column of its number.
+- Q8: Alpha output in Output > Project Output · web browser: the page in Edge turns see-through (body and screen
+  transparent, effects drawn there too) and black again when it is off; saved as `S.webAlpha`.
+
+Also checked by hand in the dev copy: the effects keep animating with the video (the moving box in the test loop moves
+frame by frame through Invert), Glow in the browser Project Output (screenshot), and the effects UI in the app's blues.
+Batches I (I20: Shift+L now keeps LAYERS), J (J14: a LAYERS .vpsong opened in a SINGLE playlist asks first, and the test
+answers SWITCH TO LAYERS) and N (N18: a new start keeps LAYERS in its playlist) were changed to the new rule; K1 now
+checks the version against package.json.
+
+Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the first Edge process, which now hands over to
+another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
+saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
+
 ## Playback smoothness (1.4.1)
 
 These were measured with scripts in the output window (every frame each video showed, plus long tasks). Project Output

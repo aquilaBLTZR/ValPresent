@@ -14,8 +14,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   commands (`lyrics.next/prev/first/last`) are caught earlier by `window.vpLyricKey` (window capture) so they work from any
   focused control, except in the song / lyrics editor (`#modal`), the keyboard window, MAP MODE and text-typing keys;
   layers state is `S.vjLayout` + `S.comp` (also saved per song in `settings.comp`), sent to Project Output as `vp-layers`.
-  SINGLE and LAYERS are exclusive. Each start of the app opens in SINGLE (sessionStorage `vp-layout-start`: not after a
-  reload or the crash auto-reload); the composition is kept for LAYERS. The stage takes 40% of `.main`'s height until its
+  SINGLE and LAYERS are exclusive. 2.0.1: the layout belongs to the playlist (meta `layers: true`, kept in `.vplibrary`
+  files and duplicates; a new playlist has none, so it opens in SINGLE). LAYERS asks first, every time (`vplAskLayers`: a
+  small box at the click, `#vplLockAsk`, no "don't ask again"), then stays on in that playlist: the SINGLE button is hidden
+  and `layout.single` / Shift+L only say so (`vplWantLayout`; `vpLayers.want(mode, at)` for the keys, MIDI and song files).
+  `vpLayers.setLayout(mode, quiet)` stays unrestricted (tests, `vlibSwitch`, which sets the opening playlist's layout with
+  `nosave` because `save()` writes the loops in use into the open song before they are restored). The stage takes 40% of `.main`'s height until its
   splitter is dragged (`S.panes.stageRatio` 0; a dragged size is a ratio of `.main`'s width, as before; `S.panes.v20` resets
   it once). On a wide window the presets (`#lyricPresets`) are their own column, `#vpPresetsPanel` (`html.vpp-col`, class
   `panel settings` for its look; `S.panes.presets` from `#split-presets`) after Lyrics Settings, while the stage side keeps
@@ -82,7 +86,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   playlist's folder stays), and its tab shows the playlist's name; `vpFiles.roots().project` is that folder (`projects` the
   Project folder itself). In LIST a folder
   opens in place (double-click, Enter, triangle: `vpfToggle`), never on its own; only a row's icon and name (`.vpf-grab`) drag
-  it, the rest starts the selection box (`vpfBox`, also from empty space). Undo / redo of file actions: one timeline for
+  it, the rest starts the selection box (`vpfBox`, also from empty space), except, with several rows selected, on a selected
+  row: a plain press there makes the row draggable until the mouse is let go, so the selection is dragged from anywhere on it. Undo / redo of file actions: one timeline for
   both sides (`VPF_H`, `vpfRecord` / `vpfHist`; kinds `mkdir`, `pairs` (rename / move / copy, `c` = a copy), `delete` with
   the bin tokens). Its keys come first in the window keydown capture through `window.vpFilesKey`, and the main script's
   lyric clipboard keys (`lyrOwns`) leave Ctrl+C / X / V / A / Z / Y to it while the focus is in it. In LAYERS it sits in the bottom row at the left (`--vpf-lw`, at most 30% of
@@ -90,9 +95,13 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   publishes `vpcState()` to `vpDesktop.control` and runs the phones' commands (`vpcCommand`). MIDI: `vpOpenMidi`
   (`#vpMidiModal`), settings in `S.midi` (`device` by name, `map` by command id: `{k:'n|c|p|b:channel:number', s, dir}`);
   commands are the `VPK` registry, plus `fader.*` (layer opacity); `vpMidi.testDevice(name)` feeds messages in tests.
+  2.0.1: commands with `get` / `set` (on / off: `fx.flash`, `fx.blackout`, `fx.strobe`, bypass, solo, `lyrics.toggle`) follow
+  the control by its kind (`s`): `note` switches once per press, `btn` (Momentary) is on while held and back on release
+  (`vpmiHeld`), `tog` follows the control's value, `abs` / `pb` switch past the middle. A Program Change set to no command
+  plays the column (LAYERS, `vpLayers.triggerColumn`) or VJ loop (SINGLE) of its number unless `S.midi.pcPlay` is false.
   MIDI MAP MODE (its button in MIDI Shortcuts, `data-onscreen`; no Settings item) is the keyboard MAP MODE (keys code, `vpkMap(on,'midi')`, `window.vpMidiMap`, `body.vp-midimap`) with
   learning done by the MIDI code (`vpMidiArm`; `vpkMidiAssigned` reports back); a layer's opacity slider maps `fader.L<n>`.
-  Screen Output (file `screens` in `.dev/feat`, shell side `electron/screens.cjs`): Window > Project Output to Screen /
+  Screen Output (file `screens` in `.dev/feat`, shell side `electron/screens.cjs`): Output > Project Output to Screen /
   VJ Loop Output to Screen (`vpScreenMenu(kind)`, kind `project` / `vjloop`) sends that output straight to a screen, like
   vMix's External Output / OBS's Fullscreen Projector. `vpScreenSend(kind, displayId)` asks the shell for the screen
   (`vpDesktop.screens.send`: it closes that output's ordinary window, or moves the one already on a screen, which is not
@@ -150,6 +159,24 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `vp-walk-shown`) until `basic` is `done`, unless `start` is false. Basic's "Your files" step (only while the file manager
   is shown) comes before the loop, which is then dragged from the file manager. Tests set `vp-walk-2.0` to
   `{basic:'test',full:'test',start:false}` (run.mjs, batch O, `.dev/dev.mjs`) so it never covers the app.
+  2.0.1 Effects (files `effects.js` / `effects.css` in `.dev/feat`; in inject.cjs after `keys`, whose `VPK` it extends):
+  VJ LAYERS only. A clip's effects are `S.comp.fx[layerId|colId] = {loop, list:[{id, t, on, p}]}` (at most 8; `vplFxOf`,
+  `vplFxClean`, pruned by `vplCommit` when the slot's loop changes); a cell move / Ctrl-copy carries them, undo restores them,
+  `fxOff` per layer and `fxSel` (the clip shown in Effects Settings). `vplPayload` sends the live clip's effects that are
+  on (`fx`) per layer. Every window draws them with one WebGL2 context (`VFXE`): per video, passes through FBO pairs and a
+  premultiplied present pass, copied into a 2D canvas `.vpl-fxc` after the video (the video gets `filter: opacity(0)`; the
+  canvas copies its opacity), size capped to the box and 2,073,600 px. The list is `VFX_LIST` (34, GLSL each, categories
+  `VFX_CATS`). Library: the file manager's EFFECTS tab (on a narrow file manager, a container query on `.vpf-head` under 400 px,
+  the tabs not shown are icons; `vpfShown()` is empty there; `vfxLibPane`, drag type
+  `application/x-vp-effect`), right-click a clip > Add effect… (`vfxPick`). Effects Settings: `#vpFxPanel` before
+  `.vpl-trans`. Flash / Blackout / Strobe: `#vpFxo` before `#outputText` (z-index 1, under the lyric), sent as `vp-fxo`.
+  Alpha output (web Project Output / VJ Loop Output): `S.webAlpha` {project, vjloop}, sent as `vp-alpha`; the page sets
+  `html.vp-alpha` (transparent backgrounds). Its UI uses the app's own blues (`#58a7ff`, `--blue-hi`, the VJ panel's greys),
+  never a colour of its own. `window.vpEffects` (`add`, `set`, `select`, `engine()`, `flash` …) for tests (batch Q).
+- vPresenter's own folder is `C:\Users\<name>\vPresenter` (`vpHomeDir` in main.cjs): the Project folder, the OBS text file and
+  VPCodec's spare folder. Never Documents, Desktop, Pictures, Videos or Music: Windows Security's Controlled folder access
+  blocks writes there by apps it does not know (it blocked 2.0's Project folder in Documents). The old
+  `Documents\vPresenter\Project` is copied over once and left as it was (`moveProject` in files.cjs, `files.json` in the profile).
 - `electron/main.cjs` — desktop shell: splash window (7 s, `SPLASH_MS`; `--vp-splash-ms=N`; the main window loads hidden
   behind it at its final size and is maximized and shown after it), maximized main window, and the
   allowed pop-out windows (`?output=1` Project Output, `?output=1&vj=1` VJ Loop Output, `?chroma=1` Chroma Output; with
@@ -179,17 +206,17 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   vMix data source: `/data/lyrics.json`, `.xml`, `.txt` (the current lyric, empty while hidden). SAVE THE vMIX TITLE (`vpGtTitle`
   in the 1.4.2 block) writes a GT title (`.gtzip`: a stored, uncompressed zip like vMix's own) whose text fades on each change
   (`DataChangeOut` / `DataChangeIn` storyboards); a XAML title cannot animate a text change. Optional OBS text file
-  `vPresenter Lyrics.txt` in `Documents\vPresenter` (`--vp-text-dir=DIR` overrides; the setting is in `overlay.json`).
+  `vPresenter Lyrics.txt` in `C:\Users\<name>\vPresenter` (`--vp-text-dir=DIR` overrides; the setting is in `overlay.json`).
   2.0: `/project` and `/vjloop` (Project Output / VJ Loop Output for a browser source) also serve `index.html`, fed by
   `/output/events` (SSE; `/output/request` asks the main window for a snapshot; the cached last state is dropped when the
   last such page goes, so a later page never starts on an old loop) and `/media/<id>` (loop files, with
   Range, read from the main window's IndexedDB in pieces). Status adds `projectClients` / `vjloopClients`.
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
-  `Documents\vPresenter\vpcodecs` when that folder is read-only.
+  `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).
 - `electron/files.cjs` — the file manager: This PC (`'::pc'`: the Desktop folder, then every drive letter that answers,
   checked every 2 s while it or a folder on a drive is shown; types and labels from `Win32_LogicalDisk`, a USB hard disk is
-  "external" (`MSFT_Disk` BusType 7); network drives are left out) and `Documents\vPresenter\Project` (one folder per
+  "external" (`MSFT_Disk` BusType 7); network drives are left out) and `C:\Users\<name>\vPresenter\Project` (one folder per
   playlist, made or renamed by `vp:fm-project`; those folders count as top folders, which the file manager never renames,
   deletes or drags); listing (items
   Windows hides are left out, from `dir /a:h`), watching, new folder, rename, delete (Recycle Bin), copy / move, and undo: a deleted item's token (`vp:fm-restore`) points at

@@ -17,7 +17,14 @@ export async function startBrowser({ cdpPort = 9341, profile = path.join(DIR, '.
   const proc = spawn(EDGE, ['--headless=new', `--remote-debugging-port=${cdpPort}`, `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check',
     '--disable-sync', '--disable-extensions', '--mute-audio', '--hide-scrollbars', `--window-size=${width},${height}`, 'about:blank'], { stdio: 'ignore' });
   for (let i = 0; i < 60; i++) { try { await targets(cdpPort); break; } catch { await sleep(250); } }
-  const stop = () => { try { execFileSync('taskkill', ['/PID', String(proc.pid), '/T', '/F'], { stdio: 'ignore' }); } catch {} };
+  // Edge's first process can hand over to another one, which taskkill of the first pid misses (its pages then stay
+  // connected to the app): also end the headless browser that owns this DevTools port.
+  const stop = () => {
+    try { execFileSync('taskkill', ['/PID', String(proc.pid), '/T', '/F'], { stdio: 'ignore' }); } catch {}
+    try {
+      execFileSync('powershell', ['-NoProfile', '-Command', `Get-CimInstance Win32_Process -Filter "Name='msedge.exe'" | Where-Object { $_.CommandLine -match 'headless' -and $_.CommandLine -match '--remote-debugging-port=${cdpPort}( |$)' } | ForEach-Object { taskkill /PID $_.ProcessId /T /F | Out-Null }`], { stdio: 'ignore' });
+    } catch {}
+  };
   // Opens the overlay in a new tab with a transparent page background, as OBS renders a browser source.
   async function open(url = overlayUrl()) {
     await fetch(`http://127.0.0.1:${cdpPort}/json/new?${encodeURI(url)}`, { method: 'PUT' });

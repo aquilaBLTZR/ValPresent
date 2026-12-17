@@ -1,7 +1,7 @@
 // File manager (2.0): the panel under the playlist. Its DESKTOP side starts on the computer's drives: the Desktop folder
 // first, then every drive (C:, D:, and any SSD, HDD, USB disk or stick or SD card, which show up within about 3 s of being
 // plugged in and go when removed; network drives are left out). Its PROJECT side is the open playlist's own folder in the
-// vPresenter Project folder (Documents\vPresenter\Project\<playlist name>, vp:fm-project; those folders are made, and
+// vPresenter Project folder (C:\Users\<name>\vPresenter\Project\<playlist name>, vp:fm-project; those folders are made, and
 // renamed with their playlist, only from there, never by the file manager's own actions). The main window lists, watches, renames, copies and moves files there; deleting sends them
 // to the Recycle Bin (a removable drive has none: the panel warns first), and Undo puts them back from there. Changes stay on those drives and folders, and
 // never touch Windows, the program folders, AppData, a drive itself, the system items at a drive's top, or the user's
@@ -25,7 +25,7 @@ const BAD_NAME = /[\\/:*?"<>|\u0000-\u001f]/;
 const RESERVED = /^(con|prn|aux|nul|com\d|lpt\d)(\..*)?$/i;
 const HIDDEN = /^(desktop\.ini|thumbs\.db|\.ds_store)$/i;
 
-function createFiles({ getMainWindow, isMainSender }) {
+function createFiles({ getMainWindow, isMainSender, homeDir }) {
   // Test switches (tests use folders inside their own profile): --vp-desktop-dir is the Desktop folder,
   // --vp-project-dir the Project folder, --vp-drives-dir a folder whose folders stand in for drives (a name with "SD" or
   // "USB" in it is a removable drive). With --vp-desktop-dir alone the DESKTOP side is that one folder, as before 2.0's
@@ -38,7 +38,10 @@ function createFiles({ getMainWindow, isMainSender }) {
   };
   const driveMode = !!fixed.drives || !fixed.desktop;
   const deskDir = () => fixed.desktop || app.getPath("desktop");
-  const projectDir = () => fixed.project || path.join(app.getPath("documents"), "vPresenter", "Project");
+  // The Project folder is in C:\Users\<name>\vPresenter (main.cjs, vpHomeDir), not Documents, where Windows Security's
+  // Controlled folder access refuses the writes of apps it does not know (moveProject copies the old one over).
+  const vpHome = homeDir || (() => path.join(app.getPath("home"), "vPresenter"));
+  const projectDir = () => fixed.project || path.join(vpHome(), "Project");
   const roots = () => ({ desktop: driveMode ? PC : deskDir(), project: projectDir() });
   const norm = p => path.resolve(String(p || "")).replace(/[\\/]+$/, "").toLowerCase();
   const within = (p, dir) => { const n = norm(p), d = norm(dir); return n === d || n.startsWith(d + path.sep); };
@@ -512,6 +515,37 @@ function createFiles({ getMainWindow, isMainSender }) {
   });
 
   if (driveMode) refresh().catch(() => {}); // ready by the time the window asks (Windows takes about a second)
+  // The Project folder was Documents\vPresenter\Project until it moved (see projectDir). Its playlist folders are copied
+  // over once, in the background, file by file: a file already there with the same size is not copied again, so a copy
+  // cut off by closing the app goes on at the next start. The old folder is left as it was (only read: Controlled folder
+  // access allows that, and nothing of the user's is deleted). files.json in the profile marks it done (projectMoved).
+  // Not with --vp-project-dir (tests).
+  async function copyTree(from, to) {
+    await fsp.mkdir(to, { recursive: true });
+    for (const d of await fsp.readdir(from, { withFileTypes: true })) {
+      const a = path.join(from, d.name), b = path.join(to, d.name);
+      if (d.isDirectory()) await copyTree(a, b);
+      else if (d.isFile()) {
+        const sa = await fsp.stat(a), sb = await fsp.stat(b).catch(() => null);
+        if (!sb || sb.size !== sa.size) await fsp.copyFile(a, b);
+      }
+    }
+  }
+  function moveProject() {
+    if (fixed.project) return;
+    const stateFile = path.join(app.getPath("userData"), "files.json");
+    let st = {};
+    try { st = JSON.parse(fs.readFileSync(stateFile, "utf8")) || {}; } catch {}
+    if (st.projectMoved) return;
+    const old = path.join(app.getPath("documents"), "vPresenter", "Project");
+    (async () => {
+      if (norm(old) !== norm(projectDir()) && (await exists(old))) await copyTree(old, projectDir());
+      st.projectMoved = Date.now();
+      await fsp.writeFile(stateFile, JSON.stringify(st));
+    })().catch(e => console.warn("vPresenter: copying the old Project folder:", e && e.message));
+  }
+  moveProject();
+
   return {
     stopThumbs() { thumbs.stop(); },
     stop() { thumbs.stop(); pollDrives(false); for (const w of watchers.values()) { try { w.close(); } catch {} } watchers.clear(); }

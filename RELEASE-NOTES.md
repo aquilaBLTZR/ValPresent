@@ -1,15 +1,26 @@
+## What's new in vPresenter 2.0.1
+
+- **Effects for VJ LAYERS**: a new EFFECTS tab in the file manager with 34 effects — Chroma Key (with an eyedropper), Luma Key, Shape Mask, Invert, Brightness / Contrast, Hue / Saturation, Colorize, Duotone, Black & White, Color Balance, Posterize, Threshold, Solarize, Hue Cycle, Blur, Glow, Zoom Blur, Sharpen, Transform, Mirror, Kaleidoscope, Tile, Wave, Twirl, Shake, Pixelate, RGB Split, Edge Detect, Vignette, Film Grain, Scanlines, Trails, Strobe and Pulse. Drag one onto a clip (or right-click a clip > Add effect…). Its settings show in the new Effects Settings strip under the layers and belong to that clip: they stay with it when you move or copy it, and Undo brings them back
+- **Flash, Blackout and Strobe**: new commands for the keyboard and MIDI that cover the VJ picture (the lyrics stay on top)
+- **LAYERS stays on in its playlist**: a playlist starts in SINGLE. Clicking LAYERS asks first, every time, in a small box next to where you clicked; once you switch, that playlist stays in LAYERS (no switching back by mistake). SINGLE comes back only in another playlist or a new one
+- **MIDI**: on / off commands follow your controller — a Note switches once per press, Momentary is on only while you hold the pad (a manual flash), Toggle follows the button's own on / off, a fader switches past the middle. A Program Change runs the command it is set to; one set to nothing plays the column (LAYERS) or VJ loop (SINGLE) of its number (a box in MIDI Shortcuts turns this off)
+- **Alpha output** for Project Output and VJ Loop Output in a web browser (OBS / vMix): see-through where there is no picture, such as keyed parts; off, those parts stay black
+- **File manager**: with several files selected, drag them from anywhere on their rows, not only from the icon; on a narrow file manager the other tabs show as icons
+- The Window menu is now called **Output**
+
 ## What's new in vPresenter 2.0
 
 - **Walkthrough**: learn vPresenter by doing it, in the app itself. The Basic Walkthrough starts when you open vPresenter (until you finish it, or tick "Don't show this when vPresenter opens") and takes you through one whole song: make a playlist, find a song, find your videos in the file manager and drag one in as a VJ loop, open Project Output, go live, then save the song, the lyrics and the playlist. The Full Walkthrough covers every feature the same hands-on way, chapter by chapter. Both are in the new Walkthrough menu and can be skipped at any time
 - **Playlist Manager**: every playlist at a glance when vPresenter opens; each playlist keeps its own aspect ratio and its own folder of files. A new vPresenter starts with an empty library: make your first playlist with NEW PLAYLIST
 - **Automatic updates**: vPresenter tells you when a new version is out, downloads it in the background and installs it when you click Restart & Update (or the next time you close it)
-- **Menu bar**: File, Edit, Window, Control, Settings, Show, Walkthrough and Help
+- **Menu bar**: File, Edit, Output, Control, Settings, Show, Walkthrough and Help
 - **vPresenter Library**: several playlists, saved and opened as .vplibrary files
 - **Outputs**: Chroma Output, Subtitle Output, VJ Loop Output, and Project Output / VJ Loop Output in OBS or vMix as a browser source
 - **Screen Output**: send Project Output or VJ Loop Output straight to a screen or LED wall, with Stretch to Fill for square LED walls
 - **Wireless Control**: run lyrics and VJ loops from a phone or tablet, with a smooth live preview
 - **MIDI Shortcuts** and new **Keyboard Settings**
 - **File manager**: Desktop, drives and the open playlist's own folder side by side (adjustable), half the window high, thumbnails, list (the default) and icon views, undo / redo
+- **Its own folder**: vPresenter keeps its files in vPresenter in your user folder (C:\Users\<name>\vPresenter), not in Documents, so Windows Security's ransomware protection no longer blocks it; playlist folders from Documents\vPresenter are copied over by themselves
 - **New layout**: Playlist, Lyrics Settings and Presets side by side on top; the preview is smaller, so the VJ loops and lyrics get 60% of the right side
 - **VPCodec**: convert videos to smooth .vpc loops
 - The live lyric stays in the middle of the lyrics list, in the app and on Wireless Control

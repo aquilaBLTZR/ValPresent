@@ -24,23 +24,30 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   files go to a `vpcodecs` folder next to each video, with ADD TO VJ LOOPS), Fade / Cut / Fade-to-black transitions,
   loops assigned to lyric lines, multi-select, drag to reorder, and a visual size/position editor.
 - **VJ LAYERS** — a Resolume-style composition: layers with blend modes, opacity, bypass and solo; columns of clip slots;
-  drag loops into slots; one composition per song. SINGLE (one loop at a time) stays the classic layout.
+  drag loops into slots; one composition per song. A playlist starts in SINGLE (one loop at a time); LAYERS asks first, in a
+  small box next to the click, and then stays on in that playlist (SINGLE comes back only in another or a new playlist).
+- **Effects** (VJ LAYERS) — the file manager's EFFECTS tab: 34 effects (Chroma Key with an eyedropper, Luma Key, Shape Mask,
+  Invert, Brightness / Contrast, Hue / Saturation, Colorize, Duotone, Black & White, Posterize, Blur, Glow, Zoom Blur,
+  Sharpen, Transform, Mirror, Kaleidoscope, Tile, Wave, Twirl, Shake, Pixelate, RGB Split, Edge Detect, Vignette, Film Grain,
+  Scanlines, Trails, Strobe, Pulse and more). Drag one onto a clip (or right-click a clip > Add effect…); its settings show
+  in Effects Settings under the layers and stay with that clip when it is moved or copied. Flash, Blackout and Strobe
+  cover the VJ picture (keys and MIDI; under the lyrics).
 - **Output** — Project Output window, VJ Loop Output (the loop only, no lyrics), Chroma Output (lyrics on a flat key colour, with
   Subtitle Mode in its colour square), Lyrics Output for OBS / vMix (transparent browser source in the lyric's own look),
   Subtitle Output (a second browser source, always Arial with a hard drop shadow, plus the vMix data source, a vMix title
   that fades between lines and the OBS text file), Project Output and VJ Loop Output as browser sources too (the globe in the
-  Window menu), Project Output and VJ Loop Output straight on a screen (Window > Project Output to Screen, like vMix's
+  Output menu; Alpha output makes them see-through where no picture is, such as keyed parts), Project Output and VJ Loop Output straight on a screen (Output > Project Output to Screen, like vMix's
   External Output and OBS's Fullscreen Projector: no window around it, no mouse pointer, and back by itself when an LED
   processor or cable drops the signal; Stretch to Fill for an LED wall of another shape, such as a square one), resolution
   presets and custom sizes (4K / LED-safe text scaling).
 - **File manager** — under the playlist, Lyrics Settings and Presets, half the window high (drag its top edge to change it; in LAYERS at the bottom left, beside the VJ layers): DESKTOP shows This PC, your
   Desktop and every drive (C:, D:, and any SSD, hard disk, USB stick or SD card as soon as it is plugged in; all kept up
   to date; Windows and program folders are never changed from here), and the open playlist's own folder (its tab carries the playlist's name: every playlist has its own folder in
-  Documents\vPresenter\Project, renamed with the playlist and kept when the playlist is deleted), one at a time or side by side (drag the line between them to give either side more room), as icons
+  vPresenter\Project in your user folder (C:\Users\<name>), renamed with the playlist and kept when the playlist is deleted), one at a time or side by side (drag the line between them to give either side more room), as icons
   (each side has a List and an Icons button) as thumbnails (pictures, videos and .vpc loops show what is in them; Small, Medium and Large icons, Ctrl + mouse wheel)
   or as a list (the default) whose folders open in place (double-click; rest the pointer on a video to see it bigger; back in icons it
   opens the folder you were working in), with Explorer's keys and right-click menu, a selection box
-  (drag over items) and Undo / Redo (Ctrl+Z / Ctrl+Y) for new folder, rename, move, copy and delete. Drag videos, lyrics (.txt),
+  (drag over items; several selected files are dragged from anywhere on their rows) and Undo / Redo (Ctrl+Z / Ctrl+Y) for new folder, rename, move, copy and delete. Drag videos, lyrics (.txt),
   songs and playlists from it, or from Explorer, straight into vPresenter.
 - **Wireless Control** — phones, tablets or other computers on the same network control vPresenter from a link (Control
   menu): Full Control, Lyric Control and VJ Loop Control, one device each, all with playlists, songs and a live preview of
@@ -48,11 +55,14 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   never move, and the live lyric stays in the middle of the list (as it does in the app), with the next lines below it.
 - **MIDI shortcuts** — Settings > MIDI Shortcuts: confirm the controller, then LEARN any command (pads, buttons, toggles,
   foot switches, faders, knobs and encoders); faders set the layer opacity. Its MIDI MAP MODE button: click a control on screen, then
-  press a pad or move a fader to assign it.
+  press a pad or move a fader to assign it. On / off commands (Flash, Blackout, bypass, solo…) follow the control: a Note
+  switches once per press, Momentary is on while held (a manual flash), Toggle follows the control's own on / off, a fader
+  switches past the middle. A Program Change runs the command it is set to; one set to nothing plays the column (LAYERS) or
+  VJ loop (SINGLE) of its number.
 - **Graphics** — on laptops with two graphics chips vPresenter draws on the faster one (Settings > High-Performance
   Graphics). The web versions of Project Output and VJ Loop Output stream .vpc loops and pace them to the browser
   source's own frame timing, for smoother playback in vMix and OBS.
-- **Menus** — File / Edit / Window / Control / Settings / Show / Walkthrough / Help menu bar with its own minimize / maximize / close buttons; Show > Performance Check
+- **Menus** — File / Edit / Output / Control / Settings / Show / Walkthrough / Help menu bar with its own minimize / maximize / close buttons; Show > Performance Check
   shows the CPU, RAM and VRAM vPresenter uses and its frames per second.
 - **Look** — Dark, Classic, Light or Custom theme; resizable panels.
 - **Walkthrough** — a hands-on run-through inside the real app, in the Walkthrough menu. The Basic Walkthrough (started when
@@ -77,7 +87,7 @@ Defaults below. Every shortcut can be changed in Keyboard Customization (Shift+S
 | Shift+D | Add a song |
 | Shift+P | Playlist Manager |
 | Shift+S | Keyboard Customization |
-| Shift+L | Switch SINGLE / LAYERS |
+| Shift+L | Switch to LAYERS (asks; it then stays on in the playlist) |
 | Shift+1–0 | LAYERS: play the clip in column 1–10 on the selected layer |
 | Alt+1–8 | LAYERS: select layer 1–8 (Ctrl+↑ / ↓ select the layer above / below) |
 | Ctrl+← / → | LAYERS: selected layer opacity −10 % / +10 % |

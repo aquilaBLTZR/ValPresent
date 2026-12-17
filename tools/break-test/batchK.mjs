@@ -33,7 +33,7 @@ fs.writeFileSync(path.join(DESK,'SA ISANG ARAW LANG.txt'),lyric);
 
 /* ---------- K1 name and version ---------- */
 {let r=await ev(`({title:document.title,brand:document.querySelector('.brand')?.textContent||'',v:VP_VERSION})`);
- rec('K1','Name vPresenter and version 2.0.0',/^vPresenter 2\.0/.test(r.title)&&r.v==='2.0.0',JSON.stringify(r))}
+ const PV=JSON.parse(fs.readFileSync(path.join(DIR,'..','..','package.json'),'utf8')).version;rec('K1','Name vPresenter and the version of package.json ('+PV+')',/^vPresenter 2\.0/.test(r.title)&&r.v===PV,JSON.stringify(r))}
 
 /* ---------- K2-K5 VPCodec ---------- */
 {const before=await ev(`S.vjLoops.length`);

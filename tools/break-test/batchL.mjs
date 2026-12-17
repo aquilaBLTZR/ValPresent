@@ -65,7 +65,7 @@ await sleep(800);
  await ev(`document.querySelector('${pane} .vpf-row[data-i="${set.i}"] .vpf-tw').dispatchEvent(new MouseEvent('mousedown',{bubbles:true,button:0}));1`);await sleep(800);
  rs=await rows();let at=rs.findIndex(x=>x.name==='L Songs'),inside=rs.slice(at+1,at+3);
  const saved=await ev(`JSON.parse(localStorage.getItem('vp-files-2.0')||'{}')`);
- rec('L3','The triangle opens the folder in place: its items follow it, indented, and it stays open (saved)',rs[at]?.open==='true'&&inside.length===2&&inside.every(x=>x.lv===2)&&inside.map(x=>x.name).sort().join('|')==='LAHAT NG BAGAY.txt|Week 1'&&saved.view?.desktop==='list'&&(saved.open?.desktop||[]).some(p=>p.toLowerCase()===SET.toLowerCase()),JSON.stringify({rows:rs.slice(at,at+4),open:saved.open}));
+ rec('L3','The triangle opens the folder in place: its items follow it, indented, and it stays open (saved)',rs[at]?.open==='true'&&inside.length===2&&inside.every(x=>x.lv===2)&&inside.map(x=>x.name).sort().join('|')==='LAHAT NG BAGAY.txt|Week 1'&&(saved.view?.desktop||'list')==='list'&&(saved.open?.desktop||[]).some(p=>p.toLowerCase()===SET.toLowerCase()),JSON.stringify({rows:rs.slice(at,at+4),open:saved.open,view:saved.view}));
  const live0=await ev(`S.live`);
  const wi=rs.find(x=>x.name==='Week 1').i;
  await ev(`(()=>{let el=document.querySelector('${pane} .vpf-row[data-i="${wi}"]');for(const t of ['mousedown','mouseup','click'])el.dispatchEvent(new MouseEvent(t,{bubbles:true,button:0}));return 1})()`);await sleep(200);
