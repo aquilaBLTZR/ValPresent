@@ -173,6 +173,9 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   Alpha output (web Project Output / VJ Loop Output): `S.webAlpha` {project, vjloop}, sent as `vp-alpha`; the page sets
   `html.vp-alpha` (transparent backgrounds). Its UI uses the app's own blues (`#58a7ff`, `--blue-hi`, the VJ panel's greys),
   never a colour of its own. `window.vpEffects` (`add`, `set`, `select`, `engine()`, `flash` …) for tests (batch Q).
+  2.0.2 light mode: buttons are filled with `--lt-fill` (the light theme's accent, blue by default; made in `light.js` with
+  `--lt-fill-hover`, `--lt-fill-on` for on / selected, `--lt-fill-line`) and white text; songs and lyric lines stay white rows,
+  and `.vpm-danger` / `.danger` stay red (`light.css` leaves them out of its button rule).
 - vPresenter's own folder is `C:\Users\<name>\vPresenter` (`vpHomeDir` in main.cjs): the Project folder, the OBS text file and
   VPCodec's spare folder. Never Documents, Desktop, Pictures, Videos or Music: Windows Security's Controlled folder access
   blocks writes there by apps it does not know (it blocked 2.0's Project folder in Documents). The old

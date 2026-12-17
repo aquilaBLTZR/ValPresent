@@ -373,6 +373,18 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.2
+   - VERSION: 2.0.2 (package.json, VP_VERSION, release tag v2.0.2). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - LIGHT MODE BUTTONS: filled, not hollow, for contrast. Buttons take the light theme's accent (--lt-fill, blue by
+     default, made in light.js from the accent like the other --lt-* colours; --lt-fill-hover, --lt-fill-line) with white
+     text; on / selected ones a deep navy (--lt-fill-on) with a white inner ring, so they still stand out. The playlist's
+     songs and the lyric lines stay white rows (their own rules). Also filled: the layer buttons (X / B / S, column
+     headers; Bypass stays amber, Solo green, the live column navy), the effect card buttons, the LAYERS question box,
+     the Playlist Manager's buttons and view switch (OPEN navy), the library list, the keyboard editor, the presets tabs
+     and the 1.4.1 confirm box. Red DELETE buttons (.vpm-danger, .danger) stay red: the old light rule had turned them
+     white. Dark mode is unchanged.
+
    2.0.1
    - VERSION: 2.0.1 (package.json, VP_VERSION, release tag v2.0.1). Window title, brand, splash, installer and shortcut
      names stay "vPresenter 2.0"; storage keys are unchanged. The first 2.x build on GitHub: installed copies update to it.
@@ -912,7 +924,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.1';
+const VP_VERSION='2.0.2';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -1306,9 +1318,15 @@ html[data-theme-light="1"] .app-header{background:var(--lt-panel)!important;bord
 html[data-theme-light="1"] .panel{background:var(--lt-panel)!important;border:1.5px solid var(--lt-line-soft)!important;box-shadow:0 1px 4px rgba(20,30,45,.13)!important}
 html[data-theme-light="1"] :is(.setting,.loop-group,.duration-card,.color-control,.vp-dlg .vp-sec,.lyrics-header .view-toggle){background:var(--lt-card)!important;border:1.5px solid var(--lt-line-soft)!important}
 html[data-theme-light="1"] .stage{background:var(--lt-card)!important;border:1.5px solid var(--lt-line-soft)!important}
-html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important;box-shadow:0 1px 0 rgba(20,30,45,.06)!important}
-html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(:disabled):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
-html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(button,.choice,.toggle,.pill,.duration-pick,.song,.lyric,.chroma-font-button):not(.swatch):not(.loop):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x){background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)!important}
+/* 2.0.2: buttons are filled (the accent, blue in the default light mode) with white text, for contrast; the playlist's
+   songs and the lyric lines stay white rows */
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(.vpl-x):not(.vpl-b):not(.vpl-s):not(.vpl-col):not(.vfx-hbtn):not(.song):not(.lyric):not(.vpm-danger):not(.danger){background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important;box-shadow:0 1px 1px rgba(20,30,45,.18)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.song,.lyric):not(.swatch):not(.loop):not(.vp-cell){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important;box-shadow:0 1px 0 rgba(20,30,45,.06)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(.vpl-x):not(.vpl-b):not(.vpl-s):not(.vpl-col):not(.vfx-hbtn):not(.song):not(.lyric):not(.vpm-danger):not(.danger):not(:disabled):hover{background:var(--lt-fill-hover)!important;border-color:var(--lt-fill-line)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.song,.lyric):not(.swatch):not(.loop):not(.vp-cell):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
+/* on / selected: a deep navy with a white inner ring, so it stands out among the blue buttons */
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(.vpl-x):not(.vpl-b):not(.vpl-s):not(.vpl-col):not(.vfx-hbtn):not(.song):not(.lyric):not(.vpm-danger):not(.danger){background:var(--lt-fill-on)!important;border:2px solid var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(.song,.lyric):not(.swatch):not(.loop):not(.vp-cell){background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)!important}
 html[data-theme-light="1"] .lyric.pending{border-color:#b7791f!important;box-shadow:inset 0 0 0 1px #b7791f!important}
 html[data-theme-light="1"] :is(.panel,.app-header) button:disabled{opacity:.42!important}
 html[data-theme-light="1"] :is(.panel,.modal,.vp-dlg,.ui-pop) :is(input:not([type=range]):not([type=color]):not([type=checkbox]),select,textarea){background:#fff!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
@@ -1433,7 +1451,7 @@ html[data-theme-light="1"] .vp-pb-head{border-color:var(--lt-line-soft)}
 html[data-theme-light="1"] .vp-pb-title{color:var(--lt-acc-text)}
 html[data-theme-light="1"] .vp-pb-cur,html[data-theme-light="1"] .vp-pb-tip,html[data-theme-light="1"] .vp-pb-name small{color:var(--lt-muted)}
 html[data-theme-light="1"] .vp-pb-name{color:var(--lt-text)}
-html[data-theme-light="1"] .vp-pb-tabs button.on{background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important}
+html[data-theme-light="1"] .vp-pb-tabs button.on{background:var(--lt-fill-on)!important;border:2px solid var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
 html[data-theme-light="1"] .vp-pb-tile.on .vp-pb-name b{color:var(--lt-acc-text)}
 html[data-theme-light="1"] .vp-pb-tile.on .vp-pb-stage{border-color:var(--lt-acc)}
 
@@ -1533,7 +1551,7 @@ html[data-theme-light="1"] .vp-menu-sep{background:var(--lt-line-soft)}
 .vp-confirm button{padding:8px 14px;border-radius:4px;border:1px solid #3d4552;background:#222730;color:#e6e9ee;font:800 11px/1 Montserrat,system-ui,sans-serif;cursor:pointer}
 .vp-confirm button.danger{background:#a3222d;border-color:#c33a45;color:#fff}
 html[data-theme-light="1"] .vp-confirm{background:var(--lt-panel);color:var(--lt-text);border:1.5px solid var(--lt-line)}
-html[data-theme-light="1"] .vp-confirm button:not(.danger){background:#fff;color:var(--lt-text);border:1.5px solid var(--lt-line)}
+html[data-theme-light="1"] .vp-confirm button:not(.danger){background:var(--lt-fill);color:#fff;border:1.5px solid var(--lt-fill-line)}
 /* ===== 1.4.1 VJ LAYERS ===== */
 .vpl-stack{position:absolute;inset:0;z-index:0;isolation:isolate;pointer-events:none;display:none;overflow:hidden}
 .vpl-stack.on{display:block}
@@ -1665,12 +1683,14 @@ body.vpl-dragging-col .lyric{outline:1px dashed #a37bff;outline-offset:-2px}
 .vp-layout-toggle button.on{background:#1d4f8f;border-color:#58a7ff;color:#fff}
 /* light mode */
 html[data-theme-light="1"] .vpl-corner{background:var(--lt-card);border:1.5px solid var(--lt-line-soft);color:var(--lt-muted)}
-html[data-theme-light="1"] .vpl-col{background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
-html[data-theme-light="1"] .vpl-col.live{background:var(--lt-acc)!important;border-color:var(--lt-acc)!important;color:#fff!important}
+html[data-theme-light="1"] .vpl-col{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vpl-col:hover{background:var(--lt-fill-hover)!important}
+html[data-theme-light="1"] .vpl-col.live{background:var(--lt-fill-on)!important;border-color:var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
 html[data-theme-light="1"] .vpl-head{background:var(--lt-card);border:1.5px solid var(--lt-line-soft);border-left:3px solid var(--lt-line)}
 html[data-theme-light="1"] .vpl-head.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc);border-left-color:var(--lt-acc)}
 html[data-theme-light="1"] .vpl-name{color:var(--lt-text)}
-html[data-theme-light="1"] .vpl-head button,html[data-theme-light="1"] .vpl-corner button{background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
+html[data-theme-light="1"] .vpl-head button,html[data-theme-light="1"] .vpl-corner button{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vpl-head button:hover,html[data-theme-light="1"] .vpl-corner button:hover{background:var(--lt-fill-hover)!important}
 html[data-theme-light="1"] .vpl-head .vpl-b.on{background:#d98a1c!important;border-color:#a8620a!important;color:#111!important}
 html[data-theme-light="1"] .vpl-head .vpl-s.on{background:#2f9e5b!important;border-color:#1f7a43!important;color:#fff!important}
 html[data-theme-light="1"] .vpl-blend{background:#fff;color:var(--lt-text);border:1.5px solid var(--lt-line)}
@@ -1686,7 +1706,9 @@ html[data-theme-light="1"] .vpl-cell .vpl-strip:hover i,html[data-theme-light="1
 html[data-theme-light="1"] .vpl-cell.live{border-color:#1f9d55;box-shadow:0 0 0 1px #1f9d55}
 html[data-theme-light="1"] .vpl-cell.live .vpl-strip{background:#1f9d55!important;border-top-color:#1f9d55!important}
 html[data-theme-light="1"] .vpl-cell.live .vpl-strip i{color:#fff}
-html[data-theme-light="1"] .vp-layout-toggle button.on{background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important}
+html[data-theme-light="1"] .vp-layout-toggle button.on{background:var(--lt-fill-on)!important;border:2px solid var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
+html[data-theme-light="1"] .vpl-lock-ask button{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vpl-lock-ask .vpl-lock-yes{background:var(--lt-fill-on)!important;border-color:var(--lt-fill-on)!important}
 html[data-theme-light="1"] .vpl-rename{background:#fff;color:var(--lt-text)}
 html[data-theme-light="1"] .vpl-hint{color:var(--lt-muted)}
 html[data-theme-light="1"] .vpl-picker{background:var(--lt-panel,#fff);border-color:var(--lt-line);color:var(--lt-text)}
@@ -1837,6 +1859,9 @@ html[data-theme-light="1"] .vfx-tools button:hover:not(:disabled){background:var
 html[data-theme-light="1"] .vfx-item.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
 html[data-theme-light="1"] .vpl-cell.fxsel{outline-color:var(--lt-acc)}
 html[data-theme-light="1"] .vfx-clip em{background:#1f9d63;color:#fff}
+html[data-theme-light="1"] .vfx-hbtn{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vfx-hbtn:hover{background:var(--lt-fill-hover)!important}
+html[data-theme-light="1"] .vfx-hbtn.on{background:#d98a1c!important;border-color:#a8620a!important;color:#111!important}
 /* ===== 1.4.1 keyboard customization + map mode ===== */
 #shortcutsModal.vp-keys-bg .modal.vpk{width:min(1200px,96vw);max-width:none;height:min(880px,94vh);max-height:none;padding:0;display:flex;flex-direction:column;overflow:hidden;background:#16191e;border:1px solid #343b46;border-radius:8px;color:#e4e9ef;--u:clamp(22px,2.45vw,34px)}
 .vpk-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #2c323c;background:#1b1f25}
@@ -1931,9 +1956,10 @@ body.vp-map-mode .vpk-armed{outline:2.5px solid #ffd23f!important;outline-offset
 html[data-theme-light="1"] #shortcutsModal.vp-keys-bg .modal.vpk{background:var(--lt-panel);color:var(--lt-text);border:1.5px solid var(--lt-line)}
 html[data-theme-light="1"] :is(.vpk-head,.vpk-foot){background:var(--lt-card);border-color:var(--lt-line-soft)}
 html[data-theme-light="1"] :is(.vpk-kb,.vpk-tree){background:var(--lt-page)}
-html[data-theme-light="1"] :is(.vpk-head button,.vpk-foot button,.vpk-modbar button,.vpk-preset,.vpk-search,.vpk-filter){background:#fff!important;color:var(--lt-text)!important;border:1.5px solid var(--lt-line)!important}
+html[data-theme-light="1"] :is(.vpk-search,.vpk-filter){background:#fff!important;color:var(--lt-text)!important;border:1.5px solid var(--lt-line)!important}
+html[data-theme-light="1"] :is(.vpk-head button,.vpk-foot button,.vpk-modbar button,.vpk-preset){background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
 html[data-theme-light="1"] .vpk-foot .vpk-save{background:var(--lt-acc)!important;border-color:var(--lt-acc)!important;color:#fff!important}
-html[data-theme-light="1"] .vpk-modbar button.on,html[data-theme-light="1"] .vpk-tree button.on{background:var(--lt-acc)!important;color:#fff!important;border-color:var(--lt-acc)!important}
+html[data-theme-light="1"] .vpk-modbar button.on,html[data-theme-light="1"] .vpk-tree button.on{background:var(--lt-fill-on)!important;color:#fff!important;border-color:var(--lt-fill-on)!important}
 html[data-theme-light="1"] .vp-key{background:#fff!important;border:1.5px solid var(--lt-line)!important;border-bottom-width:2.5px!important;color:var(--lt-text)!important}
 html[data-theme-light="1"] .vp-key.on{background:repeating-linear-gradient(135deg,#9cc0ee 0 3px,#e3eefc 3px 7px)!important;border-color:var(--lt-acc)!important}
 html[data-theme-light="1"] .vp-key.rsv{background:repeating-linear-gradient(135deg,#e9b6bb 0 3px,#fbecee 3px 7px)!important;color:#7a2730!important}
@@ -2058,7 +2084,7 @@ body.vj-only-output #outputScreen .screen-text{visibility:hidden!important;opaci
 .vlib-ren:hover{opacity:1;background:var(--k25,#1a2b3e)}
 .vlib-input{flex:1 1 auto;min-width:0;font:600 13px system-ui,sans-serif;padding:3px 6px;border-radius:4px;border:1px solid var(--k174,#58a7ff);background:#0b111b;color:#fff}
 .vlib-tip{margin:0;font-size:11px;opacity:.6;line-height:1.4}
-html[data-theme-light="1"] .vlib-btn{background:var(--lt-btn);border:1.5px solid var(--lt-line);color:var(--lt-text)}
+html[data-theme-light="1"] .vlib-btn{background:var(--lt-fill);border:1.5px solid var(--lt-fill-line);color:#fff}
 html[data-theme-light="1"] .vlib-name{color:var(--lt-acc-text)}
 html[data-theme-light="1"] .vlib-pop{background:var(--lt-panel);color:var(--lt-text);border:1.5px solid var(--lt-line);box-shadow:0 14px 40px rgba(20,30,45,.28)}
 html[data-theme-light="1"] .vlib-head b{color:var(--lt-acc-text)}
@@ -2068,8 +2094,8 @@ html[data-theme-light="1"] .vlib-row.active{border-color:var(--lt-acc);backgroun
 html[data-theme-light="1"] .vlib-mark{color:#118a45}
 html[data-theme-light="1"] .vlib-input{background:#fff;color:var(--lt-text);border-color:var(--lt-acc)}
 html[data-theme-light="1"] .vlib-x:hover,html[data-theme-light="1"] .vlib-ren:hover{background:var(--lt-hover)}
-html[data-theme-light="1"] .vlib-pop .action{background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
-html[data-theme-light="1"] .vlib-pop .action:not(:disabled):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
+html[data-theme-light="1"] .vlib-pop .action{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vlib-pop .action:not(:disabled):hover{background:var(--lt-fill-hover)!important}
 .vlib-name.vlib-input,.vlib-head-row .vlib-input{flex:1 1 auto;max-width:170px;font-size:12px;padding:2px 5px}
 .vlib-row:not(.active):hover .vlib-n{color:var(--k174,#58a7ff)}
 html[data-theme-light="1"] .vlib-row:not(.active):hover .vlib-n{color:var(--lt-acc-text)}
@@ -2579,8 +2605,12 @@ html[data-theme-light="1"] .vppm-views{border-color:var(--lt-line)}
 html[data-theme-light="1"] .vppm-views button+button{border-color:var(--lt-line)}
 html[data-theme-light="1"] .vppm-views button.on,html[data-theme-light="1"] .vppm-title svg,html[data-theme-light="1"] .vppm-askbox b,html[data-theme-light="1"] .vppm-head button.on,html[data-theme-light="1"] .vppm-hit,html[data-theme-light="1"] .vppm-c-name small{color:var(--lt-acc-text)}
 html[data-theme-light="1"] .vppm-tile.sel,html[data-theme-light="1"] .vppm-row.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
-html[data-theme-light="1"] .vppm .action:not(.vppm-open){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
-html[data-theme-light="1"] .vppm .action:not(.vppm-open):not(:disabled):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
+html[data-theme-light="1"] .vppm .action:not(.vppm-open){background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vppm .vppm-open{background:var(--lt-fill-on)!important;border-color:var(--lt-fill-on)!important}
+html[data-theme-light="1"] .vppm .action:not(.vppm-open):not(:disabled):hover{background:var(--lt-fill-hover)!important}
+html[data-theme-light="1"] .vppm-views button{background:var(--lt-fill)!important;color:#fff!important;border-color:var(--lt-fill-line)!important}
+html[data-theme-light="1"] .vppm-views button:hover{background:var(--lt-fill-hover)!important}
+html[data-theme-light="1"] .vppm-views button.on{background:var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
 /* ===== 2.0 Walkthrough: a spotlight on one part of the app and a card that explains it. The dim, the click guard and the
    card sit under the menus (z-index 100000) and over everything else; the ring is over the menus too (it marks items in an
    open menu). #vpWalk itself is not positioned, so each part keeps its own z-index. A dialog that is not the lit part lifts
@@ -2687,10 +2717,12 @@ window.addEventListener('keydown',e=>{let m=document.getElementById('vpMenu');if
    strong surface colours (page / panel / card / control / lines / text / accent) used by the light stylesheet below. ===== */
 (function(){if(!VP141.ui)return;
  const hsl=(h,s,l)=>{let[r,g,b]=fromHsl(h,s,l);return'rgb('+r+','+g+','+b+')'};
- const NAMES=['page','panel','card','btn','hover','line','line-soft','text','muted','acc','acc-bg','acc-text'];
+ const NAMES=['page','panel','card','btn','hover','line','line-soft','text','muted','acc','acc-bg','acc-text','fill','fill-hover','fill-on','fill-line'];
  function lightVars(){let P=themeParams(S.uiTheme||{mode:'dark'}),root=document.documentElement;if(!P||P.dir>0){NAMES.forEach(n=>root.style.removeProperty('--lt-'+n));return}
   let h=P.hue!=null?P.hue:215,s=Math.min(.22,P.sat!=null?P.sat:.1),ah=P.accHue!=null?P.accHue:214,as=P.accHue!=null?Math.max(.55,Math.min(.85,P.accSat||.8)):.78,
-   v={page:hsl(h,s,.835),panel:hsl(h,s*.6,.975),card:hsl(h,s*.8,.935),btn:'#ffffff',hover:hsl(ah,.5,.955),line:hsl(h,s*.9,.56),'line-soft':hsl(h,s*.9,.72),text:hsl(h,.25,.09),muted:hsl(h,.16,.27),acc:hsl(ah,as,.42),'acc-bg':hsl(ah,Math.min(.9,as+.1),.9),'acc-text':hsl(ah,as,.24)};
+   v={page:hsl(h,s,.835),panel:hsl(h,s*.6,.975),card:hsl(h,s*.8,.935),btn:'#ffffff',hover:hsl(ah,.5,.955),line:hsl(h,s*.9,.56),'line-soft':hsl(h,s*.9,.72),text:hsl(h,.25,.09),muted:hsl(h,.16,.27),acc:hsl(ah,as,.42),'acc-bg':hsl(ah,Math.min(.9,as+.1),.9),'acc-text':hsl(ah,as,.24),
+    /* 2.0.2: buttons are filled with the accent (blue in the default light mode), white text; on = a deep navy */
+    fill:hsl(ah,as,.42),'fill-hover':hsl(ah,as,.5),'fill-on':hsl(ah,Math.min(.9,as+.05),.25),'fill-line':hsl(ah,as,.32)};
   NAMES.forEach(n=>root.style.setProperty('--lt-'+n,v[n]))}
  window.applyUiTheme=(orig=>function(){orig.apply(this,arguments);lightVars()})(window.applyUiTheme);
  lightVars()})();

@@ -1,3 +1,7 @@
+## What's new in vPresenter 2.0.2
+
+- **Light mode**: buttons are now filled blue with white text instead of hollow, for better contrast. The selected ones are a deep navy, DELETE buttons stay red, and the song list and lyric lines stay white
+
 ## What's new in vPresenter 2.0.1
 
 - **Effects for VJ LAYERS**: a new EFFECTS tab in the file manager with 34 effects — Chroma Key (with an eyedropper), Luma Key, Shape Mask, Invert, Brightness / Contrast, Hue / Saturation, Colorize, Duotone, Black & White, Color Balance, Posterize, Threshold, Solarize, Hue Cycle, Blur, Glow, Zoom Blur, Sharpen, Transform, Mirror, Kaleidoscope, Tile, Wave, Twirl, Shake, Pixelate, RGB Split, Edge Detect, Vignette, Film Grain, Scanlines, Trails, Strobe and Pulse. Drag one onto a clip (or right-click a clip > Add effect…). Its settings show in the new Effects Settings strip under the layers and belong to that clip: they stay with it when you move or copy it, and Undo brings them back
