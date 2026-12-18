@@ -373,6 +373,19 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.7
+   - VERSION: 2.0.7 (package.json, VP_VERSION, release tag v2.0.7). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - FIX (deleting a loop in LAYERS): a VJ loop deleted while it played on a layer stayed on the stage and in the outputs
+     until another clip was played: vpLayersForget cleared the layer's live clip but only redrew the grid. It now sends the
+     outputs too (vplOutput), and vplRender does the same whenever it drops a live clip whose loop is gone.
+   - FIX (VJ loop lag): a playing loop could stop dead in Project Output (measured: no new frame for 10 s and more, the
+     whole file loaded, readyState 2) until it was seeked. A watchdog in every window that plays loops (window.vpLoopWatch)
+     gives a loop file that has not moved for 1.2 s while its part is loaded a tiny seek, which starts it again (at most
+     once in 3 s per video; streams and the operator's preview are left alone). The operator's preview captures Project
+     Output at up to 60 fps (was 30, measured about 26), so 60 fps loops no longer look choppy on the stage.
+   - TESTS: Q13 (deleting a playing loop clears Project Output and the stage), Q14 (a frozen loop is started again).
+
    2.0.6
    - VERSION: 2.0.6 (package.json, VP_VERSION, release tag v2.0.6). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -987,7 +1000,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.6';
+const VP_VERSION='2.0.7';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -3234,7 +3247,7 @@ function vplRedo(){let s=song();if(!s){msg('Nothing to redo.');return false}
   VPH.past.push({k:'comp',s,st:vplSnap(),key:e.key});vplHistApply(e.st);vplHistPaint();msg('Redone (layers)');return true}
  vplHistPaint();msg('Nothing to redo.');return false}
 function vplHistPaint(){let s=song(),bu=$('#vpDeck [data-vt=undo]'),br=$('#vpDeck [data-vt=redo]'),rs=$('#vpDeck [data-vt=reset]');if(bu)bu.disabled=vplHistFor(VPH.past,s)<0;if(br)br.disabled=vplHistFor(VPH.future,s)<0;if(rs)rs.disabled=!vplMoved()&&!vplSized()}
-window.vpLayersForget=ids=>{let set=new Set(ids);S.comp.layers.forEach(L=>{L.cells=L.cells.map(id=>set.has(id)?null:id);if(set.has(L.liveId)){L.liveId=null;L.liveCol=null}});vplRender();if(VPH.song===song())VPH.last=vplSnap()};
+window.vpLayersForget=ids=>{let set=new Set(ids),live=false;S.comp.layers.forEach(L=>{L.cells=L.cells.map(id=>set.has(id)?null:id);if(set.has(L.liveId)){L.liveId=null;L.liveCol=null;live=true}});vplRender();if(live)vplOutput();if(VPH.song===song())VPH.last=vplSnap()};
 window.vpLayers={on:vplOn,triggerColumn:vplTriggerColumn,trigger:vplTrigger,clearLayer:vplClearLayer,clearAll:vplClearAll,toggle:vplToggle,select:vplSelectLayer,nudge:vplNudgeOpacity,setLayout:(m,quiet)=>vplSetLayout(m,quiet),want:(m,at)=>vplWantLayout(m,at),playLoop:vplPlayLoop,assignLyricColumn:(i,col)=>vplAssignLyricColumn(i,col),pick:(li,col)=>vplPicker(li,col,$('#vplGrid .vpl-cell[data-layer="'+li+'"][data-col="'+col+'"]')),importFiles:(files,li,col)=>vplImportFiles(files,li,col)};
 /* ---------- lyric links: a lyric can hold a column ('@col:<id>') as well as a VJ loop id ---------- */
 function vplIsCol(v){return typeof v==='string'&&v.startsWith(VPL_COL)}
@@ -3307,7 +3320,10 @@ async function vplImportFiles(files,li,col){let comp=S.comp,L=comp.layers[li];if
   let at=comp.layers.indexOf(L);if(S.comp!==comp||at<0)continue;if(c>=comp.cols){if(comp.cols>=VPL_MAX_COLS)continue;vplInsertColumn(comp.cols)}vplSetCell(at,c,S.vjLoops[S.vjLoops.length-1].id);c++;vplRender()}
  if(S.comp===comp)vplCommit();msg(added?added+' video'+(added===1?'':'s')+' added to '+vplLayerName(L,Math.max(0,comp.layers.indexOf(L)))+(skipped?' ('+skipped+' skipped)':''):'No videos were added'+(S.vjLoops.length>=50?': the library has 50 VJ loops.':'.'))}
 function vplRender(){if(!VP141.ui)return;let g=$('#vplGrid');if(!g)return;let C=S.comp,known=new Map(S.vjLoops.map((l,i)=>[l.id,{l,n:i+1}])),anySolo=C.layers.some(l=>l.solo);
- C.layers.forEach(L=>{L.cells=L.cells.map(id=>id&&known.has(id)?id:null);if(L.liveId&&!known.has(L.liveId)){L.liveId=null;L.liveCol=null}});
+ /* 2.0.7: a live clip whose loop is gone (deleted) also leaves the stage and the outputs: they were only told at the next
+    clip played, so a deleted loop kept playing there */
+ let dropped=false;C.layers.forEach(L=>{L.cells=L.cells.map(id=>id&&known.has(id)?id:null);if(L.liveId&&!known.has(L.liveId)){L.liveId=null;L.liveCol=null;dropped=true}});
+ if(dropped)queueMicrotask(()=>{try{vplOutput()}catch(e){console.error(e)}});
  g.style.setProperty('--vpl-cols',C.cols);vplFitCols();let key=window.vpKeyLabel||(()=>''),h='<div class="vpl-corner"><button type="button" class="vpl-x" data-a="clear-all" title="Clear all layers'+(key('layers.clearAll')?' ('+key('layers.clearAll')+')':'')+'" aria-label="Clear all layers">X</button><span>COMPOSITION</span></div>';
  for(let c=0;c<C.cols;c++){let k=key('layers.column.'+(c+1));h+='<button type="button" class="vpl-col'+(C.liveCol===c?' live':'')+'" data-col="'+c+'" draggable="true" title="Play column '+(c+1)+(k?' ('+k+')':'')+' · drag sideways to move it · drag onto a lyric to link it" aria-label="Play column '+(c+1)+'"><svg viewBox="0 0 24 24" width="9" height="9" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>'+(c+1)+'</button>'}
  for(let i=C.layers.length-1;i>=0;i--){let L=C.layers[i],now=L.liveId&&known.get(L.liveId),muted=anySolo&&!L.solo,nm=vplEsc(vplLayerName(L,i)),sq=' style="--sq:'+vplSq(L)+'px"';
@@ -3417,6 +3433,22 @@ function vplDecorateLyrics(){let ll=$('#lyriclist'),s=song();if(!ll||!s)return;l
  let rl=window.renderLoops;window.renderLoops=function(){let r=rl.apply(this,arguments);if(vplOn())vplRender();return r};
  decorateLyrics();
  if(vplOn())requestAnimationFrame(()=>{stopVJPlayback();vplOutput()})})();
+/* 2.0.7: VJ loop watchdog. A playing loop can stop dead (seen in Project Output: no new frame for 10 s and more, the whole
+   file loaded, readyState 2) until it is seeked. Every half second, a playing loop video (a file, not a stream) that has
+   not moved for 1.2 s while the part it is at is loaded gets a tiny seek, which starts its decoder again (at most once
+   in 3 s per video). Counted in window.vpLoopWatch (nudged, last) for the tests. */
+var VPLW={nudged:0,last:null};window.vpLoopWatch=VPLW;
+(function(){if(typeof isOverlayPage!=='undefined'&&isOverlayPage)return;if(typeof isChromaWindow!=='undefined'&&isChromaWindow)return;
+ const loaded=(v,t)=>{let b=v.buffered,end=Math.min(v.duration||t+0.3,t+0.3)-0.05;for(let i=0;i<b.length;i++)if(b.start(i)<=t+0.05&&b.end(i)>=end)return true;return false};
+ function check(){if(document.hidden)return;let now=performance.now();
+  for(const v of document.querySelectorAll('video')){
+   if(v.id==='vpProxy'||v.srcObject||!v.currentSrc||v.paused||v.ended||v.readyState<1||!v.isConnected){v.__vpw=null;continue}
+   let t=v.currentTime,w=v.__vpw;
+   if(!w||Math.abs(w.t-t)>0.001){v.__vpw={t,since:now,last:w?w.last:0};continue}
+   if(now-w.since<1200||now-w.last<3000||!loaded(v,t))continue;
+   w.last=now;w.since=now;let d=v.duration,to=t+1/60,rs=v.readyState;if(d&&to>=d)to=0;
+   try{v.currentTime=to;VPLW.nudged++;VPLW.last={id:v.dataset.loopId||v.id||'',at:+t.toFixed(2),ready:rs}}catch(e){}}}
+ VPLW.check=check;setInterval(check,500)})();
 /* ===== 1.4.1: KEYBOARD SHORTCUTS. Every shortcut is a command with a default key; users change any of them in the
    Keyboard Customization window (on-screen keyboard, modifier toggles, Active Key panel, command tree with search, presets),
    or with MAP MODE: click a control on screen, then press a key (like Resolume). Layer commands come in two routings:
@@ -3964,7 +3996,7 @@ vfxKick();
    While Project Output is open, the stage in this window shows a live, smaller copy of that window instead of the lyric
    text and the loop / layer thumbnails, so the operator sees exactly what the screen shows. The desktop app captures the
    output page itself (Electron tab capture through vpDesktop.outputPreview: no title bar, keeps going while the window is
-   covered), at 30 fps and at most 1280x720, the stage's size or the output page's size, whichever is smallest. Without the
+   covered), at 60 fps (2.0.7; 30 made 60 fps loops look choppy on the stage) and at most 1280x720, the stage's size or the output page's size, whichever is smallest. Without the
    desktop app, or if the capture fails, the old view stays. While the preview covers the stage, the hidden stage lyric is
    not drawn (content-visibility, its timing still drives the transitions) and the hidden thumbnail monitor is not rebuilt.
    The picture is cropped to the output's 16:9 screen (no black bars from the window's shape or the capture's letterbox);
@@ -4000,7 +4032,7 @@ vfxKick();
  async function start(){if(P.busy||P.stream||!P.want)return;P.busy=true;try{
    let src=await D.outputPreview.source();if(!P.want)return;let id=typeof src==='string'?src:src&&src.id;if(!id)throw new Error('Project Output is not open');
    let [w,h]=size(src);P.size=[w,h];P.src=typeof src==='object'?src:null;
-   let s=await navigator.mediaDevices.getUserMedia({audio:false,video:{mandatory:{chromeMediaSource:'tab',chromeMediaSourceId:id,maxWidth:w,maxHeight:h,maxFrameRate:30}}});
+   let s=await navigator.mediaDevices.getUserMedia({audio:false,video:{mandatory:{chromeMediaSource:'tab',chromeMediaSourceId:id,maxWidth:w,maxHeight:h,maxFrameRate:60}}});
    if(!P.want){s.getTracks().forEach(t=>t.stop());return}
    P.stream=s;P.tries=0;s.getVideoTracks()[0]?.addEventListener('ended',()=>{if(P.stream!==s)return;P.stream=null;v.srcObject=null;off();retry()});
    v.srcObject=s;await v.play().catch(()=>{});if(P.stream===s){document.body.classList.add('vp-proxy-on');crop()}}

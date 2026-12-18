@@ -28,12 +28,16 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   their bottom-right place), and playlist / settings / stage sit above it. The main script sizes the stage from `.main`'s
   own box, so `.main` must keep a real box (no `display: contents`). A lyric linked to a whole column stores
   `'@col:<colId>'` (`S.comp.colIds`) in the same lyric map as loop ids.
+  `vplRender` and `vplCommit` do not reach the stage or the outputs: whatever changes a live clip calls `vplOutput()` (2.0.7:
+  deleting a playing loop goes through `vpLayersForget`, which does; `vplRender` also sends when it drops a live clip whose
+  loop is gone). 2.0.7 VJ loop watchdog (end of the layers code, every window that plays loops; `window.vpLoopWatch`): a
+  playing loop file that has not moved for 1.2 s while its part is loaded gets a tiny seek (Chromium sometimes stalls one).
   Undo / redo: one timeline per song (`VPH` in the layers code, `window.vpHistory`). Every `vplCommit` that changes the
   composition itself is recorded (playing / stopping clips is not); lyric edits keep the main script's `lyrUndo` and get
   redo. Change the composition through `vplCommit` so it can be undone. The main script's lyric clipboard keys send
   Ctrl+Z / Ctrl+Y (Ctrl+Shift+Z) to `window.vpHistory`. Layers and columns can be moved and layers stretched (`L.h`, the slot height; slots keep their width);
   `comp.base` keeps the original order for RESET.
-  Operator's preview: while Project Output is open, the stage shows a live capture of the output window (`#vpProxy`,
+  Operator's preview: while Project Output is open, the stage shows a live capture of the output window at up to 60 fps (`#vpProxy`,
   `body.vp-proxy-on`; the capture id comes from `vpDesktop.outputPreview`). Without the desktop app (browser / Pages
   version) the old stage view stays. The stage keeps its closed-output size and look while the preview is on, and the
   picture is cropped to the output's 16:9 screen (the output reports its size to `window.opener.vpProxy.geom`).

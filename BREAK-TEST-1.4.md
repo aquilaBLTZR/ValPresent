@@ -648,6 +648,14 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.7 (Q13, Q14)
+
+- Q13: a loop played on layer 1 in LAYERS is deleted (vpDeleteLoops) with Project Output open: the output no longer plays
+  it and the payload has no live clip on that layer; then the same with Project Output closed, on the stage. 2.0.6 kept
+  showing it until another clip was played.
+- Q14: a playing loop on the stage is made to look frozen (its currentTime stands still): in the 2 s before, nothing is
+  nudged; after 1.2 s the watchdog (vpLoopWatch) seeks it once at the frozen time and it moves again.
+
 ## 2.0.6 (Q12)
 
 - Q12: with an effect on a clip in a LAYERS playlist and a pad saved for "Layer 1: effects while held", the main window is

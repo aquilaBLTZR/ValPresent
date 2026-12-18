@@ -224,6 +224,35 @@ await ev(`openProjectOutput();1`); await sleep(3500);
   rec('Q12', 'vPresenter starts whole on a playlist that opens in LAYERS with an effect on a clip and a pad saved for Layer 1: effects while held (menu bar, file manager, layer grid, songs), and layer 1 waits for its pad',
     r === J({ layout: 'layers', menu: true, files: true, cells: true, fx: 'vpl-fxb off held', gated: true, songs: true }), r); }
 
+
+// Q13 (2.0.7) deleting a VJ loop that plays on a layer takes it off Project Output and the stage at once (it stayed there
+// until another clip was played)
+await ev(fs.readFileSync(DIR + '/setup.js', 'utf8')); await ev(fs.readFileSync(DIR + '/mkvid.js', 'utf8'));
+{ const live = async (w, id) => w.ev(`[...document.querySelectorAll('#vpLayers video')].some(v=>v.dataset.loopId===${J(id)}&&!v.paused)`);
+  const addPlay = async n => { await ev(`__addLoop(${J(n)},'#15803d')`); const id = await ev(`(()=>{let id=S.vjLoops.find(l=>l.name.startsWith(${J(n.replace('.mp4', ''))})).id;vplSetCell(0,2,id);vplCommit();vplTrigger(0,2);return id})()`); await sleep(1800); return id; };
+  if (!(await targets()).some(t => t.type === 'page' && isOut(t.url))) { await ev(`openProjectOutput();1`); await sleep(3500); }
+  let o = await connect(isOut);
+  const id1 = await addPlay('Q Gone.mp4'), outBefore = await live(o, id1);
+  await ev(`vpDeleteLoops([${J(id1)}],false)`); await sleep(1200);
+  const outAfter = await live(o, id1), pay = await ev(`vplPayload().layers[0].liveId`);
+  o.close(); await closeWins(isOut); await sleep(1500);
+  const id2 = await addPlay('Q Gone 2.mp4'), stageBefore = await live(m, id2);
+  await ev(`vpDeleteLoops([${J(id2)}],false)`); await sleep(1200);
+  const stageAfter = await live(m, id2);
+  const r = J({ outBefore, outAfter, pay, stageBefore, stageAfter });
+  rec('Q13', 'Deleting a VJ loop that plays on a layer takes it off Project Output and the stage at once',
+    r === J({ outBefore: true, outAfter: false, pay: null, stageBefore: true, stageAfter: false }), r); }
+
+// Q14 (2.0.7) a VJ loop that stops dead (its time stands still while the file is loaded) is started again by a tiny seek
+// after 1.2 s; loops that play are left alone
+{ await ev(`vplTrigger(0,0);1`); await sleep(2000);
+  const r = await ev(`(async()=>{let W=ms=>new Promise(r=>setTimeout(r,ms)),v=[...document.querySelectorAll('#vpLayers video')].find(v=>v.dataset.loopId&&!v.paused&&v.readyState>=2);if(!v)return 'no video';
+    let n0=vpLoopWatch.nudged;await W(2000);let idle=vpLoopWatch.nudged-n0,fz=v.currentTime;Object.defineProperty(v,'currentTime',{configurable:true,get(){return fz},set(x){delete v.currentTime;v.currentTime=x}});
+    await W(800);let early=vpLoopWatch.nudged-n0;await W(1800);let nudged=vpLoopWatch.nudged-n0,at=vpLoopWatch.last&&vpLoopWatch.last.at===+fz.toFixed(2),t1=v.currentTime;await W(600);
+    if(Object.getOwnPropertyDescriptor(v,'currentTime'))delete v.currentTime;return JSON.stringify({idle,early,nudged,at,moving:v.currentTime!==t1})})()`);
+  rec('Q14', 'A VJ loop that stops dead is started again by a tiny seek after 1.2 s; loops that play are left alone',
+    r === J({ idle: 0, early: 0, nudged: 1, at: true, moving: true }), r); }
+
 await closeWins(isOut);
 saveResults('resQ.json');
 m.close(); process.exit(0);

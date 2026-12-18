@@ -1,6 +1,6 @@
 {
   "name": "vpresenter",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "description": "vPresenter desktop presentation and VJ application",
   "main": "electron/main.cjs",
   "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases/latest",

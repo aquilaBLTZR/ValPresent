@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.7
+
+- **Fix**: deleting a VJ loop while it plays on a layer now takes it off the preview and the outputs at once. Before, it stayed there until you clicked an empty clip
+- **Fix**: a VJ loop could freeze in Project Output for many seconds. vPresenter now notices a loop that stops moving and starts it again right away
+- **Smoother preview**: while Project Output is open, the preview on the stage now runs at up to 60 frames a second (it was 30), so fast loops look as smooth there as on the output
+
 ## What's new in vPresenter 2.0.6
 
 - **Fix**: vPresenter 2.0.5 could open half-drawn — no menu bar, no file manager, an empty layer grid and song list — when the playlist opened in VJ LAYERS with an effect on a clip. It opens whole again. Your songs, loops and settings were not changed
