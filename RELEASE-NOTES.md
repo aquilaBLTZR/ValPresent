@@ -1,3 +1,7 @@
+## What's new in vPresenter 2.0.5
+
+- **Layer effects while held**: new commands "Layer 1: effects while held" (to Layer 8) for MIDI and keys. Give one a pad (Settings > MIDI Shortcuts: LEARN next to it, then tap the pad) and that layer's effects show only while you hold the pad, like a manual effect hit. While it waits, the clip's FX mark is grey with a dashed outline and Effects Settings says WHILE HELD (HELD while you hold it). A toggle button or a fader works too (effects on while it is on); a key turns them on at one press and off at the next. Remove the pad to go back to normal
+
 ## What's new in vPresenter 2.0.4
 
 - **MIDI Hold**: hold a pad for an effect, like a manual flash: white while you hold the pad, gone when you let go. It works with Flash, Blackout, Strobe, effects off, bypass, solo and show / hide lyrics, now also from pads that send Notes (most pads do). To set it up, press LEARN next to the command in Settings > MIDI Shortcuts, then press the pad and keep it down for a moment: the row says **Hold**. A quick tap gives **Press** (once per press); you can switch between Press, Hold and Toggle in the row's list. Flash is learned as Hold by default

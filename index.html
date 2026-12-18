@@ -373,6 +373,18 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.5
+   - VERSION: 2.0.5 (package.json, VP_VERSION, release tag v2.0.5). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - EFFECTS WHILE HELD: new commands "Layer 1-8: effects while held" (fx.L<n>.hold, groups LAYER n, keys and MIDI). Once
+     one has a control (a MIDI pad, button or fader, or a key), that layer's effects reach the outputs only while the
+     control is on: held (Hold, the default when learned from a pad), switched on (Toggle, a fader past the middle), or
+     from one press to the next (Press, a key). VFXH is the layers held right now; vplFxGated(L) is read by the payload
+     (as fxOff), the clip's FX mark (grey with a dashed outline while it waits) and Effects Settings (a WHILE HELD / HELD
+     tag). Nothing is saved or undone, and the layer's own LAYER EFFECTS and the clip's switch are unchanged; removing
+     the control (or the key) ends it. MIDI map changes and key changes redraw (vpmiMapped, a vpkReindex wrapper).
+   - TESTS: Q11 (effects while held).
+
    2.0.4
    - VERSION: 2.0.4 (package.json, VP_VERSION, release tag v2.0.4). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -964,7 +976,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.4';
+const VP_VERSION='2.0.5';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -1908,6 +1920,14 @@ html[data-theme-light="1"] .vfx-hbtn.on{background:#d98a1c!important;border-colo
 /* 2.0.3: the FX mark is the clip's effects switch: off stays grey in light mode too */
 html[data-theme-light="1"] .vpl-fxb.off{background:#c9d1dc;color:#4a5566}
 html[data-theme-light="1"] .vpl-fxb:hover{background:var(--lt-fill-hover,#2f7ad8);color:#fff}
+
+/* 2.0.5: "effects while held": the layer's tag in Effects Settings, and a clip waiting for the pad (dashed FX mark) */
+.vfx-held{display:inline-flex;align-items:center;border:1px solid #58a7ff;color:#58a7ff;border-radius:4px;padding:2px 7px;font-size:10px;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.vfx-held.on{background:#58a7ff;color:#fff}
+.vpl-fxb.held{outline:1px dashed #58a7ff;outline-offset:1px}
+html[data-theme-light="1"] .vfx-held{border-color:var(--lt-fill);color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vfx-held.on{background:var(--lt-fill);color:#fff}
+html[data-theme-light="1"] .vpl-fxb.held{outline-color:var(--lt-fill)}
 /* ===== 1.4.1 keyboard customization + map mode ===== */
 #shortcutsModal.vp-keys-bg .modal.vpk{width:min(1200px,96vw);max-width:none;height:min(880px,94vh);max-height:none;padding:0;display:flex;flex-direction:column;overflow:hidden;background:#16191e;border:1px solid #343b46;border-radius:8px;color:#e4e9ef;--u:clamp(22px,2.45vw,34px)}
 .vpk-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #2c323c;background:#1b1f25}
@@ -3126,7 +3146,7 @@ if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefine
 /* ---------- control window ---------- */
 let vplRestoring=false;
 function vplOn(){return S.vjLayout==='layers'}
-function vplPayload(){let known=new Set(S.vjLoops.map(l=>l.id));return{type:'vp-layers',on:vplOn(),transition:S.transition,duration:Number(S.vjDurations[S.durationIndex])||300,fxAllOff:vplFxAllOff,layers:S.comp.layers.map(l=>({id:l.id,liveId:l.liveId&&known.has(l.liveId)?l.liveId:null,opacity:l.opacity,blend:l.blend,bypass:l.bypass,solo:l.solo,fx:vplFxLive(l),fxOff:!!l.fxOff}))}}
+function vplPayload(){let known=new Set(S.vjLoops.map(l=>l.id));return{type:'vp-layers',on:vplOn(),transition:S.transition,duration:Number(S.vjDurations[S.durationIndex])||300,fxAllOff:vplFxAllOff,layers:S.comp.layers.map(l=>({id:l.id,liveId:l.liveId&&known.has(l.liveId)?l.liveId:null,opacity:l.opacity,blend:l.blend,bypass:l.bypass,solo:l.solo,fx:vplFxLive(l),fxOff:!!l.fxOff||vplFxGated(l)}))}}
 function vplOutput(){if(!VP141.ui)return;let p=vplPayload();vplApply(p,{thumbs:outputConnected,thumb:id=>S.vjLoops.find(l=>l.id===id)?.thumbnail||''});try{if(outputBus&&vpBooted)outputBus.postMessage(p)}catch(e){}}
 if(VP141.ui){
  S.vjLayout=S.vjLayout==='layers'?'layers':'single';S.comp=vplClean(S.comp);
@@ -3283,10 +3303,10 @@ function vplRender(){if(!VP141.ui)return;let g=$('#vplGrid');if(!g)return;let C=
   h+='<div class="vpl-head'+(C.sel===i?' sel':'')+(L.bypass?' bypassed':'')+(muted?' muted':'')+'" data-layer="'+i+'"'+sq+' role="group" aria-label="'+nm+'"><span class="vpl-grip" draggable="true" title="Drag up or down to move '+nm+'" aria-hidden="true"></span><span class="vpl-rs" title="Drag to stretch '+nm+' taller or shorter (Shift: every layer) · double-click: original size" aria-hidden="true"></span><div class="vpl-row1"><button type="button" class="vpl-x" data-a="clear" title="Clear '+nm+'" aria-label="Clear '+nm+'">X</button><button type="button" class="vpl-b'+(L.bypass?' on':'')+'" data-a="bypass" title="Bypass: hide '+nm+' (it keeps playing)" aria-pressed="'+L.bypass+'">B</button><button type="button" class="vpl-s'+(L.solo?' on':'')+'" data-a="solo" title="Solo: show only soloed layers" aria-pressed="'+L.solo+'">S</button><span class="vpl-name" title="Click to select · double-click to rename">'+nm+'</span>'+(now?'<em class="vpl-now" title="Playing: '+vplEsc(now.l.name)+'">'+now.n+'</em>':'')+'</div>'
    +'<div class="vpl-row2"><select class="vpl-blend" data-a="blend" title="Blend mode" aria-label="Blend mode of '+nm+'">'+VPL_BLENDS.map(([v,t])=>'<option value="'+v+'"'+(L.blend===v?' selected':'')+'>'+t+'</option>').join('')+'</select><label class="vpl-op" title="Opacity of '+nm+'"><input type="range" min="0" max="100" step="1" value="'+Math.round(L.opacity*100)+'" data-a="opacity" aria-label="Opacity of '+nm+'" style="--v:'+Math.round(L.opacity*100)+'%"><output>'+Math.round(L.opacity*100)+'</output></label></div></div>';
   for(let c=0;c<C.cols;c++){let id=L.cells[c],k=id&&known.get(id),live=!!k&&L.liveId===id&&L.liveCol===c;
-   let where=nm+', column '+(c+1),fxl=k?vplFxOf(L,c,C):null,fxs=!!k&&C.fxSel===vplFxKey(L,c,C),fxOn=!!fxl&&!C.fx[vplFxKey(L,c,C)].off&&!L.fxOff&&fxl.some(x=>x.on);
+   let where=nm+', column '+(c+1),fxl=k?vplFxOf(L,c,C):null,fxs=!!k&&C.fxSel===vplFxKey(L,c,C),fxOwn=!!fxl&&!C.fx[vplFxKey(L,c,C)].off&&!L.fxOff&&fxl.some(x=>x.on),fxHeld=fxOwn&&vplFxGated(L,i),fxOn=fxOwn&&!fxHeld;
    h+='<div class="vpl-cell'+(k?'':' empty')+(live?' live':'')+(muted||L.bypass?' dim':'')+(fxs?' fxsel':'')+'" data-layer="'+i+'" data-col="'+c+'"'+sq+(k?' draggable="true"':'')+'>'
     +'<button type="button" class="vp-cell vpl-hit" title="'+(k?vplEsc(k.n+' · '+k.l.name)+' — click to play · drag to move (Ctrl copies)':'Empty slot — click to fade '+nm+' out to nothing')+'" aria-label="'+(k?'Play '+vplEsc(k.l.name)+', '+where:'Fade out '+nm+' (empty slot, column '+(c+1)+')')+'">'+(k?(k.l.thumbnail?'<img src="'+k.l.thumbnail+'" alt="" draggable="false">':'')+'<b>'+k.n+'</b>':'')+'</button>'
-    +(fxl?'<span class="vpl-fxb'+(fxOn?'':' off')+'" role="switch" aria-checked="'+fxOn+'" title="Effects: '+vplEsc(fxl.map(x=>(window.vfxName?vfxName(x.t):x.t)+(x.on?'':' (off)')).join(', '))+(fxOn?' — click to turn them off':' — off: click to turn them on')+'">FX'+(fxl.length>1?' '+fxl.length:'')+'</span>':'')
+    +(fxl?'<span class="vpl-fxb'+(fxOn?'':' off')+(fxHeld?' held':'')+'" role="switch" aria-checked="'+fxOwn+'" title="Effects: '+vplEsc(fxl.map(x=>(window.vfxName?vfxName(x.t):x.t)+(x.on?'':' (off)')).join(', '))+(fxHeld?' — shown while Layer '+(i+1)+': effects while held is held; click to turn them off':fxOn?' — click to turn them off':' — off: click to turn them on')+'">FX'+(fxl.length>1?' '+fxl.length:'')+'</span>':'')
     +'<button type="button" class="vp-cell vpl-strip" title="'+(k?'Change the VJ loop in this slot':'Choose a VJ loop for this slot (or drop video files on it)')+'" aria-label="'+(k?'Change VJ loop: ':'Choose VJ loop: ')+where+'">'+(k?'<i>'+vplEsc(vplShort(k.l.name))+'</i>':'<span class="vpl-add">+ ADD</span>')+'</button></div>'}}
  /* rebuilt only when something in it changed (render() runs on every lyric change), never under an open rename box */
  if(g.__vplH!==h||g.querySelector('.vpl-rename')){g.innerHTML=h;g.__vplH=h}vplHistPaint();let lb=$('#vplCount');if(lb)lb.textContent=C.layers.length+' × '+C.cols;
@@ -3761,6 +3781,16 @@ function vfxClipName(L,c){let id=L?.cells[c],l=id&&S.vjLoops.find(x=>x.id===id);
 function vfxSelected(){let C=S.comp,k=C?.fxSel;if(!k)return null;let [lid,cid]=k.split('|'),li=C.layers.findIndex(l=>l.id===lid),c=C.colIds.indexOf(cid);if(li<0||c<0||!C.layers[li].cells[c])return null;return{li,c,L:C.layers[li],key:k,list:vplFxOf(C.layers[li],c)||[]}}
 function vfxSelect(li,c,quiet){let C=S.comp,L=C.layers[li];if(!L||!L.cells[c])return;C.fxSel=vplFxKey(L,c);vplRender();vfxPanelPaint();if(!quiet&&!vplFxOf(L,c)?.length)msg('Drag an effect from EFFECTS onto this clip')}
 function vfxOut(){vplOutput()}
+/* 2.0.5: "Layer N: effects while held" (fx.L<n>.hold). Once that command has a control (a MIDI pad, button or fader, or a
+   key), Layer N's effects show only while the control is on: held (Hold), switched on (Toggle, a fader past the middle),
+   or from one press to the next (Press, a key). VFXH is the layers held right now (by position, as the command's name);
+   nothing in it is saved or undone. vplFxGated(L) is read by the payload (as fxOff), the clip's FX mark and Effects
+   Settings; the clip's own switch and LAYER EFFECTS are unchanged. */
+const VFXH=new Set();
+function vplFxHasCtl(id){if(!VPK_BY[id]||typeof S==='undefined')return false;let m=S.midi&&S.midi.map&&S.midi.map[id];if(m&&m.k)return true;try{return vpkGet(S.keys||{},id).length>0}catch(e){return false}}
+function vplFxGated(L,li){if(typeof S==='undefined'||!S.comp)return false;if(li==null)li=S.comp.layers.indexOf(L);if(li<0||li>7)return false;return!VFXH.has(li)&&vplFxHasCtl('fx.L'+(li+1)+'.hold')}
+function vfxHoldRefresh(){if(typeof VP141==='undefined'||!VP141.ui||S.vjLayout!=='layers'||!S.comp)return;try{vplRender();vfxOut()}catch(e){console.error(e)}}
+function vfxHoldSet(i,v){v=!!v;if(VFXH.has(i)===v)return;if(v)VFXH.add(i);else VFXH.delete(i);vfxHoldRefresh()}
 function vfxAdd(li,c,t){if(!vplOn()){msg('Effects work on clips in VJ LAYERS');return false}let C=S.comp,L=C.layers[li],d=VFX.get(t);if(!L||!d)return false;let id=L.cells[c];if(!id){msg('Put a VJ loop in this slot first, then drop the effect on it');return false}
  C.fx=C.fx||{};let k=vplFxKey(L,c),e=C.fx[k];if(!e||e.loop!==id)e=C.fx[k]={loop:id,list:[]};if(e.list.length>=VPL_FX_MAX){msg('Up to '+VPL_FX_MAX+' effects on one clip');return false}
  e.list.push({id:vplUid(),t,on:true,p:vfxDefaults(t)});C.fxSel=k;vplCommit();vfxOut();vfxPanelPaint();msg(d.name+' on '+vfxClipName(L,c));return true}
@@ -3801,7 +3831,7 @@ function vfxPanelBuild(){if(vfxPanel)return vfxPanel;let ctl=$('.panel.controls'
  p.addEventListener('drop',e=>{let t=vfxDragging(e);p.classList.remove('drop-on');if(!t)return;e.preventDefault();e.stopPropagation();let s=vfxSelected();if(s)vfxAdd(s.li,s.c,t);vfxDragType=null});
  return p}
 /* what the panel shows (settings included, so an undo redraws it; a slider being dragged updates the signature itself) */
-function vfxSig(s){return s.key+'|'+s.L.fxOff+'|'+!!S.comp.fx?.[s.key]?.off+'|'+s.L.cells[s.c]+'|'+s.L.liveCol+'|'+JSON.stringify(s.list)+'|'+S.vjLoops.length}
+function vfxSig(s){return s.key+'|'+s.L.fxOff+'|'+vplFxHasCtl('fx.L'+(s.li+1)+'.hold')+VFXH.has(s.li)+'|'+!!S.comp.fx?.[s.key]?.off+'|'+s.L.cells[s.c]+'|'+s.L.liveCol+'|'+JSON.stringify(s.list)+'|'+S.vjLoops.length}
 let vfxOutT=0;function vfxOutSoon(){if(vfxOutT)return;vfxOutT=requestAnimationFrame(()=>{vfxOutT=0;vfxOut()})}
 function vfxFmt(q,v){if(q.st>=1)return String(Math.round(v));let a=Math.abs(q.mx-q.mn)<=1.5||q.mx<=1?Math.round(v*100)/100:Math.round(v*10)/10;return String(a)}
 function vfxParamHtml(fx,q){let v=vfxParam(VFX.get(fx.t),q,fx.p),id='vfx_'+fx.id+'_'+q.k;
@@ -3817,6 +3847,7 @@ function vfxPanelPaint(){let p=vfxPanelBuild();if(!p)return;let s=vplOn()?vfxSel
    (live?'':'<button type="button" class="vfx-hbtn" data-fa="play" title="Play this clip">PLAY</button>')+
    '<button type="button" class="vfx-hbtn'+(S.comp.fx[s.key]?.off?' on':'')+'" data-fa="clipoff" aria-pressed="'+!!S.comp.fx[s.key]?.off+'" title="Turn this clip\'s effects off (the FX mark on the clip does the same)">'+(S.comp.fx[s.key]?.off?'CLIP EFFECTS OFF':'CLIP EFFECTS ON')+'</button>'+
    '<button type="button" class="vfx-hbtn'+(s.L.fxOff?' on':'')+'" data-fa="layeroff" aria-pressed="'+!!s.L.fxOff+'" title="Turn the effects of '+vfxEsc(nm)+' off (its clips keep them)">'+(s.L.fxOff?'LAYER EFFECTS OFF':'LAYER EFFECTS ON')+'</button>'+
+   (vplFxHasCtl('fx.L'+(s.li+1)+'.hold')?'<span class="vfx-held'+(VFXH.has(s.li)?' on':'')+'" title="Layer '+(s.li+1)+': effects while held has a control: this layer\'s effects show only while it is held">'+(VFXH.has(s.li)?'HELD':'WHILE HELD')+'</span>':'')+
    '<button type="button" class="vfx-x" data-fa="close" title="Hide Effects Settings" aria-label="Hide Effects Settings">×</button></div>'+
    '<div class="vfx-cards">'+s.list.map((fx,i)=>{let d=VFX.get(fx.t);if(!d)return'<section class="vfx-card" data-id="'+fx.id+'"><header><b>'+vfxEsc(fx.t)+'</b><button type="button" class="vfx-x" data-fa="del" aria-label="Remove">×</button></header><p class="vfx-unk">Not in this version of vPresenter.</p></section>';
     return'<section class="vfx-card'+(fx.on?'':' off')+'" data-id="'+fx.id+'" aria-label="'+vfxEsc(d.name)+'"><header><label class="vfx-on" title="On / off"><input type="checkbox" data-fa="on"'+(fx.on?' checked':'')+' aria-label="'+vfxEsc(d.name)+' on"></label><b title="'+vfxEsc(d.desc)+'"><i class="vfx-ic" data-cat="'+d.cat+'"></i>'+vfxEsc(d.name)+'</b>'+
@@ -3895,7 +3926,10 @@ window.vfxPick=vfxPick;
  const layOff=(li,v)=>{let L=S.comp.layers[li];if(!L)return;v=!!v;if(!!L.fxOff===v)return;L.fxOff=v;vplRender();vplOutput();vplHistRec();save()};
  cmd('fx.sel.off','Selected layer: effects off','layers',()=>{let L=S.comp.layers[vpkSelLayer()];if(L)layOff(vpkSelLayer(),!L.fxOff)},()=>!!S.comp.layers[vpkSelLayer()]?.fxOff,v=>layOff(vpkSelLayer(),v));
  for(let li=1;li<=8;li++){let i=li-1;vpkAdd('fx.L'+li+'.off','LAYER '+li,'Layer '+li+': effects off','layers',null,()=>{let L=S.comp.layers[i];if(L)layOff(i,!L.fxOff)});let c=VPK_BY['fx.L'+li+'.off'];c.get=()=>!!S.comp.layers[i]?.fxOff;c.set=v=>layOff(i,v)}
+ for(let li=1;li<=8;li++){let i=li-1,id='fx.L'+li+'.hold';vpkAdd(id,'LAYER '+li,'Layer '+li+': effects while held','layers',null,()=>vfxHoldSet(i,!VFXH.has(i)));let c=VPK_BY[id];c.get=()=>VFXH.has(i);c.set=v=>vfxHoldSet(i,v);c.hold=true}
  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
+ /* a key given to or taken from "effects while held" turns the gate on or off */
+ let vri=window.vpkReindex;if(typeof vri==='function')window.vpkReindex=function(){let r=vri.apply(this,arguments);vfxHoldRefresh();return r};
  /* on / off for MIDI (Momentary holds, Toggle follows the control) on the commands that already switch something */
  const gs=(id,get,set)=>{let c=VPK_BY[id];if(c){c.get=get;c.set=set}};
  gs('lyrics.toggle',()=>!!(lyricsVisible&&!lyricsHiding),v=>{if(v)showLyrics();else hideLyrics()});
@@ -4589,7 +4623,7 @@ function vpmiLearnFeed(p,k){let L=vpmiLearnState;
  if(!L.k){if(p.t==='n'&&!p.v)return;
   if(vpmiIsFader(L.id)&&(p.t==='n'||p.t==='p')){msg('Use a fader or knob for '+vpmiLabel(L.id)+'.');return}
   L.k=k;L.t=p.t;L.vals=[p.v];
-  if(p.t==='n'){let id=L.id,oo=vpmiOnOff(id);vpmiAssign({k,s:oo&&VPMI_HOLD.has(id)?'hold':'note'});
+  if(p.t==='n'){let id=L.id,oo=vpmiOnOff(id);vpmiAssign({k,s:oo&&(VPMI_HOLD.has(id)||VPK_BY[id]?.hold)?'hold':'note'});
    /* still held down 0.6 s later: a Hold (LEARN, then hold the pad); a quick tap keeps the default */
    if(oo){clearTimeout(vpmiHoldWatch?.timer);let dev=vpmiState().device;vpmiHoldWatch={id,k,timer:setTimeout(()=>{let w=vpmiHoldWatch;vpmiHoldWatch=null;let mp=vpmiState().map[id];
     if(!w||!mp||mp.k!==k||!(vpmiLast.get(dev+'|'+k)>0))return;if(mp.s!=='hold'){mp.s='hold';save()}vpmiPaint();msg(vpmiMapText(mp)+' → '+vpmiLabel(id)+' · Hold: on while pressed')},600)}}
@@ -4613,8 +4647,10 @@ function vpmiDecide(){let L=vpmiLearnState;if(!L||!L.k)return;clearTimeout(L.tim
 function vpmiAssign(m){let L=vpmiLearnState;if(!L)return;vpmiLearnStop();let M=vpmiState(),ctx=vpmiCtx(L.id),moved=[];
  for(const [id,o] of Object.entries(M.map)){if(id===L.id||!o||o.k!==m.k||(o.dir||0)!==(m.dir||0))continue;let oc=vpmiCtx(id);
   if(ctx==='any'||oc==='any'||oc===ctx){delete M.map[id];moved.push(vpmiLabel(id))}}
- M.map[L.id]=m;save();msg(vpmiMapText(m)+' → '+vpmiLabel(L.id)+(vpmiOnOff(L.id)&&(m.s==='btn'||m.s==='hold')?' · Hold: on while pressed':'')+(moved.length?' (was '+moved.join(', ')+')':''));vpmiPaint();
+ M.map[L.id]=m;save();vpmiMapped();msg(vpmiMapText(m)+' → '+vpmiLabel(L.id)+(vpmiOnOff(L.id)&&(m.s==='btn'||m.s==='hold')?' · Hold: on while pressed':'')+(moved.length?' (was '+moved.join(', ')+')':''));vpmiPaint();
  if(L.map&&typeof window.vpkMidiAssigned==='function')window.vpkMidiAssigned(L.id,vpmiMapText(m,m.k[0]==='c'),moved)}
+/* 2.0.5: a command got or lost its control ("effects while held" turns its layer's gate on / off) */
+function vpmiMapped(){if(typeof vfxHoldRefresh==='function')vfxHoldRefresh()}
 /* the dialog */
 function vpmiActivity(dev,k,first){if(!vpmiModal||!vpmiModal.classList.contains('open'))return;
  if(vpmiStep==='detect'){if(first)vpmiPaint();let row=vpmiModal.querySelector('.vpmi-dev[data-dev="'+CSS.escape(dev)+'"]');if(row){row.classList.add('hit');row.querySelector('em').textContent=vpmiSeen.get(dev)?.text||'';clearTimeout(row._t);row._t=setTimeout(()=>row.classList.remove('hit'),250)}return}
@@ -4652,10 +4688,10 @@ window.vpOpenMidi=function(){if(!vpmiOk())return;
    let use=t.closest('[data-use]');if(use){let M=vpmiState();if(M.device!==use.dataset.use){M.device=use.dataset.use;save()}vpmiStep='map';vpmiPaint();msg('MIDI: '+M.device);return}
    if(t.closest('[data-change]')){vpmiLearnStop();vpmiStep='detect';vpmiPaint();return}
    if(t.closest('[data-onscreen]')){vpmiLearnStop();m.classList.remove('open');window.vpMidiMap&&vpMidiMap(true);return}
-   if(t.closest('[data-clearall]')){vpConfirm('Remove all MIDI shortcuts?','Every command loses its MIDI control. The controller stays chosen.','REMOVE ALL').then(ok=>{if(!ok)return;vpmiState().map={};save();vpmiPaint()});return}
+   if(t.closest('[data-clearall]')){vpConfirm('Remove all MIDI shortcuts?','Every command loses its MIDI control. The controller stays chosen.','REMOVE ALL').then(ok=>{if(!ok)return;vpmiState().map={};save();vpmiMapped();vpmiPaint()});return}
    let row=t.closest('.vpmi-row');if(!row)return;let id=row.dataset.id;
    if(t.closest('[data-learn]')){if(vpmiLearnState&&vpmiLearnState.id===id)vpmiLearnStop();else vpmiLearn(id);vpmiPaint();return}
-   if(t.closest('[data-clear]')){delete vpmiState().map[id];save();vpmiPaint()}});
+   if(t.closest('[data-clear]')){delete vpmiState().map[id];save();vpmiMapped();vpmiPaint()}});
   m.addEventListener('change',e=>{let t=e.target;
    if(t.matches('[data-pcplay]')){vpmiState().pcPlay=t.checked;save();vpmiPaint();return}
    if(t.classList.contains('vpmi-group')){vpmiLearnStop();vpmiGroup=t.value;vpmiQuery='';vpmiPaint();return}
@@ -4677,7 +4713,7 @@ window.vpMidiReady=()=>{let M=vpmiState();return M.device?{device:M.device,on:vp
 window.vpMidiArm=id=>{if(!vpmiOk())return;vpmiRequest();vpmiLearn(id);vpmiLearnState.map=true};
 window.vpMidiListening=()=>vpmiLearnState&&vpmiLearnState.map&&vpmiLearnState.k?vpmiMapText({k:vpmiLearnState.k},true):'';
 window.vpMidiDisarm=()=>{if(vpmiLearnState&&vpmiLearnState.map)vpmiLearnStop()};
-window.vpMidiRemove=id=>{let M=vpmiState();if(!M.map[id])return false;delete M.map[id];save();return true};
+window.vpMidiRemove=id=>{let M=vpmiState();if(!M.map[id])return false;delete M.map[id];save();vpmiMapped();return true};
 window.vpMidi={
  open:()=>window.vpOpenMidi(),
  /* a test controller: the break tests have no MIDI hardware; send(bytes) goes through the same path as a real port */

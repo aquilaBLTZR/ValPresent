@@ -101,7 +101,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   can be `hold` or `tog` too, a CC `press` (the row's list: Press / Hold / Toggle); Hold = on while down, back to how it
   was when let go (`vpmiHeld` id → {was, k}: any release of that control lets go, before learning and the keyboard editor's
   stop; a controller that goes away lets go of all). LEARN learns Hold from a pad still down after 0.6 s (`vpmiHoldWatch`);
-  Flash is Hold by default (`VPMI_HOLD`). A Program Change set to no command
+  Flash is Hold by default (`VPMI_HOLD`, and commands with `hold: true`). 2.0.5: `fx.L<n>.hold` (Layer N: effects while held):
+  once it has a control (MIDI or a key, `vplFxHasCtl`), that layer's effects reach the outputs only while the control is on
+  (`VFXH`, runtime only; `vplFxGated(L)` in the payload's `fxOff`, the FX mark (`.held`, dashed) and Effects Settings'
+  `.vfx-held`); MIDI map changes call `vpmiMapped()`. A Program Change set to no command
   plays the column (LAYERS, `vpLayers.triggerColumn`) or VJ loop (SINGLE) of its number unless `S.midi.pcPlay` is false.
   MIDI MAP MODE (its button in MIDI Shortcuts, `data-onscreen`; no Settings item) is the keyboard MAP MODE (keys code, `vpkMap(on,'midi')`, `window.vpMidiMap`, `body.vp-midimap`) with
   learning done by the MIDI code (`vpMidiArm`; `vpkMidiAssigned` reports back); a layer's opacity slider maps `fader.L<n>`.

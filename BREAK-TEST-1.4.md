@@ -648,6 +648,13 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.5 (Q11)
+
+- Q11: "Layer 1: effects while held" is listed in MIDI Shortcuts (search "while held": the eight layer rows); a pad tap
+  while learning gives it Hold; then layer 1's effects are left out of the outputs (payload fxOff) while the pad is up and
+  sent while it is held, with the FX mark grey and dashed and Effects Settings saying WHILE HELD, then HELD; a toggle CC
+  does the same while on; the layer's own fxOff stays false throughout; with the control removed nothing is held back.
+
 ## 2.0.4 (Q10)
 
 - Q10: a Note pad set to Hold keeps Flash on while held (still on after 0.7 s) and off when let go; Hold leaves a Blackout

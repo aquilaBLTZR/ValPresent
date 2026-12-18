@@ -196,6 +196,23 @@ await ev(`openProjectOutput();1`); await sleep(3500);
     r === J({ nHold: true, nStill: true, nLet: false, wasOn1: true, wasOn2: true, both: 'rgb(0, 0, 0) 1', after: 'rgb(0, 0, 0) 0', strobe: 'vpFxoStrobe false', noteKinds: 'note,hold,tog', letLearn: 'false 0 true',
       learnHold: J({ k: 'n:0:41', s: 'hold' }), holdSel: 'hold true', learnTap: J({ k: 'n:0:42', s: 'note' }), learnFlash: J({ k: 'n:0:43', s: 'hold' }), ccWait: true, learnCC: J({ k: 'c:0:23', s: 'btn' }), preRemove: true, removed: 'false 0' }), r); }
 
+// Q11 (2.0.5) "Layer 1: effects while held": once it has a control, layer 1's effects reach the outputs only while that
+// control is on (a learned pad: Hold by default; a toggle CC); the FX mark is grey and dashed while waiting, Effects
+// Settings says WHILE HELD / HELD; nothing is saved into the layer (fxOff stays false); without a control it does nothing
+{ const r = await ev(`(async()=>{const W=ms=>new Promise(r=>setTimeout(r,ms));let d=vpMidi.testDevice('Q Pads'),keep=JSON.stringify(S.midi||{});
+   S.midi={device:'Q Pads',map:{},pcPlay:true,v204:1};if(!(vplFxOf(S.comp.layers[0],0)||[]).length)vpEffects.add(0,0,'invert');let C=S.comp,k=vplFxKey(C.layers[0],0);delete C.fx[k].off;C.layers[0].fxOff=false;C.fxSel=k;vplCommit();vplTrigger(0,0);await W(400);
+   let o={},st=()=>{let b=document.querySelector('#vplGrid .vpl-cell[data-layer="0"][data-col="0"] .vpl-fxb'),p=vplPayload().layers[0];return [!!p.fx,p.fxOff,b?b.className:'',document.querySelector('#vpFxPanel .vfx-held')?.textContent||'',C.layers[0].fxOff].join('|')};
+   o.free=st();
+   vpMidi.open();await W(100);vpmiGroup='@set';vpmiQuery='while held';vpmiPaint();let M=document.getElementById('vpMidiModal');o.rows=M.querySelectorAll('.vpmi-row[data-id^="fx.L"][data-id$=".hold"]').length;
+   M.querySelector('.vpmi-row[data-id="fx.L1.hold"] [data-learn]').click();await W(30);d.send([0x90,45,100]);await W(60);d.send([0x80,45,0]);await W(800);o.learned=JSON.stringify(vpMidi.state().map['fx.L1.hold']);M.classList.remove('open');await W(50);
+   o.wait=st();d.send([0x90,45,100]);await W(80);o.held=st();d.send([0x80,45,0]);await W(80);o.let=st();
+   S.midi.map['fx.L1.hold']={k:'c:0:24',s:'tog'};vpmiMapped();await W(50);d.send([0xB0,24,127]);await W(80);o.togOn=st();d.send([0xB0,24,0]);await W(80);o.togOff=st();
+   vpMidiRemove('fx.L1.hold');await W(80);o.removed=st();
+   d.remove();S.midi=JSON.parse(keep);vfxHoldSet(0,false);vpmiMapped();return JSON.stringify(o)})()`);
+  const free = 'true|false|vpl-fxb||false', wait = 'true|true|vpl-fxb off held|WHILE HELD|false', held = 'true|false|vpl-fxb|HELD|false';
+  rec('Q11', 'Layer 1: effects while held: learned from a pad tap as Hold; layer 1\'s effects then reach the outputs only while the pad is held (or a toggle CC is on); the FX mark waits grey and dashed, Effects Settings says WHILE HELD / HELD; the layer\'s own switch is not changed; without a control nothing is held back',
+    r === J({ free, rows: 8, learned: J({ k: 'n:0:45', s: 'hold' }), wait, held, let: wait, togOn: held, togOff: wait, removed: free }), r); }
+
 await closeWins(isOut);
 saveResults('resQ.json');
 m.close(); process.exit(0);
