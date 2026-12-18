@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.4
+
+- **MIDI Hold**: hold a pad for an effect, like a manual flash: white while you hold the pad, gone when you let go. It works with Flash, Blackout, Strobe, effects off, bypass, solo and show / hide lyrics, now also from pads that send Notes (most pads do). To set it up, press LEARN next to the command in Settings > MIDI Shortcuts, then press the pad and keep it down for a moment: the row says **Hold**. A quick tap gives **Press** (once per press); you can switch between Press, Hold and Toggle in the row's list. Flash is learned as Hold by default
+- **Momentary fixes**: a held effect always goes away when you let go of the pad (also while learning another command, or when the controller is unplugged), a long press while learning no longer turns into a toggle, and Hold no longer switches off an effect that was already on
+- **Flash, Blackout and Strobe** work together: a Flash during a Blackout shows white, and Strobe keeps flickering after a Flash
+
 ## What's new in vPresenter 2.0.3
 
 - **Update automatically**: a new checkbox in the update window (Help > Check for Updates, or Settings > Update Automatically). On, as before, new versions download by themselves. Off, vPresenter shows a new version first and asks: **Download Now**, **Remind Me Tomorrow** or **Skip This Version**

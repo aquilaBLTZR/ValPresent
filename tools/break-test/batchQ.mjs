@@ -106,11 +106,13 @@ await ev(`openProjectOutput();1`); await sleep(3500);
   const eng = await o.ev(`J=JSON.stringify,J({gl:!!VFXE.gl,running:!!VFXE.raf})`);
   const diag = (inv && keyed && inv[3] === 255) ? '' : await o.ev(`JSON.stringify([...document.querySelectorAll('#vpLayers .vpl-fxc')].map(c=>{let v=c.previousElementSibling;return [c.width,c.height,c.style.opacity,v&&v.tagName,v&&v.dataset.loopId,v&&v.readyState,v&&v.paused,v&&+(v.currentTime||0).toFixed(2)]}))+' map:'+[...VPL.map.values()].map(s=>s.mode+':'+s.id+':'+s.fx.size+':'+s.fxOff).join(',')+' vis:'+document.visibilityState+' main:'+JSON.stringify(window.opener&&window.opener.S.comp.layers.map(l=>[l.liveId,l.liveCol,!!l.fxOff]))`);
   // Flash and Blackout
-  await ev(`vpEffects.flash(true);1`); await sleep(250); const fl = await o.ev(`getComputedStyle(document.getElementById('vpFxo')).opacity`);
-  await ev(`vpEffects.flash(false);vpEffects.blackout(true);1`); await sleep(400); const bk = await o.ev(`getComputedStyle(document.getElementById('vpFxo')).backgroundColor+' '+getComputedStyle(document.getElementById('vpFxo')).opacity`);
-  await ev(`vpEffects.blackout(false);1`); await sleep(400); const off = await o.ev(`getComputedStyle(document.getElementById('vpFxo')).opacity`);
+  /* 2.0.4: the box is the Blackout (black), its ::after the white of Flash and Strobe */
+  const fxo = `(()=>{let X=document.getElementById('vpFxo');return getComputedStyle(X).backgroundColor+' '+getComputedStyle(X,'::after').opacity})()`;
+  await ev(`vpEffects.flash(true);1`); await sleep(250); const fl = await o.ev(fxo);
+  await ev(`vpEffects.flash(false);vpEffects.blackout(true);1`); await sleep(400); const bk = await o.ev(fxo);
+  await ev(`vpEffects.blackout(false);1`); await sleep(400); const off = await o.ev(fxo);
   rec('Q5', 'Project Output draws the live clip\'s effects (Invert: blue becomes yellow; a Chroma Key on that yellow makes it see-through and keeps the box); Flash and Blackout cover the VJ picture and go away',
-    Array.isArray(inv) && inv[0] > 200 && inv[1] > 150 && inv[2] < 80 && Array.isArray(keyed) && keyed[3] === 0 && keyed[4] > 0 && keyed[4] < keyed[5] / 2 && eng === J({ gl: true, running: true }) && fl === '1' && bk === 'rgb(0, 0, 0) 1' && off === '0', J({ inv, keyed, eng, fl, bk, off, diag }));
+    Array.isArray(inv) && inv[0] > 200 && inv[1] > 150 && inv[2] < 80 && Array.isArray(keyed) && keyed[3] === 0 && keyed[4] > 0 && keyed[4] < keyed[5] / 2 && eng === J({ gl: true, running: true }) && fl === 'rgba(0, 0, 0, 0) 1' && bk === 'rgb(0, 0, 0) 0' && off === 'rgba(0, 0, 0, 0) 0', J({ inv, keyed, eng, fl, bk, off, diag }));
   o.close(); }
 
 // Q6 effects go with a dragged clip (Ctrl copies them), another loop in the slot drops them, undo brings them back
@@ -169,6 +171,30 @@ await ev(`openProjectOutput();1`); await sleep(3500);
     o.start.fx && o.start.a === 'true' && o.start.b === 'vpl-fxb' && /\boff\b/.test(o.off.b) && o.off.a === 'false' && !o.off.fx && o.off.off && o.off.each === o.start.each && o.off.clip === 'CLIP EFFECTS OFF'
     && o.on.fx && !o.on.off && o.on.b === 'vpl-fxb' && o.on.clip === 'CLIP EFFECTS ON' && o.layerOff.layerOff && /\boff\b/.test(o.layerOff.b) && !o.layerBack.layerOff && o.layerBack.b === 'vpl-fxb'
     && o.panel.off && /\boff\b/.test(o.panel.b) && !o.panel.fx && !o.undo.off && o.undo.fx && o.undo.b === 'vpl-fxb', J(o)); }
+
+// Q10 (2.0.4) MIDI Hold: a Note pad on Hold keeps Flash on while held; Hold leaves on what was on; letting go while LEARN
+// waits still lets go; LEARN + holding the pad learns Hold (a tap: Press; Flash: Hold); a CC held 2 s while learning waits
+// for its 0; Flash and Blackout together; Strobe still flickers after a Flash pulse; a controller that goes away lets go
+{ const r = await ev(`(async()=>{const W=ms=>new Promise(r=>setTimeout(r,ms));let d=vpMidi.testDevice('Q Pads'),keep=JSON.stringify(S.midi||{});
+   S.midi={device:'Q Pads',map:{'fx.flash':{k:'n:0:40',s:'hold'},'fx.blackout':{k:'c:0:21',s:'tog'},'fx.strobe':{k:'n:0:36',s:'note'}},pcPlay:true,v204:1};
+   let o={},X=document.getElementById('vpFxo'),af=()=>getComputedStyle(X,'::after');vpEffects.flash(false);vpEffects.blackout(false);vpEffects.strobe(false);
+   d.send([0x90,40,100]);await W(40);o.nHold=VFXO.flash;await W(700);o.nStill=VFXO.flash;d.send([0x80,40,0]);await W(40);o.nLet=VFXO.flash;
+   vpEffects.blackout(true);S.midi.map['fx.blackout']={k:'n:0:44',s:'hold'};d.send([0x90,44,90]);await W(30);o.wasOn1=VFXO.black;d.send([0x90,44,0]);await W(30);o.wasOn2=VFXO.black;vpEffects.blackout(false);
+   vpEffects.blackout(true);vpEffects.flash(true);await W(300);o.both=getComputedStyle(X).backgroundColor+' '+af().opacity;vpEffects.flash(false);await W(400);o.after=getComputedStyle(X).backgroundColor+' '+af().opacity;vpEffects.blackout(false);
+   vpEffects.flash();await W(700);vpEffects.strobe(true);await W(50);o.strobe=af().animationName+' '+X.classList.contains('pulse');vpEffects.strobe(false);
+   vpMidi.open();await W(100);vpmiGroup='@set';vpmiQuery='';vpmiPaint();let M=document.getElementById('vpMidiModal'),learn=id=>M.querySelector('.vpmi-row[data-id="'+id+'"] [data-learn]').click();
+   o.noteKinds=[...M.querySelectorAll('.vpmi-row[data-id="fx.flash"] select.vpmi-kind option')].map(x=>x.value).join(',');
+   d.send([0x90,40,100]);await W(30);learn('fx.strobe');await W(30);d.send([0x80,40,0]);await W(30);o.letLearn=VFXO.flash+' '+vpMidi.held().length+' '+!!vpMidi.learning();vpmiLearnStop();vpmiPaint();
+   learn('fx.blackout');await W(30);d.send([0x90,41,100]);await W(900);d.send([0x80,41,0]);await W(100);o.learnHold=JSON.stringify(vpMidi.state().map['fx.blackout']);let sel=M.querySelector('.vpmi-row[data-id="fx.blackout"] select.vpmi-kind');o.holdSel=sel?sel.value+' '+sel.classList.contains('hold'):'';
+   learn('fx.strobe');await W(30);d.send([0x90,42,100]);await W(60);d.send([0x80,42,0]);await W(800);o.learnTap=JSON.stringify(vpMidi.state().map['fx.strobe']);
+   learn('fx.flash');await W(30);d.send([0x90,43,100]);await W(60);d.send([0x80,43,0]);await W(800);o.learnFlash=JSON.stringify(vpMidi.state().map['fx.flash']);
+   learn('fx.blackout');await W(30);d.send([0xB0,23,127]);await W(2000);o.ccWait=!!vpMidi.learning();d.send([0xB0,23,0]);await W(80);o.learnCC=JSON.stringify(vpMidi.state().map['fx.blackout']);
+   M.classList.remove('open');await W(30);
+   d.send([0x90,43,100]);await W(30);o.preRemove=VFXO.flash;d.remove();await W(30);o.removed=VFXO.flash+' '+vpMidi.held().length;
+   S.midi=JSON.parse(keep);vpEffects.flash(false);vpEffects.blackout(false);vpEffects.strobe(false);return JSON.stringify(o)})()`);
+  rec('Q10', 'MIDI Hold: a Note pad on Hold keeps Flash on while held and lets go on release (also while LEARN waits, and when the controller goes away); Hold leaves on what was already on; LEARN + holding the pad learns Hold, a tap learns Press (Flash: Hold); a CC held 2 s while learning waits for its 0 (Hold); Flash shows over Blackout; Strobe flickers after a Flash pulse',
+    r === J({ nHold: true, nStill: true, nLet: false, wasOn1: true, wasOn2: true, both: 'rgb(0, 0, 0) 1', after: 'rgb(0, 0, 0) 0', strobe: 'vpFxoStrobe false', noteKinds: 'note,hold,tog', letLearn: 'false 0 true',
+      learnHold: J({ k: 'n:0:41', s: 'hold' }), holdSel: 'hold true', learnTap: J({ k: 'n:0:42', s: 'note' }), learnFlash: J({ k: 'n:0:43', s: 'hold' }), ccWait: true, learnCC: J({ k: 'c:0:23', s: 'btn' }), preRemove: true, removed: 'false 0' }), r); }
 
 await closeWins(isOut);
 saveResults('resQ.json');

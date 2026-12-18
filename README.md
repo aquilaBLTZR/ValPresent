@@ -56,9 +56,9 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   never move, and the live lyric stays in the middle of the list (as it does in the app), with the next lines below it.
 - **MIDI shortcuts** — Settings > MIDI Shortcuts: confirm the controller, then LEARN any command (pads, buttons, toggles,
   foot switches, faders, knobs and encoders); faders set the layer opacity. Its MIDI MAP MODE button: click a control on screen, then
-  press a pad or move a fader to assign it. On / off commands (Flash, Blackout, bypass, solo…) follow the control: a Note
-  switches once per press, Momentary is on while held (a manual flash), Toggle follows the control's own on / off, a fader
-  switches past the middle. A Program Change runs the command it is set to; one set to nothing plays the column (LAYERS) or
+  press a pad or move a fader to assign it. On / off commands (Flash, Blackout, bypass, solo…) follow the control: Press
+  runs once per press, Hold is on while the pad is held (a manual flash: LEARN, then keep the pad down for a moment; Flash
+  is Hold by default), Toggle follows the control's own on / off, a fader switches past the middle. A Program Change runs the command it is set to; one set to nothing plays the column (LAYERS) or
   VJ loop (SINGLE) of its number.
 - **Graphics** — on laptops with two graphics chips vPresenter draws on the faster one (Settings > High-Performance
   Graphics). The web versions of Project Output and VJ Loop Output stream .vpc loops and pace them to the browser

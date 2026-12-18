@@ -648,6 +648,16 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.4 (Q10)
+
+- Q10: a Note pad set to Hold keeps Flash on while held (still on after 0.7 s) and off when let go; Hold leaves a Blackout
+  that was already on as it was; a pad let go while LEARN waits for another command still lets go (nothing left held);
+  LEARN + keeping the pad down 0.9 s learns Hold (the row's list shows Hold, marked), a tap learns Press, a tap on Flash
+  learns Hold; a CC pad held 2 s while learning is still being learned and becomes Hold at its 0; a Note row offers
+  Press / Hold / Toggle; Flash over Blackout shows white with the black kept, and the black stays after the Flash; Strobe
+  flickers (its animation) after a Flash pulse; a controller that goes away while a pad holds Flash lets go.
+- Q5 now reads the cover's two layers (the box's black, the ::after's white).
+
 ## 2.0.3 (M22, Q9)
 
 - M22: "Update automatically" off, from the stand-in feed: a new version opens the update window by itself, only after

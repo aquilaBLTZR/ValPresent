@@ -373,6 +373,25 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.4
+   - VERSION: 2.0.4 (package.json, VP_VERSION, release tag v2.0.4). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - MIDI HOLD: Flash, Blackout, Strobe, effects off, bypass, solo and show / hide lyrics can be held from a pad that sends
+     Notes (most pads do; before, a Note could only run the command once, so Flash only blinked). Each such row in MIDI
+     Shortcuts has a list: Press (once), Hold (on while pressed), Toggle (pad set to toggle); CC rows have Press too, and
+     Momentary is called Hold. Setting it up: LEARN, then press the pad and keep it down for a moment (still down after
+     0.6 s: Hold; a tap: Press). Flash is learned as Hold by default, and a Flash already on a Note pad becomes Hold once
+     (S.midi.v204). The Hold choice is marked in blue, and the dialog says how to set it up.
+   - MOMENTARY FIXES: Hold turns the command on while pressed and back to how it was when let go (it inverted a command
+     that was already on). A pad let go while LEARN waits, while the keyboard editor is open, or after its command got
+     another control still lets go (held commands remember their control: vpmiHeld id -> {was, k}); a controller that goes
+     away lets go of everything it held. Learning gives a CC pad held down 4 s (was 1.5 s) to send its 0, so a long press
+     is not learned as a toggle. Changing a row's kind lets go of what it holds.
+   - FLASH / BLACKOUT / STROBE: Strobe stopped flickering after a Flash pulse (the pulse's class stayed and replaced its
+     animation); it is taken off after the pulse. The cover is two layers, so they combine: Blackout is the box (black),
+     the white of Flash and Strobe its ::after, over the black (a Flash during a Blackout shows white, the black stays).
+   - TESTS: Q5 reads the two layers; Q10 (MIDI Hold).
+
    2.0.3
    - VERSION: 2.0.3 (package.json, VP_VERSION, release tag v2.0.3). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -945,7 +964,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.3';
+const VP_VERSION='2.0.4';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -1780,11 +1799,14 @@ html[data-theme-light="1"] .vpl-head:hover .vpl-rs::after{background:var(--lt-li
 /* a clip drawn with its effects: laid exactly over its (hidden) video */
 .vpl-fxc{position:absolute;inset:auto;left:calc(50% + var(--vj-x,0)*1%);top:calc(50% + var(--vj-y,0)*1%);width:calc(var(--vj-w,100)*1%);height:calc(var(--vj-h,100)*1%);transform:translate(-50%,-50%);object-fit:var(--vj-fit,cover);background:transparent;pointer-events:none}
 /* Flash / Blackout / Strobe: over the VJ picture, under the lyric */
-#vpFxo{position:absolute;inset:0;z-index:1;pointer-events:none;background:#fff;opacity:0;transition:opacity .22s ease-out}
-#vpFxo.black{background:#000;opacity:1;transition:opacity .2s ease-out}
-#vpFxo.strobe{background:#fff;transition:none;animation:vpFxoStrobe .1s steps(1,end) infinite}
-#vpFxo.pulse{animation:vpFxoPulse .45s ease-out}
-#vpFxo.flash{background:#fff;opacity:1;transition:none;animation:none}
+/* 2.0.4: two layers, so they combine: the box is the Blackout (black), its ::after the white of a held Flash, a Flash pulse
+   and Strobe, over the black (a flash during Blackout is white and the black stays; Strobe works after a pulse) */
+#vpFxo{position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(0,0,0,0);transition:background-color .2s ease-out}
+#vpFxo.black{background:#000}
+#vpFxo::after{content:'';position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .22s ease-out}
+#vpFxo.pulse::after{animation:vpFxoPulse .45s ease-out}
+#vpFxo.strobe::after{transition:none;animation:vpFxoStrobe .1s steps(1,end) infinite}
+#vpFxo.flash::after{opacity:1;transition:none;animation:none}
 @keyframes vpFxoStrobe{0%{opacity:1}50%{opacity:0}}
 @keyframes vpFxoPulse{0%{opacity:1}100%{opacity:0}}
 body.vp-proxy-on #outputScreen>#vpFxo{visibility:hidden!important}
@@ -2494,6 +2516,13 @@ html[data-theme-light="1"] .vpmi-row.set .vpmi-chip{color:var(--lt-acc-text)}
 .vpmi-head .vpmi-mapbtn{display:inline-flex;align-items:center;gap:6px}
 
 /* 2.0.1: Program Change plays columns / loops */
+/* 2.0.4: Hold (on while pressed) stands out in the list, and how to set it up is said under it */
+.vpmi-kind.hold{border-color:#58a7ff;color:#58a7ff;font-weight:700}
+.vpmi-note.vpmi-hold{margin-top:8px;padding:7px 10px;border-left:3px solid #58a7ff;background:rgba(88,167,255,.08);border-radius:0 6px 6px 0;color:inherit}
+.vpmi-note.vpmi-hold b{color:#58a7ff}
+html[data-theme-light="1"] .vpmi-kind.hold{border-color:var(--lt-fill);color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vpmi-note.vpmi-hold{border-left-color:var(--lt-fill);background:rgba(24,96,191,.07)}
+html[data-theme-light="1"] .vpmi-note.vpmi-hold b{color:var(--lt-acc-text)}
 .vpmi-pc{display:flex;align-items:center;gap:6px;margin:6px 0 0;font-size:11px;color:var(--muted,#9aabbd);cursor:pointer}
 .vpmi-pc input{margin:0}
 /* 2.0 Screen Output: no mouse pointer on the screen an output fills */
@@ -3715,7 +3744,8 @@ function vfxKick(){try{if(!VFXE.raf&&!VFXE.failed)VFXE.raf=requestAnimationFrame
 const VFXO={flash:false,black:false,strobe:false,pulse:0};
 function vfxoEl(){let scr=$('#outputScreen');if(!scr)return null;let e=document.getElementById('vpFxo');if(!e||!e.isConnected){e=document.createElement('div');e.id='vpFxo';e.setAttribute('aria-hidden','true');scr.insertBefore(e,$('#outputText'))}return e}
 function vfxoApply(s){let e=vfxoEl();if(!e)return;e.classList.toggle('black',!!s.black);e.classList.toggle('strobe',!!s.strobe);e.classList.toggle('flash',!!s.flash);
- if(s.pulse&&s.pulse!==e.__pulse&&Date.now()-s.pulse<1000){e.__pulse=s.pulse;e.classList.remove('pulse');void e.offsetWidth;e.classList.add('pulse')}}
+ /* a pulse plays once and its class goes again (2.0.4: a pulse class left on held Strobe's animation off) */
+ if(s.pulse&&s.pulse!==e.__pulse&&Date.now()-s.pulse<1000){e.__pulse=s.pulse;e.classList.remove('pulse');void e.offsetWidth;e.classList.add('pulse');clearTimeout(e.__pt);e.__pt=setTimeout(()=>e.classList.remove('pulse'),480)}}
 function vfxoSend(){vfxoApply(VFXO);try{if(typeof outputBus!=='undefined'&&outputBus&&vpBooted)outputBus.postMessage({type:'vp-fxo',...VFXO})}catch(e){}
  document.body.classList.toggle('vfxo-flash',VFXO.flash);document.body.classList.toggle('vfxo-black',VFXO.black);document.body.classList.toggle('vfxo-strobe',VFXO.strobe);vfxPanelPaint()}
 function vfxoSet(k,on){on=!!on;if(VFXO[k]===on)return;VFXO[k]=on;vfxoSend()}
@@ -4463,14 +4493,25 @@ window.vpOpenControl=function(){if(!vpcOk()){msg('Wireless Control needs the vPr
    the VPK command) follow how the control works, as the controller is set up (pad modes NOTE / CC MOMENTARY / CC TOGGLE /
    PROG CHANGE):
      Note                     press once: the command runs (Flash flashes once, Blackout switches)
-     CC button (Momentary)    on while held, back when let go (vpmiHeld keeps the state from before)
+     CC button (Hold)         on while held, back when let go (vpmiHeld keeps the state from before)
      CC toggle                follows the control: on, then off at the next press (a control that always sends the same
                               value switches at each press)
      CC fader / knob          on above the middle, off below
      Program Change           runs its command; a Program Change set to no command plays the column (LAYERS) or loop
-                              (SINGLE) of its number (S.midi.pcPlay, on unless turned off in the dialog) ===== */
+                              (SINGLE) of its number (S.midi.pcPlay, on unless turned off in the dialog)
+   2.0.4: what an on / off command does is chosen per control in the list, for pads that send Notes too (most pads do):
+     Press (note / press)     each press runs the command once (Flash flashes once, Blackout switches)
+     Hold (hold / btn)        on while the pad is down, back to how it was when it is let go (a manual flash)
+     Toggle (tog)             follows the pad's own on / off (a pad in toggle mode: on at one press, off at the next)
+   Learning finds it: a pad still held down 0.6 s after it was pressed is learned as Hold (so: LEARN, then hold the pad);
+   Flash is Hold by default (its pulse is a key or a Press). A CC that sends one value and nothing more is given 4 s to send
+   its 0 (a long hold) before it counts as a toggle. Held states go back when the controller goes away. ===== */
 const VPMI_FADERS=[{id:'fader.sel.opacity',label:'Selected layer opacity'},...Array.from({length:8},(_,i)=>({id:'fader.L'+(i+1)+'.opacity',label:'Layer '+(i+1)+' opacity'}))];
-const VPMI_KINDS=[['btn','Momentary (hold)'],['tog','Toggle (press on, press off)'],['abs','Fader / knob'],['rel2','Encoder (1 / 127)'],['relB','Encoder (63 / 65)']];
+const VPMI_KINDS=[['press','Press (once)'],['btn','Hold (momentary)'],['tog','Toggle (press on, press off)'],['abs','Fader / knob'],['rel2','Encoder (1 / 127)'],['relB','Encoder (63 / 65)']];
+/* 2.0.4: a Note on an on / off command: Press, Hold or Toggle; Flash is learned as Hold */
+const VPMI_NOTE_KINDS=[['note','Press (once)'],['hold','Hold (on while pressed)'],['tog','Toggle (pad set to toggle)']],VPMI_HOLD=new Set(['fx.flash']);
+const vpmiOnOff=id=>!!(VPK_BY[id]&&VPK_BY[id].get&&VPK_BY[id].set);
+let vpmiHoldWatch=null;
 let vpmiAccess=null,vpmiAsked=false,vpmiErr='',vpmiModal=null,vpmiStep='',vpmiLearnState=null,vpmiGroup='',vpmiQuery='',vpmiSaveT=0,vpmiFRaf=0;
 const vpmiFake=new Map(),vpmiLast=new Map(),vpmiSeen=new Map(),vpmiFQ=new Map(),vpmiHeld=new Map();
 function vpmiOk(){return!(typeof isOutputWindow!=='undefined'&&(isOutputWindow||isChromaWindow))&&!(typeof isOverlayPage!=='undefined'&&isOverlayPage)}
@@ -4488,18 +4529,24 @@ function vpmiParse(d){if(!d||d.length<2)return null;let st=d[0]&0xf0,ch=d[0]&15;
 function vpmiMsgText(p){let c=' · ch '+(p.ch+1);return p.t==='n'?'Note '+p.n+(p.v?'':' off')+c:p.t==='p'?'Program '+(p.n+1)+c:p.t==='b'?'Pitch bend '+Math.round(p.v)+c:'CC '+p.n+' = '+p.v+c}
 function vpmiMapText(m,short){if(!m||!m.k)return'';let [t,ch,n]=m.k.split(':'),c=' · ch '+(+ch+1);
  if(t==='n')return'Note '+n+c;if(t==='p')return'Program '+(+n+1)+c;if(t==='b')return'Pitch bend'+c;
- let kind={btn:'momentary',tog:'toggle',abs:'fader',rel2:'encoder',relB:'encoder'}[m.s]||'';if(short||!kind)return'CC '+n+c;
+ let kind={press:'press',btn:'momentary',tog:'toggle',abs:'fader',rel2:'encoder',relB:'encoder'}[m.s]||'';if(short||!kind)return'CC '+n+c;
  return'CC '+n+' · '+kind+(m.s==='rel2'||m.s==='relB'?(m.dir<0?' ⟲':' ⟳'):'')+c}
 function vpmiListen(){if(!vpmiAccess)return;for(const i of vpmiAccess.inputs.values())i.onmidimessage=e=>vpmiIn(i.name||'MIDI device',e.data)}
 function vpmiRequest(){if(vpmiAccess||vpmiAsked)return Promise.resolve(vpmiAccess);vpmiAsked=true;
  if(!navigator.requestMIDIAccess){vpmiErr='This browser has no MIDI. Use the vPresenter desktop app.';return Promise.resolve(null)}
- return navigator.requestMIDIAccess({sysex:false}).then(a=>{vpmiAccess=a;vpmiErr='';vpmiListen();a.onstatechange=()=>{vpmiListen();vpmiPaint()};vpmiPaint();return a},
+ return navigator.requestMIDIAccess({sysex:false}).then(a=>{vpmiAccess=a;vpmiErr='';vpmiListen();a.onstatechange=()=>{vpmiListen();if(!vpmiInputs().some(i=>i.name===vpmiState().device))vpmiReleaseAll();vpmiPaint()};vpmiPaint();return a},
   e=>{vpmiErr='MIDI is not available'+(e&&e.message?': '+e.message:'.');vpmiAsked=false;vpmiPaint();return null})}
+/* 2.0.4: every command held down by a pad goes back (the controller went away: its release will never come) */
+function vpmiReleaseAll(){for(const [id,h] of [...vpmiHeld]){vpmiHeld.delete(id);try{VPK_BY[id]?.set(h.was)}catch(e){}}for(const k of [...vpmiLast.keys()])vpmiLast.delete(k)}
+/* a control let go: what it holds goes back (vpmiHeld: id → {was, k}); runs before learning and the keyboard editor's
+   stop, so a pad let go there never leaves Flash or Blackout on */
+function vpmiLetGo(k){for(const [id,h] of [...vpmiHeld])if(h.k===k){vpmiHeld.delete(id);try{VPK_BY[id]?.set(h.was)}catch(e){console.error('MIDI',id,e)}}}
 /* one message from a controller */
 function vpmiIn(dev,data){let p=vpmiParse(data);if(!p)return;let first=!vpmiSeen.has(dev),k=p.t+':'+p.ch+':'+p.n,prev=vpmiLast.get(dev+'|'+k);vpmiLast.set(dev+'|'+k,p.v);
  if(!(p.t==='n'&&!p.v))vpmiSeen.set(dev,{text:vpmiMsgText(p),t:Date.now()});
  let M=vpmiState();vpmiActivity(dev,k,first);
  if(dev!==M.device)return;
+ if(!(p.v>0)&&vpmiHeld.size)vpmiLetGo(k);
  if(vpmiLearnState){vpmiLearnFeed(p,k);return}
  if(document.querySelector('#shortcutsModal.open'))return; // the keyboard editor is open
  let hit=false;for(const [id,m] of Object.entries(M.map))if(m&&m.k===k){hit=true;vpmiFire(id,m,p,prev)}
@@ -4517,9 +4564,13 @@ function vpmiFire(id,m,p,prev){let fire=false,level=null,delta=0;
  if(vpmiIsFader(id)){if(delta)vpmiFader(id,null,delta*.01);else if(level!==null)vpmiFader(id,level,0);return}
  let c=VPK_BY[id];if(!c)return;
  if(c.ctx!=='any'&&c.ctx!==(S.vjLayout==='layers'?'layers':'single'))return;
- /* 2.0.1: on / off commands follow the control (see the top) */
- if(c.get&&c.set&&p.t!=='n'&&p.t!=='p'&&m.s!=='rel2'&&m.s!=='relB'){let v=p.v,was=prev;try{
-  if(m.s==='btn'){if(v>0&&!(was>0)){vpmiHeld.set(id,!!c.get());c.set(!c.get())}else if(!(v>0)&&was>0&&vpmiHeld.has(id)){c.set(vpmiHeld.get(id));vpmiHeld.delete(id)}}
+ /* 2.0.1: on / off commands follow the control (see the top); 2.0.4: Notes too, when set to Hold or Toggle */
+ if(c.get&&c.set&&p.t!=='p'&&m.s!=='rel2'&&m.s!=='relB'&&(p.t!=='n'||m.s==='hold'||m.s==='tog')){let v=p.v,was=prev;try{
+  /* Hold: on while down, back to how it was when let go (already on: it stays on) */
+  if(m.s==='btn'||m.s==='hold'){if(v>0&&!(was>0)){if(!vpmiHeld.has(id))vpmiHeld.set(id,{was:!!c.get(),k:m.k});c.set(true)}}
+  /* Press on a CC: once per press (a button sending 127 / 0, or one that sends the same value at every press) */
+  else if(m.s==='press'){if(v>0&&(!(was>0)||was===v))c.run()}
+  else if(p.t==='n')c.set(v>0);
   else if(m.s==='tog'){if(was!==undefined&&was===v&&v>0)c.set(!c.get());else c.set(v>0)}
   else{if((was??0)<64&&v>=64)c.set(true);else if((was??127)>=64&&v<64)c.set(false)}}catch(e){console.error('MIDI',id,e)}return}
  if(!fire)return;
@@ -4538,10 +4589,15 @@ function vpmiLearnFeed(p,k){let L=vpmiLearnState;
  if(!L.k){if(p.t==='n'&&!p.v)return;
   if(vpmiIsFader(L.id)&&(p.t==='n'||p.t==='p')){msg('Use a fader or knob for '+vpmiLabel(L.id)+'.');return}
   L.k=k;L.t=p.t;L.vals=[p.v];
-  if(p.t==='n'){vpmiAssign({k,s:'note'});return}
+  if(p.t==='n'){let id=L.id,oo=vpmiOnOff(id);vpmiAssign({k,s:oo&&VPMI_HOLD.has(id)?'hold':'note'});
+   /* still held down 0.6 s later: a Hold (LEARN, then hold the pad); a quick tap keeps the default */
+   if(oo){clearTimeout(vpmiHoldWatch?.timer);let dev=vpmiState().device;vpmiHoldWatch={id,k,timer:setTimeout(()=>{let w=vpmiHoldWatch;vpmiHoldWatch=null;let mp=vpmiState().map[id];
+    if(!w||!mp||mp.k!==k||!(vpmiLast.get(dev+'|'+k)>0))return;if(mp.s!=='hold'){mp.s='hold';save()}vpmiPaint();msg(vpmiMapText(mp)+' → '+vpmiLabel(id)+' · Hold: on while pressed')},600)}}
+   return}
   if(p.t==='p'){vpmiAssign({k,s:'pc'});return}
   if(p.t==='b'){L.timer=setTimeout(()=>vpmiAssign({k,s:'pb'}),400);vpmiPaint();if(L.map&&typeof vpkMapMsg==='function')vpkMapMsg();return}
-  L.timer=setTimeout(vpmiDecide,1500);vpmiPaint();if(L.map&&typeof vpkMapMsg==='function')vpkMapMsg();return}
+  /* one value and nothing more: wait for its 0 (a pad held down while learning), then it counts as a toggle */
+  L.timer=setTimeout(vpmiDecide,p.v>0&&!vpmiIsFader(L.id)?4000:1500);vpmiPaint();if(L.map&&typeof vpkMapMsg==='function')vpkMapMsg();return}
  if(k!==L.k||p.t!==L.t)return;L.vals.push(p.v);
  if(p.t!=='c')return;
  if(L.vals.length===2&&L.vals[0]>0&&L.vals[1]===0){vpmiDecide();return}
@@ -4557,7 +4613,7 @@ function vpmiDecide(){let L=vpmiLearnState;if(!L||!L.k)return;clearTimeout(L.tim
 function vpmiAssign(m){let L=vpmiLearnState;if(!L)return;vpmiLearnStop();let M=vpmiState(),ctx=vpmiCtx(L.id),moved=[];
  for(const [id,o] of Object.entries(M.map)){if(id===L.id||!o||o.k!==m.k||(o.dir||0)!==(m.dir||0))continue;let oc=vpmiCtx(id);
   if(ctx==='any'||oc==='any'||oc===ctx){delete M.map[id];moved.push(vpmiLabel(id))}}
- M.map[L.id]=m;save();msg(vpmiMapText(m)+' → '+vpmiLabel(L.id)+(moved.length?' (was '+moved.join(', ')+')':''));vpmiPaint();
+ M.map[L.id]=m;save();msg(vpmiMapText(m)+' → '+vpmiLabel(L.id)+(vpmiOnOff(L.id)&&(m.s==='btn'||m.s==='hold')?' · Hold: on while pressed':'')+(moved.length?' (was '+moved.join(', ')+')':''));vpmiPaint();
  if(L.map&&typeof window.vpkMidiAssigned==='function')window.vpkMidiAssigned(L.id,vpmiMapText(m,m.k[0]==='c'),moved)}
 /* the dialog */
 function vpmiActivity(dev,k,first){if(!vpmiModal||!vpmiModal.classList.contains('open'))return;
@@ -4578,12 +4634,14 @@ function vpmiPaint(){let m=vpmiModal;if(!m||!m.classList.contains('open'))return
  let on=ins.some(i=>i.name===M.device),L=vpmiLearnState,rows=vpmiRows(),groups=vpmiGroups();if(!groups.some(g=>g[0]===vpmiGroup))vpmiGroup=Object.keys(M.map).length?'@set':VPK[0].group;
  let head='<div class="vpmi-head"><i class="vpmi-dot'+(on?' on':'')+'"></i><b>'+vpmiEsc(M.device)+'</b><span>'+(on?'connected':'not connected')+'</span><em class="vpmi-last">'+vpmiEsc(vpmiSeen.get(M.device)?.text||'')+'</em><button type="button" class="action dark" data-change>CHANGE CONTROLLER</button><button type="button" class="action vpmi-mapbtn" data-onscreen title="MIDI MAP MODE: click a control in the app, then press a pad or move a fader (Backspace removes it, Escape stops)">'+(typeof vpIcon==='function'?vpIcon('map',13):'')+'MIDI MAP MODE</button></div>'+
   '<div class="vpmi-tools"><select class="vpmi-group" aria-label="Group">'+groups.map(([v,t])=>'<option value="'+vpmiEsc(v)+'"'+(v===vpmiGroup?' selected':'')+'>'+vpmiEsc(t)+'</option>').join('')+'</select><input class="vpmi-q" type="search" placeholder="Search" aria-label="Search commands" value="'+vpmiEsc(vpmiQuery)+'"><button type="button" class="action dark" data-clearall'+(Object.keys(M.map).length?'':' disabled')+'>CLEAR ALL</button></div>';
- let list=rows.map(r=>{let mp=M.map[r.id],learning=L&&L.id===r.id,cc=mp&&mp.k&&mp.k[0]==='c';
+ let list=rows.map(r=>{let mp=M.map[r.id],learning=L&&L.id===r.id,cc=mp&&mp.k&&mp.k[0]==='c',oo=vpmiOnOff(r.id),note=oo&&mp&&mp.k&&mp.k[0]==='n';
   return'<div class="vpmi-row'+(learning?' learn':'')+(mp?' set':'')+'" data-id="'+vpmiEsc(r.id)+'"><span class="vpmi-label">'+vpmiEsc(r.label)+(r.ctx!=='any'?'<small>'+(r.ctx==='layers'?'LAYERS':'SINGLE')+'</small>':'')+'</span>'+
    '<span class="vpmi-chip">'+(learning?(L.k?'Listening… '+vpmiEsc(vpmiMapText({k:L.k},true)):(vpmiIsFader(r.id)?'Move a fader or knob…':'Press a pad or button, or move a control…')):vpmiEsc(vpmiMapText(mp,cc))||'—')+'</span>'+
-   (cc&&!learning?'<select class="vpmi-kind" aria-label="Kind of control">'+VPMI_KINDS.filter(([v])=>!vpmiIsFader(r.id)||v==='abs'||v[0]==='r').map(([v,t])=>'<option value="'+v+'"'+(mp.s===v?' selected':'')+'>'+t+'</option>').join('')+'</select>':'')+
+   (cc&&!learning?'<select class="vpmi-kind'+(mp.s==='btn'&&oo?' hold':'')+'" aria-label="What the control does">'+VPMI_KINDS.filter(([v])=>(!vpmiIsFader(r.id)||v==='abs'||v[0]==='r')&&(v!=='press'||oo)).map(([v,t])=>'<option value="'+v+'"'+(mp.s===v?' selected':'')+'>'+(oo||v!=='btn'?t:'Momentary (button)')+'</option>').join('')+'</select>':'')+
+   (note&&!learning?'<select class="vpmi-kind'+(mp.s==='hold'?' hold':'')+'" aria-label="What the pad does">'+VPMI_NOTE_KINDS.map(([v,t])=>'<option value="'+v+'"'+(mp.s===v?' selected':'')+'>'+t+'</option>').join('')+'</select>':'')+
    '<button type="button" class="action'+(learning?'':' dark')+'" data-learn>'+(learning?'CANCEL':'LEARN')+'</button><button type="button" class="action dark vpmi-x" data-clear title="Remove"'+(mp?'':' disabled')+'>✕</button></div>'}).join('')||'<p class="vpmi-none">'+(vpmiGroup==='@set'&&!vpmiQuery?'Nothing assigned yet. Pick a group and press LEARN next to a command.':'No commands found.')+'</p>';
- let html=head+'<div class="vpmi-list">'+list+'</div><p class="vpmi-note">LEARN, then press a pad, button or foot switch, or move a fader or knob. The kind of control is found by itself; change it in the list if needed. Faders set the layer opacity in LAYERS. On / off commands (Flash, Blackout, Strobe, effects off, bypass, solo) follow the control: a Note switches once per press, Momentary holds while pressed, Toggle switches on and off.</p>'+
+ let html=head+'<div class="vpmi-list">'+list+'</div><p class="vpmi-note">LEARN, then press a pad, button or foot switch, or move a fader or knob. The kind of control is found by itself; change it in the list if needed. Faders set the layer opacity in LAYERS.</p>'+
+  '<p class="vpmi-note vpmi-hold"><b>Hold a pad for an effect</b> (a manual flash: white while you hold the pad, gone when you let go): press LEARN next to Flash (or Blackout, Strobe, a bypass…), then <b>press the pad and keep it down</b> for a moment. The row then says <b>Hold</b>. You can also pick Press, Hold or Toggle in the row’s list.</p>'+
   '<label class="vpmi-pc"><input type="checkbox" data-pcplay'+(M.pcPlay!==false?' checked':'')+'> Program Change plays the column (LAYERS) or VJ loop (SINGLE) of its number when it is set to no command</label>';
  if(body.dataset.html!==html){let st=body.querySelector('.vpmi-list')?.scrollTop||0,qf=document.activeElement&&document.activeElement.classList.contains('vpmi-q'),sel=qf?[document.activeElement.selectionStart,document.activeElement.selectionEnd]:null;
   body.dataset.html=html;body.innerHTML=html;let l=body.querySelector('.vpmi-list');if(l)l.scrollTop=st;if(qf){let i=body.querySelector('.vpmi-q');i.focus();try{i.setSelectionRange(sel[0],sel[1])}catch(e){}}}}
@@ -4601,7 +4659,7 @@ window.vpOpenMidi=function(){if(!vpmiOk())return;
   m.addEventListener('change',e=>{let t=e.target;
    if(t.matches('[data-pcplay]')){vpmiState().pcPlay=t.checked;save();vpmiPaint();return}
    if(t.classList.contains('vpmi-group')){vpmiLearnStop();vpmiGroup=t.value;vpmiQuery='';vpmiPaint();return}
-   if(t.classList.contains('vpmi-kind')){let id=t.closest('.vpmi-row').dataset.id,mp=vpmiState().map[id];if(!mp)return;mp.s=t.value;if(t.value[0]==='r')mp.dir=mp.dir||1;else delete mp.dir;save();vpmiPaint()}});
+   if(t.classList.contains('vpmi-kind')){let id=t.closest('.vpmi-row').dataset.id,mp=vpmiState().map[id];if(!mp)return;if(vpmiHeld.has(id)){try{VPK_BY[id]?.set(vpmiHeld.get(id).was)}catch(e){}vpmiHeld.delete(id)}mp.s=t.value;if(t.value[0]==='r')mp.dir=mp.dir||1;else delete mp.dir;save();vpmiPaint()}});
   m.addEventListener('input',e=>{if(e.target.classList.contains('vpmi-q')){vpmiLearnStop();vpmiQuery=e.target.value;vpmiPaint()}});
   new MutationObserver(()=>{if(!m.classList.contains('open'))vpmiLearnStop()}).observe(m,{attributes:true,attributeFilter:['class']})}
  vpmiStep='';vpmiModal.classList.add('open');vpmiPaint();vpmiRequest().then(()=>vpmiPaint())};
@@ -4623,9 +4681,12 @@ window.vpMidiRemove=id=>{let M=vpmiState();if(!M.map[id])return false;delete M.m
 window.vpMidi={
  open:()=>window.vpOpenMidi(),
  /* a test controller: the break tests have no MIDI hardware; send(bytes) goes through the same path as a real port */
- testDevice(name){vpmiFake.set(name,1);vpmiPaint();return{send:bytes=>vpmiIn(name,Uint8Array.from(bytes)),remove:()=>{vpmiFake.delete(name);vpmiPaint()}}},
+ testDevice(name){vpmiFake.set(name,1);vpmiPaint();return{send:bytes=>vpmiIn(name,Uint8Array.from(bytes)),remove:()=>{vpmiFake.delete(name);if(name===vpmiState().device)vpmiReleaseAll();vpmiPaint()}}},
  state:()=>JSON.parse(JSON.stringify(vpmiState())),
- learning:()=>vpmiLearnState&&{id:vpmiLearnState.id,k:vpmiLearnState.k}};
+ learning:()=>vpmiLearnState&&{id:vpmiLearnState.id,k:vpmiLearnState.k},
+ held:()=>[...vpmiHeld.keys()]};
+/* 2.0.4, once: Flash on a Note pad was a one-time flash; its name says "MIDI: while held" (Press is still in the list) */
+{let M=vpmiState();if(!M.v204){let f=M.map['fx.flash'];if(f&&f.k&&f.k[0]==='n'&&f.s==='note')f.s='hold';M.v204=1}}
 /* the confirmed controller works from the start, without opening the dialog */
 if(vpmiOk()&&vpmiState().device)setTimeout(vpmiRequest,1500);
 /* ===== 1.4.2: menu bar (File / Edit / Output / Control / Settings / Show / Walkthrough / Help) in place of the header buttons, the window's own

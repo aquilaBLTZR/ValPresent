@@ -97,7 +97,11 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   commands are the `VPK` registry, plus `fader.*` (layer opacity); `vpMidi.testDevice(name)` feeds messages in tests.
   2.0.1: commands with `get` / `set` (on / off: `fx.flash`, `fx.blackout`, `fx.strobe`, bypass, solo, `lyrics.toggle`) follow
   the control by its kind (`s`): `note` switches once per press, `btn` (Momentary) is on while held and back on release
-  (`vpmiHeld`), `tog` follows the control's value, `abs` / `pb` switch past the middle. A Program Change set to no command
+  (`vpmiHeld`), `tog` follows the control's value, `abs` / `pb` switch past the middle. 2.0.4: a Note on such a command
+  can be `hold` or `tog` too, a CC `press` (the row's list: Press / Hold / Toggle); Hold = on while down, back to how it
+  was when let go (`vpmiHeld` id → {was, k}: any release of that control lets go, before learning and the keyboard editor's
+  stop; a controller that goes away lets go of all). LEARN learns Hold from a pad still down after 0.6 s (`vpmiHoldWatch`);
+  Flash is Hold by default (`VPMI_HOLD`). A Program Change set to no command
   plays the column (LAYERS, `vpLayers.triggerColumn`) or VJ loop (SINGLE) of its number unless `S.midi.pcPlay` is false.
   MIDI MAP MODE (its button in MIDI Shortcuts, `data-onscreen`; no Settings item) is the keyboard MAP MODE (keys code, `vpkMap(on,'midi')`, `window.vpMidiMap`, `body.vp-midimap`) with
   learning done by the MIDI code (`vpMidiArm`; `vpkMidiAssigned` reports back); a layer's opacity slider maps `fader.L<n>`.
@@ -177,7 +181,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `VFX_CATS`). Library: the file manager's EFFECTS tab (on a narrow file manager, a container query on `.vpf-head` under 400 px,
   the tabs not shown are icons; `vpfShown()` is empty there; `vfxLibPane`, drag type
   `application/x-vp-effect`), right-click a clip > Add effect… (`vfxPick`). Effects Settings: `#vpFxPanel` before
-  `.vpl-trans`. Flash / Blackout / Strobe: `#vpFxo` before `#outputText` (z-index 1, under the lyric), sent as `vp-fxo`.
+  `.vpl-trans`. Flash / Blackout / Strobe: `#vpFxo` before `#outputText` (z-index 1, under the lyric), sent as `vp-fxo`; the box is the
+  Blackout's black, its `::after` the white of Flash, a pulse and Strobe, so they combine.
   Alpha output (web Project Output / VJ Loop Output): `S.webAlpha` {project, vjloop}, sent as `vp-alpha`; the page sets
   `html.vp-alpha` (transparent backgrounds). Its UI uses the app's own blues (`#58a7ff`, `--blue-hi`, the VJ panel's greys),
   never a colour of its own. `window.vpEffects` (`add`, `set`, `select`, `engine()`, `flash` …) for tests (batch Q).
