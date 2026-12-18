@@ -92,12 +92,15 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     test: cmd => ipcRenderer.invoke("vp:screens-test", cmd && typeof cmd === "object" ? { op: String(cmd.op || ""), id: Number(cmd.id) || 0, kind: String(cmd.kind || ""), width: Number(cmd.width) || 0, height: Number(cmd.height) || 0 } : null),
     onStatus: callback => { ipcRenderer.on("vp:screens", (event, status) => callback(status)); }
   },
-  // Updates (2.0, electron/updates.cjs). state: idle | checking | latest | available (portable) | downloading | ready | error | unsupported
+  // Updates (2.0, electron/updates.cjs). state: idle | checking | latest | available (portable, or waiting for Download Now) | downloading | ready | error | unsupported
   update: {
     state: () => ipcRenderer.invoke("vp:update-state"),
     check: () => ipcRenderer.invoke("vp:update-check"),
     install: () => ipcRenderer.invoke("vp:update-install"), // quit, install, open again
     page: () => ipcRenderer.invoke("vp:update-page"),       // the download page in the browser
+    download: () => ipcRenderer.invoke("vp:update-download"), // 2.0.3: Download Now (when "Update automatically" is off)
+    prefs: p => ipcRenderer.invoke("vp:update-prefs", p),     // { auto } | { skip: version } | { remind: true / false }
+    test: what => ipcRenderer.invoke("vp:update-test", what), // test copies only (--vp-update-feed): "reset"
     busy: () => ipcRenderer.invoke("vp:update-busy"),       // what a restart would interrupt: { message, detail[] } or null
     onState: callback => { ipcRenderer.on("vp:update", (event, state) => callback(state)); }
   },

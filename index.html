@@ -373,6 +373,27 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.3
+   - VERSION: 2.0.3 (package.json, VP_VERSION, release tag v2.0.3). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - UPDATE AUTOMATICALLY: a checkbox in the update window (Help > Check for Updates) and Settings > Update Automatically,
+     kept by the shell in update.json in the profile (auto, on by default as in 2.0). Off, a new version is not downloaded
+     by itself: it stays "available" and the update window opens by itself with SKIP THIS VERSION, REMIND ME TOMORROW and
+     DOWNLOAD NOW (vpDesktop.update.download / prefs). Remind hides it for 24 hours (remindAt), Skip for good (skip); both
+     hide the pill, and Help > Check for Updates still finds the version ("You skipped this version"). The window opens
+     by itself once per version per run, never over the Playlist Manager, the walkthrough or another dialog (tried again
+     every 20 s), and never takes the focus, so the lyric keys keep working.
+   - DOWNLOAD READY: when a download finishes (either way), the update window opens again with RESTART & UPDATE / LATER
+     (it replaces the "ready" message).
+   - FX ON / OFF: the FX mark on a clip is its effects' on / off switch (vfxClipToggle; it was "show the settings"). Off is
+     `off: true` in the clip's effects entry: each effect keeps its own on / off, the outputs get none, moves and copies
+     carry it, undo restores it. Turning on also turns the clip's effects on when none was, and its layer's effects when
+     they were off. Effects Settings has the same switch, CLIP EFFECTS ON / OFF, next to LAYER EFFECTS. Light mode keeps
+     the off mark grey (it was drawn lit).
+   - LIGHT MODE: the update window's main button is navy among the blue ones, and WHAT'S NEW a darker green.
+   - TESTS: M20 offers the version after package.json's (it offered 2.0.1, no longer newer); M22 (update choices, the
+     window again when ready, the Settings item; vp:update-test "reset" for test copies only); Q9 (the FX switch).
+
    2.0.2
    - VERSION: 2.0.2 (package.json, VP_VERSION, release tag v2.0.2). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -924,7 +945,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.2';
+const VP_VERSION='2.0.3';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -1772,7 +1793,7 @@ html.vp-alpha,html.vp-alpha body,html.vp-alpha .app,html.vp-alpha .main,html.vp-
 /* the FX mark on a clip that has effects, and the clip shown in Effects Settings (the app's own blues) */
 .vpl-fxb{position:absolute;right:3px;top:3px;z-index:2;height:13px;padding:0 4px;border-radius:2px;background:#3f7fd0;color:#fff;font:800 8px/13px Montserrat,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 0 0 1px rgba(0,0,0,.4)}
 .vpl-fxb.off{background:#39424f;color:#9fb2c8;text-decoration:line-through}
-.vpl-fxb:hover{background:#58a7ff}
+.vpl-fxb:hover{background:#58a7ff;color:#fff}
 .vpl-cell.fxsel{outline:2px solid #58a7ff;outline-offset:1px}
 .vpl-cell.vfx-drop-on{border-color:#58a7ff!important;box-shadow:0 0 0 2px #58a7ff,0 0 12px rgba(88,167,255,.5)!important}
 body.vfx-dragging #vplGrid .vpl-cell:not(.empty){border-color:#3a5a86}
@@ -1862,6 +1883,9 @@ html[data-theme-light="1"] .vfx-clip em{background:#1f9d63;color:#fff}
 html[data-theme-light="1"] .vfx-hbtn{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
 html[data-theme-light="1"] .vfx-hbtn:hover{background:var(--lt-fill-hover)!important}
 html[data-theme-light="1"] .vfx-hbtn.on{background:#d98a1c!important;border-color:#a8620a!important;color:#111!important}
+/* 2.0.3: the FX mark is the clip's effects switch: off stays grey in light mode too */
+html[data-theme-light="1"] .vpl-fxb.off{background:#c9d1dc;color:#4a5566}
+html[data-theme-light="1"] .vpl-fxb:hover{background:var(--lt-fill-hover,#2f7ad8);color:#fff}
 /* ===== 1.4.1 keyboard customization + map mode ===== */
 #shortcutsModal.vp-keys-bg .modal.vpk{width:min(1200px,96vw);max-width:none;height:min(880px,94vh);max-height:none;padding:0;display:flex;flex-direction:column;overflow:hidden;background:#16191e;border:1px solid #343b46;border-radius:8px;color:#e4e9ef;--u:clamp(22px,2.45vw,34px)}
 .vpk-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #2c323c;background:#1b1f25}
@@ -2502,6 +2526,16 @@ html.vp-screen-out,html.vp-screen-out *{cursor:none!important}
 .vpu .vpu-fine{flex:1;font-size:11.5px}
 .vpu-act{background:#3ddc84;border-color:#3ddc84;color:#06170d;font-weight:800}
 .vpu-act[hidden]{display:none}
+/* 2.0.3: "Update automatically" and the three choices of a version waiting for DOWNLOAD NOW */
+.vpu-auto{display:flex;align-items:flex-start;gap:10px;margin:14px 0 2px;padding:12px 0 0;border-top:1px solid var(--line,#2a3039);cursor:pointer;user-select:none}
+.vpu-auto[hidden]{display:none}
+.vpu-auto input{width:15px;height:15px;margin:1px 0 0;flex:none;accent-color:#58a7ff;cursor:pointer}
+.vpu-auto b{display:block;font-size:12.5px}
+.vpu-auto small{display:block;margin-top:3px;font-size:11.5px;line-height:1.4}
+.vpu .vpm-btns button[hidden]{display:none!important}
+.vpu .vpm-btns{flex-wrap:wrap;row-gap:8px}
+html[data-theme-light="1"] #vpmUpdates .vpu-act{background:var(--lt-fill-on,#0b3975)!important;border-color:var(--lt-fill-on,#0b3975)!important;color:#fff!important}
+html[data-theme-light="1"] .vpu-notes-h{color:#1f8a57}
 /* ===== 2.0 Playlist Manager (the start screen): a fixed window in the middle, as in DaVinci Resolve, over the dimmed app
    (inert meanwhile), under the title bar so its menus and window buttons stay. Below every dialog, menu and message
    (z-index 4; the app's dialogs start at 5). ===== */
@@ -3012,13 +3046,14 @@ function vplFxParams(p){let o={};if(p&&typeof p==='object')for(const [k,v] of Ob
 function vplFxClean(m,layers,colIds){let out={};if(!m||typeof m!=='object')return out;let LM=new Map(layers.map(l=>[l.id,l])),CM=new Map(colIds.map((c,i)=>[c,i]));
  for(const [k,e] of Object.entries(m)){let [lid,cid]=String(k).split('|'),l=LM.get(lid),ci=CM.get(cid);if(!l||ci==null||!e||typeof e.loop!=='string'||l.cells[ci]!==e.loop||!Array.isArray(e.list))continue;
   let seen=new Set(),list=e.list.slice(0,VPL_FX_MAX).map(x=>{if(!x||typeof x.t!=='string'||!/^[a-z][a-z0-9]{0,23}$/.test(x.t))return null;let id=typeof x.id==='string'&&x.id.length<=24&&!seen.has(x.id)?x.id:vplUid();seen.add(id);return{id,t:x.t,on:x.on!==false,p:vplFxParams(x.p)}}).filter(Boolean);
-  if(list.length)out[k]={loop:e.loop,list}}return out}
+  if(list.length)out[k]=e.off?{loop:e.loop,list,off:true}:{loop:e.loop,list}}return out}
 function vplFxKey(L,c,C=S.comp){return L.id+'|'+C.colIds[c]}
 function vplFxOf(L,c,C=S.comp){let e=C.fx&&L&&C.fx[vplFxKey(L,c,C)];return e&&L.cells[c]&&e.loop===L.cells[c]?e.list:null}
 function vplFxPrune(C=S.comp){if(!C.fx)C.fx={};for(const k of Object.keys(C.fx)){let [lid,cid]=k.split('|'),L=C.layers.find(l=>l.id===lid),ci=C.colIds.indexOf(cid);if(!L||ci<0||L.cells[ci]!==C.fx[k].loop||!C.fx[k].list.length)delete C.fx[k]}
  if(C.fxSel&&!C.fx[C.fxSel]){let [lid,cid]=C.fxSel.split('|'),L=C.layers.find(l=>l.id===lid);if(!L||!C.colIds.includes(cid))C.fxSel=null}}
-/* the live clip's effects that are on (sent to the outputs); none while the layer's effects are off */
-function vplFxLive(L,C=S.comp){if(!L.liveId||L.liveCol==null)return null;let l=vplFxOf(L,L.liveCol,C);l=l&&l.filter(x=>x.on).map(x=>({t:x.t,p:x.p}));return l&&l.length?l:null}
+/* the live clip's effects that are on (sent to the outputs); none while the clip's effects are switched off (2.0.3: its FX
+   mark, entry.off) or the layer's are */
+function vplFxLive(L,C=S.comp){if(!L.liveId||L.liveCol==null)return null;let e=C.fx&&C.fx[vplFxKey(L,L.liveCol,C)];if(e&&e.off)return null;let l=vplFxOf(L,L.liveCol,C);l=l&&l.filter(x=>x.on).map(x=>({t:x.t,p:x.p}));return l&&l.length?l:null}
 let vplFxAllOff=false;
 /* keep the original order in step with layers / columns added or deleted (a new one goes after its neighbour) */
 function vplBaseSync(C=S.comp){let b=C.base||(C.base={L:C.layers.map(l=>l.id),C:C.colIds.slice()});
@@ -3219,10 +3254,10 @@ function vplRender(){if(!VP141.ui)return;let g=$('#vplGrid');if(!g)return;let C=
   h+='<div class="vpl-head'+(C.sel===i?' sel':'')+(L.bypass?' bypassed':'')+(muted?' muted':'')+'" data-layer="'+i+'"'+sq+' role="group" aria-label="'+nm+'"><span class="vpl-grip" draggable="true" title="Drag up or down to move '+nm+'" aria-hidden="true"></span><span class="vpl-rs" title="Drag to stretch '+nm+' taller or shorter (Shift: every layer) · double-click: original size" aria-hidden="true"></span><div class="vpl-row1"><button type="button" class="vpl-x" data-a="clear" title="Clear '+nm+'" aria-label="Clear '+nm+'">X</button><button type="button" class="vpl-b'+(L.bypass?' on':'')+'" data-a="bypass" title="Bypass: hide '+nm+' (it keeps playing)" aria-pressed="'+L.bypass+'">B</button><button type="button" class="vpl-s'+(L.solo?' on':'')+'" data-a="solo" title="Solo: show only soloed layers" aria-pressed="'+L.solo+'">S</button><span class="vpl-name" title="Click to select · double-click to rename">'+nm+'</span>'+(now?'<em class="vpl-now" title="Playing: '+vplEsc(now.l.name)+'">'+now.n+'</em>':'')+'</div>'
    +'<div class="vpl-row2"><select class="vpl-blend" data-a="blend" title="Blend mode" aria-label="Blend mode of '+nm+'">'+VPL_BLENDS.map(([v,t])=>'<option value="'+v+'"'+(L.blend===v?' selected':'')+'>'+t+'</option>').join('')+'</select><label class="vpl-op" title="Opacity of '+nm+'"><input type="range" min="0" max="100" step="1" value="'+Math.round(L.opacity*100)+'" data-a="opacity" aria-label="Opacity of '+nm+'" style="--v:'+Math.round(L.opacity*100)+'%"><output>'+Math.round(L.opacity*100)+'</output></label></div></div>';
   for(let c=0;c<C.cols;c++){let id=L.cells[c],k=id&&known.get(id),live=!!k&&L.liveId===id&&L.liveCol===c;
-   let where=nm+', column '+(c+1),fxl=k?vplFxOf(L,c,C):null,fxs=!!k&&C.fxSel===vplFxKey(L,c,C);
+   let where=nm+', column '+(c+1),fxl=k?vplFxOf(L,c,C):null,fxs=!!k&&C.fxSel===vplFxKey(L,c,C),fxOn=!!fxl&&!C.fx[vplFxKey(L,c,C)].off&&!L.fxOff&&fxl.some(x=>x.on);
    h+='<div class="vpl-cell'+(k?'':' empty')+(live?' live':'')+(muted||L.bypass?' dim':'')+(fxs?' fxsel':'')+'" data-layer="'+i+'" data-col="'+c+'"'+sq+(k?' draggable="true"':'')+'>'
     +'<button type="button" class="vp-cell vpl-hit" title="'+(k?vplEsc(k.n+' · '+k.l.name)+' — click to play · drag to move (Ctrl copies)':'Empty slot — click to fade '+nm+' out to nothing')+'" aria-label="'+(k?'Play '+vplEsc(k.l.name)+', '+where:'Fade out '+nm+' (empty slot, column '+(c+1)+')')+'">'+(k?(k.l.thumbnail?'<img src="'+k.l.thumbnail+'" alt="" draggable="false">':'')+'<b>'+k.n+'</b>':'')+'</button>'
-    +(fxl?'<span class="vpl-fxb'+(fxl.some(x=>x.on)&&!L.fxOff?'':' off')+'" title="Effects: '+vplEsc(fxl.map(x=>(window.vfxName?vfxName(x.t):x.t)+(x.on?'':' (off)')).join(', '))+' — click to show their settings">FX'+(fxl.length>1?' '+fxl.length:'')+'</span>':'')
+    +(fxl?'<span class="vpl-fxb'+(fxOn?'':' off')+'" role="switch" aria-checked="'+fxOn+'" title="Effects: '+vplEsc(fxl.map(x=>(window.vfxName?vfxName(x.t):x.t)+(x.on?'':' (off)')).join(', '))+(fxOn?' — click to turn them off':' — off: click to turn them on')+'">FX'+(fxl.length>1?' '+fxl.length:'')+'</span>':'')
     +'<button type="button" class="vp-cell vpl-strip" title="'+(k?'Change the VJ loop in this slot':'Choose a VJ loop for this slot (or drop video files on it)')+'" aria-label="'+(k?'Change VJ loop: ':'Choose VJ loop: ')+where+'">'+(k?'<i>'+vplEsc(vplShort(k.l.name))+'</i>':'<span class="vpl-add">+ ADD</span>')+'</button></div>'}}
  /* rebuilt only when something in it changed (render() runs on every lyric change), never under an open rename box */
  if(g.__vplH!==h||g.querySelector('.vpl-rename')){g.innerHTML=h;g.__vplH=h}vplHistPaint();let lb=$('#vplCount');if(lb)lb.textContent=C.layers.length+' × '+C.cols;
@@ -3700,6 +3735,12 @@ function vfxAdd(li,c,t){if(!vplOn()){msg('Effects work on clips in VJ LAYERS');r
  C.fx=C.fx||{};let k=vplFxKey(L,c),e=C.fx[k];if(!e||e.loop!==id)e=C.fx[k]={loop:id,list:[]};if(e.list.length>=VPL_FX_MAX){msg('Up to '+VPL_FX_MAX+' effects on one clip');return false}
  e.list.push({id:vplUid(),t,on:true,p:vfxDefaults(t)});C.fxSel=k;vplCommit();vfxOut();vfxPanelPaint();msg(d.name+' on '+vfxClipName(L,c));return true}
 function vfxEntry(){let s=vfxSelected();return s?S.comp.fx[s.key]:null}
+/* 2.0.3: a clip's effects on / off as a whole (its FX mark): off keeps each effect's own on / off; on also turns its effects
+   on when none was, and its layer's effects when they were off (else the click would show nothing). Undoable. */
+function vfxClipToggle(li,c){let C=S.comp,L=C.layers[li];if(!L||!L.cells[c]||!C.fx)return null;let k=vplFxKey(L,c),e=C.fx[k];if(!e||e.loop!==L.cells[c]||!e.list.length)return null;
+ let lit=!e.off&&!L.fxOff&&e.list.some(x=>x.on);
+ if(lit)e.off=true;else{delete e.off;if(!e.list.some(x=>x.on))e.list.forEach(x=>x.on=true);if(L.fxOff){L.fxOff=false;msg('The effects of '+vplLayerName(L,li)+' are on again')}}
+ C.fxSel=k;vplCommit();vfxOut();vfxPanelPaint();return !lit}
 function vfxClear(li,c){let C=S.comp,L=C.layers[li];if(!L)return;delete C.fx?.[vplFxKey(L,c)];vplCommit();vfxOut();vfxPanelPaint()}
 /* Effects Settings: between the layers and the transitions, for the clip in S.comp.fxSel (shown while it has effects) */
 function vfxPanelBuild(){if(vfxPanel)return vfxPanel;let ctl=$('.panel.controls'),tr=ctl?.querySelector('.vpl-trans');if(!ctl)return null;
@@ -3713,6 +3754,7 @@ function vfxPanelBuild(){if(vfxPanel)return vfxPanel;let ctl=$('.panel.controls'
   if(a==='close'){S.comp.fxSel=null;vplRender();vfxPanelPaint();return}
   if(!s)return;
   if(a==='layeroff'){s.L.fxOff=!s.L.fxOff;vplCommit();vfxOut();vfxPanelPaint();return}
+  if(a==='clipoff'){if(en.off)delete en.off;else en.off=true;vplCommit();vfxOut();vfxPanelPaint();return}
   if(a==='play'){vplTrigger(s.li,s.c);return}
   if(!fx)return;
   if(a==='on'){fx.on=b.checked;vplCommit();vfxOut();vfxPanelPaint()}
@@ -3729,7 +3771,7 @@ function vfxPanelBuild(){if(vfxPanel)return vfxPanel;let ctl=$('.panel.controls'
  p.addEventListener('drop',e=>{let t=vfxDragging(e);p.classList.remove('drop-on');if(!t)return;e.preventDefault();e.stopPropagation();let s=vfxSelected();if(s)vfxAdd(s.li,s.c,t);vfxDragType=null});
  return p}
 /* what the panel shows (settings included, so an undo redraws it; a slider being dragged updates the signature itself) */
-function vfxSig(s){return s.key+'|'+s.L.fxOff+'|'+s.L.cells[s.c]+'|'+s.L.liveCol+'|'+JSON.stringify(s.list)+'|'+S.vjLoops.length}
+function vfxSig(s){return s.key+'|'+s.L.fxOff+'|'+!!S.comp.fx?.[s.key]?.off+'|'+s.L.cells[s.c]+'|'+s.L.liveCol+'|'+JSON.stringify(s.list)+'|'+S.vjLoops.length}
 let vfxOutT=0;function vfxOutSoon(){if(vfxOutT)return;vfxOutT=requestAnimationFrame(()=>{vfxOutT=0;vfxOut()})}
 function vfxFmt(q,v){if(q.st>=1)return String(Math.round(v));let a=Math.abs(q.mx-q.mn)<=1.5||q.mx<=1?Math.round(v*100)/100:Math.round(v*10)/10;return String(a)}
 function vfxParamHtml(fx,q){let v=vfxParam(VFX.get(fx.t),q,fx.p),id='vfx_'+fx.id+'_'+q.k;
@@ -3743,6 +3785,7 @@ function vfxPanelPaint(){let p=vfxPanelBuild();if(!p)return;let s=vplOn()?vfxSel
  if(sig!==vfxPanelSig){vfxPanelSig=sig;let nm=vplLayerName(s.L,s.li),clip=vfxClipName(s.L,s.c),live=s.L.liveCol===s.c;
   p.innerHTML='<div class="vfx-head"><b>EFFECTS SETTINGS</b><span class="vfx-clip" title="'+vfxEsc(clip)+'">'+vfxEsc(nm)+' · column '+(s.c+1)+' · '+vfxEsc(clip)+(live?' <em>LIVE</em>':'')+'</span>'+
    (live?'':'<button type="button" class="vfx-hbtn" data-fa="play" title="Play this clip">PLAY</button>')+
+   '<button type="button" class="vfx-hbtn'+(S.comp.fx[s.key]?.off?' on':'')+'" data-fa="clipoff" aria-pressed="'+!!S.comp.fx[s.key]?.off+'" title="Turn this clip\'s effects off (the FX mark on the clip does the same)">'+(S.comp.fx[s.key]?.off?'CLIP EFFECTS OFF':'CLIP EFFECTS ON')+'</button>'+
    '<button type="button" class="vfx-hbtn'+(s.L.fxOff?' on':'')+'" data-fa="layeroff" aria-pressed="'+!!s.L.fxOff+'" title="Turn the effects of '+vfxEsc(nm)+' off (its clips keep them)">'+(s.L.fxOff?'LAYER EFFECTS OFF':'LAYER EFFECTS ON')+'</button>'+
    '<button type="button" class="vfx-x" data-fa="close" title="Hide Effects Settings" aria-label="Hide Effects Settings">×</button></div>'+
    '<div class="vfx-cards">'+s.list.map((fx,i)=>{let d=VFX.get(fx.t);if(!d)return'<section class="vfx-card" data-id="'+fx.id+'"><header><b>'+vfxEsc(fx.t)+'</b><button type="button" class="vfx-x" data-fa="del" aria-label="Remove">×</button></header><p class="vfx-unk">Not in this version of vPresenter.</p></section>';
@@ -3804,8 +3847,9 @@ window.vfxPick=vfxPick;
   g.addEventListener('dragleave',e=>{if(vfxDragging(e)&&(!e.relatedTarget||!g.contains(e.relatedTarget)))mark(null)},true);
   g.addEventListener('drop',e=>{let t=vfxDragging(e);if(!t)return;e.preventDefault();e.stopImmediatePropagation();mark(null);let cell=e.target.closest('.vpl-cell');if(t==='?')t=e.dataTransfer.getData('application/x-vp-effect');vfxDragType=null;document.body.classList.remove('vfx-dragging');
    if(!cell||!VFX.has(t))return;vfxAdd(+cell.dataset.layer,+cell.dataset.col,t)},true);
-  /* the FX mark on a clip shows its settings (without playing it); playing a clip shows its settings when it has effects */
-  g.addEventListener('click',e=>{let b=e.target.closest('.vpl-fxb');if(b){e.preventDefault();e.stopImmediatePropagation();let cell=b.closest('.vpl-cell');vfxSelect(+cell.dataset.layer,+cell.dataset.col,true);return}
+  /* 2.0.3: the FX mark on a clip is its on / off switch (vfxClipToggle; it also shows the clip's settings, without playing
+     it); playing a clip shows its settings when it has effects */
+  g.addEventListener('click',e=>{let b=e.target.closest('.vpl-fxb');if(b){e.preventDefault();e.stopImmediatePropagation();let cell=b.closest('.vpl-cell');vfxClipToggle(+cell.dataset.layer,+cell.dataset.col);return}
    let hit=e.target.closest('.vpl-cell .vpl-hit');if(hit){let cell=hit.closest('.vpl-cell'),li=+cell.dataset.layer,c=+cell.dataset.col,L=S.comp.layers[li];if(L&&L.cells[c]){let k=vplFxKey(L,c);if(S.comp.fxSel!==k){S.comp.fxSel=k;setTimeout(()=>{vplRender();vfxPanelPaint()},0)}}}},true)}
  /* the deck is redrawn by vplRender (render() runs it on every lyric change): keep the panel in step */
  let vr=window.vplRender;if(typeof vr==='function')window.vplRender=function(){let r=vr.apply(this,arguments);try{vfxPanelPaint()}catch(e){}return r};
@@ -3827,7 +3871,7 @@ window.vfxPick=vfxPick;
  gs('lyrics.toggle',()=>!!(lyricsVisible&&!lyricsHiding),v=>{if(v)showLyrics();else hideLyrics()});
  const lt=(i,k,v)=>{let L=S.comp.layers[i];if(L&&!!L[k]!==!!v)window.vpLayers.toggle(i,k)};
  for(const k of ['bypass','solo']){gs('layers.sel.'+k,()=>!!S.comp.layers[vpkSelLayer()]?.[k],v=>lt(vpkSelLayer(),k,v));for(let li=1;li<=8;li++)gs('layers.L'+li+'.'+k,()=>!!S.comp.layers[li-1]?.[k],v=>lt(li-1,k,v))}
- window.vpEffects={list:()=>VFX_LIST.map(d=>({id:d.id,name:d.name,cat:d.cat,params:d.p.map(q=>q.k)})),add:(li,c,t)=>vfxAdd(li,c,t),clear:vfxClear,select:vfxSelect,selected:()=>{let s=vfxSelected();return s&&{layer:s.li,col:s.c,list:JSON.parse(JSON.stringify(s.list))}},
+ window.vpEffects={list:()=>VFX_LIST.map(d=>({id:d.id,name:d.name,cat:d.cat,params:d.p.map(q=>q.k)})),add:(li,c,t)=>vfxAdd(li,c,t),clear:vfxClear,select:vfxSelect,toggle:(li,c)=>vfxClipToggle(li,c),selected:()=>{let s=vfxSelected();return s&&{layer:s.li,col:s.c,list:JSON.parse(JSON.stringify(s.list))}},
   set:(li,c,i,k,v)=>{let L=S.comp.layers[li],l=L&&vplFxOf(L,c);if(!l?.[i])return false;l[i].p[k]=v;vplOutput();vfxPanelSig='';vfxPanelPaint();return true},
   output:()=>({...VFXO,allOff:vplFxAllOff}),flash:v=>v===undefined?vfxoPulse():vfxoSet('flash',v),blackout:v=>vfxoSet('black',v),strobe:v=>vfxoSet('strobe',v),
   engine:()=>({gl:!!VFXE.gl,failed:VFXE.failed,running:!!VFXE.raf,canvases:document.querySelectorAll('.vpl-fxc').length}),pick:vfxPick};
@@ -4630,7 +4674,7 @@ function vpmModel(){const L=window.vpLibrary;return[
  {id:'control',label:'Control',items:[{label:'Wireless Control…',cmd:'control.wireless',on:()=>!!(typeof vpcStatus!=='undefined'&&vpcStatus&&vpcStatus.on),run:()=>window.vpOpenControl&&vpOpenControl()},'-',
   ...VPC_ROLES.map(([r,n])=>({label:n,run:()=>window.vpOpenControl&&vpOpenControl(),dot:()=>{let d=typeof vpcStatus!=='undefined'&&vpcStatus?.devices?.[r];return d&&d.online?1:0},get tip(){let d=typeof vpcStatus!=='undefined'&&vpcStatus?.devices?.[r];return d?d.name+(d.online?'':' (away)'):'Not connected'}}))]},
  {id:'settings',label:'Settings',items:[{label:'Output Settings',cmd:'output.settings',run:()=>$('#outputSettings').click()},'-',{label:'Keyboard Settings',cmd:'help.shortcuts',run:()=>vpkOpen()},{label:'MIDI Shortcuts',cmd:'settings.midi',run:()=>window.vpOpenMidi&&vpOpenMidi()},'-',{label:'Themes',run:()=>$('#uiLook').click()},
-  '-',{label:'High-Performance Graphics',if:()=>!!vpmGpu&&vpmGpu.count>1,on:()=>!!vpmGpu&&vpmGpu.next!=='saving',get tip(){return vpmGpu?'Now drawing on: '+(vpmGpu.name||'unknown')+'. On: the faster graphics chip. Off: Windows chooses (power saving). Applies the next time vPresenter starts.':''},run:()=>vpmGpuToggle()}]},
+  '-',{label:'Update Automatically',if:()=>!!(window.vpUpdate&&vpUpdate.canAuto()),on:()=>!!(window.vpUpdate&&vpUpdate.auto()),tip:'On: new versions download by themselves and install the next time vPresenter restarts or closes. Off: vPresenter shows a new version first (Download Now, Remind Me Tomorrow or Skip This Version).',run:()=>vpUpdate.setAuto(!vpUpdate.auto())},{label:'High-Performance Graphics',if:()=>!!vpmGpu&&vpmGpu.count>1,on:()=>!!vpmGpu&&vpmGpu.next!=='saving',get tip(){return vpmGpu?'Now drawing on: '+(vpmGpu.name||'unknown')+'. On: the faster graphics chip. Off: Windows chooses (power saving). Applies the next time vPresenter starts.':''},run:()=>vpmGpuToggle()}]},
  {id:'show',label:'Show',items:[{label:'Performance Check',cmd:'show.performance',on:()=>vpmPerfOn,run:()=>vpmPerf(!vpmPerfOn)},...(VPM_DESK?['-',{label:'Full Screen',cmd:'show.fullscreen',on:()=>!!vpmWinState.fullscreen,run:()=>vpmWin('fullscreen')}]:[])]},
  {id:'walk',label:'Walkthrough',items:[{label:'Basic Walkthrough',tip:'The essentials, in the real app',run:()=>window.vpWalkthrough&&vpWalkthrough.start('basic')},{label:'Full Walkthrough',tip:'Every part of vPresenter, chapter by chapter',run:()=>window.vpWalkthrough&&vpWalkthrough.start('full')}]},
  {id:'help',label:'Help',items:[{label:'About vPresenter',run:vpmAbout},{label:window.vpUpdate?vpUpdate.menuLabel():'Check for Updates\u2026',hint:window.vpUpdate?vpUpdate.menuHint():'',run:()=>window.vpUpdate?vpUpdate.open(true):vpmSoon('vpmUpdates','vPRESENTER UPDATE','Updates')},{label:'Documentation',run:()=>vpmSoon('vpmDocs','DOCUMENTATION','Documentation')},{label:'How to Use vPresenter',run:()=>vpmSoon('vpmHowTo','HOW TO USE vPRESENTER','How to use vPresenter')}]}]}
@@ -5328,24 +5372,35 @@ vpfStart();
    version in the background and installs it on RESTART & UPDATE, or by itself the next time vPresenter is closed: it never
    restarts on its own during a service. A pill in the title bar shows the download and "Update x.y.z ready"; Help >
    Check for Updates opens the update window (vpUpdate.open). Before a restart it says what would stop (outputs, OBS / vMix
-   sources, VPCodec, phones), with the close warning's words. ===== */
+   sources, VPCodec, phones), with the close warning's words.
+   2.0.3: "Update automatically" (the update window's checkbox, Settings > Update Automatically; kept by the shell in
+   update.json, on by default as in 2.0). Off, a new version opens the update window by itself (vpuOffer) with DOWNLOAD NOW,
+   REMIND ME TOMORROW and SKIP THIS VERSION; a skipped version (or one before "tomorrow") shows no pill and opens nothing,
+   but Help > Check for Updates still finds it. Either way the window opens again when the download is ready, for RESTART &
+   UPDATE. It waits while the Playlist Manager, the walkthrough or another dialog is open (tried again every 20 s), once per
+   version per run, and never takes the focus, so the lyric keys keep working. ===== */
 (function(){if(!VP141.ui||typeof isOutputWindow!=='undefined'&&(isOutputWindow||isChromaWindow)||typeof isOverlayPage!=='undefined'&&isOverlayPage)return;
  const D=window.vpDesktop&&window.vpDesktop.update,esc=vpmEsc,LIVE=['downloading','ready','available'];
- let upd={supported:false,state:D?'idle':'unsupported',current:VP_VERSION},dlg=null,told='',pill=null;
+ let upd={supported:false,state:D?'idle':'unsupported',current:VP_VERSION},dlg=null,told='',pill=null,popped={};
  const pct=s=>Math.floor(s.percent||0)+'%',mb=n=>n>0?(n/1048576).toFixed(n>=1048576*100?0:1)+' MB':'';
- function paintPill(){if(!pill)return;let s=upd,show=!!(s.supported&&LIVE.includes(s.state)&&s.version);pill.hidden=!show;if(!show)return;
+ /* a new version that waits for DOWNLOAD NOW ("Update automatically" off); later: skipped, or "remind me tomorrow" */
+ const waiting=s=>s.state==='available'&&!s.portable,later=s=>waiting(s)&&(s.version===s.skip||Date.now()<(s.remindAt||0));
+ function paintPill(){if(!pill)return;let s=upd,show=!!(s.supported&&LIVE.includes(s.state)&&s.version&&!later(s));pill.hidden=!show;if(!show)return;
   pill.classList.toggle('dl',s.state==='downloading');pill.classList.toggle('ready',s.state==='ready');
   pill.querySelector('span').textContent=s.state==='ready'?'Update '+s.version+' ready':s.state==='available'?'Update '+s.version+' available':'Downloading '+s.version+' · '+pct(s);
   pill.querySelector('.vpu-bar').style.width=(s.state==='downloading'?s.percent||0:0)+'%';
-  pill.title=s.state==='ready'?'A new version of vPresenter is ready: click to restart and update':s.state==='available'?'A new version of vPresenter is out: click to download it':'Downloading the new version of vPresenter in the background'}
- function paintDialog(){if(!dlg||!dlg.classList.contains('open'))return;let s=upd,q=x=>dlg.querySelector(x),act=null,title,sub;
+  pill.title=s.state==='ready'?'A new version of vPresenter is ready: click to restart and update':s.state==='available'?(s.portable?'A new version of vPresenter is out: click to download it':'A new version of vPresenter is out: click to see it'):'Downloading the new version of vPresenter in the background'}
+ function paintDialog(){if(!dlg||!dlg.classList.contains('open'))return;let s=upd,q=x=>dlg.querySelector(x),act=null,title,sub,three=false;
   let notes=LIVE.includes(s.state)&&s.notes;
   switch(s.state){
    case 'checking':title='Checking for updates…';sub='You have vPresenter '+s.current+'.';break;
    case 'latest':title='vPresenter is up to date';sub='You have the newest version, '+s.current+'.';break;
-   case 'downloading':title='vPresenter '+s.version+' is available';sub='Downloading in the background · '+pct(s)+(s.size?' of '+mb(s.size):'')+'. You can keep working.';break;
+   case 'downloading':title='vPresenter '+s.version+' is available';sub='Downloading in the background · '+pct(s)+(s.size?' of '+mb(s.size):'')+'. You can keep working: this window opens again when it’s ready.';break;
    case 'ready':title='vPresenter '+s.version+' is ready to install';sub='You have '+s.current+'. vPresenter closes, updates and opens again in a few seconds. Your songs, loops and settings are kept.';act=['RESTART & UPDATE','install'];break;
-   case 'available':title='vPresenter '+s.version+' is available';sub='You have '+s.current+'. This portable copy can’t update itself: download the new version.';act=['DOWNLOAD','page'];break;
+   case 'available':title='vPresenter '+s.version+' is available';
+    if(s.portable){sub='You have '+s.current+'. This portable copy can’t update itself: download the new version.';act=['DOWNLOAD','page']}
+    else{sub='You have '+s.current+'. '+(s.version===s.skip?'You skipped this version. ':'')+'It downloads in the background while you work, then vPresenter asks to restart.';act=['DOWNLOAD NOW','download'];three=true}
+    break;
    case 'error':title='Couldn’t check for updates';sub='Check the internet connection and try again.';act=['TRY AGAIN','check'];break;
    case 'unsupported':title='Updates aren’t available here';sub=D?'Only the installed vPresenter updates itself (not one run from the source folder).':'Only the vPresenter desktop app updates itself.';break;
    default:title='Checking for updates…';sub='You have vPresenter '+(s.current||VP_VERSION)+'.'}
@@ -5355,10 +5410,16 @@ vpfStart();
   q('.vpu-err').textContent=s.state==='error'?s.error||'':'';
   q('.vpu-fine').textContent=s.test&&s.installRequested?'Test copy: the install was requested (nothing installs in a test).':s.state==='ready'?'Not now? It installs by itself the next time you close vPresenter.':'';
   let b=q('.vpu-act');b.hidden=!act;if(act){b.textContent=act[0];b.dataset.act=act[1];b.disabled=false}
-  q('.vpu-close').textContent=s.state==='ready'?'LATER':'CLOSE'}
+  q('.vpu-skip').hidden=!three;q('.vpu-later').hidden=!three;q('.vpu-close').hidden=three;
+  q('.vpu-close').textContent=s.state==='ready'?'LATER':'CLOSE';
+  /* "Update automatically": only where vPresenter updates itself (not the portable copy, not the source folder) */
+  let au=q('.vpu-auto');au.hidden=!(D&&D.prefs&&s.supported&&!s.portable);q('.vpu-auto input').checked=s.auto!==false}
  async function run(act,b){
   if(act==='page')return D.page();
   if(act==='check'){upd={...upd,state:'checking'};paintDialog();return on(await D.check()||upd)}
+  if(act==='download'){b.disabled=true;let r=false;try{r=await D.download()}catch(e){}if(!r){b.disabled=false;msg('This update isn’t available any more: check again.')}return}
+  if(act==='skip'||act==='later'){let v=upd.version;on(await D.prefs(act==='skip'?{skip:v}:{remind:true}));dlg.classList.remove('open');
+   msg(act==='skip'?'vPresenter '+v+' skipped. Help › Check for Updates… still finds it.':'vPresenter will remind you about '+v+' tomorrow.');return}
   if(act==='install'){
    /* what a restart would stop: ask with the close warning's own words (the restart then closes without asking again) */
    let busy=null;try{busy=await D.busy()}catch(e){}
@@ -5368,24 +5429,40 @@ vpfStart();
  function open(check){
   if(!dlg){dlg=makeModal('vpmUpdates','vPRESENTER UPDATE','<div class="vpm-info vpu"><div class="vpu-head"><img alt="" src="'+esc(document.querySelector('.brand-icon')?.src||'')+'"><div><b class="vpu-title"></b><p class="vpm-dim vpu-sub"></p></div></div>'+
     '<div class="vpu-prog" hidden><i></i></div><div class="vpu-notes-wrap" hidden><div class="vpu-notes-h">WHAT’S NEW</div><div class="vpu-notes"></div></div><div class="vpu-err"></div>'+
-    '<div class="vpm-btns"><span class="vpm-dim vpu-fine"></span><button type="button" class="action dark vpu-close" data-modal-close>CLOSE</button><button type="button" class="action vpu-act" hidden></button></div></div>');
-   dlg.classList.add('vpm-info-bg');dlg.querySelector('.vpu-act').onclick=e=>run(e.currentTarget.dataset.act,e.currentTarget)}
+    '<label class="vpu-auto" hidden><input type="checkbox"><span><b>Update automatically</b><small class="vpm-dim">New versions download by themselves and install the next time vPresenter restarts or closes. Off: vPresenter shows a new version first and asks.</small></span></label>'+
+    '<div class="vpm-btns"><span class="vpm-dim vpu-fine"></span><button type="button" class="action dark vpu-close" data-modal-close>CLOSE</button>'+
+    '<button type="button" class="action dark vpu-skip" data-act="skip" hidden title="Don’t offer this version again (Help › Check for Updates… still finds it)">SKIP THIS VERSION</button>'+
+    '<button type="button" class="action dark vpu-later" data-act="later" hidden title="Ask again in 24 hours">REMIND ME TOMORROW</button><button type="button" class="action vpu-act" hidden></button></div></div>');
+   dlg.classList.add('vpm-info-bg');
+   dlg.querySelector('.vpm-btns').addEventListener('click',e=>{let b=e.target.closest('[data-act]');if(b&&!b.hidden)run(b.dataset.act,b)});
+   dlg.querySelector('.vpu-auto input').onchange=e=>{if(D&&D.prefs)D.prefs({auto:e.target.checked}).then(on,()=>{})}}
   dlg.classList.add('open');paintDialog();
   /* a check from the Help menu, unless the update is already on its way */
-  if(check&&D&&!LIVE.includes(upd.state))run('check')}
- function on(s){if(!s)return;let was=upd.state;upd=s;paintPill();paintDialog();
-  /* the first news of a version once (the checks are otherwise quiet) */
+  if(check&&D&&!['downloading','ready'].includes(upd.state)&&!(upd.state==='available'&&upd.portable))run('check')}
+ /* the window opens by itself: a version waiting for DOWNLOAD NOW (not skipped, not before "tomorrow"), and a finished
+    download; once per version per run, not over the start screen, the walkthrough or another dialog (the timer tries again) */
+ const uiBusy=()=>document.documentElement.classList.contains('vp-pm-on')||!!window.vpWalkthrough?.state?.()?.running||!!document.querySelector('.modalbg.open:not(#vpmUpdates)');
+ function vpuOffer(){let s=upd;if(!s.supported||!s.version)return;let kind=s.state==='ready'&&!s.installRequested?'ready':waiting(s)&&!later(s)?'offer':'';if(!kind)return;
+  let key=kind+':'+s.version;if(popped[key])return;
+  if(dlg&&dlg.classList.contains('open')){popped[key]=1;return} // already on screen: it repaints
+  if(uiBusy())return;
+  popped[key]=1;open(false)}
+ function on(s){if(!s)return;upd=s;if(s.test&&s.state==='idle'&&!s.version){popped={};told=''} /* a test reset (vpDesktop.update.test) */
+  paintPill();paintDialog();
+  /* first news in a message: a download that started by itself, or the portable copy's new version (the others open the window) */
   let shown=dlg&&dlg.classList.contains('open');
-  if(!shown&&s.version&&s.version!==told&&LIVE.includes(s.state)){told=s.version;msg(s.state==='ready'?'vPresenter '+s.version+' is ready: click “Update '+s.version+' ready” at the top to install':s.state==='available'?'vPresenter '+s.version+' is available: click “Update” at the top':'vPresenter '+s.version+' is available: downloading in the background')}
-  else if(!shown&&s.state==='ready'&&was==='downloading')msg('vPresenter '+s.version+' is ready: click “Update '+s.version+' ready” at the top to install')}
+  if(!shown&&s.version&&s.version!==told&&(s.state==='downloading'||s.state==='available'&&s.portable)){told=s.version;msg(s.state==='available'?'vPresenter '+s.version+' is available: click “Update” at the top':'vPresenter '+s.version+' is available: downloading in the background')}
+  vpuOffer()}
+ async function setAuto(v){if(!D||!D.prefs)return;on(await D.prefs({auto:!!v}));msg(v?'Update automatically: new versions download by themselves.':'Update automatically is off: vPresenter shows a new version first and asks.')}
  /* the pill, before the performance readout and the window buttons */
  let perf=document.querySelector('.vpm-perf'),head=document.querySelector('.app-header');
  if(head){pill=document.createElement('button');pill.type='button';pill.className='vpu-pill';pill.hidden=true;pill.innerHTML='<i class="vpu-dot"></i><span>Update</span><i class="vpu-bar"></i>';pill.onclick=()=>open(false);
   if(perf)perf.before(pill);else head.append(pill)}
  window.vpUpdate={open,state:()=>({...upd}),
+  canAuto:()=>!!(D&&D.prefs&&upd.supported&&!upd.portable),auto:()=>upd.auto!==false,setAuto,
   menuLabel:()=>upd.state==='ready'&&upd.version?'Restart to Update ('+upd.version+')':'Check for Updates…',
-  menuHint:()=>upd.state==='downloading'&&upd.version?'downloading '+upd.version:''};
- if(D){D.onState(on);D.state().then(on,()=>{})}
+  menuHint:()=>upd.state==='downloading'&&upd.version?'downloading '+upd.version:waiting(upd)&&upd.version?upd.version+' available':''};
+ if(D){D.onState(on);D.state().then(on,()=>{});setInterval(vpuOffer,20000)}
 })();
 /* ===== 2.0: PLAYLIST MANAGER — the start screen, after DaVinci Resolve's Project Manager: a fixed window in the middle
    (not moved or resized) over the dimmed app. Every playlist of the vPresenter Library as a tile (its first song's loop and
@@ -5784,7 +5861,7 @@ function wkFull(){const ex=wkExample(),P='Playlists',G='Songs',D='Slides',L='The
  {ch:H,t:()=>W&&W.ctx&&W.ctx.seen&&dlgOpen('#uiPop.open')?'#uiPop':viaMenu('settings','Themes','High-Performance')(),away:'#uiPop',title:'Themes and graphics',text:'<b>Themes</b>: Dark, Classic, Light or your own colour. <b>High-Performance Graphics</b> uses the faster graphics chip, on computers that have two.',
   act:c=>c.seen?'Try a look if you like, then click outside to close it.':'Open <b>Settings › Themes</b>.',keep:c=>{if(dlgOpen('#uiPop.open'))c.seen=true},done:c=>!!c.seen&&!dlgOpen('#uiPop.open'),at:'right'},
  {ch:H,t:viaMenu('show','Performance Check'),title:'Performance Check',text:'CPU, memory, graphics memory and frames per second, live.',act:c=>c.on?'Now turn it off the same way.':'Open <b>Show › Performance Check</b>.',keep:c=>{if(S.showPerf)c.on=true},done:c=>!!c.on&&!S.showPerf,at:'right'},
- {ch:H,t:()=>[menuPanel(),menuTop('walk')],...inMenu('help'),title:'Help',text:'<b>About vPresenter</b>, and <b>Check for Updates…</b>: vPresenter updates itself, and a pill in the title bar says when an update is ready. The <b>Walkthrough</b> menu runs these tours again.',at:'right'},
+ {ch:H,t:()=>[menuPanel(),menuTop('walk')],...inMenu('help'),title:'Help',text:'<b>About vPresenter</b>, and <b>Check for Updates…</b>: vPresenter updates itself (or shows a new version first and asks: Settings › <b>Update Automatically</b>), and a pill in the title bar says when an update is ready. The <b>Walkthrough</b> menu runs these tours again.',at:'right'},
  {kind:'end',title:'That’s all of vPresenter',text:'You’ve tried every part of it. Both walkthroughs stay in the <b>Walkthrough</b> menu.'}]}
 const WK_LISTS={basic:wkBasic,full:wkFull},WK_NAMES={basic:'Basic Walkthrough',full:'Full Walkthrough'};
 /* drawn arrows and cross (text glyphs sit off-centre in the buttons) */

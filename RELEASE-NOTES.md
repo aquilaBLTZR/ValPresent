@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.3
+
+- **Update automatically**: a new checkbox in the update window (Help > Check for Updates, or Settings > Update Automatically). On, as before, new versions download by themselves. Off, vPresenter shows a new version first and asks: **Download Now**, **Remind Me Tomorrow** or **Skip This Version**
+- When an update has finished downloading, the update window opens again so you can click **Restart & Update** (or later)
+- **FX on / off**: click the FX mark on a clip to switch its effects off and on (the settings are kept). Effects Settings has the same switch: CLIP EFFECTS ON / OFF
+
 ## What's new in vPresenter 2.0.2
 
 - **Light mode**: buttons are now filled blue with white text instead of hollow, for better contrast. The selected ones are a deep navy, DELETE buttons stay red, and the song list and lyric lines stay white

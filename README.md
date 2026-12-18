@@ -30,7 +30,8 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   Invert, Brightness / Contrast, Hue / Saturation, Colorize, Duotone, Black & White, Posterize, Blur, Glow, Zoom Blur,
   Sharpen, Transform, Mirror, Kaleidoscope, Tile, Wave, Twirl, Shake, Pixelate, RGB Split, Edge Detect, Vignette, Film Grain,
   Scanlines, Trails, Strobe, Pulse and more). Drag one onto a clip (or right-click a clip > Add effect…); its settings show
-  in Effects Settings under the layers and stay with that clip when it is moved or copied. Flash, Blackout and Strobe
+  in Effects Settings under the layers and stay with that clip when it is moved or copied. The FX mark on a clip switches
+  its effects off and on. Flash, Blackout and Strobe
   cover the VJ picture (keys and MIDI; under the lyrics).
 - **Output** — Project Output window, VJ Loop Output (the loop only, no lyrics), Chroma Output (lyrics on a flat key colour, with
   Subtitle Mode in its colour square), Lyrics Output for OBS / vMix (transparent browser source in the lyric's own look),
@@ -70,7 +71,9 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   the file manager and a VJ loop dragged from it, Project Output, going live, the lyric keys, a look, and saving the song, lyrics and playlist. The Full Walkthrough covers
   every feature, chapter by chapter. A spotlight shows one part at a time and you do each thing yourself; skip it at any time.
 - **Updates** — the installed app tells you when a new version is out, downloads it in the background and installs it when
-  you click Restart & Update (or the next time you close it); it never restarts by itself. Help > Check for Updates.
+  you click Restart & Update (or the next time you close it); it never restarts by itself. Help > Check for Updates. With
+  "Update automatically" off (a checkbox in the update window, or Settings > Update Automatically) a new version is shown
+  first: Download Now, Remind Me Tomorrow or Skip This Version. When a download is ready the update window opens again.
 
 ## Keyboard
 Defaults below. Every shortcut can be changed in Keyboard Customization (Shift+S) or with MAP MODE (click a control, press a key).

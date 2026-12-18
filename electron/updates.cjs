@@ -5,6 +5,10 @@
 // changed parts when it can) and installs it when the operator clicks Restart & Update, or by itself the next time
 // vPresenter is closed. The portable .exe cannot replace itself: it only says a new version is out and links to the
 // download page. Run from the source folder (npm start) there is nothing to update.
+// 2.0.3: "Update automatically" (the update window's checkbox, Settings > Update Automatically), update.json in the profile:
+// { auto, skip, remindAt }. auto (the default, as in 2.0) downloads by itself; off, a new version only says it is there
+// (state "available", the page's pop-up: Download Now / Remind Me Tomorrow / Skip This Version); skip is a version not to
+// offer again, remindAt the time before which nothing is offered. A manual check still finds a skipped version.
 // Test switches: --vp-update-feed=<url> (a local feed, also from the source folder) with --vp-update-cache=<dir> (where its
 // download goes). A test copy never installs: Restart & Update only records the request, and nothing installs on quit.
 const { app, ipcMain, shell } = require("electron");
@@ -25,9 +29,20 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
   const TEST = !!feed;
   const PORTABLE = !!process.env.PORTABLE_EXECUTABLE_FILE;
   let updater = null, checking = null, sentAt = 0;
-  // state: idle | checking | latest | available (portable) | downloading | ready | error | unsupported
+  const PREFS = path.join(app.getPath("userData"), "update.json");
+  const prefs = { auto: true, skip: "", remindAt: 0 };
+  try {
+    const p = JSON.parse(fs.readFileSync(PREFS, "utf8"));
+    if (typeof p.auto === "boolean") prefs.auto = p.auto;
+    if (typeof p.skip === "string") prefs.skip = p.skip.slice(0, 40);
+    if (Number.isFinite(p.remindAt)) prefs.remindAt = p.remindAt;
+  } catch (e) {}
+  const savePrefs = () => { try { fs.writeFileSync(PREFS, JSON.stringify(prefs)); } catch (e) { console.error("update.json", e); } };
+  // state: idle | checking | latest | available (portable, or waiting for Download Now) | downloading | ready | error | unsupported
   const upd = { supported: false, portable: PORTABLE, test: TEST, current: app.getVersion(), state: "idle", version: null, notes: "",
-    percent: 0, size: 0, error: "", page: page || "", checkedAt: 0, installRequested: false };
+    percent: 0, size: 0, error: "", page: page || "", checkedAt: 0, installRequested: false,
+    auto: prefs.auto, skip: prefs.skip, remindAt: prefs.remindAt };
+  const syncPrefs = () => { upd.auto = prefs.auto; upd.skip = prefs.skip; upd.remindAt = prefs.remindAt; };
 
   function send(force) {
     const now = Date.now();
@@ -51,7 +66,7 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
       Object.defineProperty(updater.app, "baseCachePath", { value: dir, configurable: true });
     }
     upd.supported = true;
-    updater.autoDownload = !PORTABLE;
+    updater.autoDownload = !PORTABLE && prefs.auto;
     updater.autoInstallOnAppQuit = !PORTABLE && !TEST;
     updater.allowPrerelease = false;
     updater.allowDowngrade = false;
@@ -60,7 +75,8 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
     updater.on("update-available", info => {
       upd.version = info.version; upd.notes = plainNotes(info.releaseNotes); upd.percent = 0; upd.error = "";
       upd.size = (info.files || []).reduce((a, f) => a + (f.size || 0), 0);
-      upd.state = PORTABLE ? "available" : "downloading";
+      // without "Update automatically" it waits for the operator's Download Now
+      upd.state = PORTABLE || !updater.autoDownload ? "available" : "downloading";
       send(true);
     });
     updater.on("update-not-available", () => { upd.state = "latest"; upd.version = null; upd.error = ""; send(true); });
@@ -96,6 +112,32 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
 
   ipcMain.handle("vp:update-state", event => isMainSender(event) ? upd : null);
   ipcMain.handle("vp:update-check", async event => isMainSender(event) ? check(true) : null);
+  // Download Now (without "Update automatically")
+  ipcMain.handle("vp:update-download", event => {
+    if (!isMainSender(event) || !updater || PORTABLE || upd.state !== "available") return false;
+    upd.state = "downloading"; upd.percent = 0; upd.error = ""; send(true);
+    updater.downloadUpdate().catch(e => { upd.state = "error"; upd.error = firstLine(e); send(true); });
+    return true;
+  });
+  // the operator's choices: { auto: bool } | { skip: version } | { remind: true (24 h) | false }
+  ipcMain.handle("vp:update-prefs", (event, p) => {
+    if (!isMainSender(event)) return null;
+    p = p && typeof p === "object" ? p : {};
+    if (typeof p.auto === "boolean") { prefs.auto = p.auto; if (updater) updater.autoDownload = !PORTABLE && p.auto; }
+    if (typeof p.skip === "string") prefs.skip = p.skip.slice(0, 40);
+    if (p.remind === true) prefs.remindAt = Date.now() + 24 * 3600 * 1000;
+    else if (p.remind === false) prefs.remindAt = 0;
+    savePrefs(); syncPrefs(); send(true);
+    return upd;
+  });
+  // tests only (the stand-in feed): back to before any check, so one run can try both ways
+  if (TEST) ipcMain.handle("vp:update-test", (event, what) => {
+    if (!isMainSender(event)) return null;
+    if (what === "reset" && upd.state !== "downloading") {
+      Object.assign(upd, { state: "idle", version: null, notes: "", percent: 0, size: 0, error: "", installRequested: false }); send(true);
+    }
+    return upd;
+  });
   ipcMain.handle("vp:update-install", event => {
     if (!isMainSender(event) || upd.state !== "ready" || !updater) return false;
     if (TEST) { upd.installRequested = true; send(true); return "test"; }

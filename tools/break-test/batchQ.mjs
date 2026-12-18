@@ -153,6 +153,23 @@ await ev(`openProjectOutput();1`); await sleep(3500);
     try { p?.close() } catch { }
     try { b?.stop() } catch { } } }
 
+// Q9 (2.0.3) the FX mark on a clip is its effects' on / off switch: off keeps each effect's own on / off and the outputs drop
+// them; on again; on a layer whose effects are off it turns them back on; CLIP EFFECTS in Effects Settings does the same; undo
+{ const sel = '#vplGrid .vpl-cell[data-layer="0"][data-col="0"] .vpl-fxb';
+  await ev(`(()=>{if(!(vplFxOf(S.comp.layers[0],0)||[]).length)vpEffects.add(0,0,'invert');S.comp.layers[0].fxOff=false;vplCommit();vplTrigger(0,0);return 1})()`); await sleep(600);
+  const st = async () => JSON.parse(await ev(`JSON.stringify((()=>{let b=document.querySelector(${J(sel)}),e=S.comp.fx[vplFxKey(S.comp.layers[0],0)];return{b:b.className,a:b.getAttribute('aria-checked'),fx:!!vplPayload().layers[0].fx,off:!!e.off,each:e.list.map(x=>x.on).join(),clip:document.querySelector('#vpFxPanel [data-fa=clipoff]')?.textContent||'',layerOff:!!S.comp.layers[0].fxOff}})())`));
+  const o = { start: await st() };
+  await m.clickSel(sel); await sleep(300); o.off = await st();
+  await m.clickSel(sel); await sleep(300); o.on = await st();
+  await ev(`S.comp.layers[0].fxOff=true;vplCommit();1`); await sleep(300); o.layerOff = await st();
+  await m.clickSel(sel); await sleep(300); o.layerBack = await st();
+  await m.clickSel('#vpFxPanel [data-fa=clipoff]'); await sleep(300); o.panel = await st();
+  await ev(`vpHistory.undo();1`); await sleep(300); o.undo = await st();
+  rec('Q9', 'The FX mark on a clip switches its effects off and on (each effect keeps its own on / off, the outputs drop them); on a layer with its effects off it turns them back on; CLIP EFFECTS in Effects Settings does the same; undo brings it back',
+    o.start.fx && o.start.a === 'true' && o.start.b === 'vpl-fxb' && /\boff\b/.test(o.off.b) && o.off.a === 'false' && !o.off.fx && o.off.off && o.off.each === o.start.each && o.off.clip === 'CLIP EFFECTS OFF'
+    && o.on.fx && !o.on.off && o.on.b === 'vpl-fxb' && o.on.clip === 'CLIP EFFECTS ON' && o.layerOff.layerOff && /\boff\b/.test(o.layerOff.b) && !o.layerBack.layerOff && o.layerBack.b === 'vpl-fxb'
+    && o.panel.off && /\boff\b/.test(o.panel.b) && !o.panel.fx && !o.undo.off && o.undo.fx && o.undo.b === 'vpl-fxb', J(o)); }
+
 await closeWins(isOut);
 saveResults('resQ.json');
 m.close(); process.exit(0);

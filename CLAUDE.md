@@ -124,7 +124,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   Updates (file `update`): `window.vpUpdate` (`open(check)`, `state()`, the Help item's label), the title-bar pill
   `.vpu-pill` and the update window `#vpmUpdates`, fed by `vpDesktop.update` (`electron/updates.cjs`). Before RESTART &
   UPDATE it asks with `vpmConfirm` when `vpDesktop.update.busy()` (the main window's close warning, `closeCost`) says
-  something would be cut off.
+  something would be cut off. 2.0.3: "Update automatically" (the window's checkbox `.vpu-auto`, Settings > Update
+  Automatically; `vpUpdate.auto()` / `setAuto`; the shell keeps it). Off, a new version (state `available`, not portable)
+  opens the window by itself (`vpuOffer`) with SKIP THIS VERSION / REMIND ME TOMORROW / DOWNLOAD NOW (`vpDesktop.update.download`,
+  `prefs`); a skipped version or one before `remindAt` shows no pill and opens nothing, but Help's check finds it. Either way
+  the window opens again when the download is `ready`. Once per version per run, never over the Playlist Manager, the
+  walkthrough or another `.modalbg` (tried again every 20 s), and without the focus.
   Playlist Manager (file `pm`): the start screen. At each start of the app (not after a reload or the crash auto-reload:
   sessionStorage `vp-pm-shown`) a fixed window in the middle (`#vpPM` > `.vppm-win`, z-index 4 under the title bar,
   `html.vp-pm-on`; the rest of `.app` is `inert`) lists every playlist (`vlibAll`); the Basic Walkthrough starts on top of it (each start until it is finished).
@@ -162,7 +167,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   2.0.1 Effects (files `effects.js` / `effects.css` in `.dev/feat`; in inject.cjs after `keys`, whose `VPK` it extends):
   VJ LAYERS only. A clip's effects are `S.comp.fx[layerId|colId] = {loop, list:[{id, t, on, p}]}` (at most 8; `vplFxOf`,
   `vplFxClean`, pruned by `vplCommit` when the slot's loop changes); a cell move / Ctrl-copy carries them, undo restores them,
-  `fxOff` per layer and `fxSel` (the clip shown in Effects Settings). `vplPayload` sends the live clip's effects that are
+  `fxOff` per layer and `fxSel` (the clip shown in Effects Settings). 2.0.3: the clip's FX mark (`.vpl-fxb`, `role=switch`) is
+  its on / off switch (`vfxClipToggle`): `off: true` in the entry (kept by `vplFxClean`, carried by moves, undoable; each
+  effect keeps its own `on`); turning on also turns on its effects when none was, and its layer's when `fxOff`. CLIP EFFECTS
+  in Effects Settings switches `off` alone. `vplFxLive` sends nothing for a clip that is off. `vplPayload` sends the live clip's effects that are
   on (`fx`) per layer. Every window draws them with one WebGL2 context (`VFXE`): per video, passes through FBO pairs and a
   premultiplied present pass, copied into a 2D canvas `.vpl-fxc` after the video (the video gets `filter: opacity(0)`; the
   canvas copies its opacity), size capped to the box and 2,073,600 px. The list is `VFX_LIST` (34, GLSL each, categories
@@ -263,7 +271,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   again; `beforeInstall` lets the main window close without its warning) or at the next close. Only the packaged app; the
   portable .exe only links to the download page (`updatePage` in package.json). IPC `vp:update-*`, state sent as `vp:update`.
   Test switches: `--vp-update-feed=<url>` (a generic feed, also from the source folder) and `--vp-update-cache=<dir>`; a test
-  copy never installs (no install on quit, Restart & Update only sets `installRequested`).
+  copy never installs (no install on quit, Restart & Update only sets `installRequested`). 2.0.3: `update.json` in the profile
+  (`auto`, default on: `autoDownload`; `skip`, a version; `remindAt`, 24 h after Remind Me Tomorrow); without `auto` a new
+  version stays `available` until `vp:update-download`; `vp:update-prefs` sets them. With the feed only, `vp:update-test`
+  (`reset`) goes back to before any check, so one test run can try both ways.
 - `electron/preload.cjs` — `window.vpDesktop` bridge for the main window (overlay publish/status, text file, copy to
   clipboard, Project Output capture id for the operator's preview, Project Output fullscreen, window buttons, perf;
   2.0: `codecOpen`, `pathFor`, `readFile`, `web`, `files`, `control`, `gpu`, `setGpu`, `screens`, `update`).

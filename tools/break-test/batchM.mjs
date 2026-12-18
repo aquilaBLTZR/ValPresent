@@ -288,13 +288,15 @@ await m.ev(`vpDesktop.screens.test({op:'resize',id:${LED.id},width:${LED.w},heig
    a.dir==='M19 Service/M19 Inner'&&a.view==='m'&&a.lit==='icons'&&inList.lit==='list'&&c.lit==='icons'&&b.dir.endsWith('/M19 Service')&&b.view==='s'&&b.sel.join()==='M19 Notes.txt'&&b.items.includes('M19 Inner')&&!c.dir.endsWith('M19 Service')&&c.view==='l'&&c.items.includes('M19 Service'),
    JSON.stringify({a,inList,b,c}));
 }
+// the feed's versions: newer than package.json's
+const PV=JSON.parse(fs.readFileSync(path.join(DIR,'..','..','package.json'),'utf8')).version.split('.').map(Number),NEXT=PV[0]+'.'+PV[1]+'.'+(PV[2]+1),NEXT2=PV[0]+'.'+PV[1]+'.'+(PV[2]+2),NX=NEXT.replace(/\./g,'\\.');
 // M20 updates (as in vSplits): a newer version on the feed (a stand-in on this computer: updatefeed.mjs) is downloaded in
 // the background into the test profile; the title-bar pill and a message tell the operator; Help offers the restart; the
 // update window shows what's new as text; RESTART & UPDATE asks first while Project Output is open (the close warning's
 // words), and a test copy only records the request (nothing installs)
 {
   const {startFeed}=await import('./updatefeed.mjs');
-  const feed=await startFeed({port:7394,version:'2.0.1',notes:"<h2>What's new in vPresenter 2.0.1</h2><ul><li>First change</li><li>Second change</li></ul>"});
+  const feed=await startFeed({port:7394,version:NEXT,notes:"<h2>What's new in vPresenter "+NEXT+"</h2><ul><li>First change</li><li>Second change</li></ul>"});
   try{
     const before=await J(`vpUpdate.state()`);
     await ev(`vpDesktop.update.check();1`); // as the four-hourly check does: no window open
@@ -311,15 +313,48 @@ await m.ev(`vpDesktop.screens.test({op:'resize',id:${LED.id},width:${LED.w},heig
     await ev(`document.querySelector('#vpmConfirm [data-no]').click();1`);await sleep(300);const cancelled=await ev(`!!vpUpdate.state().installRequested`);
     await ev(`document.querySelector('#vpmUpdates .vpu-act').click();1`);await sleep(700);await ev(`document.querySelector('#vpmConfirm [data-yes]').click();1`);await sleep(900);
     const asked=await J(`(async()=>({req:(await vpDesktop.update.state()).installRequested,fine:document.querySelector('#vpmUpdates .vpu-fine').textContent}))()`);
-    const file=path.join(DIR,'.profile','updater-test','cache','pending','vPresenter-Setup-2.0.1.exe'),got=fs.existsSync(file)&&fs.statSync(file).size===feed.size;
+    const file=path.join(DIR,'.profile','updater-test','cache','pending','vPresenter-Setup-'+NEXT+'.exe'),got=fs.existsSync(file)&&fs.statSync(file).size===feed.size;
     await ev(`document.querySelector('#vpmUpdates').classList.remove('open');1`);await closeWins(isOut);await sleep(600);
     const order=seen.map(s=>s.st);
     rec('M20','Updates: a newer version is downloaded in the background (pill and message), Help offers Restart to Update, the window shows what\'s new as text; RESTART & UPDATE asks first while Project Output is open; a test copy installs nothing',
-     before.supported&&order.includes('downloading')&&order.at(-1)==='ready'&&seen.some(s=>/^Downloading 2\.0\.1 · \d+%$/.test(s.pill))&&seen.at(-1).pill==='Update 2.0.1 ready'&&seen.some(s=>/vPresenter 2\.0\.1 is (available|ready)/.test(s.toast))
-     &&help.includes('Restart to Update (2.0.1)')&&win&&win.title==='vPresenter 2.0.1 is ready to install'&&/^What's new in vPresenter 2\.0\.1\n• First change\n• Second change$/.test(win.notes)&&win.act==='RESTART & UPDATE'&&win.close==='LATER'&&win.fits
-     &&/An output window is still open\./.test(ask)&&/updates to 2\.0\.1/.test(ask)&&!cancelled&&asked.req===true&&/Test copy/.test(asked.fine)&&got&&feed.hits.includes('/latest.yml'),
+     before.supported&&order.includes('downloading')&&order.at(-1)==='ready'&&seen.some(s=>new RegExp('^Downloading '+NX+' · \\d+%$').test(s.pill))&&seen.at(-1).pill==='Update '+NEXT+' ready'&&seen.some(s=>new RegExp('vPresenter '+NX+' is (available|ready)').test(s.toast))
+     &&help.includes('Restart to Update ('+NEXT+')')&&win&&win.title==='vPresenter '+NEXT+' is ready to install'&&win.notes==="What's new in vPresenter "+NEXT+"\n• First change\n• Second change"&&win.act==='RESTART & UPDATE'&&win.close==='LATER'&&win.fits
+     &&/An output window is still open\./.test(ask)&&ask.includes('updates to '+NEXT)&&!cancelled&&asked.req===true&&/Test copy/.test(asked.fine)&&got&&feed.hits.includes('/latest.yml'),
      JSON.stringify({before:before.state,seen,help,win,ask:ask.slice(0,120),cancelled,asked,got,hits:feed.hits}));
   }finally{await feed.close()}
+}
+// M22 (2.0.3) "Update automatically" off: a new version opens the update window by itself (only once no other dialog is
+// open, and without taking the focus) with SKIP THIS VERSION, REMIND ME TOMORROW and DOWNLOAD NOW and the checkbox; Remind
+// hides it (no pill, no window) for 24 h, Skip for good, though Help's check still finds it; DOWNLOAD NOW downloads, and the
+// window opens again by itself when the download is ready (RESTART & UPDATE); Settings > Update Automatically turns it on
+{
+  const {startFeed}=await import('./updatefeed.mjs');
+  const feed=await startFeed({port:7394,version:NEXT2,notes:"<h2>What's new in vPresenter "+NEXT2+"</h2><ul><li>Third change</li></ul>"});
+  try{
+    const r=await ev(`(async()=>{const W=ms=>new Promise(r=>setTimeout(r,ms)),D=vpDesktop.update,d=()=>document.querySelector('#vpmUpdates'),vis=()=>!!document.querySelector('#vpmUpdates.open'),
+      pill=()=>{let p=document.querySelector('.vpu-pill');return p.hidden?'':p.textContent},btns=()=>[...d().querySelectorAll('.vpm-btns button')].filter(b=>!b.hidden).map(b=>b.textContent).join('/'),
+      fresh=async()=>{await D.test('reset');await W(100);await D.check();for(let i=0;i<30&&vpUpdate.state().state!=='available';i++)await W(100);await W(400)};
+     if(vpPlaylistManager.isOpen())vpPlaylistManager.close();d()?.classList.remove('open');await D.prefs({auto:false,skip:'',remind:false});const o={};
+     vpmConfirm('M22','Another dialog is open.','OK');await W(200);await fresh();o.underDialog=vis();document.querySelector('#vpmConfirm [data-no]').click();
+     for(let i=0;i<120&&!vis();i++)await W(250);
+     o.offer={open:vis(),btns:btns(),auto:d().querySelector('.vpu-auto input').checked,autoShown:!d().querySelector('.vpu-auto').hidden,focus:d().contains(document.activeElement)};
+     d().querySelector('.vpu-later').click();await W(400);let s=await D.state();o.remind={open:vis(),h:Math.round((s.remindAt-Date.now())/3600000),pill:pill()};
+     await fresh();o.remindCheck={open:vis(),pill:pill()};await D.prefs({remind:false});
+     await fresh();o.offer2=vis();d().querySelector('.vpu-skip').click();await W(400);s=await D.state();o.skip={open:vis(),skip:s.skip,pill:pill()};
+     await fresh();o.skipCheck={open:vis(),pill:pill()};
+     vpUpdate.open(true);await W(300);for(let i=0;i<30&&vpUpdate.state().state!=='available';i++)await W(100);await W(300);o.manual={open:vis(),sub:d().querySelector('.vpu-sub').textContent,btns:btns()};
+     d().querySelector('.vpu-act').click();await W(300);o.dl={st:vpUpdate.state().state,btns:btns()};d().classList.remove('open');
+     for(let i=0;i<150&&!(vpUpdate.state().state==='ready'&&vis());i++)await W(200);await W(200);
+     o.ready={st:vpUpdate.state().state,open:vis(),title:d().querySelector('.vpu-title').textContent,btns:btns()};d().classList.remove('open');
+     let t=document.querySelector('.vpm-top[data-menu=settings] .vpm-title');t.click();await W(200);let it=[...document.querySelectorAll('.vpm-layer .vpm-root .vpm-item')].find(b=>/Update Automatically/.test(b.textContent));
+     o.menu=it?it.getAttribute('aria-checked'):null;it?.click();await W(400);o.afterMenu=(await D.state()).auto;
+     await D.prefs({auto:true,skip:'',remind:false});return JSON.stringify(o)})()`);
+    const o=JSON.parse(r),three='SKIP THIS VERSION/REMIND ME TOMORROW/DOWNLOAD NOW';
+    rec('M22','Update automatically off: the update window opens by itself (after another dialog closes, without the focus) with Skip / Remind Me Tomorrow / Download Now; Remind hides it for 24 h, Skip for good (Help still finds it); Download Now downloads and the window opens again when it is ready; Settings > Update Automatically turns it on',
+     o.underDialog===false&&o.offer.open&&o.offer.btns===three&&o.offer.auto===false&&o.offer.autoShown&&!o.offer.focus&&!o.remind.open&&o.remind.h===24&&o.remind.pill===''&&!o.remindCheck.open&&o.remindCheck.pill===''
+     &&o.offer2&&!o.skip.open&&o.skip.skip===NEXT2&&o.skip.pill===''&&!o.skipCheck.open&&o.skipCheck.pill===''&&o.manual.open&&/You skipped this version/.test(o.manual.sub)&&o.manual.btns===three
+     &&o.dl.st==='downloading'&&o.dl.btns==='CLOSE'&&o.ready.st==='ready'&&o.ready.open&&o.ready.title==='vPresenter '+NEXT2+' is ready to install'&&o.ready.btns==='LATER/RESTART & UPDATE'&&o.menu==='false'&&o.afterMenu===true,r);
+  }catch(e){rec('M22','Update automatically off',false,String(e&&e.message||e))}finally{await feed.close()}
 }
 const errs=m.logs.filter(l=>!/Electron Security Warning/.test(l));
 rec('M21','No errors in the control window',!errs.length,errs.join(' | ').slice(0,300));

@@ -502,7 +502,7 @@ the controls are), a 60 Hz "Test LED" and a 75 Hz "Test TV", so no real screen i
   file manager's own key handler), double-click evens them, and in LAYERS the sides are stacked with the same share.
 - M19: LIST to an icon view (by the Icons button, which then is the lit one) opens the folder last opened in place, or the folder of the item last clicked (still
   selected; by Ctrl + wheel), and a closed folder at the top keeps the top folder.
-- M20: updates from a stand-in feed (`updatefeed.mjs`: latest.yml for 2.0.1 and filler bytes, served slowly on this
+- M20: updates from a stand-in feed (`updatefeed.mjs`: latest.yml for the version after package.json's (2.0.1 at first) and filler bytes, served slowly on this
   computer): the background download into the test profile, the title-bar pill, the message, Help's Restart to Update, the
   update window (notes as text), and RESTART & UPDATE asking first while Project Output is open; the test copy only
   records the install. Not covered: the real GitHub release and the installer replacing the app (a first 2.0.x release
@@ -647,6 +647,25 @@ checks the version against package.json.
 Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the first Edge process, which now hands over to
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
+
+## 2.0.3 (M22, Q9)
+
+- M22: "Update automatically" off, from the stand-in feed: a new version opens the update window by itself, only after
+  another dialog has closed (it waits) and without taking the focus, with SKIP THIS VERSION, REMIND ME TOMORROW and
+  DOWNLOAD NOW and the checkbox unticked; Remind closes it and hides the pill for 24 h (a new check opens nothing); Skip
+  does the same for that version; Help's check still shows it ("You skipped this version"); DOWNLOAD NOW downloads (only
+  CLOSE shown), and with the window closed it opens again by itself when the download is ready (LATER / RESTART &
+  UPDATE); Settings > Update Automatically shows it off and turns it on. One test run tries both ways through the test
+  copy's `vp:update-test` reset (the feed only).
+- M20 now offers the version after package.json's (it offered 2.0.1, which 2.0.1 itself no longer counts as new).
+- Q9: the FX mark on a clip (a real click) switches its effects off (grey, `aria-checked` false, the outputs get none,
+  each effect keeps its own on / off) and on; on a layer whose effects are off it turns them back on; CLIP EFFECTS in
+  Effects Settings switches the clip off; undo brings it back.
+
+Run: batch Q 10/10. Batch M alone crashed in M19 (it lists the open playlist's PROJECT folder, which a fresh profile's
+stand-in playlist does not have: it needs the batches before it), so M20 and M22 were run on their own: both pass.
+Checked by hand in the dev copy: the window waits while the Playlist Manager is open, the dark and light looks, the FX mark
+off in both themes.
 
 ## Playback smoothness (1.4.1)
 
