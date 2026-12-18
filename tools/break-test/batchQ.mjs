@@ -213,6 +213,17 @@ await ev(`openProjectOutput();1`); await sleep(3500);
   rec('Q11', 'Layer 1: effects while held: learned from a pad tap as Hold; layer 1\'s effects then reach the outputs only while the pad is held (or a toggle CC is on); the FX mark waits grey and dashed, Effects Settings says WHILE HELD / HELD; the layer\'s own switch is not changed; without a control nothing is held back',
     r === J({ free, rows: 8, learned: J({ k: 'n:0:45', s: 'hold' }), wait, held, let: wait, togOn: held, togOff: wait, removed: free }), r); }
 
+// Q12 (2.0.6) vPresenter starts whole on a playlist that opens in LAYERS with an effect on a clip and a pad saved for
+// "Layer 1: effects while held" (2.0.5 stopped there: the grid, drawn while starting, read the held layers before they
+// existed, and the rest of the 2.0 code never ran: no menu bar, file manager or grid)
+{ await ev(`(()=>{if(!(vplFxOf(S.comp.layers[0],0)||[]).length)vpEffects.add(0,0,'invert');let k=vplFxKey(S.comp.layers[0],0);delete S.comp.fx[k].off;S.comp.layers[0].fxOff=false;vplCommit();
+   sessionStorage.setItem('bt-q12-midi',JSON.stringify(S.midi||{}));S.midi={device:'Q Pads',map:{'fx.L1.hold':{k:'n:0:46',s:'hold'}},pcPlay:true,v204:1};save();setTimeout(()=>location.reload(),50);return 1})()`);
+  m.close(); await sleep(5000); m = await connect(isMain); await sleep(1500);
+  const r = await ev(`JSON.stringify({layout:S.vjLayout,menu:!!document.querySelector('nav.vpm-bar'),files:!!document.getElementById('vpFiles'),cells:document.querySelectorAll('#vplGrid .vpl-cell').length>0,fx:document.querySelector('#vplGrid .vpl-cell[data-layer="0"][data-col="0"] .vpl-fxb')?.className||'',gated:vplPayload().layers[0].fxOff,songs:document.querySelectorAll('#songs .song').length>0})`);
+  await ev(`S.midi=JSON.parse(sessionStorage.getItem('bt-q12-midi')||'{}');sessionStorage.removeItem('bt-q12-midi');save();vpmiMapped();1`);
+  rec('Q12', 'vPresenter starts whole on a playlist that opens in LAYERS with an effect on a clip and a pad saved for Layer 1: effects while held (menu bar, file manager, layer grid, songs), and layer 1 waits for its pad',
+    r === J({ layout: 'layers', menu: true, files: true, cells: true, fx: 'vpl-fxb off held', gated: true, songs: true }), r); }
+
 await closeWins(isOut);
 saveResults('resQ.json');
 m.close(); process.exit(0);

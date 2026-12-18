@@ -648,6 +648,12 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.6 (Q12)
+
+- Q12: with an effect on a clip in a LAYERS playlist and a pad saved for "Layer 1: effects while held", the main window is
+  reloaded: it opens in LAYERS with the menu bar, the file manager, the layer grid and the song list, and layer 1 waits for
+  its pad (FX mark grey and dashed, the outputs get no effects). 2.0.5 stopped while starting there.
+
 ## 2.0.5 (Q11)
 
 - Q11: "Layer 1: effects while held" is listed in MIDI Shortcuts (search "while held": the eight layer rows); a pad tap

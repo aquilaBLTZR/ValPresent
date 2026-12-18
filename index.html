@@ -373,6 +373,17 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.6
+   - VERSION: 2.0.6 (package.json, VP_VERSION, release tag v2.0.6). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - FIX (2.0.5 start): a playlist that opened in LAYERS with an effect on a clip stopped the 2.0 block while starting: the
+     layer grid and vplPayload, run while the block starts, called vplFxGated, which read VFXH (effects) and VPK_BY (keys)
+     before those files had run ("Cannot access 'VFXH' before initialization"), so the menu bar, the file manager, the
+     layer grid, the song list and everything after never came. vplFxGated / vplFxHasCtl now hold nothing back until all is
+     set up (VFXH is a var; both catch), and the grid and outputs are drawn again once the block has run when a pad is
+     saved for "effects while held". Songs, loops and settings were never touched.
+   - TESTS: Q12 (reload into a LAYERS playlist with an effect and a saved "effects while held" pad).
+
    2.0.5
    - VERSION: 2.0.5 (package.json, VP_VERSION, release tag v2.0.5). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -976,7 +987,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.5';
+const VP_VERSION='2.0.6';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -3786,9 +3797,12 @@ function vfxOut(){vplOutput()}
    or from one press to the next (Press, a key). VFXH is the layers held right now (by position, as the command's name);
    nothing in it is saved or undone. vplFxGated(L) is read by the payload (as fxOff), the clip's FX mark and Effects
    Settings; the clip's own switch and LAYER EFFECTS are unchanged. */
-const VFXH=new Set();
-function vplFxHasCtl(id){if(!VPK_BY[id]||typeof S==='undefined')return false;let m=S.midi&&S.midi.map&&S.midi.map[id];if(m&&m.k)return true;try{return vpkGet(S.keys||{},id).length>0}catch(e){return false}}
-function vplFxGated(L,li){if(typeof S==='undefined'||!S.comp)return false;if(li==null)li=S.comp.layers.indexOf(L);if(li<0||li>7)return false;return!VFXH.has(li)&&vplFxHasCtl('fx.L'+(li+1)+'.hold')}
+/* 2.0.6: vplPayload and vplRender call these while the block is still starting (a playlist that opens in LAYERS with an
+   effect on a clip), before VFXH here and VPK_BY in keys exist: reading them then throws (they are let / const), which
+   stopped the whole block (no menu bar, file manager or grid). So: var, and nothing is held back until all is set up. */
+var VFXH=new Set();
+function vplFxHasCtl(id){try{if(typeof S==='undefined'||!VPK_BY[id])return false;let m=S.midi&&S.midi.map&&S.midi.map[id];if(m&&m.k)return true;return vpkGet(S.keys||{},id).length>0}catch(e){return false}}
+function vplFxGated(L,li){try{if(typeof S==='undefined'||!S.comp||!VFXH)return false;if(li==null)li=S.comp.layers.indexOf(L);if(li<0||li>7)return false;return!VFXH.has(li)&&vplFxHasCtl('fx.L'+(li+1)+'.hold')}catch(e){return false}}
 function vfxHoldRefresh(){if(typeof VP141==='undefined'||!VP141.ui||S.vjLayout!=='layers'||!S.comp)return;try{vplRender();vfxOut()}catch(e){console.error(e)}}
 function vfxHoldSet(i,v){v=!!v;if(VFXH.has(i)===v)return;if(v)VFXH.add(i);else VFXH.delete(i);vfxHoldRefresh()}
 function vfxAdd(li,c,t){if(!vplOn()){msg('Effects work on clips in VJ LAYERS');return false}let C=S.comp,L=C.layers[li],d=VFX.get(t);if(!L||!d)return false;let id=L.cells[c];if(!id){msg('Put a VJ loop in this slot first, then drop the effect on it');return false}
@@ -3930,6 +3944,8 @@ window.vfxPick=vfxPick;
  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
  /* a key given to or taken from "effects while held" turns the gate on or off */
  let vri=window.vpkReindex;if(typeof vri==='function')window.vpkReindex=function(){let r=vri.apply(this,arguments);vfxHoldRefresh();return r};
+ /* a pad saved for "effects while held": the grid and outputs drawn while starting could not see it yet (see vplFxGated) */
+ setTimeout(()=>{for(let n=1;n<=8;n++)if(vplFxHasCtl('fx.L'+n+'.hold')){vfxHoldRefresh();break}},0);
  /* on / off for MIDI (Momentary holds, Toggle follows the control) on the commands that already switch something */
  const gs=(id,get,set)=>{let c=VPK_BY[id];if(c){c.get=get;c.set=set}};
  gs('lyrics.toggle',()=>!!(lyricsVisible&&!lyricsHiding),v=>{if(v)showLyrics();else hideLyrics()});

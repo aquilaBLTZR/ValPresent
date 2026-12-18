@@ -1,3 +1,7 @@
+## What's new in vPresenter 2.0.6
+
+- **Fix**: vPresenter 2.0.5 could open half-drawn — no menu bar, no file manager, an empty layer grid and song list — when the playlist opened in VJ LAYERS with an effect on a clip. It opens whole again. Your songs, loops and settings were not changed
+
 ## What's new in vPresenter 2.0.5
 
 - **Layer effects while held**: new commands "Layer 1: effects while held" (to Layer 8) for MIDI and keys. Give one a pad (Settings > MIDI Shortcuts: LEARN next to it, then tap the pad) and that layer's effects show only while you hold the pad, like a manual effect hit. While it waits, the clip's FX mark is grey with a dashed outline and Effects Settings says WHILE HELD (HELD while you hold it). A toggle button or a fader works too (effects on while it is on); a key turns them on at one press and off at the next. Remove the pad to go back to normal

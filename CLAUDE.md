@@ -104,7 +104,9 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   Flash is Hold by default (`VPMI_HOLD`, and commands with `hold: true`). 2.0.5: `fx.L<n>.hold` (Layer N: effects while held):
   once it has a control (MIDI or a key, `vplFxHasCtl`), that layer's effects reach the outputs only while the control is on
   (`VFXH`, runtime only; `vplFxGated(L)` in the payload's `fxOff`, the FX mark (`.held`, dashed) and Effects Settings'
-  `.vfx-held`); MIDI map changes call `vpmiMapped()`. A Program Change set to no command
+  `.vfx-held`); MIDI map changes call `vpmiMapped()`. 2.0.6: code reached from `vplRender` / `vplPayload` also runs while the
+  block starts (a playlist that opens in LAYERS), before later files have run: it must not read their `let` / `const` (a
+  ReferenceError there stopped the whole block: no menu bar, file manager or grid); guard it (`vplFxGated` catches). A Program Change set to no command
   plays the column (LAYERS, `vpLayers.triggerColumn`) or VJ loop (SINGLE) of its number unless `S.midi.pcPlay` is false.
   MIDI MAP MODE (its button in MIDI Shortcuts, `data-onscreen`; no Settings item) is the keyboard MAP MODE (keys code, `vpkMap(on,'midi')`, `window.vpMidiMap`, `body.vp-midimap`) with
   learning done by the MIDI code (`vpMidiArm`; `vpkMidiAssigned` reports back); a layer's opacity slider maps `fader.L<n>`.
