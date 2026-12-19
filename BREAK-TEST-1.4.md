@@ -648,6 +648,21 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.13 (T1-T5: subtitles higher, Mirror presentation)
+
+- Batch T, 5 of 5. T1: Subtitle Output in headless Edge at 1920 × 1080 puts the subtitle's text line with its bottom at
+  756 px (70%), centred, still white Arial with a hard shadow. T2: Chroma Output's subtitle mode puts it at 70% of its own
+  window; with subtitle mode off the lyric is back in the middle with its own look. T3: Mirror presentation switched on in
+  the Subtitle Output dialog (saved): Subtitle Output and Chroma Output take the lyric's font, yellow and black outline and
+  reveal it letter by letter from the left, at the same place and the same 40 px size. T4: switched off in the Chroma Output
+  dialog: white Arial and a plain fade again; the command switches it on and off (get / set for MIDI). T5: the vMix title's
+  lyric box is 586-756 of 1080.
+- The measure is the text line: `.screen-text` keeps a bleed padding (0.35em) round the text for outlines and glows, so its
+  box ends 14 px under the text at 40 px.
+- Batches C (19/19) and H (24/24) pass with the change; J 26/28: J2 (the Settings menu has had Update Automatically since
+  2.0.3) and J26 (Broadcast Link's option in the Lyrics Output dialog since 2.0.9) are older checks the app outgrew, not
+  this change; J15-J17 and J27 (Chroma Output, subtitle mode, the two web pages) pass.
+
 ## 2.0.12 (S6-S9, N4 / N6: effects as VJ loops, playlist names on the Playlist Manager's pictures)
 
 - Batch S, 9 of 9 (S1-S5 as in 2.0.11, with the tile's new press: a click switches, held 0.35 s plays while held).

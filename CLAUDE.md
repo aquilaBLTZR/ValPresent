@@ -66,6 +66,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `S.chromaGotham` (SUBTITLE MODE, G) is Chroma Output's only: chromaBus messages carry it, but the web pages override it
   (`isSubtitlePage`: `/subtitle` always, `/overlay` never), so the main window sends one set of line-change messages
   (`switch` and `exit` with `switching`) and each receiver applies its own mode.
+  2.0.13: subtitles (Subtitle Output, Chroma Output's subtitle mode) end at 70% of the height (`#outputScreen.vp-sub`:
+  flex-end with 30vh below; measure the text inside `.screen-text`'s bleed padding), so lower thirds stay clear; the vMix
+  title's box too. Mirror presentation (`S.subMirror`, `window.vpSubMirror`, in both dialogs, command
+  `output.subtitleMirror`): chromaBus messages carry `mirror`, and subtitles then take the lyric's own look and animation
+  (`applyChromaGothamStyle`, `lyricMotion`, `lyricDuration` keep the plain look only without it) at the subtitle's place and
+  size. Batch T.
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).

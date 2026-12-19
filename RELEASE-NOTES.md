@@ -1,3 +1,8 @@
+## What's new in vPresenter 2.0.13
+
+- **Subtitles sit higher**: Subtitle Output and Chroma Output's subtitle mode now keep the bottom 30% of the picture free, so lower thirds no longer cover the lyric. A second line grows upwards. The vMix title is placed the same way: click **SAVE THE vMIX TITLE** again to get it
+- **Mirror presentation** (in Subtitle Output, and in Chroma Output under Subtitle Mode): the subtitles take the lyric's own look and animation from the presentation (font, colours, outline, glow, shadow, the way lines come in and go out), still low on the screen at subtitle size. It can also go on a key or a MIDI control (Keyboard Settings / MIDI Shortcuts: "Subtitles: Mirror presentation on / off")
+
 ## What's new in vPresenter 2.0.12
 
 - **Video effects as VJ loops**: drag a Flash or Fade Flash tile from the VISUALS tab onto a layer slot (or onto the VJ loops) and it becomes a VJ loop clip you can play like any other, in the group VISUALS. Right-click a tile for **Put in the selected layer** / **Add to the VJ loops**
