@@ -81,7 +81,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   2.0 (same block, files `v20`, `files`, `control`, `midi` in `.dev/feat`): the name is "vPresenter" wherever it shows
   (storage keys, file formats and window names keep their old spelling). VPCodec: the converter page is `VPCODEC_SRC` in
   the main script; the desktop app opens it in its own window (`vpDesktop.codecOpen`, `electron/vpcodec.cjs`), the browser
-  version in the old panel (CLOSE hides it, so a conversion goes on). Videos are added as loops through `vp20AddLoops`;
+  version in the old panel (CLOSE hides it, so a conversion goes on); 2.0.14: the page hands each video to `vpcodec.exe`
+  (`HOST.convert`, below) and uses its own converter only without it or when it fails. Videos are added as loops through `vp20AddLoops`;
   drops from Explorer and the file manager go through `vp20Import` (file manager drags carry `application/x-vp-files`).
   Web Project Output / VJ Loop Output: `isWebOutput` (`/project`, `/vjloop` over http) uses `vpWebBus()` (Server-Sent
   Events, opened at DOMContentLoaded so the 2.0 block has run) instead of the BroadcastChannel, and `loadVJMedia` fetches `/media/<id>`; the main window relays `outputBus`
@@ -290,6 +291,21 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
   `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).
+  2.0.14: the conversion is `vpcodec.exe` (`native/vpcodec`), run below normal priority; it streams the frames on stdout
+  (messages: type byte, uint32 LE length, payload: `I` info JSON, `F` a frame, `H` header + frame table, `E` an error) and
+  this file writes them, so Controlled folder access still judges vPresenter (`vp:codec-native`, `vp:codec-convert`,
+  progress `vp:codec-progress`). Its path: `resources\vpcodec\vpcodec.exe` when packaged (`build.extraResources` from
+  `vendor/vpcodec`), else `vendor/vpcodec` or cargo's `native/vpcodec/target/release`. A failed native job is aborted and
+  begun again for the page's converter (`.job` `data-via`: `native`, `native-gpu`, `page`).
+- `native/vpcodec` — VPCodec's converter in Rust (2.0.14): `decode.rs` (Media Foundation: the graphics chip's decoder
+  through Direct3D 11 when it works, else software; NV12 out; frame rate from the packets' times, length from the packets
+  when the header has none, as in fragmented MP4), `scale.rs` (tent-filter resize, YUV to RGB with the video's matrix and
+  range, rotation), `bc1.rs` (BC1: principal axis + least-squares rounds; `encode_old` is the page's encoder, for `bench`),
+  `main.rs` (`convert`, `bench <video> [--frames N] [--dump dir] [--sw] [--rgb]` for quality and speed against the old
+  encoder). `node tools/vpcodec/build.mjs` builds it into `vendor/vpcodec` with its crates' licences
+  (`THIRD-PARTY-LICENSES.txt`); the release workflow runs it (Rust is on the runner, MSVC). On the development machine
+  Rust is the GNU toolchain in `%USERPROFILE%\.cargo\bin` (not on the PATH), and `windows` stays at 0.58: newer ones link
+  through raw-dylib, which needs `as` / dlltool that the GNU toolchain lacks here.
 - `electron/files.cjs` — the file manager: This PC (`'::pc'`: the Desktop folder, then every drive letter that answers,
   checked every 2 s while it or a folder on a drive is shown; types and labels from `Win32_LogicalDisk`, a USB hard disk is
   "external" (`MSFT_Disk` BusType 7); network drives are left out) and `C:\Users\<name>\vPresenter\Project` (one folder per
@@ -367,6 +383,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - If `node_modules/electron/dist/electron.exe` is missing after install (npm skips install scripts),
   run `node node_modules/electron/install.js`.
 - `npm run dist:win` — Windows NSIS installer into `dist/`.
+- `node tools/vpcodec/build.mjs` — builds VPCodec's converter into `vendor/vpcodec` (needs Rust; the app falls back to the
+  page's converter without it). `node tools/cloudflared/get.mjs` — Broadcast Link's cloudflared into `vendor/cloudflared`.
 
 ## Test data safety
 `npm start` and the installed app (1.3 and 1.4 builds named `vpresenter`) use the SAME profile, `%APPDATA%\vpresenter`.

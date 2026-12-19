@@ -37,6 +37,11 @@ jobs:
       - name: Get cloudflared
         run: node tools/cloudflared/get.mjs
 
+      # VPCodec's converter (native/vpcodec, Rust; the runner has Rust): built into vendor/vpcodec with its crates'
+      # licences; electron-builder copies it into resources\vpcodec (build.extraResources).
+      - name: Build VPCodec's converter
+        run: node tools/vpcodec/build.mjs
+
       # Also writes dist/latest.yml and the installer's .blockmap: the in-app updater (electron/updates.cjs) reads them.
       - name: Build Windows installer
         run: npx electron-builder --win nsis --publish never

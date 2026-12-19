@@ -1,8 +1,10 @@
 node_modules/
 dist/
 release/
-# Broadcast Link's cloudflared (tools/cloudflared/get.mjs)
+# Broadcast Link's cloudflared (tools/cloudflared/get.mjs) and VPCodec's converter (tools/vpcodec/build.mjs)
 vendor/
+# cargo's build output (native/vpcodec)
+native/*/target/
 *.log
 .DS_Store
 Thumbs.db

@@ -571,7 +571,12 @@ if (isPrimaryInstance) {
       getMainWindow: () => mainWindow,
       icon: APP_ICON,
       preload: path.join(__dirname, "vpcodec-preload.cjs"),
-      fallbackDir: vpHomeDir
+      fallbackDir: vpHomeDir,
+      // vpcodec.exe (2.0.14, native/vpcodec): bundled by build.extraResources; in the source folder,
+      // vendor/vpcodec (tools/vpcodec/build.mjs) or cargo's own output
+      binary: () => app.isPackaged
+        ? path.join(process.resourcesPath, "vpcodec", "vpcodec.exe")
+        : [path.join(__dirname, "..", "vendor", "vpcodec", "vpcodec.exe"), path.join(__dirname, "..", "native", "vpcodec", "target", "release", "vpcodec.exe")].find(f => require("node:fs").existsSync(f)) || ""
     });
     ipcMain.handle("vp:codec-open", (event, html) => { if (fromMainWindow(event)) codec.open(html); });
     // File manager (2.0): the Desktop and the vPresenter Project folder in the panel under the playlist.

@@ -648,6 +648,25 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.14 (U1-U7: VPCodec in Rust)
+
+- Batch U, 7 of 7. U1: the VPCodec window finds `vpcodec.exe`. U2: a 1.5 s H.264 MP4 recorded in the page (blue, a white
+  bar moving) is converted by vpcodec.exe on the graphics chip (not the page) into `vpcodecs\U Blue.vpc` next to it.
+  U3: 320 × 180, 30 fps, 45 frames, deflated, the frame table adding up to the file. U4: the middle frame decoded here
+  (BC1): the blue within 5 of #1d4ed8 in the corner and low down, the white bar 39 px of its 40, and it moves between
+  frames. U5: Frame rate 25 and Smaller files Off: 25 fps, 37 frames of exactly 28,800 bytes, green right. U6: a WebM that
+  grows from 320 × 180 to 480 × 270 half way (vpcodec.exe stops: "The video changes size part way") is converted by the
+  page's converter into the same place. U7: PREVIEW plays it and ADD TO VJ LOOPS adds it.
+- Batch K, 38 of 38: K2-K5 (VPCodec's own window, converting while closed, the `vpcodecs` folders, ADD ALL) now run
+  through vpcodec.exe.
+- Measured by hand with `vpcodec bench` / `convert` on stock clips (i5-10300H, 8 threads, Intel UHD + RTX 2070):
+  10 s of 1920 × 1080 at Max 1280 wide, 300 frames: the page's converter 66.7 s (headless Edge, 84.9 MB), vpcodec.exe
+  7.0 s with the software decoder and 5.8 s with the graphics chip's (87.5 MB); 50 s of 3840 × 2160 H.264, 1250 frames:
+  54.5 s software, 33 s on the graphics chip. Quality against the scaled source: 39.7 dB against the old encoder's
+  37.2 dB at 1280 wide, 43.6 against 37.3 dB on a 1920 × 1072 clip. The graphics chip's frames are identical to the
+  software decoder's. vpcodec.exe stops with a message on a H.264 High 4:2:2 file, which Windows cannot decode (the
+  page's converter then tries, as in U6); a video turned 90° comes out upright, as ffmpeg shows it.
+
 ## 2.0.13 (T1-T5: subtitles higher, Mirror presentation)
 
 - Batch T, 5 of 5. T1: Subtitle Output in headless Edge at 1920 × 1080 puts the subtitle's text line with its bottom at

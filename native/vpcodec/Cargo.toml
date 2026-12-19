@@ -1,0 +1,24 @@
+[package]
+name = "vpcodec"
+version = "1.0.0"
+edition = "2021"
+description = "vPresenter's VPCodec converter: MP4 / MOV to .vpc (BC1 frames), decoded by Windows Media Foundation"
+publish = false
+
+[dependencies]
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+windows = { version = "0.58", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Direct3D",
+  "Win32_Graphics_Direct3D11",
+  "Win32_Graphics_Dxgi",
+  "Win32_Graphics_Dxgi_Common",
+  "Win32_Media_MediaFoundation",
+  "Win32_System_Com",
+] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

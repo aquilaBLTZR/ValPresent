@@ -1,3 +1,10 @@
+## What's new in vPresenter 2.0.14
+
+- **VPCodec is about ten times faster**: turning a video into a VJ loop (.vpc) is now done by a new converter built into vPresenter. It uses Windows' own video decoders (on the graphics chip when there is one) and every processor core but one. On our test laptop a 10-second 1080p clip at Max 1280 wide now takes about 6 seconds instead of about a minute
+- **Cleaner loops**: each picture is compressed more carefully, so gradients and soft edges show fewer blocks, at about the same file size. It is the same .vpc format: your loops play as before, and new ones play in older versions too
+- Converting runs at a lower priority than the show, so it does not slow the outputs during an event
+- A video Windows cannot decode is converted the old way, by itself
+
 ## What's new in vPresenter 2.0.13
 
 - **Subtitles sit higher**: Subtitle Output and Chroma Output's subtitle mode now keep the bottom 30% of the picture free, so lower thirds no longer cover the lyric. A second line grows upwards. The vMix title is placed the same way: click **SAVE THE vMIX TITLE** again to get it

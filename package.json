@@ -1,6 +1,6 @@
 {
   "name": "vpresenter",
-  "version": "2.0.13",
+  "version": "2.0.14",
   "description": "vPresenter desktop presentation and VJ application",
   "main": "electron/main.cjs",
   "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases/latest",
@@ -32,6 +32,13 @@
       {
         "from": "vendor/cloudflared",
         "to": "cloudflared",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "vendor/vpcodec",
+        "to": "vpcodec",
         "filter": [
           "**/*"
         ]
