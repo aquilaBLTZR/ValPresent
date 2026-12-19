@@ -94,9 +94,9 @@ await m.ev(`vpPlaylistManager.open();1`); await sleep(500);
   const s = await st(m);
   const tiles = JSON.parse(await m.ev(`JSON.stringify([...document.querySelectorAll('#vpPM .vppm-tile')].map(t=>({name:t.querySelector('.vppm-name').textContent,meta:t.querySelector('.vppm-meta').textContent,cur:!!t.querySelector('.vppm-badge'),line:t.querySelector('.vppm-line').textContent,when:t.querySelector('.vppm-when')?.textContent||''})))`));
   const t0 = tiles[0];
-  const ok = tiles.length === 3 && t0.name === 'N Sunday Service' && t0.cur && t0.meta === '2 songs · 0 loops · 16:9' && t0.line === 'LAHAT NG BAGAY' && tiles.filter(t => t.cur).length === 1 &&
+  const ok = tiles.length === 3 && t0.name === 'N Sunday Service' && t0.cur && t0.meta === '2 songs · 0 loops · 16:9' && t0.line === 'N Sunday Service' && tiles.every(t => t.line === t.name) && tiles.filter(t => t.cur).length === 1 &&
     tiles.some(t => t.name === 'N Midweek Service' && t.meta.startsWith('2 songs')) && tiles.some(t => t.name === 'N Thanksgiving Service' && t.meta.startsWith('1 song ')) && tiles.every(t => /^Opened Today/.test(t.when));
-  rec('N4', 'Every playlist as a tile: its first song\'s first line, songs, loops and aspect ratio, "Opened Today"; the open one first and marked CURRENT', ok, JSON.stringify(tiles));
+  rec('N4', 'Every playlist as a tile: its name on its picture (2.0.12), songs, loops and aspect ratio, "Opened Today"; the open one first and marked CURRENT', ok, JSON.stringify(tiles));
 }
 // N5 search finds a playlist by one of its songs; Esc clears the search
 {
@@ -109,14 +109,13 @@ await m.ev(`vpPlaylistManager.open();1`); await sleep(500);
   const s2 = await st(m);
   rec('N5', 'Search by song title shows only the playlist that has it (with the song named on its tile); Esc clears the search', s.shown.length === 1 && s.shown[0] === ids.c && hit === want && s2.shown.length === 3 && s2.query === '', JSON.stringify({ s, hit, after: s2.shown.length }));
 }
-// N6 the pointer across a tile's picture goes through its songs
+// N6 2.0.12: the picture keeps the playlist's name while the pointer moves across it (no songs' lines, which read like other playlists)
 {
   const r = JSON.parse(await m.ev(`JSON.stringify((()=>{let t=document.querySelector('#vpPM .vppm-tile[data-id="${ids.a}"] .vppm-cover').getBoundingClientRect();return [t.left,t.top,t.width,t.height]})())`));
-  const at = async f => { await m.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: r[0] + r[2] * f, y: r[1] + r[3] / 2 }); await sleep(120); return m.ev(`(()=>{let c=document.querySelector('#vpPM .vppm-tile[data-id="${ids.a}"] .vppm-cover');return c.querySelector('.vppm-cap').textContent+' | '+c.querySelector('.vppm-line').textContent+' | '+c.classList.contains('scrub')})()`); };
+  const at = async f => { await m.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: r[0] + r[2] * f, y: r[1] + r[3] / 2 }); await sleep(120); return m.ev(`document.querySelector('#vpPM .vppm-tile[data-id="${ids.a}"] .vppm-cover .vppm-line').textContent`); };
   const left = await at(0.2), right = await at(0.8);
   await m.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 5, y: 300 }); await sleep(150);
-  const back = await m.ev(`document.querySelector('#vpPM .vppm-tile[data-id="${ids.a}"] .vppm-cover .vppm-line').textContent`);
-  rec('N6', 'Moving the pointer across a playlist\'s picture goes through its songs (1 / 2, then 2 / 2), and back to the first when it leaves', left.startsWith('1 / 2') && left.includes('LAHAT NG BAGAY | true') && right.startsWith('2 / 2') && right.includes('HIMNO #000 - DOXOLOGIA | true') && back === 'LAHAT NG BAGAY', JSON.stringify({ left, right, back }));
+  rec('N6', 'The picture shows only the playlist\'s name, also while the pointer moves across it', left === 'N Sunday Service' && right === 'N Sunday Service', JSON.stringify({ left, right }));
 }
 // N7 arrows move the selection, Enter opens that playlist and closes the manager
 {

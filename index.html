@@ -373,6 +373,17 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.12
+   - VERSION: 2.0.12 (package.json, VP_VERSION, release tag v2.0.12). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - NEW (Visuals): each video effect is also a VJ loop. Drag a Flash / Fade Flash tile onto a layer slot (or the VJ
+     loops), or right-click > Put in the selected layer / Add to the VJ loops: it is added from the app's own files
+     (assets/visuals/<type>-<speed>.mp4, the same bars in grey on black, 1080p, 35-57 KB each) in the loop group VISUALS,
+     once (dropped again, the same loop goes in). A layer on Alpha that holds no other kind of clip is set to Screen, so
+     only the bars cover the layers under it; on a layer with picture clips the message says to set Screen or Add. Click
+     (on / off over everything), press and hold, keys and MIDI work as before; a drag never switches the effect on.
+   - CHANGED (Playlist Manager): a playlist's picture shows its name (it showed its song's first line, which read like
+     another playlist), over its open song's loop; moving the pointer across it no longer goes through the songs.
    2.0.11
    - VERSION: 2.0.11 (package.json, VP_VERSION, release tag v2.0.11). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -1044,7 +1055,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.11';
+const VP_VERSION='2.0.12';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -2395,7 +2406,7 @@ body.vp-proxy-on #outputScreen>#vpVis{visibility:hidden!important}
 .vis-body{flex:1;min-height:0;overflow:auto;padding:2px 6px 8px;scrollbar-width:thin}
 .vis-sec{outline:none}
 .vis-cat{margin:9px 2px 5px;font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.1em;color:#58a7ff}
-.vis-ftile{min-width:0;padding:3px;border:1px solid transparent;border-radius:5px;cursor:pointer;user-select:none;outline:none}
+.vis-ftile{min-width:0;padding:3px;border:1px solid transparent;border-radius:5px;cursor:grab;user-select:none;outline:none}
 .vis-ftile:hover{background:rgba(127,127,127,.12)}
 .vis-ftile.sel{background:rgba(88,167,255,.16);border-color:rgba(88,167,255,.5)}
 .vis-ftile:focus-visible{border-color:#58a7ff}
@@ -2411,6 +2422,9 @@ body.vp-proxy-on #outputScreen>#vpVis{visibility:hidden!important}
 .vis-fth{background:linear-gradient(135deg,#0b1a2c,#05080c 60%,#101c2a);border:1px solid #1f2935}
 .vis-on{position:absolute;left:4px;top:4px;padding:2px 4px;border-radius:3px;background:#58a7ff;color:#04121f;font-weight:700;font-size:8.5px;letter-spacing:.08em;line-height:1.1;display:none}
 .vis-ftile.on .vis-on{display:block}
+/* already a VJ loop in this playlist */
+.vis-inl{position:absolute;right:4px;bottom:4px;padding:2px 4px;border-radius:3px;background:rgba(5,8,12,.82);color:#58a7ff;font-weight:700;font-size:8px;letter-spacing:.08em;line-height:1.1;display:none}
+.vis-ftile.used .vis-inl{display:block}
 .vis-ftile.on .vis-fth{border-color:#58a7ff;box-shadow:0 0 0 1px #58a7ff}
 .vis-ftile .vis-name{text-align:center}
 .vis-foot{flex:none;padding:4px 8px 5px;border-top:1px solid var(--line,#2a3342);font-size:10px;line-height:1.3;color:var(--muted,#9aabbd);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
@@ -2418,6 +2432,7 @@ body.vp-proxy-on #outputScreen>#vpVis{visibility:hidden!important}
 html[data-theme-light="1"] .vis-cat{color:var(--lt-acc-text)}
 html[data-theme-light="1"] .vis-ftile.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
 html[data-theme-light="1"] .vis-on{background:var(--lt-fill);color:#fff}
+html[data-theme-light="1"] .vis-inl{color:#fff;background:var(--lt-fill)}
 html[data-theme-light="1"] .vis-ftile.on .vis-fth{border-color:var(--lt-fill);box-shadow:0 0 0 1px var(--lt-fill)}
 html[data-theme-light="1"] .vis-foot{border-top-color:var(--lt-line)}
 /* ===== 2.0 FILE MANAGER (files.js): a row under the playlist and Lyrics Settings; .main spans every row ===== */
@@ -2763,11 +2778,7 @@ html[data-theme-light="1"] .vpu-notes-h{color:#1f8a57}
 .vppm-cover:not(.pic){background-image:radial-gradient(120% 95% at 50% 15%,#1e2c3e,#06080b 72%)}
 .vppm-cover.pic::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28)}
 .vppm-line{position:absolute;left:8%;right:8%;top:50%;transform:translateY(-50%);text-align:center;color:#fff;font-weight:700;font-size:max(8px,6.2cqw);line-height:1.22;text-shadow:0 1px 3px rgba(0,0,0,.9);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
-.vppm-cap{position:absolute;left:7px;right:7px;bottom:6px;color:#fff;font-size:10.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .12s;text-shadow:0 1px 2px #000}
-.vppm-scrub{position:absolute;left:0;right:0;bottom:0;height:3px;opacity:0;background:rgba(255,255,255,.18)}
-.vppm-scrub i{position:absolute;top:0;bottom:0;background:#58a7ff}
-.vppm-cover.scrub .vppm-cap,.vppm-cover.scrub .vppm-scrub,.vppm-cover.big .vppm-cap{opacity:1}
-.vppm-cover.none::after{content:"Empty playlist";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.45);font-size:max(9px,5.2cqw)}
+.vppm-cover.none::after{content:"Empty playlist";position:absolute;left:0;right:0;bottom:7%;text-align:center;color:rgba(255,255,255,.45);font-size:max(9px,4.6cqw)}
 .vppm-badge{position:absolute;top:6px;left:6px;padding:2px 6px;border-radius:4px;background:#1f9d55;color:#fff;font:700 9.5px/1.3 system-ui,sans-serif;letter-spacing:.08em;font-style:normal}
 .vppm-name{margin-top:7px;font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vppm-meta,.vppm-when,.vppm-hit{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -2787,7 +2798,7 @@ html[data-theme-light="1"] .vpu-notes-h{color:#1f8a57}
 .vppm-row.sel:focus-visible{box-shadow:inset 0 0 0 1.5px #58a7ff}
 .vppm-cover.mini{width:72px;border-radius:4px}
 .vppm-cover.mini .vppm-line{font-size:max(6px,7.5cqw)}
-.vppm-cover.mini .vppm-cap,.vppm-cover.mini .vppm-scrub,.vppm-cover.mini.none::after{display:none}
+.vppm-cover.mini.none::after{display:none}
 .vppm-c-name{display:flex;align-items:center;gap:8px;min-width:0}
 .vppm-c-name b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vppm-c-name small{display:flex;align-items:center;gap:3px;min-width:0;color:#58a7ff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -5243,7 +5254,12 @@ const VIS_FLASH={"hard":{"e":[0,277,394,512,625,742,849,957,982,1065,1451,1490,1
    EFFECTS\FLASH, read frame by frame (VIS_FLASH, visdata.js: edges in 1920ths of the width, then per frame one digit 0-8
    per bar, its brightness in eighths); Flash Medium / Slow are its bars at half and a quarter of the speed. One plays at
    a time and loops until it is switched off. A click switches it on or off, a longer press plays it while held; commands
-   vis.* (keys; MIDI learns them as Hold) and vis.off. window.vpVisuals for tests. ===== */
+   vis.* (keys; MIDI learns them as Hold) and vis.off. window.vpVisuals for tests.
+   2.0.12: each effect is also a VJ loop. A tile dragged onto a layer slot or the VJ loops (drag type
+   application/x-vp-visual), or its right-click menu, adds its loop (assets/visuals/<type>-<speed>.mp4, written by
+   tools/visuals/fx-videos.mjs: the same bars in grey on black) in the loop group VISUALS, with the loop's vis = its id;
+   one already a VJ loop is not added twice. A layer it goes in is set to Screen when it is on Alpha and holds no other
+   kind of clip, so only the bars cover the layers under it (Screen of grey k/8 = white at k/8: the same picture). ===== */
 const VIS_UI=!!(typeof VP141!=='undefined'&&VP141.ui);
 const VIS_FX=[
  {id:'flash.fast',type:'Flash',speed:'Fast',pat:'hard',fps:24},
@@ -5252,6 +5268,7 @@ const VIS_FX=[
  {id:'fade.fast',type:'Fade Flash',speed:'Fast',pat:'fade1',fps:24},
  {id:'fade.medium',type:'Fade Flash',speed:'Medium',pat:'fade2',fps:24},
  {id:'fade.slow',type:'Fade Flash',speed:'Slow',pat:'fade3',fps:24}];
+const VIS_DRAG='application/x-vp-visual';
 const VIS_FXBY=new Map(VIS_FX.map(d=>[d.id,d])),VIS_TYPES=[['Flash','Bars that cut on and off'],['Fade Flash','Bars that flash and fade out']];
 /* each pattern's frames as CSS gradients (made once) */
 const VISG={};
@@ -5281,16 +5298,52 @@ function visStop(){if(!VISS.id)return false;VISS.id=null;visSend();return true}
 
 let visEl0=null;
 function visFxHtml(){return '<div class="vis-cat" role="presentation">FLASH</div>'+VIS_TYPES.map(([t,desc])=>'<div class="vis-fxrow"><div class="vis-fxname"><b>'+t+'</b><span>'+desc+'</span></div><div class="vis-fxgrid" role="presentation">'+
-  VIS_FX.filter(d=>d.type===t).map(d=>'<div class="vis-ftile" role="option" tabindex="-1" data-vfx="'+d.id+'" aria-label="'+t+' '+d.speed+'" title="'+t+' · '+d.speed+'\nClick: on or off · press and hold: while held">'+
-  '<div class="vis-fth"><i class="vis-fpat"></i><span class="vis-on">ON</span></div><span class="vis-name">'+d.speed+'</span></div>').join('')+'</div></div>').join('')}
-function visPaintFx(){let el=visEl0;if(!el)return;el.querySelectorAll('.vis-ftile').forEach(t=>{let on=VISS.id===t.dataset.vfx;t.classList.toggle('on',on);t.setAttribute('aria-selected',String(on));visTileAnim(t,on||t.matches(':hover'))});
- let f=el.querySelector('.vis-foot');if(f){let t=VISS.id?'ON: '+(d=>d.type+' · '+d.speed)(VIS_FXBY.get(VISS.id))+' · click it again to stop':'Over the VJ picture, under the lyrics · click: on or off · press and hold: while held';if(f.textContent!==t)f.textContent=t}}
+  VIS_FX.filter(d=>d.type===t).map(d=>'<div class="vis-ftile" role="option" tabindex="-1" draggable="true" data-vfx="'+d.id+'" aria-label="'+t+' '+d.speed+'" title="'+t+' · '+d.speed+'\nDrag onto a layer slot or the VJ loops to use it as a VJ loop\nClick: on or off over everything · press and hold: while held">'+
+  '<div class="vis-fth"><i class="vis-fpat"></i><span class="vis-on">ON</span><span class="vis-inl">IN LOOPS</span></div><span class="vis-name">'+d.speed+'</span></div>').join('')+'</div></div>').join('')}
+function visPaintFx(){let el=visEl0;if(!el)return;el.querySelectorAll('.vis-ftile').forEach(t=>{let on=VISS.id===t.dataset.vfx;t.classList.toggle('on',on);t.classList.toggle('used',!!visLoopOf(t.dataset.vfx));t.setAttribute('aria-selected',String(on));visTileAnim(t,on||t.matches(':hover'))});
+ let f=el.querySelector('.vis-foot');if(f){let t=VISS.id?'ON: '+(d=>d.type+' · '+d.speed)(VIS_FXBY.get(VISS.id))+' · click it again to stop':'Drag to a layer slot to use it as a clip · click: on / off · hold: while held';if(f.textContent!==t)f.textContent=t}}
 /* the effect tiles' small moving pictures (while the pointer is on one, and while it plays) */
 const visAnim=new Map();let visAnimRaf=0;
 function visTileAnim(t,on){let d=VIS_FXBY.get(t.dataset.vfx),p=t.querySelector('.vis-fpat');if(!d||!p)return;
  if(on){if(!visAnim.has(t))visAnim.set(t,performance.now());if(!visAnimRaf)visAnimRaf=requestAnimationFrame(visAnimTick)}else{visAnim.delete(t);p.style.backgroundImage=visFrames(d.pat)[0]}}
 function visAnimTick(now){visAnimRaf=0;for(const [t,t0] of visAnim){if(!t.isConnected){visAnim.delete(t);continue}let d=VIS_FXBY.get(t.dataset.vfx),fr=visFrames(d.pat);t.querySelector('.vis-fpat').style.backgroundImage=fr[Math.floor((now-t0)*d.fps/1000)%fr.length]}
  if(visAnim.size)visAnimRaf=requestAnimationFrame(visAnimTick)}
+/* ---------- each effect as a VJ loop ---------- */
+const visFile=id=>'assets/visuals/'+id.replace('.','-')+'.mp4',visName=d=>d.type+' · '+d.speed;
+function visLoopOf(id){return S.vjLoops.find(l=>l.vis===id)||null}
+const visIsFxLoop=lid=>{let l=lid&&S.vjLoops.find(x=>x.id===lid);return !!(l&&VIS_FXBY.has(l.vis))};
+/* the loop's picture: its brightest early frame, the bars on the tiles' dark blue */
+function visThumb(d){let P=VIS_FLASH[d.pat],E=P.e,W=E[E.length-1],best=0,bs=-1;P.f.slice(0,24).forEach((r,i)=>{let s=[...r].reduce((a,k)=>a+ +k,0);if(s>bs){bs=s;best=i}});
+ let c=document.createElement('canvas');c.width=320;c.height=180;let g=c.getContext('2d');g.fillStyle='#05080c';g.fillRect(0,0,320,180);
+ let row=P.f[best];for(let i=0;i<row.length;i++){let k=+row[i];if(!k)continue;g.fillStyle='rgba(255,255,255,'+(k/8)+')';let x0=E[i]/W*320,x1=E[i+1]/W*320;g.fillRect(x0,0,x1-x0,180)}
+ return c.toDataURL('image/jpeg',.85)}
+/* a layer it goes in: Screen when it is on Alpha and holds only these effects (said in the message) */
+function visScreen(li,col){let L=S.comp.layers[li];if(!L||(L.blend||'normal')!=='normal')return 0;
+ if(L.cells.some((id,c)=>id&&c!==col&&!visIsFxLoop(id)))return -1;L.blend='screen';return 1}
+function visBlendNote(r,li){let n=vplLayerName(S.comp.layers[li],li);return r>0?' '+n+' now blends with Screen, so only the bars cover the layers under it.':r<0?' Set '+n+"'s blend to Screen or Add so the black around the bars is see-through.":''}
+/* add an effect as a VJ loop (z: the layer slot it was dropped on; to: 'layer' = the selected layer's next empty slot) */
+let visQ=Promise.resolve();
+function visAdd(id,z,to){let d=VIS_FXBY.get(id);if(!d)return Promise.resolve(false);return visQ=visQ.catch(()=>{}).then(()=>visAddNow(d,z,to))}
+async function visAddNow(d,z,to){let layers=S.vjLayout==='layers'&&S.comp?.layers?.length&&typeof vplSetCell==='function',li=-1,col=-1;
+ if(layers&&z&&z.kind==='cell'){li=+z.el.dataset.layer;col=+z.el.dataset.col}
+ else if(layers&&(to==='layer'||(z&&z.kind==='vj'))){li=S.comp.sel|0;let L=S.comp.layers[li]||S.comp.layers[0];li=S.comp.layers.indexOf(L);col=L.cells.findIndex(x=>!x);if(col<0)col=S.comp.cols}
+ let ex=visLoopOf(d.id);
+ if(ex){let n=S.vjLoops.indexOf(ex)+1;if(li<0){msg(visName(d)+' is already VJ loop '+n+'.');return false}
+  if(col>=S.comp.cols){msg(visName(d)+' is VJ loop '+n+'; '+vplLayerName(S.comp.layers[li],li)+' has no empty slot.');return false}
+  let r=visScreen(li,col);vplSetCell(li,col,ex.id);vplCommit();msg(visName(d)+' (VJ loop '+n+') put in '+vplLayerName(S.comp.layers[li],li)+'.'+visBlendNote(r,li));return true}
+ if(S.vjLoops.length>=50){msg('You can add up to 50 VJ loops.');return false}
+ let f;try{let res=await fetch(visFile(d.id));if(!res.ok)throw new Error(res.status);f=new File([await res.blob()],visName(d)+'.mp4',{type:'video/mp4'})}catch(e){console.error('vPresenter visuals:',e);msg('Could not read '+visName(d)+'.');return false}
+ let before=new Set(S.vjLoops.map(l=>l.id)),r=0,was=null;
+ if(li>=0){let L=S.comp.layers[li];was=L.blend;r=visScreen(li,col);await vplImportFiles([f],li,col)}else await vp20AddLoops([f]);
+ let nl=S.vjLoops.filter(l=>!before.has(l.id));
+ if(!nl.length){if(r>0&&li>=0&&S.comp.layers[li]){S.comp.layers[li].blend=was;vplCommit()}return false}
+ let th=visThumb(d);nl.forEach(l=>{l.vis=d.id;l.group='VISUALS';l.thumbnail=th});save();renderLoops();if(li>=0)vplRender();
+ let n=S.vjLoops.indexOf(nl[0])+1;msg(li>=0?visName(d)+' (VJ loop '+n+') added to '+vplLayerName(S.comp.layers[li],li)+'.'+visBlendNote(r,li):visName(d)+' added as VJ loop '+n+'.');visPaintFx();return true}
+function visMenu(t,x,y){let d=VIS_FXBY.get(t.dataset.vfx);if(!d)return;let ex=visLoopOf(d.id),layers=S.vjLayout==='layers'&&S.comp?.layers?.length,items=[];
+ items.push({label:VISS.id===d.id?'Turn off':'Turn on over everything',act:()=>visFx(d.id)});items.push({sep:true});
+ if(layers){let L=S.comp.layers[S.comp.sel|0]||S.comp.layers[0];items.push({label:'Put in '+vplLayerName(L,S.comp.layers.indexOf(L)),act:()=>visAdd(d.id,null,'layer')})}
+ else items.push({label:ex?'Already VJ loop '+(S.vjLoops.indexOf(ex)+1):'Add to the VJ loops',disabled:!!ex,act:()=>visAdd(d.id)});
+ vpMenu(x,y,items)}
 /* keys while the focus is in the tab (called by the file manager's key handler) */
 window.visLibKey=function(e){let a=document.activeElement,pane=a?.closest?.('.vis-pane');if(!pane)return false;
  let items=[...pane.querySelectorAll('.vis-ftile')],i=items.indexOf(a.closest('.vis-ftile'));
@@ -5307,14 +5360,28 @@ window.vpVisPane=function(el){if(!el||el.__vis||!VIS_UI)return;el.__vis=true;vis
  el.innerHTML='<div class="vpf-bar"><span class="vpf-tag">VISUALS</span><span class="vis-title">VIDEO EFFECTS</span></div>'+
   '<div class="vis-body"><div class="vis-sec" role="listbox" aria-label="Video effects">'+visFxHtml()+'</div></div><div class="vis-foot" aria-live="polite"></div>';
  const F=el.querySelector('.vis-sec');
- /* a click switches, a press held longer plays while held */
- F.addEventListener('pointerdown',e=>{let t=e.target.closest('.vis-ftile');if(!t||e.button!==0)return;e.preventDefault();visSelect(t);let id=t.dataset.vfx;
-  if(VISS.id===id){visFx(id,false);return}visFx(id,true);let t0=performance.now();
-  const up=()=>{removeEventListener('pointerup',up,true);removeEventListener('pointercancel',up,true);if(performance.now()-t0>450&&VISS.id===id)visFx(id,false)};addEventListener('pointerup',up,true);addEventListener('pointercancel',up,true)});
+ /* a click switches, a press held (without moving) plays while held, a drag takes it to a layer slot or the VJ loops */
+ let press=null;
+ const done=e=>{removeEventListener('pointermove',move,true);removeEventListener('pointerup',up,true);removeEventListener('pointercancel',cancel,true);let p=press;press=null;if(p)clearTimeout(p.timer);return p};
+ const move=e=>{if(press&&!press.held&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>4)clearTimeout(press.timer)};
+ const up=e=>{let p=done();if(!p)return;if(p.held){if(VISS.id===p.id)visFx(p.id,false)}else if(Math.hypot(e.clientX-p.x,e.clientY-p.y)<=4)visFx(p.id)};
+ const cancel=()=>{let p=done();if(p&&p.held&&VISS.id===p.id)visFx(p.id,false)};
+ F.addEventListener('pointerdown',e=>{let t=e.target.closest('.vis-ftile');if(!t||e.button!==0)return;visSelect(t);if(press)done();
+  let p=press={id:t.dataset.vfx,x:e.clientX,y:e.clientY,held:false};p.timer=setTimeout(()=>{if(press===p&&VISS.id!==p.id){p.held=true;visFx(p.id,true)}},350);
+  addEventListener('pointermove',move,true);addEventListener('pointerup',up,true);addEventListener('pointercancel',cancel,true)});
+ F.addEventListener('dragstart',e=>{let t=e.target.closest('.vis-ftile');if(!t)return;cancel();try{e.dataTransfer.effectAllowed='copy';e.dataTransfer.setData(VIS_DRAG,t.dataset.vfx);e.dataTransfer.setData('text/plain',visName(VIS_FXBY.get(t.dataset.vfx)));let th=t.querySelector('.vis-fth');if(th)e.dataTransfer.setDragImage(th,40,22)}catch(x){}});
+ F.addEventListener('contextmenu',e=>{let t=e.target.closest('.vis-ftile');if(!t)return;e.preventDefault();visSelect(t);visMenu(t,e.clientX,e.clientY)});
  F.addEventListener('pointerover',e=>{let t=e.target.closest('.vis-ftile');if(t)visTileAnim(t,true)});
  F.addEventListener('pointerout',e=>{let t=e.target.closest('.vis-ftile');if(t&&!t.contains(e.relatedTarget))visTileAnim(t,VISS.id===t.dataset.vfx)});
  visPaintFx()};
 (function(){if(!VIS_UI)return;
+ /* an effect dragged onto the VJ loops or a layer slot */
+ const isVis=e=>!!e.dataTransfer?.types?.includes(VIS_DRAG),zone=e=>{let z=typeof vp20DropZone==='function'?vp20DropZone(e.target):null;return z&&(z.kind==='cell'||z.kind==='vj')?z:null},light=z=>{try{vp20Light(z)}catch(x){}};
+ document.addEventListener('dragover',e=>{if(!isVis(e))return;e.stopImmediatePropagation();let z=zone(e);light(z);if(!z)return;e.preventDefault();e.dataTransfer.dropEffect='copy'},true);
+ document.addEventListener('drop',e=>{if(!isVis(e))return;e.stopImmediatePropagation();let z=zone(e);light(null);if(!z)return;e.preventDefault();visAdd(e.dataTransfer.getData(VIS_DRAG),z)},true);
+ document.addEventListener('dragend',()=>light(null),true);
+ /* the IN LOOPS marks follow the VJ loops (added, deleted, another playlist) */
+ let rl=window.renderLoops;if(typeof rl==='function')window.renderLoops=function(){let r=rl.apply(this,arguments);try{visPaintFx()}catch(e){}return r};
  /* a new output window gets the effect that plays */
  let po=window.publishOutput;if(typeof po==='function')window.publishOutput=function(){let r=po.apply(this,arguments);try{if(typeof outputBus!=='undefined'&&outputBus&&vpBooted)outputBus.postMessage({type:'vp-vis',id:VISS.id,seq:VISS.seq})}catch(e){}return r};
  /* commands (keys, MIDI): each effect switches; MIDI learns them as Hold (on while the pad is down) */
@@ -5323,7 +5390,7 @@ window.vpVisPane=function(el){if(!el||el.__vis||!VIS_UI)return;el.__vis=true;vis
   vpkAdd('vis.off',G,'Video effects off','any',null,()=>visStop());
   if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}}
  window.vpVisuals={effects:()=>VIS_FX.map(d=>({id:d.id,type:d.type,speed:d.speed,fps:d.fps,frames:VIS_FLASH[d.pat].f.length})),
-  fx:(id,on)=>id?visFx(id,on):visStop(),playing:()=>VISS.id,frame:()=>({id:VISP.id,frame:VISP.last,bg:document.getElementById('vpVis')?.style.backgroundImage||''})};
+  fx:(id,on)=>id?visFx(id,on):visStop(),add:(id,z,to)=>visAdd(id,z,to),loopOf:id=>visLoopOf(id)?.id||null,playing:()=>VISS.id,frame:()=>({id:VISP.id,frame:VISP.last,bg:document.getElementById('vpVis')?.style.backgroundImage||''})};
 })();
 /* ===== 2.0 FILE MANAGER: under the playlist and Lyrics Settings (desktop app, windows wider than 1100 px).
    DESKTOP starts on This PC: the Desktop folder, then every drive (C:, D:, and any SSD, hard disk, USB stick or SD card,
@@ -5906,8 +5973,8 @@ vpfStart();
  if(D){D.onState(on);D.state().then(on,()=>{});setInterval(vpuOffer,20000)}
 })();
 /* ===== 2.0: PLAYLIST MANAGER — the start screen, after DaVinci Resolve's Project Manager: a fixed window in the middle
-   (not moved or resized) over the dimmed app. Every playlist of the vPresenter Library as a tile (its first song's loop and
-   first line; move the pointer across it to look through its songs) or as a list row. Kept minimal: OPEN (double-click,
+   (not moved or resized) over the dimmed app. Every playlist of the vPresenter Library as a tile (its name over its open song's
+   loop) or as a list row. Kept minimal: OPEN (double-click,
    Enter), NEW PLAYLIST (named first) and IMPORT (.vplibrary) are the only buttons; Rename, Duplicate, Save (.vplibrary) and
    Delete are on a playlist's right-click menu (and F2, Ctrl+D, Ctrl+S, Delete). It is the first thing shown when vPresenter
    starts: once per run (sessionStorage 'vp-pm-shown'), so not after a reload or the automatic reload of a crashed window.
@@ -5944,12 +6011,11 @@ function pmItems(){let q=pmQuery.trim().toLowerCase(),out=[];
  out.sort((a,b)=>{let A=v(a),B=v(b);if(k==='name')return A.localeCompare(B,undefined,{numeric:true});return(B-A)||a.p.name.localeCompare(b.p.name,undefined,{numeric:true})});return out}
 function pmLoad(){clearTimeout(pmLoadT);return Promise.resolve(window.vpLibrary&&vpLibrary.ready).catch(()=>{}).then(()=>vlibAll()).then(all=>{pmRecs=new Map((all||[]).filter(r=>r&&r.id).map(r=>[r.id,r]));if(pmIsOpen())pmPaint()}).catch(e=>console.error('Playlist Manager:',e))}
 const pmSoon=()=>{clearTimeout(pmLoadT);pmLoadT=setTimeout(pmLoad,60)};
-/* ---------- covers: a 16:9 picture of the song as it would show (its loop, its first line) ---------- */
-function pmCover(el,song,i,n){let th=pmThumb(song);el.style.backgroundImage=th?'url("'+th+'")':'';el.classList.toggle('pic',!!th);el.classList.toggle('none',!song);
- el.querySelector('.vppm-line').textContent=song?(Array.isArray(song.lines)&&song.lines.find(l=>String(l).trim())||song.name||''):'';
- let cap=el.querySelector('.vppm-cap');if(cap)cap.textContent=song&&n>1?(i+1)+' / '+n+'  ·  '+(song.name||''):song?song.name||'':'';
- let bar=el.querySelector('.vppm-scrub i');if(bar){bar.style.width=n?(100/n)+'%':'0';bar.style.left=n?(i*100/n)+'%':'0'}}
-function pmCoverEl(extra){let c=document.createElement('div');c.className='vppm-cover'+(extra?' '+extra:'');c.innerHTML='<span class="vppm-line"></span><span class="vppm-cap"></span><span class="vppm-scrub"><i></i></span>';return c}
+/* ---------- covers: the playlist's name (2.0.12: no longer a song's first line, which read like another playlist) over
+   the picture of its open song's loop ---------- */
+function pmCover(el,x){let n=x.songs.length,song=x.songs[Math.min(pmSongIndex(x.p.id),Math.max(0,n-1))],th=pmThumb(song);
+ el.style.backgroundImage=th?'url("'+th+'")':'';el.classList.toggle('pic',!!th);el.classList.toggle('none',!n);el.querySelector('.vppm-line').textContent=x.p.name}
+function pmCoverEl(extra){let c=document.createElement('div');c.className='vppm-cover'+(extra?' '+extra:'');c.innerHTML='<span class="vppm-line"></span>';return c}
 /* ---------- build ---------- */
 function pmBuild(){pm=document.createElement('div');pm.id='vpPM';pm.className='vppm';pm.setAttribute('role','dialog');pm.setAttribute('aria-modal','true');pm.setAttribute('aria-label','Playlist Manager');
  pm.innerHTML='<div class="vppm-win"><div class="vppm-top"><div class="vppm-title">'+IC.pm+'<b>PLAYLIST MANAGER</b><span class="vppm-crumb">vPresenter Library <span>›</span> <em class="vppm-count"></em></span></div>'+
@@ -5975,9 +6041,6 @@ function pmBuild(){pm=document.createElement('div');pm.id='vpPM';pm.className='v
   let h=e.target.closest('[data-sort]');if(h){pmState.sort=h.dataset.sort;sort.value=pmState.sort;pmSave();pmPaint()}});
  grid.addEventListener('dblclick',e=>{let t=e.target.closest('[data-id]');if(t&&!e.target.closest('input'))pmOpenPl(t.dataset.id)});
  grid.addEventListener('contextmenu',e=>{if(e.target.closest('input'))return;e.preventDefault();let t=e.target.closest('[data-id]');if(t){pmSelect(t.dataset.id,true);pmMenu(t.dataset.id,e.clientX,e.clientY)}else pmMenu(null,e.clientX,e.clientY)});
- /* look through a playlist's songs by moving the pointer across its picture */
- grid.addEventListener('pointermove',e=>{let c=e.target.closest('.vppm-cover'),t=c&&c.closest('[data-id]');if(!t)return;let songs=pmSongs(t.dataset.id);if(!songs.length)return;let r=c.getBoundingClientRect(),i=Math.max(0,Math.min(songs.length-1,Math.floor((e.clientX-r.left)/r.width*songs.length)));if(c.__i!==i){c.__i=i;c.classList.add('scrub');pmCover(c,songs[i],i,songs.length)}});
- grid.addEventListener('pointerout',e=>{let c=e.target.closest('.vppm-cover');if(!c||c.contains(e.relatedTarget))return;let t=c.closest('[data-id]');if(!t||c.__i===undefined)return;c.__i=undefined;c.classList.remove('scrub');let songs=pmSongs(t.dataset.id),i=Math.min(pmSongIndex(t.dataset.id),Math.max(0,songs.length-1));pmCover(c,songs[i],i,songs.length)});
  grid.addEventListener('wheel',e=>{if(!e.ctrlKey||pmState.view!=='grid')return;e.preventDefault();let i=PM_SIZES.indexOf(pmState.size)+(e.deltaY<0?1:-1);if(i<0||i>=PM_SIZES.length)return;pmState.size=PM_SIZES[i];pmSave();pmPaint();pmFocusSel()},{passive:false});
  /* NEW PLAYLIST: name it, then it opens */
  const ask=pm.querySelector('.vppm-ask'),askIn=ask.querySelector('input'),askRatio=ask.querySelector('.vppm-ratio');
@@ -5993,12 +6056,12 @@ function pmBuild(){pm=document.createElement('div');pm.id='vpPM';pm.className='v
  new ResizeObserver(pmPlace).observe(document.querySelector('.app-header')||document.body);addEventListener('resize',pmPlace)}
 function pmPlace(){if(!pm)return;let h=document.querySelector('.app-header');pm.style.top=(h?Math.max(0,Math.round(h.getBoundingClientRect().bottom)):0)+'px'}
 /* ---------- paint ---------- */
-function pmTile(x){let t=document.createElement('div'),n=x.songs.length,i=Math.min(pmSongIndex(x.p.id),Math.max(0,n-1));t.className='vppm-tile'+(x.cur?' cur':'');t.dataset.id=x.p.id;t.setAttribute('role','option');t.tabIndex=-1;
- let c=pmCoverEl();if(x.cur){let b=document.createElement('span');b.className='vppm-badge';b.textContent='CURRENT';b.title='The playlist vPresenter has open now';c.append(b)}t.append(c);pmCover(c,x.songs[i],i,n);
+function pmTile(x){let t=document.createElement('div'),n=x.songs.length;t.className='vppm-tile'+(x.cur?' cur':'');t.dataset.id=x.p.id;t.setAttribute('role','option');t.tabIndex=-1;
+ let c=pmCoverEl();if(x.cur){let b=document.createElement('span');b.className='vppm-badge';b.textContent='CURRENT';b.title='The playlist vPresenter has open now';c.append(b)}t.append(c);pmCover(c,x);
  let when=x.p.o?'Opened '+pmWhen(x.p.o):x.p.c?'Made '+pmWhen(x.p.c):'';
  t.insertAdjacentHTML('beforeend','<div class="vppm-name" title="'+pmEsc(x.p.name)+'">'+pmEsc(x.p.name)+'</div><div class="vppm-meta">'+pmPlural(n,'song')+' · '+pmPlural(pmLoops(x.p.id),'loop')+' · <span class="vppm-ar" title="'+pmEsc(pmSize(x.p.id))+'">'+pmEsc(vlibRatio(vlibShapeOf(x.p.id).res))+(vlibLayersOf(x.p.id)?' · LAYERS':'')+'</span></div>'+(x.hit?'<div class="vppm-hit">'+IC.note+pmEsc(x.hit)+'</div>':when?'<div class="vppm-when">'+pmEsc(when)+'</div>':''));return t}
-function pmRow(x){let t=document.createElement('div'),n=x.songs.length,i=Math.min(pmSongIndex(x.p.id),Math.max(0,n-1));t.className='vppm-row'+(x.cur?' cur':'');t.dataset.id=x.p.id;t.setAttribute('role','option');t.tabIndex=-1;
- let c=pmCoverEl('mini');t.append(c);pmCover(c,x.songs[i],i,n);
+function pmRow(x){let t=document.createElement('div'),n=x.songs.length;t.className='vppm-row'+(x.cur?' cur':'');t.dataset.id=x.p.id;t.setAttribute('role','option');t.tabIndex=-1;
+ let c=pmCoverEl('mini');t.append(c);pmCover(c,x);
  t.insertAdjacentHTML('beforeend','<span class="vppm-c-name"><b>'+pmEsc(x.p.name)+'</b>'+(x.cur?'<em class="vppm-badge">CURRENT</em>':'')+(x.hit?'<small>'+IC.note+pmEsc(x.hit)+'</small>':'')+'</span><span class="vppm-c-n">'+n+'</span><span class="vppm-c-l">'+pmLoops(x.p.id)+'</span><span class="vppm-c-r" title="'+pmEsc(pmSize(x.p.id))+'">'+pmEsc(vlibRatio(vlibShapeOf(x.p.id).res))+(vlibLayersOf(x.p.id)?' · LAYERS':'')+'</span><span class="vppm-c-d">'+(pmEsc(pmWhen(x.p.o))||'—')+'</span><span class="vppm-c-d">'+(pmEsc(pmWhen(x.p.t))||'—')+'</span>');return t}
 function pmPaint(){if(!pmIsOpen())return;let grid=pm.querySelector('.vppm-grid'),ren=pm.querySelector('.vlib-input');if(ren&&document.activeElement===ren)return;
  if(S.playlistId)try{persistSongSettings()}catch(e){}

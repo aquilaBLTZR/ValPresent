@@ -1,3 +1,10 @@
+## What's new in vPresenter 2.0.12
+
+- **Video effects as VJ loops**: drag a Flash or Fade Flash tile from the VISUALS tab onto a layer slot (or onto the VJ loops) and it becomes a VJ loop clip you can play like any other, in the group VISUALS. Right-click a tile for **Put in the selected layer** / **Add to the VJ loops**
+- A layer that holds only these effects is set to **Screen**, so only the white bars cover the layers under it. On a layer with picture clips, set its blend to Screen or Add yourself
+- Clicking a tile still switches the effect on or off over everything, and press and hold still plays it while held
+- **Playlist Manager**: each playlist's picture now shows the playlist's name, not a line from one of its songs
+
 ## What's new in vPresenter 2.0.11
 
 - **Visuals**: a new **VISUALS** tab in the file manager (between your playlist and EFFECTS), with ready-made video effects for the presentation

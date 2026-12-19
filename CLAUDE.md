@@ -149,7 +149,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   Playlist Manager (file `pm`): the start screen. At each start of the app (not after a reload or the crash auto-reload:
   sessionStorage `vp-pm-shown`) a fixed window in the middle (`#vpPM` > `.vppm-win`, z-index 4 under the title bar,
   `html.vp-pm-on`; the rest of `.app` is `inert`) lists every playlist (`vlibAll`); the Basic Walkthrough starts on top of it (each start until it is finished).
-  Only IMPORT…, NEW PLAYLIST and OPEN are buttons; Open / Rename / Duplicate / Save / Delete are on the right-click menu
+  Each tile's picture shows the playlist's name over its open song's loop (2.0.12; no song lines). Only IMPORT…, NEW
+  PLAYLIST and OPEN are buttons; Open / Rename / Duplicate / Save / Delete are on the right-click menu
   (`vpMenu`) and keys (Enter, F2, Ctrl+D, Ctrl+S, Delete). Its keys come first (`pmKey`, window capture): every key but
   typing stops there, and `vpLyricKey`, `vpFilesKey` and `vpKeyDispatch` do nothing while it is open, except the
   `PM_CMDS` commands (`playlist.manager`, Shift+P, toggles it; File > Playlist Manager…). Playlists carry dates in
@@ -209,6 +210,13 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   (after `#vpFxo`, under the lyric) in every window with `#outputScreen`; sent as `vp-vis` {id, seq} (and by the
   `publishOutput` wrapper). One at a time (`VISS`), looping; tile click switches, a press held > 450 ms plays while held;
   commands `vis.<type>.<speed>` (`hold: true`, so MIDI learns Hold) and `vis.off`. `window.vpVisuals` for tests (batch S).
+  2.0.12: each effect is also a VJ loop: a tile dragged (type `application/x-vp-visual`; document capture handlers,
+  `vp20DropZone` cell / vj) or its right-click menu adds `assets/visuals/<type>-<speed>.mp4` (fetched from the app's own
+  files; written by `tools/visuals/fx-videos.mjs`: the bars in grey on black) through `vplImportFiles` / `vp20AddLoops`,
+  with the loop's `vis` = the effect id, group `VISUALS` and a drawn picture; one already a VJ loop goes in as it is
+  (`visAdd`). A layer on Alpha that holds no other kind of clip is set to Screen first (`visScreen`), in the same commit.
+  The tile's press: a click (released within 4 px) switches, held 350 ms without moving plays while held, a drag never
+  switches.
   (Library VJ loops downloaded from a release were built and then left out of 2.0.11; that work is on the local branch
   `visuals-loops-wip`.)
 - vPresenter's own folder is `C:\Users\<name>\vPresenter` (`vpHomeDir` in main.cjs): the Project folder, the OBS text file and
@@ -340,7 +348,8 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - `assets/library/*.vplyrics` + `assets/library-index.js` — bundled lyrics library, imported from DHN Prompter.
   The app's search uses a third copy embedded in `index.html` (`window.VPRESENTER_LIBRARY`); all three must match.
   Refresh with the scripts in `tools/dhn-library` (see its README) — never hand-edit the embedded copy.
-- `tools/visuals` — 2.0.11 Visuals: `flash.mjs` reads the flash clips into `flash.json`, `make-data.mjs` writes `visdata.js`.
+- `tools/visuals` — 2.0.11 Visuals: `flash.mjs` reads the flash clips into `flash.json`, `make-data.mjs` writes `visdata.js`,
+  `fx-videos.mjs` the six effects as VJ loops (`assets/visuals`, 2.0.12).
 - `.github/workflows/` — Windows build and GitHub Pages.
 - `tools/break-test` — scripted event-scenario tests (`node tools/break-test/run.mjs`); report in `BREAK-TEST-1.4.md`.
   The overlay checks load it in headless Microsoft Edge (as OBS would), so they need Edge installed.

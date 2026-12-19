@@ -538,8 +538,8 @@ runs its own vPresenter, so it can test real starts: a fresh profile, a reload, 
   the document before the manager's own element sees a key, and the manager only stopped the keys it used. Now every key
   but typing stops at the manager, and the shortcut dispatcher, like the lyric and file manager keys, does nothing while it
   is open (Shift+P still closes it).
-- N4–N8: the tiles (the first song's first line, songs, loops, "Opened Today", CURRENT, the open playlist first), search by
-  a song title, the pointer across a picture going through the songs, arrows and Enter, double-click, clicks around the
+- N4–N8: the tiles (the first song's first line (2.0.12: the playlist's name), songs, loops, "Opened Today", CURRENT, the open playlist first), search by
+  a song title, the pointer across a picture going through the songs (2.0.12: keeping the name), arrows and Enter, double-click, clicks around the
   window doing nothing.
 - N9–N11: the right-click menu (Open, Rename, Duplicate, Save Playlist…, Delete Playlist…; Esc closes only the menu), F2
   renaming in place, Duplicate, Delete asking first (Cancel keeps it), NEW PLAYLIST asking for a name.
@@ -647,6 +647,20 @@ checks the version against package.json.
 Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the first Edge process, which now hands over to
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
+
+## 2.0.12 (S6-S9, N4 / N6: effects as VJ loops, playlist names on the Playlist Manager's pictures)
+
+- Batch S, 9 of 9 (S1-S5 as in 2.0.11, with the tile's new press: a click switches, held 0.35 s plays while held).
+  S6: the Fade Flash Fast tile starts a drag carrying its id; dropped on an empty layer's slot it becomes VJ loop
+  "Fade Flash · Fast" (group VISUALS, its drawn picture) in that slot, the layer is set to Screen and the tile shows IN
+  LOOPS. S7: dropped again on the next slot it goes in as the same loop (no copy); Flash Slow dropped on a layer that has a
+  picture clip leaves that layer on Alpha and the message says to set Screen or Add. S8: Project Output plays the column:
+  the picture clip, and over it the effect clip (1080 px) on its Screen layer, both moving. S9: SINGLE: right-click > Add
+  to the VJ loops adds Flash Fast, and its menu then says "Already VJ loop 4" (greyed).
+- The six loops were checked against the bar data: decoded, they differ by at most 2 of 255 inside the bars. On the
+  stage, Flash Medium on a Screen layer over a blue loop shows white bars with the blue between them.
+- Batch N, 20 of 20: N4 now checks that each tile's picture shows the playlist's name, N6 that it keeps the name while
+  the pointer moves across it (it used to go through the songs).
 
 ## 2.0.11 (S1-S5, Visuals)
 
