@@ -32,6 +32,11 @@ jobs:
           $v = (Get-Content package.json -Raw | ConvertFrom-Json).version
           "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
 
+      # Broadcast Link's tunnel program (Cloudflare's cloudflared, Apache 2.0): the pinned version, checked against its
+      # SHA-256, into vendor/cloudflared; electron-builder copies it into resources\cloudflared (build.extraResources).
+      - name: Get cloudflared
+        run: node tools/cloudflared/get.mjs
+
       # Also writes dist/latest.yml and the installer's .blockmap: the in-app updater (electron/updates.cjs) reads them.
       - name: Build Windows installer
         run: npx electron-builder --win nsis --publish never

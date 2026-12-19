@@ -648,6 +648,28 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.9 (R1-R8, Broadcast Link)
+
+- Batch R runs with a stand-in link (`--vp-broadcast-test`: the link is the Broadcast Link server's own address on this
+  computer, no tunnel). R1: off at start; its option in Lyrics Output turns it on, and Subtitle Output / VJ Loop Output
+  show it on with their own addresses. R2: without the key, with another key, at the root and for the service worker the
+  link answers 404. R3: the four pages over the link in headless Edge show the lyric (transparent), the subtitle look
+  (Arial), the lyric and the loop, the loop only; each counts as connected. R4: a new lyric reaches them (about 0.4 s,
+  most of it the lyric's own fade). R5: Alpha output reaches VJ Loop Output's page. R6: NEW LINK asks first, then the old
+  link answers 404, the new one works and the old pages stop counting. R7: off from Subtitle Output stops the link and
+  Lyrics Output shows it off. R8: OWN DOMAIN… refuses a wrong hostname or token with a message, keeps a saved token
+  encrypted (not in broadcast.json as text, never shown) and FORGET removes it.
+- Found while testing: the VJ Loop Output page over the link took itself for Project Output (its address carries the
+  key before /vjloop), so it showed the lyric and ignored Alpha output; it now reads its address without the key. The
+  first answer of a poll had number 0, which also means "a new page", so a page could miss the state sent right after
+  it connected; numbering starts at 1.
+- One real tunnel, by hand, with the user's OK (dev copy, test playlist lines from the bundled library and test-pattern
+  loops): a quick tunnel was up in about 5 s; the same checks as above passed through Cloudflare, Project Output played
+  the loop in a browser and showed a new lyric 0.6 s after it changed (0.34 s on the stand-in); turned off, cloudflared
+  ended and the address answered 502.
+- Batches O and Q (the overlay pages and the browser Project Output, whose address handling changed) were run again:
+  O 12 passed, Q 16 passed.
+
 ## 2.0.8 (Q15)
 
 - Q15: a clip is played on the stage and then taken off the grid through the real right-click menus: Remove clip, Remove

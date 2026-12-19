@@ -1,5 +1,5 @@
 // Runs the VPresenter break tests against a throw-away profile.
-// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G H I J K L M P N O]
+// Usage (from the repo root):  node tools/break-test/run.mjs [A B C D F G H I J K L M P N O Q R]
 // The app is started with --user-data-dir=tools/break-test/.profile, so real playlists and VJ loops are never touched.
 import { spawn } from 'child_process';
 import fs from 'fs';
@@ -22,8 +22,11 @@ const OVERLAY_PORT = '7391';
 // Updates come from a stand-in feed on this computer (updatefeed.mjs, started by batch M), downloaded into the test profile;
 // a test copy never installs anything (electron/updates.cjs).
 const UPDATE_PORT = 7394;
+// Broadcast Link (2.0.9) never opens a real tunnel in a test: --vp-broadcast-test makes its link a stand-in on this
+// computer (electron/broadcast.cjs), on its own port.
+const BROADCAST = ['--vp-broadcast-test', '--vp-broadcast-port=7481'];
 const exe = path.join(REPO, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
-const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'Q', 'N', 'O']).map(x => x.toUpperCase());
+const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'Q', 'R', 'N', 'O']).map(x => x.toUpperCase());
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 if (!fs.existsSync(exe)) { console.error('Electron is missing: run "node node_modules/electron/install.js" first.'); process.exit(1); }
@@ -32,7 +35,7 @@ try { await fetch(`http://127.0.0.1:${PORT}/json`); console.error(`Port ${PORT} 
 fs.rmSync(PROFILE, { recursive: true, force: true });
 // the DESKTOP side's drive list: stand-in drives (folders) inside the test profile, never the computer's own drives
 for (const d of ['Local Disk (C)', 'Data (D)']) fs.mkdirSync(path.join(PROFILE, 'fm-drives', d), { recursive: true });
-const launch = () => spawn(exe, [...SECOND_SCREEN, REPO, '--vp-test-screens', `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`, `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`, '--vp-control-host=127.0.0.1', '--vp-control-port=7385', `--vp-update-feed=http://127.0.0.1:${UPDATE_PORT}/`, `--vp-update-cache=${path.join(PROFILE, 'updater-test')}`], { stdio: 'ignore' });
+const launch = () => spawn(exe, [...SECOND_SCREEN, REPO, '--vp-test-screens', `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`, `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`, '--vp-control-host=127.0.0.1', '--vp-control-port=7385', `--vp-update-feed=http://127.0.0.1:${UPDATE_PORT}/`, `--vp-update-cache=${path.join(PROFILE, 'updater-test')}`, ...BROADCAST], { stdio: 'ignore' });
 const app = launch();
 for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${PORT}/json`); break; } catch { await sleep(500); } }
 await sleep(3000);
@@ -49,7 +52,7 @@ fs.rmSync(path.join(DIR, 'results'), { recursive: true, force: true });
 const summary = [];
 // Shell check: a second launch on the same profile must hand over to the running copy and exit.
 {
-  const second = spawn(exe, [...SECOND_SCREEN, REPO, '--vp-test-screens', `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`, `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`, '--vp-control-host=127.0.0.1', '--vp-control-port=7385'], { stdio: 'ignore' });
+  const second = spawn(exe, [...SECOND_SCREEN, REPO, '--vp-test-screens', `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`, `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`, '--vp-control-host=127.0.0.1', '--vp-control-port=7385', ...BROADCAST], { stdio: 'ignore' });
   const code = await Promise.race([new Promise(r => second.on('exit', c => r(c))), sleep(8000).then(() => 'still running')]);
   if (code === 'still running') second.kill();
   const ok = code === 0;

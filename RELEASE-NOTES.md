@@ -1,3 +1,10 @@
+## What's new in vPresenter 2.0.9
+
+- **Broadcast Link**: Lyrics Output, Subtitle Output, Project Output and VJ Loop Output in a web browser now also work from anywhere over the internet, not only on the same Wi-Fi. Open the output's dialog (Output menu, or the globe next to Project Output / VJ Loop Output) and tick **Broadcast Link** under "Allow other computers": after a few seconds you get a link to copy into OBS, vMix or any browser. It looks the same as on this computer, with the same transparency, subtitle look and Alpha output, and the vMix data source is there too. It is one link for all outputs, so turning it on in one dialog turns it on in all
+- The link comes from Cloudflare, free and without sign-up. It changes each time you turn Broadcast Link on, and Cloudflare gives no uptime guarantee for these quick links. For a link that stays the same, use **OWN DOMAIN…** with a tunnel on your own Cloudflare account and a domain you own
+- Anyone with the link can watch. **NEW LINK** makes a new one and the old link stops working. Broadcast Link is off each time vPresenter starts (a link on your own domain reconnects by itself)
+- Each page over the link gets the VJ loops from this computer, so the first play of a big loop depends on this computer's upload speed
+
 ## What's new in vPresenter 2.0.8
 
 - **Fix**: in VJ LAYERS, a clip that is playing now goes off the preview and the outputs at once when you take it off the grid: Remove clip, Remove all clips in column, Delete column, Remove all clips from layer or Delete layer. Before, it kept playing until you clicked an empty clip. Undo brings the clip back to the grid

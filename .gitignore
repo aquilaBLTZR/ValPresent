@@ -1,6 +1,8 @@
 node_modules/
 dist/
 release/
+# Broadcast Link's cloudflared (tools/cloudflared/get.mjs)
+vendor/
 *.log
 .DS_Store
 Thumbs.db

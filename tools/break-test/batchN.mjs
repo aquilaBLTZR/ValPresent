@@ -14,7 +14,7 @@ const setup = m => m.ev(fs.readFileSync(DIR + '/setup.js', 'utf8'));
 async function launch() {
   app = spawn(exe, ['-r', path.join(DIR, 'second-screen.cjs'), REPO, '--vp-test-screens', `--remote-debugging-port=${CDP}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OPORT}`,
     `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`,
-    '--vp-control-host=127.0.0.1', '--vp-control-port=7386', `--vp-update-cache=${path.join(PROFILE, 'updater-test')}`], { stdio: 'ignore' });
+    '--vp-control-host=127.0.0.1', '--vp-control-port=7386', `--vp-update-cache=${path.join(PROFILE, 'updater-test')}`, '--vp-broadcast-test', '--vp-broadcast-port=7483'], { stdio: 'ignore' });
   for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${CDP}/json`); break; } catch { await sleep(500); } }
   await sleep(2500);
   const m = await connect(isMain, CDP);

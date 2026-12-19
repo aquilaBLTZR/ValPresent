@@ -34,6 +34,13 @@ contextBridge.exposeInMainWorld("vpDesktop", {
   onCodecAdd: callback => { ipcRenderer.on("vp:codec-add", (event, files) => callback(files)); },
   // The bytes of a file on this computer (a converted loop, a file from the file manager).
   readFile: file => ipcRenderer.invoke("vp:read-file", String(file || "")),
+  // 2.0.9 Broadcast Link (electron/broadcast.cjs): on / off, a new link (new key), the own Cloudflare tunnel
+  // ({use, host, token} or {clear: true}). Its state is in the overlay status (status.broadcast).
+  broadcast: {
+    set: on => ipcRenderer.invoke("broadcast:set", on === true),
+    newLink: () => ipcRenderer.invoke("broadcast:new-link"),
+    own: cfg => ipcRenderer.invoke("broadcast:own", cfg && typeof cfg === "object" ? { use: cfg.use === true, host: String(cfg.host || ""), token: String(cfg.token || ""), clear: cfg.clear === true } : null)
+  },
   // 2.0 browser Project Output / VJ Loop Output (served by overlay-server.cjs): the output messages for them, their
   // requests for the current state, and loop videos they ask for (answer(ask) returns {size, type[, data]} or null).
   web: {

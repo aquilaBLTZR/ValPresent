@@ -373,6 +373,20 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.9
+   - VERSION: 2.0.9 (package.json, VP_VERSION, release tag v2.0.9). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - NEW (Broadcast Link): Lyrics Output, Subtitle Output and the browser Project Output / VJ Loop Output from anywhere
+     over the internet, not only on the same network. One option, "Broadcast Link", under "Allow other computers" in
+     their three dialogs (feature files broadcast.js / .css; one link for all, each dialog shows its own address, the
+     Subtitle dialog also the vMix data). The desktop shell runs Cloudflare's cloudflared (electron/broadcast.cjs,
+     bundled from vendor/cloudflared): a quick tunnel (free, no sign-up, a new *.trycloudflare.com address each time,
+     never started by itself) or, with OWN DOMAIN…, a tunnel on the user's own Cloudflare account (fixed hostname, token
+     kept encrypted). Every address carries a secret key (/<key>/overlay ...; NEW LINK replaces it). The tunnel reaches a
+     second local server (overlay-server.cjs, 127.0.0.1 only) that answers only under the key; its pages poll
+     /<key>/poll instead of the event streams (quick tunnels do not carry Server-Sent Events). Page side: vpBcBase,
+     vpOutPath, vpBcPoll; isOverlayPage / isSubtitlePage / isWebOutput / isVJOutput read the address without the key.
+   - Tests start with --vp-broadcast-test (a stand-in link, no tunnel) and their own --vp-broadcast-port; batch R.
    2.0.8
    - VERSION: 2.0.8 (package.json, VP_VERSION, release tag v2.0.8). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -1012,19 +1026,26 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.8';
+const VP_VERSION='2.0.9';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
-const isOverlayPage=location.protocol!=='file:'&&/^\/(overlay|subtitle)\/?$/.test(location.pathname),isSubtitlePage=isOverlayPage&&/^\/subtitle\/?$/.test(location.pathname);
+/* 2.0.9 Broadcast Link: the same pages over the internet, under the link's secret key (/<key>/overlay ...: see
+   electron/overlay-server.cjs). vpBcBase is that /<key> ('' otherwise); the page's own paths (events, media, requests)
+   start with it, and it polls /<key>/poll instead of the event streams (vpBcPoll). */
+const vpBcBase=location.protocol==='file:'?'':((/^(\/[a-z0-9]{20})\/(?:overlay|subtitle|project|vjloop)\/?$/.exec(location.pathname)||[])[1]||''),vpOutPath=location.pathname.slice(vpBcBase.length);
+function vpBcPoll(ch,kind,onMessage,onUp,onDown){let id=Math.random().toString(36).slice(2,12)+Date.now().toString(36),since=0,fails=0;
+ const next=()=>fetch(vpBcBase+'/poll?ch='+ch+'&kind='+kind+'&id='+id+'&since='+since,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{fails=0;onUp&&onUp(j);since=j.seq||0;for(const m of j.msgs||[])try{onMessage(m)}catch(err){console.error(err)}next()}).catch(()=>{fails++;onDown&&onDown();setTimeout(next,Math.min(5000,800*fails))});
+ next()}
+const isOverlayPage=location.protocol!=='file:'&&/^\/(overlay|subtitle)\/?$/.test(vpOutPath),isSubtitlePage=isOverlayPage&&/^\/subtitle\/?$/.test(vpOutPath);
 /* 2.0: Project Output (/project) and VJ Loop Output (/vjloop) in a browser (OBS / vMix), served by the desktop app:
    the same page as the output windows, fed by Server-Sent Events instead of the BroadcastChannel, loops from /media/. */
-const isWebOutput=location.protocol!=='file:'&&/^\/(project|vjloop)\/?$/.test(location.pathname);
+const isWebOutput=location.protocol!=='file:'&&/^\/(project|vjloop)\/?$/.test(vpOutPath);
 /* Its stand-in for the output BroadcastChannel: messages from the main window arrive over /output/events; of its own
    messages only "request" (send everything again) reaches the app. */
-function vpWebBus(){let bus=new EventTarget();bus.onmessage=null;bus.postMessage=m=>{if(m&&m.type==='request')fetch('/output/request',{cache:'no-store'}).catch(()=>{})};
+function vpWebBus(){let bus=new EventTarget();bus.onmessage=null;bus.postMessage=m=>{if(m&&m.type==='request')fetch(vpBcBase+'/output/request',{cache:'no-store'}).catch(()=>{})};
  const deliver=data=>{let e=new MessageEvent('message',{data});try{bus.onmessage&&bus.onmessage(e)}catch(err){console.error(err)}bus.dispatchEvent(e)};
- const connect=()=>{let src=new EventSource('/output/events?kind='+(/^\/vjloop/.test(location.pathname)?'vjloop':'project'));src.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(err){return}deliver(m)};src.onerror=()=>{if(src.readyState===2){src.close();setTimeout(connect,2000)}}};
+ const connect=()=>{if(vpBcBase){vpBcPoll('output',/^\/vjloop/.test(vpOutPath)?'vjloop':'project',deliver);return}let src=new EventSource('/output/events?kind='+(/^\/vjloop/.test(vpOutPath)?'vjloop':'project'));src.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(err){return}deliver(m)};src.onerror=()=>{if(src.readyState===2){src.close();setTimeout(connect,2000)}}};
  /* opened once the whole page is parsed: the 2.0 block (streamed .vpc loops) comes after this script, and a loop that
     arrived before it ran was downloaded whole. The server replays its last state on connect, so nothing is missed. */
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',connect,{once:true});else connect();return bus}
@@ -1032,10 +1053,10 @@ function vpWebBus(){let bus=new EventTarget();bus.onmessage=null;bus.postMessage
 window.addEventListener('keydown',e=>{let d=document.querySelector('.vp-dlg-bg.open,.ui-pop.open');if(!d)return;if(e.key==='Escape')d.classList.remove('open');if(e.target.closest?.('.vp-ws')&&window.__vpWsKey?.(e))e.preventDefault();e.stopImmediatePropagation()},true);
 
 const DEFAULT_STYLE={font:'Montserrat',bold:true,italic:false,shadow:false,shadowStrength:8,shadowColor:'#000000',glow:false,glowStrength:10,glowColor:'#69b7ff',outlineSize:0,outlineColor:'#000000',gradient:false,color:'#ffffff',colorEnd:'#3286d7',in:'FADE',movement:'STILL',out:'FADE',reveal:'FULL',revealIn:'FULL',revealOut:'FULL',inDur:300,movDur:800,outDur:300,x:0,y:0,size:100};const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],key='vp-html-1.3-v1';const STYLE_MOTIONS=['FADE','ASCEND','DESCEND','POP','BLUR','LEFT','RIGHT','BLUR LEFT','BLUR RIGHT','BLUR ASCEND','BLUR DESCEND'],REVEAL_MODES=['FULL','WORD','CHARACTER'];function cleanStyle(src){src=src&&typeof src==='object'?src:{};let st={...DEFAULT_STYLE},fonts=new Set(all('#font option').map(o=>o.value)),col=(v,d)=>typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v)?v:d,num=(v,d,a,b)=>{let n=Number(v);return v!==''&&v!==null&&Number.isFinite(n)?Math.max(a,Math.min(b,n)):d};if(typeof src.font==='string'&&(fonts.has(src.font)||!fonts.size))st.font=src.font;['bold','italic','shadow','glow','gradient'].forEach(k=>{if(typeof src[k]==='boolean')st[k]=src[k]});['color','colorEnd','glowColor','outlineColor','shadowColor'].forEach(k=>st[k]=col(src[k],st[k]));st.glowStrength=num(src.glowStrength,st.glowStrength,0,30);st.outlineSize=num(src.outlineSize,st.outlineSize,0,10);st.shadowStrength=num(src.shadowStrength,st.shadowStrength,0,30);st.in=STYLE_MOTIONS.includes(src.in)?src.in:st.in;st.out=STYLE_MOTIONS.includes(src.out)?src.out:st.out;st.movement=['STILL','ZOOM IN','ZOOM OUT'].includes(src.movement)?src.movement:st.movement;st.inDur=num(src.inDur,st.inDur,0,3000);st.movDur=num(src.movDur,st.movDur,0,3000);st.outDur=num(src.outDur,st.outDur,0,3000);st.x=num(src.x,0,-40,40);st.y=num(src.y,0,-40,40);st.size=num(src.size,100,50,200);st.reveal='FULL';st.revealIn=REVEAL_MODES.includes(src.revealIn)?src.revealIn:'FULL';st.revealOut=REVEAL_MODES.includes(src.revealOut)?src.revealOut:'FULL';return st}let S={songs:[],song:0,live:0,liveLoop:null,transition:'FADE',vjLoops:[],vjDurations:[300,500,1000],durationIndex:0,panes:{playlist:220,settings:250,controls:280,stageRatio:0,monitorWidth:60},style:{...DEFAULT_STYLE},chromaGotham:false};
-const seededSongs=[{name:'SONG 1',lines:['TEXT 1','TEXT 2','TEXT 3','TEXT 4','TEXT 5']},{name:'SONG 2',lines:['Add lyrics here']},{name:'SONG 3',lines:['Add lyrics here']}];let vpLoadProblem='',vpBooted=false;try{let raw=isOverlayPage?null:localStorage.getItem(key),old=null;try{old=JSON.parse(raw)}catch(e){if(raw){try{localStorage.setItem(key+'-unreadable',raw)}catch(err){}vpLoadProblem='vPresenter could not read the saved playlist and settings, so it started empty. A copy of the unreadable data was kept (storage key "'+key+'-unreadable").'}}if(old&&typeof old==='object')S={...S,...old,panes:{...S.panes,...(old.panes&&typeof old.panes==='object'?old.panes:{})},style:{...S.style,...(old.style&&typeof old.style==='object'?old.style:{})}}}catch(e){}S.songs=Array.isArray(S.songs)?S.songs.filter(x=>x&&typeof x==='object').map(x=>({...x,name:String(x.name||'SONG').trim()||'SONG',lines:Array.isArray(x.lines)?x.lines.filter(l=>typeof l==='string'):[]})):[];S.song=Number.isInteger(S.song)&&S.song>=0&&S.song<S.songs.length?S.song:0;S.live=Number.isInteger(S.live)&&S.live>=0?S.live:0;S.style=cleanStyle(S.style);S.chromaGotham=!!S.chromaGotham;if(S.songs.length===3&&S.songs.every((song,i)=>JSON.stringify(song)===JSON.stringify(seededSongs[i])))S.songs=[];S.vjLoops=Array.isArray(S.vjLoops)?S.vjLoops.slice(0,50):[];let legacyVJLoops=S.vjLoops.map(loop=>({...loop})),legacyVJLoopsMigrated=false;S.liveLoop=S.vjLoops.length?(Number.isInteger(S.liveLoop)&&S.liveLoop>0&&S.liveLoop<=S.vjLoops.length?S.liveLoop:1):null;S.vjDurations=Array.isArray(S.vjDurations)&&S.vjDurations.length===3?S.vjDurations.map(x=>Math.max(1,Math.min(60000,parseInt(x,10)||300))):[300,500,1000];S.durationIndex=Math.max(0,Math.min(2,parseInt(S.durationIndex,10)||0));S.panes={playlist:220,settings:250,controls:280,stageRatio:0,monitorWidth:42,...S.panes};if(!S.panes.v20){S.panes.v20=1;S.panes.stageRatio=0;delete S.panes.stageRatio_single;delete S.panes.stageRatio_layers}if(!STYLE_MOTIONS.includes(S.style.in))S.style.in='FADE';if(!STYLE_MOTIONS.includes(S.style.out))S.style.out='FADE';S.style.reveal='FULL';if(!REVEAL_MODES.includes(S.style.revealIn))S.style.revealIn='FULL';if(!REVEAL_MODES.includes(S.style.revealOut))S.style.revealOut='FULL';if(!['STILL','ZOOM IN','ZOOM OUT'].includes(S.style.movement))S.style.movement='STILL';const clampMotionMs=(value,fallback)=>{let n=Number(value);return Number.isFinite(n)?Math.max(0,Math.min(3000,n)):fallback};S.style.inDur=clampMotionMs(S.style.inDur,300);S.style.movDur=clampMotionMs(S.style.movDur,800);S.style.outDur=clampMotionMs(S.style.outDur,300);delete S.style.lyricPreset;delete S.style.animationSpeed;if(!['FADE','CUT','FTB'].includes(S.transition))S.transition='FADE';delete S.preview;delete S.queued;delete S.loops;const queryParams=new URLSearchParams(location.search);const isOutputWindow=queryParams.get('output')==='1'||isWebOutput,isChromaWindow=isOverlayPage||queryParams.get('chroma')==='1',isVJOutput=isOutputWindow&&(queryParams.get('vj')==='1'||/^\/vjloop/.test(location.pathname));if(isOutputWindow){document.body.classList.add('output-mode');document.title=isVJOutput?'vPresenter VJ Loop Output':'vPresenter Project Output';if(isVJOutput)document.body.classList.add('vj-only-output')}if(isOverlayPage){document.documentElement.classList.add('overlay-mode');document.body.classList.add('chroma-mode','overlay-mode');if(isSubtitlePage)document.body.classList.add('subtitle-page');document.title=isSubtitlePage?'vPresenter Subtitle Output':'vPresenter Lyrics Output'}else if(isChromaWindow){document.body.classList.add('chroma-mode','chroma-window');document.title='vPresenter Chroma Output'}const outputBus=isWebOutput?vpWebBus():typeof BroadcastChannel!=='undefined'&&!isChromaWindow?new BroadcastChannel('vpresenter-13-output'):null,overlayBridge=!isOutputWindow&&!isChromaWindow&&window.vpDesktop&&window.vpDesktop.overlay||null,chromaChannel=typeof BroadcastChannel!=='undefined'&&!isOverlayPage&&!isOutputWindow?new BroadcastChannel('vpresenter-13test-chroma-output'):null,vjOutputMark=(()=>{if(isVJOutput&&outputBus){const post=outputBus.postMessage.bind(outputBus);outputBus.postMessage=m=>post(m&&typeof m==='object'?{...m,vjOnly:true}:m)}return 1})(),chromaBus=isChromaWindow?null:{postMessage(message){if(message&&message.type==='sync')message={...message,chromaColor:S.chromaColor};try{overlayBridge&&overlayBridge.publish(message)}catch(error){}try{chromaChannel&&chromaChannel.postMessage(message)}catch(error){}}};/* chromaBus: main window -> Lyrics Output (through the desktop app) and the Chroma Output window (BroadcastChannel) */let lyricChange=0,lyricsVisible=true,lyricsHiding=false,lyricTransitionPending=false,pendingLyric=null,lyricHideHoldText=null,vjChange=0,vjPendingId=null,mediaDbPromise=null,editingSong=null;
+const seededSongs=[{name:'SONG 1',lines:['TEXT 1','TEXT 2','TEXT 3','TEXT 4','TEXT 5']},{name:'SONG 2',lines:['Add lyrics here']},{name:'SONG 3',lines:['Add lyrics here']}];let vpLoadProblem='',vpBooted=false;try{let raw=isOverlayPage?null:localStorage.getItem(key),old=null;try{old=JSON.parse(raw)}catch(e){if(raw){try{localStorage.setItem(key+'-unreadable',raw)}catch(err){}vpLoadProblem='vPresenter could not read the saved playlist and settings, so it started empty. A copy of the unreadable data was kept (storage key "'+key+'-unreadable").'}}if(old&&typeof old==='object')S={...S,...old,panes:{...S.panes,...(old.panes&&typeof old.panes==='object'?old.panes:{})},style:{...S.style,...(old.style&&typeof old.style==='object'?old.style:{})}}}catch(e){}S.songs=Array.isArray(S.songs)?S.songs.filter(x=>x&&typeof x==='object').map(x=>({...x,name:String(x.name||'SONG').trim()||'SONG',lines:Array.isArray(x.lines)?x.lines.filter(l=>typeof l==='string'):[]})):[];S.song=Number.isInteger(S.song)&&S.song>=0&&S.song<S.songs.length?S.song:0;S.live=Number.isInteger(S.live)&&S.live>=0?S.live:0;S.style=cleanStyle(S.style);S.chromaGotham=!!S.chromaGotham;if(S.songs.length===3&&S.songs.every((song,i)=>JSON.stringify(song)===JSON.stringify(seededSongs[i])))S.songs=[];S.vjLoops=Array.isArray(S.vjLoops)?S.vjLoops.slice(0,50):[];let legacyVJLoops=S.vjLoops.map(loop=>({...loop})),legacyVJLoopsMigrated=false;S.liveLoop=S.vjLoops.length?(Number.isInteger(S.liveLoop)&&S.liveLoop>0&&S.liveLoop<=S.vjLoops.length?S.liveLoop:1):null;S.vjDurations=Array.isArray(S.vjDurations)&&S.vjDurations.length===3?S.vjDurations.map(x=>Math.max(1,Math.min(60000,parseInt(x,10)||300))):[300,500,1000];S.durationIndex=Math.max(0,Math.min(2,parseInt(S.durationIndex,10)||0));S.panes={playlist:220,settings:250,controls:280,stageRatio:0,monitorWidth:42,...S.panes};if(!S.panes.v20){S.panes.v20=1;S.panes.stageRatio=0;delete S.panes.stageRatio_single;delete S.panes.stageRatio_layers}if(!STYLE_MOTIONS.includes(S.style.in))S.style.in='FADE';if(!STYLE_MOTIONS.includes(S.style.out))S.style.out='FADE';S.style.reveal='FULL';if(!REVEAL_MODES.includes(S.style.revealIn))S.style.revealIn='FULL';if(!REVEAL_MODES.includes(S.style.revealOut))S.style.revealOut='FULL';if(!['STILL','ZOOM IN','ZOOM OUT'].includes(S.style.movement))S.style.movement='STILL';const clampMotionMs=(value,fallback)=>{let n=Number(value);return Number.isFinite(n)?Math.max(0,Math.min(3000,n)):fallback};S.style.inDur=clampMotionMs(S.style.inDur,300);S.style.movDur=clampMotionMs(S.style.movDur,800);S.style.outDur=clampMotionMs(S.style.outDur,300);delete S.style.lyricPreset;delete S.style.animationSpeed;if(!['FADE','CUT','FTB'].includes(S.transition))S.transition='FADE';delete S.preview;delete S.queued;delete S.loops;const queryParams=new URLSearchParams(location.search);const isOutputWindow=queryParams.get('output')==='1'||isWebOutput,isChromaWindow=isOverlayPage||queryParams.get('chroma')==='1',isVJOutput=isOutputWindow&&(queryParams.get('vj')==='1'||/^\/vjloop/.test(vpOutPath));if(isOutputWindow){document.body.classList.add('output-mode');document.title=isVJOutput?'vPresenter VJ Loop Output':'vPresenter Project Output';if(isVJOutput)document.body.classList.add('vj-only-output')}if(isOverlayPage){document.documentElement.classList.add('overlay-mode');document.body.classList.add('chroma-mode','overlay-mode');if(isSubtitlePage)document.body.classList.add('subtitle-page');document.title=isSubtitlePage?'vPresenter Subtitle Output':'vPresenter Lyrics Output'}else if(isChromaWindow){document.body.classList.add('chroma-mode','chroma-window');document.title='vPresenter Chroma Output'}const outputBus=isWebOutput?vpWebBus():typeof BroadcastChannel!=='undefined'&&!isChromaWindow?new BroadcastChannel('vpresenter-13-output'):null,overlayBridge=!isOutputWindow&&!isChromaWindow&&window.vpDesktop&&window.vpDesktop.overlay||null,chromaChannel=typeof BroadcastChannel!=='undefined'&&!isOverlayPage&&!isOutputWindow?new BroadcastChannel('vpresenter-13test-chroma-output'):null,vjOutputMark=(()=>{if(isVJOutput&&outputBus){const post=outputBus.postMessage.bind(outputBus);outputBus.postMessage=m=>post(m&&typeof m==='object'?{...m,vjOnly:true}:m)}return 1})(),chromaBus=isChromaWindow?null:{postMessage(message){if(message&&message.type==='sync')message={...message,chromaColor:S.chromaColor};try{overlayBridge&&overlayBridge.publish(message)}catch(error){}try{chromaChannel&&chromaChannel.postMessage(message)}catch(error){}}};/* chromaBus: main window -> Lyrics Output (through the desktop app) and the Chroma Output window (BroadcastChannel) */let lyricChange=0,lyricsVisible=true,lyricsHiding=false,lyricTransitionPending=false,pendingLyric=null,lyricHideHoldText=null,vjChange=0,vjPendingId=null,mediaDbPromise=null,editingSong=null;
 function mediaDB(){if(mediaDbPromise)return mediaDbPromise;mediaDbPromise=new Promise((resolve,reject)=>{let req=indexedDB.open('VPresenterMedia13',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('loops'))req.result.createObjectStore('loops')};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});return mediaDbPromise}
 function storeVJMedia(id,file){return mediaDB().then(db=>new Promise((resolve,reject)=>{let tx=db.transaction('loops','readwrite');tx.objectStore('loops').put(file,id);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)}))}
-function loadVJMedia(id){if(isWebOutput)return fetch('/media/'+encodeURIComponent(id),{cache:'no-store'}).then(r=>r.ok?r.blob():null);return mediaDB().then(db=>new Promise((resolve,reject)=>{let req=db.transaction('loops','readonly').objectStore('loops').get(id);req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>reject(req.error)}))}function deleteVJMedia(id){return mediaDB().then(db=>new Promise((resolve,reject)=>{let tx=db.transaction('loops','readwrite');tx.objectStore('loops').delete(id);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)}))}
+function loadVJMedia(id){if(isWebOutput)return fetch(vpBcBase+'/media/'+encodeURIComponent(id),{cache:'no-store'}).then(r=>r.ok?r.blob():null);return mediaDB().then(db=>new Promise((resolve,reject)=>{let req=db.transaction('loops','readonly').objectStore('loops').get(id);req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>reject(req.error)}))}function deleteVJMedia(id){return mediaDB().then(db=>new Promise((resolve,reject)=>{let tx=db.transaction('loops','readwrite');tx.objectStore('loops').delete(id);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)}))}
 
 function activeVJLayer(){let videos=all('.vj-output'),active=videos.find(v=>v.dataset.active==='true')||videos[0],pending=vjPendingId&&videos.find(v=>v.dataset.loopId===vjPendingId);return pending&&Number(getComputedStyle(pending).opacity)>Number(getComputedStyle(active).opacity)?pending:active}function activeVJId(){return activeVJLayer()?.dataset.loopId||null}function persistSongSettings(){let current=song();if(!current)return;let wanted=outputConnected&&!isOutputWindow?S.vjLoops[S.liveLoop-1]?.id||null:vjPendingId||activeVJId(),index=wanted?S.vjLoops.findIndex(loop=>loop.id===wanted):-1;current.settings={style:{...S.style},liveLoop:index>=0?index+1:null,liveLoopId:wanted,transition:S.transition,durationIndex:S.durationIndex,vjDurations:S.vjDurations.slice(),vjLoops:S.vjLoops.map(loop=>({...loop}))}}function defaultSongSettings(){return{style:{...DEFAULT_STYLE},liveLoop:null,liveLoopId:null,transition:'FADE',durationIndex:0,vjDurations:[300,500,1000],vjLoops:[]}}function stopVJPlayback(){vjChange++;vjPendingId=null;all('.vj-output').forEach((video,i)=>{video.getAnimations().forEach(a=>a.cancel());video.pause();let url=video.dataset.objectUrl||'';video.removeAttribute('src');video.load();delete video.dataset.objectUrl;delete video.dataset.loopId;if(url)URL.revokeObjectURL(url);video.style.opacity=i===0?'1':'0';video.style.filter='';video.dataset.active=i===0?'true':'false'});S.liveLoop=null}function suspendVJPlayback(){vjChange++;vjPendingId=null;all('.vj-output').forEach((video,i)=>{video.getAnimations().forEach(a=>a.cancel());video.pause();let url=video.dataset.objectUrl||'';video.removeAttribute('src');video.load();delete video.dataset.objectUrl;delete video.dataset.loopId;if(url)URL.revokeObjectURL(url);video.style.opacity=i===0?'1':'0';video.style.filter='';video.dataset.active=i===0?'true':'false'})}function restoreSongSettings(index){let item=S.songs[index];if(!item)return;let wasLegacy=!Array.isArray(item.settings?.vjLoops);if(!item.settings)item.settings={style:{...S.style},liveLoop:S.liveLoop,liveLoopId:S.vjLoops[S.liveLoop-1]?.id||activeVJId(),transition:S.transition,durationIndex:S.durationIndex};let settings=item.settings;if(wasLegacy){settings.vjLoops=index===S.song&&!legacyVJLoopsMigrated?legacyVJLoops.map(loop=>({...loop})):[];legacyVJLoopsMigrated=true}S.vjLoops=Array.isArray(settings.vjLoops)?settings.vjLoops.slice(0,50):[];let legacy=Number.isInteger(settings.liveLoop)?S.vjLoops[settings.liveLoop-1]?.id:null,loopId=Object.prototype.hasOwnProperty.call(settings,'liveLoopId')?settings.liveLoopId:legacy;S.style=cleanStyle(settings.style);S.liveLoop=loopId?S.vjLoops.findIndex(loop=>loop.id===loopId)+1:null;if(S.liveLoop===0)S.liveLoop=null;S.transition=['FADE','CUT','FTB'].includes(settings.transition)?settings.transition:'FADE';S.durationIndex=Math.max(0,Math.min(2,Number(settings.durationIndex)||0));if(Array.isArray(settings.vjDurations)&&settings.vjDurations.length===3)S.vjDurations=settings.vjDurations.map(value=>Math.max(1,Math.min(60000,parseInt(value,10)||300)));renderDurations();if(S.liveLoop)changeVJLoop(S.liveLoop,true);else stopVJPlayback();applyStyle()}$('#centerLyricPosition').onclick=()=>{S.style.x=0;S.style.y=0;applyLyricPosition();save()};[['lyricX','x',-40,40],['lyricY','y',-40,40],['lyricSize','size',50,200]].forEach(([id,prop,min,max])=>{let slider=$('#'+id);slider.oninput=event=>{S.style[prop]=Math.max(min,Math.min(max,Number(event.target.value)||0));applyLyricPosition();publishOutput();save()};slider.addEventListener('pointerdown',()=>document.body.classList.add('lyric-position-adjusting'));window.addEventListener('pointerup',()=>document.body.classList.remove('lyric-position-adjusting'));slider.addEventListener('pointercancel',()=>document.body.classList.remove('lyric-position-adjusting'));slider.addEventListener('keydown',()=>document.body.classList.add('lyric-position-adjusting'));slider.addEventListener('keyup',()=>document.body.classList.remove('lyric-position-adjusting'));slider.addEventListener('blur',()=>document.body.classList.remove('lyric-position-adjusting'))});
 function save(){persistSongSettings();if(!isChromaWindow)localStorage.setItem(key,JSON.stringify(S));publishOutput()}function msg(t){$('#toast').textContent=t;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),2000)}function song(){return S.songs[S.song]||null}
@@ -1172,8 +1193,8 @@ receiveOutput=function(message){if(isChromaWindow){receiveChromaMessage(message)
    restores it. The service worker lets OBS load this page later while vPresenter is still closed. */
 if(isOverlayPage){let text=$('#outputText'),source=null,lostTimer=0;lyricsVisible=false;lyricsHiding=false;lyricTransitionPending=false;if(text)text.style.opacity='0';
  const found=()=>{clearTimeout(lostTimer);lostTimer=0},lost=()=>{if(lostTimer)return;lostTimer=setTimeout(()=>{lostTimer=0;receiveChromaMessage({type:'sync',text:$('#outputText').textContent,visible:false})},1500)};
- const connectOverlay=()=>{source=new EventSource('/overlay/events'+(isSubtitlePage?'?kind=subtitle':''));source.onopen=found;source.onmessage=e=>{found();let message;try{message=JSON.parse(e.data)}catch(error){return}receiveChromaMessage(message)};source.onerror=()=>{lost();if(source.readyState===2){source.close();setTimeout(connectOverlay,2000)}}};
- connectOverlay();if(window.isSecureContext&&'serviceWorker' in navigator)navigator.serviceWorker.register('/overlay-sw.js').catch(()=>{})}
+ const connectOverlay=()=>{if(vpBcBase){vpBcPoll('overlay',isSubtitlePage?'subtitle':'lyrics',m=>{found();receiveChromaMessage(m)},found,lost);return}source=new EventSource('/overlay/events'+(isSubtitlePage?'?kind=subtitle':''));source.onopen=found;source.onmessage=e=>{found();let message;try{message=JSON.parse(e.data)}catch(error){return}receiveChromaMessage(message)};source.onerror=()=>{lost();if(source.readyState===2){source.close();setTimeout(connectOverlay,2000)}}};
+ connectOverlay();if(!vpBcBase&&window.isSecureContext&&'serviceWorker' in navigator)navigator.serviceWorker.register('/overlay-sw.js').catch(()=>{})}
 /* Main window: OVERLAY OUTPUT button, status and setup panel. While an overlay is connected the snapshot is re-sent
    every 300 ms (the overlay catches up after a transition, also after this window restarts). */
 let overlayStatus=null,overlayWatchTimer=0,overlayModal=null;
@@ -2321,6 +2342,27 @@ html[data-theme-light="1"] [data-vpc-prog]::after{color:#0b7a46}
 /* 2.0.1: Alpha output checkbox of the web outputs */
 .vp20-alpha{display:block;margin-top:8px}
 .vp20-alpha span{color:var(--muted,#9aabbd);font-weight:400}
+/* 2.0.9 Broadcast Link: its option in the output dialogs (broadcast.js) */
+.vp-bc{margin:4px 0 2px}
+.vp-bc-on{display:block;margin-top:8px}
+.vp-bc-on span{color:var(--muted,#9aabbd);font-weight:400}
+.vp-bc-body{margin:2px 0 6px 26px}
+.vp-bc .ov-state{margin:4px 0 6px}
+.vp-bc .ov-url-row{display:flex;align-items:center;gap:6px;margin:5px 0}
+.vp-bc .ov-url-row input{flex:1 1 auto;min-width:0}
+.vp-bc-k{flex:0 0 64px;font:700 10px system-ui,sans-serif;letter-spacing:.08em;opacity:.75}
+.vp-bc-note,.vp-bc-how,.vp-bc-err{margin:6px 0;font-size:11.5px;line-height:1.45;color:var(--k162)}
+.vp-bc-acts{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.vp-bc-acts .action{height:28px;padding:0 10px;font-size:11px}
+.vp-bc-acts .action.on{box-shadow:inset 0 0 0 1px #58a7ff}
+.vp-bc-own{border-top:1px solid var(--k159);margin-top:8px;padding-top:4px}
+.vp-bc-f{display:flex;align-items:center;gap:6px;margin:5px 0}
+.vp-bc-f span{flex:0 0 64px;font:700 10px system-ui,sans-serif;letter-spacing:.08em;opacity:.75}
+.vp-bc-f input{flex:1 1 auto;min-width:0;height:30px;border:1px solid var(--k159);border-radius:5px;background:var(--k165);color:var(--k166);padding:0 9px;font:600 12px/1 ui-monospace,Consolas,monospace}
+.vp-bc-f input:focus{outline:1px solid #58a7ff;outline-offset:0}
+.vp-bc-err{color:#ff6b6b!important;font-weight:700}
+.vp-bc-svc{font-family:ui-monospace,Consolas,monospace}
+html[data-theme-light="1"] .vp-bc-acts .action.on{box-shadow:inset 0 0 0 2px var(--lt-fill-line,#1d6fd6)}
 /* ===== 2.0 FILE MANAGER (files.js): a row under the playlist and Lyrics Settings; .main spans every row ===== */
 #vpFiles,#vpFilesSplit{display:none}
 html.vpf-on .app{grid-template-rows:38px minmax(0,1fr) 6px var(--vpf-h,50vh)}
@@ -4129,7 +4171,7 @@ onmessage=async e=>{let m=e.data||{};if(m.stop){stop();return}if(m.tick){if(run)
   const get=async()=>{if(b<=head.length)return head.slice(a,b).buffer;let k=keep.get(url);if(k)return k.slice(a,b);let r=await fetch(url,{cache:'no-store',headers:{Range:'bytes='+a+'-'+(b-1)}});return r.arrayBuffer()};
   return{size:Math.max(0,b-a),arrayBuffer:get,text:async()=>new TextDecoder().decode(await get())}}}}
  if(web&&typeof loadVJMedia==='function'){const whole=loadVJMedia;
-  window.loadVJMedia=async function(id){const url=new URL('/media/'+encodeURIComponent(id),location.href).href;let k=keep.get(url),size=0,head;
+  window.loadVJMedia=async function(id){const url=new URL((typeof vpBcBase!=='undefined'?vpBcBase:'')+'/media/'+encodeURIComponent(id),location.href).href;let k=keep.get(url),size=0,head;
    if(k){size=k.byteLength;head=new Uint8Array(k.slice(0,Math.min(65536,size)))}
    else{let r=await fetch(url,{cache:'no-store',headers:{Range:'bytes=0-65535'}});if(!r.ok)return null;let ab=await r.arrayBuffer();
     if(r.status!==206)return new Blob([ab],{type:r.headers.get('Content-Type')||''});
@@ -5052,6 +5094,81 @@ window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'proj
   m.querySelector('#vp20WebAlpha').onchange=e=>{if(typeof vfxAlphaSet==='function')vfxAlphaSet(vp20WebKind,e.target.checked);msg((vp20WebKind==='vjloop'?'VJ Loop Output':'Project Output')+' in a browser: alpha output '+(e.target.checked?'on':'off'))};
   m.querySelector('#vp20WebLan').onchange=e=>{let O=window.vpDesktop?.overlay;if(!O)return;let c=e.target;c.disabled=true;O.setLan(c.checked).then(s=>{c.disabled=false;applyOverlayStatus(s);vp20Web=s;vp20WebPaint()},()=>{c.disabled=false})}}
  vp20WebPaint();vp20WebModal.classList.add('open');window.vpDesktop?.overlay?.status().then(s=>{vp20Web=s;vp20WebPaint()},()=>{})};
+/* ===== 2.0.9 BROADCAST LINK: Lyrics Output, Subtitle Output and Project / VJ Loop Output in a web browser, from
+   anywhere over the internet (no shared Wi-Fi). One option under "Allow other computers" in each of their dialogs
+   (OVERLAY OUTPUT, SUBTITLE OUTPUT, PROJECT / VJ LOOP OUTPUT · WEB BROWSER); it is one link for all of them, so turning
+   it on in one dialog turns it on in all, and each dialog shows its own output's address. The desktop shell runs the
+   tunnel (electron/broadcast.cjs); its state is overlayStatus.broadcast (overlay-server.cjs adds links and viewers).
+   The block goes into each dialog when it is painted (wrappers on renderOverlayStatus, vpSubPaint, vp20WebPaint).
+   OWN DOMAIN… keeps a tunnel of the user's own Cloudflare account (hostname + token) for a link that stays the same. ===== */
+(function(){
+ const B=()=>window.vpDesktop&&window.vpDesktop.broadcast;
+ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+ const st=()=>typeof overlayStatus!=='undefined'&&overlayStatus?overlayStatus:null;
+ let busy=false,ownOpen=false;
+ function html(){return '<div class="vp-bc">'+
+  '<label class="ov-lan vp-bc-on"><input type="checkbox" data-bc-on> Broadcast Link <span>— works from anywhere over the internet</span></label>'+
+  '<div class="vp-bc-body" hidden><div class="ov-state vp-bc-state"></div><div class="vp-bc-links"></div><div class="vp-bc-note"></div>'+
+  '<div class="vp-bc-acts"><button type="button" class="action" data-bc-new title="Make a new link. The old link stops working.">NEW LINK</button>'+
+  '<button type="button" class="action" data-bc-ownbtn title="A link that stays the same, through your own Cloudflare account">OWN DOMAIN…</button></div>'+
+  '<div class="vp-bc-own" hidden><div class="vp-bc-how">A link that stays the same, through your own Cloudflare account: <b>Zero Trust › Networks › Tunnels</b>, create a tunnel, '+
+  'add a public hostname with service <b>HTTP</b> <b class="vp-bc-svc">localhost:7360</b>, and paste its token here.</div>'+
+  '<div class="vp-bc-f"><span>HOSTNAME</span><input data-bc-host spellcheck="false" placeholder="live.yourchurch.org" aria-label="Public hostname"></div>'+
+  '<div class="vp-bc-f"><span>TOKEN</span><input data-bc-token type="password" spellcheck="false" autocomplete="off" placeholder="Paste the tunnel token" aria-label="Tunnel token"></div>'+
+  '<label class="ov-lan"><input type="checkbox" data-bc-use> Use my own domain</label><div class="vp-bc-err" hidden></div>'+
+  '<div class="vp-bc-acts"><button type="button" class="action" data-bc-save>SAVE</button><button type="button" class="action" data-bc-forget>FORGET</button></div></div>'+
+  '</div></div>'}
+ // which addresses a dialog shows: [label, links key, viewers key]
+ function rowsFor(m){if(m.id==='subtitleModal')return[['SUBTITLE','subtitle','subtitle'],['vMIX DATA','json']];
+  if(m.id==='vp20WebModal')return typeof vp20WebKind!=='undefined'&&vp20WebKind==='vjloop'?[['','vjloop','vjloop']]:[['','project','project']];
+  return[['','overlay','lyrics']]}
+ function wire(box){
+  const on=box.querySelector('[data-bc-on]');
+  on.onchange=()=>{let b=B();if(!b||busy)return;busy=true;on.disabled=true;b.set(on.checked).then(s=>{busy=false;on.disabled=false;
+   if(s&&s.state==='error'&&s.error)msg(s.error)},()=>{busy=false;on.disabled=false})};
+  box.querySelector('[data-bc-new]').onclick=async()=>{let b=B();if(!b)return;
+   let s=st()&&st().broadcast,w=s&&s.viewers?Object.values(s.viewers).reduce((a,n)=>a+n,0):0;
+   if(!await vpConfirm('Make a new link?','The link you gave out stops working'+(w?' ('+w+(w===1?' page is':' pages are')+' watching it now)':'')+'. Everyone needs the new link.','NEW LINK'))return;
+   b.newLink().then(()=>msg('New Broadcast Link made. Copy it again.'),()=>{})};
+  box.querySelector('[data-bc-ownbtn]').onclick=()=>{ownOpen=!ownOpen;paintAll()};
+  const own=box.querySelector('.vp-bc-own'),err=own.querySelector('.vp-bc-err');
+  const tell=t=>{err.hidden=!t;err.textContent=t||''};
+  own.querySelector('[data-bc-save]').onclick=()=>{let b=B();if(!b)return;
+   b.own({use:own.querySelector('[data-bc-use]').checked,host:own.querySelector('[data-bc-host]').value,token:own.querySelector('[data-bc-token]').value}).then(s=>{
+    if(s&&s.problem){tell(s.problem);return}tell('');own.querySelector('[data-bc-token]').value='';msg(s&&s.own&&s.own.use?'Own domain saved: '+s.own.host:'Own domain saved (not in use).')},()=>{})};
+  own.querySelector('[data-bc-forget]').onclick=async()=>{let b=B();if(!b)return;
+   if(!await vpConfirm('Forget your own domain?','The hostname and the token are removed from vPresenter. Broadcast Link goes back to quick links from Cloudflare.','FORGET'))return;
+   b.own({clear:true}).then(()=>{tell('');own.querySelector('[data-bc-token]').value='';own.querySelector('[data-bc-host]').value='';msg('Own domain forgotten.')},()=>{})}}
+ function paint(m){if(!m)return;let anchor=m.querySelector('.ov-lan-urls');if(!anchor)return;
+  let box=m.querySelector('.vp-bc');if(!box){anchor.insertAdjacentHTML('afterend',html());box=m.querySelector('.vp-bc');wire(box)}
+  let s=st(),b=s&&s.broadcast,ok=!!B()&&!!b;box.hidden=!ok;if(!ok)return;
+  let on=box.querySelector('[data-bc-on]');if(!busy){on.checked=!!b.on;on.disabled=!b.available}
+  box.querySelector('.vp-bc-on span').textContent=b.available?'— works from anywhere over the internet':'— the tunnel program is missing from this copy of vPresenter';
+  let body=box.querySelector('.vp-bc-body');body.hidden=!b.on&&b.state!=='error'&&!ownOpen;
+  let rows=rowsFor(m),stEl=box.querySelector('.vp-bc-state'),view=rows[0][2],n=(b.viewers&&b.viewers[view])||0,own=b.mode==='own';
+  if(!b.on&&b.state!=='error'){stEl.className='ov-state vp-bc-state';stEl.textContent='○ Off'}
+  else if(b.state==='live'){stEl.className='ov-state vp-bc-state ok';stEl.textContent='● Live'+(n?' · '+n+' watching':' · no one watching yet')+(b.test?' (test stand-in)':'')}
+  else if(b.state==='error'){stEl.className='ov-state vp-bc-state bad';stEl.textContent='✕ '+(b.error||'The link stopped.')}
+  else{stEl.className='ov-state vp-bc-state';stEl.textContent='○ Making the link'+(own?' on '+b.own.host:' with Cloudflare')+'… (a few seconds)'}
+  let links=box.querySelector('.vp-bc-links'),L=b.links||{},sig=rows.map(r=>L[r[1]]||'').join('|')+'|'+rows.length;
+  if(links.dataset.sig!==sig){links.dataset.sig=sig;links.innerHTML=b.base?rows.map(([label,k])=>'<div class="ov-url-row">'+(label?'<span class="vp-bc-k">'+label+'</span>':'')+
+   '<input readonly value="'+esc(L[k])+'" aria-label="'+(label||'Broadcast')+' link"><button class="action" type="button" data-copy="'+esc(L[k])+'">COPY</button></div>').join(''):''}
+  let note=box.querySelector('.vp-bc-note');note.hidden=!b.base;
+  note.textContent=own?'Your own domain: the link stays the same. Anyone with the link can watch.'
+   :'Quick link from Cloudflare: a new address each time it is turned on. Anyone with the link can watch.';
+  note.title=own?'':'Free and without sign-up, but Cloudflare gives no uptime guarantee for quick links. OWN DOMAIN… keeps one link that stays the same.';
+  box.querySelector('[data-bc-new]').hidden=!b.base;
+  let ownBox=box.querySelector('.vp-bc-own');ownBox.hidden=!ownOpen;box.querySelector('[data-bc-ownbtn]').classList.toggle('on',ownOpen);
+  box.querySelector('.vp-bc-svc').textContent='localhost:'+(b.port||7360);
+  if(ownOpen&&!ownBox.contains(document.activeElement)){let h=ownBox.querySelector('[data-bc-host]');if(!h.value)h.value=b.own.host||'';ownBox.querySelector('[data-bc-use]').checked=!!b.own.use;
+   ownBox.querySelector('[data-bc-token]').placeholder=b.own.token?'Saved (encrypted). Paste a new token to replace it':'Paste the tunnel token'}}
+ function paintAll(){try{paint(typeof overlayModal!=='undefined'?overlayModal:null)}catch(e){console.error(e)}
+  try{paint(typeof vpSubModal!=='undefined'?vpSubModal:null)}catch(e){console.error(e)}
+  try{paint(typeof vp20WebModal!=='undefined'?vp20WebModal:null)}catch(e){console.error(e)}}
+ window.vpBroadcast={paint:paintAll,state:()=>{let s=st();return s&&s.broadcast||null},set:on=>B()?B().set(on===true):Promise.resolve(null),newLink:()=>B()?B().newLink():Promise.resolve(null),own:c=>B()?B().own(c):Promise.resolve(null)};
+ for(const name of ['renderOverlayStatus','vpSubPaint','vp20WebPaint']){let f=window[name];if(typeof f!=='function')continue;
+  window[name]=function(){let r=f.apply(this,arguments);paintAll();return r}}
+})();
 /* ===== 2.0 FILE MANAGER: under the playlist and Lyrics Settings (desktop app, windows wider than 1100 px).
    DESKTOP starts on This PC: the Desktop folder, then every drive (C:, D:, and any SSD, hard disk, USB stick or SD card,
    which shows up by itself when plugged in); it keeps up with what is shown (watched folders, drives checked every 2 s).

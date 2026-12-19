@@ -1,8 +1,9 @@
-const { app, BrowserWindow, dialog, ipcMain, clipboard, shell, screen } = require("electron");
+const { app, BrowserWindow, dialog, ipcMain, clipboard, shell, screen, safeStorage } = require("electron");
 const path = require("node:path");
 const os = require("node:os");
 const { execFile, spawn } = require("node:child_process");
 const { createOverlayServer } = require("./overlay-server.cjs");
+const { createBroadcast } = require("./broadcast.cjs");
 const { createCodec } = require("./vpcodec.cjs");
 const { createFiles } = require("./files.cjs");
 // vPresenter's own folder for files it makes (playlist folders, the OBS text file, VPCodec's spare folder):
@@ -45,6 +46,7 @@ let overlayStarting = null; // Lyrics Output's start (its port goes to the splas
 let mainWindow;
 let allowMainClose = false;
 let overlay = null;
+let broadcast = null; // 2.0.9 Broadcast Link (electron/broadcast.cjs)
 // The open Project Output window, for the operator's preview (a live copy of it on the main window's stage).
 let outputWindow = null;
 // VPCodec's own window (2.0, electron/vpcodec.cjs); set up when the app is ready.
@@ -289,6 +291,8 @@ function winState() {
 function closeCost() {
   const windowOpen = outputWindowsOpen();
   const overlays = overlay ? overlay.clientCount() + overlay.webCount() : 0;
+  const bc = overlay ? overlay.status().broadcast : null;
+  const watching = bc && bc.viewers ? Object.values(bc.viewers).reduce((a, n) => a + n, 0) : 0;
   const converting = codec ? codec.busy() : 0;
   const remotes = control ? control.connected() : 0;
   if (!windowOpen && !overlays && !converting && !remotes) return null;
@@ -296,7 +300,8 @@ function closeCost() {
   if (remotes) detail.push("Wireless Control: " + remotes + " device" + (remotes === 1 ? " is" : "s are") + " connected and will be disconnected.");
   if (converting) detail.push("VPCodec is still converting a video; closing stops it and removes the unfinished file.");
   if (windowOpen) detail.push("Closing vPresenter also closes its output windows (Project Output, VJ Loop Output, Chroma Output), and the screen will go dark.");
-  if (overlays) detail.push("Browser sources in OBS / vMix (" + overlays + " connected: Lyrics, Subtitle, Project or VJ Loop Output) will stop showing.");
+  if (overlays - watching > 0) detail.push("Browser sources in OBS / vMix (" + (overlays - watching) + " connected: Lyrics, Subtitle, Project or VJ Loop Output) will stop showing.");
+  if (watching) detail.push("Broadcast Link: " + watching + (watching === 1 ? " page is" : " pages are") + " watching over the internet and will stop showing.");
   const message = windowOpen ? "An output window is still open." : overlays ? "A browser source is still connected." : converting ? "VPCodec is still converting." : "Devices are connected through Wireless Control.";
   return { message, detail };
 }
@@ -487,7 +492,23 @@ if (isPrimaryInstance) {
       },
       readMedia: (id, start, end) => askMainWindow("vp:web-media", { id, start, end })
     });
+    // 2.0.9 Broadcast Link: the same outputs over the internet through a Cloudflare Tunnel (electron/broadcast.cjs).
+    // Test switches: --vp-broadcast-test (no tunnel: the link is a local stand-in), --vp-broadcast-port=N (7360 by default).
+    broadcast = createBroadcast({
+      overlay,
+      settingsFile: path.join(app.getPath("userData"), "broadcast.json"),
+      configFile: path.join(app.getPath("userData"), "broadcast-cloudflared.yml"),
+      binary: app.isPackaged ? path.join(process.resourcesPath, "cloudflared", "cloudflared.exe") : path.join(__dirname, "..", "vendor", "cloudflared", "cloudflared.exe"),
+      port: Number(app.commandLine.getSwitchValue("vp-broadcast-port")) || 0,
+      test: app.commandLine.hasSwitch("vp-broadcast-test"),
+      safeStorage
+    });
     const fromMainWindow = event => mainWindow && !mainWindow.isDestroyed() && event.sender === mainWindow.webContents;
+    ipcMain.handle("broadcast:set", (event, on) => !fromMainWindow(event) ? broadcast.info() : on === true ? broadcast.start() : broadcast.stop());
+    ipcMain.handle("broadcast:new-link", event => fromMainWindow(event) ? broadcast.newLink() : broadcast.info());
+    ipcMain.handle("broadcast:own", (event, cfg) => fromMainWindow(event) && cfg && typeof cfg === "object"
+      ? broadcast.setOwn({ use: cfg.use === true, host: String(cfg.host || "").slice(0, 260), token: String(cfg.token || "").slice(0, 4000), clear: cfg.clear === true })
+      : broadcast.info());
     ipcMain.on("overlay:publish", (event, message) => { if (fromMainWindow(event)) overlay.publish(message); });
     ipcMain.on("web:publish", (event, message) => { if (fromMainWindow(event)) overlay.publishOutput(message); });
     ipcMain.on("vp:answer", (event, id, value) => {
@@ -543,6 +564,7 @@ if (isPrimaryInstance) {
       } catch (error) { return null; }
     });
     overlayStarting = overlay.start();
+    broadcast.boot().catch(() => {});
 
     // VPCodec (2.0) in its own window, and files the main window reads (converted loops, the file manager).
     codec = createCodec({
@@ -613,7 +635,7 @@ if (isPrimaryInstance) {
   });
 }
 
-app.on("will-quit", () => { stopGpuReader(); if (overlay) overlay.close(); if (control) control.close(); if (codec) codec.stopAll(); if (files) files.stop(); });
+app.on("will-quit", () => { stopGpuReader(); if (broadcast) broadcast.close(); if (overlay) overlay.close(); if (control) control.close(); if (codec) codec.stopAll(); if (files) files.stop(); });
 
 app.on("window-all-closed", () => {
   if (process.platform !== "darwin") app.quit();

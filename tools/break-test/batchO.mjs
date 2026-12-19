@@ -17,7 +17,7 @@ const M = `(()=>{let t=$('#outputText');return {op:Number(getComputedStyle(t).op
 let app = null;
 const setup = m => m.ev(fs.readFileSync(DIR + '/setup.js', 'utf8'));
 async function launch() {
-  app = spawn(exe, ['-r', path.join(DIR, 'second-screen.cjs'), REPO, `--remote-debugging-port=${CDP}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OPORT}`], { stdio: 'ignore' });
+  app = spawn(exe, ['-r', path.join(DIR, 'second-screen.cjs'), REPO, `--remote-debugging-port=${CDP}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OPORT}`, '--vp-broadcast-test', '--vp-broadcast-port=7482'], { stdio: 'ignore' });
   for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${CDP}/json`); break; } catch { await sleep(500); } }
   await sleep(2500);
   const m = await connect(isMain, CDP);

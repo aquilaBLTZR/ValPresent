@@ -1,0 +1,142 @@
+// Batch R (2.0.9): Broadcast Link. The option under "Allow other computers" in the Lyrics Output, Subtitle Output and
+// Project / VJ Loop Output · web browser dialogs; one link for all; the four pages and the vMix data over the link
+// (loaded in headless Edge, as OBS would), counted as connected; a lyric change and Alpha output reach them; wrong keys
+// and the old link after NEW LINK get nothing; off stops the link; the own-domain form checks what is typed.
+// run.mjs starts the app with --vp-broadcast-test: the link is a stand-in on this computer, never a real tunnel.
+// Song text from the bundled library; the loop is a test video made in the page.
+import fs from 'fs'; import path from 'path';
+import { connect, isMain, isOut, isVJ, sleep, rec, saveResults, targets, DIR } from './bt.mjs';
+import { startBrowser } from './overlay.mjs';
+const J = JSON.stringify;
+let m = await connect(isMain);
+const ev = s => m.ev(s);
+const closeWins = async match => { for (const t of (await targets()).filter(t => t.type === 'page' && match(t.url))) { const c = await connect(u => u === t.url); await c.ev('setTimeout(()=>window.close(),20);1'); c.close(); } };
+await closeWins(isOut); await closeWins(isVJ);
+await ev(fs.readFileSync(DIR + '/setup.js', 'utf8')); await ev(fs.readFileSync(DIR + '/mkvid.js', 'utf8'));
+await ev(`vpkClose&&vpkClose(true);if(vpPlaylistManager.isOpen())vpPlaylistManager.close();vpWalkthrough.stop();1`);
+await ev(`vlibAdd('R Broadcast',true)`); await sleep(500);
+await ev(`__bt.load(['LAHAT NG BAGAY'])`); await sleep(300);
+await ev(`__addLoop('R Blue.mp4','#1d4ed8')`);
+await ev(`if(!lyricsVisible)showLyrics();showLyric(1);changeVJLoop(1);document.activeElement?.blur?.();1`); await sleep(800);
+const bc = async () => JSON.parse(await ev(`JSON.stringify(overlayStatus&&overlayStatus.broadcast)`));
+const closeDialogs = () => ev(`['overlayModal','subtitleModal','vp20WebModal'].forEach(id=>document.getElementById(id)?.classList.remove('open'));1`);
+const until = async (fn, ms = 6000) => { const t = Date.now(); let v; while (Date.now() - t < ms) { v = await fn(); if (v) return v; await sleep(200); } return v; };
+let b = null;
+
+// R1 off at start; the option in the Lyrics Output dialog turns it on; the other dialogs follow, each with its own address
+{ const first = await bc();
+  await ev(`openOverlaySetup();1`); await sleep(300);
+  await m.clickSel('#overlayModal [data-bc-on]');
+  b = await until(async () => { const s = await bc(); return s && s.state === 'live' && s.base ? s : null; });
+  const lyr = await ev(`J=JSON.stringify,J([overlayModal.querySelector('[data-bc-on]').checked,overlayModal.querySelector('.vp-bc-links input')?.value||''])`);
+  await closeDialogs(); await ev(`vpOpenSubtitleOutput();1`); await sleep(500);
+  const sub = await ev(`J=JSON.stringify,J([vpSubModal.querySelector('[data-bc-on]').checked,[...vpSubModal.querySelectorAll('.vp-bc-links input')].map(i=>i.value)])`);
+  await closeDialogs(); await ev(`vpOpenWebOutput('vjloop');1`); await sleep(500);
+  const web = await ev(`J=JSON.stringify,J([vp20WebModal.querySelector('[data-bc-on]').checked,vp20WebModal.querySelector('.vp-bc-links input')?.value||''])`);
+  await closeDialogs();
+  const base = b && b.base || '';
+  rec('R1', 'Broadcast Link is off at start; its option in Lyrics Output turns it on, and Subtitle Output / VJ Loop Output show it on with their own addresses',
+    first && first.on === false && first.state === 'off' && first.test === true && /^http:\/\/127\.0\.0\.1:\d+\/[a-z0-9]{20}$/.test(base) &&
+    J(JSON.parse(lyr)) === J([true, base + '/overlay']) && J(JSON.parse(sub)) === J([true, [base + '/subtitle', base + '/data/lyrics.json']]) && J(JSON.parse(web)) === J([true, base + '/vjloop']),
+    J({ first: first && first.state, base, lyr, sub, web }));
+}
+const base = b && b.base || 'http://127.0.0.1:1/none';
+const origin = base.replace(/\/[a-z0-9]{20}$/, '');
+
+// R2 only the link's key opens anything
+{ const codes = [];
+  for (const u of [origin + '/overlay', origin + '/aaaaaaaaaaaaaaaaaaaa/overlay', origin + '/', base + '/overlay-sw.js', base + '/overlay', base + '/data/lyrics.txt']) {
+    try { codes.push((await fetch(u)).status); } catch { codes.push('x'); } }
+  rec('R2', 'Without the key (or with another) the link answers 404; with it the page and the vMix data open (no service worker)', J(codes) === J([404, 404, 404, 404, 200, 200]), J(codes)); }
+
+// R3 the four pages over the link in headless Edge: lyric, subtitle look, loop, VJ loop only; counted as connected
+let br = null, pages = {};
+const PG = `JSON.stringify((()=>{let t=document.querySelector('#outputText'),v=[...document.querySelectorAll('.vj-output')].find(x=>x.dataset.active==='true');return{text:t.textContent,op:Number(getComputedStyle(t).opacity),font:getComputedStyle(t).fontFamily,bg:getComputedStyle(document.body).backgroundColor,vjOnly:document.body.classList.contains('vj-only-output'),alpha:document.documentElement.classList.contains('vp-alpha'),loop:v?.dataset.loopId||'',ready:v?v.readyState:-1,base:typeof vpBcBase!=='undefined'?vpBcBase:null}})())`;
+try {
+  br = await startBrowser({ cdpPort: 9349, profile: path.join(DIR, 'results', '.r-web'), width: 960, height: 540 });
+  for (const k of ['overlay', 'subtitle', 'project', 'vjloop']) pages[k] = await br.openWindow(base + '/' + k);
+  await sleep(4500);
+  const want = await ev(`J=JSON.stringify,J({line:formatOutputLyric(song().lines[S.live]),loop:S.vjLoops[0].id})`), w = JSON.parse(want);
+  const got = {}; for (const k in pages) got[k] = JSON.parse(await pages[k].ev(PG));
+  const s = await bc(), st = JSON.parse(await ev(`J=JSON.stringify,J({c:overlayStatus.clients,l:overlayStatus.lyricsClients,s:overlayStatus.subtitleClients,p:overlayStatus.projectClients,v:overlayStatus.vjloopClients})`));
+  rec('R3', 'Over the link: Lyrics Output shows the lyric, Subtitle Output in its subtitle look, Project Output the lyric and the loop, VJ Loop Output the loop only; all counted as connected',
+    got.overlay.text === w.line && got.overlay.op > 0.9 && got.overlay.bg === 'rgba(0, 0, 0, 0)' && /^\/[a-z0-9]{20}$/.test(got.overlay.base) &&
+    got.subtitle.text === w.line && /Arial/.test(got.subtitle.font) &&
+    got.project.text === w.line && got.project.loop === w.loop && got.project.ready >= 2 &&
+    got.vjloop.vjOnly && got.vjloop.loop === w.loop && got.vjloop.ready >= 2 &&
+    J(s.viewers) === J({ lyrics: 1, subtitle: 1, project: 1, vjloop: 1 }) && st.l >= 1 && st.s >= 1 && st.p >= 1 && st.v >= 1,
+    J({ want: w, got, viewers: s.viewers, st }));
+} catch (e) { rec('R3', 'The pages over the link', false, String(e && e.message || e)); }
+
+// R4 a lyric change reaches the link's pages
+try {
+  const prev = await ev(`formatOutputLyric(song().lines[S.live])`);
+  // a line whose text differs from the one on screen
+  await ev(`(()=>{let L=song().lines,cur=formatOutputLyric(L[S.live]);let j=L.findIndex((l,i)=>i>S.live&&formatOutputLyric(l)&&formatOutputLyric(l)!==cur);showLyric(j<0?0:j);return 1})()`);
+  const t0 = Date.now();
+  const line = await until(async () => { const l = await ev(`formatOutputLyric(song().lines[S.live])`); return l !== prev ? l : null; }, 3000);
+  const ok = line && await until(async () => JSON.parse(await pages.overlay.ev(PG)).text === line && JSON.parse(await pages.project.ev(PG)).text === line, 5000);
+  rec('R4', 'A new lyric reaches Lyrics Output and Project Output over the link', !!ok, `"${prev}" -> "${line}" after ${Date.now() - t0} ms`);
+} catch (e) { rec('R4', 'A new lyric over the link', false, String(e && e.message || e)); }
+
+// R5 Alpha output of VJ Loop Output reaches its page over the link
+try {
+  await ev(`vfxAlphaSet('vjloop',true);1`);
+  const on = await until(async () => JSON.parse(await pages.vjloop.ev(PG)).alpha, 4000);
+  await ev(`vfxAlphaSet('vjloop',false);1`);
+  const off = await until(async () => !JSON.parse(await pages.vjloop.ev(PG)).alpha, 4000);
+  rec('R5', 'Alpha output (VJ Loop Output) turns the page over the link see-through, and back', !!on && !!off, J({ on: !!on, off: !!off }));
+} catch (e) { rec('R5', 'Alpha output over the link', false, String(e && e.message || e)); }
+
+// R6 NEW LINK (asks first): the old link gets nothing, the new one works, the old pages stop counting
+try {
+  await ev(`openOverlaySetup();1`); await sleep(300);
+  await m.clickSel('#overlayModal [data-bc-new]'); await sleep(300);
+  const asked = await ev(`!!document.querySelector('.vp-confirm [data-ok]')`);
+  await m.clickSel('.vp-confirm [data-ok]');
+  const s = await until(async () => { const x = await bc(); return x.base && x.base !== base ? x : null; });
+  const codes = [(await fetch(base + '/overlay')).status, (await fetch(s.base + '/overlay')).status];
+  const viewers = Object.values(s.viewers).reduce((a, n) => a + n, 0);
+  await closeDialogs();
+  rec('R6', 'NEW LINK asks first, then the old link answers 404 and the new one works; the old pages stop counting', asked && J(codes) === J([404, 200]) && viewers === 0, J({ asked, codes, viewers, base: s.base }));
+} catch (e) { rec('R6', 'NEW LINK', false, String(e && e.message || e)); }
+try { br && br.stop(); } catch { }
+
+// R7 off (from the Subtitle Output dialog): the link's server stops; the Lyrics Output dialog shows it off
+try {
+  const live = (await bc()).base;
+  await ev(`vpOpenSubtitleOutput();1`); await sleep(400);
+  await m.clickSel('#subtitleModal [data-bc-on]');
+  const s = await until(async () => { const x = await bc(); return x.state === 'off' ? x : null; });
+  let refused = false; try { await fetch(live + '/overlay'); } catch { refused = true; }
+  await closeDialogs(); await ev(`openOverlaySetup();1`); await sleep(300);
+  const box = await ev(`J=JSON.stringify,J([overlayModal.querySelector('[data-bc-on]').checked,overlayModal.querySelector('.vp-bc-body').hidden])`);
+  await closeDialogs();
+  rec('R7', 'Off (from Subtitle Output): the link stops answering, and Lyrics Output shows it off', !!s && refused && box === J([false, true]), J({ state: s && s.state, refused, box }));
+} catch (e) { rec('R7', 'Broadcast Link off', false, String(e && e.message || e)); }
+
+// R8 OWN DOMAIN… (shown while the link is on): the form checks the hostname and the token; a saved token is kept (not
+// shown), FORGET removes it
+try {
+  await ev(`vpBroadcast.set(true)`); await until(async () => (await bc()).state === 'live');
+  const tok = Buffer.from(J({ a: 'test-account', t: 'test-tunnel', s: 'test-secret' })).toString('base64');
+  await ev(`openOverlaySetup();1`); await sleep(300);
+  await m.clickSel('#overlayModal [data-bc-ownbtn]'); await sleep(300);
+  const fill = (h, t, use) => ev(`(()=>{let o=overlayModal.querySelector('.vp-bc-own');o.querySelector('[data-bc-host]').value=${J(h)};o.querySelector('[data-bc-token]').value=${J(t)};o.querySelector('[data-bc-use]').checked=${use};return 1})()`);
+  const err = () => ev(`(()=>{let e=overlayModal.querySelector('.vp-bc-err');return e.hidden?'':e.textContent})()`);
+  await fill('not a host', '', true); await m.clickSel('#overlayModal [data-bc-save]'); await sleep(400); const e1 = await err();
+  await fill('live.example.org', 'nonsense', true); await m.clickSel('#overlayModal [data-bc-save]'); await sleep(400); const e2 = await err();
+  await fill('live.example.org', tok, false); await m.clickSel('#overlayModal [data-bc-save]'); await sleep(400); const e3 = await err();
+  const saved = (await bc()).own, tokenField = await ev(`overlayModal.querySelector('[data-bc-token]').value`);
+  const file = fs.readFileSync(path.join(DIR, '.profile', 'broadcast.json'), 'utf8');
+  // (the "saved" message may still cover the button: the click goes to the button itself)
+  await ev(`overlayModal.querySelector('[data-bc-forget]').click();1`); await sleep(300); await m.clickSel('.vp-confirm [data-ok]'); await sleep(500);
+  const gone = (await bc()).own;
+  await ev(`overlayModal.querySelector('[data-bc-ownbtn]').click();1`); await closeDialogs(); await ev(`vpBroadcast.set(false)`);
+  rec('R8', 'OWN DOMAIN…: a wrong hostname or token is refused with a message; a saved token is kept encrypted, never shown; FORGET removes it',
+    /hostname/i.test(e1) && /token/i.test(e2) && e3 === '' && J(saved) === J({ use: false, host: 'live.example.org', token: true }) && tokenField === '' && !file.includes(tok) && !file.includes('test-secret') && J(gone) === J({ use: false, host: '', token: false }),
+    J({ e1, e2, e3, saved, gone, encrypted: !file.includes(tok) }));
+} catch (e) { rec('R8', 'OWN DOMAIN form', false, String(e && e.message || e)); }
+
+saveResults('resR.json');
+process.exit(0);

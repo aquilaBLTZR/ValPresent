@@ -239,6 +239,28 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `/output/events` (SSE; `/output/request` asks the main window for a snapshot; the cached last state is dropped when the
   last such page goes, so a later page never starts on an old loop) and `/media/<id>` (loop files, with
   Range, read from the main window's IndexedDB in pieces). Status adds `projectClients` / `vjloopClients`.
+  2.0.9 Broadcast Link: a second server (`broadcastListen`, 127.0.0.1 only, 7360 by default, `--vp-broadcast-port`) that the
+  tunnel reaches and that answers only under the link's secret key (`/<key>/overlay`, `/subtitle`, `/project`, `/vjloop`,
+  `/media/<id>`, `/data/lyrics.*`, `/output/request`; 404 otherwise; no service worker). Its pages poll `/<key>/poll`
+  (`ch=overlay|output`, `kind`, `id`, `since`; waits up to 20 s; `{seq, reset, msgs}`, `reset` = the latest state) instead
+  of the event streams, which Cloudflare's quick tunnels do not carry; the 300 ms lyric re-sends go out at most once a
+  second; a page that polled in the last 30 s counts, inside `clients` / `projectClients` / `vjloopClients` too (so the
+  main window feeds it as any page), and its own counts are in `status.broadcast.viewers`. Page side (main script):
+  `vpBcBase` (`/<key>` or ''), `vpOutPath` (the address without it: every page-kind test uses it, also `isVJOutput`),
+  `vpBcPoll`; the 2.0 block's `.vpc` streaming fetches `vpBcBase + '/media/'`.
+- `electron/broadcast.cjs` — Broadcast Link (2.0.9): runs Cloudflare's `cloudflared` (Apache 2.0; bundled in
+  `resources\cloudflared` through `build.extraResources` from `vendor/cloudflared`, which `tools/cloudflared/get.mjs` fills
+  with the pinned version, SHA-256 checked; the release workflow runs it; `vendor/` is git-ignored). A quick tunnel
+  (`tunnel --url`, a new `*.trycloudflare.com` address each start, never started by itself) or the user's own tunnel
+  (`tunnel run` with `TUNNEL_TOKEN`, a fixed hostname they point at `http://localhost:<port>`; reconnects at start if it
+  was on). An empty config file of its own (`broadcast-cloudflared.yml`), so a user's `.cloudflared\config.yaml` cannot stop
+  a quick tunnel. `broadcast.json` in the profile: `key` (20 characters, NEW LINK replaces it), `own`, `host`, `tokenEnc`
+  (safeStorage / DPAPI), `on`, `pid` (a cloudflared left by a crash is stopped at the next start). IPC `broadcast:set`,
+  `broadcast:new-link`, `broadcast:own` (main window only); `vpDesktop.broadcast`. UI: feature files `broadcast.js` /
+  `broadcast.css` (`window.vpBroadcast`): the option goes under "Allow other computers" in the Lyrics Output, Subtitle
+  Output and web Project / VJ Loop Output dialogs (wrappers on `renderOverlayStatus`, `vpSubPaint`, `vp20WebPaint`); the
+  Lyrics Output dialog removes every `<p>` (1.4.2: "only what is needed"), so its text is in `div`s. OWN DOMAIN… shows
+  only while the link is on.
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
   `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).
@@ -294,7 +316,7 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   (`reset`) goes back to before any check, so one test run can try both ways.
 - `electron/preload.cjs` — `window.vpDesktop` bridge for the main window (overlay publish/status, text file, copy to
   clipboard, Project Output capture id for the operator's preview, Project Output fullscreen, window buttons, perf;
-  2.0: `codecOpen`, `pathFor`, `readFile`, `web`, `files`, `control`, `gpu`, `setGpu`, `screens`, `update`).
+  2.0: `codecOpen`, `pathFor`, `readFile`, `web`, `files`, `control`, `gpu`, `setGpu`, `screens`, `update`; 2.0.9: `broadcast`).
 - `electron/splash.html` — splash screen (960 × 375): the pictures `assets/splash/1-9.webp` (1920 × 750, from the brand
   kit's `2.0 Splash` zip; they share the same blue panel) in a random order, a new one fading in every 2 s, and a 7 s
   loading bar whose lines name what really starts (live checks on this PC: graphics chip, DXT1 for .vpc loops, H.264 /
@@ -333,6 +355,9 @@ the file manager never touches the user's Desktop, Documents or drives (deletes 
 And `--vp-test-screens`: Screen Output only sees stand-in screens inside the test screen, so no real screen is covered.
 And `--vp-update-feed` / `--vp-update-cache`: updates come from a stand-in feed on this computer (`updatefeed.mjs`, filler bytes,
 never an installer) into the test profile, never `%LOCALAPPDATA%\vpresenter-updater`, and a test copy never installs.
+And `--vp-broadcast-test` with their own `--vp-broadcast-port` (run.mjs 7481, batch O 7482, batch N 7483): Broadcast Link's
+link is then a stand-in on this computer and no tunnel is opened (a real one publishes the outputs on the internet: only
+by hand, with the user's OK, in a dev copy with test lines from the bundled library).
 Tests run the source folder, not the packaged build (`dist/win-unpacked`): `second-screen.cjs` is loaded with
 `electron -r`, which the packaged exe is not started with.
 

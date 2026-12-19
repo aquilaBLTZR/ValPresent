@@ -23,7 +23,16 @@
 //
 // It serves nothing else and accepts no commands (/output/request only asks for the current state again). By default it listens on this computer only (127.0.0.1).
 // "Allow other computers" (saved in overlay.json in the profile folder) makes it listen on the network as well.
+//
+// 2.0.9 Broadcast Link: the same pages from anywhere, through a tunnel to the internet (electron/broadcast.cjs runs
+// cloudflared). The tunnel reaches a second server here (broadcastListen, 127.0.0.1 only, never the network), which
+// answers only under the link's secret key: /<key>/overlay, /subtitle, /project, /vjloop, /media/<id>, /data/lyrics.*,
+// /output/request, and /<key>/poll instead of the event streams (Cloudflare's quick tunnels do not carry Server-Sent
+// Events): ?ch=overlay|output&kind=..&id=<page>&since=<seq> waits up to 20 s and returns {seq, reset, msgs} (reset: the
+// page missed messages or is new, msgs is then the latest state, as an event stream sends on connect). A page that
+// polled in the last 30 s counts as connected (with the local pages in clients / projectClients / vjloopClients).
 const http = require("node:http");
+const crypto = require("node:crypto");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
@@ -36,6 +45,10 @@ const PORT_TRIES = 10;
 const MAX_BACKLOG = 1 << 20; // a client that has not read 1 MB of updates is gone; drop it
 const WEB_BACKLOG = 8 << 20; // the browser Project Output gets larger messages (the layer composition)
 const MEDIA_CHUNK = 4 << 20; // a loop's video is read from the main window in pieces of 4 MB
+const BC_WAIT = 20000; // Broadcast Link: a poll waits this long for news (Cloudflare closes an answer after 100 s)
+const BC_SEEN = 30000; // a page that has not polled for this long is gone
+const BC_KEEP = 4 << 20; // messages kept per channel for pages that poll again (bytes)
+const BC_KEY = /^[a-z0-9]{20}$/;
 
 const SERVICE_WORKER = `// vPresenter Lyrics / Subtitle Output: network first, the last good copy of the page when vPresenter is closed
 // (both addresses are the same page, which reads its own address).
@@ -102,6 +115,14 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   const lastWeb = new Map(); // message type -> its latest JSON, for a page that connects later
   const webCount = kind => [...webClients.values()].filter(k => k === kind).length;
 
+  // Broadcast Link (see the top): its server, key, the pages polling it and the messages kept for them
+  let bcServer = null, bcPort = 0, bcKey = "", bcInfo = null, bcAsked = 0, bcAskTimer = 0;
+  const bcViewers = new Map(); // page id -> { kind: lyrics | subtitle | project | vjloop, at }
+  const bcChan = () => ({ seq: 1, list: [], bytes: 0, waiters: new Set(), syncAt: 0, syncData: "" }); // seq starts at 1: since=0 means a new page
+  const bcChans = { overlay: bcChan(), output: bcChan() };
+  const bcCount = kind => { let n = 0; for (const v of bcViewers.values()) if (v.kind === kind) n++; return n; };
+  const bcOutputs = () => bcCount("project") + bcCount("vjloop");
+
   function status() {
     const local = boundPort ? `http://127.0.0.1:${boundPort}/overlay` : "";
     const subtitle = boundPort ? `http://127.0.0.1:${boundPort}/subtitle` : "";
@@ -122,13 +143,30 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       vjloop: boundPort ? `http://127.0.0.1:${boundPort}/vjloop` : "",
       networkProject: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/project`) : [],
       networkVjloop: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/vjloop`) : [],
-      projectClients: webCount("project"),
-      vjloopClients: webCount("vjloop"),
+      // connected pages, Broadcast Link's included (its own counts are in broadcast.viewers)
+      projectClients: webCount("project") + bcCount("project"),
+      vjloopClients: webCount("vjloop") + bcCount("vjloop"),
       lan: settings.lan,
-      clients: clients.size, // every connected page (Lyrics Output and Subtitle Output)
-      lyricsClients: clients.size - subtitleClients.size,
-      subtitleClients: subtitleClients.size,
+      clients: clients.size + bcCount("lyrics") + bcCount("subtitle"), // every connected page (Lyrics Output and Subtitle Output)
+      lyricsClients: clients.size - subtitleClients.size + bcCount("lyrics"),
+      subtitleClients: subtitleClients.size + bcCount("subtitle"),
+      broadcast: broadcastStatus(),
       error
+    };
+  }
+  // Broadcast Link's part of the status: broadcast.cjs gives its state (on, state, base address ...); the links and
+  // the pages watching them are added here.
+  function broadcastStatus() {
+    let b = null;
+    try { b = bcInfo ? bcInfo() : null; } catch {}
+    if (!b) return null;
+    const base = b.base || "";
+    const at = p => base ? base + p : "";
+    return {
+      ...b,
+      links: { overlay: at("/overlay"), subtitle: at("/subtitle"), project: at("/project"), vjloop: at("/vjloop"),
+        json: at("/data/lyrics.json"), xml: at("/data/lyrics.xml"), text: at("/data/lyrics.txt") },
+      viewers: { lyrics: bcCount("lyrics"), subtitle: bcCount("subtitle"), project: bcCount("project"), vjloop: bcCount("vjloop") }
     };
   }
   const changed = () => { try { onStatus && onStatus(status()); } catch {} };
@@ -138,7 +176,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       try { res.end(); } catch {}
       // The main window sends to the web only while a page is connected, so what is kept here gets old once the last
       // page goes; a page that connects later would start the old loop. It asks the main window for the state anyway.
-      if (!webClients.size) lastWeb.clear();
+      if (!webClients.size && !bcOutputs()) lastWeb.clear();
       changed();
       return;
     }
@@ -164,40 +202,13 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       res.writeHead(302, { Location: "/overlay" });
       return res.end();
     }
-    if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(url.pathname)) {
-      fs.readFile(indexFile, (err, html) => {
-        if (err) { res.writeHead(500); return res.end(); }
-        res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
-        res.end(req.method === "HEAD" ? undefined : html);
-      });
-      return;
-    }
-    if (url.pathname === "/favicon.ico") {
-      // the vPresenter icon for browsers that ask for it (the page itself also names an SVG icon)
-      fs.readFile(path.join(path.dirname(indexFile), "assets", "icon.ico"), (err, ico) => {
-        if (err) { res.writeHead(404); return res.end(); }
-        res.writeHead(200, { "Content-Type": "image/x-icon", "Cache-Control": "max-age=86400" });
-        res.end(req.method === "HEAD" ? undefined : ico);
-      });
-      return;
-    }
+    if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(url.pathname)) return serveIndex(req, res);
+    if (url.pathname === "/favicon.ico") return serveIcon(req, res);
     if (url.pathname === "/overlay-sw.js") {
       res.writeHead(200, { "Content-Type": "text/javascript; charset=utf-8", "Cache-Control": "no-store" });
       return res.end(req.method === "HEAD" ? undefined : SERVICE_WORKER);
     }
-    if (url.pathname.startsWith("/data/")) {
-      const name = url.pathname.slice(6);
-      const types = {
-        "lyrics.json": ["application/json", () => JSON.stringify([{ Lyric: lyric }])],
-        "lyrics.xml": ["application/xml", () => `<?xml version="1.0" encoding="utf-8"?>\n<lyrics><row><Lyric>${xmlEscape(lyric)}</Lyric></row></lyrics>\n`],
-        "lyrics.txt": ["text/plain", () => lyric]
-      };
-      const t = types[name];
-      if (t) {
-        res.writeHead(200, { "Content-Type": t[0] + "; charset=utf-8", "Cache-Control": "no-store" });
-        return res.end(req.method === "HEAD" ? undefined : t[1]());
-      }
-    }
+    if (url.pathname.startsWith("/data/") && serveData(req, res, url.pathname.slice(6))) return;
     if (url.pathname === "/output/events" && req.method === "GET") {
       req.socket.setNoDelay(true);
       req.socket.setKeepAlive(true, 10000);
@@ -237,6 +248,173 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     }
     res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     res.end("Not found");
+  }
+
+  function serveIndex(req, res, headers) {
+    fs.readFile(indexFile, (err, html) => {
+      if (err) { res.writeHead(500); return res.end(); }
+      res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", ...(headers || {}) });
+      res.end(req.method === "HEAD" ? undefined : html);
+    });
+  }
+  function serveIcon(req, res) {
+    // the vPresenter icon for browsers that ask for it (the page itself also names an SVG icon)
+    fs.readFile(path.join(path.dirname(indexFile), "assets", "icon.ico"), (err, ico) => {
+      if (err) { res.writeHead(404); return res.end(); }
+      res.writeHead(200, { "Content-Type": "image/x-icon", "Cache-Control": "max-age=86400" });
+      res.end(req.method === "HEAD" ? undefined : ico);
+    });
+  }
+  // vMix Data Source: the lyric on screen now. False when the name is not one of these.
+  function serveData(req, res, name) {
+    const types = {
+      "lyrics.json": ["application/json", () => JSON.stringify([{ Lyric: lyric }])],
+      "lyrics.xml": ["application/xml", () => `<?xml version="1.0" encoding="utf-8"?>\n<lyrics><row><Lyric>${xmlEscape(lyric)}</Lyric></row></lyrics>\n`],
+      "lyrics.txt": ["text/plain", () => lyric]
+    };
+    const t = types[name];
+    if (!t) return false;
+    res.writeHead(200, { "Content-Type": t[0] + "; charset=utf-8", "Cache-Control": "no-store" });
+    res.end(req.method === "HEAD" ? undefined : t[1]());
+    return true;
+  }
+
+  // ---------- Broadcast Link (see the top) ----------
+  const bcSame = (a, b) => a.length === b.length && crypto.timingSafeEqual(Buffer.from(a), Buffer.from(b));
+  // A page asks for the current state (a new page, one that missed messages, or /output/request): at most every 0.5 s,
+  // so the link cannot keep the main window busy.
+  function bcAsk() {
+    if (!onWebRequest || bcAskTimer) return;
+    const wait = Math.max(0, bcAsked + 500 - Date.now());
+    bcAskTimer = setTimeout(() => { bcAskTimer = 0; bcAsked = Date.now(); try { onWebRequest(); } catch {} }, wait);
+  }
+  function bcPush(name, data, type) {
+    if (!bcServer) return;
+    const c = bcChans[name];
+    // The main window sends the lyric's snapshot again every 300 ms while a page is connected: over the internet the
+    // same one goes at most once a second (it still corrects a page after a transition).
+    if (type === "sync") {
+      const now = Date.now();
+      if (data === c.syncData && now - c.syncAt < 1000) return;
+      c.syncData = data; c.syncAt = now;
+    }
+    c.list.push({ seq: ++c.seq, data });
+    c.bytes += data.length;
+    while (c.list.length > 1 && (c.bytes > BC_KEEP || c.list.length > 2000)) c.bytes -= c.list.shift().data.length;
+    if (c.waiters.size && !c.due) {
+      c.due = true;
+      setTimeout(() => { c.due = false; for (const w of [...c.waiters]) w(); }, 12); // a burst goes in one answer
+    }
+  }
+  // What a poll gets now, or null to wait. A page that is new or missed messages gets the latest state.
+  function bcAnswer(name, since) {
+    const c = bcChans[name];
+    const first = c.list.length ? c.list[0].seq : c.seq + 1;
+    if (!since || since > c.seq || since < first - 1) {
+      const state = name === "overlay" ? (lastSync ? [lastSync] : []) : [...lastWeb.values()];
+      return { reset: true, msgs: state };
+    }
+    const msgs = [];
+    for (const m of c.list) if (m.seq > since) msgs.push(m.data);
+    return msgs.length ? { reset: false, msgs } : null;
+  }
+  function bcReply(res, name, a) {
+    if (res.writableEnded || res.destroyed) return;
+    const body = `{"seq":${bcChans[name].seq},"reset":${a.reset},"msgs":[${a.msgs.join(",")}]}`;
+    res.writeHead(200, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" });
+    res.end(body);
+  }
+  function bcPoll(req, res, q) {
+    const name = q.get("ch") === "output" ? "output" : "overlay";
+    const kinds = name === "output" ? ["project", "vjloop"] : ["lyrics", "subtitle"];
+    const kind = kinds.includes(q.get("kind")) ? q.get("kind") : kinds[0];
+    const id = String(q.get("id") || "").replace(/[^\w-]/g, "").slice(0, 40);
+    const since = Math.max(0, Math.floor(Number(q.get("since")) || 0));
+    const seen = () => {
+      if (!id) return;
+      const was = bcViewers.get(id);
+      if (!was && bcViewers.size >= 500) return; // counts up to 500 pages (the link's holder cannot grow this without end)
+      bcViewers.set(id, { kind, at: Date.now() });
+      if (!was || was.kind !== kind) { changed(); if (name === "output") bcAsk(); }
+    };
+    seen();
+    const now = bcAnswer(name, since);
+    if (now) {
+      if (now.reset && name === "output" && since) bcAsk();
+      return bcReply(res, name, now);
+    }
+    const c = bcChans[name];
+    let timer = 0;
+    const done = a => { clearTimeout(timer); c.waiters.delete(wake); seen(); bcReply(res, name, a); };
+    const wake = () => { const a = bcAnswer(name, since); if (a) done(a); };
+    timer = setTimeout(() => done({ reset: false, msgs: [] }), BC_WAIT);
+    c.waiters.add(wake);
+    req.on("close", () => { clearTimeout(timer); c.waiters.delete(wake); });
+  }
+  // Pages that stopped polling are gone.
+  const bcSweep = setInterval(() => {
+    const now = Date.now();
+    let gone = false;
+    for (const [id, v] of bcViewers) if (now - v.at > BC_SEEN) { bcViewers.delete(id); gone = true; }
+    if (!gone) return;
+    if (!webClients.size && !bcOutputs()) lastWeb.clear();
+    changed();
+  }, 5000);
+  bcSweep.unref();
+
+  function bcHandle(req, res) {
+    let url;
+    try { url = new URL(req.url, "http://broadcast"); } catch { res.writeHead(400); return res.end(); }
+    if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
+    if (url.pathname === "/robots.txt") {
+      res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
+      return res.end("User-agent: *\nDisallow: /\n");
+    }
+    if (url.pathname === "/favicon.ico") return serveIcon(req, res);
+    const m = /^\/([a-z0-9]{20})(\/.*)?$/.exec(url.pathname);
+    if (!m || !bcKey || !bcSame(m[1], bcKey)) {
+      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" });
+      return res.end("Not found. This Broadcast Link may have been replaced by a new one: ask for the new link.");
+    }
+    const rest = m[2] || "/";
+    // the key never leaves in a Referer, and search engines keep out
+    const quiet = { "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex, nofollow" };
+    if (rest === "/") { res.writeHead(302, { Location: `/${m[1]}/overlay`, ...quiet }); return res.end(); }
+    if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(rest)) return serveIndex(req, res, quiet);
+    if (rest === "/poll" && req.method === "GET") return bcPoll(req, res, url.searchParams);
+    if (rest === "/output/request") { bcAsk(); res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
+    if (rest.startsWith("/media/") && readMedia) return serveMedia(req, res, decodeURIComponent(rest.slice(7)));
+    if (rest.startsWith("/data/") && serveData(req, res, rest.slice(6))) return;
+    res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+    res.end("Not found");
+  }
+  // The Broadcast Link server: this computer only (the tunnel program connects to it here). Port tries port.. +9;
+  // resolves the port it got, or 0.
+  function broadcastListen(port) {
+    if (bcServer) return Promise.resolve(bcPort);
+    const first = port || 7360;
+    return new Promise(resolve => {
+      const tryPort = p => {
+        if (p >= first + PORT_TRIES) return resolve(0);
+        const s = http.createServer(bcHandle);
+        s.keepAliveTimeout = 65000; // longer than a poll's wait, so the tunnel's connections are reused
+        s.headersTimeout = 70000;
+        s.requestTimeout = 0;
+        s.once("error", e => { s.close(); if (e.code === "EADDRINUSE" || e.code === "EACCES") return tryPort(p + 1); resolve(0); });
+        s.listen(p, "127.0.0.1", () => { bcServer = s; bcPort = p; resolve(p); });
+      };
+      tryPort(first);
+    });
+  }
+  function broadcastClose() {
+    for (const c of Object.values(bcChans)) { for (const w of [...c.waiters]) w(); c.list = []; c.bytes = 0; c.seq += 1; }
+    bcViewers.clear();
+    if (!bcServer) return Promise.resolve();
+    const s = bcServer;
+    bcServer = null; bcPort = 0;
+    if (!webClients.size) lastWeb.clear();
+    changed();
+    return new Promise(resolve => { s.close(() => resolve()); try { s.closeAllConnections(); } catch {} });
   }
 
   // A loop's video, piece by piece from the main window. Answers Range requests, so a <video> can start before the
@@ -327,8 +505,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   return {
     start,
     status,
-    clientCount: () => clients.size,
-    webCount: () => webClients.size,
+    clientCount: () => clients.size + bcCount("lyrics") + bcCount("subtitle"),
+    webCount: () => webClients.size + bcOutputs(),
     // Project Output messages for the browser pages (the latest of each kind is kept for pages that connect later)
     publishOutput(message) {
       if (!message || typeof message !== "object" || typeof message.type !== "string") return;
@@ -336,6 +514,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       try { data = JSON.stringify(message); } catch { return; }
       if (message.type === "sync" || message.type === "vp-layers") lastWeb.set(message.type, data);
       for (const res of [...webClients.keys()]) send(res, `data: ${data}\n\n`);
+      if (bcOutputs()) bcPush("output", data, message.type);
     },
     publish(message) {
       if (!message || typeof message !== "object") return;
@@ -347,7 +526,27 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
         writeTextFile();
       }
       for (const res of [...clients]) send(res, `data: ${data}\n\n`);
+      bcPush("overlay", data, message.type);
     },
+    // Broadcast Link (electron/broadcast.cjs): the server the tunnel reaches, its key and its part of the status
+    broadcastListen,
+    broadcastClose,
+    broadcastPort: () => bcPort,
+    setBroadcast({ key, info }) {
+      if (key !== undefined) {
+        const next = BC_KEY.test(key || "") ? key : "";
+        if (next !== bcKey) {
+          bcKey = next;
+          // pages on the old link stop counting (their polls now get "not found")
+          bcViewers.clear();
+          for (const c of Object.values(bcChans)) c.waiters.clear();
+          if (!webClients.size) lastWeb.clear();
+        }
+      }
+      if (info !== undefined) bcInfo = info;
+      changed();
+    },
+    notify: changed,
     // OBS text file on / off. Turning it on writes the lyric on screen now, so OBS finds the file at once.
     setTextFile(on) {
       settings.textFile = on === true && !!textDir;
@@ -370,6 +569,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     },
     async close() {
       clearInterval(ping);
+      clearInterval(bcSweep);
+      await broadcastClose();
       await stop();
       boundPort = 0;
     }
