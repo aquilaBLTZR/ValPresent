@@ -1,0 +1,93 @@
+// Batch S (2.0.11): Visuals. The file manager's VISUALS tab (between the playlist and EFFECTS) with its VIDEO EFFECTS:
+// Flash and Fade Flash at three speeds, a click switching and a press held playing while held, the tab's keys, the effect
+// over the stage and Project Output (under the lyric, at the speed of each), the commands and MIDI Hold.
+// Song text from the bundled library.
+import fs from 'fs';
+import { connect, isMain, isOut, isVJ, sleep, rec, saveResults, targets, DIR } from './bt.mjs';
+const J = JSON.stringify;
+let m = await connect(isMain);
+const ev = s => m.ev(s);
+const until = async (fn, ms = 6000) => { const t = Date.now(); let v; while (Date.now() - t < ms) { v = await fn(); if (v) return v; await sleep(150); } return v; };
+const closeWins = async match => { for (const t of (await targets()).filter(t => t.type === 'page' && match(t.url))) { const c = await connect(u => u === t.url); await c.ev('setTimeout(()=>window.close(),20);1'); c.close(); } };
+await closeWins(isOut); await closeWins(isVJ);
+await ev(fs.readFileSync(DIR + '/setup.js', 'utf8'));
+await ev(`vpkClose&&vpkClose(true);if(vpPlaylistManager.isOpen())vpPlaylistManager.close();vpWalkthrough.stop();1`);
+await ev(`vlibAdd('S Visuals',true)`); await sleep(500);
+await ev(`__bt.load(['LAHAT NG BAGAY'])`); await sleep(300);
+await ev(`if(vpLayers&&S.vjLayout==='layers')vpLayers.setLayout('single');if(!lyricsVisible)showLyrics();showLyric(1);document.activeElement?.blur?.();1`); await sleep(500);
+
+// S1 the tab, between the playlist and EFFECTS: VIDEO EFFECTS > FLASH, Flash and Fade Flash, each Fast / Medium / Slow
+{ await ev(`if(vpfState.folded){vpfState.folded=false;vpfLayout()}document.querySelector('#vpFiles .vpf-tabs [data-root=visuals]').click();1`); await sleep(600);
+  const r = JSON.parse(await ev(`J=JSON.stringify,J({tabs:[...document.querySelectorAll('#vpFiles .vpf-tabs [data-root]')].map(b=>b.dataset.root),on:document.querySelector('#vpFiles .vpf-tabs [data-root=visuals]').classList.contains('on'),
+    shown:document.querySelector('.vpf-pane[data-root=visuals]').offsetHeight>100,title:document.querySelector('.vis-pane .vis-title')?.textContent,cat:[...document.querySelectorAll('.vis-pane .vis-cat')].map(c=>c.textContent),
+    rows:[...document.querySelectorAll('.vis-fxrow')].map(x=>x.querySelector('.vis-fxname b').textContent+': '+[...x.querySelectorAll('.vis-ftile .vis-name')].map(n=>n.textContent).join('/')),
+    pat:[...document.querySelectorAll('.vis-fpat')].every(p=>/linear-gradient/.test(p.style.backgroundImage)),loops:document.querySelectorAll('.vis-tile,.vis-search,.vis-seg').length,shownFiles:vpfShown().length,foot:document.querySelector('.vis-foot').textContent})`));
+  rec('S1', 'VISUALS sits between the playlist and EFFECTS and holds VIDEO EFFECTS > FLASH: Flash and Fade Flash, each Fast / Medium / Slow, with their bars on the tiles',
+    J(r.tabs) === J(['desktop', 'project', 'visuals', 'effects']) && r.on && r.shown && r.title === 'VIDEO EFFECTS' && J(r.cat) === J(['FLASH']) &&
+    J(r.rows) === J(['Flash: Fast/Medium/Slow', 'Fade Flash: Fast/Medium/Slow']) && r.pat && r.loops === 0 && r.shownFiles === 0 && /under the lyrics/.test(r.foot), J(r)); }
+
+// S2 a click switches, a press held plays while held
+{   const pos = JSON.parse(await ev(`J=JSON.stringify,J((r=>[r.left+r.width/2,r.top+r.height/2])(document.querySelector('.vis-ftile[data-vfx="fade.fast"]').getBoundingClientRect()))`));
+  await m.click(pos[0], pos[1]); await sleep(300);
+  const on1 = await ev(`vpVisuals.playing()`), mark = await ev(`(t=>t.classList.contains('on')&&getComputedStyle(t.querySelector('.vis-on')).display!=='none'&&/^ON: Fade Flash · Fast/.test(document.querySelector('.vis-foot').textContent))(document.querySelector('.vis-ftile[data-vfx="fade.fast"]'))`), stage = await ev(`J=JSON.stringify,J((e=>e&&{on:e.classList.contains('on'),bg:/linear-gradient/.test(e.style.backgroundImage)})(document.getElementById('vpVis')))`);
+  await m.click(pos[0], pos[1]); await sleep(300); const off1 = await ev(`vpVisuals.playing()`);
+  await m.call('Input.dispatchMouseEvent', { type: 'mousePressed', x: pos[0], y: pos[1], button: 'left', clickCount: 1 }); await sleep(800);
+  const held = await ev(`vpVisuals.playing()`);
+  await m.call('Input.dispatchMouseEvent', { type: 'mouseReleased', x: pos[0], y: pos[1], button: 'left', clickCount: 1 }); await sleep(300);
+  const after = await ev(`vpVisuals.playing()`);
+  rec('S2', 'A click on Fade Flash Fast switches it on (on the stage, the ON mark) and off; a press held plays it while held',
+    on1 === 'fade.fast' && mark && JSON.parse(stage).on && JSON.parse(stage).bg && off1 === null && held === 'fade.fast' && after === null,
+    J({ on1, mark, stage, off1, held, after })); }
+
+// S3 the tab's keys: arrows move between the tiles, Enter switches the effect, Escape stops it
+{ const k = async key => { await m.call('Input.dispatchKeyEvent', { type: 'rawKeyDown', key, code: key, windowsVirtualKeyCode: { ArrowRight: 39, ArrowDown: 40, Enter: 13, Escape: 27 }[key] }); await m.call('Input.dispatchKeyEvent', { type: 'keyUp', key, code: key, windowsVirtualKeyCode: { ArrowRight: 39, ArrowDown: 40, Enter: 13, Escape: 27 }[key] }); await sleep(150); };
+  await ev(`(t=>{t.classList.add('sel');t.focus()})(document.querySelector('.vis-ftile[data-vfx="flash.fast"]'));1`);
+  await k('ArrowRight'); const a = await ev(`document.activeElement.dataset.vfx`);
+  await k('ArrowDown'); const b = await ev(`document.activeElement.dataset.vfx`);
+  const lyr0 = await ev(`S.live`);
+  await k('Enter'); const on = await ev(`vpVisuals.playing()`);
+  await k('Escape'); const off = await ev(`vpVisuals.playing()`); const lyr1 = await ev(`S.live`);
+  await ev(`document.activeElement?.blur?.();1`);
+  rec('S3', "The tab's keys: the arrows move from Flash Fast to Flash Medium and down to Fade Flash Medium, Enter switches it on, Escape stops it (the lyric does not move)",
+    a === 'flash.medium' && b === 'fade.medium' && on === 'fade.medium' && off === null && lyr0 === lyr1, J({ a, b, on, off, lyr0, lyr1 })); }
+
+// S4 Project Output: the bars over the VJ picture and under the lyric, at each effect's speed; one at a time; off with the command
+let o = null;
+try {
+  await ev(`openProjectOutput();1`);
+  const t = await until(async () => (await targets()).find(t => t.type === 'page' && isOut(t.url)), 8000);
+  o = await connect(u => u === t.url); await sleep(2500);
+  const rate = async id => { await ev(`vpVisuals.fx('${id}',true);1`); await sleep(700);
+    return JSON.parse(await o.ev(`new Promise(r=>{let s=new Set(),t0=performance.now();(function f(){s.add(VISP.last);if(performance.now()-t0<1500)requestAnimationFrame(f);else r(JSON.stringify({id:VISP.id,n:s.size,on:document.getElementById('vpVis')?.classList.contains('on')}))})()})`)); };
+  const fast = await rate('fade.fast'), slow = await rate('flash.slow'), med = await rate('flash.medium');
+  const order = await o.ev(`(()=>{let v=document.getElementById('vpVis'),f=document.getElementById('vpFxo'),t=document.getElementById('outputText');return !!(v&&t&&(v.compareDocumentPosition(t)&4)&&(!f||(f.compareDocumentPosition(v)&4))&&getComputedStyle(v).pointerEvents==='none')})()`);
+  await ev(`VPK_BY['vis.off'].run();1`); await sleep(500);
+  const offOut = await o.ev(`J=JSON.stringify,J({id:VISP.id,on:document.getElementById('vpVis')?.classList.contains('on')})`);
+  rec('S4', 'Project Output plays the effect over the VJ picture and under the lyric: Fade Flash Fast at 24 frames a second, Flash Slow at 6, Flash Medium at 12; one at a time; "Video effects off" stops it',
+    fast.id === 'fade.fast' && fast.on && fast.n >= 30 && fast.n <= 38 && slow.id === 'flash.slow' && slow.n >= 8 && slow.n <= 11 && med.id === 'flash.medium' && med.n >= 16 && med.n <= 20 && order === true &&
+    J(JSON.parse(offOut)) === J({ id: null, on: false }) && (await ev(`vpVisuals.playing()`)) === null,
+    J({ fast, slow, med, order, offOut })); }
+catch (e) { rec('S4', 'Project Output plays the effect', false, String(e && e.message || e)); }
+
+// S5 the commands (keys, MIDI): six effects learned as Hold by default, and a pad held plays it while held
+{ const cmds = JSON.parse(await ev(`J=JSON.stringify,J(Object.keys(VPK_BY).filter(k=>/^vis\\./.test(k)).map(k=>[k,!!VPK_BY[k].hold]))`));
+  await ev(`VPK_BY['vis.flash.medium'].run();1`); const k1 = await ev(`vpVisuals.playing()`); await ev(`VPK_BY['vis.flash.medium'].run();1`); const k2 = await ev(`vpVisuals.playing()`);
+  const send = async b => { await ev(`window.__sv.send(${J(b)});1`); await sleep(80); };
+  await ev(`S.midi={device:'',map:{}};save();vpOpenMidi();window.__sv=vpMidi.testDevice('Test Pad S');1`); await sleep(300);
+  await send([0x90, 40, 100]); await send([0x80, 40, 0]); await sleep(100);
+  await ev(`document.querySelector('#vpMidiModal [data-use="Test Pad S"]')?.click();1`); await sleep(200);
+  await ev(`(()=>{let q=document.querySelector('#vpMidiModal .vpmi-q');q.value='Fade Flash';q.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#vpMidiModal .vpmi-row[data-id="vis.fade.slow"] [data-learn]').click();return 1})()`); await sleep(100);
+  await send([0x90, 41, 100]); await send([0x80, 41, 0]); await sleep(200);
+  const mp = await ev(`J=JSON.stringify,J(vpMidi.state().map['vis.fade.slow']||null)`);
+  await send([0x90, 41, 100]); await sleep(300); const p1 = await ev(`vpVisuals.playing()`); await send([0x80, 41, 0]); await sleep(300); const p2 = await ev(`vpVisuals.playing()`);
+  await ev(`window.__sv.remove();S.midi={device:'',map:{}};save();document.getElementById('vpMidiModal')?.classList.remove('open');1`);
+  rec('S5', 'Commands: the six effects (MIDI: Hold) and "Video effects off"; a key switches one on and off; a learned MIDI pad is Hold and plays it while held',
+    cmds.length === 7 && cmds.filter(c => c[1]).length === 6 && cmds.some(c => c[0] === 'vis.off' && !c[1]) && k1 === 'flash.medium' && k2 === null &&
+    JSON.parse(mp)?.s === 'hold' && p1 === 'fade.slow' && p2 === null, J({ cmds, k1, k2, mp, p1, p2 })); }
+
+if (o) o.close();
+await closeWins(isOut);
+await ev(`vpVisuals.fx(null);1`);
+saveResults('resS.json');
+m.close();
+process.exit(0);

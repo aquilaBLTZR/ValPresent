@@ -648,6 +648,19 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.11 (S1-S5, Visuals)
+
+- Batch S, 5 of 5. S1: VISUALS sits between the playlist and EFFECTS and holds VIDEO EFFECTS > FLASH: Flash and Fade
+  Flash, each Fast / Medium / Slow, every tile drawing its bars. S2: a real click switches Fade Flash Fast on (the stage,
+  the ON mark, the note under the tiles) and off; a press held 0.8 s plays it while held. S3: in the tab the arrows move
+  between the tiles, Enter switches the effect on and Escape stops it, and the lyric does not move.
+- S4: Project Output draws it over the VJ picture and under the lyric, at 24 frames a second (Fade Flash Fast), 6 (Flash
+  Slow) and 12 (Flash Medium), one at a time; "Video effects off" stops it. S5: seven commands (the six effects learned
+  by MIDI as Hold); a key switches one on and off; a learned pad plays Fade Flash Slow while held.
+- The flash bars were checked against the clips: rendered back at 1920 px they differ from the clips only at bar edges
+  (anti-aliasing; 318 of 138,240 pixels for Flash, about 100 for each Fade Flash).
+- Batch Q (the EFFECTS tab beside it, Flash / Blackout / Strobe, MIDI Hold) was run with this tab in place: 16 of 16.
+
 ## 2.0.10 (R9-R11, Wireless Control over Broadcast Link)
 
 - R9: in Wireless Control the Broadcast Link option shows only while Wireless Control is on, right under its note, and gives

@@ -373,6 +373,14 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.11
+   - VERSION: 2.0.11 (package.json, VP_VERSION, release tag v2.0.11). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - NEW (Visuals): the file manager's VISUALS tab (between the playlist and EFFECTS), ready-made visuals for the
+     presentation. VIDEO EFFECTS > FLASH: Flash and Fade Flash, each Fast / Medium / Slow: white bars over the VJ picture,
+     under the lyric, in every output. The bars are those of the clips in EFFECTS\FLASH, read frame by frame into data
+     (sharp at any output size). A click switches one on or off, a press held plays it while held; one plays at a time;
+     the arrows, Enter and Escape work in the tab; commands for keys and MIDI (learned as Hold) and "Video effects off".
    2.0.10
    - VERSION: 2.0.10 (package.json, VP_VERSION, release tag v2.0.10). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -1036,7 +1044,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.10';
+const VP_VERSION='2.0.11';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -2373,6 +2381,45 @@ html[data-theme-light="1"] [data-vpc-prog]::after{color:#0b7a46}
 .vp-bc-err{color:#ff6b6b!important;font-weight:700}
 .vp-bc-svc{font-family:ui-monospace,Consolas,monospace}
 html[data-theme-light="1"] .vp-bc-acts .action.on{box-shadow:inset 0 0 0 2px var(--lt-fill-line,#1d6fd6)}
+/* 2.0.11 VISUALS: the video effect over the outputs, and the file manager's VISUALS tab */
+#vpVis{position:absolute;inset:0;z-index:1;pointer-events:none;background:no-repeat 0 0/100% 100%;display:none}
+#vpVis.on{display:block}
+body.vp-proxy-on #outputScreen>#vpVis{visibility:hidden!important}
+.vpf:not(.both)[data-root="visuals"] .vpf-pane[data-root="visuals"]{display:flex}
+.vpf.both .vpf-pane[data-root="visuals"],.vpf:not([data-root="visuals"]) .vpf-pane[data-root="visuals"]{display:none}
+.vpf-tabs button[data-root=visuals]{flex:none}
+.vpf-tabs [data-root=visuals] .vpf-tic{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221.5%22%20y%3D%223%22%20width%3D%2213%22%20height%3D%2210%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M6.5%206.2v3.6L9.8%208z%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221.5%22%20y%3D%223%22%20width%3D%2213%22%20height%3D%2210%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M6.5%206.2v3.6L9.8%208z%22%2F%3E%3C%2Fsvg%3E")}
+.vis-pane{flex-direction:column;min-width:0;min-height:0}
+.vis-pane .vpf-bar{gap:6px}
+.vis-title{font-weight:700;font-size:10px;letter-spacing:.08em;color:var(--muted,#9aabbd);white-space:nowrap}
+.vis-body{flex:1;min-height:0;overflow:auto;padding:2px 6px 8px;scrollbar-width:thin}
+.vis-sec{outline:none}
+.vis-cat{margin:9px 2px 5px;font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.1em;color:#58a7ff}
+.vis-ftile{min-width:0;padding:3px;border:1px solid transparent;border-radius:5px;cursor:pointer;user-select:none;outline:none}
+.vis-ftile:hover{background:rgba(127,127,127,.12)}
+.vis-ftile.sel{background:rgba(88,167,255,.16);border-color:rgba(88,167,255,.5)}
+.vis-ftile:focus-visible{border-color:#58a7ff}
+.vis-fth{position:relative;aspect-ratio:16/9;border-radius:3px;overflow:hidden;background:#05080c}
+.vis-name{display:block;margin-top:4px;font-size:11px;font-weight:600;line-height:1.2;color:var(--text,#e7edf5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* video effects: a row per type, a tile per speed */
+.vis-fxrow{margin:0 0 8px}
+.vis-fxname{display:flex;align-items:baseline;gap:6px;margin:0 2px 4px;min-width:0}
+.vis-fxname b{font-size:11.5px;font-weight:700;color:var(--text,#e7edf5);white-space:nowrap}
+.vis-fxname span{font-size:10.5px;color:var(--muted,#9aabbd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vis-fxgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-width:520px}
+.vis-fpat{position:absolute;inset:0;background:no-repeat 0 0/100% 100%}
+.vis-fth{background:linear-gradient(135deg,#0b1a2c,#05080c 60%,#101c2a);border:1px solid #1f2935}
+.vis-on{position:absolute;left:4px;top:4px;padding:2px 4px;border-radius:3px;background:#58a7ff;color:#04121f;font-weight:700;font-size:8.5px;letter-spacing:.08em;line-height:1.1;display:none}
+.vis-ftile.on .vis-on{display:block}
+.vis-ftile.on .vis-fth{border-color:#58a7ff;box-shadow:0 0 0 1px #58a7ff}
+.vis-ftile .vis-name{text-align:center}
+.vis-foot{flex:none;padding:4px 8px 5px;border-top:1px solid var(--line,#2a3342);font-size:10px;line-height:1.3;color:var(--muted,#9aabbd);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* light theme: the light theme's own accent and lines */
+html[data-theme-light="1"] .vis-cat{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vis-ftile.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
+html[data-theme-light="1"] .vis-on{background:var(--lt-fill);color:#fff}
+html[data-theme-light="1"] .vis-ftile.on .vis-fth{border-color:var(--lt-fill);box-shadow:0 0 0 1px var(--lt-fill)}
+html[data-theme-light="1"] .vis-foot{border-top-color:var(--lt-line)}
 /* ===== 2.0 FILE MANAGER (files.js): a row under the playlist and Lyrics Settings; .main spans every row ===== */
 #vpFiles,#vpFilesSplit{display:none}
 html.vpf-on .app{grid-template-rows:38px minmax(0,1fr) 6px var(--vpf-h,50vh)}
@@ -5187,6 +5234,97 @@ window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'proj
  for(const name of ['renderOverlayStatus','vpSubPaint','vp20WebPaint','vpcPaint']){let f=window[name];if(typeof f!=='function')continue;
   window[name]=function(){let r=f.apply(this,arguments);paintAll();return r}}
 })();
+/* 2.0.11 Visuals data, written by tools/visuals/make-data.mjs: the bars of the flash clips (see visuals.js).
+   Do not edit by hand. */
+const VIS_FLASH={"hard":{"e":[0,277,394,512,625,742,849,957,982,1065,1451,1490,1608,1715,1823,1920],"f":["080888880088888","888000008800000","080888880088888","888800008888888","888888880088888","088888888888888","888000008800000","888888880088888","888800008888888","080888880088888","888888888800000","888808088888888","080888880088888","888808088888888","080888888088888","888888888800000","888808888888888","080888880088888","888088088800000","080888888088888","888008088800000","080888880088888","888880888888888","888888888088888","088888888888888","888008088800000","888888880088888","888880888888888","080888888088888","888888888808080","888808088888888","080888880088888","888808088888888","080888888088888","888888888808080","888808888888888","080888880088888","888088088800808","080888888088888","888008088808088","080888880088888","888880888888888","888888888088888","088888888888888","888008088808088","888888880088888","888880888888888","080888888088888","888888888808080","888808088888888","080888880088888","888808088888888","080888888088888","888888888808080","888808888888888","080888880088888","888088088800808","080888888088888","888008088808088","080888880088888","888880888888888","888888888088888","000888888888888","888008088808088","888888880088888","888080888888888","000888888088888","888888888808080","888008088888888","000888880088888","888008088888888","000888888088888"]},"fade1":{"e":[0,514,982,1451,1920],"f":["8000","5000","2000","0080","0060","0030","0000","0700","0400","0100","0008","0005","0002","8800","6600","3300","0000","0077","0044","0011","8080","5050","2020","0808","0606","0303","0000","7000","4000","1000","0080","0050","0020","0800","0600","0300","0000","0007","0004","0001","8800","5500","2200","0088","0066","0033","0000","7070","4040","1010","0808","0505","0202","8000","6000","3000","0000","0070","0040","0010","0800","0500","0200","0008","0006","0003","0000","7700","4400","1100","0088","0055","0022","8080","6060","3030","0000","0707","0404","0101"]},"fade2":{"e":[0,514,982,1451,1920],"f":["8000","6000","4000","2000","0000","0080","0060","0040","0020","0000","0800","0600","0400","0200","0000","0008","0006","0004","0002","0000","8800","6600","4400","2200","0000","0088","0066","0044","0022","0000","8080","6060","4040","2020","0000","0808","0606","0404","0202","0000","8000","6000","4000","2000","0000","0080","0060","0040","0020","0000","0800","0600","0400","0200","0000","0008","0006","0004","0002","0000","8800","6600","4400","2200","0000","0088","0066","0044","0022","0000","8080","6060","4040","2020","0000","0808","0606","0404","0202","0000","8000","6000","4000","2000","0000","0080","0060","0040","0020","0000","0800","0600","0400","0200","0000","0008","0006","0004","0002","0000","8800","6600","4400","2200","0000","0088","0066","0044","0022","0000","8080","6060","4040","2020","0000","0808","0606","0404","0202","0000"]},"fade3":{"e":[0,514,982,1451,1920],"f":["8000","7000","6000","5000","4000","3000","2000","1000","0000","0080","0080","0070","0060","0050","0040","0030","0020","0010","0000","0800","0800","0700","0600","0500","0400","0300","0200","0100","0000","0008","0008","0007","0006","0005","0004","0003","0002","0001","0000","8800","8800","7700","6600","5500","4400","3300","2200","1100","0000","0088","0088","0077","0066","0055","0044","0033","0022","0011","0000","8080","8080","7070","6060","5050","4040","3030","2020","1010","0000","0808","0808","0707","0606","0505","0404","0303","0202","0101","0000","8000","8000","7000","6000","5000","4000","3000","2000","1000","0000","0080","0080","0070","0060","0050","0040","0030","0020","0010","0000","0800","0800","0700","0600","0500","0400","0300","0200","0100","0000","0008","0008","0007","0006","0005","0004","0003","0002"]}};
+/* ===== 2.0.11 VISUALS: ready-made visuals, the file manager's VISUALS tab (between the playlist and EFFECTS).
+   VIDEO EFFECTS > FLASH: Flash and Fade Flash, each Fast / Medium / Slow (VIS_FX): white bars over the VJ picture and
+   under the lyric in every output (#vpVis, after #vpFxo; sent as vp-vis {id, seq}). The bars are those of the clips in
+   EFFECTS\FLASH, read frame by frame (VIS_FLASH, visdata.js: edges in 1920ths of the width, then per frame one digit 0-8
+   per bar, its brightness in eighths); Flash Medium / Slow are its bars at half and a quarter of the speed. One plays at
+   a time and loops until it is switched off. A click switches it on or off, a longer press plays it while held; commands
+   vis.* (keys; MIDI learns them as Hold) and vis.off. window.vpVisuals for tests. ===== */
+const VIS_UI=!!(typeof VP141!=='undefined'&&VP141.ui);
+const VIS_FX=[
+ {id:'flash.fast',type:'Flash',speed:'Fast',pat:'hard',fps:24},
+ {id:'flash.medium',type:'Flash',speed:'Medium',pat:'hard',fps:12},
+ {id:'flash.slow',type:'Flash',speed:'Slow',pat:'hard',fps:6},
+ {id:'fade.fast',type:'Fade Flash',speed:'Fast',pat:'fade1',fps:24},
+ {id:'fade.medium',type:'Fade Flash',speed:'Medium',pat:'fade2',fps:24},
+ {id:'fade.slow',type:'Fade Flash',speed:'Slow',pat:'fade3',fps:24}];
+const VIS_FXBY=new Map(VIS_FX.map(d=>[d.id,d])),VIS_TYPES=[['Flash','Bars that cut on and off'],['Fade Flash','Bars that flash and fade out']];
+/* each pattern's frames as CSS gradients (made once) */
+const VISG={};
+function visFrames(pat){if(VISG[pat])return VISG[pat];let P=VIS_FLASH[pat],E=P.e,W=E[E.length-1],pc=x=>(x/W*100).toFixed(3)+'%';
+ return VISG[pat]=P.f.map(row=>{let s=[];for(let i=0;i<row.length;i++){let k=+row[i];s.push('rgba(255,255,255,'+(k/8)+') '+pc(E[i])+' '+pc(E[i+1]))}return 'linear-gradient(90deg,'+s.join(',')+')'})}
+
+/* ---------- the player: every window that shows the VJ picture (main window's stage, Project / VJ Loop Output, web pages) ---------- */
+const VISP={id:null,seq:-1,t0:0,raf:0,last:-1};
+function visEl(){let scr=$('#outputScreen');if(!scr)return null;let e=document.getElementById('vpVis');
+ if(!e||!e.isConnected){try{if(typeof vfxoEl==='function')vfxoEl()}catch(x){}e=document.createElement('div');e.id='vpVis';e.setAttribute('aria-hidden','true');scr.insertBefore(e,$('#outputText'))}return e}
+function visApply(id,seq){let d=id&&VIS_FXBY.get(id);
+ if(!d){VISP.id=null;if(VISP.raf)cancelAnimationFrame(VISP.raf);VISP.raf=0;let e=document.getElementById('vpVis');if(e){e.style.backgroundImage='';e.classList.remove('on')}return}
+ if(VISP.id!==id||VISP.seq!==seq){VISP.id=id;VISP.seq=seq;VISP.t0=performance.now();VISP.last=-1}
+ let e=visEl();if(e)e.classList.add('on');if(!VISP.raf)VISP.raf=requestAnimationFrame(visTick)}
+function visTick(now){VISP.raf=0;let d=VIS_FXBY.get(VISP.id);if(!d)return;let fr=visFrames(d.pat),i=Math.floor(Math.max(0,now-VISP.t0)*d.fps/1000)%fr.length;
+ if(i!==VISP.last){VISP.last=i;let e=visEl();if(e)e.style.backgroundImage=fr[i]}VISP.raf=requestAnimationFrame(visTick)}
+if(typeof isOutputWindow!=='undefined'&&isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{let d=e.data;if(d?.type==='vp-vis')visApply(d.id,d.seq)});
+
+/* ---------- the main window: what plays, the commands, the tab ---------- */
+const VISS={id:null,seq:0};
+function visSend(){visApply(VISS.id,VISS.seq);try{if(typeof outputBus!=='undefined'&&outputBus&&vpBooted)outputBus.postMessage({type:'vp-vis',id:VISS.id,seq:VISS.seq})}catch(e){}
+ document.body.classList.toggle('vis-fx-on',!!VISS.id);visPaintFx()}
+/* on: true / false, or left out to switch it */
+function visFx(id,on){if(!VIS_FXBY.has(id))return false;let cur=VISS.id===id;if(on===undefined)on=!cur;
+ if(on){VISS.id=id;VISS.seq++}else if(cur)VISS.id=null;else return false;visSend();return true}
+function visStop(){if(!VISS.id)return false;VISS.id=null;visSend();return true}
+
+let visEl0=null;
+function visFxHtml(){return '<div class="vis-cat" role="presentation">FLASH</div>'+VIS_TYPES.map(([t,desc])=>'<div class="vis-fxrow"><div class="vis-fxname"><b>'+t+'</b><span>'+desc+'</span></div><div class="vis-fxgrid" role="presentation">'+
+  VIS_FX.filter(d=>d.type===t).map(d=>'<div class="vis-ftile" role="option" tabindex="-1" data-vfx="'+d.id+'" aria-label="'+t+' '+d.speed+'" title="'+t+' · '+d.speed+'\nClick: on or off · press and hold: while held">'+
+  '<div class="vis-fth"><i class="vis-fpat"></i><span class="vis-on">ON</span></div><span class="vis-name">'+d.speed+'</span></div>').join('')+'</div></div>').join('')}
+function visPaintFx(){let el=visEl0;if(!el)return;el.querySelectorAll('.vis-ftile').forEach(t=>{let on=VISS.id===t.dataset.vfx;t.classList.toggle('on',on);t.setAttribute('aria-selected',String(on));visTileAnim(t,on||t.matches(':hover'))});
+ let f=el.querySelector('.vis-foot');if(f){let t=VISS.id?'ON: '+(d=>d.type+' · '+d.speed)(VIS_FXBY.get(VISS.id))+' · click it again to stop':'Over the VJ picture, under the lyrics · click: on or off · press and hold: while held';if(f.textContent!==t)f.textContent=t}}
+/* the effect tiles' small moving pictures (while the pointer is on one, and while it plays) */
+const visAnim=new Map();let visAnimRaf=0;
+function visTileAnim(t,on){let d=VIS_FXBY.get(t.dataset.vfx),p=t.querySelector('.vis-fpat');if(!d||!p)return;
+ if(on){if(!visAnim.has(t))visAnim.set(t,performance.now());if(!visAnimRaf)visAnimRaf=requestAnimationFrame(visAnimTick)}else{visAnim.delete(t);p.style.backgroundImage=visFrames(d.pat)[0]}}
+function visAnimTick(now){visAnimRaf=0;for(const [t,t0] of visAnim){if(!t.isConnected){visAnim.delete(t);continue}let d=VIS_FXBY.get(t.dataset.vfx),fr=visFrames(d.pat);t.querySelector('.vis-fpat').style.backgroundImage=fr[Math.floor((now-t0)*d.fps/1000)%fr.length]}
+ if(visAnim.size)visAnimRaf=requestAnimationFrame(visAnimTick)}
+/* keys while the focus is in the tab (called by the file manager's key handler) */
+window.visLibKey=function(e){let a=document.activeElement,pane=a?.closest?.('.vis-pane');if(!pane)return false;
+ let items=[...pane.querySelectorAll('.vis-ftile')],i=items.indexOf(a.closest('.vis-ftile'));
+ if(i<0){if(e.key==='ArrowDown'&&items.length){e.preventDefault();visSelect(items[0]);return true}return false}
+ if(/^Arrow/.test(e.key)){e.preventDefault();let cur=items[i],r=cur.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,best=null,bd=1e9;
+  for(const t of items){if(t===cur)continue;let q=t.getBoundingClientRect(),dx=q.left+q.width/2-cx,dy=q.top+q.height/2-cy;
+   let ok=e.key==='ArrowRight'?dx>4&&Math.abs(dy)<r.height/2:e.key==='ArrowLeft'?dx<-4&&Math.abs(dy)<r.height/2:e.key==='ArrowDown'?dy>4:dy<-4;if(!ok)continue;let dd=Math.abs(dx)+Math.abs(dy)*2;if(dd<bd){bd=dd;best=t}}
+  if(!best&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))best=items[i+(e.key==='ArrowRight'?1:-1)];if(best)visSelect(best);return true}
+ if(e.key==='Enter'||e.key===' '){e.preventDefault();visFx(items[i].dataset.vfx);return true}
+ if(e.key==='Escape'&&VISS.id){e.preventDefault();visStop();return true}
+ return false};
+function visSelect(t){visEl0?.querySelectorAll('.vis-ftile.sel').forEach(x=>x.classList.remove('sel'));t.classList.add('sel');t.focus({preventScroll:true});t.scrollIntoView({block:'nearest'})}
+window.vpVisPane=function(el){if(!el||el.__vis||!VIS_UI)return;el.__vis=true;visEl0=el;el.classList.add('vis-pane');
+ el.innerHTML='<div class="vpf-bar"><span class="vpf-tag">VISUALS</span><span class="vis-title">VIDEO EFFECTS</span></div>'+
+  '<div class="vis-body"><div class="vis-sec" role="listbox" aria-label="Video effects">'+visFxHtml()+'</div></div><div class="vis-foot" aria-live="polite"></div>';
+ const F=el.querySelector('.vis-sec');
+ /* a click switches, a press held longer plays while held */
+ F.addEventListener('pointerdown',e=>{let t=e.target.closest('.vis-ftile');if(!t||e.button!==0)return;e.preventDefault();visSelect(t);let id=t.dataset.vfx;
+  if(VISS.id===id){visFx(id,false);return}visFx(id,true);let t0=performance.now();
+  const up=()=>{removeEventListener('pointerup',up,true);removeEventListener('pointercancel',up,true);if(performance.now()-t0>450&&VISS.id===id)visFx(id,false)};addEventListener('pointerup',up,true);addEventListener('pointercancel',up,true)});
+ F.addEventListener('pointerover',e=>{let t=e.target.closest('.vis-ftile');if(t)visTileAnim(t,true)});
+ F.addEventListener('pointerout',e=>{let t=e.target.closest('.vis-ftile');if(t&&!t.contains(e.relatedTarget))visTileAnim(t,VISS.id===t.dataset.vfx)});
+ visPaintFx()};
+(function(){if(!VIS_UI)return;
+ /* a new output window gets the effect that plays */
+ let po=window.publishOutput;if(typeof po==='function')window.publishOutput=function(){let r=po.apply(this,arguments);try{if(typeof outputBus!=='undefined'&&outputBus&&vpBooted)outputBus.postMessage({type:'vp-vis',id:VISS.id,seq:VISS.seq})}catch(e){}return r};
+ /* commands (keys, MIDI): each effect switches; MIDI learns them as Hold (on while the pad is down) */
+ if(typeof vpkAdd==='function'&&typeof VPK_BY!=='undefined'){const G='VISUALS';
+  for(const d of VIS_FX){let id='vis.'+d.id;vpkAdd(id,G,d.type+' · '+d.speed+' (MIDI: while held)','any',null,()=>visFx(d.id));let c=VPK_BY[id];if(c){c.get=()=>VISS.id===d.id;c.set=v=>visFx(d.id,!!v);c.hold=true}}
+  vpkAdd('vis.off',G,'Video effects off','any',null,()=>visStop());
+  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}}
+ window.vpVisuals={effects:()=>VIS_FX.map(d=>({id:d.id,type:d.type,speed:d.speed,fps:d.fps,frames:VIS_FLASH[d.pat].f.length})),
+  fx:(id,on)=>id?visFx(id,on):visStop(),playing:()=>VISS.id,frame:()=>({id:VISP.id,frame:VISP.last,bg:document.getElementById('vpVis')?.style.backgroundImage||''})};
+})();
 /* ===== 2.0 FILE MANAGER: under the playlist and Lyrics Settings (desktop app, windows wider than 1100 px).
    DESKTOP starts on This PC: the Desktop folder, then every drive (C:, D:, and any SSD, hard disk, USB stick or SD card,
    which shows up by itself when plugged in); it keeps up with what is shown (watched folders, drives checked every 2 s).
@@ -5300,7 +5438,7 @@ const vpfDate=new Intl.DateTimeFormat(undefined,{dateStyle:'short',timeStyle:'sh
 const vpfType=it=>{if(it.drive)return{fixed:'Local Disk',external:'External Disk',removable:'Removable Disk',cd:'CD / DVD',ram:'RAM Disk'}[it.drive]||'Drive';if(it.desk)return'Desktop';if(it.dir)return'Folder';let x=(/\.([^.\\/]+)$/.exec(it.name)||[])[1]||'',k=vpfKind(it),X=x.toUpperCase();return k==='video'?(x.toLowerCase()==='vpc'?'VJ loop':X+' video'):k==='lyrics'?'Lyrics':k==='song'?X+' file':k==='image'?X+' image':X?X+' file':'File'};
 const vpfSize=n=>n<1024?n+' B':n<1048576?(n/1024).toFixed(0)+' KB':n<1073741824?(n/1048576).toFixed(1)+' MB':(n/1073741824).toFixed(2)+' GB';
 function vpfPane(root){return vpfPanes[root]}
-function vpfShown(){return vpfState.both?['desktop','project']:vpfState.root==='effects'?[]:[vpfState.root]}
+function vpfShown(){return vpfState.both?['desktop','project']:vpfState.root==='effects'||vpfState.root==='visuals'?[]:[vpfState.root]}
 function vpfActivePane(){let a=document.activeElement,p=a&&a.closest&&a.closest('.vpf-pane');return p?vpfPanes[p.dataset.root]:vpfPanes[vpfState.root]||vpfPanes.desktop}
 
 /* ---------- listing ---------- */
@@ -5507,6 +5645,7 @@ window.addEventListener('blur',vpfMenuClose);
 
 /* ---------- keys (called first by the 1.4.1 key handler: the file manager's own keys win while it has focus) ---------- */
 window.vpFilesKey=e=>{let a=document.activeElement;if(!vpfEl||!a||!vpfEl.contains(a)&&!(vpfMenuEl&&vpfMenuEl.contains(a)))return false;
+ if(a.closest('.vpf-pane[data-root="visuals"]')){let r=window.visLibKey?window.visLibKey(e):false;if(r){e.stopImmediatePropagation();return true}return false}
  if(a.closest('.vpf-pane[data-root="effects"]')){let r=window.vfxLibKey?window.vfxLibKey(e):false;if(r){e.stopImmediatePropagation();return true}return false}
  if(vpfMenuEl&&vpfMenuEl.contains(a)){let bs=[...vpfMenuEl.querySelectorAll('button')],i=bs.indexOf(a);
   if(e.key==='Escape'){vpfMenuClose();vpfActivePane()?.el.querySelector('.vpf-list').focus()}else if(e.key==='ArrowDown')bs[(i+1)%bs.length].focus();else if(e.key==='ArrowUp')bs[(i-1+bs.length)%bs.length].focus();else if(e.key==='Enter'||e.key===' ')a.click();else return false;
@@ -5550,7 +5689,7 @@ function vpfPaneHtml(root){return '<div class="vpf-pane" data-root="'+root+'"><d
  '<div class="vpf-list" tabindex="0" role="listbox" aria-multiselectable="true" aria-label="'+(root==='desktop'?'Desktop':'Project')+' files"></div></div>'}
 function vpfLayout(){if(!vpfEl)return;let app=document.querySelector('.app');if(!app)return;
  vpfEl.classList.toggle('both',!!vpfState.both);vpfEl.classList.toggle('folded',!!vpfState.folded);vpfEl.dataset.root=vpfState.root;
- vpfEl.querySelectorAll('.vpf-tabs [data-root]').forEach(b=>{let on=vpfState.both?b.dataset.root!=='effects':b.dataset.root===vpfState.root;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
+ vpfEl.querySelectorAll('.vpf-tabs [data-root]').forEach(b=>{let on=vpfState.both?b.dataset.root!=='effects'&&b.dataset.root!=='visuals':b.dataset.root===vpfState.root;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
  vpfEl.querySelector('.vpf-both').classList.toggle('on',!!vpfState.both);vpfEl.querySelector('.vpf-both').setAttribute('aria-pressed',String(!!vpfState.both));
  vpfEl.querySelector('.vpf-fold').title=vpfState.folded?'Show the file manager':'Hide the file manager';
  let h=vpfState.folded?32:Math.max(90,Math.min(vpfState.h|0||Math.round(innerHeight*.5),Math.round(innerHeight*.7)));app.style.setProperty('--vpf-h',h+'px');
@@ -5590,16 +5729,18 @@ async function vpfStart(){const D=window.vpDesktop;if(!D?.files||typeof isOutput
  /* PROJECT starts in the open playlist's own folder */
  let pdir=vpfRoots.project;try{let m=vlibMeta(S.playlistId);if(m&&!m.auto&&D.files.project){let r=await D.files.project(vpfDirFor(m),'',true);if(m.dir!==r.name){m.dir=r.name;save()}pdir=r.path}}catch(e){console.error('vPresenter files:',e)}
  let sec=document.createElement('section');sec.id='vpFiles';sec.className='panel vpf';sec.setAttribute('aria-label','File manager');
- sec.innerHTML='<div class="vpf-head"><div class="vpf-tabs" role="tablist"><button type="button" role="tab" data-root="desktop"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">DESKTOP</span></button><button type="button" role="tab" data-root="project"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">PROJECT</span></button><button type="button" role="tab" data-root="effects" title="Effects for the clips in VJ LAYERS: drag one onto a clip"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">EFFECTS</span></button></div>'+
+ sec.innerHTML='<div class="vpf-head"><div class="vpf-tabs" role="tablist"><button type="button" role="tab" data-root="desktop"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">DESKTOP</span></button><button type="button" role="tab" data-root="project"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">PROJECT</span></button><button type="button" role="tab" data-root="visuals" title="Visuals: ready-made video effects"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">VISUALS</span></button><button type="button" role="tab" data-root="effects" title="Effects for the clips in VJ LAYERS: drag one onto a clip"><i class="vpf-tic" aria-hidden="true"></i><span class="vpf-tlab">EFFECTS</span></button></div>'+
   '<button type="button" class="vpf-undo" disabled title="Nothing to undo" aria-label="Undo"><svg viewBox="0 0 16 16"><path d="M5.5 3.5 2.5 6.5l3 3"/><path d="M2.5 6.5h7a4 4 0 0 1 0 8H7"/></svg></button>'+
   '<button type="button" class="vpf-redo" disabled title="Nothing to redo" aria-label="Redo"><svg viewBox="0 0 16 16"><path d="M10.5 3.5l3 3-3 3"/><path d="M13.5 6.5h-7a4 4 0 0 0 0 8H9"/></svg></button>'+
   '<button type="button" class="vpf-both" title="Show Desktop and Project side by side" aria-label="Show both"><svg viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="11" rx="1.2"/><path d="M8 2.5v11"/></svg></button>'+
   '<button type="button" class="vpf-fold" aria-label="Hide or show the file manager"><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></button></div>'+
-  '<div class="vpf-panes">'+vpfPaneHtml('desktop')+'<div class="vpf-mid" role="separator" tabindex="0" aria-label="Share between Desktop and Project" aria-valuemin="10" aria-valuemax="90" title="Drag to give Desktop or Project more room \u00b7 double-click: even \u00b7 right-click: presets"></div>'+vpfPaneHtml('project')+'<div class="vpf-pane" data-root="effects"></div></div>';
+  '<div class="vpf-panes">'+vpfPaneHtml('desktop')+'<div class="vpf-mid" role="separator" tabindex="0" aria-label="Share between Desktop and Project" aria-valuemin="10" aria-valuemax="90" title="Drag to give Desktop or Project more room \u00b7 double-click: even \u00b7 right-click: presets"></div>'+vpfPaneHtml('project')+'<div class="vpf-pane" data-root="visuals"></div><div class="vpf-pane" data-root="effects"></div></div>';
  let split=document.createElement('div');split.id='vpFilesSplit';split.className='vpf-split';split.setAttribute('role','separator');split.setAttribute('aria-label','Resize the file manager');
  app.append(split,sec);vpfEl=sec;vpfSplitWire(sec.querySelector('.vpf-mid'));
  /* 2.0.1: the EFFECTS tab (its list is the effects code's: vfxLibPane) */
  try{window.vfxLibPane?.(sec.querySelector('.vpf-pane[data-root="effects"]'))}catch(e){console.error('vPresenter effects:',e)}
+ /* 2.0.11: the VISUALS tab (visuals.js) */
+ try{window.vpVisPane?.(sec.querySelector('.vpf-pane[data-root="visuals"]'))}catch(e){console.error('vPresenter visuals:',e)}
  for(const root of ['desktop','project']){let base=root==='project'?pdir:vpfRoots[root],saved=vpfState.dir[root];
   let P={root,base,dir:saved&&String(saved).toLowerCase().startsWith(String(base).toLowerCase())?saved:base,items:[],top:[],kids:new Map(),open:new Set((vpfState.open[root]||[]).map(vpfKey)),sel:new Set(),anchor:-1,el:sec.querySelector('.vpf-pane[data-root="'+root+'"]')};vpfPanes[root]=P;vpfWire(P)}
  sec.querySelector('.vpf-tabs').addEventListener('click',e=>{let b=e.target.closest('[data-root]');if(!b)return;if(vpfState.both){vpfState.both=false}vpfState.root=b.dataset.root;vpfState.folded=false;vpfSave();vpfLayout();vpfWatch();if(vpfPanes[vpfState.root])vpfList(vpfPanes[vpfState.root],true)});

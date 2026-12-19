@@ -201,6 +201,16 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   2.0.2 light mode: buttons are filled with `--lt-fill` (the light theme's accent, blue by default; made in `light.js` with
   `--lt-fill-hover`, `--lt-fill-on` for on / selected, `--lt-fill-line`) and white text; songs and lyric lines stay white rows,
   and `.vpm-danger` / `.danger` stay red (`light.css` leaves them out of its button rule).
+  2.0.11 Visuals (files `visdata.js` (written by `tools/visuals/make-data.mjs`, never by hand), `visuals.js`, `visuals.css` in
+  `.dev/feat`, before `files`): the file manager's VISUALS tab (`data-root="visuals"`, between the playlist and EFFECTS;
+  `vpfShown()` is empty there, its keys go to `visLibKey`; `window.vpVisPane` builds it), holding VIDEO EFFECTS > FLASH
+  (`VIS_FX`: Flash / Fade Flash × Fast / Medium / Slow): white bars from `VIS_FLASH` (the clips in `D:\MCGI\VPRESENTER\EFFECTS\FLASH`
+  read by `tools/visuals/flash.mjs`: edges in 1920ths, one digit 0-8 per bar per frame) drawn as a CSS gradient on `#vpVis`
+  (after `#vpFxo`, under the lyric) in every window with `#outputScreen`; sent as `vp-vis` {id, seq} (and by the
+  `publishOutput` wrapper). One at a time (`VISS`), looping; tile click switches, a press held > 450 ms plays while held;
+  commands `vis.<type>.<speed>` (`hold: true`, so MIDI learns Hold) and `vis.off`. `window.vpVisuals` for tests (batch S).
+  (Library VJ loops downloaded from a release were built and then left out of 2.0.11; that work is on the local branch
+  `visuals-loops-wip`.)
 - vPresenter's own folder is `C:\Users\<name>\vPresenter` (`vpHomeDir` in main.cjs): the Project folder, the OBS text file and
   VPCodec's spare folder. Never Documents, Desktop, Pictures, Videos or Music: Windows Security's Controlled folder access
   blocks writes there by apps it does not know (it blocked 2.0's Project folder in Documents). The old
@@ -330,6 +340,7 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
 - `assets/library/*.vplyrics` + `assets/library-index.js` — bundled lyrics library, imported from DHN Prompter.
   The app's search uses a third copy embedded in `index.html` (`window.VPRESENTER_LIBRARY`); all three must match.
   Refresh with the scripts in `tools/dhn-library` (see its README) — never hand-edit the embedded copy.
+- `tools/visuals` — 2.0.11 Visuals: `flash.mjs` reads the flash clips into `flash.json`, `make-data.mjs` writes `visdata.js`.
 - `.github/workflows/` — Windows build and GitHub Pages.
 - `tools/break-test` — scripted event-scenario tests (`node tools/break-test/run.mjs`); report in `BREAK-TEST-1.4.md`.
   The overlay checks load it in headless Microsoft Edge (as OBS would), so they need Edge installed.

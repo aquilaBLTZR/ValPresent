@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.11
+
+- **Visuals**: a new **VISUALS** tab in the file manager (between your playlist and EFFECTS), with ready-made video effects for the presentation
+- **Video Effects**: the **Flash** group, with **Flash** (bars that cut on and off) and **Fade Flash** (bars that flash and fade out), each **Fast**, **Medium** or **Slow**. They play over the VJ picture and under the lyrics, on every output. Click one to switch it on or off, or press and hold it to play it only while held
+- The Flash effects can go on keys (Settings > Keyboard Settings) and MIDI pads (Settings > MIDI Shortcuts), group VISUALS; a MIDI pad plays the effect while it is held
+
 ## What's new in vPresenter 2.0.10
 
 - **Broadcast Link for Wireless Control**: phones and tablets can now control vPresenter from anywhere over the internet, not only on the same Wi-Fi. In Control > Wireless Control (while it is on), tick **Broadcast Link** under the three links: Full Control, Lyric Control and VJ Loop Control each get an internet address to send to the person who uses it. It is the same Broadcast Link as the outputs', so it turns on and off for both
