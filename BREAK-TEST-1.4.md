@@ -660,9 +660,10 @@ saw connected pages that were closed, and L21 ran slower). `stop()` now also end
   Wireless Control off its links answer 404.
 - No real tunnel this time: the requests are the same kinds (long polls, POSTs, single pictures) that passed through
   Cloudflare in the 2.0.9 test. Batch K (Wireless Control on this computer) was run again: its Wireless
-  Control checks (K20-K27, K36-K38, the live video included) passed, 37 of 38 in all. K30 (MIDI) expects a CC button held
-  1.7 s while learning to be learned as Toggle; since 2.0.4 a control still down after 0.6 s is learned as Hold on purpose
-  (the row's list switches it), so that check is out of date, not a new fault.
+  Control checks (K20-K27, K36-K38, the live video included) passed, 37 of 38 in all. K30 (MIDI) still expected a CC
+  button held 1.7 s while learning to be learned as Toggle, as before 2.0.4; it now checks 2.0.4's learning: a CC held
+  down while learning is Hold (lyrics on while held, hidden again when let go), one that sends only its on value is
+  Toggle after 4 s (off, then on at each press).
 
 ## 2.0.9 (R1-R8, Broadcast Link)
 

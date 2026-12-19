@@ -193,7 +193,7 @@ await ev(`(()=>{for(const r of ['desktop','project']){let P=vpFiles.pane(r);if(P
  const off=await ev(`window.vpDesktop.control.setOn(false).then(s=>(vpcStatus=s,{on:s.on,running:s.running}))`);
  rec('K27','Turning Wireless Control off stops its server',!off.on&&!off.running,JSON.stringify(off))}
 
-/* ---------- K28-K34 MIDI shortcuts ---------- */
+/* ---------- K28-K34 MIDI shortcuts (K30 follows 2.0.4's learning: Hold for a control held down, Toggle for one that sends only its on value) ---------- */
 {const send=async(bytes,dev='pad')=>{await ev(`window.__md_${dev}.send(${JSON.stringify(bytes)});1`);await sleep(60)};
  const learn=async(label,id)=>{await ev(`(()=>{let q=document.querySelector('#vpMidiModal .vpmi-q');q.value=${JSON.stringify(label)};q.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#vpMidiModal .vpmi-row[data-id="${id}"] [data-learn]').click();return 1})()`);await sleep(80)};
  const map=()=>ev(`vpMidi.state().map`);
@@ -208,10 +208,20 @@ await ev(`(()=>{for(const r of ['desktop','project']){let P=vpFiles.pane(r);if(P
  rec('K29','MIDI: a learned note runs its command',(await map())['lyrics.next']?.k==='n:0:36'&&b===a+1,JSON.stringify([a,b]));
  await learn('Previous lyric','lyrics.prev');await send([0xB0,20,127]);await send([0xB0,20,0]);await sleep(100);
  a=await ev(`S.live`);await send([0xB0,20,127]);await sleep(200);await send([0xB0,20,0]);await sleep(300);const c=await ev(`S.live`);
- await learn('Show / hide lyrics','lyrics.toggle');await send([0xB0,21,127]);await sleep(1700);
- await send([0xB0,21,0]);await sleep(1300);const v1=await ev(`lyricsVisible&&!lyricsHiding`);await send([0xB0,21,127]);await sleep(1300);const v2=await ev(`lyricsVisible&&!lyricsHiding`);
+ /* 2.0.4 learning: a CC held down while learning (its 0 comes later) is Hold, on while held and back when let go; one that
+    sends only its on value (a button set to toggle) is Toggle after 4 s */
+ const vis=()=>ev(`lyricsVisible&&!lyricsHiding`);
+ await learn('Show / hide lyrics','lyrics.toggle');await send([0xB0,21,127]);await sleep(1700);await send([0xB0,21,0]);await sleep(300);
+ const hold=(await map())['lyrics.toggle'];
+ await ev(`hideLyrics();1`);await sleep(1300);
+ await send([0xB0,21,127]);await sleep(900);const h1=await vis();await send([0xB0,21,0]);await sleep(1300);const h2=await vis();
+ await ev(`showLyrics();1`);await sleep(1300);
+ await learn('Show / hide lyrics','lyrics.toggle');await send([0xB0,21,127]);await sleep(4500);
+ const tog=(await map())['lyrics.toggle'];
+ await send([0xB0,21,0]);await sleep(1300);const v1=await vis();await send([0xB0,21,127]);await sleep(1300);const v2=await vis();
  const mp=await map();
- rec('K30','MIDI: CC button fires once per press, CC toggle on every press',mp['lyrics.prev']?.s==='btn'&&c===a-1&&mp['lyrics.toggle']?.s==='tog'&&v1===false&&v2===true,JSON.stringify({a,c,v1,v2,prev:mp['lyrics.prev'],tog:mp['lyrics.toggle']}));
+ rec('K30','MIDI: a CC button fires once per press; a CC held while learning is Hold (on while held), one that sends only its on value is Toggle (on, off at each press)',
+  mp['lyrics.prev']?.s==='btn'&&c===a-1&&hold?.s==='btn'&&h1===true&&h2===false&&tog?.s==='tog'&&v1===false&&v2===true,JSON.stringify({a,c,prev:mp['lyrics.prev'],hold,h1,h2,tog,v1,v2}));
  await learn('Play VJ loop 2','vj.loop.2');await send([0xC0,4]);await sleep(100);await send([0xC0,4]);await sleep(1500);const pc=await ev(`S.liveLoop`);
  await learn('Next VJ loop','vj.next');for(let i=0;i<5;i++)await send([0xB0,22,1]);await sleep(500);
  a=await ev(`S.liveLoop`);await send([0xB0,22,1]);await sleep(1200);const e1=await ev(`S.liveLoop`);await send([0xB0,22,127]);await sleep(1200);const e2=await ev(`S.liveLoop`);
