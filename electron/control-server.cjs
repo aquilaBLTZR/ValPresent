@@ -23,6 +23,14 @@
 //   POST /<key>/rtc          {device, sdp}: a WebRTC offer for the live preview -> {ok, sdp} (the answer; electron/control-rtc.cjs)
 //   GET  /<key>/preview      Project Output as a JPEG stream (multipart/x-mixed-replace), ?device= (for a phone without WebRTC)
 //   GET  /<key>/thumb/<id>   a VJ loop's thumbnail
+//
+// 2.0.10 Broadcast Link: the same links also work from anywhere over the internet, at
+// <Broadcast Link>/control/<key> (overlay-server.cjs hands those requests to handleLink, only while Wireless Control is
+// on). Cloudflare's quick tunnels carry no event streams, so a page there asks for the state instead:
+//   GET  /<key>/poll         ?device=&since=N: waits up to 20 s for a state newer than N -> {v, state}, or {released: why}
+//   GET  /<key>/frame        ?device=: one JPEG of the preview (the page asks about 3 a second)
+// and gets no WebRTC preview (/rtc answers 404 there): it would need the computer's local addresses, which a phone
+// elsewhere cannot reach.
 const http = require("node:http");
 const fs = require("node:fs");
 const os = require("node:os");
@@ -32,6 +40,8 @@ const crypto = require("node:crypto");
 const DEFAULT_PORT = 7380;
 const PORT_TRIES = 10;
 const GRACE_MS = 2 * 60 * 1000;
+const POLL_WAIT = 20000;
+const POLL_SEEN = 30000; // a page over the link that asked in the last 30 s counts as connected
 const ROLES = ["full", "lyrics", "vj"];
 const ROLE_NAME = { full: "Full Control", lyrics: "Lyric Control", vj: "VJ Loop Control" };
 const COMMON = ["song", "playlist"];
@@ -89,13 +99,16 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
   saveSettings();
 
   let server = null, boundPort = 0, error = "";
-  let state = "{}";
+  let state = "{}", stateV = 1;
+  const gone = new Map(); // device -> why it was let go (told to a page over the link at its next poll)
   const thumbs = new Map(); // loop id -> {type, data}
-  // role -> {device, name, since, lastSeen, events:Set(res), previews:Set(res)}
+  // role -> {device, name, since, lastSeen, events:Set(res), previews:Set(res), polls:Set(fn), polledAt, link}
   const holders = new Map();
   const roleOfKey = key => ROLES.find(r => settings.keys[r] === key) || "";
 
-  const alive = h => !!h && (h.events.size > 0 || h.previews.size > 0 || Date.now() - h.lastSeen < GRACE_MS);
+  const polling = h => h.polls.size > 0 || Date.now() - h.polledAt < POLL_SEEN;
+  const online = h => h.events.size > 0 || polling(h);
+  const alive = h => !!h && (h.events.size > 0 || h.previews.size > 0 || h.polls.size > 0 || Date.now() - h.lastSeen < GRACE_MS);
   function status() {
     const ips = boundPort && host !== "127.0.0.1" ? lanAddresses() : [];
     const urls = {};
@@ -106,9 +119,9 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     const devices = {};
     for (const r of ROLES) {
       const h = holders.get(r);
-      devices[r] = h && alive(h) ? { name: h.name, online: h.events.size > 0, since: h.since } : null;
+      devices[r] = h && alive(h) ? { name: h.name, online: online(h), since: h.since, link: !!h.link } : null;
     }
-    return { on: settings.on, running: !!boundPort, port: boundPort, preferredPort, local: host === "127.0.0.1", urls, devices, error };
+    return { on: settings.on, running: !!boundPort, port: boundPort, preferredPort, local: host === "127.0.0.1", urls, keys: { ...settings.keys }, devices, error };
   }
   const changed = () => { try { onStatus && onStatus(status()); } catch {} };
 
@@ -121,6 +134,11 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     if (!h) return;
     holders.delete(role);
     for (const res of h.events) { try { sse(res, JSON.stringify({ type: "released", why })); res.end(); } catch {} }
+    if (h.link) {
+      gone.set(h.device, why);
+      if (gone.size > 50) gone.delete(gone.keys().next().value);
+      for (const w of [...h.polls]) w({ released: why });
+    }
     for (const res of h.previews) { try { res.end(); } catch {} }
     if (rtc) rtc.close(role + ":" + h.device);
     changed();
@@ -163,7 +181,21 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     previewTimer = setTimeout(tick, 0);
   }
 
-  async function handle(req, res) {
+  // one JPEG of the preview for pages over the link; a page asking within 250 ms of another gets the same picture
+  let frame = null, frameAt = 0, framePending = null, frameAsked = 0;
+  function frameNow() {
+    frameAsked = Date.now();
+    if (frame && Date.now() - frameAt < 250) return Promise.resolve(frame);
+    if (!framePending) {
+      framePending = Promise.resolve().then(() => capture ? capture() : null)
+        .then(jpg => { if (jpg && jpg.length) { frame = jpg; frameAt = Date.now(); } return frame; }, () => frame)
+        .finally(() => { framePending = null; });
+    }
+    return framePending;
+  }
+  const quiet = { "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex, nofollow" };
+
+  async function handle(req, res, link) {
     let url;
     try { url = new URL(req.url, "http://control"); } catch { res.writeHead(400); return res.end(); }
     const parts = url.pathname.split("/").filter(Boolean);
@@ -182,8 +214,8 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     if (!sub && req.method === "GET") {
       return fs.readFile(pageFile, (err, html) => {
         if (err) { res.writeHead(500); return res.end(); }
-        res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer" });
-        res.end(String(html).split("__VP_ROLE_NAME__").join(ROLE_NAME[role]).split("__VP_ROLE__").join(role));
+        res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", ...quiet });
+        res.end(String(html).split("__VP_ROLE_NAME__").join(ROLE_NAME[role]).split("__VP_ROLE__").join(role).split("__VP_VIA__").join(link ? "link" : ""));
       });
     }
     if (sub === "hello" && req.method === "POST") {
@@ -198,8 +230,9 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
       }
       const h = holders.get(role);
       if (h && h.device !== dev && alive(h)) return json(res, 409, { ok: false, reason: "busy", by: h.name });
-      if (h && h.device === dev) { h.name = name; h.lastSeen = Date.now(); }
-      else holders.set(role, { device: dev, name, since: Date.now(), lastSeen: Date.now(), events: new Set(), previews: new Set() });
+      gone.delete(dev);
+      if (h && h.device === dev) { h.name = name; h.lastSeen = Date.now(); h.link = !!link; }
+      else holders.set(role, { device: dev, name, since: Date.now(), lastSeen: Date.now(), events: new Set(), previews: new Set(), polls: new Set(), polledAt: 0, link: !!link });
       changed();
       return json(res, 200, { ok: true, role, name, roleName: ROLE_NAME[role], kind: deviceKind(req.headers["user-agent"]) });
     }
@@ -216,6 +249,41 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
       changed();
       return;
     }
+    if (sub === "poll" && req.method === "GET") {
+      if (!holds(role, device)) {
+        const why = gone.get(device);
+        if (why) { gone.delete(device); return json(res, 200, { released: why }); }
+        return json(res, 409, { ok: false, reason: "released" });
+      }
+      const h = holders.get(role);
+      const wasOnline = online(h);
+      h.lastSeen = h.polledAt = Date.now();
+      const since = Number(url.searchParams.get("since")) || 0;
+      let done = false, timer = 0;
+      const answer = extra => {
+        if (done) return;
+        done = true; clearTimeout(timer); h.polls.delete(answer);
+        h.lastSeen = h.polledAt = Date.now();
+        try {
+          res.writeHead(200, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" });
+          res.end(extra ? JSON.stringify(extra) : '{"v":' + stateV + ',"state":' + state + "}");
+        } catch {}
+      };
+      if (!wasOnline) changed();
+      if (since !== stateV) return answer();
+      h.polls.add(answer);
+      timer = setTimeout(() => answer(), POLL_WAIT);
+      req.on("close", () => { if (!done) { done = true; clearTimeout(timer); h.polls.delete(answer); } });
+      return;
+    }
+    if (sub === "frame" && req.method === "GET") {
+      if (!holds(role, device)) { res.writeHead(409, { "Cache-Control": "no-store" }); return res.end(); }
+      holders.get(role).lastSeen = Date.now();
+      const jpg = await frameNow();
+      if (!jpg) { res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
+      res.writeHead(200, { "Content-Type": "image/jpeg", "Content-Length": jpg.length, "Cache-Control": "no-store" });
+      return res.end(jpg);
+    }
     if (sub === "cmd" && req.method === "POST") {
       let body;
       try { body = await readBody(req); } catch { return json(res, 400, { ok: false }); }
@@ -229,7 +297,7 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
       return res.end();
     }
     if (sub === "rtc" && req.method === "POST") {
-      if (!rtc) return json(res, 404, { ok: false });
+      if (!rtc || link) return json(res, 404, { ok: false });
       let body;
       try { body = await readBody(req, 65536); } catch { return json(res, 400, { ok: false }); }
       const dev = String(body.device || "");
@@ -293,9 +361,15 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     for (const h of holders.values()) for (const res of h.events) { try { res.write(": ping\n\n"); } catch {} }
     // a holder that has been away longer than the grace time lets go of the link
     let drop = false;
-    for (const [r, h] of holders) if (!alive(h)) { holders.delete(r); drop = true; }
+    for (const [r, h] of holders) {
+      if (!alive(h)) { holders.delete(r); drop = true; continue; }
+      // a page over the link that stopped asking shows as away
+      const on = online(h);
+      if (h.link && h.wasOnline !== undefined && h.wasOnline !== on) drop = true;
+      h.wasOnline = on;
+    }
     if (drop) changed();
-  }, 15000);
+  }, 5000);
   ping.unref();
 
   return {
@@ -318,8 +392,21 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     // the main window's state (JSON text), sent to every controller when it changes
     publish(json) {
       if (typeof json !== "string" || json === state) return;
-      state = json;
-      for (const h of holders.values()) for (const res of h.events) sse(res, json);
+      state = json; stateV++;
+      for (const h of holders.values()) {
+        for (const res of h.events) sse(res, json);
+        for (const w of [...h.polls]) w();
+      }
+    },
+    // a request over Broadcast Link (path = /<key>/...), only while Wireless Control is on
+    handleLink(req, res, p) {
+      if (!settings.on) {
+        res.writeHead(404, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", ...quiet });
+        return res.end('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>vPresenter</title><body style="font:16px system-ui;background:#101216;color:#e6e9ee;display:grid;place-items:center;height:90vh;margin:0;text-align:center"><p>Wireless control is off.<br>Ask the operator to turn it on.</p>');
+      }
+      const q = req.url.indexOf("?");
+      req.url = p + (q >= 0 ? req.url.slice(q) : "");
+      handle(req, res, true).catch(() => { try { res.writeHead(500); res.end(); } catch {} });
     },
     setThumbs(list) {
       thumbs.clear();
@@ -328,8 +415,8 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
         if (m && t.id) thumbs.set(String(t.id), { type: m[1], data: Buffer.from(m[2], "base64") });
       }
     },
-    connected: () => [...holders.values()].filter(h => h.events.size > 0).length,
-    previewing: () => previewClients() > 0 || !!(rtc && rtc.viewers() > 0),
+    connected: () => [...holders.values()].filter(online).length,
+    previewing: () => previewClients() > 0 || !!(rtc && rtc.viewers() > 0) || Date.now() - frameAsked < 5000,
     async close() { clearInterval(ping); await stop(); }
   };
 }

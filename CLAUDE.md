@@ -260,7 +260,9 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `broadcast.css` (`window.vpBroadcast`): the option goes under "Allow other computers" in the Lyrics Output, Subtitle
   Output and web Project / VJ Loop Output dialogs (wrappers on `renderOverlayStatus`, `vpSubPaint`, `vp20WebPaint`); the
   Lyrics Output dialog removes every `<p>` (1.4.2: "only what is needed"), so its text is in `div`s. OWN DOMAIN… shows
-  only while the link is on.
+  only while the link is on. 2.0.10: also in Wireless Control (after `.vpc-note`, so only while it is on; wrapper on
+  `vpcPaint`): each control link at `<link>/control/<key>` (`vpcStatus.keys`). The link server hands those requests,
+  POSTs included, to `control.handleLink` (`overlay.setControlLink` in main.cjs; 404 while Wireless Control is off).
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
   `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).
@@ -302,7 +304,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   do). Links `/<key>` (Full / Lyric / VJ Loop Control), one device each (held 2 minutes after it goes away), `/hello`,
   `/events` (state), `/cmd` (checked against the link), `/rtc` (the live preview's WebRTC offer / answer), `/preview` (JPEG
   stream of Project Output, or of the stage: the fallback for a phone without WebRTC),
-  `/thumb/<id>`.
+  `/thumb/<id>`. 2.0.10 over Broadcast Link (`handleLink`, the page gets `data-via="link"`): `/poll` (`?device=&since=`,
+  long poll, `{v, state}` or `{released: why}`; a device let go is told at its next poll, `gone`) instead of `/events`,
+  `/frame` (one JPEG, about 3 a second) instead of `/preview` and WebRTC (`/rtc` answers 404 over the link: its answer
+  holds this computer's local addresses); a device that polled in the last 30 s is online (`devices[r].link`).
 - `electron/updates.cjs` — updates, as vSplits does them: electron-updater reads the GitHub releases of
   aquilaBLTZR/ValPresent (`build.publish` in package.json writes `app-update.yml`; the release needs `latest.yml`,
   `vPresenter-Setup-<version>.exe` and its `.blockmap`, unrenamed). Checks 8 s after start and every 4 hours, downloads in

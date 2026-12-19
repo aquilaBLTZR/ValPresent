@@ -117,6 +117,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
 
   // Broadcast Link (see the top): its server, key, the pages polling it and the messages kept for them
   let bcServer = null, bcPort = 0, bcKey = "", bcInfo = null, bcAsked = 0, bcAskTimer = 0;
+  let bcControl = null; // Wireless Control's requests over the link: (req, res, "/<control key>/...")
   const bcViewers = new Map(); // page id -> { kind: lyrics | subtitle | project | vjloop, at }
   const bcChan = () => ({ seq: 1, list: [], bytes: 0, waiters: new Set(), syncAt: 0, syncData: "" }); // seq starts at 1: since=0 means a new page
   const bcChans = { overlay: bcChan(), output: bcChan() };
@@ -365,7 +366,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   function bcHandle(req, res) {
     let url;
     try { url = new URL(req.url, "http://broadcast"); } catch { res.writeHead(400); return res.end(); }
-    if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
+    // Wireless Control over the link (2.0.10) also takes commands (POST); everything else only reads
+    if (req.method !== "GET" && req.method !== "HEAD" && !/^\/[a-z0-9]{20}\/control\//.test(url.pathname)) { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
     if (url.pathname === "/robots.txt") {
       res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
       return res.end("User-agent: *\nDisallow: /\n");
@@ -380,6 +382,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     // the key never leaves in a Referer, and search engines keep out
     const quiet = { "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex, nofollow" };
     if (rest === "/") { res.writeHead(302, { Location: `/${m[1]}/overlay`, ...quiet }); return res.end(); }
+    if (rest.startsWith("/control/") && bcControl) return bcControl(req, res, rest.slice(8));
+    if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(rest)) return serveIndex(req, res, quiet);
     if (rest === "/poll" && req.method === "GET") return bcPoll(req, res, url.searchParams);
     if (rest === "/output/request") { bcAsk(); res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
@@ -547,6 +551,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       changed();
     },
     notify: changed,
+    setControlLink(fn) { bcControl = typeof fn === "function" ? fn : null; },
     // OBS text file on / off. Turning it on writes the lyric on screen now, so OBS finds the file at once.
     setTextFile(on) {
       settings.textFile = on === true && !!textDir;

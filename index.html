@@ -373,7 +373,17 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
-   2.0.9
+   2.0.10
+   - VERSION: 2.0.10 (package.json, VP_VERSION, release tag v2.0.10). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - NEW (Broadcast Link for Wireless Control): the three control links (Full / Lyric / VJ Loop Control) also work from
+     anywhere over the internet, at <Broadcast Link>/control/<key>. The option is in the Wireless Control dialog under its
+     links (shown while Wireless Control is on); it is the same Broadcast Link as the outputs'. The link server hands
+     those requests (POSTs too) to control-server.cjs (handleLink, 404 while Wireless Control is off). The phone page
+     over the link (data-via="link") asks for the state (/poll, a long poll) instead of the event stream, and gets the
+     preview as single pictures (/frame, about 3 a second) instead of WebRTC, which needs this computer's own network
+     (/rtc answers 404 over the link, so its local addresses never leave). DISCONNECT reaches it at its next answer; the
+     dialog marks a device "over the internet"; it counts as connected (and for the close warning) while it asks.
    - VERSION: 2.0.9 (package.json, VP_VERSION, release tag v2.0.9). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
    - NEW (Broadcast Link): Lyrics Output, Subtitle Output and the browser Project Output / VJ Loop Output from anywhere
@@ -1026,7 +1036,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.9';
+const VP_VERSION='2.0.10';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -4599,7 +4609,7 @@ function vpcPaint(){let m=vpcModal;if(!m)return;let s=vpcStatus,st=m.querySelect
  m.querySelector('.vpc-roles').classList.toggle('ov-off',!s?.on||!s.running);
  for(const [r] of VPC_ROLES){let row=m.querySelector('.vpc-role[data-role="'+r+'"]'),u=(s?.urls?.[r]||[]),d=s?.devices?.[r];
   let html=u.length?u.map(x=>overlayUrlRow(x)).join(''):'<p>No network connection found on this computer.</p>',box=row.querySelector('.vpc-urls');if(box.dataset.html!==html){box.dataset.html=html;box.innerHTML=html}
-  let who=row.querySelector('.vpc-who');who.className='vpc-who'+(d?d.online?' on':' away':'');who.textContent=d?(d.online?'● ':'◐ ')+d.name+(d.online?'':' (away)'):'○ Not connected';
+  let who=row.querySelector('.vpc-who');who.className='vpc-who'+(d?d.online?' on':' away':'');who.textContent=d?(d.online?'● ':'◐ ')+d.name+(d.link?' · over the internet':'')+(d.online?'':' (away)'):'○ Not connected';
   row.querySelector('[data-release]').disabled=!d}}
 window.vpOpenControl=function(){if(!vpcOk()){msg('Wireless Control needs the vPresenter desktop app.');return}
  if(!vpcModal){
@@ -4607,7 +4617,7 @@ window.vpOpenControl=function(){if(!vpcOk()){msg('Wireless Control needs the vPr
    '<label class="ov-lan vpc-on"><input type="checkbox" id="vpcOn"> Wireless control on</label>'+
    '<div class="vpc-roles">'+VPC_ROLES.map(([r,n,t])=>'<div class="vpc-role" data-role="'+r+'"><div class="vpc-top"><b>'+n+'</b><span>'+t+'</span><i class="vpc-who"></i></div><div class="vpc-urls"></div>'+
     '<div class="vpc-btns"><button type="button" class="action dark" data-release="'+r+'">DISCONNECT</button><button type="button" class="action dark" data-renew="'+r+'">NEW LINK</button></div></div>').join('')+
-   '<p class="vpc-note">Phones and tablets must be on the same network as this computer. One device per link; everyone can change songs and playlists and sees a small preview of Project Output. Windows may ask once to allow vPresenter on the network.</p></div>');
+   '<p class="vpc-note">On this computer\'s network, use the addresses above; from anywhere else, turn on Broadcast Link below. One device per link; everyone can change songs and playlists and sees a small preview of Project Output. Windows may ask once to allow vPresenter on the network.</p></div>');
   let m=vpcModal,D=window.vpDesktop.control;
   m.addEventListener('click',async e=>{let b=e.target.closest('[data-copy]');if(b&&b.dataset.copy){window.vpDesktop.copyText(b.dataset.copy).then(()=>msg('Copied.'),()=>{});return}
    let rl=e.target.closest('[data-release]');if(rl){vpcStatus=await D.release(rl.dataset.release);vpcPaint();return}
@@ -5100,7 +5110,9 @@ window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'proj
    it on in one dialog turns it on in all, and each dialog shows its own output's address. The desktop shell runs the
    tunnel (electron/broadcast.cjs); its state is overlayStatus.broadcast (overlay-server.cjs adds links and viewers).
    The block goes into each dialog when it is painted (wrappers on renderOverlayStatus, vpSubPaint, vp20WebPaint).
-   OWN DOMAIN… keeps a tunnel of the user's own Cloudflare account (hostname + token) for a link that stays the same. ===== */
+   OWN DOMAIN… keeps a tunnel of the user's own Cloudflare account (hostname + token) for a link that stays the same.
+   2.0.10: also in WIRELESS CONTROL (under its three links, shown while it is on): each control link gets an address over
+   the same tunnel, <link>/control/<its key> (control-server.cjs, handleLink). ===== */
 (function(){
  const B=()=>window.vpDesktop&&window.vpDesktop.broadcast;
  const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
@@ -5118,8 +5130,10 @@ window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'proj
   '<label class="ov-lan"><input type="checkbox" data-bc-use> Use my own domain</label><div class="vp-bc-err" hidden></div>'+
   '<div class="vp-bc-acts"><button type="button" class="action" data-bc-save>SAVE</button><button type="button" class="action" data-bc-forget>FORGET</button></div></div>'+
   '</div></div>'}
+ const isCtl=m=>m&&m.id==='vpControlModal';
+ const ctl=()=>typeof vpcStatus!=='undefined'&&vpcStatus?vpcStatus:null;
  // which addresses a dialog shows: [label, links key, viewers key]
- function rowsFor(m){if(m.id==='subtitleModal')return[['SUBTITLE','subtitle','subtitle'],['vMIX DATA','json']];
+ function rowsFor(m){if(isCtl(m))return[['FULL','c:full'],['LYRIC','c:lyrics'],['VJ LOOP','c:vj']];if(m.id==='subtitleModal')return[['SUBTITLE','subtitle','subtitle'],['vMIX DATA','json']];
   if(m.id==='vp20WebModal')return typeof vp20WebKind!=='undefined'&&vp20WebKind==='vjloop'?[['','vjloop','vjloop']]:[['','project','project']];
   return[['','overlay','lyrics']]}
  function wire(box){
@@ -5139,23 +5153,26 @@ window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'proj
   own.querySelector('[data-bc-forget]').onclick=async()=>{let b=B();if(!b)return;
    if(!await vpConfirm('Forget your own domain?','The hostname and the token are removed from vPresenter. Broadcast Link goes back to quick links from Cloudflare.','FORGET'))return;
    b.own({clear:true}).then(()=>{tell('');own.querySelector('[data-bc-token]').value='';own.querySelector('[data-bc-host]').value='';msg('Own domain forgotten.')},()=>{})}}
- function paint(m){if(!m)return;let anchor=m.querySelector('.ov-lan-urls');if(!anchor)return;
+ function paint(m){if(!m)return;let anchor=m.querySelector(isCtl(m)?'.vpc-note':'.ov-lan-urls');if(!anchor)return;
   let box=m.querySelector('.vp-bc');if(!box){anchor.insertAdjacentHTML('afterend',html());box=m.querySelector('.vp-bc');wire(box)}
   let s=st(),b=s&&s.broadcast,ok=!!B()&&!!b;box.hidden=!ok;if(!ok)return;
   let on=box.querySelector('[data-bc-on]');if(!busy){on.checked=!!b.on;on.disabled=!b.available}
   box.querySelector('.vp-bc-on span').textContent=b.available?'— works from anywhere over the internet':'— the tunnel program is missing from this copy of vPresenter';
   let body=box.querySelector('.vp-bc-body');body.hidden=!b.on&&b.state!=='error'&&!ownOpen;
-  let rows=rowsFor(m),stEl=box.querySelector('.vp-bc-state'),view=rows[0][2],n=(b.viewers&&b.viewers[view])||0,own=b.mode==='own';
+  let rows=rowsFor(m),stEl=box.querySelector('.vp-bc-state'),view=rows[0][2],n=(b.viewers&&b.viewers[view])||0,own=b.mode==='own',c=isCtl(m)?ctl():null;
+  if(c)n=Object.values(c.devices||{}).filter(d=>d&&d.link&&d.online).length;
   if(!b.on&&b.state!=='error'){stEl.className='ov-state vp-bc-state';stEl.textContent='○ Off'}
-  else if(b.state==='live'){stEl.className='ov-state vp-bc-state ok';stEl.textContent='● Live'+(n?' · '+n+' watching':' · no one watching yet')+(b.test?' (test stand-in)':'')}
+  else if(b.state==='live'){stEl.className='ov-state vp-bc-state ok';stEl.textContent='● Live'+(c?(n?' · '+n+' connected over the internet':' · no device connected over the internet yet'):(n?' · '+n+' watching':' · no one watching yet'))+(b.test?' (test stand-in)':'')}
   else if(b.state==='error'){stEl.className='ov-state vp-bc-state bad';stEl.textContent='✕ '+(b.error||'The link stopped.')}
   else{stEl.className='ov-state vp-bc-state';stEl.textContent='○ Making the link'+(own?' on '+b.own.host:' with Cloudflare')+'… (a few seconds)'}
-  let links=box.querySelector('.vp-bc-links'),L=b.links||{},sig=rows.map(r=>L[r[1]]||'').join('|')+'|'+rows.length;
+  let links=box.querySelector('.vp-bc-links'),L=Object.assign({},b.links||{});
+  if(c)for(const r of ['full','lyrics','vj'])L['c:'+r]=b.base&&c.keys&&c.keys[r]?b.base+'/control/'+c.keys[r]:'';
+  let sig=rows.map(r=>L[r[1]]||'').join('|')+'|'+rows.length;
   if(links.dataset.sig!==sig){links.dataset.sig=sig;links.innerHTML=b.base?rows.map(([label,k])=>'<div class="ov-url-row">'+(label?'<span class="vp-bc-k">'+label+'</span>':'')+
    '<input readonly value="'+esc(L[k])+'" aria-label="'+(label||'Broadcast')+' link"><button class="action" type="button" data-copy="'+esc(L[k])+'">COPY</button></div>').join(''):''}
   let note=box.querySelector('.vp-bc-note');note.hidden=!b.base;
-  note.textContent=own?'Your own domain: the link stays the same. Anyone with the link can watch.'
-   :'Quick link from Cloudflare: a new address each time it is turned on. Anyone with the link can watch.';
+  note.textContent=(own?'Your own domain: the link stays the same.':'Quick link from Cloudflare: a new address each time it is turned on.')+
+   (c?' These links control vPresenter: give each one only to the person who uses it.':' Anyone with the link can watch.');
   note.title=own?'':'Free and without sign-up, but Cloudflare gives no uptime guarantee for quick links. OWN DOMAIN… keeps one link that stays the same.';
   box.querySelector('[data-bc-new]').hidden=!b.base;
   let ownBox=box.querySelector('.vp-bc-own');ownBox.hidden=!ownOpen;box.querySelector('[data-bc-ownbtn]').classList.toggle('on',ownOpen);
@@ -5164,9 +5181,10 @@ window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'proj
    ownBox.querySelector('[data-bc-token]').placeholder=b.own.token?'Saved (encrypted). Paste a new token to replace it':'Paste the tunnel token'}}
  function paintAll(){try{paint(typeof overlayModal!=='undefined'?overlayModal:null)}catch(e){console.error(e)}
   try{paint(typeof vpSubModal!=='undefined'?vpSubModal:null)}catch(e){console.error(e)}
-  try{paint(typeof vp20WebModal!=='undefined'?vp20WebModal:null)}catch(e){console.error(e)}}
+  try{paint(typeof vp20WebModal!=='undefined'?vp20WebModal:null)}catch(e){console.error(e)}
+  try{paint(typeof vpcModal!=='undefined'?vpcModal:null)}catch(e){console.error(e)}}
  window.vpBroadcast={paint:paintAll,state:()=>{let s=st();return s&&s.broadcast||null},set:on=>B()?B().set(on===true):Promise.resolve(null),newLink:()=>B()?B().newLink():Promise.resolve(null),own:c=>B()?B().own(c):Promise.resolve(null)};
- for(const name of ['renderOverlayStatus','vpSubPaint','vp20WebPaint']){let f=window[name];if(typeof f!=='function')continue;
+ for(const name of ['renderOverlayStatus','vpSubPaint','vp20WebPaint','vpcPaint']){let f=window[name];if(typeof f!=='function')continue;
   window[name]=function(){let r=f.apply(this,arguments);paintAll();return r}}
 })();
 /* ===== 2.0 FILE MANAGER: under the playlist and Lyrics Settings (desktop app, windows wider than 1100 px).

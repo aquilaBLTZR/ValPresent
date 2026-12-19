@@ -648,6 +648,22 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.10 (R9-R11, Wireless Control over Broadcast Link)
+
+- R9: in Wireless Control the Broadcast Link option shows only while Wireless Control is on, right under its note, and gives
+  Full / Lyric / VJ Loop Control each an address over the link (`<link>/control/<its key>`). R10: the phone page over the
+  stand-in link in headless Edge connects without the event stream (it asks for the state), shows the song and the live
+  line, gets preview pictures (480 px JPEG), and a tap on a line changes the lyric here and comes back to the phone in
+  about 0.8 s; the dialog shows the device "over the internet" and the link's state counts it. R11: DISCONNECT reaches
+  the phone at its next answer; a wrong key (404), a VJ command from Lyric Control (403), a WebRTC offer over the link
+  (404: its answer would hold this computer's local addresses) and a POST to an output page (405) are refused; with
+  Wireless Control off its links answer 404.
+- No real tunnel this time: the requests are the same kinds (long polls, POSTs, single pictures) that passed through
+  Cloudflare in the 2.0.9 test. Batch K (Wireless Control on this computer) was run again: its Wireless
+  Control checks (K20-K27, K36-K38, the live video included) passed, 37 of 38 in all. K30 (MIDI) expects a CC button held
+  1.7 s while learning to be learned as Toggle; since 2.0.4 a control still down after 0.6 s is learned as Hold on purpose
+  (the row's list switches it), so that check is out of date, not a new fault.
+
 ## 2.0.9 (R1-R8, Broadcast Link)
 
 - Batch R runs with a stand-in link (`--vp-broadcast-test`: the link is the Broadcast Link server's own address on this

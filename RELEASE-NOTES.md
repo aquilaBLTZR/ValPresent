@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.10
+
+- **Broadcast Link for Wireless Control**: phones and tablets can now control vPresenter from anywhere over the internet, not only on the same Wi-Fi. In Control > Wireless Control (while it is on), tick **Broadcast Link** under the three links: Full Control, Lyric Control and VJ Loop Control each get an internet address to send to the person who uses it. It is the same Broadcast Link as the outputs', so it turns on and off for both
+- Over the internet the phone's preview of Project Output is a picture about 3 times a second (the smooth live video needs the same network). Everything else works as on the same Wi-Fi: one device per link, DISCONNECT and NEW LINK, and the Wireless Control window shows which devices are connected over the internet
+- These links control vPresenter: give each one only to the person who uses it. NEW LINK (in Wireless Control for one link, or in Broadcast Link for all) makes the old address stop working
+
 ## What's new in vPresenter 2.0.9
 
 - **Broadcast Link**: Lyrics Output, Subtitle Output, Project Output and VJ Loop Output in a web browser now also work from anywhere over the internet, not only on the same Wi-Fi. Open the output's dialog (Output menu, or the globe next to Project Output / VJ Loop Output) and tick **Broadcast Link** under "Allow other computers": after a few seconds you get a link to copy into OBS, vMix or any browser. It looks the same as on this computer, with the same transparency, subtitle look and Alpha output, and the vMix data source is there too. It is one link for all outputs, so turning it on in one dialog turns it on in all

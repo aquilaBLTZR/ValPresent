@@ -613,6 +613,8 @@ if (isPrimaryInstance) {
       if (controlRtc) controlRtc.update();
     });
     control.start();
+    // Broadcast Link (2.0.10): the same control links from anywhere, at <link>/control/<key>
+    overlay.setControlLink((req, res, p) => control.handleLink(req, res, p));
 
     // Screen Output (2.0). --vp-test-screens: stand-in screens inside the main window's screen (tests).
     screens = createScreens({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow, icon: APP_ICON, testMode: app.commandLine.hasSwitch("vp-test-screens") });

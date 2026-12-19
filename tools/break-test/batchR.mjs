@@ -2,6 +2,8 @@
 // Project / VJ Loop Output · web browser dialogs; one link for all; the four pages and the vMix data over the link
 // (loaded in headless Edge, as OBS would), counted as connected; a lyric change and Alpha output reach them; wrong keys
 // and the old link after NEW LINK get nothing; off stops the link; the own-domain form checks what is typed.
+// 2.0.10 (R9-R11): Wireless Control over the link: its dialog's option and three addresses, the phone page over the link
+// in headless Edge (state, preview pictures, a command), DISCONNECT reaching it, and nothing while Wireless Control is off.
 // run.mjs starts the app with --vp-broadcast-test: the link is a stand-in on this computer, never a real tunnel.
 // Song text from the bundled library; the loop is a test video made in the page.
 import fs from 'fs'; import path from 'path';
@@ -19,7 +21,7 @@ await ev(`__bt.load(['LAHAT NG BAGAY'])`); await sleep(300);
 await ev(`__addLoop('R Blue.mp4','#1d4ed8')`);
 await ev(`if(!lyricsVisible)showLyrics();showLyric(1);changeVJLoop(1);document.activeElement?.blur?.();1`); await sleep(800);
 const bc = async () => JSON.parse(await ev(`JSON.stringify(overlayStatus&&overlayStatus.broadcast)`));
-const closeDialogs = () => ev(`['overlayModal','subtitleModal','vp20WebModal'].forEach(id=>document.getElementById(id)?.classList.remove('open'));1`);
+const closeDialogs = () => ev(`['overlayModal','subtitleModal','vp20WebModal','vpControlModal'].forEach(id=>document.getElementById(id)?.classList.remove('open'));1`);
 const until = async (fn, ms = 6000) => { const t = Date.now(); let v; while (Date.now() - t < ms) { v = await fn(); if (v) return v; await sleep(200); } return v; };
 let b = null;
 
@@ -137,6 +139,83 @@ try {
     /hostname/i.test(e1) && /token/i.test(e2) && e3 === '' && J(saved) === J({ use: false, host: 'live.example.org', token: true }) && tokenField === '' && !file.includes(tok) && !file.includes('test-secret') && J(gone) === J({ use: false, host: '', token: false }),
     J({ e1, e2, e3, saved, gone, encrypted: !file.includes(tok) }));
 } catch (e) { rec('R8', 'OWN DOMAIN form', false, String(e && e.message || e)); }
+
+// R9 Wireless Control's dialog: under its three links, the Broadcast Link option (shown while Wireless Control is on)
+// turns the link on and gives each control link its address over the internet
+let ctlKeys = null, cbase = '';
+try {
+  await ev(`vpOpenControl();1`); await sleep(500);
+  const hiddenOff = await ev(`(()=>{let b=vpControlModal.querySelector('.vp-bc');return !b||!b.offsetParent})()`);
+  await m.clickSel('#vpcOn');
+  await until(async () => (await ev(`!!(vpcStatus&&vpcStatus.running)`)));
+  await sleep(300);
+  await m.clickSel('#vpControlModal [data-bc-on]');
+  const s = await until(async () => { const x = await bc(); return x && x.state === 'live' && x.base ? x : null; });
+  await sleep(400);
+  cbase = s && s.base || '';
+  ctlKeys = JSON.parse(await ev(`JSON.stringify(vpcStatus.keys)`));
+  const shown = JSON.parse(await ev(`JSON.stringify([...vpControlModal.querySelectorAll('.vp-bc-links input')].map(i=>i.value))`));
+  const place = await ev(`(()=>{let b=vpControlModal.querySelector('.vp-bc'),n=vpControlModal.querySelector('.vpc-note');return !!b&&!!b.offsetParent&&n.nextElementSibling===b})()`);
+  rec('R9', 'Wireless Control: the Broadcast Link option sits under its links (only while it is on) and gives Full / Lyric / VJ Loop Control each an address over the internet',
+    hiddenOff && place && J(shown) === J(['full', 'lyrics', 'vj'].map(r => cbase + '/control/' + ctlKeys[r])),
+    J({ hiddenOff, place, shown, keys: ctlKeys }));
+} catch (e) { rec('R9', 'Wireless Control dialog', false, String(e && e.message || e)); }
+
+// R10 the phone page over the link (headless Edge): it connects, shows the song and the live line, gets preview pictures,
+// and a tap on a line changes the lyric here; the dialog shows the device as connected over the internet
+let br2 = null, phone = null;
+try {
+  await closeDialogs(); await sleep(500); // the stage must be uncovered for the preview picture
+  br2 = await startBrowser({ cdpPort: 9350, profile: path.join(DIR, 'results', '.r-phone'), width: 420, height: 860 });
+  phone = await br2.openWindow(cbase + '/control/' + ctlKeys.full);
+  await sleep(1500);
+  await phone.ev(`document.querySelector('#name').value='R Phone';document.querySelector('#go').click();1`);
+  const want = JSON.parse(await ev(`JSON.stringify({title:song().name,line:song().lines[S.live],live:S.live})`));
+  const PH = `JSON.stringify({via:document.body.dataset.via,app:!document.querySelector('#app').hidden,title:document.querySelector('#title').textContent,live:document.querySelector('#lines button.live')?.textContent||'',liveI:document.querySelector('#lines button.live')?.dataset.i,pv:(document.querySelector('#pv').getAttribute('src')||'').slice(0,5),pvw:document.querySelector('#pv').naturalWidth,dot:document.querySelector('#dot').className,join:document.querySelector('#join').hidden?'':document.querySelector('#joinText').textContent})`;
+  const got = await until(async () => { const g = JSON.parse(await phone.ev(PH)); return g.app && g.title === want.title && g.pv === 'blob:' && g.pvw > 0 ? g : null; }, 8000) || JSON.parse(await phone.ev(PH));
+  const dev = JSON.parse(await ev(`JSON.stringify(vpcStatus.devices.full)`));
+  // a line with other text than the live one
+  const to = await ev(`(()=>{let L=song().lines;return L.findIndex((l,i)=>i!==S.live&&l&&l!==L[S.live])})()`);
+  const t0 = Date.now();
+  await phone.ev(`document.querySelector('#lines button[data-i="${to}"]').click();1`);
+  const moved = await until(async () => Number(await ev(`S.live`)) === to, 5000);
+  const back = await until(async () => JSON.parse(await phone.ev(PH)).liveI === String(to), 5000);
+  const ms = Date.now() - t0;
+  await ev(`vpOpenControl();1`); await sleep(400);
+  const who = await ev(`vpControlModal.querySelector('.vpc-role[data-role="full"] .vpc-who').textContent`);
+  const state = await ev(`vpControlModal.querySelector('.vp-bc-state').textContent`);
+  rec('R10', 'The phone page over the link connects (no event stream), shows the song and the live line, gets preview pictures; a tap on a line changes the lyric here and comes back to the phone',
+    got.via === 'link' && got.app && got.title === want.title && got.live === want.line && got.pv === 'blob:' && got.pvw > 0 &&
+    dev && dev.online && dev.link && dev.name === 'R Phone' && moved && back && /over the internet/.test(who) && /1 connected over the internet/.test(state),
+    J({ want, got, dev, to, moved: !!moved, back: !!back, ms, who, state }));
+} catch (e) { rec('R10', 'The phone page over the link', false, String(e && e.message || e)); }
+
+// R11 DISCONNECT reaches the phone over the link; with Wireless Control off, a wrong key, or a command it may not
+// send, the link refuses; its WebRTC offer is not answered over the link (it would hand out this computer's addresses)
+try {
+  await m.clickSel('#vpControlModal [data-release="full"]');
+  const told = await until(async () => { const j = JSON.parse(await phone.ev(`JSON.stringify({join:document.querySelector('#join').hidden?'':document.querySelector('#joinText').textContent})`)).join; return j || null; }, 6000);
+  const dev = JSON.parse(await ev(`JSON.stringify(vpcStatus.devices.full)`));
+  const post = (u, body) => fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: J(body) }).then(r => r.status, () => 'x');
+  const codes = {
+    wrongKey: (await fetch(cbase + '/control/aaaaaaaaaa').catch(() => ({ status: 'x' }))).status,
+    rtc: await post(cbase + '/control/' + ctlKeys.lyrics + '/rtc', { device: 'rtest-device-1', sdp: 'v=0\r\n' }),
+    postOther: await post(cbase + '/overlay', {}),
+    lyricLinkVj: 0
+  };
+  // a Lyric Control device over the link: it may change the lyric but not the VJ loop
+  const hello = await fetch(cbase + '/control/' + ctlKeys.lyrics + '/hello', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: J({ device: 'rtest-device-2', name: 'R Tablet' }) }).then(r => r.json());
+  codes.lyricLinkVj = await post(cbase + '/control/' + ctlKeys.lyrics + '/cmd', { device: 'rtest-device-2', action: 'vjnext' });
+  await m.clickSel('#vpcOn');
+  await until(async () => !(await ev(`!!(vpcStatus&&vpcStatus.on)`)));
+  const offPage = await fetch(cbase + '/control/' + ctlKeys.full).then(async r => [r.status, /turned off|is off/i.test(await r.text())]);
+  await closeDialogs();
+  rec('R11', 'DISCONNECT reaches the phone over the link; a wrong key, a VJ command on Lyric Control, a WebRTC offer or a POST to an output are refused; with Wireless Control off its links answer 404',
+    /disconnected/i.test(told || '') && !dev && codes.wrongKey === 404 && codes.rtc === 404 && codes.postOther === 405 && hello.ok === true && codes.lyricLinkVj === 403 && J(offPage) === J([404, true]),
+    J({ told, dev, codes, hello: hello.ok, offPage }));
+} catch (e) { rec('R11', 'Wireless Control over the link: refusals', false, String(e && e.message || e)); }
+try { br2 && br2.stop(); } catch { }
+await ev(`vpBroadcast.set(false)`);
 
 saveResults('resR.json');
 process.exit(0);

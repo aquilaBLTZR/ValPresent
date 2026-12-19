@@ -83,7 +83,7 @@ h2 i{font-style:normal;color:var(--text);letter-spacing:0;text-transform:none;fo
 }
 </style>
 </head>
-<body data-role="__VP_ROLE__" data-tab="lyrics">
+<body data-role="__VP_ROLE__" data-via="__VP_VIA__" data-tab="lyrics">
 <header><span id="dot"></span><b>vPresenter</b><span class="role">__VP_ROLE_NAME__</span><span class="who" id="who"></span></header>
 <section class="card" id="join" hidden>
  <p id="joinText">Name this device, so the operator knows who is connected.</p>
@@ -110,6 +110,9 @@ h2 i{font-style:normal;color:var(--text);letter-spacing:0;text-transform:none;fo
 <script>
 (function(){
 const $=s=>document.querySelector(s),ROLE=document.body.dataset.role,BASE=location.pathname.replace(/\/+$/,'');
+/* over Broadcast Link (from anywhere): the state is asked for (Cloudflare's quick links carry no event streams), and the
+   preview comes picture by picture (live video needs this computer's own network) */
+const VIA=document.body.dataset.via==='link',sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 let device=localStorage.getItem('vp-control-device');
 if(!device||!/^[\w-]{8,64}$/.test(device)){device=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');localStorage.setItem('vp-control-device',device)}
@@ -129,12 +132,34 @@ async function hello(){
   $('#joinText').textContent=j.reason==='busy'?'This link is in use by '+j.by+'. Ask the operator to disconnect it, then try again.':j.reason==='other'?'This device already uses the '+j.by+' link. One link per device.':'Could not connect.';
   $('#go').textContent='TRY AGAIN';dot('');return}
  released=false;$('#who').textContent=j.name;$('#join').hidden=true;$('#app').hidden=false;connect()}
-function connect(){if(es)es.close();dot('wait');
+function letGo(why){released=true;if(es){es.close();es=null}pollOn++;frOn++;liveOff();$('#pv').removeAttribute('src');$('#app').hidden=true;$('#join').hidden=false;
+ $('#joinText').textContent=why==='renewed'?'The operator made a new link. Ask for the new one.':why==='off'?'Wireless control was turned off.':why==='gone'?'This link does not work any more. Ask the operator for the current one.':'The operator disconnected this device.';$('#go').textContent='CONNECT AGAIN';dot('')}
+let pollOn=0,frOn=0;
+async function poll(){const my=++pollOn;let since=0,fails=0;dot('wait');
+ while(my===pollOn&&!released){let r=null,j=null;
+  try{r=await fetch(BASE+'/poll?device='+device+'&since='+since,{cache:'no-store'})}catch(e){}
+  if(my!==pollOn)return;
+  if(r&&r.status===409){pollOn++;setTimeout(hello,1000);return}
+  if(r&&r.status===404){letGo('gone');return}
+  if(r&&r.ok)try{j=await r.json()}catch(e){}
+  if(my!==pollOn)return;
+  if(!j){fails++;dot('wait');await sleep(Math.min(5000,800*fails));continue}
+  fails=0;dot('on');
+  if(j.released){letGo(j.released);return}
+  if(j.v!==since){since=j.v;S=j.state;render()}}}
+/* the preview over the link: one picture after another, about 3 a second (1 a second while the page is hidden) */
+function frames(){const my=++frOn,pv=$('#pv');pv.hidden=false;
+ const next=async()=>{if(my!==frOn||released)return;
+  if(!document.hidden)try{let r=await fetch(BASE+'/frame?device='+device+'&t='+Date.now(),{cache:'no-store'});
+   if(r.status===200){let b=await r.blob();if(my!==frOn)return;let u=URL.createObjectURL(b),old=pv.dataset.url;pv.src=u;pv.dataset.url=u;if(old)setTimeout(()=>URL.revokeObjectURL(old),2000)}}catch(e){}
+  setTimeout(next,document.hidden?1000:330)};
+ next()}
+function connect(){if(VIA){if(es){es.close();es=null}poll();frames();return}
+ if(es)es.close();dot('wait');
  es=new EventSource(BASE+'/events?device='+device);
  es.onopen=()=>dot('on');
  es.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(err){return}
-  if(m.type==='released'){released=true;es.close();es=null;liveOff();$('#pv').removeAttribute('src');$('#app').hidden=true;$('#join').hidden=false;
-   $('#joinText').textContent=m.why==='renewed'?'The operator made a new link. Ask for the new one.':m.why==='off'?'Wireless control was turned off.':'The operator disconnected this device.';$('#go').textContent='CONNECT AGAIN';dot('');return}
+  if(m.type==='released'){letGo(m.why);return}
   S=m;render()};
  es.onerror=()=>{dot('wait');if(es&&es.readyState===2){es.close();es=null;if(!released)setTimeout(hello,2000)}};
  let pv=$('#pv');pv.onerror=()=>setTimeout(()=>{if(!released&&!pc)pv.src=BASE+'/preview?device='+device+'&t='+Date.now()},3000);pictures(true);live()}
@@ -143,7 +168,7 @@ function connect(){if(es)es.close();dot('wait');
 let pc=null,liveT=0,liveTries=0;
 function pictures(on){let pv=$('#pv');if(on){pv.hidden=false;if(!pv.getAttribute('src'))pv.src=BASE+'/preview?device='+device+'&t='+Date.now()}else{pv.hidden=true;pv.removeAttribute('src')}}
 function liveOff(){clearTimeout(liveT);let p=pc;pc=null;if(p)try{p.close()}catch(e){}let v=$('#pvv');v.hidden=true;v.srcObject=null;$('.pv').classList.remove('live')}
-async function live(){liveOff();if(released||!window.RTCPeerConnection)return;
+async function live(){liveOff();if(released||VIA||!window.RTCPeerConnection)return;
  let p=pc=new RTCPeerConnection({iceServers:[]}),v=$('#pvv');
  const fail=()=>{if(p!==pc)return;liveOff();if(!released){pictures(true);liveTries++;liveT=setTimeout(live,Math.min(30000,3000*liveTries))}};
  let tr=p.addTransceiver('video',{direction:'recvonly'});
@@ -162,7 +187,7 @@ async function live(){liveOff();if(released||!window.RTCPeerConnection)return;
   await p.setRemoteDescription({type:'answer',sdp:j.sdp});
   liveT=setTimeout(()=>{if(p===pc&&p.connectionState!=='connected')fail()},8000);
  }catch(e){fail()}}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!released&&$('#app')&&!$('#app').hidden&&(!pc||pc.connectionState!=='connected'))live()});
+document.addEventListener('visibilitychange',()=>{if(!VIA&&!document.hidden&&!released&&$('#app')&&!$('#app').hidden&&(!pc||pc.connectionState!=='connected'))live()});
 async function cmd(action,extra){try{let r=await fetch(BASE+'/cmd',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({device,action,...(extra||{})}),cache:'no-store'});if(r.status===409){released=true;hello()}else if(!r.ok)say('Not allowed on this link.')}catch(e){say('Not connected.')}}
 function fill(sel,list,cur){let html=list.map((o,i)=>'<option value="'+esc(o.v)+'"'+(o.v===cur?' selected':'')+'>'+esc(o.t)+'</option>').join('');if(sel.dataset.h!==html){sel.dataset.h=html;sel.innerHTML=html}sel.value=cur}
 function render(){if(!S)return;
