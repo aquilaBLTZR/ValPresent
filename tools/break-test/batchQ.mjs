@@ -253,6 +253,25 @@ await ev(fs.readFileSync(DIR + '/setup.js', 'utf8')); await ev(fs.readFileSync(D
   rec('Q14', 'A VJ loop that stops dead is started again by a tiny seek after 1.2 s; loops that play are left alone',
     r === J({ idle: 0, early: 0, nudged: 1, at: true, moving: true }), r); }
 
+
+// Q15 (2.0.8) a playing clip taken off the grid stops on the stage: Remove clip, Remove all clips in column, Delete column,
+// Remove all clips from layer, Delete layer (2.0.7 kept playing it, off the grid, until another clip was played); undo
+// brings the grid back each time
+{ await ev(`__addLoop('Q Stop.mp4','#7e22ce')`);
+  const r = await ev(`(async()=>{let W=ms=>new Promise(r=>setTimeout(r,ms)),C=S.comp,id=S.vjLoops.find(l=>l.name.startsWith('Q Stop')).id;
+    while(C.layers.length<2)vplAddLayer(C.layers.length);let grid=()=>JSON.stringify(C.layers.map(L=>L.cells)),out={};
+    const playing=()=>[...document.querySelectorAll('#vpLayers video')].some(v=>v.dataset.loopId===id&&!v.paused&&getComputedStyle(v).opacity!=='0');
+    for(const [k,li,sel,label] of [['clip',0,'cell','Remove clip'],['colClips',0,'col','Remove all clips in column'],['delCol',0,'cell','Delete column'],['layerClips',0,'head','Remove all clips from layer'],['delLayer',1,'head','Delete layer']]){
+     vplSetCell(li,3,id);vplCommit();let g0=grid();vplTrigger(li,3);await W(1500);let before=playing();
+     let el=sel==='cell'?document.querySelector('#vplGrid .vpl-cell[data-layer="'+li+'"][data-col="3"]'):sel==='col'?document.querySelector('#vplGrid .vpl-col[data-col="3"]'):document.querySelector('#vplGrid .vpl-head[data-layer="'+li+'"]');
+     el.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,cancelable:true,clientX:300,clientY:300}));await W(150);
+     let b=[...document.querySelectorAll('#vpMenu button')].find(b=>b.textContent.trim().startsWith(label));if(!b){out[k]='no item';continue}b.click();await W(350);
+     let ok=[...document.querySelectorAll('button')].find(b=>b.textContent.trim()==='DELETE'&&b.offsetParent);if(ok){ok.click();await W(300)}await W(1000);
+     let after=playing();for(let i=0;i<3&&grid()!==g0;i++){vpHistory.undo();await W(200)}out[k]=before+'|'+after+'|'+(grid()===g0)}
+    return JSON.stringify(out)})()`);
+  rec('Q15', 'A playing clip taken off the grid stops on the stage (Remove clip, Remove all clips in column, Delete column, Remove all clips from layer, Delete layer), and undo brings the grid back',
+    r === J({ clip: 'true|false|true', colClips: 'true|false|true', delCol: 'true|false|true', layerClips: 'true|false|true', delLayer: 'true|false|true' }), r); }
+
 await closeWins(isOut);
 saveResults('resQ.json');
 m.close(); process.exit(0);

@@ -648,6 +648,13 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.8 (Q15)
+
+- Q15: a clip is played on the stage and then taken off the grid through the real right-click menus: Remove clip, Remove
+  all clips in column, Delete column, Remove all clips from layer, Delete layer (with its DELETE box). Each time the stage
+  stops playing it, and undo brings the grid back. 2.0.7 kept playing it until another clip was played. Batch I (the
+  VJ LAYERS checks) was run again with this change: 40 passed.
+
 ## 2.0.7 (Q13, Q14)
 
 - Q13: a loop played on layer 1 in LAYERS is deleted (vpDeleteLoops) with Project Output open: the output no longer plays

@@ -373,6 +373,18 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.8
+   - VERSION: 2.0.8 (package.json, VP_VERSION, release tag v2.0.8). Title, brand, splash, installer and shortcut names
+     stay "vPresenter 2.0".
+   - FIX (a playing clip taken off the grid kept playing): Remove clip, Remove all clips in column, Delete column, Remove
+     all clips from layer and Delete layer changed the grid but the layer went on playing the clip (on the stage, the
+     operator's preview and the outputs) until another clip was played; 2.0.7 had fixed only the deleting of the loop
+     itself. Taking a playing clip off its cell, column or layer now stops it (vplSetCell, the two menu items,
+     vplDeleteColumn), and every vplCommit sends the outputs the new state when it differs from the last one sent
+     (vplOutputChanged, after the change, once; nothing in SINGLE unless LAYERS was on before). Changing the loop of the
+     playing clip still leaves the old one playing until a clip is played, as before.
+   - TESTS: Q15 (the five ways, through the right-click menus, with undo).
+
    2.0.7
    - VERSION: 2.0.7 (package.json, VP_VERSION, release tag v2.0.7). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -1000,7 +1012,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.7';
+const VP_VERSION='2.0.8';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -3171,7 +3183,7 @@ if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefine
 let vplRestoring=false;
 function vplOn(){return S.vjLayout==='layers'}
 function vplPayload(){let known=new Set(S.vjLoops.map(l=>l.id));return{type:'vp-layers',on:vplOn(),transition:S.transition,duration:Number(S.vjDurations[S.durationIndex])||300,fxAllOff:vplFxAllOff,layers:S.comp.layers.map(l=>({id:l.id,liveId:l.liveId&&known.has(l.liveId)?l.liveId:null,opacity:l.opacity,blend:l.blend,bypass:l.bypass,solo:l.solo,fx:vplFxLive(l),fxOff:!!l.fxOff||vplFxGated(l)}))}}
-function vplOutput(){if(!VP141.ui)return;let p=vplPayload();vplApply(p,{thumbs:outputConnected,thumb:id=>S.vjLoops.find(l=>l.id===id)?.thumbnail||''});try{if(outputBus&&vpBooted)outputBus.postMessage(p)}catch(e){}}
+function vplOutput(){if(!VP141.ui)return;let p=vplPayload();try{VPLO.sent=JSON.stringify(p);VPLO.on=!!p.on}catch(e){}vplApply(p,{thumbs:outputConnected,thumb:id=>S.vjLoops.find(l=>l.id===id)?.thumbnail||''});try{if(outputBus&&vpBooted)outputBus.postMessage(p)}catch(e){}}
 if(VP141.ui){
  S.vjLayout=S.vjLayout==='layers'?'layers':'single';S.comp=vplClean(S.comp);
  /* 2.0.1: the layout belongs to the playlist. A playlist starts in SINGLE; LAYERS, once chosen (it asks first: vplAskLayers),
@@ -3190,7 +3202,13 @@ if(VP141.ui){
  let cvl=window.changeVJLoop;window.changeVJLoop=function(number){if(vplOn()){if(vplRestoring)return Promise.resolve();let l=S.vjLoops[number-1];if(l)vplPlayLoop(l.id);return Promise.resolve()}return cvl.apply(this,arguments)};
  if(outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='request'||e.data?.type==='output-closed')vplOutput()});
 }
-function vplCommit(){vplBaseSync();vplFxPrune();vplRender();vplHistRec();save()}
+function vplCommit(){vplBaseSync();vplFxPrune();vplRender();vplHistRec();save();vplOutputChanged()}
+/* 2.0.8: a change of the grid that changes what the outputs show (a playing clip removed, its column or layer deleted)
+   reaches the stage and the outputs: vplCommit and vplRender used to leave that to the next clip played. Sent once,
+   after the change is made (a microtask: also after all of the block has run when this comes while it starts), and only
+   when the payload differs from the last one sent; nothing in SINGLE unless LAYERS was on before. */
+var VPLO={sent:'',on:false,due:false};
+function vplOutputChanged(){if(!VPLO||VPLO.due)return;VPLO.due=true;queueMicrotask(()=>{VPLO.due=false;try{if(!VP141.ui)return;let p=vplPayload();if(!p.on&&!VPLO.on)return;if(JSON.stringify(p)!==VPLO.sent)vplOutput()}catch(e){console.error(e)}})}
 function vplTrigger(li,col){let L=S.comp.layers[li];if(!L)return;let id=L.cells[col];S.comp.sel=li;if(!id){/* an empty slot fades its layer out to nothing (Resolume style), with the VJ transition */if(L.liveId||L.liveCol!=null){L.liveId=null;L.liveCol=null;vplCommit()}else vplRender();return}L.liveId=id;L.liveCol=col;vplCommit()}
 function vplTriggerColumn(col){if(col<0||col>=S.comp.cols)return;S.comp.layers.forEach(L=>{let id=L.cells[col]||null;L.liveId=id;L.liveCol=id?col:null});S.comp.liveCol=col;vplCommit()}
 function vplPlayLoop(id,li=S.comp.sel){let L=S.comp.layers[li];if(!L||!S.vjLoops.some(l=>l.id===id))return;let c=L.cells.indexOf(id);L.liveId=id;L.liveCol=c>=0?c:null;vplCommit()}
@@ -3202,9 +3220,11 @@ function vplNudgeOpacity(li,delta){let L=S.comp.layers[li];if(!L)return;L.opacit
 function vplAddLayer(at=S.comp.layers.length){if(S.comp.layers.length>=VPL_MAX_LAYERS){msg('Up to '+VPL_MAX_LAYERS+' layers');return}S.comp.layers.splice(at,0,vplNewLayer(S.comp.cols));S.comp.sel=at;vplCommit()}
 async function vplDeleteLayer(li){let C=S.comp,L=C.layers[li];if(!L||C.layers.length<=1)return;if(L.cells.some(Boolean)&&!(await vpConfirm('Delete '+vplLayerName(L,li)+'?','Its clips are removed from the layer. The VJ loops stay in the library.','DELETE')))return;C.layers.splice(li,1);C.sel=Math.max(0,Math.min(C.layers.length-1,C.sel>li?C.sel-1:C.sel));vplCommit()}
 function vplInsertColumn(at){let C=S.comp;if(C.cols>=VPL_MAX_COLS){msg('Up to '+VPL_MAX_COLS+' columns');return}C.cols++;C.colIds.splice(at,0,vplUid());C.layers.forEach(L=>{L.cells.splice(at,0,null);if(L.liveCol!==null&&L.liveCol>=at)L.liveCol++});if(C.liveCol!==null&&C.liveCol>=at)C.liveCol++;vplCommit()}
-async function vplDeleteColumn(col){let C=S.comp;if(C.cols<=1)return;if(C.layers.some(L=>L.cells[col])&&!(await vpConfirm('Delete column '+(col+1)+'?','Its clips are removed from every layer. The VJ loops stay in the library.','DELETE')))return;C.cols--;let gone=VPL_COL+C.colIds.splice(col,1)[0],s=song();C.layers.forEach(L=>{L.cells.splice(col,1);if(L.liveCol===col)L.liveCol=null;else if(L.liveCol!==null&&L.liveCol>col)L.liveCol--});if(C.liveCol===col)C.liveCol=null;else if(C.liveCol!==null&&C.liveCol>col)C.liveCol--;
+async function vplDeleteColumn(col){let C=S.comp;if(C.cols<=1)return;if(C.layers.some(L=>L.cells[col])&&!(await vpConfirm('Delete column '+(col+1)+'?','Its clips are removed from every layer. The VJ loops stay in the library.','DELETE')))return;C.cols--;let gone=VPL_COL+C.colIds.splice(col,1)[0],s=song();C.layers.forEach(L=>{L.cells.splice(col,1);if(L.liveCol===col){L.liveCol=null;L.liveId=null}else if(L.liveCol!==null&&L.liveCol>col)L.liveCol--});if(C.liveCol===col)C.liveCol=null;else if(C.liveCol!==null&&C.liveCol>col)C.liveCol--;
  if(s){let m=getLyricMap(s);for(const k of Object.keys(m))if(m[k]===gone)delete m[k];decorateLyrics()}vplCommit()}
-function vplSetCell(li,col,id){let L=S.comp.layers[li];if(!L||col<0||col>=S.comp.cols)return;if(L.liveCol===col&&L.cells[col]!==id)L.liveCol=null;L.cells[col]=id}
+/* 2.0.8: a playing clip taken off its cell (Remove clip, Remove all clips in column) stops; it kept playing, off the grid,
+   until another clip was played */
+function vplSetCell(li,col,id){let L=S.comp.layers[li];if(!L||col<0||col>=S.comp.cols)return;if(L.liveCol===col&&L.cells[col]!==id){L.liveCol=null;if(!id)L.liveId=null}L.cells[col]=id}
 /* ---------- order and size: layers and columns move by dragging (or the right-click menus) and RESET puts them back ---------- */
 const vplReorder=(n,from,to)=>{let o=[...Array(n).keys()];o.splice(to,0,o.splice(from,1)[0]);return o};
 function vplMoveLayer(from,to){let C=S.comp;to=Math.max(0,Math.min(C.layers.length-1,to));if(from===to||!C.layers[from])return;let sel=C.layers[C.sel];
@@ -3323,7 +3343,7 @@ function vplRender(){if(!VP141.ui)return;let g=$('#vplGrid');if(!g)return;let C=
  /* 2.0.7: a live clip whose loop is gone (deleted) also leaves the stage and the outputs: they were only told at the next
     clip played, so a deleted loop kept playing there */
  let dropped=false;C.layers.forEach(L=>{L.cells=L.cells.map(id=>id&&known.has(id)?id:null);if(L.liveId&&!known.has(L.liveId)){L.liveId=null;L.liveCol=null;dropped=true}});
- if(dropped)queueMicrotask(()=>{try{vplOutput()}catch(e){console.error(e)}});
+ if(dropped)vplOutputChanged();
  g.style.setProperty('--vpl-cols',C.cols);vplFitCols();let key=window.vpKeyLabel||(()=>''),h='<div class="vpl-corner"><button type="button" class="vpl-x" data-a="clear-all" title="Clear all layers'+(key('layers.clearAll')?' ('+key('layers.clearAll')+')':'')+'" aria-label="Clear all layers">X</button><span>COMPOSITION</span></div>';
  for(let c=0;c<C.cols;c++){let k=key('layers.column.'+(c+1));h+='<button type="button" class="vpl-col'+(C.liveCol===c?' live':'')+'" data-col="'+c+'" draggable="true" title="Play column '+(c+1)+(k?' ('+k+')':'')+' · drag sideways to move it · drag onto a lyric to link it" aria-label="Play column '+(c+1)+'"><svg viewBox="0 0 24 24" width="9" height="9" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>'+(c+1)+'</button>'}
  for(let i=C.layers.length-1;i>=0;i--){let L=C.layers[i],now=L.liveId&&known.get(L.liveId),muted=anySolo&&!L.solo,nm=vplEsc(vplLayerName(L,i)),sq=' style="--sq:'+vplSq(L)+'px"';
@@ -3372,7 +3392,7 @@ function vplDecorateLyrics(){let ll=$('#lyriclist'),s=song();if(!ll||!s)return;l
  g.addEventListener('contextmenu',e=>{let t=e.target,cell=t.closest('.vpl-cell'),head=t.closest('.vpl-head'),col=t.closest('.vpl-col'),corner=t.closest('.vpl-corner');if(!cell&&!head&&!col&&!corner)return;e.preventDefault();e.stopPropagation();vplPickerClose();let C=S.comp,items=[];
   if(cell){let li=+cell.dataset.layer,c=+cell.dataset.col,L=C.layers[li],id=L.cells[c],at=()=>$('#vplGrid .vpl-cell[data-layer="'+li+'"][data-col="'+c+'"]');if(id)items.push({label:'Play',act:()=>vplTrigger(li,c)});items.push({label:id?'Change VJ loop…':'Choose VJ loop…',act:()=>vplPicker(li,c,at())},{label:'Add video files…',disabled:S.vjLoops.length>=50,act:()=>vplAddFiles(li,c)});if(id){let fl=vplFxOf(L,c);items.push({label:'Add effect…',act:()=>window.vfxPick?.(li,c,e.clientX,e.clientY)});if(fl?.length)items.push({label:'Effects settings ('+fl.length+')',act:()=>window.vpEffects?.select(li,c,true)},{label:'Remove all effects',danger:true,act:()=>window.vpEffects?.clear(li,c)})}
   if(id)items.push({label:'Remove clip',danger:true,act:()=>{vplSetCell(li,c,null);vplCommit()}});items.push({sep:true},{label:'Play column '+(c+1),act:()=>vplTriggerColumn(c)},{label:'Insert column before',act:()=>vplInsertColumn(c)},{label:'Insert column after',act:()=>vplInsertColumn(c+1)},{label:'Delete column '+(c+1),danger:true,disabled:C.cols<=1,act:()=>vplDeleteColumn(c)})}
-  else if(head){let li=+head.dataset.layer,L=C.layers[li];items.push({label:'Rename layer',act:()=>{vplRender();$('#vplGrid .vpl-head[data-layer="'+li+'"] .vpl-name')?.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}},{label:'Clear layer (stop)',act:()=>vplClearLayer(li)},{label:'Remove all clips from layer',danger:true,disabled:!L.cells.some(Boolean),act:()=>{L.cells=L.cells.map(()=>null);L.liveCol=null;vplCommit()}},{sep:true},{label:'Move layer up',disabled:li>=C.layers.length-1,act:()=>vplMoveLayer(li,li+1)},{label:'Move layer down',disabled:li<=0,act:()=>vplMoveLayer(li,li-1)},{label:'Original height',disabled:L.h==null,act:()=>vplSetHeight(li,null)},{sep:true},{label:'Add layer above',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li+1)},{label:'Add layer below',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li)},{label:'Delete layer',danger:true,disabled:C.layers.length<=1,act:()=>vplDeleteLayer(li)})}
+  else if(head){let li=+head.dataset.layer,L=C.layers[li];items.push({label:'Rename layer',act:()=>{vplRender();$('#vplGrid .vpl-head[data-layer="'+li+'"] .vpl-name')?.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}},{label:'Clear layer (stop)',act:()=>vplClearLayer(li)},{label:'Remove all clips from layer',danger:true,disabled:!L.cells.some(Boolean),act:()=>{L.cells=L.cells.map(()=>null);L.liveCol=null;L.liveId=null;vplCommit()}},{sep:true},{label:'Move layer up',disabled:li>=C.layers.length-1,act:()=>vplMoveLayer(li,li+1)},{label:'Move layer down',disabled:li<=0,act:()=>vplMoveLayer(li,li-1)},{label:'Original height',disabled:L.h==null,act:()=>vplSetHeight(li,null)},{sep:true},{label:'Add layer above',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li+1)},{label:'Add layer below',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer(li)},{label:'Delete layer',danger:true,disabled:C.layers.length<=1,act:()=>vplDeleteLayer(li)})}
   else if(col){let c=+col.dataset.col;items.push({label:'Play column '+(c+1),act:()=>vplTriggerColumn(c)},{label:'Remove all clips in column',danger:true,disabled:!C.layers.some(L=>L.cells[c]),act:()=>{C.layers.forEach((L,li)=>vplSetCell(li,c,null));vplCommit()}},{sep:true},{label:'Move column left',disabled:c<=0,act:()=>vplMoveColumn(c,c-1)},{label:'Move column right',disabled:c>=C.cols-1,act:()=>vplMoveColumn(c,c+1)},{sep:true},{label:'Insert column before',act:()=>vplInsertColumn(c)},{label:'Insert column after',act:()=>vplInsertColumn(c+1)},{label:'Delete column',danger:true,disabled:C.cols<=1,act:()=>vplDeleteColumn(c)})}
   else items.push({label:'Clear all layers',act:vplClearAll},{label:'Reset order and size',disabled:!vplMoved()&&!vplSized(),act:vplResetLayout},{label:'Add layer',disabled:C.layers.length>=VPL_MAX_LAYERS,act:()=>vplAddLayer()},{label:'Add column',disabled:C.cols>=VPL_MAX_COLS,act:()=>vplInsertColumn(C.cols)});
   vpMenu(e.clientX,e.clientY,items)});

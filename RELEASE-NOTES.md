@@ -1,3 +1,7 @@
+## What's new in vPresenter 2.0.8
+
+- **Fix**: in VJ LAYERS, a clip that is playing now goes off the preview and the outputs at once when you take it off the grid: Remove clip, Remove all clips in column, Delete column, Remove all clips from layer or Delete layer. Before, it kept playing until you clicked an empty clip. Undo brings the clip back to the grid
+
 ## What's new in vPresenter 2.0.7
 
 - **Fix**: deleting a VJ loop while it plays on a layer now takes it off the preview and the outputs at once. Before, it stayed there until you clicked an empty clip

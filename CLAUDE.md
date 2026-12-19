@@ -28,9 +28,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   their bottom-right place), and playlist / settings / stage sit above it. The main script sizes the stage from `.main`'s
   own box, so `.main` must keep a real box (no `display: contents`). A lyric linked to a whole column stores
   `'@col:<colId>'` (`S.comp.colIds`) in the same lyric map as loop ids.
-  `vplRender` and `vplCommit` do not reach the stage or the outputs: whatever changes a live clip calls `vplOutput()` (2.0.7:
-  deleting a playing loop goes through `vpLayersForget`, which does; `vplRender` also sends when it drops a live clip whose
-  loop is gone). 2.0.7 VJ loop watchdog (end of the layers code, every window that plays loops; `window.vpLoopWatch`): a
+  `vplRender` does not reach the stage or the outputs; `vplOutput()` does. 2.0.8: `vplCommit` ends with `vplOutputChanged()`
+  (a microtask; sends only when `vplPayload()` differs from the last one sent, `VPLO`), so any grid change that changes what
+  plays reaches them. Taking a playing clip off its cell / column / layer stops it (`vplSetCell` with no id, Delete column,
+  Remove all clips from layer); changing the playing clip's loop leaves the old one playing until a clip is played. 2.0.7:
+  deleting a playing loop goes through `vpLayersForget`, which sends; `vplRender` also sends when it drops a live clip whose
+  loop is gone. 2.0.7 VJ loop watchdog (end of the layers code, every window that plays loops; `window.vpLoopWatch`): a
   playing loop file that has not moved for 1.2 s while its part is loaded gets a tiny seek (Chromium sometimes stalls one).
   Undo / redo: one timeline per song (`VPH` in the layers code, `window.vpHistory`). Every `vplCommit` that changes the
   composition itself is recorded (playing / stopping clips is not); lyric edits keep the main script's `lyrUndo` and get
