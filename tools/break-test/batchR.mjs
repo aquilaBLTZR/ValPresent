@@ -4,11 +4,13 @@
 // and the old link after NEW LINK get nothing; off stops the link; the own-domain form checks what is typed.
 // 2.0.10 (R9-R11): Wireless Control over the link: its dialog's option and three addresses, the phone page over the link
 // in headless Edge (state, preview pictures, a command), DISCONNECT reaching it, and nothing while Wireless Control is off.
+// 2.0.15 (R12): the link says it is live only once its address really opens (broadcast-unit.mjs, with a stand-in tunnel).
 // run.mjs starts the app with --vp-broadcast-test: the link is a stand-in on this computer, never a real tunnel.
 // Song text from the bundled library; the loop is a test video made in the page.
 import fs from 'fs'; import path from 'path';
 import { connect, isMain, isOut, isVJ, sleep, rec, saveResults, targets, DIR } from './bt.mjs';
 import { startBrowser } from './overlay.mjs';
+import { unit } from './broadcast-unit.mjs';
 const J = JSON.stringify;
 let m = await connect(isMain);
 const ev = s => m.ev(s);
@@ -216,6 +218,11 @@ try {
 } catch (e) { rec('R11', 'Wireless Control over the link: refusals', false, String(e && e.message || e)); }
 try { br2 && br2.stop(); } catch { }
 await ev(`vpBroadcast.set(false)`);
+
+// R12 the link's checks, with a stand-in tunnel program and stand-in answers (the shell's own code, outside the app)
+try { const u = await unit(), bad = u.filter(x => !x[1]);
+  rec('R12', '2.0.15: the link is live only once its address opens; one that never opens is replaced; a missed check or no internet changes nothing; an own domain that does not reach vPresenter says which port to use', u.length >= 5 && !bad.length, J(bad.length ? bad : u.map(x => x[0])));
+} catch (e) { rec('R12', 'The link says it is live only once its address opens', false, String(e && e.message || e)); }
 
 saveResults('resR.json');
 process.exit(0);

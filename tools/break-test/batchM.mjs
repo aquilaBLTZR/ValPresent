@@ -268,7 +268,9 @@ await m.ev(`vpDesktop.screens.test({op:'resize',id:${LED.id},width:${LED.w},heig
 // M19 LIST to a grid view keeps the folder last worked in (not the top folder again): the folder last opened in place, or
 // the folder that holds the item last clicked (kept selected); an item at the top keeps the top folder
 {
-  const roots=await J(`vpDesktop.files.roots()`),BASE=roots.projectDir||roots.project,TOP=path.join(BASE,'M19 Service');
+  // in the open playlist's own folder, which the PROJECT side shows (a fresh profile has only the stand-in playlist: one is made)
+  await ev(`(async()=>{if(!vpLibrary.list().some(p=>p.open))await vlibAdd('M19 Files');await new Promise(r=>setTimeout(r,900));return 1})()`);
+  const BASE=await J(`vpfPanes.project.base`),TOP=path.join(BASE,'M19 Service');
   fs.mkdirSync(path.join(TOP,'M19 Inner'),{recursive:true});fs.writeFileSync(path.join(TOP,'M19 Notes.txt'),'');
   await ev(`(()=>{let f=document.getElementById('vpFiles');if(vpFiles.state().folded)f.querySelector('.vpf-fold').click();if(!vpFiles.state().both)f.querySelector('.vpf-tabs [data-root=project]').click();return 1})()`);await sleep(400);
   const P=`vpfPanes.project`,toList=async()=>{await ev(`(async()=>{let P=${P};if(vpfView(P)!=='list')vpfSetZoom(P,'list');await new Promise(r=>setTimeout(r,400));await vpfGo(P,P.base);return 1})()`);await sleep(500)};

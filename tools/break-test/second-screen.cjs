@@ -31,9 +31,9 @@ function targetArea() {
   return (other || primary).workArea;
 }
 
-// Output column width: room for the main window's 900 px minimum, outputs at least 640 x 360.
+// Output column width: the main window gets 1120 px where it can (its file manager needs 1100), outputs at least 640 x 360.
 function outputWidth(area) {
-  return Math.max(640, Math.min(800, area.width - 900));
+  return Math.max(640, Math.min(800, area.width - 1120));
 }
 
 function center(win) {
@@ -50,6 +50,7 @@ app.on("browser-window-created", (event, win) => {
   // The app maximizes its main window; here it takes the left part of the screen instead.
   win.maximize = () => {
     const area = targetArea();
+    if (win.isMinimized()) win.showInactive(); // batch V minimizes it: back without taking the focus
     win.setBounds({ x: area.x, y: area.y, width: area.width - outputWidth(area), height: area.height });
   };
   center(win);

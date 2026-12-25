@@ -648,6 +648,37 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.15 (V1-V7, R12, S2 / S3: Tracking, Wave, movement speed, columns, Broadcast Link)
+
+- Batch V, 7 of 7. V1: with Tracking Out the old line's letters spread to 1.43 times its width, with Tracking In the new
+  one's close up from there to their places, the last frames without a jump. V2: the other way round (closing to 0.71 times
+  as a line leaves, opening from there as one comes in). V3: Zoom In's clock runs at 0.50 / 0.99 / 2.01 at 0.5× / 1× / 2×;
+  the slider moved while a line zooms changes the scale by at most 0.0013 in one frame; double-click = 1×; off on Still.
+  V4: kept after a restart; out-of-range values put right. V5: Wave ripples on Project Output (142 frames a second here) and
+  on `/overlay` in headless Edge, not on a plain subtitle and not in the main window while the preview is on; Still stops it.
+  V6: LAYERS, 2 layers × 3 columns: the other columns' clips are ready before they are played; a column starts 33-41 ms after
+  the click, both layers in the same frame. V7: main window minimized: the next line comes after 458-472 ms at 400 ms of
+  transition (fade, letters, blur, tracking); Hide and Show finish, the VJ loop changes, a MIDI fader sets a layer's opacity.
+- V7's fault is older than 2.0.15: on 2.0.14 no line changed at all while the main window was minimized (tried with five
+  transitions). The change waited for `Animation.finished`, which a window that draws no frames never gives. MIDI faders and
+  knobs (`requestAnimationFrame`) and a loop change in SINGLE without Project Output had the same fault (seen when batch V
+  first left the window minimized for batch K).
+- Column changes measured by hand, 4 layers × 3 columns of 1080p MP4 and .vpc clips, 9 changes: the transition started
+  334 ms after the click on average (712 at worst), the layers 266 ms apart; now 81 ms (150 at worst) and 0 ms apart; the
+  output's longest pause between frames went from 62 to 43 ms on average. Eight Full HD clips kept ready take about 350 MB.
+- Wave's first version ran at 12 frames a second: Chromium decodes the filter's pictures for every frame, and they were
+  1920 px wide. With small ones, smoothed in the filter, it runs at 126 or more.
+- Broadcast Link tried by hand with a real quick tunnel (test lines, closed afterwards): Cloudflare connected after 4.7 s, but
+  the address answered only about 33 s later (NXDOMAIN, then error 530). 2.0.14 said "live" at 4.7 s; now it does at 37.7 s,
+  and the link opens at once. R12 (`broadcast-unit.mjs`, no tunnel): the states before and after the address works, no
+  internet, a dropped quick link replaced by a new one, an own domain that points elsewhere.
+- S2 / S3: an effect tile only drags; a click, a press held and Enter play nothing, its command still does.
+- Every batch but U was run with the changes: A 17, B 11, C 19, D 12, F 6, G 10, H 24, I 40, K 38, L 35, M 22, N 20, O 12, P 16,
+  Q 16, R 12, S 9, T 5 and V 7, all passing; J 26/28 (J2 and J26, the two older checks named under 2.0.13). K3 (VPCodec's
+  progress on its button) fails now and then since 2.0.14: the new converter can be done before the check looks.
+- Batch order: G7 / G8 fail right after Q, on 2.0.14 too (see the README). M19 made its folder in the Project folder itself and
+  not in the open playlist's, which stopped the batch there; it now makes its own playlist, so M runs alone too.
+
 ## 2.0.14 (U1-U7: VPCodec in Rust)
 
 - Batch U, 7 of 7. U1: the VPCodec window finds `vpcodec.exe`. U2: a 1.5 s H.264 MP4 recorded in the page (blue, a white

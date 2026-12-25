@@ -35,6 +35,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   deleting a playing loop goes through `vpLayersForget`, which sends; `vplRender` also sends when it drops a live clip whose
   loop is gone. 2.0.7 VJ loop watchdog (end of the layers code, every window that plays loops; `window.vpLoopWatch`): a
   playing loop file that has not moved for 1.2 s while its part is loaded gets a tiny seek (Chromium sometimes stalls one).
+  2.0.15 clips kept ready (`VPLP`, `#vpWarm`): every output window (not the web pages) keeps the clips likely to be played next
+  loaded and paused on their first frame (at most `VPL_WARM` 12 clips and as many Full HD pictures; order in `vplWarmList`:
+  the column under the pointer, the next linked lyric's, the next column, the last played; sent as `vp-warm`). A change
+  collects its layers (`vplSwitch`, `vplGroup`) and starts them in one frame; playing goes through `vplCommitLive` (outputs
+  first, then the grid, saving after the transition). Old videos are only hidden at the end of a transition and parked one at a
+  time later (`vplRetire`, `vplPark`): seeking or unloading them at once stalled the output.
   Undo / redo: one timeline per song (`VPH` in the layers code, `window.vpHistory`). Every `vplCommit` that changes the
   composition itself is recorded (playing / stopping clips is not); lyric edits keep the main script's `lyrUndo` and get
   redo. Change the composition through `vplCommit` so it can be undone. The main script's lyric clipboard keys send
@@ -72,6 +78,16 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `output.subtitleMirror`): chromaBus messages carry `mirror`, and subtitles then take the lyric's own look and animation
   (`applyChromaGothamStyle`, `lyricMotion`, `lyricDuration` keep the plain look only without it) at the subtitle's place and
   size. Batch T.
+  2.0.15 lyric motion (main script): `STYLE_MOTIONS` ends with TRACKING IN / TRACKING OUT (letters closing in / spreading out;
+  always per letter, `piece.__dx` = the letter's distance from the middle of its row, `lyricMotion().track`), `STYLE_MOVES` =
+  STILL / ZOOM IN / ZOOM OUT / WAVE, `S.style.movSpeed` (0.25 to 4, slider `#movSpeed` = 2^(v/10); `lyricMoveUpdate` changes a
+  running zoom's playbackRate). WAVE (`lyricWave`, `lyricWaveTick`) is the SVG filter `#vpWave` on `#outputText`
+  (`.vp-wave`): two small sine pictures (feImage) slide opposite ways and displace the line, four times a part of a pixel
+  apart and averaged (the displacement takes whole pixels only: ragged edges otherwise). Keep those pictures small: Chromium
+  decodes them for every frame. It does not run in the main window while the preview shows the output. Waits on a lyric
+  animation go through `lyricMotionDone(animations, ms)`, never `.finished` alone: a minimized window draws no frames, so
+  its animations never finish, and its timers are slowed to one a second or a minute (`lyricWait` uses a worker's). Likewise
+  use `vpNextFrame(fn)`, not `requestAnimationFrame`, for work a phone or MIDI can ask for (faders). Batch V.
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
@@ -215,15 +231,15 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   (`VIS_FX`: Flash / Fade Flash × Fast / Medium / Slow): white bars from `VIS_FLASH` (the clips in `D:\MCGI\VPRESENTER\EFFECTS\FLASH`
   read by `tools/visuals/flash.mjs`: edges in 1920ths, one digit 0-8 per bar per frame) drawn as a CSS gradient on `#vpVis`
   (after `#vpFxo`, under the lyric) in every window with `#outputScreen`; sent as `vp-vis` {id, seq} (and by the
-  `publishOutput` wrapper). One at a time (`VISS`), looping; tile click switches, a press held > 450 ms plays while held;
+  `publishOutput` wrapper). One at a time (`VISS`), looping; played by keys and MIDI only (2.0.15: a tile only selects and drags);
   commands `vis.<type>.<speed>` (`hold: true`, so MIDI learns Hold) and `vis.off`. `window.vpVisuals` for tests (batch S).
   2.0.12: each effect is also a VJ loop: a tile dragged (type `application/x-vp-visual`; document capture handlers,
   `vp20DropZone` cell / vj) or its right-click menu adds `assets/visuals/<type>-<speed>.mp4` (fetched from the app's own
   files; written by `tools/visuals/fx-videos.mjs`: the bars in grey on black) through `vplImportFiles` / `vp20AddLoops`,
   with the loop's `vis` = the effect id, group `VISUALS` and a drawn picture; one already a VJ loop goes in as it is
   (`visAdd`). A layer on Alpha that holds no other kind of clip is set to Screen first (`visScreen`), in the same commit.
-  The tile's press: a click (released within 4 px) switches, held 350 ms without moving plays while held, a drag never
-  switches.
+  2.0.15: the tiles are drag and drop only (the user's wish: no accidental play over the show); a click or Enter plays nothing,
+  the right-click menu puts one in the layer / the VJ loops, or turns off one that plays (Esc in the library too).
   (Library VJ loops downloaded from a release were built and then left out of 2.0.11; that work is on the local branch
   `visuals-loops-wip`.)
 - vPresenter's own folder is `C:\Users\<name>\vPresenter` (`vpHomeDir` in main.cjs): the Project folder, the OBS text file and
@@ -288,6 +304,12 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   only while the link is on. 2.0.10: also in Wireless Control (after `.vpc-note`, so only while it is on; wrapper on
   `vpcPaint`): each control link at `<link>/control/<key>` (`vpcStatus.keys`). The link server hands those requests,
   POSTs included, to `control.handleLink` (`overlay.setControlLink` in main.cjs; 404 while Wireless Control is off).
+  2.0.15: Cloudflare publishes a quick link's address up to half a minute after "Registered tunnel connection" (before that:
+  NXDOMAIN, or 530 / 1016 from its servers), so the link is `live` only when `/<key>/up` answers this run's own word through
+  Cloudflare and its name servers know the host (`probe`; never through this computer's DNS, which would remember the "no such
+  address"). `info().wait` says what it waits for (tunnel / address / internet); checked again every 20 s, a quick link that
+  stops working is replaced (`renewed`: the dialogs say to copy it again). `tools/break-test/broadcast-unit.mjs` tests it
+  without a tunnel (R12).
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
   `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).

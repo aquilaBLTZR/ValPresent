@@ -1,3 +1,14 @@
+## What's new in vPresenter 2.0.15
+
+- **New lyric animation: Tracking In / Tracking Out**: the letters close in to their places, or spread out from them. Both are in TRANSITION-IN and in TRANSITION-OUT, so a line can come in from spread letters and leave by spreading again. They work with Line, Word and Letter reveal
+- **New movement: Wave**: the line moves softly like water the whole time it is on screen. It works with every font, outline and glow, on Project Output, Lyrics Output and Chroma Output (and on subtitles with Mirror presentation)
+- **Movement speed**: a slider under MOVEMENT sets how fast Zoom In, Zoom Out and Wave move, from ¼× to 4×, also while a line is on screen. Double-click it for normal speed. It is saved with the song and in lyrics files
+- **Smoother columns in VJ LAYERS**: the clips you are likely to play next are now loaded beforehand, and all layers of a column change together. Before, each layer waited for its own clip, so the picture lagged before the transition. This uses more memory (about 45 MB for each Full HD clip kept ready, 12 at most)
+- **Broadcast Link**: the link is now shown only when it really works. Cloudflare needs about half a minute to publish a new address, and opening it before that gave "site can't be reached" or a Cloudflare error, on Subtitle Output and on every other page. Turning it on now takes about 40 seconds. vPresenter also keeps checking the link: if Cloudflare drops it, a new link is made and the dialog tells you to copy it again
+- **Video effects are drag and drop only**: a click on a Flash or Fade Flash tile no longer plays it over the show. Drag it to a layer slot or the VJ loops (or right-click it). Keys and MIDI pads you set for the effects still play them
+- **Fix**: with vPresenter minimized, running it from a phone or a MIDI controller now works fully. Before, the next lyric never came and MIDI faders and knobs did nothing until the window was opened again
+- **Fix**: after an effect tile is dragged onto a layer, the arrow keys change the lyrics again instead of moving between the tiles
+
 ## What's new in vPresenter 2.0.14
 
 - **VPCodec is about ten times faster**: turning a video into a VJ loop (.vpc) is now done by a new converter built into vPresenter. It uses Windows' own video decoders (on the graphics chip when there is one) and every processor core but one. On our test laptop a 10-second 1080p clip at Max 1280 wide now takes about 6 seconds instead of about a minute

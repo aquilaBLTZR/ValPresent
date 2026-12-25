@@ -1,5 +1,5 @@
 // Batch S (2.0.11): Visuals. The file manager's VISUALS tab (between the playlist and EFFECTS) with its VIDEO EFFECTS:
-// Flash and Fade Flash at three speeds, a click switching and a press held playing while held, the tab's keys, the effect
+// Flash and Fade Flash at three speeds, the tiles only dragged (2.0.15), the tab's keys, the effect
 // over the stage and Project Output (under the lyric, at the speed of each), the commands and MIDI Hold. 2.0.12: each
 // effect as a VJ loop, dropped on a layer slot (the layer set to Screen when it holds nothing else) or added from the menu.
 // Song text from the bundled library.
@@ -27,30 +27,32 @@ await ev(`if(vpLayers&&S.vjLayout==='layers')vpLayers.setLayout('single');if(!ly
     J(r.tabs) === J(['desktop', 'project', 'visuals', 'effects']) && r.on && r.shown && r.title === 'VIDEO EFFECTS' && J(r.cat) === J(['FLASH']) &&
     J(r.rows) === J(['Flash: Fast/Medium/Slow', 'Fade Flash: Fast/Medium/Slow']) && r.pat && r.loops === 0 && r.shownFiles === 0 && /Drag to a layer slot/.test(r.foot), J(r)); }
 
-// S2 a click switches, a press held plays while held
-{   const pos = JSON.parse(await ev(`J=JSON.stringify,J((r=>[r.left+r.width/2,r.top+r.height/2])(document.querySelector('.vis-ftile[data-vfx="fade.fast"]').getBoundingClientRect()))`));
-  await m.click(pos[0], pos[1]); await sleep(300);
-  const on1 = await ev(`vpVisuals.playing()`), mark = await ev(`(t=>t.classList.contains('on')&&getComputedStyle(t.querySelector('.vis-on')).display!=='none'&&/^ON: Fade Flash · Fast/.test(document.querySelector('.vis-foot').textContent))(document.querySelector('.vis-ftile[data-vfx="fade.fast"]'))`), stage = await ev(`J=JSON.stringify,J((e=>e&&{on:e.classList.contains('on'),bg:/linear-gradient/.test(e.style.backgroundImage)})(document.getElementById('vpVis')))`);
-  await m.click(pos[0], pos[1]); await sleep(300); const off1 = await ev(`vpVisuals.playing()`);
+// S2 (2.0.15) a tile only drags: a click, a press held or the right-click menu never plays it over the output; the mark still follows its command
+{ const pos = JSON.parse(await ev(`J=JSON.stringify,J((r=>[r.left+r.width/2,r.top+r.height/2])(document.querySelector('.vis-ftile[data-vfx="fade.fast"]').getBoundingClientRect()))`));
+  await m.click(pos[0], pos[1]); await sleep(250);
+  const click = await ev(`vpVisuals.playing()`), sel = await ev(`document.querySelector('.vis-ftile[data-vfx="fade.fast"]').classList.contains('sel')`);
   await m.call('Input.dispatchMouseEvent', { type: 'mousePressed', x: pos[0], y: pos[1], button: 'left', clickCount: 1 }); await sleep(800);
   const held = await ev(`vpVisuals.playing()`);
-  await m.call('Input.dispatchMouseEvent', { type: 'mouseReleased', x: pos[0], y: pos[1], button: 'left', clickCount: 1 }); await sleep(300);
-  const after = await ev(`vpVisuals.playing()`);
-  rec('S2', 'A click on Fade Flash Fast switches it on (on the stage, the ON mark) and off; a press held plays it while held',
-    on1 === 'fade.fast' && mark && JSON.parse(stage).on && JSON.parse(stage).bg && off1 === null && held === 'fade.fast' && after === null,
-    J({ on1, mark, stage, off1, held, after })); }
+  await m.call('Input.dispatchMouseEvent', { type: 'mouseReleased', x: pos[0], y: pos[1], button: 'left', clickCount: 1 }); await sleep(250);
+  const texts = JSON.parse(await ev(`(()=>{let t=document.querySelector('.vis-ftile[data-vfx="fade.fast"]'),r=t.getBoundingClientRect();t.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,cancelable:true,clientX:r.left+9,clientY:r.top+9}));let menu=[...document.querySelectorAll('#vpMenu button')].map(b=>b.textContent);document.body.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true}));return JSON.stringify({menu,tip:t.title,drag:t.draggable,foot:document.querySelector('.vis-foot').textContent})})()`));
+  await ev(`vpkRun?.('vis.fade.fast');1`).catch(() => {}); if (!(await ev(`vpVisuals.playing()`))) await ev(`VPK_BY['vis.fade.fast'].set(true);1`); await sleep(250);
+  const cmd = await ev(`vpVisuals.playing()`), mark = await ev(`(t=>t.classList.contains('on')&&getComputedStyle(t.querySelector('.vis-on')).display!=='none'&&/^ON: Fade Flash · Fast/.test(document.querySelector('.vis-foot').textContent))(document.querySelector('.vis-ftile[data-vfx="fade.fast"]'))`), stage = JSON.parse(await ev(`JSON.stringify((e=>e&&{on:e.classList.contains('on'),bg:/linear-gradient/.test(e.style.backgroundImage)})(document.getElementById('vpVis')))`));
+  await ev(`vpVisuals.fx();1`); await sleep(150);
+  rec('S2', '2.0.15: an effect tile only drags: a click selects it, and neither a click, a press held nor its menu plays it over the output; its command still does, and the tile then shows ON',
+    click === null && held === null && sel && texts.drag && !texts.menu.some(t => /Turn on/.test(t)) && !/click|hold/i.test(texts.tip + texts.foot) && cmd === 'fade.fast' && mark && stage.on && stage.bg,
+    J({ click, held, sel, texts, cmd, mark, stage })); }
 
-// S3 the tab's keys: arrows move between the tiles, Enter switches the effect, Escape stops it
+// S3 the tab's keys: arrows move between the tiles, Enter does nothing, Escape stops an effect that plays
 { const k = async key => { await m.call('Input.dispatchKeyEvent', { type: 'rawKeyDown', key, code: key, windowsVirtualKeyCode: { ArrowRight: 39, ArrowDown: 40, Enter: 13, Escape: 27 }[key] }); await m.call('Input.dispatchKeyEvent', { type: 'keyUp', key, code: key, windowsVirtualKeyCode: { ArrowRight: 39, ArrowDown: 40, Enter: 13, Escape: 27 }[key] }); await sleep(150); };
   await ev(`(t=>{t.classList.add('sel');t.focus()})(document.querySelector('.vis-ftile[data-vfx="flash.fast"]'));1`);
   await k('ArrowRight'); const a = await ev(`document.activeElement.dataset.vfx`);
   await k('ArrowDown'); const b = await ev(`document.activeElement.dataset.vfx`);
   const lyr0 = await ev(`S.live`);
-  await k('Enter'); const on = await ev(`vpVisuals.playing()`);
+  await k('Enter'); const ent = await ev(`vpVisuals.playing()`); await ev(`vpVisuals.fx('fade.medium',true);1`); const on = await ev(`vpVisuals.playing()`);
   await k('Escape'); const off = await ev(`vpVisuals.playing()`); const lyr1 = await ev(`S.live`);
   await ev(`document.activeElement?.blur?.();1`);
-  rec('S3', "The tab's keys: the arrows move from Flash Fast to Flash Medium and down to Fade Flash Medium, Enter switches it on, Escape stops it (the lyric does not move)",
-    a === 'flash.medium' && b === 'fade.medium' && on === 'fade.medium' && off === null && lyr0 === lyr1, J({ a, b, on, off, lyr0, lyr1 })); }
+  rec('S3', "The tab's keys: the arrows move from Flash Fast to Flash Medium and down to Fade Flash Medium, Enter does not play it (2.0.15), Escape stops one that plays (the lyric does not move)",
+    a === 'flash.medium' && b === 'fade.medium' && ent === null && on === 'fade.medium' && off === null && lyr0 === lyr1, J({ a, b, on, off, lyr0, lyr1 })); }
 
 // S4 Project Output: the bars over the VJ picture and under the lyric, at each effect's speed; one at a time; off with the command
 let o = null;
@@ -95,11 +97,12 @@ const fxLoops = () => ev(`J=JSON.stringify,J(S.vjLoops.filter(l=>l.vis).map(l=>(
   const pic = await ev(`__addLoop('S Blue.mp4','#1d4ed8').then(()=>{let l=S.vjLoops.at(-1);vplSetCell(0,0,l.id);vplCommit();return l.id})`);
   const drag = await ev(`(t=>{let dt=new DataTransfer(),e=new DragEvent('dragstart',{bubbles:true,cancelable:true,dataTransfer:dt});t.dispatchEvent(e);return t.draggable&&dt.getData('application/x-vp-visual')})(document.querySelector('.vis-ftile[data-vfx="fade.fast"]'))`);
   const n0 = await ev(`S.vjLoops.length`), d = await drop('fade.fast', 1, 0);
+  const left = await ev(`(t=>{t.focus();let a=!!document.activeElement.closest('.vis-pane');t.dispatchEvent(new DragEvent('dragend',{bubbles:true}));return a&&!document.activeElement?.closest?.('.vis-pane')})(document.querySelector('.vis-ftile[data-vfx="fade.fast"]'))`);
   const cell = await until(async () => (await ev(`S.comp.layers[1].cells[0]`)) || null, 6000); await sleep(300);
   const L = await fxLoops(), blend = await ev(`S.comp.layers[1].blend`), toast = await ev(`$('#toast').textContent`), used = await ev(`document.querySelector('.vis-ftile[data-vfx="fade.fast"]').classList.contains('used')`);
-  rec('S6', '2.0.12: Fade Flash Fast dragged onto an empty layer\'s slot becomes VJ loop "Fade Flash · Fast" in the group VISUALS (with its picture) in that slot; the layer is set to Screen and the tile is marked IN LOOPS',
+  rec('S6', '2.0.12: Fade Flash Fast dragged onto an empty layer\'s slot becomes VJ loop "Fade Flash · Fast" in the group VISUALS (with its picture) in that slot; the layer is set to Screen and the tile is marked IN LOOPS; after the drop the arrow keys are the lyrics\' again (2.0.15)',
     !!pic && drag === 'fade.fast' && d === 'ok' && L.length === 1 && cell === L[0].id && L[0].name === 'Fade Flash · Fast.mp4' && L[0].group === 'VISUALS' && L[0].vis === 'fade.fast' && L[0].th &&
-    blend === 'screen' && /now blends with Screen/.test(toast) && used && (await ev(`S.vjLoops.length`)) === n0 + 1, J({ drag, d, cell, L, blend, toast, used })); }
+    blend === 'screen' && /now blends with Screen/.test(toast) && used && left && (await ev(`S.vjLoops.length`)) === n0 + 1, J({ drag, d, cell, L, blend, toast, used, left })); }
 
 // S7 the same effect again goes in as the same loop; on a layer with a picture clip the blend stays and the message says what to set
 { const n0 = await ev(`S.vjLoops.length`), d1 = await drop('fade.fast', 1, 1); await sleep(600);
@@ -136,7 +139,7 @@ if (o2) o2.close();
 
 if (o) o.close();
 await closeWins(isOut);
-await ev(`vpVisuals.fx(null);1`);
+await ev(`vpVisuals.fx(null);document.activeElement?.blur?.();1`);
 saveResults('resS.json');
 m.close();
 process.exit(0);

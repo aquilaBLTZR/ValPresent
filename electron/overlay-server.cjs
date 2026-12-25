@@ -116,7 +116,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   const webCount = kind => [...webClients.values()].filter(k => k === kind).length;
 
   // Broadcast Link (see the top): its server, key, the pages polling it and the messages kept for them
-  let bcServer = null, bcPort = 0, bcKey = "", bcInfo = null, bcAsked = 0, bcAskTimer = 0;
+  let bcServer = null, bcPort = 0, bcKey = "", bcWord = "", bcInfo = null, bcAsked = 0, bcAskTimer = 0;
   let bcControl = null; // Wireless Control's requests over the link: (req, res, "/<control key>/...")
   const bcViewers = new Map(); // page id -> { kind: lyrics | subtitle | project | vjloop, at }
   const bcChan = () => ({ seq: 1, list: [], bytes: 0, waiters: new Set(), syncAt: 0, syncData: "" }); // seq starts at 1: since=0 means a new page
@@ -382,6 +382,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     // the key never leaves in a Referer, and search engines keep out
     const quiet = { "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex, nofollow" };
     if (rest === "/") { res.writeHead(302, { Location: `/${m[1]}/overlay`, ...quiet }); return res.end(); }
+    // broadcast.cjs asks its own link for this word: it answers, so the address works from outside
+    if (rest === "/up") { res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store", ...quiet }); return res.end(req.method === "HEAD" ? undefined : bcWord); }
     if (rest.startsWith("/control/") && bcControl) return bcControl(req, res, rest.slice(8));
     if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(rest)) return serveIndex(req, res, quiet);
@@ -401,8 +403,10 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       const tryPort = p => {
         if (p >= first + PORT_TRIES) return resolve(0);
         const s = http.createServer(bcHandle);
-        s.keepAliveTimeout = 65000; // longer than a poll's wait, so the tunnel's connections are reused
-        s.headersTimeout = 70000;
+        // longer than cloudflared keeps an idle connection (90 s), so it never sends a request on one that is just being
+        // closed here (the viewer would get a 502)
+        s.keepAliveTimeout = 120000;
+        s.headersTimeout = 125000;
         s.requestTimeout = 0;
         s.once("error", e => { s.close(); if (e.code === "EADDRINUSE" || e.code === "EACCES") return tryPort(p + 1); resolve(0); });
         s.listen(p, "127.0.0.1", () => { bcServer = s; bcPort = p; resolve(p); });
@@ -536,7 +540,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     broadcastListen,
     broadcastClose,
     broadcastPort: () => bcPort,
-    setBroadcast({ key, info }) {
+    setBroadcast({ key, info, word }) {
       if (key !== undefined) {
         const next = BC_KEY.test(key || "") ? key : "";
         if (next !== bcKey) {
@@ -548,6 +552,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
         }
       }
       if (info !== undefined) bcInfo = info;
+      if (word !== undefined) bcWord = String(word);
       changed();
     },
     notify: changed,

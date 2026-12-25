@@ -15,10 +15,19 @@
 // link stops working). broadcast.json in the profile: key, own (use the own tunnel), host, token (encrypted with
 // Windows' DPAPI through safeStorage when it can be), on (own tunnel only), pid (a cloudflared left running by a vPresenter
 // that crashed is stopped at the next start).
+// The link counts as live only once its address works from outside (2.0.15). Cloudflare publishes a quick link's address up
+// to half a minute after the tunnel is connected; who opens it before that gets "site can't be reached" or a Cloudflare
+// error (530 / 1016), and that answer is remembered for another minute. So the address is asked for (/<key>/up, answered
+// with this run's own word) straight at Cloudflare's servers, never through this computer's DNS, which would remember a
+// "no such address"; Cloudflare's own name servers must know it too. While it is live it is checked again every 20 s: a
+// quick link that Cloudflare no longer connects is replaced by a new one (renewed: the dialogs say to copy it again).
 // Test switch: --vp-broadcast-test runs no tunnel; the link is the Broadcast Link server's own local address (a stand-in).
 const { spawn, execFile } = require("node:child_process");
 const crypto = require("node:crypto");
+const dns = require("node:dns");
 const fs = require("node:fs");
+const http = require("node:http");
+const https = require("node:https");
 const path = require("node:path");
 
 const KEY_CHARS = "abcdefghijkmnpqrstuvwxyz23456789"; // no l / 1 / o / 0 to mix up when a link is read out
@@ -33,7 +42,48 @@ function tokenOk(token) {
   } catch { return false; }
 }
 
-function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorage, configFile }) {
+// GET a link's address: {code, body}, code 0 when nothing answered. ip: the server to ask, instead of a DNS lookup.
+function ask(url, ip, timeout) {
+  return new Promise(resolve => {
+    const u = new URL(url), web = u.protocol === "https:" ? https : http;
+    const q = web.get({ host: ip || u.hostname, port: u.port || undefined, path: u.pathname, servername: web === https ? u.hostname : undefined,
+      headers: { Host: u.host, "Cache-Control": "no-cache" }, agent: false, timeout }, r => {
+      let body = "";
+      r.setEncoding("utf8");
+      r.on("data", d => { if (body.length < 2000) body += d; });
+      r.on("end", () => resolve({ code: r.statusCode, body }));
+      r.on("error", () => resolve({ code: 0, body: "" }));
+    });
+    q.on("timeout", () => q.destroy());
+    q.on("error", () => resolve({ code: 0, body: "" }));
+  });
+}
+// Cloudflare's name servers know a quick link's address? null when they cannot be asked (DNS blocked on this network).
+async function published(host) {
+  try {
+    const ns = await dns.promises.resolveNs("trycloudflare.com");
+    const ip = (await dns.promises.lookup(ns[0], { family: 4 })).address;
+    const r = new dns.promises.Resolver({ timeout: 2500, tries: 1 });
+    r.setServers([ip]);
+    return await r.resolve4(host).then(a => a.length > 0, e => e.code === "ENOTFOUND" || e.code === "ENODATA" ? false : null);
+  } catch { return null; }
+}
+// Does the link work from outside? "ok"; "dns" (the address is not published yet); "off" (Cloudflare cannot be reached:
+// no internet); or the number Cloudflare answered with (530, 502 ...).
+async function probe({ url, word, quick }) {
+  const u = new URL(url);
+  let ip = "";
+  if (quick) {
+    try { ip = (await dns.promises.lookup("trycloudflare.com", { family: 4 })).address; } catch { return "off"; }
+  }
+  const r = await ask(url, ip, 8000);
+  if (!r.code) return "off";
+  if (r.code !== 200 || r.body.trim() !== word) return r.code === 200 ? "other" : r.code;
+  if (quick && await published(u.hostname) === false) return "dns";
+  return "ok";
+}
+
+function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorage, configFile, launch = spawn, check = probe, every = 20000, step = 1000, giveUp = 120000 }) {
   let settings = { key: "", own: false, host: "", token: "", tokenEnc: "", on: false, pid: 0 };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
   if (!/^[a-z0-9]{20}$/.test(settings.key)) settings.key = newKey();
@@ -53,6 +103,11 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
   save();
 
   let want = false, state = "off", address = "", error = "", child = null, connected = 0, tries = 0, again = 0, lastErr = "";
+  // the check of the address: watch (its timer), turn (a newer run makes an older check stop), since (when it began or when
+  // the address last worked), wait (what it waits for: tunnel | address | internet), gave (a link was shown in this run),
+  // renewed (it was replaced by a new address)
+  let watch = 0, turn = 0, since = 0, wait = "", gave = "", renewed = false;
+  const word = crypto.randomBytes(12).toString("hex");
   const available = () => test || (!!binary && fs.existsSync(binary));
   const ownReady = () => settings.own && !!token && HOST.test(settings.host);
   const info = () => ({
@@ -61,12 +116,14 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     mode: ownReady() ? "own" : "quick",
     base: state === "live" && address ? address + "/" + settings.key : "",
     error,
+    wait: state === "starting" ? wait : "",
+    renewed: state === "live" && renewed,
     port: overlay.broadcastPort(),
     available: available(),
     test: !!test,
     own: { use: settings.own, host: settings.host, token: !!token }
   });
-  overlay.setBroadcast({ key: settings.key, info });
+  overlay.setBroadcast({ key: settings.key, info, word });
   const changed = () => overlay.notify();
 
   // a cloudflared left running by a vPresenter that did not close properly
@@ -82,10 +139,54 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     });
   }
 
+  // Checks the address until it works (live), then every 20 s.
+  function verify() {
+    clearTimeout(watch);
+    const mine = ++turn, own = ownReady();
+    since = Date.now();
+    const look = async () => {
+      if (mine !== turn || !want || !address) return;
+      const got = await check({ url: address + "/" + settings.key + "/up", word, quick: !own && !test });
+      if (mine !== turn || !want) return;
+      const now = Date.now();
+      if (got === "ok") {
+        since = now; tries = 0;
+        if (state !== "live") {
+          renewed = !!gave && gave !== address;
+          gave = address; state = "live"; error = ""; wait = ""; changed();
+        }
+        watch = setTimeout(look, every);
+        return;
+      }
+      const late = now - since;
+      if (state === "live") {
+        // one failed check is asked again at once; the link only stops being live when it keeps failing
+        if (late < every * 1.5) { watch = setTimeout(look, step * 3); return; }
+        state = "starting"; changed();
+      }
+      const w = got === "off" ? "internet" : "address";
+      if (w !== wait) { wait = w; changed(); }
+      if (got !== "off" && late > (own ? giveUp / 4 : giveUp)) {
+        if (!own) { restart(); return; } // Cloudflare dropped it: a new quick link
+        const text = `Connected to Cloudflare, but https://${settings.host} does not reach vPresenter (Cloudflare answers ${got}). In Cloudflare, set the public hostname's service to HTTP localhost:${overlay.broadcastPort()}.`;
+        if (state !== "error" || error !== text) { state = "error"; error = text; changed(); }
+      }
+      watch = setTimeout(look, got === "off" ? step * 3 : late > 60000 ? step * 5 : step);
+    };
+    look();
+  }
+  async function restart() {
+    turn++; clearTimeout(watch);
+    await kill();
+    if (want) run();
+  }
+
   function run() {
     clearTimeout(again); again = 0;
+    turn++; clearTimeout(watch);
     if (!want) return;
-    if (test) { address = `http://127.0.0.1:${overlay.broadcastPort()}`; state = "live"; error = ""; changed(); return; }
+    wait = "tunnel";
+    if (test) { address = `http://127.0.0.1:${overlay.broadcastPort()}`; state = "starting"; error = ""; verify(); return; }
     const own = ownReady();
     // An empty config file of our own: a config.yaml in the user's .cloudflared folder would stop a quick tunnel.
     try { if (!fs.existsSync(configFile)) fs.writeFileSync(configFile, "# vPresenter Broadcast Link\n"); } catch {}
@@ -97,7 +198,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     address = own ? "https://" + settings.host : "";
     connected = 0; lastErr = "";
     let p;
-    try { p = spawn(binary, args, { windowsHide: true, env, stdio: ["ignore", "pipe", "pipe"] }); }
+    try { p = launch(binary, args, { windowsHide: true, env, stdio: ["ignore", "pipe", "pipe"] }); }
     catch (e) { state = "error"; error = "Could not start the tunnel: " + e.message; changed(); return; }
     child = p;
     settings.pid = p.pid || 0; save();
@@ -107,14 +208,14 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
       if (url && !own && !/api\.trycloudflare/i.test(url[0])) address = url[0].toLowerCase();
       if (/Registered tunnel connection/i.test(text)) {
         connected++;
-        if (address) { state = "live"; error = ""; tries = 0; changed(); }
+        if (address && connected === 1) verify();
       }
       // errors only (cloudflared also warns about harmless things, such as a small UDP buffer)
       if (/\bERR\b|failed to request quick tunnel/i.test(text)) {
         lastErr = text.replace(/^\S+\s+(ERR|WRN|INF)\s+/, "").trim().slice(0, 300);
       }
-      // every connection to Cloudflare lost: cloudflared reconnects by itself; until then the link is not live
-      if (/Unregistered tunnel connection/i.test(text) && connected > 0 && --connected === 0 && state === "live") { state = "starting"; changed(); }
+      // every connection to Cloudflare lost: cloudflared reconnects by itself (the check above follows it)
+      if (/Unregistered tunnel connection/i.test(text) && connected > 0) connected--;
     };
     const feed = d => { buf += d.toString(); let i; while ((i = buf.indexOf("\n")) >= 0) { line(buf.slice(0, i)); buf = buf.slice(i + 1); } };
     p.stdout.on("data", feed);
@@ -132,6 +233,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
       if (p.vpStopped) return; // stopped here (off, or started again with other settings)
       if (!want) { state = "off"; address = ""; changed(); return; }
       // stopped by itself: try again (a quick tunnel then gets a new address)
+      turn++; clearTimeout(watch);
       tries++;
       state = "error";
       error = friendly(lastErr) || `The tunnel stopped (code ${code}). Trying again…`;
@@ -153,7 +255,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
   async function start() {
     if (want) return info();
     if (!available()) { state = "error"; error = "The tunnel program (cloudflared) is missing from this copy of vPresenter."; changed(); return info(); }
-    want = true; tries = 0; error = ""; state = "starting"; changed();
+    want = true; tries = 0; error = ""; state = "starting"; wait = "tunnel"; gave = ""; renewed = false; changed();
     const p = await overlay.broadcastListen(port);
     if (!p) { want = false; state = "error"; error = "No free port for the Broadcast Link (7360–7369 are in use)."; changed(); return info(); }
     if (settings.own) { settings.on = true; save(); }
@@ -177,6 +279,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
   async function stop(keepOn) {
     want = false;
     clearTimeout(again); again = 0;
+    turn++; clearTimeout(watch);
     if (!keepOn && settings.on) { settings.on = false; save(); }
     await kill();
     settings.pid = 0; save();
@@ -201,6 +304,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     async newLink() {
       settings.key = newKey(); save();
       overlay.setBroadcast({ key: settings.key });
+      gave = address; renewed = false;
       changed();
       return info();
     },
@@ -221,7 +325,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
         if (tok) token = tok;
       }
       save();
-      if (want) { await kill(); tries = 0; run(); } else changed();
+      if (want) { await kill(); tries = 0; gave = ""; renewed = false; state = "starting"; run(); changed(); } else changed();
       return info();
     }
   };
