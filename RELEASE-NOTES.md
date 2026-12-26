@@ -1,3 +1,10 @@
+## What's new in vPresenter 2.0.20
+
+- **Low bandwidth** for Broadcast Link, for slow internet. Turn it on under Broadcast Link; it is one option for Lyrics, Subtitle, Project and VJ Loop Output
+- VJ loops go out as small 480p copies instead of the full videos. vPresenter makes each copy once, in the background, by playing the loop out of sight, so a new loop needs about its own length before it shows over the link. Turn it on before the service
+- Lyrics look the same. The preview on a phone connected over the link updates about once a second
+- Outputs on this computer and on the same Wi-Fi keep full quality
+
 ## What's new in vPresenter 2.0.19
 
 - **Scrolling mode**: a new button above the output. The current lyric shows in the middle in full color, with the previous one above it and the next one below it, both plain white and faint. When you change lyrics, all three glide together

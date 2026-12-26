@@ -84,7 +84,7 @@ async function probe({ url, word, quick }) {
 }
 
 function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorage, configFile, launch = spawn, check = probe, every = 20000, step = 1000, giveUp = 120000 }) {
-  let settings = { key: "", own: false, host: "", token: "", tokenEnc: "", on: false, pid: 0 };
+  let settings = { key: "", low: false, own: false, host: "", token: "", tokenEnc: "", on: false, pid: 0 };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
   if (!/^[a-z0-9]{20}$/.test(settings.key)) settings.key = newKey();
   let token = "";
@@ -93,7 +93,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     else token = settings.token || "";
   } catch { token = ""; }
   const save = () => {
-    const out = { key: settings.key, own: settings.own, host: settings.host, on: settings.on, pid: settings.pid };
+    const out = { key: settings.key, low: settings.low === true, own: settings.own, host: settings.host, on: settings.on, pid: settings.pid };
     try {
       if (token && safeStorage && safeStorage.isEncryptionAvailable()) out.tokenEnc = safeStorage.encryptString(token).toString("base64");
       else if (token) out.token = token;
@@ -121,6 +121,7 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     port: overlay.broadcastPort(),
     available: available(),
     test: !!test,
+    low: settings.low === true, // 2.0.20 Low bandwidth: small copies of the VJ loops, fewer repeats (overlay-server.cjs, low.js)
     own: { use: settings.own, host: settings.host, token: !!token }
   });
   overlay.setBroadcast({ key: settings.key, info, word });
@@ -299,6 +300,11 @@ function createBroadcast({ overlay, settingsFile, binary, port, test, safeStorag
     async boot() {
       await stopLeftOver();
       if (settings.on && ownReady()) return start();
+      return info();
+    },
+    setLow(on) {
+      settings.low = on === true; save();
+      changed();
       return info();
     },
     async newLink() {

@@ -956,3 +956,8 @@ The test runner now always uses its own throw-away profile (`tools/break-test/.p
 ## 2.0.19 (Scrolling mode)
 
 - Released without test runs, as asked: only the code was parsed. To test: the three lines on every output, a glide, a jump, hide / show, looks per part.
+
+## 2.0.20 (Low bandwidth for Broadcast Link)
+
+- Released without test runs, as asked: the code was parsed, and `vpWebm`'s file checked with ffprobe (VP9 frames, length, seeking). To test: a page over
+  the link with the option on (MP4 and .vpc), the wait for a copy, turning it off, LAYERS, the CPU while copies are made.

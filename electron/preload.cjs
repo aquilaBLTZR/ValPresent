@@ -39,6 +39,7 @@ contextBridge.exposeInMainWorld("vpDesktop", {
   broadcast: {
     set: on => ipcRenderer.invoke("broadcast:set", on === true),
     newLink: () => ipcRenderer.invoke("broadcast:new-link"),
+    low: on => ipcRenderer.invoke("broadcast:low", on === true),
     own: cfg => ipcRenderer.invoke("broadcast:own", cfg && typeof cfg === "object" ? { use: cfg.use === true, host: String(cfg.host || ""), token: String(cfg.token || ""), clear: cfg.clear === true } : null)
   },
   // 2.0 browser Project Output / VJ Loop Output (served by overlay-server.cjs): the output messages for them, their
@@ -49,7 +50,7 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     onMedia: answer => {
       ipcRenderer.on("vp:web-media", async (event, q) => {
         let value = null;
-        try { value = await answer({ id: String(q.id || ""), start: q.start, end: q.end }); } catch {}
+        try { value = await answer({ id: String(q.id || ""), start: q.start, end: q.end, low: q.low === true }); } catch {}
         ipcRenderer.send("vp:answer", q.ask, value);
       });
     }

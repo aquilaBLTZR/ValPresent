@@ -342,6 +342,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   address"). `info().wait` says what it waits for (tunnel / address / internet); checked again every 20 s, a quick link that
   stops working is replaced (`renewed`: the dialogs say to copy it again). `tools/break-test/broadcast-unit.mjs` tests it
   without a tunnel (R12).
+  2.0.20 Low bandwidth (`low` in `broadcast.json`, `broadcast:low`, `setLow`, the box in `broadcast.js`; feature file `low.js`, `window.vpLow`): over
+  the link only, `/media/<id>` answers with a small WebM copy (`X-VP-Low`; 503 while it is being made, the page asks again), made by playing the
+  loop once into a VideoEncoder (`vpWebm` writes the file) and kept in IndexedDB `VPresenterLow`; the open song's loops are made ahead. A loop that is
+  small already, cannot be encoded, or is asked for while the window is minimized goes out as it is.
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
   `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).

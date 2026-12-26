@@ -490,7 +490,7 @@ if (isPrimaryInstance) {
       onWebRequest: () => {
         if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("vp:web-request");
       },
-      readMedia: (id, start, end) => askMainWindow("vp:web-media", { id, start, end })
+      readMedia: (id, start, end, low) => askMainWindow("vp:web-media", { id, start, end, low: low === true })
     });
     // 2.0.9 Broadcast Link: the same outputs over the internet through a Cloudflare Tunnel (electron/broadcast.cjs).
     // Test switches: --vp-broadcast-test (no tunnel: the link is a local stand-in), --vp-broadcast-port=N (7360 by default).
@@ -506,6 +506,7 @@ if (isPrimaryInstance) {
     const fromMainWindow = event => mainWindow && !mainWindow.isDestroyed() && event.sender === mainWindow.webContents;
     ipcMain.handle("broadcast:set", (event, on) => !fromMainWindow(event) ? broadcast.info() : on === true ? broadcast.start() : broadcast.stop());
     ipcMain.handle("broadcast:new-link", event => fromMainWindow(event) ? broadcast.newLink() : broadcast.info());
+    ipcMain.handle("broadcast:low", (event, on) => fromMainWindow(event) ? broadcast.setLow(on === true) : broadcast.info());
     ipcMain.handle("broadcast:own", (event, cfg) => fromMainWindow(event) && cfg && typeof cfg === "object"
       ? broadcast.setOwn({ use: cfg.use === true, host: String(cfg.host || "").slice(0, 260), token: String(cfg.token || "").slice(0, 4000), clear: cfg.clear === true })
       : broadcast.info());
@@ -614,6 +615,7 @@ if (isPrimaryInstance) {
       onStatus: status => { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("control:status", status); },
       onCommand: command => { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("control:command", command); },
       onAsk: askForPhone,
+      low: () => !!(broadcast && broadcast.info().low),
       uploadDir: path.join(app.getPath("userData"), "control-uploads"),
       capture: capturePreview,
       rtc: controlRtc

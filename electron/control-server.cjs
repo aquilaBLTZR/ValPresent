@@ -96,7 +96,7 @@ function deviceKind(ua) {
 }
 const cleanName = s => String(s || "").replace(/[\u0000-\u001f<>]/g, "").trim().slice(0, 40);
 
-function createControlServer({ settingsFile, pageFile, iconFile, port, host, onStatus, onCommand, onAsk, uploadDir, capture, rtc }) {
+function createControlServer({ settingsFile, pageFile, iconFile, port, host, onStatus, onCommand, onAsk, uploadDir, capture, rtc, low }) {
   const preferredPort = port || DEFAULT_PORT;
   let settings = { on: false, keys: {} };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
@@ -292,6 +292,7 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     if (sub === "frame" && req.method === "GET") {
       if (!holds(role, device)) { res.writeHead(409, { "Cache-Control": "no-store" }); return res.end(); }
       holders.get(role).lastSeen = Date.now();
+      if (low && low()) await new Promise(r => setTimeout(r, 700)); // 2.0.20 Low bandwidth: about one picture a second
       const jpg = await frameNow();
       if (!jpg) { res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
       res.writeHead(200, { "Content-Type": "image/jpeg", "Content-Length": jpg.length, "Cache-Control": "no-store" });

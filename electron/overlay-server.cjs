@@ -123,6 +123,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   const bcChans = { overlay: bcChan(), output: bcChan() };
   const bcCount = kind => { let n = 0; for (const v of bcViewers.values()) if (v.kind === kind) n++; return n; };
   const bcOutputs = () => bcCount("project") + bcCount("vjloop");
+  const bcLow = () => { try { return !!(bcInfo && bcInfo().low); } catch { return false; } }; // 2.0.20 Low bandwidth
 
   function status() {
     const local = boundPort ? `http://127.0.0.1:${boundPort}/overlay` : "";
@@ -296,7 +297,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     // same one goes at most once a second (it still corrects a page after a transition).
     if (type === "sync") {
       const now = Date.now();
-      if (data === c.syncData && now - c.syncAt < 1000) return;
+      if (data === c.syncData && now - c.syncAt < (bcLow() ? 4000 : 1000)) return;
       c.syncData = data; c.syncAt = now;
     }
     c.list.push({ seq: ++c.seq, data });
@@ -389,7 +390,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(rest)) return serveIndex(req, res, quiet);
     if (rest === "/poll" && req.method === "GET") return bcPoll(req, res, url.searchParams);
     if (rest === "/output/request") { bcAsk(); res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
-    if (rest.startsWith("/media/") && readMedia) return serveMedia(req, res, decodeURIComponent(rest.slice(7)));
+    if (rest.startsWith("/media/") && readMedia) return serveMedia(req, res, decodeURIComponent(rest.slice(7)), bcLow());
     if (rest.startsWith("/data/") && serveData(req, res, rest.slice(6))) return;
     res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     res.end("Not found");
@@ -427,10 +428,12 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
 
   // A loop's video, piece by piece from the main window. Answers Range requests, so a <video> can start before the
   // whole file has arrived.
-  async function serveMedia(req, res, id) {
+  // low (Broadcast Link with Low bandwidth on): the loop's small copy; 503 while the main window is still making it.
+  async function serveMedia(req, res, id, low) {
     if (!/^[\w.-]{1,120}$/.test(id)) { res.writeHead(404); return res.end(); }
     let info;
-    try { info = await readMedia(id); } catch { info = null; }
+    try { info = await readMedia(id, undefined, undefined, low); } catch { info = null; }
+    if (info && info.wait) { res.writeHead(503, { "Cache-Control": "no-store", "Retry-After": "2" }); return res.end(); }
     if (!info || !(info.size >= 0)) { res.writeHead(404, { "Cache-Control": "no-store" }); return res.end(); }
     const size = info.size;
     let start = 0, end = size - 1, code = 200;
@@ -442,6 +445,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       code = 206;
     }
     const headers = { "Content-Type": info.type || "application/octet-stream", "Accept-Ranges": "bytes", "Cache-Control": "no-store", "Content-Length": size ? end - start + 1 : 0 };
+    if (info.low) headers["X-VP-Low"] = "1";
     if (code === 206) headers["Content-Range"] = `bytes ${start}-${end}/${size}`;
     res.writeHead(code, headers);
     if (req.method === "HEAD" || !size) return res.end();
@@ -449,7 +453,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     res.on("close", () => { gone = true; });
     for (let at = start; at <= end && !gone;) {
       let part;
-      try { part = await readMedia(id, at, Math.min(end + 1, at + MEDIA_CHUNK)); } catch { part = null; }
+      try { part = await readMedia(id, at, Math.min(end + 1, at + MEDIA_CHUNK), low);
+        if (part && !!part.low !== !!info.low) part = null; /* the option changed meanwhile */ } catch { part = null; }
       if (!part || !part.data || !part.data.byteLength) break;
       const buf = Buffer.from(part.data.buffer, part.data.byteOffset, part.data.byteLength);
       at += buf.length;
