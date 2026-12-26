@@ -4,7 +4,7 @@
 //   Full Control     lyrics and VJ loops
 //   Lyric Control    lyrics only
 //   VJ Loop Control  VJ loops only
-// Everyone can switch songs and playlists and sees a live preview of Project Output (WebRTC video, 30 frames a second;
+// Everyone can switch songs and playlists, add and delete songs (2.0.18), and sees a live preview of Project Output (WebRTC video, 30 frames a second;
 // a phone that cannot connect that way gets a picture stream instead).
 //
 // One device per link: the first device that opens a link holds it (while it is connected, and 2 minutes after it
@@ -23,6 +23,9 @@
 //   POST /<key>/rtc          {device, sdp}: a WebRTC offer for the live preview -> {ok, sdp} (the answer; electron/control-rtc.cjs)
 //   GET  /<key>/preview      Project Output as a JPEG stream (multipart/x-mixed-replace), ?device= (for a phone without WebRTC)
 //   GET  /<key>/thumb/<id>   a VJ loop's thumbnail
+//   POST /<key>/ask          {device, action, ...} -> the main window's answer (2.0.18: search the song library, add or delete
+//                            a song, the presets and using one; only the actions of that link)
+//        /<key>/upload...    VJ loops sent from the device (2.0.18, Full and VJ Loop Control): electron/control-uploads.cjs
 //
 // 2.0.10 Broadcast Link: the same links also work from anywhere over the internet, at
 // <Broadcast Link>/control/<key> (overlay-server.cjs hands those requests to handleLink, only while Wireless Control is
@@ -36,6 +39,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const crypto = require("node:crypto");
+const { createUploads } = require("./control-uploads.cjs");
 
 const DEFAULT_PORT = 7380;
 const PORT_TRIES = 10;
@@ -52,6 +56,10 @@ const ALLOWED = {
   lyrics: new Set([...COMMON, ...LYRICS]),
   vj: new Set([...COMMON, ...VJ])
 };
+const SONGS = ["library", "librarysong", "songadd", "songdelete"];
+const PRESETS = ["presets", "preset"];
+const ASKS = { full: new Set([...SONGS, ...PRESETS]), lyrics: new Set([...SONGS, ...PRESETS]), vj: new Set(SONGS) };
+const SENDS_LOOPS = new Set(["full", "vj"]);
 const newKey = () => {
   // 10 letters and digits (no look-alikes), easy to type on a phone
   const abc = "abcdefghjkmnpqrstuvwxyz23456789";
@@ -88,7 +96,7 @@ function deviceKind(ua) {
 }
 const cleanName = s => String(s || "").replace(/[\u0000-\u001f<>]/g, "").trim().slice(0, 40);
 
-function createControlServer({ settingsFile, pageFile, iconFile, port, host, onStatus, onCommand, capture, rtc }) {
+function createControlServer({ settingsFile, pageFile, iconFile, port, host, onStatus, onCommand, onAsk, uploadDir, capture, rtc }) {
   const preferredPort = port || DEFAULT_PORT;
   let settings = { on: false, keys: {} };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
@@ -105,6 +113,10 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
   // role -> {device, name, since, lastSeen, events:Set(res), previews:Set(res), polls:Set(fn), polledAt, link}
   const holders = new Map();
   const roleOfKey = key => ROLES.find(r => settings.keys[r] === key) || "";
+
+  // a question to the main window; its answer is an object ({ok:false, error} when something went wrong)
+  const askMain = async (q, ms) => { try { return onAsk ? await onAsk(q, ms) : null; } catch { return null; } };
+  const uploads = createUploads({ dir: uploadDir, ask: askMain });
 
   const polling = h => h.polls.size > 0 || Date.now() - h.polledAt < POLL_SEEN;
   const online = h => h.events.size > 0 || polling(h);
@@ -141,6 +153,7 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
     }
     for (const res of h.previews) { try { res.end(); } catch {} }
     if (rtc) rtc.close(role + ":" + h.device);
+    uploads.dropRole(role).catch(() => {});
     changed();
   }
 
@@ -296,6 +309,41 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
       res.writeHead(204, { "Cache-Control": "no-store" });
       return res.end();
     }
+    if (sub === "ask" && req.method === "POST") {
+      let body;
+      try { body = await readBody(req, 400000); } catch { return json(res, 400, { ok: false, error: "That is too long." }); }
+      if (!holds(role, String(body.device || ""))) return json(res, 409, { ok: false, reason: "released" });
+      const action = String(body.action || "");
+      if (!ASKS[role].has(action)) return json(res, 403, { ok: false, error: "Not allowed on this link." });
+      const h = holders.get(role), text = (v, n) => String(v === undefined || v === null ? "" : v).slice(0, n);
+      h.lastSeen = Date.now();
+      const a = await askMain({ action, by: h.name, role, q: text(body.q, 200), index: Number.isInteger(body.index) ? body.index : -1, name: text(body.name, 300), lyrics: text(body.lyrics, 200000), kind: body.kind === "m" ? "m" : "t", ref: text(body.ref, 80) });
+      return json(res, 200, a && typeof a === "object" ? a : { ok: false, error: "vPresenter did not answer. Try again." });
+    }
+    if (sub === "upload") {
+      if (!SENDS_LOOPS.has(role)) return json(res, 403, { ok: false, error: "Not allowed on this link." });
+      if (!parts[2]) {
+        if (req.method !== "POST") { res.writeHead(405); return res.end(); }
+        let body;
+        try { body = await readBody(req); } catch { return json(res, 400, { ok: false }); }
+        const dev = String(body.device || "");
+        if (!holds(role, dev)) return json(res, 409, { ok: false, reason: "released" });
+        const h = holders.get(role); h.lastSeen = Date.now();
+        return json(res, 200, await uploads.begin({ role, device: dev, by: h.name, name: body.name, size: Number(body.size), layer: Number.isInteger(body.layer) ? body.layer : -1 }));
+      }
+      if (!holds(role, device)) { req.resume(); return json(res, 409, { ok: false, reason: "released" }); }
+      holders.get(role).lastSeen = Date.now();
+      const up = uploads.find(parts[2], role, device);
+      if (!up) { req.resume(); return json(res, 404, { ok: false, reason: "gone" }); }
+      if (req.method === "GET") return json(res, 200, uploads.status(up));
+      if (req.method !== "POST") { res.writeHead(405); return res.end(); }
+      if (parts[3] === "done") return json(res, 200, uploads.done(up));
+      if (parts[3] === "cancel") { if (up.state !== "adding") await uploads.discard(up); return json(res, 200, { ok: true }); }
+      const answer = await uploads.piece(up, Number(url.searchParams.get("off")), req);
+      const h = holders.get(role); if (h) h.lastSeen = Date.now();
+      if (!res.destroyed) json(res, 200, answer);
+      return;
+    }
     if (sub === "rtc" && req.method === "POST") {
       if (!rtc || link) return json(res, 404, { ok: false });
       let body;
@@ -415,9 +463,10 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
         if (m && t.id) thumbs.set(String(t.id), { type: m[1], data: Buffer.from(m[2], "base64") });
       }
     },
+    readUpload: (id, off, len) => uploads.read(id, off, len),
     connected: () => [...holders.values()].filter(online).length,
     previewing: () => previewClients() > 0 || !!(rtc && rtc.viewers() > 0) || Date.now() - frameAsked < 5000,
-    async close() { clearInterval(ping); await stop(); }
+    async close() { clearInterval(ping); uploads.close(); await stop(); }
   };
 }
 

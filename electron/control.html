@@ -73,6 +73,27 @@ h2 i{font-style:normal;color:var(--text);letter-spacing:0;text-transform:none;fo
 .colh{font-size:12px;font-weight:800;padding:8px 4px}
 .msg{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#2a3140;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .msg.on{opacity:1}
+/* 2.0.18: songs, presets and sending VJ loops: panels over the page (the presets leave the preview in view) */
+.sm{flex:none;padding:10px;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--acc)}
+h2 .sm{margin-left:auto;padding:6px 10px;border-radius:8px;letter-spacing:.06em}
+.sheet{position:fixed;inset:0;z-index:6;background:var(--bg);display:flex;flex-direction:column;padding:10px 12px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.sheet>div{width:100%;max-width:900px;margin:0 auto}
+.shh{flex:none;display:flex;align-items:center;gap:8px;padding-bottom:8px}.shh b{font-size:13px;letter-spacing:.1em;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pane{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
+.pane input,.pane textarea{width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--well);font:inherit;font-size:16px;color:inherit}
+.pane textarea{flex:1;min-height:120px;resize:none;line-height:1.4}
+.scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.sr{display:flex;gap:6px;margin-bottom:5px}.sr>button:first-child{flex:1;min-width:0;text-align:left;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sr small{display:block;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.sr.on>button:first-child{border-color:var(--live);background:rgba(52,210,123,.12)}
+.del{color:#ff9d9d}.go{background:var(--acc);border-color:var(--acc);color:#05101f;font-weight:800;letter-spacing:.05em}
+.muted{color:var(--muted);font-size:13px;margin:4px 2px}
+.ptabs{display:flex;gap:6px}.ptabs button{flex:1;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--muted);padding:9px}.ptabs button.on{color:var(--acc);border-color:rgba(88,167,255,.55);background:rgba(88,167,255,.1)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px;align-content:start}
+.pt{padding:8px 4px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;overflow:hidden}.pt.on{outline:3px solid var(--live);outline-offset:-3px}
+.pt i{font-style:normal;font-size:26px;line-height:1.25;height:34px;display:flex}.pt i span{display:inline-block}.pt em{font-style:normal;font-size:11px;color:var(--muted);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.up{border:1px solid var(--line);border-radius:10px;padding:9px 10px;margin-bottom:6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center;font-size:13px}.up b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.up span{grid-column:1/-1;color:var(--muted);font-size:12px}.up.bad span{color:#ffb4b4}.up.ok span{color:var(--live)}.up button{padding:5px 10px;font-size:12px}
+.up u{grid-column:1/-1;height:4px;border-radius:4px;background:var(--well);overflow:hidden}.up u::after{content:"";display:block;height:100%;width:var(--p,0%);background:var(--acc)}
+.box{position:fixed;inset:0;z-index:8;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:20px}.box>div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;max-width:380px;width:100%}.box p{color:var(--muted);margin:6px 0 14px}.box .row button{flex:1}.box .yes{background:#b3261e;border-color:#b3261e;color:#fff;font-weight:700}
 [hidden]{display:none!important}
 @media(min-width:900px){
  body[data-role=full] .tabs{display:none}
@@ -92,21 +113,28 @@ h2 i{font-style:normal;color:var(--text);letter-spacing:0;text-transform:none;fo
 </section>
 <main id="app" hidden>
  <div class="pv"><video id="pvv" autoplay playsinline muted disablepictureinpicture hidden></video><img id="pv" alt="Project Output preview"><span>PROJECT OUTPUT</span></div>
- <div class="row"><select id="pl" aria-label="Playlist"></select><select id="song" aria-label="Song"></select></div>
+ <div class="row"><select id="pl" aria-label="Playlist"></select><select id="song" aria-label="Song"></select><button type="button" id="songsB" class="sm" title="Add or delete songs">SONGS</button></div>
  <nav class="tabs"><button type="button" data-tab="lyrics" class="on">LYRICS</button><button type="button" data-tab="vj">VJ LOOPS</button></nav>
  <section id="lyrics">
   <div class="ctl"><button type="button" id="prev">‹ PREV</button><button type="button" id="vis">HIDE</button><button type="button" id="next">NEXT ›</button></div>
-  <h2>LYRICS <i id="title"></i></h2>
+  <h2>LYRICS <i id="title"></i><button type="button" id="preB" class="sm" title="Text and animation presets">PRESETS</button></h2>
   <ol id="lines"></ol>
  </section>
  <section id="vj">
   <div class="ctl"><button type="button" id="vprev">‹ PREV</button><button type="button" id="vstop">STOP</button><button type="button" id="vnext">NEXT ›</button></div>
-  <h2 id="vjh">VJ LOOPS</h2>
+  <h2><span id="vjh">VJ LOOPS</span><button type="button" id="upB" class="sm" title="Send VJ loops from this device">+ ADD LOOPS</button></h2>
   <div id="loops"></div>
   <div id="grid" hidden></div>
  </section>
 </main>
-<div class="msg" id="msg"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT" hidden>
+ <div class="shh"><b id="shT"></b><button type="button" id="shX">CLOSE</button></div>
+ <div class="pane" data-p="songs"><div class="row"><input id="q" type="search" placeholder="Search the song library…" aria-label="Search the song library" autocomplete="off"><button type="button" id="newS" class="sm">+ NEW SONG</button></div><div class="scroll" id="sl"></div></div>
+ <div class="pane" data-p="edit"><input id="en" maxlength="300" placeholder="Song title" aria-label="Song title" autocomplete="off"><textarea id="el" placeholder="Lyrics: one line for each lyric" aria-label="Lyrics"></textarea><div class="row"><button type="button" id="eb" style="flex:1">BACK</button><button type="button" id="ea" class="go" style="flex:2">ADD TO PLAYLIST</button></div></div>
+ <div class="pane" data-p="pre"><div class="ptabs"><button type="button" data-k="t">TEXT</button><button type="button" data-k="m">ANIMATION</button><button type="button" data-k="mine" aria-label="My presets" title="My presets"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.500l6.600-.9z"/></svg></button></div><p class="muted" id="pn"></p><div class="scroll" id="pl2"></div></div>
+ <div class="pane" data-p="up"><div class="row"><select id="ly" aria-label="Layer"></select><button type="button" id="pick" class="go" style="flex:1">CHOOSE VIDEOS</button></div><input type="file" id="fi" multiple accept="video/mp4,video/quicktime,.mp4,.mov,.vpc" hidden><p class="muted" id="un"></p><div class="scroll" id="ul"></div></div>
+</section>
+<div class="msg" id="msg" role="status"></div>
 <script>
 (function(){
 const $=s=>document.querySelector(s),ROLE=document.body.dataset.role,BASE=location.pathname.replace(/\/+$/,'');
@@ -132,7 +160,7 @@ async function hello(){
   $('#joinText').textContent=j.reason==='busy'?'This link is in use by '+j.by+'. Ask the operator to disconnect it, then try again.':j.reason==='other'?'This device already uses the '+j.by+' link. One link per device.':'Could not connect.';
   $('#go').textContent='TRY AGAIN';dot('');return}
  released=false;$('#who').textContent=j.name;$('#join').hidden=true;$('#app').hidden=false;connect()}
-function letGo(why){released=true;if(es){es.close();es=null}pollOn++;frOn++;liveOff();$('#pv').removeAttribute('src');$('#app').hidden=true;$('#join').hidden=false;
+function letGo(why){released=true;closeSheet();if(es){es.close();es=null}pollOn++;frOn++;liveOff();$('#pv').removeAttribute('src');$('#app').hidden=true;$('#join').hidden=false;
  $('#joinText').textContent=why==='renewed'?'The operator made a new link. Ask for the new one.':why==='off'?'Wireless control was turned off.':why==='gone'?'This link does not work any more. Ask the operator for the current one.':'The operator disconnected this device.';$('#go').textContent='CONNECT AGAIN';dot('')}
 let pollOn=0,frOn=0;
 async function poll(){const my=++pollOn;let since=0,fails=0;dot('wait');
@@ -201,7 +229,7 @@ function render(){if(!S)return;
  ol.querySelectorAll('button').forEach(b=>b.classList.toggle('live',+b.dataset.i===S.live));
  if(S.live!==lastLive||S.song!==lastSong){let b=ol.querySelector('button.live');if(!b||(!document.hidden&&center(ol,b,S.song!==lastSong))){lastLive=S.live;lastSong=S.song}}
  let vis=$('#vis');vis.textContent=S.visible?'HIDE':'SHOW';vis.classList.toggle('off',!S.visible);
- let layers=S.layout==='layers';$('#loops').hidden=layers;$('#grid').hidden=!layers;$('#vjh').textContent=layers?'VJ LAYERS':'VJ LOOPS';
+ let layers=S.layout==='layers';$('#loops').hidden=layers;$('#grid').hidden=!layers;$('#vjh').textContent=layers?'VJ LAYERS':'VJ LOOPS';extras();
  $('#vprev').hidden=$('#vnext').hidden=layers;$('#vstop').parentNode.classList.toggle('one',layers);$('#vstop').textContent=layers?'CLEAR ALL':'STOP';
  if(!layers){let box=$('#loops'),sig2=(S.loops||[]).map(l=>l.id+':'+l.name).join('|');
   if(box.dataset.sig!==sig2){box.dataset.sig=sig2;box.innerHTML=(S.loops||[]).map((l,i)=>'<button type="button" class="tile" data-n="'+(i+1)+'" title="'+esc(l.name)+'">'+(l.thumb?'<img alt="" loading="lazy" src="'+BASE+'/thumb/'+encodeURIComponent(l.id)+'">':'')+'<b>'+(i+1)+'</b><span>'+esc(l.name)+'</span></button>').join('')||'<p style="color:var(--muted)">No VJ loops.</p>'}
@@ -224,6 +252,77 @@ $('#vprev').onclick=()=>cmd('vjprev');$('#vnext').onclick=()=>cmd('vjnext');$('#
 $('#loops').addEventListener('click',e=>{let t=e.target.closest('.tile');if(t)cmd('loop',{index:+t.dataset.n})});
 $('#grid').addEventListener('click',e=>{let t=e.target.closest('[data-layer]'),h=e.target.closest('[data-col]:not([data-layer])'),c=e.target.closest('[data-clear]');
  if(t)cmd('cell',{layer:+t.dataset.layer,col:+t.dataset.col});else if(h)cmd('column',{col:+h.dataset.col});else if(c)cmd('clearlayer',{layer:+c.dataset.clear})});
+/* ===== 2.0.18: songs, presets, VJ loops from this device ===== */
+const TRASH='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg>';
+const post=(path,body)=>fetch(BASE+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({device,...body}),cache:'no-store'});
+async function ask(action,extra){try{let r=await post('/ask',{action,...(extra||{})});if(r.status===409){released=true;hello();return{ok:false,error:'Not connected.'}}return await r.json()}catch(e){return{ok:false,error:'Not connected. Try again.'}}}
+let pane='',pre=null,preK='t',preBusy=false,qT=0,qN=0,adding=false;
+function openSheet(p,title){pane=p;let s=$('#sheet');s.hidden=false;$('#shT').textContent=title;s.querySelectorAll('.pane').forEach(e=>e.hidden=e.dataset.p!==p);place();extras(true)}
+function closeSheet(){pane='';$('#sheet').hidden=true;$('#q').value='';$('#pl2').innerHTML=''}
+/* the presets open under the preview, so the change is seen as it is made */
+function place(){let r=$('.pv').getBoundingClientRect();$('#sheet').style.top=(pane==='pre'?r.bottom+6:$('header').getBoundingClientRect().bottom)+'px'}
+addEventListener('resize',()=>{if(pane)place()});
+$('#shX').onclick=closeSheet;addEventListener('keydown',e=>{if(e.key==='Escape'&&pane&&!$('.box'))closeSheet()});
+function sure(title,text,yes){return new Promise(res=>{let b=document.createElement('div');b.className='box';b.innerHTML='<div role="alertdialog"><b></b><p></p><div class="row"><button type="button">CANCEL</button><button type="button" class="yes"></button></div></div>';b.querySelector('b').textContent=title;b.querySelector('p').textContent=text;let[n,y]=b.querySelectorAll('button');y.textContent=yes;const end=v=>{b.remove();res(v)};n.onclick=()=>end(false);y.onclick=()=>end(true);b.onclick=e=>{if(e.target===b)end(false)};document.body.append(b);n.focus()})}
+/* --- songs --- */
+$('#songsB').onclick=()=>openSheet('songs','SONGS');
+function songList(){let box=$('#sl');if($('#q').value.trim())return;let html=(S.songs||[]).map((n,i)=>'<div class="sr'+(i===S.song?' on':'')+'"><button type="button" data-open="'+i+'">'+(i+1)+'. '+esc(n)+'</button><button type="button" class="del" data-del="'+i+'" title="Delete" aria-label="Delete '+esc(n)+'">'+TRASH+'</button></div>').join('')||'<p class="muted">No songs in this playlist yet.</p>';if(box.dataset.h!==html){box.dataset.h=html;box.innerHTML=html}}
+$('#q').addEventListener('input',()=>{clearTimeout(qT);let q=$('#q').value.trim(),my=++qN;if(!q){songList();return}qT=setTimeout(async()=>{let r=await ask('library',{q});if(my!==qN)return;let box=$('#sl');box.dataset.h='';
+ box.innerHTML=!r.ok?'<p class="muted">'+esc(r.error)+'</p>':(r.list.map(x=>'<div class="sr"><button type="button" data-lib="'+x.i+'">'+esc(x.t)+'<small>'+esc(x.l)+'</small></button></div>').join('')||'<p class="muted">No matching songs. Use + NEW SONG to type it.</p>')+(r.total>r.list.length?'<p class="muted">'+r.list.length+' of '+r.total+'. Type more to narrow.</p>':'')},220)});
+function editor(name,lyrics){$('#en').value=name;$('#el').value=lyrics;openSheet('edit','ADD A SONG')}
+$('#newS').onclick=()=>{editor('','');$('#en').focus()};$('#eb').onclick=()=>openSheet('songs','SONGS');
+$('#ea').onclick=async()=>{if(adding)return;adding=true;$('#ea').disabled=true;let r=await ask('songadd',{name:$('#en').value,lyrics:$('#el').value});adding=false;$('#ea').disabled=false;if(!r.ok){say(r.error);return}say('Added: '+r.name);$('#q').value='';openSheet('songs','SONGS')};
+$('#sl').addEventListener('click',async e=>{let b=e.target.closest('button');if(!b)return;
+ if(b.dataset.lib){let r=await ask('librarysong',{index:+b.dataset.lib});if(r.ok)editor(r.name,r.lyrics);else say(r.error)}
+ else if(b.dataset.open){cmd('song',{index:+b.dataset.open});closeSheet()}
+ else if(b.dataset.del){let i=+b.dataset.del,name=S.songs[i];if(!await sure('Delete “'+name+'”?',(i===S.song?'It is the open song: the next one opens. ':'')+'Its settings and VJ loops go too. This cannot be undone.','DELETE'))return;let r=await ask('songdelete',{index:i,name});say(r.ok?'Deleted: '+r.name:r.error)}});
+/* --- presets --- */
+$('#preB').onclick=()=>openSheet('pre','PRESETS');
+document.querySelector('.ptabs').addEventListener('click',e=>{let b=e.target.closest('[data-k]');if(b){preK=b.dataset.k;drawPre()}});
+async function loadPre(){if(preBusy)return;preBusy=true;let r=await ask('presets');preBusy=false;if(!r.ok){$('#pn').textContent=r.error;return}
+ if(/^https:\/\/fonts\.googleapis\.com\//.test(r.fonts)&&!$('link[data-f]')){let l=document.createElement('link');l.rel='stylesheet';l.dataset.f='1';l.href=r.fonts;document.head.append(l)}pre=r;if(pane==='pre')drawPre()}
+const off_=(v,ph)=>{let d=v.replace('BLUR','').trim(),s=ph==='in'?1:-1,t='';if(d==='ASCEND')t='translateY('+40*s+'%)';if(d==='DESCEND')t='translateY('+-40*s+'%)';if(d==='LEFT')t='translateX('+60*s+'%)';if(d==='RIGHT')t='translateX('+-60*s+'%)';if(v==='POP')t='scale(.45)';return{opacity:0,transform:t||'none',filter:v.startsWith('BLUR')?'blur(3px)':'none'}};
+function play(b){let p=(pre.m.concat(pre.mm)).find(x=>x[0]===b.dataset.r);if(!p||b.__a)return;let show={opacity:1,transform:'none',filter:'none'},g=r=>r==='WORD'?[0,0,1]:r==='CHARACTER'?[0,1,2]:[0,0,0];
+ b.__a=[...b.querySelectorAll('i span')].map((l,i)=>{let a=g(p[3])[i]*.07,o=g(p[5])[i]*.07,tr=(v,ph)=>{let h=off_(v,ph);if(v.startsWith('TRACKING'))h.transform='translateX('+((v==='TRACKING IN')===(ph==='in')?7:-5)*(i-1)+'px)';return h},x=tr(p[2],'in'),y=tr(p[4],'out');return l.animate([{...x,offset:0},{...x,offset:a},{...show,offset:a+.3},{...show,offset:.58+o},{...y,offset:Math.min(.86,.8+o)},{...y,offset:1}],{duration:2600,iterations:Infinity,easing:'ease-out'})})}
+const halt=b=>{(b.__a||[]).forEach(a=>a.cancel());b.__a=null};
+function drawPre(){document.querySelectorAll('.ptabs button').forEach(b=>b.classList.toggle('on',b.dataset.k===preK));if(!pre)return;
+ const T=p=>{let f=[],c=p[6]?'background:linear-gradient(180deg,'+p[5]+','+p[6]+');-webkit-background-clip:text;background-clip:text;color:transparent':'color:'+p[5];if(p[7])f.push('drop-shadow(0 0 '+Math.max(1.5,p[7][0]*.3)+'px '+p[7][1]+')');if(p[9])f.push('drop-shadow(0 1.5px '+Math.max(1,p[9][0]*.25)+'px '+p[9][1]+')');
+   return '<button type="button" class="pt" data-kind="t" data-r="'+esc(p[0])+'"><i style="'+esc("font-family:'"+p[2]+"',sans-serif;font-weight:"+(p[3]?800:400)+';font-style:'+(p[4]?'italic':'normal')+';'+c+(f.length?';filter:'+f.join(' '):'')+(p[8]?';-webkit-text-stroke:'+Math.min(1.6,.35+p[8][0]*.3)+'px '+p[8][1]+';paint-order:stroke fill':''))+'">Aa</i><em>'+esc(p[1])+'</em></button>'},
+  M=p=>'<button type="button" class="pt" data-kind="m" data-r="'+esc(p[0])+'" title="'+esc(p[7])+'"><i style="font-weight:800"><span>A</span><span>B</span><span>C</span></i><em>'+esc(p[1])+'</em></button>',
+  g=(l,f)=>'<div class="pg">'+l.map(f).join('')+'</div>',none='<p class="muted">Nothing saved yet. Save your own in vPresenter, under Presets.</p>';
+ $('#pl2').innerHTML=preK==='t'?g(pre.t,T):preK==='m'?g(pre.m,M):'<p class="muted">TEXT</p>'+(pre.mt.length?g(pre.mt,T):none)+'<p class="muted">ANIMATION</p>'+(pre.mm.length?g(pre.mm,M):none);
+ markPre();$('#pl2').querySelector('.pt.on')?.scrollIntoView({block:'center'})}
+function markPre(){let P=S&&S.presets;if(!P||!pre)return;const f=k=>P[k+'n']+(P[k+'f']?' · from lyric '+P[k+'f']:'');$('#pn').textContent='In use: '+(preK==='mine'?f('t')+' / '+f('m'):f(preK));
+ document.querySelectorAll('#pl2 .pt').forEach(b=>{let on=P[b.dataset.kind].includes(b.dataset.r);b.classList.toggle('on',on);if(b.dataset.kind==='m')on?play(b):b.matches(':hover')||halt(b)})}
+$('#pl2').addEventListener('click',async e=>{let b=e.target.closest('.pt');if(!b)return;let r=await ask('preset',{kind:b.dataset.kind,ref:b.dataset.r});if(!r.ok)say(r.error)});
+$('#pl2').addEventListener('pointerover',e=>{let b=e.target.closest('.pt[data-kind=m]');if(b&&e.pointerType==='mouse')play(b)});$('#pl2').addEventListener('pointerout',e=>{let b=e.target.closest('.pt[data-kind=m]');if(b&&!b.contains(e.relatedTarget)&&!b.classList.contains('on'))halt(b)});
+/* --- VJ loops from this device: one video after another, in pieces; a lost connection goes on where it stopped --- */
+const UP=[];let upOn=false,upK=0,wake=null;
+$('#upB').onclick=()=>openSheet('up','ADD VJ LOOPS');$('#pick').onclick=()=>$('#fi').click();$('#fi').onchange=()=>{addFiles([...$('#fi').files]);$('#fi').value=''};
+function addFiles(files){let ly=$('#ly').hidden?-1:+$('#ly').value;for(const f of files){let name=f.name||'VJ loop';if(!/\.(mp4|mov|vpc)$/i.test(name))name+=f.type==='video/quicktime'?'.mov':f.type==='video/mp4'?'.mp4':'';
+  let ok=/\.(mp4|mov|vpc)$/i.test(name),bad=!ok?'Only MP4, MOV or VPC videos.':f.size>1073741824?'This video is over 1 GB.':'';UP.push({k:++upK,f,name,ly:Number.isInteger(ly)?ly:-1,got:0,sent:0,state:bad?'bad':'wait',msg:bad,no:!!bad})}drawUp();runUp()}
+async function runUp(){if(upOn)return;upOn=true;try{wake=await navigator.wakeLock?.request('screen')}catch(e){}try{for(let u;(u=UP.find(x=>x.state==='wait'));)await sendUp(u)}finally{upOn=false;try{wake?.release()}catch(e){}wake=null;drawUp()}}
+const sendPiece=(u,size)=>new Promise(res=>{let x=u.x=new XMLHttpRequest(),off=u.got;x.open('POST',BASE+'/upload/'+u.id+'?device='+device+'&off='+off);x.setRequestHeader('Content-Type','application/octet-stream');x.timeout=180000;
+ x.upload.onprogress=e=>{u.sent=off+e.loaded;drawUp()};x.onload=()=>{let j=null;try{j=JSON.parse(x.responseText)}catch(e){}res({s:x.status,j})};x.onerror=x.ontimeout=x.onabort=()=>res(null);x.send(u.f.slice(off,Math.min(u.f.size,off+size)))});
+async function sendUp(u){const bad=m=>{u.state='bad';u.msg=m;drawUp()};u.state='up';u.msg='';drawUp();
+ if(!u.id){let j=null;try{j=await(await post('/upload',{name:u.name,size:u.f.size,layer:u.ly})).json()}catch(e){}if(!j||!j.ok)return bad(j&&j.error||'Not connected. Try again.');u.id=j.id;u.piece=j.piece;u.song=j.song;u.got=u.sent=0}
+ let fails=0;while(u.got<u.f.size){if(u.stop)return;let r=await sendPiece(u,u.piece);if(u.stop)return;if(r&&r.s===404){u.id='';return bad('Stopped. Try again.')}
+  if(r&&r.j&&Number.isInteger(r.j.got)){let more=r.j.got>u.got;u.got=u.sent=r.j.got;drawUp();if(more){fails=0;continue}}
+  if(++fails>25)return bad('The connection was lost. Try again.');await sleep(Math.min(5000,400*fails))}
+ u.state='add';drawUp();for(let n=0,begun=false;n<900;n++){let r=null;try{r=await fetch(BASE+'/upload/'+u.id+(begun?'':'/done')+'?device='+device,{method:begun?'GET':'POST',cache:'no-store'})}catch(e){}
+  if(r&&r.status===404){u.id='';return bad('Stopped. Try again.')}if(r&&r.ok){begun=true;let j=await r.json().catch(()=>null);if(j&&j.state==='added'){u.state='ok';u.msg='Added to “'+j.info.song+'”'+(j.info.layer?', '+j.info.layer:'');drawUp();return}if(j&&j.state==='failed')return bad(j.error)}await sleep(700)}
+ bad('vPresenter did not answer. Try again.')}
+function drawUp(){let busy=UP.find(u=>u.state==='up'||u.state==='add'),pc=u=>Math.floor(Math.min(u.f.size,u.sent)/u.f.size*100);$('#upB').textContent=busy?busy.state==='add'?'ADDING…':'SENDING '+pc(busy)+'%':'+ ADD LOOPS';
+ let box=$('#ul'),sig=UP.map(u=>u.k+u.state+u.msg).join('|');if(box.dataset.sig!==sig){box.dataset.sig=sig;box.innerHTML=UP.map(u=>'<div class="up '+u.state+'" data-u="'+u.k+'"><b>'+esc(u.name)+'</b>'+(u.state==='bad'&&!u.no?'<button type="button" data-a="again">TRY AGAIN</button>':u.state==='up'||u.state==='wait'?'<button type="button" data-a="stop">CANCEL</button>':'<i></i>')+(u.state==='up'?'<u></u>':'')+'<span></span></div>').reverse().join('')}
+ for(const u of UP){let e=box.querySelector('[data-u="'+u.k+'"]');if(!e)continue;e.querySelector('u')?.style.setProperty('--p',pc(u)+'%');e.querySelector('span').textContent=u.state==='wait'?'Waiting':u.state==='up'?pc(u)+'% of '+(u.f.size/1048576).toFixed(1)+' MB'+(u.song?' · for “'+u.song+'”':''):u.state==='add'?'Adding to vPresenter…':u.msg}}
+$('#ul').addEventListener('click',e=>{let b=e.target.closest('[data-a]');if(!b)return;let u=UP.find(x=>x.k===+b.closest('.up').dataset.u);if(!u)return;if(b.dataset.a==='again'){u.state='wait';u.msg='';drawUp();runUp()}else{u.stop=true;if(u.id)fetch(BASE+'/upload/'+u.id+'/cancel?device='+device,{method:'POST'}).catch(()=>{});try{u.x?.abort()}catch(e){}UP.splice(UP.indexOf(u),1);drawUp()}});
+addEventListener('beforeunload',e=>{if(upOn)e.preventDefault()});
+if(ROLE!=='lyrics'){addEventListener('dragover',e=>{if([...e.dataTransfer.types].includes('Files'))e.preventDefault()});addEventListener('drop',e=>{let f=[...e.dataTransfer.files];if(!f.length)return;e.preventDefault();if($('#app').hidden)return;openSheet('up','ADD VJ LOOPS');addFiles(f)})}
+/* what the panels show, at every change of the state */
+function extras(){if(!S||!pane)return;if(pane==='songs')songList();
+ if(pane==='pre'){if(!pre||S.presets&&S.presets.rev!==pre.rev)loadPre();if(pre){if(!$('#pl2').firstChild)drawPre();markPre()}}
+ if(pane==='up'){let C=S.layout==='layers'&&S.comp,ly=$('#ly'),keep=ly.value;ly.hidden=!C;if(C){let html=C.layers.map((l,i)=>'<option value="'+i+'">'+esc(l.name)+'</option>').reverse().join('');if(ly.dataset.h!==html){ly.dataset.h=html;ly.innerHTML=html;ly.value=keep&&C.layers[keep]?keep:String(C.sel||0)}}
+  $('#un').textContent=S.title?'MP4, MOV or VPC, up to 1 GB each. They go in “'+S.title+'”.':'Add a song first: VJ loops belong to a song.'}}
 document.querySelector('.tabs').addEventListener('click',e=>{let b=e.target.closest('[data-tab]');if(!b)return;document.body.dataset.tab=b.dataset.tab;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));lastSong=-2;render()});
 addEventListener('resize',()=>{let b=$('#lines button.live');if(b)center($('#lines'),b,true)});
 if(localStorage.getItem('vp-control-name'))hello();else $('#join').hidden=false;

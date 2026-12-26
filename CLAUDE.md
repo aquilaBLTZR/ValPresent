@@ -393,7 +393,11 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   do). Links `/<key>` (Full / Lyric / VJ Loop Control), one device each (held 2 minutes after it goes away), `/hello`,
   `/events` (state), `/cmd` (checked against the link), `/rtc` (the live preview's WebRTC offer / answer), `/preview` (JPEG
   stream of Project Output, or of the stage: the fallback for a phone without WebRTC),
-  `/thumb/<id>`. 2.0.10 over Broadcast Link (`handleLink`, the page gets `data-via="link"`): `/poll` (`?device=&since=`,
+  `/thumb/<id>`. 2.0.18: `/ask` (questions the main window answers: `onAsk` in main.cjs, `control:ask` / `control:answer`, `vpcAsk` in control.js;
+  `ASKS` lists each link's: songs for all, presets for full / lyrics) and `/upload` (VJ loops from the device, full / vj only,
+  `electron/control-uploads.cjs`: 4 MB pieces into `control-uploads` in the profile, read by the main window with `readUpload`, then deleted).
+  A loop goes to the song that was open when its upload began (`vpcUps`), a song added from a phone is never opened by itself. Batch Y.
+  2.0.10 over Broadcast Link (`handleLink`, the page gets `data-via="link"`): `/poll` (`?device=&since=`,
   long poll, `{v, state}` or `{released: why}`; a device let go is told at its next poll, `gone`) instead of `/events`,
   `/frame` (one JPEG, about 3 a second) instead of `/preview` and WebRTC (`/rtc` answers 404 over the link: its answer
   holds this computer's local addresses); a device that polled in the last 30 s is online (`devices[r].link`).

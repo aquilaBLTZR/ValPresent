@@ -88,7 +88,16 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     stage: places => ipcRenderer.send("control:stage", places || null),
     rtcStats: () => ipcRenderer.invoke("control:rtc-stats"),
     onStatus: callback => { ipcRenderer.on("control:status", (event, status) => callback(status)); },
-    onCommand: callback => { ipcRenderer.on("control:command", (event, command) => callback(command)); }
+    onCommand: callback => { ipcRenderer.on("control:command", (event, command) => callback(command)); },
+    // 2.0.18: a question from a phone (callback returns or resolves to the answer), and a VJ loop a phone sent, in pieces
+    onAsk: callback => {
+      ipcRenderer.on("control:ask", async (event, ask) => {
+        let answer;
+        try { answer = await callback(ask.command); } catch (e) { answer = { ok: false, error: "vPresenter could not do that." }; }
+        ipcRenderer.send("control:answer", ask.id, answer || null);
+      });
+    },
+    readUpload: (id, off, len) => ipcRenderer.invoke("control:upload-read", String(id), Number(off), Number(len))
   },
   // Screen Output (2.0, electron/screens.cjs): the screens, and Project Output / VJ Loop Output sent to one of them
   // (kind "project" or "vjloop"; send() asks for the screen, the page then opens the output with screen=1).

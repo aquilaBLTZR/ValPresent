@@ -1,3 +1,11 @@
+## What's new in vPresenter 2.0.18
+
+Wireless Control can do more, on the same Wi-Fi and over Broadcast Link:
+
+- **Add and delete songs** (all three links): tap **SONGS**. Search the song library or type your own with **+ NEW SONG**. A new song goes to the end of the playlist and is not opened, so what is live stays. The bin next to a song deletes it, after asking
+- **Change presets** (Full Control and Lyric Control): tap **PRESETS** for the text presets, the animation presets and your own (the star). The live preview stays in view while you choose
+- **Add VJ loops from another computer or a phone** (Full Control and VJ Loop Control): tap **+ ADD LOOPS**, or drop videos on the page. MP4, MOV or VPC, up to 1 GB each. In VJ LAYERS you choose the layer. Nothing starts playing by itself, a lost connection goes on where it stopped, and the videos go into the song that was open when you sent them
+
 ## What's new in vPresenter 2.0.17
 
 - **Hidden lyrics stay visible to you**: when you hide the lyrics, your own stage still shows them at 30%, exactly where they will come back. You can set the position, size, font and colors before showing them. Nothing shows on Project Output, Lyrics Output, Subtitle Output or Chroma Output
