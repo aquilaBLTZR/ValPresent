@@ -19,6 +19,7 @@ const path = require("path");
 function plainNotes(n) {
   if (Array.isArray(n)) n = n.map(x => (x && x.note) || "").join("\n");
   return String(n || "")
+    .replace(/^#+ +/gm, "").replace(/^- +/gm, "• ").replace(/\*\*/g, "") // Pro's notes come as Markdown, in latest.yml
     .replace(/<li[^>]*>/gi, "• ").replace(/<br\s*\/?>|<\/(p|li|h\d|div|ul|ol)>/gi, "\n").replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&")
     .replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim().slice(0, 4000);
@@ -53,9 +54,9 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
   }
 
   function setup() {
-    // Pro has no update feed of its own: its releases (tags pro-v*) are never the repository's latest, which belongs to 2.0,
-    // and 2.0's must not replace it. So only the test feed works; the update window links to Pro's releases (updatePage).
-    if (!TEST) { upd.state = "unsupported"; return; }
+    // Pro's own feed (package.json build.publish): the release "pro-update", which holds only the newest Pro installer and its
+    // latest.yml. Never the repository's latest release: that is vPresenter 2.0's, and neither may replace the other.
+    if (!app.isPackaged && !TEST) { upd.state = "unsupported"; return; }
     try { updater = require("electron-updater").autoUpdater; } catch (e) { console.error("updater", e); upd.state = "unsupported"; return; }
     if (TEST) {
       // the test feed and its own download folder, inside the test profile (never %LOCALAPPDATA%\vpresenter-updater)

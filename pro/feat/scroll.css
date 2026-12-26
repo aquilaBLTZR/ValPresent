@@ -1,0 +1,10 @@
+/* 2.0.19 scrolling mode: the previous line above, the live one in the middle, the next one below (#vpScroll, scroll.js) */
+#vpScroll{display:none;position:absolute;inset:0;padding:inherit;box-sizing:border-box;z-index:1;pointer-events:none;opacity:0;transition:opacity var(--vps-f,300ms) ease}
+body.vp-scroll-on #vpScroll{display:block}#vpScroll.vis{opacity:1}
+body.vp-scroll-on #outputText,body.vp-scroll-on #outputText *{visibility:hidden!important}
+.vps-track{position:relative;width:100%;height:100%}
+.vps-line{position:absolute;left:0;right:0;top:50%;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;transform-origin:center;will-change:transform;transition:transform var(--vps-d,600ms) cubic-bezier(.35,0,.15,1)}
+#vpScroll .vps-line>.screen-text{grid-area:1/1;left:0!important;top:0!important;max-height:none!important;overflow:visible!important;will-change:auto;opacity:0;transition:opacity var(--vps-d,600ms) ease}
+#vpScroll .vps-line.near>.vps-plain{opacity:.34}#vpScroll .vps-line.now>.vps-full{opacity:1}
+#vpScroll .vps-line.still,#vpScroll .vps-line.still>.screen-text{transition:none!important}
+/* its button is in the middle, between Preview and Output (pro.js, pro.css): the stage keeps its whole height */

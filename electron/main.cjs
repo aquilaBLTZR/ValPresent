@@ -498,7 +498,7 @@ if (isPrimaryInstance) {
       onWebRequest: () => {
         if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("vp:web-request");
       },
-      readMedia: (id, start, end) => askMainWindow("vp:web-media", { id, start, end })
+      readMedia: (id, start, end, low) => askMainWindow("vp:web-media", { id, start, end, low: low === true })
     });
     // 2.0.9 Broadcast Link: the same outputs over the internet through a Cloudflare Tunnel (electron/broadcast.cjs).
     // Test switches: --vp-broadcast-test (no tunnel: the link is a local stand-in), --vp-broadcast-port=N (7360 by default).
@@ -514,6 +514,7 @@ if (isPrimaryInstance) {
     const fromMainWindow = event => mainWindow && !mainWindow.isDestroyed() && event.sender === mainWindow.webContents;
     ipcMain.handle("broadcast:set", (event, on) => !fromMainWindow(event) ? broadcast.info() : on === true ? broadcast.start() : broadcast.stop());
     ipcMain.handle("broadcast:new-link", event => fromMainWindow(event) ? broadcast.newLink() : broadcast.info());
+    ipcMain.handle("broadcast:low", (event, on) => fromMainWindow(event) ? broadcast.setLow(on === true) : broadcast.info());
     ipcMain.handle("broadcast:own", (event, cfg) => fromMainWindow(event) && cfg && typeof cfg === "object"
       ? broadcast.setOwn({ use: cfg.use === true, host: String(cfg.host || "").slice(0, 260), token: String(cfg.token || "").slice(0, 4000), clear: cfg.clear === true })
       : broadcast.info());
@@ -598,6 +599,21 @@ if (isPrimaryInstance) {
 
     // Wireless Control (2.0): off until the operator turns it on (Control menu); tests keep it on this computer.
     controlRtc = createControlRtc({ getSource: rtcSource });
+    // 2.0.18: what a phone asks the main window for (songs, presets, adding a VJ loop it sent), with an answer
+    const asks = new Map();
+    let askId = 0;
+    const askForPhone = (command, ms = 20000) => new Promise(resolve => {
+      if (!mainWindow || mainWindow.isDestroyed()) return resolve({ ok: false, error: "vPresenter is not ready. Try again." });
+      const id = ++askId;
+      const timer = setTimeout(() => { asks.delete(id); resolve({ ok: false, error: "vPresenter did not answer. Try again." }); }, ms);
+      asks.set(id, answer => { clearTimeout(timer); asks.delete(id); resolve(answer); });
+      mainWindow.webContents.send("control:ask", { id, command });
+    });
+    ipcMain.on("control:answer", (event, id, answer) => {
+      const done = fromMainWindow(event) && asks.get(id);
+      if (done) done(answer && typeof answer === "object" ? answer : { ok: false, error: "vPresenter could not do that." });
+    });
+    ipcMain.handle("control:upload-read", (event, id, off, len) => { if (!fromMainWindow(event)) throw new Error("not allowed"); return control.readUpload(id, off, len); });
     control = createControlServer({
       settingsFile: path.join(app.getPath("userData"), "control.json"),
       pageFile: path.join(__dirname, "control.html"),
@@ -606,6 +622,9 @@ if (isPrimaryInstance) {
       host: app.commandLine.getSwitchValue("vp-control-host") || "0.0.0.0",
       onStatus: status => { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("control:status", status); },
       onCommand: command => { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("control:command", command); },
+      onAsk: askForPhone,
+      low: () => !!(broadcast && broadcast.info().low),
+      uploadDir: path.join(app.getPath("userData"), "control-uploads"),
       capture: capturePreview,
       rtc: controlRtc
     });

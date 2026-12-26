@@ -14,7 +14,7 @@
  let busy=false,ownOpen=false;
  function html(){return '<div class="vp-bc">'+
   '<label class="ov-lan vp-bc-on"><input type="checkbox" data-bc-on> Broadcast Link <span>— works from anywhere over the internet</span></label>'+
-  '<div class="vp-bc-body" hidden><div class="ov-state vp-bc-state"></div><div class="vp-bc-links"></div><div class="vp-bc-note"></div>'+
+  '<div class="vp-bc-body" hidden><div class="ov-state vp-bc-state"></div><label class="ov-lan vp-bc-low" title="For slow internet. VJ loops go out over the link as small 480p copies, made once in the background, and lyrics are repeated less often. The outputs on this computer and on the same network keep full quality."><input type="checkbox" data-bc-low> Low bandwidth <span></span></label><div class="vp-bc-links"></div><div class="vp-bc-note"></div>'+
   '<div class="vp-bc-acts"><button type="button" class="action" data-bc-new title="Make a new link. The old link stops working.">NEW LINK</button>'+
   '<button type="button" class="action" data-bc-ownbtn title="A link that stays the same, through your own Cloudflare account">OWN DOMAIN…</button></div>'+
   '<div class="vp-bc-own" hidden><div class="vp-bc-how">A link that stays the same, through your own Cloudflare account: <b>Zero Trust › Networks › Tunnels</b>, create a tunnel, '+
@@ -34,6 +34,7 @@
   const on=box.querySelector('[data-bc-on]');
   on.onchange=()=>{let b=B();if(!b||busy)return;busy=true;on.disabled=true;b.set(on.checked).then(s=>{busy=false;on.disabled=false;
    if(s&&s.state==='error'&&s.error)msg(s.error)},()=>{busy=false;on.disabled=false})};
+  box.querySelector('[data-bc-low]').onchange=e=>{let b=B();if(b&&b.low)b.low(e.target.checked).catch(()=>{})};
   box.querySelector('[data-bc-new]').onclick=async()=>{let b=B();if(!b)return;
    let s=st()&&st().broadcast,w=s&&s.viewers?Object.values(s.viewers).reduce((a,n)=>a+n,0):0;
    if(!await vpConfirm('Make a new link?','The link you gave out stops working'+(w?' ('+w+(w===1?' page is':' pages are')+' watching it now)':'')+'. Everyone needs the new link.','NEW LINK'))return;
@@ -59,6 +60,7 @@
   else if(b.state==='live'){stEl.className='ov-state vp-bc-state ok';stEl.textContent='● Live'+(c?(n?' · '+n+' connected over the internet':' · no device connected over the internet yet'):(n?' · '+n+' watching':' · no one watching yet'))+(b.test?' (test stand-in)':'')}
   else if(b.state==='error'){stEl.className='ov-state vp-bc-state bad';stEl.textContent='✕ '+(b.error||'The link stopped.')}
   else{stEl.className='ov-state vp-bc-state';stEl.textContent=b.wait==='internet'?'○ Cannot reach Cloudflare. Checking the internet connection…':b.wait==='address'?'○ Waiting for Cloudflare to put the address online… (up to a minute)':'○ Making the link'+(own?' on '+b.own.host:' with Cloudflare')+'…'}
+  let lw=box.querySelector('[data-bc-low]'),left=b.low&&b.on&&window.vpLow?vpLow.left():0;lw.checked=!!b.low;lw.parentElement.querySelector('span').textContent=left?'— making small VJ loops… '+left+' left':'— smaller VJ loops (480p), for slow internet';
   let links=box.querySelector('.vp-bc-links'),L=Object.assign({},b.links||{});
   if(c)for(const r of ['full','lyrics','vj'])L['c:'+r]=b.base&&c.keys&&c.keys[r]?b.base+'/control/'+c.keys[r]:'';
   let sig=rows.map(r=>L[r[1]]||'').join('|')+'|'+rows.length;

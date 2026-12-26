@@ -75,7 +75,7 @@ let vp20Web=null;
  const seen=s=>{let c=count(s);if(c>n)setTimeout(()=>{if(vpBooted)publishOutput()},0);n=c;vp20Web=s;vp20WebPaint()};
  D.overlay.onStatus(seen);D.overlay.status().then(seen,()=>{});
  D.web.onRequest(()=>{if(vpBooted)publishOutput()});
- D.web.onMedia(async q=>{let b=await loadVJMedia(q.id);if(!b)return null;let r={size:b.size,type:b.type||''};
+ D.web.onMedia(async q=>{let l=q.low&&window.vpLow?await vpLow.get(q.id):null;if(l&&l.wait)return{wait:true};/* 2.0.20: over the link with Low bandwidth on, the loop's small copy (low.js) */let b=l?l.blob:await loadVJMedia(q.id);if(!b)return null;let r={size:b.size,type:b.type||'',low:!!(l&&l.low)};
   if(q.start==null||q.end==null)return r;r.data=new Uint8Array(await b.slice(Math.max(0,+q.start),Math.min(b.size,+q.end)).arrayBuffer());return r});
 })();
 let vp20WebModal=null,vp20WebKind='project';

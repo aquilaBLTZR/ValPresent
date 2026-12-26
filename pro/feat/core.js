@@ -18,6 +18,7 @@ const VPI={
  folder:'<path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4.2l2 2.2h8.8A1.5 1.5 0 0 1 21 9.7V17.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5Z"/><path d="M12 11v5M9.5 13.5h5"/>',
  trash:'<path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5"/>',
  x:'<path d="M6 6l12 12M18 6 6 18"/>',
+ scroll:'<path d="M8 5.500h8" opacity=".55"/><path d="M4 12h16" stroke-width="2.600"/><path d="M8 18.500h8" opacity=".55"/>',
  autoshow:'<path d="M2.2 12S5.8 5.2 12 5.2 21.8 12 21.8 12 18.2 18.8 12 18.8 2.2 12 2.2 12Z"/><path d="M13 7.8 9.6 12.6h4.8L11 16.8"/>',
  play:'<path d="M8 5.5v13l10.5-6.5Z" fill="currentColor"/>',
  layers:'<path d="M12 4 3 8.5l9 4.5 9-4.5Z"/><path d="m3 12.5 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>',

@@ -58,13 +58,14 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force release | Out-Null
-          Compress-Archive -Force -Path "dist/pro/vPresenter-Pro-1-Setup.exe" -DestinationPath "release/vPresenter-Pro-1-Windows.zip"
+          Copy-Item "dist/pro/vPresenter-Pro-1-Setup-${{ steps.ver.outputs.version }}.exe" "release/vPresenter-Pro-1-Setup.exe"
+          Compress-Archive -Force -Path "release/vPresenter-Pro-1-Setup.exe" -DestinationPath "release/vPresenter-Pro-1-Windows.zip"
 
       - name: Upload installer
         uses: actions/upload-artifact@v4
         with:
           name: vPresenter-Pro-1-Windows-Installer
-          path: dist/pro/vPresenter-Pro-1-Setup.exe
+          path: release/vPresenter-Pro-1-Setup.exe
           if-no-files-found: error
           retention-days: 30
 
@@ -82,4 +83,29 @@ jobs:
           fail_on_unmatched_files: true
           files: |
             release/vPresenter-Pro-1-Windows.zip
-            dist/pro/vPresenter-Pro-1-Setup.exe
+            release/vPresenter-Pro-1-Setup.exe
+
+      # What installed copies of Pro update from (package.json build.publish): one release, "pro-update", whose latest.yml names
+      # the newest installer. The installer goes up first, latest.yml after it, so an app never finds a version it cannot get.
+      - name: Update feed, installer
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: pro-update
+          target_commitish: ${{ github.sha }}
+          name: vPresenter Pro update files
+          body: Used by vPresenter Pro to update itself. To install it, open the newest "vPresenter Pro" release instead.
+          prerelease: true
+          make_latest: false
+          fail_on_unmatched_files: true
+          files: |
+            dist/pro/vPresenter-Pro-1-Setup-${{ steps.ver.outputs.version }}.exe
+            dist/pro/vPresenter-Pro-1-Setup-${{ steps.ver.outputs.version }}.exe.blockmap
+
+      - name: Update feed, latest.yml
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: pro-update
+          prerelease: true
+          make_latest: false
+          fail_on_unmatched_files: true
+          files: dist/pro/latest.yml

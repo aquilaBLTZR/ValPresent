@@ -206,7 +206,7 @@ function wkFull(){const ex=wkExample(),P='Playlists',G='Songs',D='Slides',L='The
   act:'Click the two-sides button twice.',enter:c=>{c.k=0;wkOn(c,'#vpFiles','click',e=>{if(e.target.closest('.vpf-both'))c.k++})},done:c=>c.k>=2,at:'right'},
  /* control */
  {ch:C,t:()=>menuTop('control'),title:'Control from a phone',text:'Phones on the same Wi-Fi run vPresenter, with a live preview.',act:'Open the <b>Control</b> menu.',done:()=>menuIs('control'),at:'right'},
- {ch:C,t:menuPanel,...inMenu('control'),title:'Wireless Control',text:'<b>Wireless Control…</b> turns it on and shows three links, one phone each: <b>Full Control</b>, <b>Lyric Control</b> (lyrics only) and <b>VJ Loop Control</b> (loops only).',at:'right'},
+ {ch:C,t:menuPanel,...inMenu('control'),title:'Wireless Control',text:'<b>Wireless Control…</b> turns it on and shows three links, one phone each: <b>Full Control</b>, <b>Lyric Control</b> (lyrics) and <b>VJ Loop Control</b> (loops). Each can also add and delete songs.',at:'right'},
  {ch:C,t:()=>kbOpen()?[]:viaMenu('settings','Keyboard Settings')(),title:'Your own keys',text:'Give any command your own key; keys already in use are marked.',
   act:c=>c.seen?'Close it with <kbd>Esc</kbd>.':'Press '+wkK('help.shortcuts','Shift+S')+', or open <b>Settings › Keyboard Settings</b>.',keep:c=>{if(kbOpen())c.seen=true},done:c=>!!c.seen&&!kbOpen(),at:'right'},
  {ch:C,t:menuItems('MIDI Shortcuts'),...inMenu('settings'),title:'MIDI',text:'Run commands from a MIDI controller; its faders move the layers’ opacity. <b>MIDI MAP MODE</b> learns each pad or fader as you touch it.',at:'right'},

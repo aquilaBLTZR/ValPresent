@@ -57,10 +57,12 @@ if(m.tick){if(run)tick();return}
  function remote(url,size,head){return{__vpRemote:true,url,size,type:'application/x-vpc',slice(a=0,b=size){a=Math.max(0,a);b=Math.min(size,b);
   const get=async()=>{if(b<=head.length)return head.slice(a,b).buffer;let k=keep.get(url);if(k)return k.slice(a,b);let r=await fetch(url,{cache:'no-store',headers:{Range:'bytes='+a+'-'+(b-1)}});return r.arrayBuffer()};
   return{size:Math.max(0,b-a),arrayBuffer:get,text:async()=>new TextDecoder().decode(await get())}}}}
- if(web&&typeof loadVJMedia==='function'){const whole=loadVJMedia;
+ if(web&&typeof loadVJMedia==='function'){const whole=loadVJMedia,small=new Map();/* 2.0.20 Low bandwidth: the small copies already here (one plays again without a download) */
   window.loadVJMedia=async function(id){const url=new URL((typeof vpBcBase!=='undefined'?vpBcBase:'')+'/media/'+encodeURIComponent(id),location.href).href;let k=keep.get(url),size=0,head;
    if(k){size=k.byteLength;head=new Uint8Array(k.slice(0,Math.min(65536,size)))}
-   else{let r=await fetch(url,{cache:'no-store',headers:{Range:'bytes=0-65535'}});if(!r.ok)return null;let ab=await r.arrayBuffer();
+   else{const ask=()=>fetch(url,{cache:'no-store',headers:{Range:'bytes=0-65535'}});let r=await ask();for(let n=0;r.status===503&&n<400;n++){await new Promise(ok=>setTimeout(ok,1500));r=await ask()}/* its copy is still being made */
+    if(!r.ok)return null;let ab=await r.arrayBuffer();
+    if(r.headers.get('X-VP-Low')&&r.status===206){let z=+String(r.headers.get('Content-Range')||'').split('/')[1]||0,b=small.get(id);if(b&&b.size===z)return b;b=z<=ab.byteLength?new Blob([ab],{type:'video/webm'}):await whole(id);if(b){small.delete(id);small.set(id,b);if(small.size>40)small.delete(small.keys().next().value)}return b}
     if(r.status!==206)return new Blob([ab],{type:r.headers.get('Content-Type')||''});
     size=+String(r.headers.get('Content-Range')||'').split('/')[1]||0;head=new Uint8Array(ab)}
    if(!(size&&head.length>=4&&head[0]===86&&head[1]===80&&head[2]===67&&head[3]===49))return whole(id); /* not .vpc: the whole file, as before */

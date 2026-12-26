@@ -1,6 +1,6 @@
 {
   "name": "vpresenter-pro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "vPresenter Pro, standalone VJ software",
   "main": "electron/main.cjs",
   "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases?q=%22vPresenter+Pro%22&expanded=true",
@@ -62,10 +62,18 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "vPresenter Pro 1",
-      "artifactName": "vPresenter-Pro-1-Setup.${ext}"
+      "artifactName": "vPresenter-Pro-1-Setup-${version}.${ext}"
     },
     "icon": "assets/icon.ico",
-    "publish": null,
+    "publish": [
+      {
+        "provider": "generic",
+        "url": "https://github.com/aquilaBLTZR/ValPresent/releases/download/pro-update"
+      }
+    ],
+    "releaseInfo": {
+      "releaseNotesFile": "RELEASE-NOTES.md"
+    },
     "asarUnpack": [
       "node_modules/koffi/**",
       "node_modules/@koromix/**"

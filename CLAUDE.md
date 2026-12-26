@@ -2,13 +2,15 @@
 
 ## vPresenter Pro (branch `vpresenter-pro-1`; everything below about 2.0 still holds unless said here)
 - Feature files are in `pro/feat` (committed, unlike 2.0's `.dev/feat`); splice with `node pro/feat/inject.cjs`. Never run 2.0's inject on this branch.
-- Its own app: package name `vpresenter-pro` (profile `%APPDATA%\vpresenter-pro`), folder `C:\Users\<name>\vPresenter Pro`, no update feed
-  (`updates.cjs`: 2.0's releases must not replace it). `electron/bring-library.cjs` offers to copy 2.0's library once.
+- Its own app: package name `vpresenter-pro` (profile `%APPDATA%\vpresenter-pro`), folder `C:\Users\<name>\vPresenter Pro`, its own update feed
+  (`build.publish`: the release `pro-update`, which the workflow fills with the newest installer and `latest.yml`; never 2.0's latest release). `electron/bring-library.cjs` offers to copy 2.0's library once.
 - The Layers panel is minimal on purpose (the user's wish): icons with tooltips, no hints or titles; the grid corners hold the title and the
   + buttons, `.vpl-bar` (under the grid) the decks and tools. `VPL_SQ` 36 / `VPL_CW` 67. UI Size: `vpmUiSet`, the main window's own zoom.
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
-  No `latest.yml`. `RELEASE-NOTES.md` on this branch is Pro's only.
+  Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.
+- 2.0's changes come in with a merge of `vpresenter-2.0`; the feature files are merged into `pro/feat` one by one, then injected.
+- Output's monitor takes Preview's measured size (`--pro-w` / `--pro-h`). `#scrollModeButton` sits in `#proMid`.
 - `pro.js`: Output is 2.0's path unchanged (`S.style`, live clips, `outputBus`). Preview is an iframe `?output=1&pv=1` on channel
   `vpresenter-pro-preview`, fed by `proPv()`. Staged state: `proS()` (`next`, `fnext`, `st`), `S.frame` / feed cells `{tf, out}`; `proTake()` sends it.
   Style controls run between `proEnter` / `proExit`, where `S.style` is the staged look; `proUi` / `proText` split `applyStyle`.
@@ -133,6 +135,11 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `lyrics.auto`): the `showLyric` wrapper shows hidden lyrics when the live line changes; while a line is going out the new one waits
   (`want`). A choice of one line (row, phone, First / Last lyric) goes through `vpPickLyric(i)`, which also shows the live line itself;
   opening a song never shows anything.
+  2.0.19 Scrolling mode (files `scroll.js` / `scroll.css`, after `hidden`): `S.scrollMode` (`#scrollModeButton` in a strip of the stage above the
+  output, command `lyrics.scroll`): previous / live / next line in `#vpScroll`, a layer of its own in every window that shows the lyric except
+  subtitles and VJ Loop Output; `#outputText` runs on behind it, hidden by `visibility` only (its opacity and frames drive the outputs).
+  `window.vpScroll.state()` is sent as `vp-scroll` and in every `sync` (`vpScrollMsg`); its lines are `.screen-text`, so whatever writes to all of
+  those must be followed by `redress` (wrappers on `applyStyle` / `applyLyricPosition`).
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
@@ -355,6 +362,10 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   address"). `info().wait` says what it waits for (tunnel / address / internet); checked again every 20 s, a quick link that
   stops working is replaced (`renewed`: the dialogs say to copy it again). `tools/break-test/broadcast-unit.mjs` tests it
   without a tunnel (R12).
+  2.0.20 Low bandwidth (`low` in `broadcast.json`, `broadcast:low`, `setLow`, the box in `broadcast.js`; feature file `low.js`, `window.vpLow`): over
+  the link only, `/media/<id>` answers with a small WebM copy (`X-VP-Low`; 503 while it is being made, the page asks again), made by playing the
+  loop once into a VideoEncoder (`vpWebm` writes the file) and kept in IndexedDB `VPresenterLow`; the open song's loops are made ahead. A loop that is
+  small already, cannot be encoded, or is asked for while the window is minimized goes out as it is.
 - `electron/vpcodec.cjs` + `vpcodec-preload.cjs` — VPCodec's own window (hidden, not closed, by CLOSE; it keeps
   converting) and its file writing: `<video folder>\vpcodecs\<name>.vpc` (written as `.part`, renamed when done), or
   `C:\Users\<name>\vPresenter\vpcodecs` when the `.part` file cannot be opened there (read-only, or Controlled folder access).
@@ -411,7 +422,11 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   do). Links `/<key>` (Full / Lyric / VJ Loop Control), one device each (held 2 minutes after it goes away), `/hello`,
   `/events` (state), `/cmd` (checked against the link), `/rtc` (the live preview's WebRTC offer / answer), `/preview` (JPEG
   stream of Project Output, or of the stage: the fallback for a phone without WebRTC),
-  `/thumb/<id>`. 2.0.10 over Broadcast Link (`handleLink`, the page gets `data-via="link"`): `/poll` (`?device=&since=`,
+  `/thumb/<id>`. 2.0.18: `/ask` (questions the main window answers: `onAsk` in main.cjs, `control:ask` / `control:answer`, `vpcAsk` in control.js;
+  `ASKS` lists each link's: songs for all, presets for full / lyrics) and `/upload` (VJ loops from the device, full / vj only,
+  `electron/control-uploads.cjs`: 4 MB pieces into `control-uploads` in the profile, read by the main window with `readUpload`, then deleted).
+  A loop goes to the song that was open when its upload began (`vpcUps`), a song added from a phone is never opened by itself. Batch Y.
+  2.0.10 over Broadcast Link (`handleLink`, the page gets `data-via="link"`): `/poll` (`?device=&since=`,
   long poll, `{v, state}` or `{released: why}`; a device let go is told at its next poll, `gone`) instead of `/events`,
   `/frame` (one JPEG, about 3 a second) instead of `/preview` and WebRTC (`/rtc` answers 404 over the link: its answer
   holds this computer's local addresses); a device that polled in the last 30 s is online (`devices[r].link`).

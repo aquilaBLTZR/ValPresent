@@ -49,7 +49,7 @@
  const stg=scr.parentElement,B=document.body;
  function look(){if(B.classList.contains('output-connected')||!stg)return;let a=getComputedStyle(stg),c=getComputedStyle(scr);stg.style.setProperty('--vpp-pad',a.paddingTop);stg.style.setProperty('--vpp-padx',a.paddingLeft);scr.style.setProperty('--vpp-bc',c.borderTopColor);scr.style.setProperty('--vpp-bg',c.backgroundColor)}
  function fit(){if(!B.classList.contains('vp-proxy-on')||!stg)return;let a=getComputedStyle(stg),aw=stg.clientWidth-parseFloat(a.paddingLeft)-parseFloat(a.paddingRight),ah=stg.clientHeight-parseFloat(a.paddingTop)-parseFloat(a.paddingBottom);if(!(aw>0&&ah>0))return;/* the closed-output rules: a fixed resolution fits its shape (fit-w / fit-h); "auto" is full height, 16:9 wide at most */
-  let r=typeof curRes==='function'?curRes():null,w,h;if(r&&r.w>0&&r.h>0){let k=Math.min(aw/r.w,ah/r.h);w=r.w*k;h=r.h*k}else{h=ah;w=Math.min(aw,ah*16/9)}
+  let r=typeof curRes==='function'?curRes():null,w,h;if(r&&r.w>0&&r.h>0){let k=Math.min(aw/r.w,ah/r.h);w=r.w*k;h=r.h*k}else{let k=Math.min(aw/16,ah/9);w=16*k;h=9*k}/* Pro: 16:9 in a narrow stage too (it took the whole height and stretched) */
   scr.style.setProperty('--vpp-w',w.toFixed(3)+'px');scr.style.setProperty('--vpp-h',h.toFixed(3)+'px')}
  /* 2.0.17: another output size while the output is open changes the stage's shape at once (it kept the old one, and Stretch to Fill squashed the picture into it) */
  let aos=window.applyOutputSettings;if(typeof aos==='function')window.applyOutputSettings=function(){let r=aos.apply(this,arguments);fit();crop();return r};

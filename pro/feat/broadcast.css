@@ -20,3 +20,6 @@
 .vp-bc-err{color:#ff6b6b!important;font-weight:700}
 .vp-bc-svc{font-family:ui-monospace,Consolas,monospace}
 html[data-theme-light="1"] .vp-bc-acts .action.on{box-shadow:inset 0 0 0 2px var(--lt-fill-line,#1d6fd6)}
+
+.vp-bc-low{display:block;margin:2px 0 8px}
+.vp-bc-low span{color:var(--muted,#9aabbd);font-weight:400}

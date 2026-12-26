@@ -944,3 +944,20 @@ The installed app and `npm start` share the same profile folder (`%APPDATA%\vpre
 At that time it held no saved playlist and no 1.3 VJ loops: its storage was created by the first test launch.
 All test songs and test loops were removed from it afterwards; the older video data in that folder was not touched.
 The test runner now always uses its own throw-away profile (`tools/break-test/.profile`).
+
+## 2.0.18 (Y1-Y22: songs, presets and VJ loops from Wireless Control)
+
+- Y: 22 passed: each of the three links on the same network and over Broadcast Link (stand-in link, no real tunnel).
+- R: 12 passed on the final code (R10, the phone's preview picture, failed once while a second test copy was running).
+- K: 36 of 38 passed. K10 and K11 (the loop in the browser outputs) failed: a new function in main.cjs hid the one they need. Fixed;
+  checked with R3 and a separate run (the loop shows within half a second). K itself was not run again after the fix.
+- Not run for 2.0.18: the other batches, and a real Cloudflare tunnel.
+
+## 2.0.19 (Scrolling mode)
+
+- Released without test runs, as asked: only the code was parsed. To test: the three lines on every output, a glide, a jump, hide / show, looks per part.
+
+## 2.0.20 (Low bandwidth for Broadcast Link)
+
+- Released without test runs, as asked: the code was parsed, and `vpWebm`'s file checked with ffprobe (VP9 frames, length, seeking). To test: a page over
+  the link with the option on (MP4 and .vpc), the wait for a copy, turning it off, LAYERS, the CPU while copies are made.

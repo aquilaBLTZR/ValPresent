@@ -1,5 +1,5 @@
 /* ===== vPresenter Pro: Preview and Output side by side, decks, feeds, transform ===== */
-:root{--pro:#ff9417;--pro-mid:104px}
+:root{--pro:#ff9417;--pro-mid:136px}
 #proPv,#proMid{display:none}
 body.vp-layers-mode .vp-layout-toggle{display:none!important}
 body.vp-layers-mode .app>main.main{position:relative}
@@ -10,16 +10,16 @@ body.vp-layers-mode #proPv,body.vp-layers-mode #proMid{display:flex}
 .pro-scr iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
 .pro-tag{position:absolute;top:4px;left:4px;z-index:61;padding:2px 7px;border-radius:2px;font:700 9px/1.4 var(--font);letter-spacing:.08em;color:#fff;pointer-events:none;background:#c2261b}
 .pro-tag.pv{background:var(--pro);color:#1c0f00;z-index:5}
-#proMid{position:absolute;top:0;left:calc(var(--vpl-stage-x,500px) + (100% - var(--vpl-stage-x,500px) - var(--pro-mid))/2);width:var(--pro-mid);height:var(--stage-height,436px);flex-direction:column;gap:4px;padding:6px 8px;align-items:stretch;overflow:hidden}
+#proMid{position:absolute;top:0;left:calc(var(--vpl-stage-x,500px) + (100% - var(--vpl-stage-x,500px) - var(--pro-mid))/2);width:var(--pro-mid);height:var(--stage-height,436px);flex-direction:column;gap:4px;padding:6px 8px;align-items:stretch;justify-content:center;overflow:hidden auto;scrollbar-width:none}
 #proMid b{font:700 9px var(--font);letter-spacing:.08em;text-align:center;color:var(--muted)}
 #proMid button{min-height:24px;flex:0 0 auto;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--text);font:700 10px var(--font);cursor:pointer}
 #proMid button:hover{border-color:var(--pro)}#proMid button:focus-visible,#proBox:focus-visible{outline:2px solid #58a7ff}
 #proMid [data-pt].on{border-color:var(--pro);color:var(--pro)}#proMid.ready [data-pt].on{background:var(--pro);color:#1c0f00}
 #proMid .pro-dur{display:flex;gap:3px}#proMid .pro-dur button{flex:1;min-width:0;padding:0;font-size:9px}#proMid .pro-dur .on{border-color:#58a7ff;color:#58a7ff}
 #proMid [data-plive].on{background:#c2261b;border-color:#c2261b;color:#fff}
-.pro-bar{flex:1 1 auto;min-height:40px;display:flex;justify-content:center;background:var(--well);border-radius:3px;padding:6px 0}
-#proBar{writing-mode:vertical-lr;-webkit-appearance:none;appearance:none;width:34px;height:100%;background:linear-gradient(90deg,transparent 15px,var(--k154,#444) 15px 19px,transparent 19px);cursor:ns-resize}
-#proBar::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:14px;border-radius:3px;background:linear-gradient(#ffb351,#ff7a1f);box-shadow:0 1px 3px #0009}
+.pro-bar{flex:0 0 32px;display:flex;align-items:center;background:var(--well);border-radius:3px;padding:0 4px}
+#proBar{-webkit-appearance:none;appearance:none;width:100%;min-width:0;height:26px;margin:0;background:linear-gradient(transparent 11px,var(--k154,#444) 11px 15px,transparent 15px);cursor:ew-resize}
+#proBar::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:26px;border-radius:3px;background:linear-gradient(90deg,#ffb351,#ff7a1f);box-shadow:0 1px 3px #0009}
 #proBox{position:absolute;inset:0;touch-action:none;outline-offset:2px}
 #proBox svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 #proBox polygon{fill:none;stroke:var(--pro);stroke-width:1.5;vector-effect:non-scaling-stroke}#proBox line{stroke:#ff3ea5;stroke-width:1;vector-effect:non-scaling-stroke}
@@ -64,3 +64,8 @@ body.vp-layers-mode .vpl-trans .duration-card{padding:0;border:0!important;backg
 body.vp-layers-mode .vpl-trans .duration-card label,body.vp-layers-mode .vpl-trans .duration-card.editing .duration-pick,body.vp-layers-mode .vpl-trans .duration-card label span{display:none}
 body.vp-layers-mode .vpl-trans .duration-card.editing label{display:flex}
 .prf-ic{font-size:9px}
+/* Output: exactly Preview's size (pro.js measures it), whatever the window's shape, with Project Output open or not */
+body.pro-ui #outputScreen{flex:none!important;width:var(--pro-w,auto)!important;height:var(--pro-h,100%)!important;min-width:0!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;box-sizing:border-box;margin:0}
+body.pro-ui.vp-layers-mode .stage{justify-content:center;align-items:center}
+#proMid #scrollModeButton{display:flex;align-items:center;justify-content:center;gap:4px;width:auto;margin:0;padding:0 4px;font-size:9px;letter-spacing:0;white-space:nowrap}
+#proMid #scrollModeButton.on{border-color:var(--pro);color:var(--pro)}

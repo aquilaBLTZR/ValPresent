@@ -185,7 +185,7 @@ const vpMotTip=p=>'In: '+VP_MOTION_NAMES[p[1]].toLowerCase()+(p[2]!=='FULL'?' ('
  function mineInto(root,tile){root.innerHTML='';for(const k of['t','m']){let h=document.createElement('div');h.className='vp-my-h';h.innerHTML='<b>'+(k==='t'?'TEXT':'ANIMATION')+'</b><button type="button" class="vp-my-save" data-my="'+k+'" title="Save the '+KIND[k]+' in use as a preset">+ SAVE '+(k==='t'?'TEXT':'ANIMATION')+'</button>';h.querySelector('button').onclick=()=>mineSave(k);root.append(h);
    let g=document.createElement('div');g.className='vp-my-g vp-my-'+k;g.setAttribute('role','listbox');S.myPresets[k].forEach(e=>g.append(tile({k,id:e.id,n:e.n,v:e.v})));
    if(!S.myPresets[k].length){let p=document.createElement('p');p.className='vp-my-none';p.textContent=k==='t'?'Set the font, colour and effects in Lyrics Settings, then save them here.':'Set the transitions, reveal, movement and speeds in Lyrics Settings, then save them here.';g.append(p)}root.append(g)}}
- function mineBuild(){mineInto(yg,it=>it.k==='t'?styleTile(it):motionTile(it));if(pb&&pbTab==='mine')pbBuild();else paint()}
+ function mineBuild(){mineInto(yg,it=>it.k==='t'?styleTile(it):motionTile(it));if(pb&&pbTab==='mine')pbBuild();else paint();if(window.vpPresets)window.vpPresets.rev++}
  function mineAsk(k,name){return new Promise(res=>{let bg=document.createElement('div');bg.className='vp-confirm-bg';bg.innerHTML='<div class="vp-confirm" role="dialog" aria-modal="true"><strong></strong><input class="vpk-name" maxlength="60" aria-label="Name">'+(k==='t'?'<label class="vp-my-place"><input type="checkbox"> Also save the size and position</label>':'')+'<div><button type="button" data-no>CANCEL</button><button type="button" data-ok class="primary">SAVE</button></div></div>';
   bg.querySelector('strong').textContent='Save this '+KIND[k]+' as';let inp=bg.querySelector('.vpk-name'),pl=bg.querySelector('.vp-my-place input');inp.value=name;const done=v=>{bg.remove();res(v)},ok=()=>done(inp.value.trim()?{n:inp.value.trim(),place:!!pl?.checked}:null);
   bg.querySelector('[data-no]').onclick=()=>done(null);bg.querySelector('[data-ok]').onclick=ok;bg.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'&&e.target.tagName!=='BUTTON')ok();if(e.key==='Escape')done(null)});document.body.append(bg);inp.focus();inp.select()})}
@@ -204,6 +204,15 @@ const vpMotTip=p=>'In: '+VP_MOTION_NAMES[p[1]].toLowerCase()+(p[2]!=='FULL'?' ('
  document.addEventListener('dragover',e=>{if(!drag)return;e.stopPropagation();let l=e.target.closest?.('#lyriclist .lyric')||null;over(l);if(!l)return;e.preventDefault();e.dataTransfer.dropEffect='copy';l.classList.add('drop-over')},true);
  document.addEventListener('drop',e=>{if(!drag)return;e.preventDefault();e.stopPropagation();let it=drag,l=e.target.closest?.('#lyriclist .lyric');end();if(l)assignLyricLook(+l.dataset.line,it.k,it.n,valOf(it))},true);
  const end=()=>{drag=null;over(null);document.body.classList.remove('vp-dragging-preset');pb?.classList.remove('vp-pb-away')};document.addEventListener('dragend',()=>{if(drag)end()});
+
+ /* ---------- 2.0.18: the presets for Wireless Control ---------- */
+ /* every preset as short data (r = its key: t3 / m12 built-in, my-... mine); on() = the ones in use, with their names and
+    from which lyric (0 = the whole song); rev changes when My Presets does */
+ {const T=(it,r)=>{let v=valOf(it);return[r,it.n,v.font,v.bold?1:0,v.italic?1:0,v.color,v.gradient?v.colorEnd:'',v.glow?[v.glowStrength,v.glowColor]:0,+v.outlineSize?[v.outlineSize,v.outlineColor]:0,v.shadow?[v.shadowStrength,v.shadowColor]:0]},M=(it,r)=>{let p=motArr(it);return[r,it.n,...p.slice(1,6),vpMotTip(p)]};
+  const mine=k=>S.myPresets[k].map(e=>({k,id:e.id,n:e.n,v:e.v})),all_=k=>(k==='t'?T_ITEMS:M_ITEMS).map((it,i)=>[k+i,it]).concat(mine(k).map(it=>[it.id,it]));
+  window.vpPresets={rev:1,list:()=>({t:T_ITEMS.map((it,i)=>T(it,'t'+i)),m:M_ITEMS.map((it,i)=>M(it,'m'+i)),mt:mine('t').map(it=>T(it,it.id)),mm:mine('m').map(it=>M(it,it.id)),rev:window.vpPresets.rev}),
+   on:()=>{let o={};for(const k of['t','m']){o[k]=all_(k).filter(([,it])=>isOn(it)).map(([r])=>r);o[k+'n']=nameOf(k,S.style)||'Custom';o[k+'f']=from(k)}return o},
+   use:(k,r)=>{let x=all_(k).find(([key])=>key===r);if(!x)return null;use(x[1]);return{name:x[1].n,from:from(k)}}}}
 
  let ap=window.applyStyle;window.applyStyle=function(){ap.apply(this,arguments);paint()};
  /* another lyric's look comes in with the live lyric, also when nothing in it differs from the one before */

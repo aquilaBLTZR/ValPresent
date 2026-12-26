@@ -41,6 +41,7 @@ contextBridge.exposeInMainWorld("vpDesktop", {
   broadcast: {
     set: on => ipcRenderer.invoke("broadcast:set", on === true),
     newLink: () => ipcRenderer.invoke("broadcast:new-link"),
+    low: on => ipcRenderer.invoke("broadcast:low", on === true),
     own: cfg => ipcRenderer.invoke("broadcast:own", cfg && typeof cfg === "object" ? { use: cfg.use === true, host: String(cfg.host || ""), token: String(cfg.token || ""), clear: cfg.clear === true } : null)
   },
   // 2.0 browser Project Output / VJ Loop Output (served by overlay-server.cjs): the output messages for them, their
@@ -51,7 +52,7 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     onMedia: answer => {
       ipcRenderer.on("vp:web-media", async (event, q) => {
         let value = null;
-        try { value = await answer({ id: String(q.id || ""), start: q.start, end: q.end }); } catch {}
+        try { value = await answer({ id: String(q.id || ""), start: q.start, end: q.end, low: q.low === true }); } catch {}
         ipcRenderer.send("vp:answer", q.ask, value);
       });
     }
@@ -90,7 +91,16 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     stage: places => ipcRenderer.send("control:stage", places || null),
     rtcStats: () => ipcRenderer.invoke("control:rtc-stats"),
     onStatus: callback => { ipcRenderer.on("control:status", (event, status) => callback(status)); },
-    onCommand: callback => { ipcRenderer.on("control:command", (event, command) => callback(command)); }
+    onCommand: callback => { ipcRenderer.on("control:command", (event, command) => callback(command)); },
+    // 2.0.18: a question from a phone (callback returns or resolves to the answer), and a VJ loop a phone sent, in pieces
+    onAsk: callback => {
+      ipcRenderer.on("control:ask", async (event, ask) => {
+        let answer;
+        try { answer = await callback(ask.command); } catch (e) { answer = { ok: false, error: "vPresenter could not do that." }; }
+        ipcRenderer.send("control:answer", ask.id, answer || null);
+      });
+    },
+    readUpload: (id, off, len) => ipcRenderer.invoke("control:upload-read", String(id), Number(off), Number(len))
   },
   // Screen Output (2.0, electron/screens.cjs): the screens, and Project Output / VJ Loop Output sent to one of them
   // (kind "project" or "vjloop"; send() asks for the screen, the page then opens the output with screen=1).

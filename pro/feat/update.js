@@ -32,7 +32,7 @@
     else{sub='You have '+s.current+'. '+(s.version===s.skip?'You skipped this version. ':'')+'It downloads in the background while you work, then vPresenter asks to restart.';act=['DOWNLOAD NOW','download'];three=true}
     break;
    case 'error':title='Couldn’t check for updates';sub='Check the internet connection and try again.';act=['TRY AGAIN','check'];break;
-   case 'unsupported':title='vPresenter Pro doesn’t update itself yet';sub='You have '+(s.current||VP_VERSION)+'. Install a new version over this one: your songs, loops and settings are kept.';if(D&&s.page)act=['DOWNLOAD PAGE','page'];break;
+   case 'unsupported':title='This copy doesn’t update itself';sub='You have '+(s.current||VP_VERSION)+'. The installed vPresenter Pro updates itself.';if(D&&s.page)act=['DOWNLOAD PAGE','page'];break;
    default:title='Checking for updates…';sub='You have vPresenter '+(s.current||VP_VERSION)+'.'}
   q('.vpu-title').textContent=title;q('.vpu-sub').textContent=sub;
   q('.vpu-prog').hidden=s.state!=='downloading';q('.vpu-prog i').style.width=(s.percent||0)+'%';

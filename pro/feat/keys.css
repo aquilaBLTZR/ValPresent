@@ -75,7 +75,7 @@
 .vp-confirm button.primary{background:#1d63c9;border-color:#3d84e6;color:#fff}
 .vpl-map{display:inline-flex;align-items:center;gap:4px}
 /* map mode */
-body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f!important;outline-offset:-1.5px;cursor:crosshair!important}
+body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#scrollModeButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f!important;outline-offset:-1.5px;cursor:crosshair!important}
 body.vp-map-mode .vpl-head:not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f;outline-offset:-1.5px;cursor:crosshair}
 body.vp-map-mode [data-vpk-key]:not(.vpl-head):not(.vpl-col):not(.vpl-cell){position:relative}
 body.vp-map-mode [data-vpk-key]::after{content:attr(data-vpk-key);position:absolute;right:1px;top:1px;z-index:6;padding:1px 3px;border-radius:2px;background:#ffd23f;color:#141414;font:800 8.5px/1.15 Montserrat,system-ui,sans-serif;letter-spacing:0;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}
@@ -131,7 +131,7 @@ body.vp-map-mode .vpk-flash[data-vpk-key]::after{animation:vpk-pop .6s ease-out;
 .vpk-mapbar small{opacity:.75}
 /* MAP MODE marks are yellow (the app's own selected / focus borders are blue), so what can be mapped never looks like a
    normal selection; light mode uses a deeper gold that shows on light controls */
-html[data-theme-light="1"] body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline-color:#c98f00!important}
+html[data-theme-light="1"] body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#scrollModeButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline-color:#c98f00!important}
 html[data-theme-light="1"] .vpk-zone{box-shadow:0 0 0 2px #c98f00,0 0 24px rgba(201,143,0,.3)!important}
 
 /* 2.0 MIDI MAP MODE: the same map mode, MIDI badges in violet */
