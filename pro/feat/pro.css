@@ -1,26 +1,29 @@
 /* ===== vPresenter Pro: Preview and Output side by side, decks, feeds, transform ===== */
-:root{--pro:#ff9417;--pro-mid:136px}
-#proPv,#proMid{display:none}
+:root{--pro:#ff9417;--pro-gap:6px;--pro-bar:24px}
+#proPv{display:none}
 body.vp-layers-mode .vp-layout-toggle{display:none!important}
 body.vp-layers-mode .app>main.main{position:relative}
-body.vp-layers-mode .app>main.main>section.stage{margin-left:calc((100% + var(--vpl-stage-x,500px) + var(--pro-mid))/2)!important}
-#proPv{position:absolute;top:0;left:var(--vpl-stage-x,500px);width:calc((100% - var(--vpl-stage-x,500px) - var(--pro-mid))/2);height:var(--stage-height,436px);background:var(--k27,#0b1017);border:1px solid var(--line);border-radius:3px;align-items:center;justify-content:center;overflow:hidden}
-body.vp-layers-mode #proPv,body.vp-layers-mode #proMid{display:flex}
-.pro-scr{position:relative;background:#000;outline:1px solid #34383d}
+body.vp-layers-mode .app>main.main>section.stage{margin-left:calc((100% + var(--vpl-stage-x,500px) + var(--pro-gap))/2)!important}
+#proPv{position:absolute;top:0;left:var(--vpl-stage-x,500px);width:calc((100% - var(--vpl-stage-x,500px) - var(--pro-gap))/2);height:var(--stage-height,436px);padding-top:var(--pro-bar);box-sizing:border-box;background:var(--k57,#0b1017);border:1px solid var(--line);border-radius:3px;align-items:center;justify-content:center;overflow:hidden}
+body.vp-layers-mode #proPv{display:flex}
+.pro-scr{position:relative;flex:none;background:#000;outline:1px solid #34383d}
 .pro-scr iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
-.pro-tag{position:absolute;top:4px;left:4px;z-index:61;padding:2px 7px;border-radius:2px;font:700 9px/1.4 var(--font);letter-spacing:.08em;color:#fff;pointer-events:none;background:#c2261b}
-.pro-tag.pv{background:var(--pro);color:#1c0f00;z-index:5}
-#proMid{position:absolute;top:0;left:calc(var(--vpl-stage-x,500px) + (100% - var(--vpl-stage-x,500px) - var(--pro-mid))/2);width:var(--pro-mid);height:var(--stage-height,436px);flex-direction:column;gap:4px;padding:6px 8px;align-items:stretch;justify-content:center;overflow:hidden auto;scrollbar-width:none}
-#proMid b{font:700 9px var(--font);letter-spacing:.08em;text-align:center;color:var(--muted)}
-#proMid button{min-height:24px;flex:0 0 auto;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--text);font:700 10px var(--font);cursor:pointer}
-#proMid button:hover{border-color:var(--pro)}#proMid button:focus-visible,#proBox:focus-visible{outline:2px solid #58a7ff}
-#proMid [data-pt].on{border-color:var(--pro);color:var(--pro)}#proMid.ready [data-pt].on{background:var(--pro);color:#1c0f00}
-#proMid .pro-dur{display:flex;gap:3px}#proMid .pro-dur button{flex:1;min-width:0;padding:0;font-size:9px}#proMid .pro-dur .on{border-color:#58a7ff;color:#58a7ff}
-#proMid [data-plive].on{background:#c2261b;border-color:#c2261b;color:#fff}
-.pro-bar{flex:0 0 32px;display:flex;align-items:center;background:var(--well);border-radius:3px;padding:0 4px}
-#proBar{-webkit-appearance:none;appearance:none;width:100%;min-width:0;height:26px;margin:0;background:linear-gradient(transparent 11px,var(--k154,#444) 11px 15px,transparent 15px);cursor:ew-resize}
-#proBar::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:26px;border-radius:3px;background:linear-gradient(90deg,#ffb351,#ff7a1f);box-shadow:0 1px 3px #0009}
+.pro-tag{flex:0 0 auto;padding:2px 7px;border-radius:2px;font:700 9px/1.4 var(--font);letter-spacing:.08em;color:#fff;background:#c2261b}
+.pro-tag.pv{background:var(--pro);color:#1c0f00}
+/* each monitor has a title bar over its picture: its name, Preview's send buttons / Output's scrolling mode, and the zoom (monitors.js) */
+.pro-head{display:none;position:absolute;left:0;right:0;top:0;height:var(--pro-bar);z-index:62;box-sizing:border-box;align-items:center;gap:6px;padding:0 4px;overflow:hidden;background:var(--panel);border-bottom:1px solid var(--line);container-type:inline-size}
+body.vp-layers-mode .pro-head{display:flex}
+.pro-head button{flex:0 0 auto;height:18px;min-height:0;min-width:0;margin:0;padding:0 7px;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--text);font:700 9px/1 var(--font);letter-spacing:0;white-space:nowrap;cursor:pointer}
+.pro-head button:hover{border-color:var(--pro)}.pro-head button:focus-visible,#proBox:focus-visible{outline:2px solid #58a7ff;outline-offset:-1px}
+#proSend{display:flex;gap:3px;min-width:0}#proSend [data-pt].on{border-color:var(--pro);color:var(--pro)}#proSend.ready [data-pt].on{background:var(--pro);color:#1c0f00}
+#proSend [data-plive]{margin-left:5px}#proSend [data-plive].on{background:#c2261b;border-color:#c2261b;color:#fff}
+.pro-zoom{display:flex;gap:2px;margin-left:auto;flex:0 0 auto}.pro-zoom button{padding:0;width:18px}.pro-zoom [data-z=pct]{width:36px;font-weight:600;font-variant-numeric:tabular-nums}.pro-zoom [data-z=fit]{width:26px;margin-left:2px}.pro-zoom [data-z=fit].on{border-color:#58a7ff;color:#58a7ff}
+#proSend{flex:0 1 auto;overflow:hidden}
+@container (max-width:385px){#proSend button{padding:0 3px}#proSend [data-plive]{margin-left:0}.pro-zoom [data-z=pct]{width:33px}.pro-zoom [data-z=in],.pro-zoom [data-z=out]{display:none}}
 #proBox{position:absolute;inset:0;touch-action:none;outline-offset:2px}
+/* zoomed out, the handles outside the picture and the empty room around it can be used too */
+#proBox::before{content:"";position:absolute;inset:-4000px}
+.mon-in.stage>#outputScreen,.mon-hand #proBox,.mon-hand #proBox i{cursor:grab!important}.mon-drag,.mon-drag *{cursor:grabbing!important}
 #proBox svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 #proBox polygon{fill:none;stroke:var(--pro);stroke-width:1.5;vector-effect:non-scaling-stroke}#proBox line{stroke:#ff3ea5;stroke-width:1;vector-effect:non-scaling-stroke}
 #proBox i{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;background:#fff;border:1px solid #a34e00;cursor:nwse-resize}#proBox i.s{border-radius:50%;cursor:move}#proBox i[data-h=c1],#proBox i[data-h=c3]{cursor:nesw-resize}
@@ -66,6 +69,17 @@ body.vp-layers-mode .vpl-trans .duration-card.editing label{display:flex}
 .prf-ic{font-size:9px}
 /* Output: exactly Preview's size (pro.js measures it), whatever the window's shape, with Project Output open or not */
 body.pro-ui #outputScreen{flex:none!important;width:var(--pro-w,auto)!important;height:var(--pro-h,100%)!important;min-width:0!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;box-sizing:border-box;margin:0}
-body.pro-ui.vp-layers-mode .stage{justify-content:center;align-items:center}
-#proMid #scrollModeButton{display:flex;align-items:center;justify-content:center;gap:4px;width:auto;margin:0;padding:0 4px;font-size:9px;letter-spacing:0;white-space:nowrap}
-#proMid #scrollModeButton.on{border-color:var(--pro);color:var(--pro)}
+body.pro-ui.vp-layers-mode .stage{justify-content:center;align-items:center;padding:var(--pro-bar) 0 0!important}
+.pro-head #scrollModeButton{display:flex;align-items:center;justify-content:center;width:24px;padding:0}.pro-head #scrollModeButton span{display:none}
+.pro-head #scrollModeButton.on{border-color:var(--pro);color:var(--pro)}
+/* zoomed in, the letters are drawn again at the size they show at */
+.mon-in #outputText .lyric-piece{will-change:auto}
+/* The lyric's size in both monitors is the real output's (.output-mode .screen-text), worked out for the output's width and scaled down: these
+   boxes are narrower, and the rule's 16 px and 42 px limits made the words up to 14% larger than on the screen. Preview is laid out 1280 px wide
+   for an "Auto" output of 1920 (x 1.5); a fixed output size is laid out at that size and needs nothing. */
+html.pro-pv .output-mode .screen:not(.res-fixed) .screen-text,html.pro-pv.output-mode .screen:not(.res-fixed) .screen-text{font-size:calc(clamp(16px,3.75cqw,max(42px,3.4179cqw))/1.5*var(--lyric-size,1))}
+body.pro-ui:not(.output-connected) #outputScreen{padding:calc(var(--pro-w)*.02)!important;border:0;outline:1px solid #34383d}
+body.pro-ui:not(.output-connected) #outputScreen .screen-text{font-size:calc(clamp(16px,2.5cqw*var(--pro-k,1),max(42px,2.2786cqw*var(--pro-k,1)))/var(--pro-k,1)*var(--lyric-size,1))}
+/* light mode: the marked buttons in the title bars need darker colours to be read */
+html[data-theme-light="1"] #proSend:not(.ready) [data-pt].on,html[data-theme-light="1"] .pro-head #scrollModeButton.on{color:#8a4300;border-color:#c76a00}
+html[data-theme-light="1"] .pro-zoom [data-z=fit].on{color:var(--lt-fill);border-color:var(--lt-fill)}

@@ -30,7 +30,7 @@ var proBoxPaint=()=>{};
  B.addEventListener('pointermove',e=>{if(T.drag)return;let h=e.target.dataset?.h;B.style.cursor=h?'':T.sel&&T.sel!=='lyric'&&near(pos(e))?'grab':'move'});
  const near=p=>{let t=get(T.sel),P=pts(t),b=B.getBoundingClientRect(),d=34*R().w/b.width;return!inside(p,P.k)&&P.k.some(k=>Math.hypot(k[0]-p[0],k[1]-p[1])<d)};
  B.addEventListener('pointerdown',e=>{if(e.button!==0)return;B.focus({preventScroll:true});let p=pos(e),h=e.target.dataset?.h,mode=h;
-  if(!h){if(T.sel&&T.sel!=='lyric'&&near(p))mode='rot';else{let k=T.sel&&T.sel!=='lyric'&&!e.altKey&&inside(p,pts(get(T.sel)).k)&&hit(p)!=='lyric'&&T.sel===hit(p)?T.sel:hit(p);T.sel=k;mode=k?'move':null}}paint();if(!mode)return;
+  if(!h){if(T.sel&&T.sel!=='lyric'&&near(p))mode='rot';else{let k=T.sel&&T.sel!=='lyric'&&!e.altKey&&inside(p,pts(get(T.sel)).k)&&hit(p)!=='lyric'&&T.sel===hit(p)?T.sel:hit(p);T.sel=k;mode=k?'move':null}}paint();if(!mode){window.vpMon?.grab(e);return}
   let k=T.sel,t0=k==='lyric'?{x:+proStyle().x||0,y:+proStyle().y||0}:get(k),before=k==='frame'?cp(S.frame.tf):k==='lyric'?null:cp(feedAt(+k.slice(5)).tf);T.drag={mode,k,p,t0,before,moved:false};B.setPointerCapture(e.pointerId);e.preventDefault()});
  const snap=(v,l,e)=>{if(e.ctrlKey)return null;let d=9*R().w/B.getBoundingClientRect().width,b=null;for(const x of l)if(Math.abs(v-x)<d&&(b===null||Math.abs(v-x)<Math.abs(v-b)))b=x;return b};
  B.addEventListener('pointermove',e=>{let D=T.drag;if(!D)return;let p=pos(e),r=R(),dx=p[0]-D.p[0],dy=p[1]-D.p[1];if(!D.moved&&Math.hypot(dx,dy)<3)return;if(!D.moved){D.moved=true;if(D.k!=='lyric')push()}T.guide=[];

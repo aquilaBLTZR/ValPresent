@@ -99,7 +99,7 @@ function vplTendNow(){let now=performance.now();if(now<VPLP.quiet){vplTend(VPLP.
  e.p.catch(()=>{if(VPLP.map.get(id)===e){VPLP.map.delete(id);VPLP.bad.set(id,performance.now());v.remove();vplClearVideo(v)}}).then(()=>{VPLP.filling=false;vplTend(60)})}
 /* several layers change together: all wait until each has its first frame (0.8 s at most) */
 function vplGroup(n){let g={};g.p=new Promise(r=>{let t=setTimeout(r,800);g.done=()=>{if(--n<=0){clearTimeout(t);r()}}});return g}
-async function vplSwitch(st,id,tr,dur,grp){if(st.tb&&proTbarLand(st,id)){grp&&grp.done();return}let token=++st.token,ease='cubic-bezier(.4,0,.2,1)';
+async function vplSwitch(st,id,tr,dur,grp){let token=++st.token,ease='cubic-bezier(.4,0,.2,1)';
  let ops=st.vids.map(v=>v.dataset.loopId?Number(getComputedStyle(v).opacity)||0:0),fi=ops[1]>ops[0]?1:0;st.vids.forEach((v,i)=>{v.getAnimations().forEach(a=>a.cancel());v.style.opacity=String(ops[i])});
  st.cur=fi;if(st.vids[1-fi].dataset.loopId)vplRetire(st,1-fi);let from=st.vids[fi],to=st.vids[1-fi];
  let d=tr==='CUT'?0:Math.max(0,Number(dur)||0);
@@ -123,7 +123,7 @@ function vplApply(p,o={}){let root=vplRoot();if(!root)return;let on=!!p?.on,laye
   else{if(st.mode!=='video'){st.mode='video';st.img.hidden=true;st.img.removeAttribute('src');st.img.dataset.src='';st.id=undefined}if(st.id!==id){st.id=id;sw.push([st,id])}}});
  if(sw.length){VPLP.quiet=Math.max(VPLP.quiet,performance.now()+300);let g=sw.length>1?vplGroup(sw.length):null;sw.forEach(([st,id])=>vplSwitch(st,id,p.transition,p.duration,g))}
  [...root.children].sort((a,b)=>(+a.style.zIndex)-(+b.style.zIndex)).forEach(c=>root.append(c));if(typeof vfxKick==='function')vfxKick()}
-if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='vp-layers')vplApply(e.data);else if(e.data?.type==='vp-tbar')proTbarApply(e.data);else if(e.data?.type==='vp-warm')vplWarm(e.data.ids)});
+if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='vp-layers')vplApply(e.data);else if(e.data?.type==='vp-warm')vplWarm(e.data.ids)});
 /* ---------- control window ---------- */
 let vplRestoring=false;
 function vplOn(){return S.vjLayout==='layers'}

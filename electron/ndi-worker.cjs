@@ -43,7 +43,8 @@ const ips = new Set(), known = new Map(); // known: source name -> address, as l
 function look(extra) {
   load();
   const n = ips.size;
-  for (const x of String(extra || "").split(/[\s,;]+/)) if (x) ips.add(x);
+  // whole addresses only: a new finder starts empty, so one for every half-typed address made every feed wait for it
+  for (const x of String(extra || "").split(/[\s,;]+/)) if (/^\d{1,3}(\.\d{1,3}){3}$/.test(x) && x.split(".").every(n => n < 256)) ips.add(x);
   if (!finder || ips.size !== n) {
     const old = finder;
     finder = N.findCreate({ show_local_sources: true, p_groups: null, p_extra_ips: ips.size ? [...ips].join(",") : null });
@@ -74,7 +75,8 @@ async function start(id, cfg, port) {
   port.on("message", e => { if (e.data === "ack") r.out--; });
   port.on("close", () => { r.stop = true; });
   port.start();
-  for (let t = Date.now(); !r.stop && !(look().some(s => s.name === r.name)) && Date.now() - t < 5000;) await nap(30);
+  // an address seen before is used at once (when it has changed, the check below opens the feed again at the new one)
+  for (let t = Date.now(); !r.stop && !known.has(r.name) && Date.now() - t < 5000;) { look(); if (!known.has(r.name)) await nap(30); }
   if (r.stop) return;
   r.h = receiver(r);
   if (!r.h) { recvs.delete(id); say({ error: "NDI source could not be opened" }); return; }
@@ -82,9 +84,12 @@ async function start(id, cfg, port) {
   // not try again; or its program was started again). Connected: it has none to show (vMix's "Audio" sources).
   r.timer = setInterval(() => {
     const now = Date.now();
-    if (r.stop || now - r.seen < 1500 || now - r.tried < r.wait) return;
+    if (r.stop || r.again || now - r.seen < 700) return;
     const on = N.recvCount(r.h) > 0;
-    if (!on) { look(); r.wait = Math.min(5000, r.wait * 1.4); r.tried = now; r.again = true; }
+    if (!on) look();
+    const moved = !on && (known.get(r.name) || null) !== r.url;
+    if (!moved && (now - r.seen < 1500 || now - r.tried < r.wait)) return;
+    if (!on) { r.wait = Math.min(5000, r.wait * 1.4); r.tried = now; r.again = true; }
     if ((on || r.wait > 2600) && r.quiet !== on + 1) { r.quiet = on + 1; say({ state: on ? "No picture from this source (sound only?)" : "No signal, trying again" }); }
   }, 250);
   const next = () => {

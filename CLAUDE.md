@@ -10,15 +10,20 @@
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.
 - 2.0's changes come in with a merge of `vpresenter-2.0`; the feature files are merged into `pro/feat` one by one, then injected.
-- Output's monitor takes Preview's measured size (`--pro-w` / `--pro-h`). `#scrollModeButton` sits in `#proMid`.
+- The two monitors (1.0.4, `monitors.js`, `window.vpMon`): nothing between them (the user's wish; the T-Bar is gone). Each has a title bar (`.pro-head`):
+  Preview's holds `#proSend`, Output's `#scrollModeButton`, both the zoom. One fitted size for both (`--pro-w` / `--pro-h`); Preview is really laid out larger
+  when zoomed, Output is a transform on `#outputScreen` (measure it with `clientWidth`, not its rect; `vpMon.seen()` is the part that shows).
+  Zoomed in, the operator's preview is captured again at the output's full size (`vpProxy.sharp`: a running capture cannot change its size).
+  The monitors' lyric size is the real output's formula scaled down (end of `pro.css`): change it together with `.output-mode .screen-text`.
 - `pro.js`: Output is 2.0's path unchanged (`S.style`, live clips, `outputBus`). Preview is an iframe `?output=1&pv=1` on channel
   `vpresenter-pro-preview`, fed by `proPv()`. Staged state: `proS()` (`next`, `fnext`, `st`), `S.frame` / feed cells `{tf, out}`; `proTake()` sends it.
   Style controls run between `proEnter` / `proExit`, where `S.style` is the staged look; `proUi` / `proText` split `applyStyle`.
 - Decks: `S.comp.decks` + `deck` (the open deck is comp's own cells; `proDeckStore` writes them back). Layers are shared by all decks.
-  `proEng` / `carry` keep another song's clips playing when the song changes. T-Bar: message `vp-tbar`.
+  `proEng` / `carry` keep another song's clips playing when the song changes.
 - `feeds.js`: `S.feeds`; the main window opens each source once, other windows take the stream from `window.opener` / `parent` `.vpFeeds`.
   Shell: `electron/feeds.cjs`, NDI in `electron/ndi-worker.cjs` (koffi + the installed NDI runtime; `koffi.view` does not work in Electron).
-  NDI (1.0.2): the worker starts with the app when a feed uses it; one finder knows every typed IP (`look`), receivers open by address and are
+  NDI (1.0.2): the worker starts with the app when a feed uses it; one finder knows every typed IP (`look`; whole addresses only, as a new
+  finder starts empty), receivers open by address (at once when it is `known`) and are
   opened again when not connected; `ndiConfigDir` sets plain TCP (UDP does not come back across networks: listed, connected, no picture);
   each receiver holds a libuv thread while it waits (`UV_THREADPOOL_SIZE` 64 in feeds.cjs); frames go over the port to a Web Worker (`NDW` in feeds.js), never the main thread. `vpFeeds.count(id)` counts them.
   Chromium cannot leave the mouse pointer out of a capture. `transform.js`: handles and keys on the Preview (`window.proKey` comes first).

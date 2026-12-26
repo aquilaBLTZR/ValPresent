@@ -375,6 +375,15 @@ const VPCLoop=(()=>{
 </script>
 <script>window.addEventListener('keydown',e=>{if(window.proKey&&window.proKey(e)){e.preventDefault();e.stopImmediatePropagation()}},true);
 /* ===== VPresenter - CHANGELOG =====
+   vPresenter Pro 1.0.4
+   - CHANGED: only Preview and Output, side by side: the T-Bar and the strip between them are gone (#proMid, message vp-tbar). FADE / CUT / F-T-B
+     and EDIT LIVE are in Preview's title bar, Scrolling mode in Output's; the transition times are under the layers.
+   - NEW: both monitors zoom as the preview in OBS (monitors.js, window.vpMon): wheel at the pointer, middle button or Space and drag, - / + / size
+     / FIT, Ctrl + = / - / 0. Zoomed out, handles outside the picture can be used. Outputs are never touched.
+   - FIX: the lyrics in both monitors have the real output's size (up to 14% too large before, with the output size on Auto).
+   vPresenter Pro 1.0.3
+   - FIX: a new NDI feed shows at once after its source is picked (2 to 3.6 s before): half-typed IPs no longer restart the search, and a
+     source whose address is known is opened without waiting to be found again.
    vPresenter Pro 1.0.2
    - FIX: NDI feeds start at once and play smoothly (a finder runs from the start; frames go to a Web Worker, WebGL, UYVY; were 4 s and
      about 5 frames a second for 1080p60, now under 0.1 s and 57 to 60).
@@ -1177,7 +1186,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='1.0.2';
+const VP_VERSION='1.0.4';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -2420,11 +2429,12 @@ body.vp-midimap [data-vpk-key]::after{background:#b794ff;color:#160a2b}
    under the dialogs, menus and messages (New Song is z-index 5). Without this, in SINGLE (where .main makes no stacking
    context; LAYERS gives it z-index 1) the preview was drawn over any of them that overlapped the stage. */
 .stage{isolation:isolate}
+#vpProxyHold{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:60;pointer-events:none}
 body.output-connected.vp-proxy-on .vj-still-monitor,body.output-connected.vp-proxy-on .vj-monitor-splitter{display:none!important}
 body.output-connected.vp-proxy-on .stage{padding:var(--vpp-pad,8px) var(--vpp-padx,8px)!important;gap:0!important}
 body.output-connected.vp-proxy-on .screen,body.output-connected.vp-proxy-on.lyric-position-adjusting .screen{flex:none!important;width:var(--vpp-w,auto)!important;height:var(--vpp-h,100%)!important;max-width:100%!important;max-height:100%!important;margin:0;aspect-ratio:auto;border-color:var(--vpp-bc,#393b3e);background:var(--vpp-bg,#05080d)}
 body.vp-proxy-on #vpProxy{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--vpp-bg,#05080d);z-index:60;pointer-events:none}
-body.vp-proxy-on #outputScreen>:not(#vpProxy):not(#vpGhost){visibility:hidden!important}
+body.vp-proxy-on #outputScreen>:not(#vpProxy):not(#vpProxyHold):not(#vpGhost){visibility:hidden!important}
 /* the covered stage lyric keeps its timing (it drives the transitions) but its letter pieces are not drawn or composited */
 body.vp-proxy-on #outputScreen .lyric-split,body.vp-proxy-on #vpLayers{content-visibility:hidden}
 /* 2.0.17 hidden lyrics: the operator still sees them on the stage at 30% (#vpGhost, only in the main window) */
@@ -3214,28 +3224,31 @@ html.vpw-on .toast{z-index:99991}
 .vpw-start input{width:16px;height:16px;margin:0;accent-color:#2f7fe0;cursor:pointer}
 .vpw-start:hover{color:var(--text,#e3e2dc)}
 /* ===== vPresenter Pro: Preview and Output side by side, decks, feeds, transform ===== */
-:root{--pro:#ff9417;--pro-mid:136px}
-#proPv,#proMid{display:none}
+:root{--pro:#ff9417;--pro-gap:6px;--pro-bar:24px}
+#proPv{display:none}
 body.vp-layers-mode .vp-layout-toggle{display:none!important}
 body.vp-layers-mode .app>main.main{position:relative}
-body.vp-layers-mode .app>main.main>section.stage{margin-left:calc((100% + var(--vpl-stage-x,500px) + var(--pro-mid))/2)!important}
-#proPv{position:absolute;top:0;left:var(--vpl-stage-x,500px);width:calc((100% - var(--vpl-stage-x,500px) - var(--pro-mid))/2);height:var(--stage-height,436px);background:var(--k27,#0b1017);border:1px solid var(--line);border-radius:3px;align-items:center;justify-content:center;overflow:hidden}
-body.vp-layers-mode #proPv,body.vp-layers-mode #proMid{display:flex}
-.pro-scr{position:relative;background:#000;outline:1px solid #34383d}
+body.vp-layers-mode .app>main.main>section.stage{margin-left:calc((100% + var(--vpl-stage-x,500px) + var(--pro-gap))/2)!important}
+#proPv{position:absolute;top:0;left:var(--vpl-stage-x,500px);width:calc((100% - var(--vpl-stage-x,500px) - var(--pro-gap))/2);height:var(--stage-height,436px);padding-top:var(--pro-bar);box-sizing:border-box;background:var(--k57,#0b1017);border:1px solid var(--line);border-radius:3px;align-items:center;justify-content:center;overflow:hidden}
+body.vp-layers-mode #proPv{display:flex}
+.pro-scr{position:relative;flex:none;background:#000;outline:1px solid #34383d}
 .pro-scr iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
-.pro-tag{position:absolute;top:4px;left:4px;z-index:61;padding:2px 7px;border-radius:2px;font:700 9px/1.4 var(--font);letter-spacing:.08em;color:#fff;pointer-events:none;background:#c2261b}
-.pro-tag.pv{background:var(--pro);color:#1c0f00;z-index:5}
-#proMid{position:absolute;top:0;left:calc(var(--vpl-stage-x,500px) + (100% - var(--vpl-stage-x,500px) - var(--pro-mid))/2);width:var(--pro-mid);height:var(--stage-height,436px);flex-direction:column;gap:4px;padding:6px 8px;align-items:stretch;justify-content:center;overflow:hidden auto;scrollbar-width:none}
-#proMid b{font:700 9px var(--font);letter-spacing:.08em;text-align:center;color:var(--muted)}
-#proMid button{min-height:24px;flex:0 0 auto;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--text);font:700 10px var(--font);cursor:pointer}
-#proMid button:hover{border-color:var(--pro)}#proMid button:focus-visible,#proBox:focus-visible{outline:2px solid #58a7ff}
-#proMid [data-pt].on{border-color:var(--pro);color:var(--pro)}#proMid.ready [data-pt].on{background:var(--pro);color:#1c0f00}
-#proMid .pro-dur{display:flex;gap:3px}#proMid .pro-dur button{flex:1;min-width:0;padding:0;font-size:9px}#proMid .pro-dur .on{border-color:#58a7ff;color:#58a7ff}
-#proMid [data-plive].on{background:#c2261b;border-color:#c2261b;color:#fff}
-.pro-bar{flex:0 0 32px;display:flex;align-items:center;background:var(--well);border-radius:3px;padding:0 4px}
-#proBar{-webkit-appearance:none;appearance:none;width:100%;min-width:0;height:26px;margin:0;background:linear-gradient(transparent 11px,var(--k154,#444) 11px 15px,transparent 15px);cursor:ew-resize}
-#proBar::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:26px;border-radius:3px;background:linear-gradient(90deg,#ffb351,#ff7a1f);box-shadow:0 1px 3px #0009}
+.pro-tag{flex:0 0 auto;padding:2px 7px;border-radius:2px;font:700 9px/1.4 var(--font);letter-spacing:.08em;color:#fff;background:#c2261b}
+.pro-tag.pv{background:var(--pro);color:#1c0f00}
+/* each monitor has a title bar over its picture: its name, Preview's send buttons / Output's scrolling mode, and the zoom (monitors.js) */
+.pro-head{display:none;position:absolute;left:0;right:0;top:0;height:var(--pro-bar);z-index:62;box-sizing:border-box;align-items:center;gap:6px;padding:0 4px;overflow:hidden;background:var(--panel);border-bottom:1px solid var(--line);container-type:inline-size}
+body.vp-layers-mode .pro-head{display:flex}
+.pro-head button{flex:0 0 auto;height:18px;min-height:0;min-width:0;margin:0;padding:0 7px;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--text);font:700 9px/1 var(--font);letter-spacing:0;white-space:nowrap;cursor:pointer}
+.pro-head button:hover{border-color:var(--pro)}.pro-head button:focus-visible,#proBox:focus-visible{outline:2px solid #58a7ff;outline-offset:-1px}
+#proSend{display:flex;gap:3px;min-width:0}#proSend [data-pt].on{border-color:var(--pro);color:var(--pro)}#proSend.ready [data-pt].on{background:var(--pro);color:#1c0f00}
+#proSend [data-plive]{margin-left:5px}#proSend [data-plive].on{background:#c2261b;border-color:#c2261b;color:#fff}
+.pro-zoom{display:flex;gap:2px;margin-left:auto;flex:0 0 auto}.pro-zoom button{padding:0;width:18px}.pro-zoom [data-z=pct]{width:36px;font-weight:600;font-variant-numeric:tabular-nums}.pro-zoom [data-z=fit]{width:26px;margin-left:2px}.pro-zoom [data-z=fit].on{border-color:#58a7ff;color:#58a7ff}
+#proSend{flex:0 1 auto;overflow:hidden}
+@container (max-width:385px){#proSend button{padding:0 3px}#proSend [data-plive]{margin-left:0}.pro-zoom [data-z=pct]{width:33px}.pro-zoom [data-z=in],.pro-zoom [data-z=out]{display:none}}
 #proBox{position:absolute;inset:0;touch-action:none;outline-offset:2px}
+/* zoomed out, the handles outside the picture and the empty room around it can be used too */
+#proBox::before{content:"";position:absolute;inset:-4000px}
+.mon-in.stage>#outputScreen,.mon-hand #proBox,.mon-hand #proBox i{cursor:grab!important}.mon-drag,.mon-drag *{cursor:grabbing!important}
 #proBox svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 #proBox polygon{fill:none;stroke:var(--pro);stroke-width:1.5;vector-effect:non-scaling-stroke}#proBox line{stroke:#ff3ea5;stroke-width:1;vector-effect:non-scaling-stroke}
 #proBox i{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;background:#fff;border:1px solid #a34e00;cursor:nwse-resize}#proBox i.s{border-radius:50%;cursor:move}#proBox i[data-h=c1],#proBox i[data-h=c3]{cursor:nesw-resize}
@@ -3281,9 +3294,20 @@ body.vp-layers-mode .vpl-trans .duration-card.editing label{display:flex}
 .prf-ic{font-size:9px}
 /* Output: exactly Preview's size (pro.js measures it), whatever the window's shape, with Project Output open or not */
 body.pro-ui #outputScreen{flex:none!important;width:var(--pro-w,auto)!important;height:var(--pro-h,100%)!important;min-width:0!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;box-sizing:border-box;margin:0}
-body.pro-ui.vp-layers-mode .stage{justify-content:center;align-items:center}
-#proMid #scrollModeButton{display:flex;align-items:center;justify-content:center;gap:4px;width:auto;margin:0;padding:0 4px;font-size:9px;letter-spacing:0;white-space:nowrap}
-#proMid #scrollModeButton.on{border-color:var(--pro);color:var(--pro)}
+body.pro-ui.vp-layers-mode .stage{justify-content:center;align-items:center;padding:var(--pro-bar) 0 0!important}
+.pro-head #scrollModeButton{display:flex;align-items:center;justify-content:center;width:24px;padding:0}.pro-head #scrollModeButton span{display:none}
+.pro-head #scrollModeButton.on{border-color:var(--pro);color:var(--pro)}
+/* zoomed in, the letters are drawn again at the size they show at */
+.mon-in #outputText .lyric-piece{will-change:auto}
+/* The lyric's size in both monitors is the real output's (.output-mode .screen-text), worked out for the output's width and scaled down: these
+   boxes are narrower, and the rule's 16 px and 42 px limits made the words up to 14% larger than on the screen. Preview is laid out 1280 px wide
+   for an "Auto" output of 1920 (x 1.5); a fixed output size is laid out at that size and needs nothing. */
+html.pro-pv .output-mode .screen:not(.res-fixed) .screen-text,html.pro-pv.output-mode .screen:not(.res-fixed) .screen-text{font-size:calc(clamp(16px,3.75cqw,max(42px,3.4179cqw))/1.5*var(--lyric-size,1))}
+body.pro-ui:not(.output-connected) #outputScreen{padding:calc(var(--pro-w)*.02)!important;border:0;outline:1px solid #34383d}
+body.pro-ui:not(.output-connected) #outputScreen .screen-text{font-size:calc(clamp(16px,2.5cqw*var(--pro-k,1),max(42px,2.2786cqw*var(--pro-k,1)))/var(--pro-k,1)*var(--lyric-size,1))}
+/* light mode: the marked buttons in the title bars need darker colours to be read */
+html[data-theme-light="1"] #proSend:not(.ready) [data-pt].on,html[data-theme-light="1"] .pro-head #scrollModeButton.on{color:#8a4300;border-color:#c76a00}
+html[data-theme-light="1"] .pro-zoom [data-z=fit].on{color:var(--lt-fill);border-color:var(--lt-fill)}
 </style><script id="vp141">
 /* ===== 1.4.1: shared helpers for the 1.4.1 features (icons, presets, VJ loop tools, layers, keyboard) ===== */
 const VP141={ui:!isOutputWindow&&!isChromaWindow&&!isOverlayPage};
@@ -3759,7 +3783,7 @@ function vplTendNow(){let now=performance.now();if(now<VPLP.quiet){vplTend(VPLP.
  e.p.catch(()=>{if(VPLP.map.get(id)===e){VPLP.map.delete(id);VPLP.bad.set(id,performance.now());v.remove();vplClearVideo(v)}}).then(()=>{VPLP.filling=false;vplTend(60)})}
 /* several layers change together: all wait until each has its first frame (0.8 s at most) */
 function vplGroup(n){let g={};g.p=new Promise(r=>{let t=setTimeout(r,800);g.done=()=>{if(--n<=0){clearTimeout(t);r()}}});return g}
-async function vplSwitch(st,id,tr,dur,grp){if(st.tb&&proTbarLand(st,id)){grp&&grp.done();return}let token=++st.token,ease='cubic-bezier(.4,0,.2,1)';
+async function vplSwitch(st,id,tr,dur,grp){let token=++st.token,ease='cubic-bezier(.4,0,.2,1)';
  let ops=st.vids.map(v=>v.dataset.loopId?Number(getComputedStyle(v).opacity)||0:0),fi=ops[1]>ops[0]?1:0;st.vids.forEach((v,i)=>{v.getAnimations().forEach(a=>a.cancel());v.style.opacity=String(ops[i])});
  st.cur=fi;if(st.vids[1-fi].dataset.loopId)vplRetire(st,1-fi);let from=st.vids[fi],to=st.vids[1-fi];
  let d=tr==='CUT'?0:Math.max(0,Number(dur)||0);
@@ -3783,7 +3807,7 @@ function vplApply(p,o={}){let root=vplRoot();if(!root)return;let on=!!p?.on,laye
   else{if(st.mode!=='video'){st.mode='video';st.img.hidden=true;st.img.removeAttribute('src');st.img.dataset.src='';st.id=undefined}if(st.id!==id){st.id=id;sw.push([st,id])}}});
  if(sw.length){VPLP.quiet=Math.max(VPLP.quiet,performance.now()+300);let g=sw.length>1?vplGroup(sw.length):null;sw.forEach(([st,id])=>vplSwitch(st,id,p.transition,p.duration,g))}
  [...root.children].sort((a,b)=>(+a.style.zIndex)-(+b.style.zIndex)).forEach(c=>root.append(c));if(typeof vfxKick==='function')vfxKick()}
-if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='vp-layers')vplApply(e.data);else if(e.data?.type==='vp-tbar')proTbarApply(e.data);else if(e.data?.type==='vp-warm')vplWarm(e.data.ids)});
+if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='vp-layers')vplApply(e.data);else if(e.data?.type==='vp-warm')vplWarm(e.data.ids)});
 /* ---------- control window ---------- */
 let vplRestoring=false;
 function vplOn(){return S.vjLayout==='layers'}
@@ -4671,13 +4695,22 @@ vfxKick();
   v.style.objectViewBox='inset('+f(T)+' '+f(vw-L-W)+' '+f(vh-T-H)+' '+f(L)+')';P.crop=[L,T,W,H].map(n=>Math.round(n));window.vpGhostFit?.()}
  v.addEventListener('resize',crop);v.addEventListener('loadedmetadata',crop);P.cropNow=crop;
  const off=()=>document.body.classList.remove('vp-proxy-on');
- const stop=()=>{clearTimeout(P.timer);P.geo=null;let s=P.stream;P.stream=null;if(s)s.getTracks().forEach(t=>t.stop());v.srcObject=null;off()};
+ const stop=()=>{clearTimeout(P.timer);P.geo=null;let s=P.stream;P.stream=null;if(s)s.getTracks().forEach(t=>t.stop());v.srcObject=null;unhold();off()};
  /* capture size: 16:9, no larger than 1280x720, the output page, or 1.25x the stage screen in device pixels (min 640 wide) */
- const size=src=>{let dpr=devicePixelRatio||1,w=Math.min(1280,Math.max(640,Math.round(scr.clientWidth*dpr*1.25)));if(src&&src.width>0&&src.height>0)w=Math.min(w,src.width,Math.round(src.height*16/9));w=Math.max(160,w-w%16);return[w,Math.round(w*9/16)]};
+ const size=src=>{let dpr=devicePixelRatio||1,w=near()?1920:Math.min(1280,Math.max(640,Math.round(scr.clientWidth*dpr*1.25)));if(src&&src.width>0&&src.height>0)w=Math.min(w,src.width,Math.round(src.height*16/9));w=Math.max(160,w-w%16);return[w,Math.round(w*9/16)]};
+ /* Pro: zoomed in, the monitor needs the output's full detail. The size of a capture cannot be changed while it runs (a second one of the same
+    window gets the first one's size), so it is started again, once when zoomed in and once some time after the whole picture is back;
+    a still of the last frame covers the half second in between */
+ const near=()=>(window.vpMon?.scale()||1)>1.1;let hold=null,sharpT=0;const unhold=()=>{if(hold){hold.remove();hold=null}};
+ P.sharp=()=>{clearTimeout(sharpT);if(!P.stream||near()===!!P.near)return;sharpT=setTimeout(async()=>{if(!P.stream||P.busy||near()===!!P.near)return;
+   /* the output window may have another size now */let src=await D.outputPreview.source().catch(()=>null);if(!P.stream||!src||typeof src!=='object')return;P.src=src;let [w]=size(src);if(Math.abs(w-P.size[0])<P.size[0]*.15){P.near=near();return}
+   unhold();try{let c=document.createElement('canvas');c.width=v.videoWidth;c.height=v.videoHeight;c.getContext('2d').drawImage(v,0,0);c.id='vpProxyHold';c.style.objectViewBox=v.style.objectViewBox;c.style.objectFit=v.style.objectFit;v.after(c);hold=c}catch(e){}
+   let s=P.stream;P.stream=null;s.getTracks().forEach(t=>t.stop());await start();if(!P.stream){unhold();off();return}
+   let done=()=>{crop();unhold()};if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(done);setTimeout(unhold,1500)},near()?350:4000)};
  const retry=()=>{clearTimeout(P.timer);if(P.want&&P.tries<30)P.timer=setTimeout(start,P.tries++<3?500:3000)};
  async function start(){if(P.busy||P.stream||!P.want)return;P.busy=true;try{
    let src=await D.outputPreview.source();if(!P.want)return;let id=typeof src==='string'?src:src&&src.id;if(!id)throw new Error('Project Output is not open');
-   let [w,h]=size(src);P.size=[w,h];P.src=typeof src==='object'?src:null;
+   let [w,h]=size(src);P.size=[w,h];P.near=near();P.src=typeof src==='object'?src:null;
    let s=await navigator.mediaDevices.getUserMedia({audio:false,video:{mandatory:{chromeMediaSource:'tab',chromeMediaSourceId:id,maxWidth:w,maxHeight:h,maxFrameRate:60}}});
    if(!P.want){s.getTracks().forEach(t=>t.stop());return}
    P.stream=s;P.tries=0;s.getVideoTracks()[0]?.addEventListener('ended',()=>{if(P.stream!==s)return;P.stream=null;v.srcObject=null;off();retry()});
@@ -5300,7 +5333,7 @@ function vpcTick(){if(!vpcStatus||!vpcStatus.running)return;let D=window.vpDeskt
  let j;try{j=vpcState()}catch(e){return}if(j!==vpcLast){vpcLast=j;D.publish(j)}
  let ts=S.vjLoops.map(l=>l.id+(l.thumbnail?l.thumbnail.length:0)).join('|');if(ts!==vpcThumbSig){vpcThumbSig=ts;D.thumbs(S.vjLoops.map(l=>({id:l.id,thumbnail:l.thumbnail||''})))}
  /* the stage is the preview while Project Output is closed; while a dialog or menu covers it the phones keep the last picture */
- let st=document.getElementById('outputScreen'),covered=!!document.querySelector('.modalbg.open,.vpm-layer.on,#modal.on,.vp-confirm-bg'),r=st&&!covered&&!document.hidden?st.getBoundingClientRect():null,o=window.vpProxy?.geo?.s,rs=(r?[r.x,r.y,r.width,r.height].map(Math.round).join(','):'')+'|'+(o?o.map(Math.round).join(','):'');
+ let st=document.getElementById('outputScreen'),covered=!!document.querySelector('.modalbg.open,.vpm-layer.on,#modal.on,.vp-confirm-bg'),r=st&&!covered&&!document.hidden?(window.vpMon?vpMon.seen():st.getBoundingClientRect()):null,o=window.vpProxy?.geo?.s,rs=(r?[r.x,r.y,r.width,r.height].map(Math.round).join(','):'')+'|'+(o?o.map(Math.round).join(','):'');
  /* Project Output's own 16:9 picture inside its window (it reports it for the operator's preview) */
  if(rs!==vpcStageSig){vpcStageSig=rs;D.stage({stage:r?{x:r.x,y:r.y,width:r.width,height:r.height}:null,output:o?{x:o[0],y:o[1],width:o[2],height:o[3]}:null})}}
 function vpcCommand(c){if(!c||!vpBooted)return;let a=c.action,run=id=>{try{VPK_BY[id]?.run()}catch(e){console.error('control',id,e)}};
@@ -7069,7 +7102,7 @@ if(first)pmOpen()})();
    (clips, per layer), st (the lyric look the sliders set), and the tf of frames (S.frame, a feed clip's tf; out is what the
    Output shows). proTake brings all of it to the Output. State is in proS() (made when first asked for: layers.js calls these
    functions before this file has run). */
-function proS(){return window.__pro||(window.__pro={next:new Map(),fnext:new Map(),carry:new Map(),eng:new Map(),from:new Map(),st:null,stBase:'',staging:false,prog:null,due:false,sent:{},bar:0})}
+function proS(){return window.__pro||(window.__pro={next:new Map(),fnext:new Map(),carry:new Map(),eng:new Map(),from:new Map(),st:null,stBase:'',staging:false,prog:null,due:false,sent:{}})}
 const PRO_PV=/[?&]pv=1/.test(location.search);
 /* ---------- engine names: the outputs keep a layer's video by this id, so another song's layer in the same place takes over what plays ---------- */
 function proEng(L){return proS().eng.get(L.id)||L.id}
@@ -7092,15 +7125,6 @@ function proTf(el,tf,ms){let s=el.style,j=JSON.stringify(tf||null);if(el.__tfj==
  if(q){let P=el.parentElement&&el.parentElement.closest('#outputScreen')||document.getElementById('outputScreen'),w=P.clientWidth*tf.w||1,h=P.clientHeight*tf.h||1;s.transformOrigin='0 0';s.transform='translate('+w/2+'px,'+h/2+'px) '+rs+' translate('+-w/2+'px,'+-h/2+'px) '+proQuad(w,h,q)}
  else{s.transformOrigin='50% 50%';s.transform=rs}}
 if(window.ResizeObserver&&$('#outputScreen'))new ResizeObserver(()=>all('#vpLayers,.prf-layer').forEach(el=>{if(el.__tf&&el.__tf.q)proTf(el,el.__tf)})).observe($('#outputScreen'));
-function proLerp(a,b,t){let F={x:0,y:0,w:1,h:1,r:0,c:[0,0,0,0]};if(!a&&!b)return null;a=a||F;b=b||F;let m=(x,y)=>(x||0)+((y||0)-(x||0))*t,z=[0,0,0,0,0,0,0,0];return{x:m(a.x,b.x),y:m(a.y,b.y),w:m(a.w,b.w),h:m(a.h,b.h),r:m(a.r,b.r),fx:t<.5?a.fx:b.fx,fy:t<.5?a.fy:b.fy,c:[0,1,2,3].map(i=>m((a.c||F.c)[i],(b.c||F.c)[i])),q:a.q||b.q?z.map((_,i)=>m((a.q||z)[i],(b.q||z)[i])):null}}
-/* ---------- T-bar in a window that plays: the staged clips come up over the playing ones as the bar moves ---------- */
-function proTbDrop(st){let b=st.tb;st.tb=null;if(b){if(b.v){b.v.remove();vplClearVideo(b.v)}}st.vids.forEach(v=>{if(v.dataset.loopId&&!v.getAnimations().length)v.style.opacity=v===st.vids[st.cur]?'1':'0'})}
-function proTbarApply(p){let t=Math.max(0,Math.min(1,+p.t||0));for(const l of p.layers||[]){let st=VPL.map.get(l.id);if(!st||st.mode!=='video')continue;let id=l.liveId||null;if(id===(st.id||null)||t<=0){if(st.tb)proTbDrop(st);continue}
-   if(!st.tb||st.tb.id!==id){if(st.tb)proTbDrop(st);st.tb={id,v:null};if(id){let v=vplVideo();st.tb.v=v;st.wrap.insertBefore(v,st.img);st.fx.set(id,l.fx&&l.fx.length?l.fx:null);vplFill(v,id).then(()=>vplGo(v)).catch(()=>{})}}
-   VPLP.quiet=Math.max(VPLP.quiet,performance.now()+400);if(st.tb.v)st.tb.v.style.opacity=String(t);let cur=st.vids[st.cur];if(cur.dataset.loopId){cur.getAnimations().forEach(a=>a.cancel());cur.style.opacity=String(1-t)}}
- if(VPL.root)proTf(VPL.root,proLerp(p.frame,p.frameTo,t));if(p.feeds)proFeedsTbar(p.feeds,t)}
-function proTbarLand(st,id){let b=st.tb;if(!b)return false;if(b.id!==id||!b.v||b.v.readyState<2){let v=b.v;st.tb=null;if(v){v.remove();vplClearVideo(v)}return false}
- st.tb=null;st.token++;let o=1-st.cur;if(st.vids[o].dataset.loopId)vplRetire(st,o);st.vids[o].remove();st.vids[o]=b.v;b.v.style.opacity='1';vplRetire(st,st.cur);st.cur=o;if(typeof vfxKick==='function')vfxKick();return true}
 /* ---------- decks: sets of clips over the same layers, kept in the song's composition (S.comp.decks; the open one is comp's own cells) ---------- */
 function proDeckOne(d,layers,n){let cols=Math.max(1,Math.min(VPL_MAX_COLS,parseInt(d?.cols,10)||8)),seen=new Set(),colIds=Array.from({length:cols},(_,k)=>{let v=d?.colIds?.[k];v=typeof v==='string'&&v.length<=24&&!seen.has(v)?v:vplUid();seen.add(v);return v}),cells={};
  layers.forEach(l=>{let a=d?.cells?.[l.id];cells[l.id]=Array.from({length:cols},(_,k)=>Array.isArray(a)&&typeof a[k]==='string'?a[k]:null)});
@@ -7138,17 +7162,15 @@ function proPv(force){let P=proS();if(!P.bus)return;if(force)P.sent={};if(P.due)
   put('sync',{type:'sync',...lyricLookFontsMsg(),scroll,text:s?formatOutputLyric(s.lines[i]||''):'',style:{...look},visible:true,loopId:null,loops:[],transition:S.transition,durations:S.vjDurations.slice(),durationIndex:S.durationIndex});
   put('layers',proPvLayers());put('feeds',proFeedsPayload(true));proMark();window.proBoxPaint&&proBoxPaint()}catch(e){console.error(e)}})}
 function proDirty(){let P=proS(),st=P.st&&JSON.stringify(P.st)!==JSON.stringify(S.style),out=false;try{let a=vplPayload(),b=proPvLayers();out=JSON.stringify([a.layers.map(l=>[l.liveId,l.fx]),a.frame])!==JSON.stringify([b.layers.map(l=>[l.liveId,l.fx]),b.frame])||JSON.stringify(proFeedsPayload(false))!==JSON.stringify(proFeedsPayload(true))}catch(e){}return !!st||out}
-function proMark(){let m=$('#proMid');if(!m)return;m.classList.toggle('ready',proDirty());m.querySelectorAll('[data-pt]').forEach(b=>b.classList.toggle('on',b.dataset.pt===S.transition));m.querySelectorAll('[data-pd]').forEach(b=>{b.classList.toggle('on',+b.dataset.pd===S.durationIndex);b.textContent=S.vjDurations[b.dataset.pd]});let l=m.querySelector('[data-plive]');l.classList.toggle('on',!!S.proLive);l.setAttribute('aria-pressed',String(!!S.proLive))}
+function proMark(){let m=$('#proSend');if(!m)return;m.classList.toggle('ready',proDirty());m.querySelectorAll('[data-pt]').forEach(b=>b.classList.toggle('on',b.dataset.pt===S.transition));let l=m.querySelector('[data-plive]');l.classList.toggle('on',!!S.proLive);l.setAttribute('aria-pressed',String(!!S.proLive))}
 /* ---------- TAKE ---------- */
-function proTake(tr){let P=proS();if(!proDirty()){msg('Preview and Output are the same');proBarReset();return false}let keep=S.transition;if(tr)S.transition=tr;let d=S.transition==='CUT'?0:Number(S.vjDurations[S.durationIndex])||300;try{
+function proTake(tr){let P=proS();if(!proDirty()){msg('Preview and Output are the same');return false}let keep=S.transition;if(tr)S.transition=tr;let d=S.transition==='CUT'?0:Number(S.vjDurations[S.durationIndex])||300;try{
   if(P.st){let st=proStyle();P.st=null;if(st!==S.style){let move=S.style.x!==st.x||S.style.y!==st.y;S.style=st;if(move&&d)proGlide(d);applyStyle();}}
   if(JSON.stringify(proFrame('tf'))!==JSON.stringify(proFrame('out')))S.frame.out=JSON.parse(JSON.stringify(S.frame.tf));
   proFeedsTake();
   for(const L of S.comp.layers){let n=P.next.get(L.id);if(!n)continue;proUnstage(L);L.liveId=n.id;L.liveCol=n.id&&n.deck===S.comp.deck&&L.cells[n.col]===n.id?n.col:null;if(n.id&&L.liveCol==null)P.from.set(L.id,{id:n.id,col:S.comp.decks[n.deck]?.colIds[n.col],fx:n.fx})}
-  P.next.clear();P.move=d;vplCommitLive();proFeedsOut();publishOutput()}finally{P.move=0;S.transition=keep}proBarReset();proPv();save();return true}
+  P.next.clear();P.move=d;vplCommitLive();proFeedsOut();publishOutput()}finally{P.move=0;S.transition=keep}proPv();save();return true}
 function proGlide(d){all('.screen-text').forEach(t=>{t.style.transition='left '+d+'ms,top '+d+'ms';setTimeout(()=>t.style.transition='',d+80)});try{outputBus.postMessage({type:'pro-glide',d})}catch(e){}}
-function proBarReset(){let P=proS();P.bar=0;let r=$('#proBar');if(r)r.value=0}
-function proBarMove(v){let P=proS(),t=Math.max(0,Math.min(1,v/100));if(t>=1){P.bar=0;if(!proTake('CUT'))proBarReset();return}P.bar=t;let a=proPvLayers(),m={type:'vp-tbar',t,layers:a.layers,frame:proFrame('out'),frameTo:a.frame,feeds:proFeedsPayload(true)};if(!outputConnected)proTbarApply(m);try{outputBus.postMessage(m)}catch(e){}}
 if(isOutputWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='pro-glide')proGlide0(e.data.d)});
 function proGlide0(d){all('.screen-text').forEach(t=>{t.style.transition='left '+d+'ms,top '+d+'ms';setTimeout(()=>t.style.transition='',d+80)})}
 /* ---------- sliders set Preview only (unless EDIT LIVE is on): while a control in Lyrics Settings or the presets handles an
@@ -7167,19 +7189,14 @@ function proStage(fn){let mine=proEnter();try{fn()}finally{if(mine)proExit()}}
  const inStyle=t=>t&&t.closest&&t.closest('aside.settings,#vpPresetsPanel,#lyricPresets')&&!t.closest('#proFeeds');
  for(const ev of['input','change','click'])addEventListener(ev,e=>{if(!inStyle(e.target)||!proEnter())return;setTimeout(proExit,0)},true),addEventListener(ev,()=>proExit());
  P.bus=new BroadcastChannel('vpresenter-pro-preview');P.bus.onmessage=e=>{if(e.data?.type==='request')proPv(true)};
- document.body.classList.add('pro-ui');let main=$('.main'),pv=document.createElement('section');pv.id='proPv';pv.setAttribute('aria-label','Preview');pv.innerHTML='<span class="pro-tag pv">PREVIEW</span><div class="pro-scr"><iframe title="Preview" tabindex="-1" src="'+location.pathname+'?output=1&pv=1"></iframe><div id="proBox" tabindex="0" aria-label="Preview: click an element to move or size it"></div></div>';
- let mid=document.createElement('section');mid.id='proMid';mid.setAttribute('aria-label','Quick transition');
- mid.innerHTML='<b>TRANSITION</b>'+[['FADE','FADE'],['CUT','CUT'],['FTB','F-T-B']].map(([v,t])=>'<button type="button" data-pt="'+v+'" title="Send Preview to Output with '+t+'">'+t+'</button>').join('')+'<div class="pro-dur">'+[0,1,2].map(i=>'<button type="button" data-pd="'+i+'" title="Transition time in ms"></button>').join('')+'</div><label class="pro-bar" title="T-Bar: drag to the right to bring Preview into Output by hand"><input id="proBar" type="range" min="0" max="100" value="0" step="0.5" aria-label="T-Bar"></label><button type="button" data-plive title="On: sliders and Preview moves go straight to Output">EDIT LIVE</button>';
- let tag=document.createElement('span');tag.className='pro-tag out';tag.textContent='OUTPUT';$('.stage').append(tag);main.append(pv,mid);let scb=$('#scrollModeButton');if(scb)mid.append(scb);
- let fit=()=>{let b=pv.querySelector('.pro-scr'),f=b.firstElementChild,r=curRes()||{w:1920,h:1080},k=Math.min((pv.clientWidth-16)/r.w,(pv.clientHeight-16)/r.h);if(!(k>0))return;let vw=Math.min(1280,r.w),vh=vw*r.h/r.w,W=r.w*k,H=r.h*k;b.style.width=W+'px';b.style.height=H+'px';/* Output takes exactly Preview's size */document.documentElement.style.setProperty('--pro-w',W+'px');document.documentElement.style.setProperty('--pro-h',H+'px');f.style.width=vw+'px';f.style.height=vh+'px';f.style.transform='scale('+W/vw+')';window.proBoxPaint&&proBoxPaint()};
- new ResizeObserver(fit).observe(pv);fit();let ao=window.applyOutputSettings;window.applyOutputSettings=function(){let r=ao.apply(this,arguments);fit();proPv();return r};
- mid.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.id==='scrollModeButton'){b.blur();return}if(b.dataset.pt){document.querySelector('.pill[data-t="'+b.dataset.pt+'"]')?.click();proTake()}else if(b.dataset.pd!=null)document.querySelector('[data-duration="'+b.dataset.pd+'"]')?.click();else{S.proLive=!S.proLive;if(S.proLive&&proDirty())proTake();save();msg(S.proLive?'Edits go straight to Output':'Edits wait in Preview')}proMark();b.blur()});
- $('#proBar').addEventListener('input',e=>proBarMove(+e.target.value));$('#proBar').addEventListener('change',e=>{if(+e.target.value<100&&proS().bar<.02){proBarMove(0);proBarReset()}});
- /* the times show as buttons only: a right-click (here or between the screens) opens the box to change one */
+ document.body.classList.add('pro-ui');let main=$('.main'),pv=document.createElement('section');pv.id='proPv';pv.setAttribute('aria-label','Preview');pv.innerHTML='<div class="pro-head"><span class="pro-tag pv">PREVIEW</span><div id="proSend">'+[['FADE','FADE'],['CUT','CUT'],['FTB','F-T-B']].map(([v,t])=>'<button type="button" data-pt="'+v+'" title="Send Preview to Output with '+t+'">'+t+'</button>').join('')+'<button type="button" data-plive title="On: sliders and Preview moves go straight to Output">EDIT LIVE</button></div></div><div class="pro-scr"><iframe title="Preview" tabindex="-1" src="'+location.pathname+'?output=1&pv=1"></iframe><div id="proBox" tabindex="0" aria-label="Preview: click an element to move or size it"></div></div>';
+ let oh=document.createElement('div');oh.className='pro-head';oh.innerHTML='<span class="pro-tag out">OUTPUT</span>';$('.stage').append(oh);main.append(pv);let scb=$('#scrollModeButton');if(scb){scb.setAttribute('aria-label','Scrolling mode');oh.append(scb);scb.addEventListener('click',()=>scb.blur())}
+ let ao=window.applyOutputSettings;window.applyOutputSettings=function(){let r=ao.apply(this,arguments);window.vpMon?.fit();proPv();return r};
+ $('#proSend').addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.pt){document.querySelector('.pill[data-t="'+b.dataset.pt+'"]')?.click();proTake()}else{S.proLive=!S.proLive;if(S.proLive&&proDirty())proTake();save();msg(S.proLive?'Edits go straight to Output':'Edits wait in Preview')}proMark();b.blur()});
+ /* the times show as buttons only: a right-click opens the box to change one */
  const durEdit=i=>{let c=document.querySelectorAll('#durationPresets .duration-card')[i],n=c?.querySelector('.duration-edit');if(!n)return;c.classList.add('editing');n.focus();n.select();n.addEventListener('blur',()=>c.classList.remove('editing'),{once:true})};
  $('#durationPresets').addEventListener('contextmenu',e=>{let b=e.target.closest('[data-duration]');if(!b)return;e.preventDefault();e.stopPropagation();durEdit(+b.dataset.duration)});
  $('#durationPresets').addEventListener('keydown',e=>{if(e.target.matches('.duration-edit')&&(e.key==='Enter'||e.key==='Escape')){if(e.key==='Escape')e.target.value=S.vjDurations[+e.target.dataset.durationEdit];e.target.blur()}});
- mid.addEventListener('contextmenu',e=>{let b=e.target.closest('[data-pd]');if(!b)return;e.preventDefault();e.stopPropagation();durEdit(+b.dataset.pd)});
  /* decks bar, under the layers */
  let bar=document.createElement('div');bar.id='proDecks';bar.setAttribute('aria-label','Decks');$('#vpDeck .vpl-bar').prepend(bar);proDeckPaint();
  bar.addEventListener('click',e=>{let b=e.target.closest('[data-deck]');if(b)proDeckGo(+b.dataset.deck);else if(e.target.closest('[data-deck-add]'))proDeckAdd()});
@@ -7188,7 +7205,7 @@ function proStage(fn){let mine=proEnter();try{fn()}finally{if(mine)proExit()}}
  bar.addEventListener('contextmenu',e=>{let b=e.target.closest('[data-deck]');if(!b)return;e.preventDefault();e.stopPropagation();let i=+b.dataset.deck,C=S.comp,mv=k=>{proDeckStore();let cur=C.decks[C.deck];C.decks.splice(i+k,0,C.decks.splice(i,1)[0]);C.deck=C.decks.indexOf(cur);save();proDeckPaint()};
   vpMenu(e.clientX,e.clientY,[{label:'Rename deck',act:()=>ren(i)},{label:'Duplicate deck',act:()=>{proDeckGo(i,true);proDeckAdd(true)}},{label:'Move left',disabled:!i,act:()=>mv(-1)},{label:'Move right',disabled:i>=C.decks.length-1,act:()=>mv(1)},{sep:true},{label:'Delete deck',danger:true,disabled:C.decks.length<2,act:()=>proDeckDelete(i)}])});
  vpkAdd('pro.take','PREVIEW / OUTPUT','Send Preview to Output','any',null,()=>proTake());vpkAdd('pro.cut','PREVIEW / OUTPUT','Cut Preview to Output','any',null,()=>proTake('CUT'));vpkAdd('pro.deckNext','DECKS','Next deck','layers',null,()=>proDeckGo((S.comp.deck+1)%S.comp.decks.length));vpkAdd('pro.deckPrev','DECKS','Previous deck','layers',null,()=>proDeckGo((S.comp.deck-1+S.comp.decks.length)%S.comp.decks.length));
- window.vpPro={state:proS,take:proTake,bar:proBarMove,stage:proStageClip,deck:proDeckGo,addDeck:proDeckAdd,dirty:proDirty};
+ window.vpPro={state:proS,take:proTake,stage:proStageClip,deck:proDeckGo,addDeck:proDeckAdd,dirty:proDirty};
  proMark();proPv()})();
 /* ===== vPresenter Pro: Feed Layers. Screens, windows, capture cards / cameras and NDI as clips on layers of their own, under the VJ
    layers in the panel. S.feeds = {cols, top (over the VJ loops), src: [sources], layers: [{id, name, opacity, blend, bypass, solo, h,
@@ -7211,12 +7228,9 @@ function prfKill(b){b.firstChild.srcObject=null;b.remove()}
 function proFeedsApply(p){let r=prfRoot();if(!r||typeof isVJOutput!=='undefined'&&isWebOutput)return;PRF.last=p;let out=$('#vpLayers'),ms=+p.ms||0,cut=p.tr==='CUT'||!ms;if(out){if(p.top!==false){if(out.nextSibling!==r)out.after(r)}else if(r.nextSibling!==out)out.before(r)}
  let keep=new Set(p.layers.map(l=>l.id));for(const[id,e]of PRF.map)if(!keep.has(id)){[...e.children].forEach(prfKill);e.remove();PRF.map.delete(id)}
  p.layers.forEach(l=>{let e=PRF.map.get(l.id);if(!e){e=document.createElement('div');e.className='prf-l';PRF.map.set(l.id,e)}r.append(e);e.style.mixBlendMode=l.blend||'normal';e.style.opacity=l.vis?l.opacity:0;
-  [...e.children].filter(b=>b.__tb).forEach(b=>{if(b.dataset.key===l.key)b.__tb=false;else prfKill(b)});
   let old=[...e.children].filter(b=>b.dataset.key!==l.key&&!b.__going),b=[...e.children].find(b=>b.dataset.key===l.key&&!b.__going);
   old.forEach(o=>{if(cut)return prfKill(o);o.__going=true;let f=p.tr==='FTB'?ms/2:ms;o.animate([{opacity:getComputedStyle(o).opacity},{opacity:0}],{duration:f,fill:'forwards'});setTimeout(()=>prfKill(o),f+30)});
   if(l.key){let fresh=!b;if(fresh){b=prfBox(l);e.append(b)}b.style.opacity='1';prfPaint(b,l,fresh?0:ms);if(fresh&&!cut){let f=p.tr==='FTB'?ms/2:ms;b.animate([{opacity:0},{opacity:1}],{duration:f,delay:p.tr==='FTB'?f:0,fill:'backwards'})}}})}
-function proFeedsTbar(p,t){let base=PRF.last;if(!base)return;p.layers.forEach(l=>{let e=PRF.map.get(l.id),was=base.layers.find(x=>x.id===l.id);if(!e||!was)return;let cur=[...e.children].find(b=>b.dataset.key===was.key&&!b.__tb);if(l.key===was.key){if(cur)proTf(cur,JSON.stringify(l.tf)===JSON.stringify(was.tf)?l.tf:proLerp(was.tf,l.tf,t));return}
-  let n=[...e.children].find(b=>b.__tb);if(n&&(n.dataset.key!==l.key||t<=0)){prfKill(n);n=null}if(l.key&&!n&&t>0){n=prfBox(l);n.__tb=true;e.append(n);prfPaint(n,l,0)}if(n)n.style.opacity=t;if(cur)cur.style.opacity=1-t})}
 if(!VP141.ui&&isOutputWindow&&!isWebOutput&&outputBus)outputBus.addEventListener('message',e=>{let d=e.data;if(d?.type==='vp-feeds')proFeedsApply(d);else if(d?.type==='vp-feeds-refresh'&&PRF.last)proFeedsApply({...PRF.last,ms:0})});
 function proFeedsOut(cut){if(!VP141.ui||!S.feeds)return;let p=proFeedsPayload(false);p.tr=cut?'CUT':S.transition;p.ms=p.tr==='CUT'?0:Number(S.vjDurations[S.durationIndex])||300;if(!outputConnected)proFeedsApply(p);else if(PRF.last)proFeedsApply({...p,layers:p.layers.map(l=>({...l,key:null,src:null,tf:null}))});try{outputBus.postMessage(p)}catch(e){}window.vpFeeds?.audio()}
 function proFeedsTake(){let N=proS().fnext;S.feeds.layers.forEach(l=>{if(N.has(l.id))l.live=N.get(l.id);let c=l.live!=null&&l.cells[l.live];if(c)c.out=c.tf?JSON.parse(JSON.stringify(c.tf)):null});N.clear();prfRender();window.vpFeeds?.sync()}
@@ -7235,7 +7249,7 @@ let prfRender=()=>{};
  async function open(s){if(H.has(s.id))return;let h={s,stream:null,state:'Starting…',t:0};H.set(s.id,h);
   try{if(s.kind==='screen'||s.kind==='window'){if(!D)throw new Error('Only in the desktop app');let list=(await D.sources(false)).filter(x=>x.id.startsWith(s.kind)),m=list.find(x=>x.id===s.dev&&(s.kind==='screen'||x.name===s.devName||s.match!=='title'))||list.find(x=>x.name===s.devName)||(s.kind==='window'&&s.match!=='title'&&s.devName?list.find(x=>x.name.split(' - ').pop()===s.devName.split(' - ').pop()):null);if(!m)throw new Error(s.kind==='window'?'Window not open':'Screen not connected');if(!(await D.open(s.id,m.id,s.audio==='mute'?'mute':!!s.audio)))throw new Error('Could not capture it')}
    else if(s.kind==='camera'){let z=size(s),A=s.adev?{deviceId:{exact:s.adev},echoCancellation:false,noiseSuppression:false,autoGainControl:false,channelCount:{ideal:2}}:false,st=await navigator.mediaDevices.getUserMedia({video:{deviceId:s.dev?{exact:s.dev}:undefined,frameRate:{ideal:+s.fps||60},...(z?{width:{ideal:z[0]},height:{ideal:z[1]}}:{width:{ideal:1920},height:{ideal:1080}}),resizeMode:'none'},audio:false});if(A)h.astream=await navigator.mediaDevices.getUserMedia({audio:A}).catch(()=>null);live(h,st)}
-   else{if(!D)throw new Error('Only in the desktop app');let r=await D.ndiStart(s.id,{source:s.dev,low:s.bw==='low',fps:+s.fps||0,ips:s.ips||''});if(!r.ok)throw new Error(r.error==='NO_RUNTIME'?'NDI is not installed':r.error)}}
+   else{if(!D)throw new Error('Only in the desktop app');if(!s.dev){setState(h,'Choose a source');return}let r=await D.ndiStart(s.id,{source:s.dev,low:s.bw==='low',fps:+s.fps||0,ips:s.ips||''});if(!r.ok)throw new Error(r.error==='NO_RUNTIME'?'NDI is not installed':r.error)}}
   catch(e){if(H.get(s.id)!==h)return;h.state=e.message;lost(h);setState(h,e.name==='NotReadableError'?'In use by another program':e.message)}}
  /* NDI pictures never touch this window's thread (it is busy with the grid, lyrics and outputs: they came late and few). The port from
     electron/ndi-worker.cjs goes to a Web Worker, which draws each frame with WebGL (UYVY to RGB) into the track the videos play. A source
@@ -7295,12 +7309,12 @@ onmessage=e=>{if(e.data.count){postMessage({count:C});return}wr=e.data.out.getWr
   const end=()=>{d.remove();dlgId=null;commit()};
   d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))end();else if(e.target.closest('[data-again]')){close(id);sync()}else if(e.target.closest('[data-del]')){S.feeds.src=S.feeds.src.filter(x=>x!==s);S.feeds.layers.forEach(l=>l.cells=l.cells.map((c,i)=>{if(c&&c.s===id){if(l.live===i)l.live=null;return null}return c}));proS().fnext.clear();end()}else{let t=e.target.closest('[data-src]');if(t){s.dev=t.dataset.src;if(!s.devName||s.name===s.devName||Object.values(PRF_KINDS).includes(s.name)){s.name=t.dataset.n.slice(0,60);d.querySelector('[data-k=name]').value=s.name}s.devName=t.dataset.n;d.querySelectorAll('[data-src]').forEach(x=>x.classList.toggle('on',x===t));close(id);commit()}}});
   d.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Escape')end()});
-  const again=['res','w','h','fps','match','hint','bw','audio','adev','sink','delay','dev','ips'];d.addEventListener('input',e=>{let k=e.target.dataset.k;if(!k)return;let t=e.target,x=t.type==='checkbox'?t.checked:t.type==='range'||t.type==='number'||k==='fps'||k==='rot'?+t.value:t.value;if(k==='audio')x=x==='1'?true:x;s[k]=x;if(k==='dev')s.devName=t.selectedOptions?.[0]?.textContent||'';let o=t.nextElementSibling;if(t.type==='range'&&o)o.textContent=x+(k==='hue'?'°':'%');if(t.type==='range'){proFeedsOut(true);proPv();return}
+  const again=['res','w','h','fps','match','hint','bw','audio','adev','sink','delay','dev'];d.addEventListener('input',e=>{let k=e.target.dataset.k;if(!k)return;let t=e.target,x=t.type==='checkbox'?t.checked:t.type==='range'||t.type==='number'||k==='fps'||k==='rot'?+t.value:t.value;if(k==='audio')x=x==='1'?true:x;s[k]=x;if(k==='ips'){clearTimeout(d.__ip);d.__ip=setTimeout(()=>{d.__ip=0},600)}if(k==='dev')s.devName=t.selectedOptions?.[0]?.textContent||'';let o=t.nextElementSibling;if(t.type==='range'&&o)o.textContent=x+(k==='hue'?'°':'%');if(t.type==='range'){proFeedsOut(true);proPv();return}
    if(again.includes(k)){clearTimeout(d.__t);d.__t=setTimeout(()=>{close(id);commit()},t.type==='number'||t.type==='text'?500:0)}else commit();if(k==='res')dialog(id)});
   let dv=d.querySelector('[data-dev]');const cards=l=>'<div class="prf-srcs">'+(l.length?l.map(x=>'<button type="button" data-src="'+vplEsc(x.id)+'" data-n="'+vplEsc(x.name)+'" class="'+(x.id===s.dev?'on':'')+'">'+(x.thumb?'<img alt="" src="'+x.thumb+'">':'')+'<i>'+vplEsc(x.name)+'</i></button>').join(''):'<p>Nothing found</p>')+'</div>';
   if(cap&&D){dv.innerHTML='<p>Looking…</p>';let l=await D.sources(true);dv.innerHTML=cards(l.filter(x=>x.id.startsWith(s.kind)&&!x.own))}
   else if(s.kind==='camera'){let l=await navigator.mediaDevices.enumerateDevices().catch(()=>[]);const o=(k,e)=>[['',e],...l.filter(x=>x.kind===k&&x.deviceId&&x.deviceId!=='default'&&x.deviceId!=='communications').map(x=>[x.deviceId,x.label||k])];dv.innerHTML=sel('dev','Device',o('videoinput','First one found'),s.dev);d.querySelector('[data-aud]').innerHTML=sel('adev','Audio device',o('audioinput','None'),s.adev)}
-  else if(D){dv.innerHTML='<label><span>Extra computers (IP)</span><input type="text" data-k="ips" placeholder="only for other networks" value="'+vplEsc(s.ips||'')+'"></label><div data-ndi><p>Looking for NDI sources…</p></div>';let seen='';for(;d.isConnected;){let r=await D.ndiList(s.ips||''),h=r.ok?cards((r.list||[]).map(x=>({id:x.name,name:x.name}))):'<p>'+(r.error==='NO_RUNTIME'?'NDI is not installed on this computer. Install NDI Tools (free, ndi.video), then open this again.':vplEsc(r.error))+'</p>';if(h!==seen&&d.isConnected){d.querySelector('[data-ndi]').innerHTML=h;seen=h}if(r.error==='NO_RUNTIME')break;await new Promise(r=>setTimeout(r,800))}}
+  else if(D){dv.innerHTML='<label><span>Extra computers (IP)</span><input type="text" data-k="ips" placeholder="only for other networks" value="'+vplEsc(s.ips||'')+'"></label><div data-ndi><p>Looking for NDI sources…</p></div>';let seen='',ips=s.ips||'';for(;d.isConnected;){if(!d.__ip)ips=s.ips||'';/* not while an address is being typed */let r=await D.ndiList(ips),h=r.ok?cards((r.list||[]).map(x=>({id:x.name,name:x.name}))):'<p>'+(r.error==='NO_RUNTIME'?'NDI is not installed on this computer. Install NDI Tools (free, ndi.video), then open this again.':vplEsc(r.error))+'</p>';if(h!==seen&&d.isConnected){d.querySelector('[data-ndi]').innerHTML=h;seen=h}if(r.error==='NO_RUNTIME')break;await new Promise(r=>setTimeout(r,800))}}
   let sk=d.querySelector('[data-sink]');if(sk){let l=await navigator.mediaDevices.enumerateDevices().catch(()=>[]);sk.innerHTML=sel('sink','Play through',[['','Default speakers'],...l.filter(x=>x.kind==='audiooutput'&&x.deviceId!=='default'&&x.deviceId!=='communications').map(x=>[x.deviceId,x.label])],s.sink)}}
  window.vpFeeds.dialog=dialog;if(outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='request'||e.data?.type==='output-closed')setTimeout(()=>proFeedsOut(true),30)});
  navigator.mediaDevices?.addEventListener('devicechange',()=>{for(const[id,h]of H)if(h.s.kind==='camera'&&!h.stream){close(id)}sync()});
@@ -7337,7 +7351,7 @@ var proBoxPaint=()=>{};
  B.addEventListener('pointermove',e=>{if(T.drag)return;let h=e.target.dataset?.h;B.style.cursor=h?'':T.sel&&T.sel!=='lyric'&&near(pos(e))?'grab':'move'});
  const near=p=>{let t=get(T.sel),P=pts(t),b=B.getBoundingClientRect(),d=34*R().w/b.width;return!inside(p,P.k)&&P.k.some(k=>Math.hypot(k[0]-p[0],k[1]-p[1])<d)};
  B.addEventListener('pointerdown',e=>{if(e.button!==0)return;B.focus({preventScroll:true});let p=pos(e),h=e.target.dataset?.h,mode=h;
-  if(!h){if(T.sel&&T.sel!=='lyric'&&near(p))mode='rot';else{let k=T.sel&&T.sel!=='lyric'&&!e.altKey&&inside(p,pts(get(T.sel)).k)&&hit(p)!=='lyric'&&T.sel===hit(p)?T.sel:hit(p);T.sel=k;mode=k?'move':null}}paint();if(!mode)return;
+  if(!h){if(T.sel&&T.sel!=='lyric'&&near(p))mode='rot';else{let k=T.sel&&T.sel!=='lyric'&&!e.altKey&&inside(p,pts(get(T.sel)).k)&&hit(p)!=='lyric'&&T.sel===hit(p)?T.sel:hit(p);T.sel=k;mode=k?'move':null}}paint();if(!mode){window.vpMon?.grab(e);return}
   let k=T.sel,t0=k==='lyric'?{x:+proStyle().x||0,y:+proStyle().y||0}:get(k),before=k==='frame'?cp(S.frame.tf):k==='lyric'?null:cp(feedAt(+k.slice(5)).tf);T.drag={mode,k,p,t0,before,moved:false};B.setPointerCapture(e.pointerId);e.preventDefault()});
  const snap=(v,l,e)=>{if(e.ctrlKey)return null;let d=9*R().w/B.getBoundingClientRect().width,b=null;for(const x of l)if(Math.abs(v-x)<d&&(b===null||Math.abs(v-x)<Math.abs(v-b)))b=x;return b};
  B.addEventListener('pointermove',e=>{let D=T.drag;if(!D)return;let p=pos(e),r=R(),dx=p[0]-D.p[0],dy=p[1]-D.p[1];if(!D.moved&&Math.hypot(dx,dy)<3)return;if(!D.moved){D.moved=true;if(D.k!=='lyric')push()}T.guide=[];
@@ -7364,6 +7378,58 @@ var proBoxPaint=()=>{};
   if(!T.sel)return false;if(c&&{f:1,s:1,d:1,r:1}[l]){op({f:'fit',s:'full',d:'mid',r:'reset'}[l]);return true}if(c&&l==='e'){nb.querySelector('input')?.select();return true}
   let d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[k];if(!d)return false;let n=e.shiftKey?10:1,r=R();if(T.sel==='lyric'){proStage(()=>{S.style.x=Math.max(-40,Math.min(40,(+S.style.x||0)+d[0]*n/r.w*100));S.style.y=Math.max(-40,Math.min(40,(+S.style.y||0)+d[1]*n/r.h*100));applyLyricPosition()});if(S.proLive)publishOutput();requestAnimationFrame(paint)}else{let t=get(T.sel);if(!e.repeat)push();t.x+=d[0]*n/r.w;t.y+=d[1]*n/r.h;put(T.sel,t)}return true};
  window.vpTransform={select:k=>{T.sel=k;paint()},sel:()=>T.sel,get,put,op,T};paint()})();
+/* ===== vPresenter Pro 1.0.4: the two monitors, Preview and Output, zoomed as OBS's preview is =====
+   Only this window's view changes: nothing here reaches an output. z = 1 is the whole picture fitted in its monitor; x / y move
+   the picture's middle away from the monitor's, in parts of the fitted picture (so they hold when the panels are resized).
+   Preview's picture is really laid out larger (its handles keep their size); Output's is a transform on #outputScreen, whose
+   layout, and with it everything measured from it, stays as it is.
+   Wheel: zoom at the pointer. Middle button, or Space, and drag: move the picture (Output: any drag). Ctrl + = / - / 0. ===== */
+/* Preview's own page (pro.css: the lyric's size there) */if(PRO_PV)document.documentElement.classList.add('pro-pv');
+(function(){if(!VP141.ui)return;const pv=$('#proPv'),st=$('.stage'),scr=$('#outputScreen');if(!pv||!st||!scr)return;
+ const BAR=24,PAD=6,MIN=.2,root=document.documentElement.style,box=pv.querySelector('.pro-scr'),frm=box.querySelector('iframe'),
+  mk=(id,el)=>({id,el,z:1,x:0,y:0}),PV=mk('pv',pv),OUT=mk('out',st),ALL=[PV,OUT];
+ let W=0,H=0,hover=null,space=false,drag=null;
+ const cnv=()=>curRes()||{w:1920,h:1080},pct=(m,z=m.z)=>W*z*(devicePixelRatio||1)/cnv().w,max=()=>Math.max(12,4/Math.max(.001,pct(PV,1)));
+ const view=m=>({w:m.el.clientWidth,h:m.el.clientHeight-BAR});
+ /* the picture's middle on the screen while it is not moved */
+ const mid=m=>{let r=m.el.getBoundingClientRect(),v=view(m);return[r.left+m.el.clientLeft+v.w/2,r.top+m.el.clientTop+BAR+v.h/2]};
+ function put(m){let v=view(m),lim=(s,p)=>m.z<=1?0:(Math.max(0,(p*m.z-s)/2)+s*.25)/p;m.z=Math.max(MIN,Math.min(max(),m.z));
+  let a=lim(v.w,W),b=lim(v.h,H);m.x=Math.max(-a,Math.min(a,m.x));m.y=Math.max(-b,Math.min(b,m.y));let on=m.z!==1,tr=on?'translate('+(m.x*W).toFixed(2)+'px,'+(m.y*H).toFixed(2)+'px)':'';
+  if(m===PV){let c=cnv(),vw=Math.min(1280,c.w);box.style.width=W*m.z+'px';box.style.height=H*m.z+'px';box.style.transform=tr;frm.style.width=vw+'px';frm.style.height=vw*c.h/c.w+'px';frm.style.transform='scale('+W*m.z/vw+')';proBoxPaint()}
+  else{scr.style.transform=on?tr+' scale('+m.z+')':'';window.vpProxy?.sharp?.()}
+  m.el.classList.toggle('mon-zoom',on);m.el.classList.toggle('mon-in',m.z>1);m.lab.textContent=Math.round(pct(m)*100)+'%';m.fit.classList.toggle('on',!on);m.fit.setAttribute('aria-pressed',String(!on))}
+ /* both monitors have the same size, so one fitted size does for both */
+ function fit(){let v=view(PV),c=cnv(),k=Math.min((v.w-PAD*2)/c.w,(v.h-PAD*2)/c.h);if(!(k>0))return;W=c.w*k;H=c.h*k;root.setProperty('--pro-w',W+'px');root.setProperty('--pro-h',H+'px');root.setProperty('--pro-k',c.w/W);ALL.forEach(put)}
+ function zoom(m,z,at){z=Math.max(MIN,Math.min(max(),z));if((m.z-1)*(z-1)<0||Math.abs(z-1)<.004)z=1;
+  if(z<=1)m.x=m.y=0;else if(at){let c=mid(m),px=at[0]-c[0],py=at[1]-c[1];m.x=(px-(px-m.x*W)/m.z*z)/W;m.y=(py-(py-m.y*H)/m.z*z)/H}else{m.x*=z/m.z;m.y*=z/m.z}
+  m.z=z;put(m)}
+ const whole=m=>{m.z=1;m.x=m.y=0;put(m)},aim=()=>hover||PV,STEP=1.25;
+ for(const m of ALL){let g=document.createElement('div'),name=m===PV?'Preview':'Output';g.className='pro-zoom';g.setAttribute('role','group');g.setAttribute('aria-label','Zoom '+name);
+  g.innerHTML='<button type="button" data-z="out" aria-label="Zoom out">&minus;</button><button type="button" data-z="pct" title="Size of the picture on this screen: click to choose one" aria-haspopup="menu"></button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit" title="Show the whole picture (Ctrl+0)">FIT</button>';
+  g.children[0].title='Zoom out (wheel, or Ctrl+-)';g.children[2].title='Zoom in (wheel, or Ctrl+=)';m.lab=g.children[1];m.fit=g.children[3];m.el.querySelector('.pro-head').append(g);
+  g.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let a=b.dataset.z;b.blur();if(a==='in')zoom(m,m.z*STEP);else if(a==='out')zoom(m,m.z/STEP);else if(a==='fit')whole(m);
+   else{let r=b.getBoundingClientRect(),now=Math.round(pct(m)*100);vpMenu(r.left,r.bottom+2,[{label:'Whole picture',hint:m.z===1?'\u2713':'',act:()=>whole(m)},{sep:true},...[25,50,75,100,150,200,400].map(p=>({label:p+'%',hint:now===p&&m.z!==1?'\u2713':'',act:()=>zoom(m,m.z*p/100/pct(m))}))])}});
+  m.el.addEventListener('pointerenter',()=>{hover=m});m.el.addEventListener('pointerleave',()=>{if(hover===m)hover=null;hand()});
+  m.el.addEventListener('wheel',e=>{if(e.target.closest('.pro-head,#proNum'))return;e.preventDefault();let d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);if(d)zoom(m,m.z*Math.exp(-Math.max(-240,Math.min(240,d))*(e.ctrlKey&&Math.abs(d)<40?.01:.0018)),[e.clientX,e.clientY])},{passive:false});
+  /* first of all (capture): a drag that moves the picture never reaches the handles */
+  m.el.addEventListener('pointerdown',e=>{if(e.target.closest('.pro-head,#proNum'))return;if(e.button===1||e.button===0&&(space||m===OUT))grab(e)},true);
+  m.el.addEventListener('mousedown',e=>{if(e.button===1)e.preventDefault()});
+  m.el.addEventListener('pointermove',e=>{if(!drag||drag.m!==m)return;m.x=drag.x+(e.clientX-drag.px)/W;m.y=drag.y+(e.clientY-drag.py)/H;put(m);e.stopPropagation()},true);
+  for(const ev of['pointerup','pointercancel','lostpointercapture'])m.el.addEventListener(ev,()=>{if(drag&&drag.m===m){drag=null;hand()}},true)}
+ function grab(e){let m=st.contains(e.target)?OUT:PV;e.preventDefault();e.stopPropagation();if(m.z<=1)return;drag={m,px:e.clientX,py:e.clientY,x:m.x,y:m.y};try{m.el.setPointerCapture(e.pointerId)}catch(x){}hand()}
+ st.addEventListener('dblclick',e=>{if(!e.target.closest('.pro-head'))whole(OUT)});
+ function hand(){for(const m of ALL){m.el.classList.toggle('mon-hand',space&&hover===m);m.el.classList.toggle('mon-drag',!!drag&&drag.m===m)}}
+ /* Space only while the pointer is over a monitor, nothing is being typed and no command uses it */
+ const typing=()=>document.activeElement?.closest?.('input:not([type=range]):not([type=checkbox]),textarea,select,[contenteditable="true"]');
+ addEventListener('keydown',e=>{if(e.code!=='Space'||e.ctrlKey||e.altKey||e.metaKey||!hover||typing()||document.querySelector('.modalbg.open,#vpMenu,.vp-confirm-bg')||vpkUsers('Space').length)return;e.preventDefault();e.stopImmediatePropagation();if(!space){space=true;hand()}},true);
+ addEventListener('keyup',e=>{if(e.code==='Space'&&space){space=false;hand();e.preventDefault();e.stopImmediatePropagation()}},true);addEventListener('blur',()=>{space=false;hand()});
+ const G='PREVIEW / OUTPUT';vpkAdd('mon.in',G,'Zoom in (the monitor under the pointer, else Preview)','any',['Ctrl+Equal','Ctrl+NumpadAdd'],()=>zoom(aim(),aim().z*STEP),true);
+ vpkAdd('mon.out',G,'Zoom out','any',['Ctrl+Minus','Ctrl+NumpadSubtract'],()=>zoom(aim(),aim().z/STEP),true);vpkAdd('mon.fit',G,'Show the whole picture','any',['Ctrl+Digit0','Ctrl+Numpad0'],()=>whole(aim()));
+ if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
+ /* what Output's monitor really shows of the picture (the phones' preview is cut out of this window while Project Output is closed) */
+ function seen(){let a=scr.getBoundingClientRect();if(OUT.z<=1)return a;let r=st.getBoundingClientRect(),v=view(OUT),l=r.left+st.clientLeft,t=r.top+st.clientTop+BAR,x=Math.max(a.left,l),y=Math.max(a.top,t);return new DOMRect(x,y,Math.min(a.right,l+v.w)-x,Math.min(a.bottom,t+v.h)-y)}
+ window.vpMon={fit,grab,zoom:(id,z,at)=>zoom(id==='out'?OUT:PV,z,at),whole:id=>whole(id==='out'?OUT:PV),seen,scale:()=>OUT.z,state:()=>ALL.map(m=>({id:m.id,z:m.z,x:m.x,y:m.y,pct:Math.round(pct(m)*100)}))};
+ new ResizeObserver(fit).observe(pv);new ResizeObserver(fit).observe(st);addEventListener('resize',fit);fit()})();
 /* ===== 2.0: WALKTHROUGH — a run-through of the real app while it runs, like the first level of a game: a spotlight on one
    part at a time and a short card. Almost every step is "Your turn": the user does it in the app and the walkthrough moves
    on by itself. BASIC runs one whole song: make a project, find a song, add and play a VJ loop, open Project Output, go

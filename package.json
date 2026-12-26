@@ -1,6 +1,6 @@
 {
   "name": "vpresenter-pro",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "vPresenter Pro, standalone VJ software",
   "main": "electron/main.cjs",
   "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases?q=%22vPresenter+Pro%22&expanded=true",

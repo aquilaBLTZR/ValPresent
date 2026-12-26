@@ -15,7 +15,7 @@ function vpcTick(){if(!vpcStatus||!vpcStatus.running)return;let D=window.vpDeskt
  let j;try{j=vpcState()}catch(e){return}if(j!==vpcLast){vpcLast=j;D.publish(j)}
  let ts=S.vjLoops.map(l=>l.id+(l.thumbnail?l.thumbnail.length:0)).join('|');if(ts!==vpcThumbSig){vpcThumbSig=ts;D.thumbs(S.vjLoops.map(l=>({id:l.id,thumbnail:l.thumbnail||''})))}
  /* the stage is the preview while Project Output is closed; while a dialog or menu covers it the phones keep the last picture */
- let st=document.getElementById('outputScreen'),covered=!!document.querySelector('.modalbg.open,.vpm-layer.on,#modal.on,.vp-confirm-bg'),r=st&&!covered&&!document.hidden?st.getBoundingClientRect():null,o=window.vpProxy?.geo?.s,rs=(r?[r.x,r.y,r.width,r.height].map(Math.round).join(','):'')+'|'+(o?o.map(Math.round).join(','):'');
+ let st=document.getElementById('outputScreen'),covered=!!document.querySelector('.modalbg.open,.vpm-layer.on,#modal.on,.vp-confirm-bg'),r=st&&!covered&&!document.hidden?(window.vpMon?vpMon.seen():st.getBoundingClientRect()):null,o=window.vpProxy?.geo?.s,rs=(r?[r.x,r.y,r.width,r.height].map(Math.round).join(','):'')+'|'+(o?o.map(Math.round).join(','):'');
  /* Project Output's own 16:9 picture inside its window (it reports it for the operator's preview) */
  if(rs!==vpcStageSig){vpcStageSig=rs;D.stage({stage:r?{x:r.x,y:r.y,width:r.width,height:r.height}:null,output:o?{x:o[0],y:o[1],width:o[2],height:o[3]}:null})}}
 function vpcCommand(c){if(!c||!vpBooted)return;let a=c.action,run=id=>{try{VPK_BY[id]?.run()}catch(e){console.error('control',id,e)}};

@@ -31,13 +31,22 @@
   v.style.objectViewBox='inset('+f(T)+' '+f(vw-L-W)+' '+f(vh-T-H)+' '+f(L)+')';P.crop=[L,T,W,H].map(n=>Math.round(n));window.vpGhostFit?.()}
  v.addEventListener('resize',crop);v.addEventListener('loadedmetadata',crop);P.cropNow=crop;
  const off=()=>document.body.classList.remove('vp-proxy-on');
- const stop=()=>{clearTimeout(P.timer);P.geo=null;let s=P.stream;P.stream=null;if(s)s.getTracks().forEach(t=>t.stop());v.srcObject=null;off()};
+ const stop=()=>{clearTimeout(P.timer);P.geo=null;let s=P.stream;P.stream=null;if(s)s.getTracks().forEach(t=>t.stop());v.srcObject=null;unhold();off()};
  /* capture size: 16:9, no larger than 1280x720, the output page, or 1.25x the stage screen in device pixels (min 640 wide) */
- const size=src=>{let dpr=devicePixelRatio||1,w=Math.min(1280,Math.max(640,Math.round(scr.clientWidth*dpr*1.25)));if(src&&src.width>0&&src.height>0)w=Math.min(w,src.width,Math.round(src.height*16/9));w=Math.max(160,w-w%16);return[w,Math.round(w*9/16)]};
+ const size=src=>{let dpr=devicePixelRatio||1,w=near()?1920:Math.min(1280,Math.max(640,Math.round(scr.clientWidth*dpr*1.25)));if(src&&src.width>0&&src.height>0)w=Math.min(w,src.width,Math.round(src.height*16/9));w=Math.max(160,w-w%16);return[w,Math.round(w*9/16)]};
+ /* Pro: zoomed in, the monitor needs the output's full detail. The size of a capture cannot be changed while it runs (a second one of the same
+    window gets the first one's size), so it is started again, once when zoomed in and once some time after the whole picture is back;
+    a still of the last frame covers the half second in between */
+ const near=()=>(window.vpMon?.scale()||1)>1.1;let hold=null,sharpT=0;const unhold=()=>{if(hold){hold.remove();hold=null}};
+ P.sharp=()=>{clearTimeout(sharpT);if(!P.stream||near()===!!P.near)return;sharpT=setTimeout(async()=>{if(!P.stream||P.busy||near()===!!P.near)return;
+   /* the output window may have another size now */let src=await D.outputPreview.source().catch(()=>null);if(!P.stream||!src||typeof src!=='object')return;P.src=src;let [w]=size(src);if(Math.abs(w-P.size[0])<P.size[0]*.15){P.near=near();return}
+   unhold();try{let c=document.createElement('canvas');c.width=v.videoWidth;c.height=v.videoHeight;c.getContext('2d').drawImage(v,0,0);c.id='vpProxyHold';c.style.objectViewBox=v.style.objectViewBox;c.style.objectFit=v.style.objectFit;v.after(c);hold=c}catch(e){}
+   let s=P.stream;P.stream=null;s.getTracks().forEach(t=>t.stop());await start();if(!P.stream){unhold();off();return}
+   let done=()=>{crop();unhold()};if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(done);setTimeout(unhold,1500)},near()?350:4000)};
  const retry=()=>{clearTimeout(P.timer);if(P.want&&P.tries<30)P.timer=setTimeout(start,P.tries++<3?500:3000)};
  async function start(){if(P.busy||P.stream||!P.want)return;P.busy=true;try{
    let src=await D.outputPreview.source();if(!P.want)return;let id=typeof src==='string'?src:src&&src.id;if(!id)throw new Error('Project Output is not open');
-   let [w,h]=size(src);P.size=[w,h];P.src=typeof src==='object'?src:null;
+   let [w,h]=size(src);P.size=[w,h];P.near=near();P.src=typeof src==='object'?src:null;
    let s=await navigator.mediaDevices.getUserMedia({audio:false,video:{mandatory:{chromeMediaSource:'tab',chromeMediaSourceId:id,maxWidth:w,maxHeight:h,maxFrameRate:60}}});
    if(!P.want){s.getTracks().forEach(t=>t.stop());return}
    P.stream=s;P.tries=0;s.getVideoTracks()[0]?.addEventListener('ended',()=>{if(P.stream!==s)return;P.stream=null;v.srcObject=null;off();retry()});
