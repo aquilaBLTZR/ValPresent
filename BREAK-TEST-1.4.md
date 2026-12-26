@@ -160,7 +160,7 @@ Batch I (40 checks) covers what 1.4.1 adds. Each one passed in the final run:
 
 - **Presets**: a style preset changes font, colours and effects but keeps position and size. An animation preset sets
   in / out / reveal / movement, leaves the speeds alone, and shows the speed slider that drives the real transition
-  speed. There are 100 style + 50 animation presets, all different and all valid (every font is in the Font list, which
+  speed. There are 100 style + 80 animation presets (50 before 2.0.16), all different and all valid (every font is in the Font list, which
   has 38 typefaces now), and together the animations use every transition and reveal.
 - **Speed slider** (I32): IN and OUT are one slider. IN runs left to right from the left end, OUT right to left from the
   right end. Setting OUT to 1500 ms sets the real TRANSITION-OUT slider to 1500, the label reads 1500 ms and the OUT fill
@@ -359,7 +359,7 @@ LANG from the bundled library. Wireless Control listens on 127.0.0.1 only during
   hides the window and the conversion goes on, with the progress on the VPCodec button. Each .vpc (header "VPC1") is
   written to a `vpcodecs` folder next to its own video (two different folders here). ADD ALL TO VJ LOOPS adds both.
 - **Drag and drop from Explorer** (K6–K8, real file drops through `Input.dispatchDragEvent`): a video on the VJ panel
-  becomes a loop and the panel lights up while dragging; a .txt opens the lyric editor with its text; a video on an
+  becomes a loop and the panel lights up while dragging; a .txt opened the lyric editor (since 2.0.16 it does nothing); a video on an
   empty layer slot fills that slot.
 - **Web Project Output / VJ Loop Output** (K9–K11, headless Edge): both pages connect and are counted; /project shows the
   live line and the live loop (video playing), /vjloop the same loop with the lyric hidden.
@@ -388,7 +388,7 @@ Found and changed while testing 2.0:
 - Escape did not stop MIDI learning unless the focus was inside the dialog; it now works from anywhere.
 - I25 (1.4.1) caught a change from the new drop handling: files dropped on a layer slot together with a .txt opened the
   text in the lyric editor and lost the slot's "(1 skipped)" message. A layer slot takes videos only again, as in 1.4.1;
-  .txt, songs and playlists still load when dropped anywhere else.
+  songs and playlists still load when dropped anywhere else (a .txt too, until 2.0.16).
 
 ## 2.0 fixes (batch L)
 
@@ -647,6 +647,36 @@ checks the version against package.json.
 Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the first Edge process, which now hands over to
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
+
+## 2.0.16 (W1-W13: zoom fix, no text drops, My Presets, a look per part of a song, clips changing places, My effects)
+
+- Batch W, 13 of 13. W1: Zoom In and Zoom Out, measured on every frame: the size changes as fast while the line leaves
+  (0.0557 / 0.0554) as just before it (0.0589 / 0.0585). On 2.0.15 Zoom In at 5 s jumped by 2.31% during the exit, against
+  0.79% in the same time before it. W2: a real mouse drag on highlighted text starts nothing, on the page and in the song
+  editor; dropped text and a dropped .txt open and change nothing; IMPORT .TXT still reads a file. W3: 80 animation presets,
+  all different. W4: My Presets, also after a restart. W5: presets dragged with the mouse from the panel, My Presets and the
+  big view onto lyrics in LIST and GRID. W6: each part's look on Project Output, `/overlay` and a mirrored `/subtitle`, going
+  forward, back and jumping; on every frame drawn during a change (57 to 59 of the old line, 193 to 216 of the new) no old
+  line in the new look and no new line in the old one. W7: an edit belongs to the live part. W8: marks move with their
+  lines, undo and redo. W9: `.vpsong`, `.vplyrics`, `.vplibrary`, broken marks left out. W10: another song keeps its own look.
+  W11: clips dragged onto each other with the mouse change places in a layer and across layers, with their effects; the one
+  that plays goes on playing; one undo puts both back; Ctrl+drag copies over. W12: overlay videos dropped on MY EFFECTS, a
+  broken and a repeated one left out; dragged onto a clip, one goes to the layer above on Screen and Project Output blends
+  it; a second one gets a new layer. W13: they outlive their VJ loop and a restart, and their video goes only when nothing
+  uses it.
+- W6 compares the frames without Wave. With Wave on Project Output and on two Full HD pages in Edge at once, this laptop's
+  processor was full and Project Output fell to 5 to 18 frames a second (measured by hand; other programs were open). Wave
+  alone, with Project Output open, takes about one and a half of its 8 threads; Still takes almost none. It is the same
+  Wave as in 2.0.15.
+- Changed to the new rules: K7 (a dropped .txt does nothing), I3 and I23 (80 animation presets, Wave and Tracking among them),
+  J2 (Settings has Update Automatically since 2.0.3) and J26 (Broadcast Link's option in Lyrics Output since 2.0.9). K3 watches
+  the conversion's progress without gaps.
+- The runner and batches N and O waited a fixed 2.5 to 4 s for the app; it now takes 4 to 14 s to start on this laptop, so whole
+  runs stopped before the first test. They wait for the app itself now (`ready()` in `bt.mjs`), and the app is closed when a
+  run stops on an error.
+- All passing on the final code: B 11, C 19, I 40, J 28, K 38, L 35, N 20, O 12, P 16, Q 16, S 9, T 5, W 13; H 24 and V 7 on the
+  same main script, before the clip swap and My effects were added. J21 (Performance Check) failed once, when its first menu
+  click did not register, and passed in the next run. Not run for 2.0.16: A, D, F, G, M, R, U.
 
 ## 2.0.15 (V1-V7, R12, S2 / S3: Tracking, Wave, movement speed, columns, Broadcast Link)
 

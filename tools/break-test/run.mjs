@@ -26,7 +26,7 @@ const UPDATE_PORT = 7394;
 // computer (electron/broadcast.cjs), on its own port.
 const BROADCAST = ['--vp-broadcast-test', '--vp-broadcast-port=7481'];
 const exe = path.join(REPO, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
-const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'N', 'O']).map(x => x.toUpperCase());
+const batches = (process.argv.slice(2).length ? process.argv.slice(2) : ['A', 'B', 'C', 'D', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'N', 'O']).map(x => x.toUpperCase());
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 if (!fs.existsSync(exe)) { console.error('Electron is missing: run "node node_modules/electron/install.js" first.'); process.exit(1); }
@@ -37,16 +37,19 @@ fs.rmSync(PROFILE, { recursive: true, force: true });
 for (const d of ['Local Disk (C)', 'Data (D)']) fs.mkdirSync(path.join(PROFILE, 'fm-drives', d), { recursive: true });
 const launch = () => spawn(exe, [...SECOND_SCREEN, REPO, '--vp-test-screens', `--remote-debugging-port=${PORT}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OVERLAY_PORT}`, `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`, '--vp-control-host=127.0.0.1', '--vp-control-port=7385', `--vp-update-feed=http://127.0.0.1:${UPDATE_PORT}/`, `--vp-update-cache=${path.join(PROFILE, 'updater-test')}`, ...BROADCAST], { stdio: 'ignore' });
 const app = launch();
+process.on('exit', () => { try { app.kill(); } catch {} }); // also when this script stops on an error
+process.env.BT_SAFE = '1';
+const { ready } = await import('./bt.mjs');
 for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${PORT}/json`); break; } catch { await sleep(500); } }
-await sleep(3000);
+await ready(PORT); await sleep(1000);
 fs.rmSync(path.join(DIR, 'results'), { recursive: true, force: true });
 // Fresh profile: keep the walkthrough from starting by itself (it would cover the controls), then reload.
 {
   const page = (await (await fetch(`http://127.0.0.1:${PORT}/json`)).json()).find(p => p.type === 'page' && !/output=1/.test(p.url));
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise(r => ws.onopen = r);
-  ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: "localStorage.setItem('vp-walk-2.0',JSON.stringify({basic:'test',full:'test',start:false}));setTimeout(()=>location.reload(),50);1" } }));
-  await sleep(500); ws.close(); await sleep(4000);
+  ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: "localStorage.setItem('vp-walk-2.0',JSON.stringify({basic:'test',full:'test',start:false}));window.__btOld=true;setTimeout(()=>location.reload(),50);1" } }));
+  await sleep(500); ws.close(); await ready(PORT); await sleep(1000);
 }
 
 const summary = [];

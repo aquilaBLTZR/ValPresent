@@ -5,7 +5,7 @@ import fs from 'fs';
 import http from 'http';
 import path from 'path';
 import { spawn, execFileSync } from 'child_process';
-import { connect, isMain, sleep, rec, saveResults, DIR, REPO } from './bt.mjs';
+import { ready, connect, isMain, sleep, rec, saveResults, DIR, REPO } from './bt.mjs';
 import { startBrowser, alphaShot, overlayUrl } from './overlay.mjs';
 
 const CDP = 9335, OPORT = 7392, PROFILE = path.join(DIR, '.profile-overlay');
@@ -19,7 +19,7 @@ const setup = m => m.ev(fs.readFileSync(DIR + '/setup.js', 'utf8'));
 async function launch() {
   app = spawn(exe, ['-r', path.join(DIR, 'second-screen.cjs'), REPO, `--remote-debugging-port=${CDP}`, `--user-data-dir=${PROFILE}`, `--vp-overlay-port=${OPORT}`, '--vp-broadcast-test', '--vp-broadcast-port=7482'], { stdio: 'ignore' });
   for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${CDP}/json`); break; } catch { await sleep(500); } }
-  await sleep(2500);
+  await ready(CDP); await sleep(500);
   const m = await connect(isMain, CDP);
   await setup(m);
   // 2.0: every start opens the Playlist Manager first; back to the open playlist, as its close button does

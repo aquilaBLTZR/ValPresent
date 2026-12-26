@@ -87,7 +87,27 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   decodes them for every frame. It does not run in the main window while the preview shows the output. Waits on a lyric
   animation go through `lyricMotionDone(animations, ms)`, never `.finished` alone: a minimized window draws no frames, so
   its animations never finish, and its timers are slowed to one a second or a minute (`lyricWait` uses a worker's). Likewise
-  use `vpNextFrame(fn)`, not `requestAnimationFrame`, for work a phone or MIDI can ask for (faders). Batch V.
+  use `vpNextFrame(fn)`, not `requestAnimationFrame`, for work a phone or MIDI can ask for (faders). Batch V. Wave costs
+  about one and a half processor cores while it runs with Project Output open, and more for each browser page that shows it.
+  2.0.16 a look per part of a song (main script; batch W): `song.lyricLooks` = {line: {t: {n, v}, m: {n, v}}} (`t` text,
+  `m` animation, `LOOK_KEYS`; the values are stored, not a preset's number). A mark counts from its line until the next one of
+  the same kind (`lyricLookAt`). `S.style` is always what the live lyric uses; while the song has marks its own look is
+  `lyricLook.base` (`lyricLookBase()`), and that is what `settings.style` saves. `lyricLookSync` (from `renderScreens`)
+  changes the look, `lyricLookKeep` writes an edit made in Lyrics Settings back into the live part. Set marks through
+  `assignLyricLook` / `clearLyricLook` (undo); anything that moves, copies or saves lyric lines must carry the looks as it
+  carries the loop links. Outputs hold a changed style until the new line's text comes (`pendingOutputStyle`; chromaBus
+  `switch` has `next`), and load the song's fonts beforehand (`lyricLookFonts`, `fonts` in the sync messages).
+  My Presets: `S.myPresets` {t, m} of {id, n, v} (presets.js, tab `data-pt=mine`, a star icon: the user does not want its name there as words). Preset tiles carry `__it` and are dragged as
+  `application/x-vp-preset`. Text and .txt files dropped on the app do nothing: a capture `dragstart` listener lets only
+  `[draggable="true"]` things and text fields through, so anything new to drag needs that attribute.
+  2.0.16 My effects (files `myfx.js` / `myfx.css`, after `visuals`; batch W): the user's own overlay videos, the EFFECTS tab's
+  second part (`.mfx-tabs` BUILT-IN / MY EFFECTS; it wraps `vfxLibPane` and `vfxLibKey`). `S.myEffects` [{id, n, f, x, t, z}] is
+  for all songs and playlists; the videos are in the loop store under the same id, which is also the id of the VJ loop made
+  from one (`loop.over`, group `MY EFFECTS`), and `window.vpLibraryUses` keeps them. Drag type `application/x-vp-overlay`;
+  `mfxPut(id, zone)`: on a slot with a clip it goes in the same column of a layer above (`mfxOver`; a new layer when none is
+  free), never in that clip's place; `visScreen` sets the layer to Screen. `window.vpMyEffects`.
+  A clip dragged onto another in LAYERS changes places with it (each keeps its effects; a playing one keeps playing in its
+  layer); Ctrl / Alt+drag copies over it, and a loop dragged from the library replaces it.
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
@@ -417,6 +437,8 @@ Test launches must not open on the user's primary screen or take focus: `run.mjs
 `tools/break-test/second-screen.cjs` with `electron -r <full path>` (a bare relative path does not load).
 It also passes `--vp-splash-ms=0`, so a test start does not wait out the 7 s splash.
 It also stops message boxes from showing (they are logged to `bt-dialogs.json` in the test profile).
+Tests wait for the page with `ready()` (`bt.mjs`: loaded and started, up to 60 s), never a fixed time after a launch: on this
+laptop a start takes 4 to 14 s.
 Test launches also use their own overlay port (`--vp-overlay-port`, 7391+), never the default 7350, and pass
 `--vp-text-dir` inside the test profile so Lyrics Output's OBS text file never lands in the user's Documents.
 Do not turn on "Allow other computers" in tests: listening on the network makes Windows Firewall ask the user.

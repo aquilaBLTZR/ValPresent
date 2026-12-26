@@ -5,7 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 import { spawn, execFileSync } from 'child_process';
-import { connect, isMain, sleep, rec, saveResults, DIR, REPO } from './bt.mjs';
+import { ready, connect, isMain, sleep, rec, saveResults, DIR, REPO } from './bt.mjs';
 
 const CDP = 9337, OPORT = 7393, PROFILE = path.join(DIR, '.profile-start');
 const exe = path.join(REPO, 'node_modules', 'electron', 'dist', 'electron.exe');
@@ -16,7 +16,7 @@ async function launch() {
     `--vp-text-dir=${path.join(PROFILE, 'text')}`, `--vp-desktop-dir=${path.join(PROFILE, 'fm-desktop')}`, `--vp-project-dir=${path.join(PROFILE, 'fm-project')}`, `--vp-drives-dir=${path.join(PROFILE, 'fm-drives')}`,
     '--vp-control-host=127.0.0.1', '--vp-control-port=7386', `--vp-update-cache=${path.join(PROFILE, 'updater-test')}`, '--vp-broadcast-test', '--vp-broadcast-port=7483'], { stdio: 'ignore' });
   for (let i = 0; i < 60; i++) { try { await fetch(`http://127.0.0.1:${CDP}/json`); break; } catch { await sleep(500); } }
-  await sleep(2500);
+  await ready(CDP); await sleep(500);
   const m = await connect(isMain, CDP);
   await setup(m);
   return m;
@@ -43,7 +43,8 @@ const keepLogs = () => logs.push(...m.logs);
 // Basic Walkthrough starts on top of it (its welcome card, with an unticked "Don't show this when vPresenter opens"); 1.3's starting
 // guide is gone (the walkthrough replaces it)
 {
-  await sleep(800);
+  for (let i = 0; i < 40 && !await m.ev(`!!document.querySelector('#vpWalk .vpw-card h3')`); i++) await sleep(250); // the walkthrough's card
+  await sleep(500);
   const s = await st(m);
   const w = JSON.parse(await m.ev('JSON.stringify(vpWalkthrough.state())'));
   const welcome = await m.ev(`document.querySelector('#vpWalk .vpw-card h3')?.textContent||''`);

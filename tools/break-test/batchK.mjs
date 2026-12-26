@@ -43,10 +43,12 @@ fs.writeFileSync(path.join(DESK,'SA ISANG ARAW LANG.txt'),lyric);
  rec('K2','VPCodec opens in its own window',noPanel&&!!page&&page.desk&&page.host,JSON.stringify(page));
  if(c){const doc=await c.call('DOM.getDocument',{});const q=await c.call('DOM.querySelector',{nodeId:doc.result.root.nodeId,selector:'#file'});
   await c.call('DOM.setFileInputFiles',{nodeId:q.result.nodeId,files:[path.join(DESK,'Test Loop A.mp4'),path.join(DESK,'Loops 2026','Test Loop B.mp4')]});await sleep(300);
+  await ev(`(()=>{let b=document.getElementById('openVPCodec');window.__prog=[];new MutationObserver(()=>{if(b.dataset.vpcProg)__prog.push(b.dataset.vpcProg)}).observe(b,{attributes:true,attributeFilter:['data-vpc-prog']});return 1})()`);
   await c.ev(`document.getElementById('hide').click();1`);
   let prog=new Set(),st=null;for(let i=0;i<120;i++){await sleep(500);st=await ev(`({st:window.vp20CodecState||null,btn:document.getElementById('openVPCodec').dataset.vpcProg||''})`);if(st.btn)prog.add(st.btn);if(st.st&&!st.st.running&&!st.st.queued&&st.st.ready>=2)break}
   const outA=path.join(DESK,'vpcodecs','Test Loop A.vpc'),outB=path.join(DESK,'Loops 2026','vpcodecs','Test Loop B.vpc');
   const magic=f=>fs.existsSync(f)?fs.readFileSync(f).subarray(0,4).toString('latin1'):'';
+  (await ev(`__prog`)).forEach(p=>prog.add(p));
   rec('K3','Closed VPCodec keeps converting (progress on the button)',st?.st?.ready>=2&&prog.size>0,[...prog].slice(0,4).join(' | '));
   rec('K4','Each .vpc lands in a vpcodecs folder next to its video',magic(outA)==='VPC1'&&magic(outB)==='VPC1',magic(outA)+' '+magic(outB));
   await c.ev(`document.getElementById('addAll').click();1`);await sleep(3000);
@@ -62,9 +64,11 @@ const drop=async(sel,files)=>{const r=await ev(`(()=>{let e=document.querySelect
 {let n0=await ev(`S.vjLoops.length`),lit=await drop('.panel.controls',[path.join(DESK,'Test Loop A.mp4')]);
  let r=await ev(`({added:S.vjLoops.length-${n0},last:S.vjLoops.at(-1).name})`);
  rec('K6','A video dropped on the VJ panel becomes a loop (the panel lights up)',lit&&r.added===1&&r.last==='Test Loop A.mp4',JSON.stringify(r));
+ const songs0=await ev(`JSON.stringify(S.songs.map(s=>[s.name,s.lines.length]))`);
  lit=await drop('.panel.sidebar',[path.join(DESK,'SA ISANG ARAW LANG.txt')]);
  r=await ev(`({open:$('#modal').classList.contains('on')||getComputedStyle($('#modal')).display!=='none',text:($('#modal textarea')||{}).value||''})`);
- rec('K7','A .txt dropped on the app opens the lyric editor with its text',r.open&&r.text.includes(lyric.split('\n')[2]),r.text.slice(0,80));
+ r.same=await ev(`JSON.stringify(S.songs.map(s=>[s.name,s.lines.length]))`)===songs0;r.lit=lit;
+ rec('K7','A .txt dragged onto the app is refused (2.0.16): nothing lights up, no editor opens and the songs stay as they were',!r.open&&r.same&&!lit,JSON.stringify(r).slice(0,160));
  await ev(`(()=>{let c=document.querySelector('#modal #cancel');if(c&&c.offsetParent)c.click();return 1})()`);await sleep(400);
  await ev(`vpLayers.setLayout('layers');1`);await sleep(800);n0=await ev(`S.vjLoops.length`);
  const cell=await ev(`(()=>{let c=[...document.querySelectorAll('#vplGrid .vpl-cell.empty')].find(e=>e.dataset.layer==='1');return c?'#vplGrid .vpl-cell[data-layer="1"][data-col="'+c.dataset.col+'"]':null})()`);

@@ -11,6 +11,28 @@ fs.mkdirSync(DIR + '/results', { recursive: true });
 export const PORT = process.env.PORT || 9333;
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 export async function targets(port = PORT) { return (await fetch(`http://127.0.0.1:${port}/json`)).json(); }
+// Waits until the main page is there and has finished starting (a slow start used to run past the tests' fixed waits).
+// fresh: only a page loaded after a reload counts (set window.__btOld before the reload).
+export async function ready(port = PORT, ms = 60000) {
+  const end = Date.now() + ms;
+  while (Date.now() < end) {
+    try {
+      const page = (await targets(port)).find(p => p.type === 'page' && isMain(p.url));
+      if (page) {
+        const ws = new WebSocket(page.webSocketDebuggerUrl);
+        const ok = await new Promise(r => {
+          const t = setTimeout(() => r(false), 4000), done = v => { clearTimeout(t); r(v); };
+          ws.onerror = () => done(false); ws.onclose = () => done(false); ws.onmessage = e => done(JSON.parse(e.data).result?.result?.value === true);
+          ws.onopen = () => ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { returnByValue: true, expression: "document.readyState==='complete'&&!window.__btOld&&typeof vpBooted!=='undefined'&&!!vpBooted&&!!window.vpPlaylistManager&&!!window.vpWalkthrough" } }));
+        });
+        try { ws.close(); } catch {}
+        if (ok) { await sleep(500); return true; }
+      }
+    } catch {}
+    await sleep(250);
+  }
+  throw new Error('vPresenter did not finish starting in ' + ms / 1000 + ' s');
+}
 // port: another DevTools port, e.g. the headless browser that loads the overlay (overlay.mjs).
 export async function connect(match, port = PORT) {
   let page;

@@ -1,3 +1,14 @@
+## What's new in vPresenter 2.0.16
+
+- **Medleys: drag a preset onto a lyric**: drag any text or animation preset from the Presets onto a line in the Lyrics panel, the way you drag a VJ loop. The song uses it from that lyric on, until the next lyric that has its own. The line shows a small mark: click its × to take it off, or press Ctrl+Z. Each part changes together with its first line, on every output
+- While a part with its own preset is live, a change in Lyrics Settings belongs to that part only
+- **My Presets**: a new tab in Presets (the star). **SAVE TEXT** and **SAVE ANIMATION** keep the look you made under a name, and you can use it in any song or drag it onto a lyric. For text you can also save the size and position. Right-click a preset to rename it, update it to what is in use now, or delete it
+- **My effects**: your own overlay videos (light leaks, particles, flashes, anything on black), kept in a library of their own: file manager, EFFECTS tab, **MY EFFECTS**. Add them with **+ ADD VIDEO**, drop them there, or right-click a video in the file manager. Drag one onto a clip in VJ LAYERS and it goes on the layer above it, with the black see-through. Your clip stays where it is. They are there in every song and playlist
+- **VJ LAYERS: clips change places**: drag a clip onto another and the two swap, each with its effects. Before, the clip that was there was lost. Ctrl+drag still copies a clip over the one in the slot
+- **30 new animation presets** (80 in all) with Tracking In / Out and Wave, at the end of the animation tab
+- **Fix**: with Zoom In or Zoom Out, the line no longer jumps to a slightly different size just before it goes out
+- **Removed**: dropping text or a .txt file on vPresenter. Highlighted text can no longer be dragged by accident either. To bring in lyrics, use **IMPORT .TXT** in the song editor, or double-click a .txt in the file manager
+
 ## What's new in vPresenter 2.0.15
 
 - **New lyric animation: Tracking In / Tracking Out**: the letters close in to their places, or spread out from them. Both are in TRANSITION-IN and in TRANSITION-OUT, so a line can come in from spread letters and leave by spreading again. They work with Line, Word and Letter reveal

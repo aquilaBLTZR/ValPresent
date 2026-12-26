@@ -18,8 +18,9 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   click a playlist to open it, right-click to save it as one `.vplibrary` file or delete it, double-click its name to rename it.
 - **Lyrics** — show, hide and step through lines live; List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
 - **Styling** — 13 fonts, outline, shadow, gradient, colours, size and position; separate entrance, movement and exit animations with their own speeds,
-  previewed on a letter while hovered. 50 style presets and 50 animation presets (speed set separately), in their own
-  Presets column next to Lyrics Settings on a wide window (inside Lyrics Settings on a narrow one).
+  previewed on a letter while hovered. 100 style presets and 80 animation presets (speed set separately), plus your own in My Presets (the star), in their own
+  Presets column next to Lyrics Settings on a wide window (inside Lyrics Settings on a narrow one). Drag a preset onto a
+  lyric to use it from that lyric on (medleys).
 - **VJ loops** — up to 50 loops per song (MP4, MOV, `.vpc`) up to 1 GB each, built-in VPCodec converter (its own window that keeps converting when closed;
   files go to a `vpcodecs` folder next to each video, with ADD TO VJ LOOPS), Fade / Cut / Fade-to-black transitions,
   loops assigned to lyric lines, multi-select, drag to reorder, and a visual size/position editor.
@@ -32,7 +33,8 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   Scanlines, Trails, Strobe, Pulse and more). Drag one onto a clip (or right-click a clip > Add effect…); its settings show
   in Effects Settings under the layers and stay with that clip when it is moved or copied. The FX mark on a clip switches
   its effects off and on. Flash, Blackout and Strobe
-  cover the VJ picture (keys and MIDI; under the lyrics).
+  cover the VJ picture (keys and MIDI; under the lyrics). MY EFFECTS, in the same tab, holds your own overlay videos (light
+  leaks, particles, flashes on black): dragged onto a clip, one goes on a layer above it, blended with Screen.
 - **Output** — Project Output window, VJ Loop Output (the loop only, no lyrics), Chroma Output (lyrics on a flat key colour, with
   Subtitle Mode in its colour square), Lyrics Output for OBS / vMix (transparent browser source in the lyric's own look),
   Subtitle Output (a second browser source, always Arial with a hard drop shadow, plus the vMix data source, a vMix title
@@ -48,8 +50,8 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   (each side has a List and an Icons button) as thumbnails (pictures, videos and .vpc loops show what is in them; Small, Medium and Large icons, Ctrl + mouse wheel)
   or as a list (the default) whose folders open in place (double-click; rest the pointer on a video to see it bigger; back in icons it
   opens the folder you were working in), with Explorer's keys and right-click menu, a selection box
-  (drag over items; several selected files are dragged from anywhere on their rows) and Undo / Redo (Ctrl+Z / Ctrl+Y) for new folder, rename, move, copy and delete. Drag videos, lyrics (.txt),
-  songs and playlists from it, or from Explorer, straight into vPresenter.
+  (drag over items; several selected files are dragged from anywhere on their rows) and Undo / Redo (Ctrl+Z / Ctrl+Y) for new folder, rename, move, copy and delete. Drag videos, songs
+  and playlists from it, or from Explorer, straight into vPresenter.
 - **Wireless Control** — phones, tablets or other computers on the same network control vPresenter from a link (Control
   menu): Full Control, Lyric Control and VJ Loop Control, one device each, all with playlists, songs and a live preview of
   Project Output (video at 30 frames a second over the local network). The page fits the phone's screen, so PREV / NEXT
