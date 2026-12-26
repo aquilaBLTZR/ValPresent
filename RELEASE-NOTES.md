@@ -1,3 +1,10 @@
+## What's new in vPresenter 2.0.19
+
+- **Scrolling mode**: a new button above the output. The current lyric shows in the middle in full color, with the previous one above it and the next one below it, both plain white and faint. When you change lyrics, all three glide together
+- It shows in Project Output, Lyrics Output and Chroma Output, also in a browser, OBS or vMix. Subtitles stay as they were
+- The glide takes the place of the lyric's own animation; its speed follows your Animate In and Animate Out times
+- You can give it a key or a MIDI control, under LYRICS
+
 ## What's new in vPresenter 2.0.18
 
 Wireless Control can do more, on the same Wi-Fi and over Broadcast Link:

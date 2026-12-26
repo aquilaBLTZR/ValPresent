@@ -952,3 +952,7 @@ The test runner now always uses its own throw-away profile (`tools/break-test/.p
 - K: 36 of 38 passed. K10 and K11 (the loop in the browser outputs) failed: a new function in main.cjs hid the one they need. Fixed;
   checked with R3 and a separate run (the loop shows within half a second). K itself was not run again after the fix.
 - Not run for 2.0.18: the other batches, and a real Cloudflare tunnel.
+
+## 2.0.19 (Scrolling mode)
+
+- Released without test runs, as asked: only the code was parsed. To test: the three lines on every output, a glide, a jump, hide / show, looks per part.

@@ -115,6 +115,11 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `lyrics.auto`): the `showLyric` wrapper shows hidden lyrics when the live line changes; while a line is going out the new one waits
   (`want`). A choice of one line (row, phone, First / Last lyric) goes through `vpPickLyric(i)`, which also shows the live line itself;
   opening a song never shows anything.
+  2.0.19 Scrolling mode (files `scroll.js` / `scroll.css`, after `hidden`): `S.scrollMode` (`#scrollModeButton` in a strip of the stage above the
+  output, command `lyrics.scroll`): previous / live / next line in `#vpScroll`, a layer of its own in every window that shows the lyric except
+  subtitles and VJ Loop Output; `#outputText` runs on behind it, hidden by `visibility` only (its opacity and frames drive the outputs).
+  `window.vpScroll.state()` is sent as `vp-scroll` and in every `sync` (`vpScrollMsg`); its lines are `.screen-text`, so whatever writes to all of
+  those must be followed by `redress` (wrappers on `applyStyle` / `applyLyricPosition`).
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
