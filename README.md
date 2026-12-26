@@ -16,7 +16,7 @@ Current version: **2.0.0** (in development on branch `vpresenter-2.0`). Full 1.3
   Square LED playlist stays square while the others keep 16:9.
 - **vPresenter Library** — several playlists; right-click the books icon next to PLAYLIST for the short list: ADD PLAYLIST,
   click a playlist to open it, right-click to save it as one `.vplibrary` file or delete it, double-click its name to rename it.
-- **Lyrics** — show, hide and step through lines live; List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
+- **Lyrics** — show, hide and step through lines live; hidden lyrics stay on your own stage at 30%, and can show by themselves on the next lyric (the icon after HIDE); List or Grid (16:9 stills) view; select, move, copy, paste and undo lines in place.
 - **Styling** — 13 fonts, outline, shadow, gradient, colours, size and position; separate entrance, movement and exit animations with their own speeds,
   previewed on a letter while hovered. 100 style presets and 80 animation presets (speed set separately), plus your own in My Presets (the star), in their own
   Presets column next to Lyrics Settings on a wide window (inside Lyrics Settings on a narrow one). Drag a preset onto a

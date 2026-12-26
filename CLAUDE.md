@@ -108,6 +108,13 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   free), never in that clip's place; `visScreen` sets the layer to Screen. `window.vpMyEffects`.
   A clip dragged onto another in LAYERS changes places with it (each keeps its effects; a playing one keeps playing in its
   layer); Ctrl / Alt+drag copies over it, and a loop dragged from the library replaces it.
+  2.0.17 hidden lyrics (files `hidden.js` / `hidden.css`, after `preview`; batch X): while the lyrics are hidden the operator's stage shows
+  them at 30% in `#vpGhost`, an element of its own in the main window only (`#outputText`, whose opacity and animations drive the
+  outputs, is left alone). Over the preview it is laid out at the output's own size and scaled onto the picture (`vpGhostFit`): keep
+  its rules the same as `.output-mode .screen` / `.screen-text`. Show by itself: `S.autoShow` (`#autoShowButton`, command
+  `lyrics.auto`): the `showLyric` wrapper shows hidden lyrics when the live line changes; while a line is going out the new one waits
+  (`want`). A choice of one line (row, phone, First / Last lyric) goes through `vpPickLyric(i)`, which also shows the live line itself;
+  opening a song never shows anything.
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).

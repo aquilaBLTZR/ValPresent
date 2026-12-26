@@ -360,4 +360,6 @@ const PV=JSON.parse(fs.readFileSync(path.join(DIR,'..','..','package.json'),'utf
 }
 const errs=m.logs.filter(l=>!/Electron Security Warning/.test(l));
 rec('M21','No errors in the control window',!errs.length,errs.join(' | ').slice(0,300));
+/* the stand-in update is forgotten again: its window would open over the presets in a later batch */
+await ev(`(async()=>{await vpDesktop.update.test('reset');document.querySelector('#vpmUpdates')?.classList.remove('open');return vpUpdate.state().state})()`).catch(()=>{});await sleep(300);
 m.close();saveResults('resM.json');process.exit(0);

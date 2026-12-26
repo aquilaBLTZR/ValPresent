@@ -374,6 +374,15 @@ const VPCLoop=(()=>{
  return{is,open,play,thumb,decodeBC1,frame}})();
 </script>
 <script>/* ===== VPresenter - CHANGELOG =====
+   2.0.17
+   - VERSION: 2.0.17 (package.json, VP_VERSION, release tag v2.0.17).
+   - NEW: hidden lyrics stay on the operator's stage at 30% (#vpGhost, main window only), exactly where they will show, also over
+     the live preview of Project Output; position, size and look can be set while they are hidden. No output has it.
+   - NEW: show by itself (S.autoShow, off at first): the icon after SHOW / HIDE. Hidden lyrics show again when another lyric is
+     chosen (keys, click, phone, MIDI), or the hidden live line itself is clicked. Command lyrics.auto, for keys and MIDI.
+   - FIX: changing the output size while Project Output is open changes the shape of the stage at once (it kept the old shape,
+     and Stretch to Fill squashed the picture into it).
+
    2.0.16
    - VERSION: 2.0.16 (package.json, VP_VERSION, release tag v2.0.16). Title, brand, splash, installer and shortcut names
      stay "vPresenter 2.0".
@@ -1135,7 +1144,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='2.0.16';
+const VP_VERSION='2.0.17';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -2304,7 +2313,7 @@ html[data-theme-light="1"] .vpl-fxb.held{outline-color:var(--lt-fill)}
 .vp-confirm button.primary{background:#1d63c9;border-color:#3d84e6;color:#fff}
 .vpl-map{display:inline-flex;align-items:center;gap:4px}
 /* map mode */
-body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f!important;outline-offset:-1.5px;cursor:crosshair!important}
+body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f!important;outline-offset:-1.5px;cursor:crosshair!important}
 body.vp-map-mode .vpl-head:not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f;outline-offset:-1.5px;cursor:crosshair}
 body.vp-map-mode [data-vpk-key]:not(.vpl-head):not(.vpl-col):not(.vpl-cell){position:relative}
 body.vp-map-mode [data-vpk-key]::after{content:attr(data-vpk-key);position:absolute;right:1px;top:1px;z-index:6;padding:1px 3px;border-radius:2px;background:#ffd23f;color:#141414;font:800 8.5px/1.15 Montserrat,system-ui,sans-serif;letter-spacing:0;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}
@@ -2360,7 +2369,7 @@ body.vp-map-mode .vpk-flash[data-vpk-key]::after{animation:vpk-pop .6s ease-out;
 .vpk-mapbar small{opacity:.75}
 /* MAP MODE marks are yellow (the app's own selected / focus borders are blue), so what can be mapped never looks like a
    normal selection; light mode uses a deeper gold that shows on light controls */
-html[data-theme-light="1"] body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline-color:#c98f00!important}
+html[data-theme-light="1"] body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline-color:#c98f00!important}
 html[data-theme-light="1"] .vpk-zone{box-shadow:0 0 0 2px #c98f00,0 0 24px rgba(201,143,0,.3)!important}
 
 /* 2.0 MIDI MAP MODE: the same map mode, MIDI badges in violet */
@@ -2378,9 +2387,19 @@ body.output-connected.vp-proxy-on .vj-still-monitor,body.output-connected.vp-pro
 body.output-connected.vp-proxy-on .stage{padding:var(--vpp-pad,8px) var(--vpp-padx,8px)!important;gap:0!important}
 body.output-connected.vp-proxy-on .screen,body.output-connected.vp-proxy-on.lyric-position-adjusting .screen{flex:none!important;width:var(--vpp-w,auto)!important;height:var(--vpp-h,100%)!important;max-width:100%!important;max-height:100%!important;margin:0;aspect-ratio:auto;border-color:var(--vpp-bc,#393b3e);background:var(--vpp-bg,#05080d)}
 body.vp-proxy-on #vpProxy{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--vpp-bg,#05080d);z-index:60;pointer-events:none}
-body.vp-proxy-on #outputScreen>:not(#vpProxy){visibility:hidden!important}
+body.vp-proxy-on #outputScreen>:not(#vpProxy):not(#vpGhost){visibility:hidden!important}
 /* the covered stage lyric keeps its timing (it drives the transitions) but its letter pieces are not drawn or composited */
 body.vp-proxy-on #outputScreen .lyric-split,body.vp-proxy-on #vpLayers{content-visibility:hidden}
+/* 2.0.17 hidden lyrics: the operator still sees them on the stage at 30% (#vpGhost, only in the main window) */
+#vpGhost{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:inherit;box-sizing:border-box;pointer-events:none;z-index:1;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility 0s linear .2s}
+#vpGhost.on{opacity:.3;visibility:visible;transition:opacity .25s ease}
+#vpGhost .screen-text{will-change:auto}
+/* over the operator's preview: laid out at Project Output's own size and scaled down onto the picture, so the words sit
+   exactly where they will show (the same rules as .output-mode .screen / .screen-text) */
+#vpGhost.px{inset:auto;left:0;top:0;z-index:61;container-type:size;transform-origin:0 0}
+body.output-connected #vpGhost.px .screen-text{font-size:calc(clamp(16px,2.5cqw,max(42px,2.2786cqw)) * var(--lyric-size,1));max-width:calc(100% + var(--lyric-bleed-x)*2);max-height:none;overflow:visible}
+/* show by itself: the icon after SHOW / HIDE */
+.lyrics-visibility #autoShowButton{display:inline-grid;place-items:center;align-self:stretch;min-height:19px;padding:0 5px}
 /* ===== 1.4.2 Chroma Output dialog, subtitle mode, Subtitle Output data sources (vMix, OBS text file) ===== */
 #chromaModal .modal{width:min(460px,calc(100vw - 28px))}
 .vp-chroma-lead{margin:6px 0 10px;font-size:12px;line-height:1.45;opacity:.85}
@@ -3165,6 +3184,7 @@ const VPI={
  folder:'<path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4.2l2 2.2h8.8A1.5 1.5 0 0 1 21 9.7V17.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5Z"/><path d="M12 11v5M9.5 13.5h5"/>',
  trash:'<path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5"/>',
  x:'<path d="M6 6l12 12M18 6 6 18"/>',
+ autoshow:'<path d="M2.2 12S5.8 5.2 12 5.2 21.8 12 21.8 12 18.2 18.8 12 18.8 2.2 12 2.2 12Z"/><path d="M13 7.8 9.6 12.6h4.8L11 16.8"/>',
  play:'<path d="M8 5.5v13l10.5-6.5Z" fill="currentColor"/>',
  layers:'<path d="M12 4 3 8.5l9 4.5 9-4.5Z"/><path d="m3 12.5 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>',
  single:'<rect x="4" y="5" width="16" height="14" rx="1.5"/>',
@@ -3966,7 +3986,7 @@ function vpkLayersOnly(f){return(...a)=>{if(!window.vpLayers?.on()){msg('Turn on
  vpkAdd('lyrics.next',L,'Next lyric','any','ArrowDown',()=>vpkStep(1),true);vpkAdd('lyrics.prev',L,'Previous lyric','any','ArrowUp',()=>vpkStep(-1),true);
  vpkAdd('lyrics.show',L,'Show lyrics','any','KeyZ',()=>showLyrics());vpkAdd('lyrics.hide',L,'Hide lyrics','any','KeyX',()=>hideLyrics());
  vpkAdd('lyrics.toggle',L,'Show / hide lyrics','any',null,()=>{lyricsVisible&&!lyricsHiding?hideLyrics():showLyrics()});
- vpkAdd('lyrics.first',L,'First lyric','any',null,()=>{let s=vpkSong();if(s?.lines.length)showLyric(0)});vpkAdd('lyrics.last',L,'Last lyric','any',null,()=>{let s=vpkSong();if(s?.lines.length)showLyric(s.lines.length-1)});
+ vpkAdd('lyrics.first',L,'First lyric','any',null,()=>{let s=vpkSong();if(s?.lines.length)(window.vpPickLyric||showLyric)(0)});vpkAdd('lyrics.last',L,'Last lyric','any',null,()=>{let s=vpkSong();if(s?.lines.length)(window.vpPickLyric||showLyric)(s.lines.length-1)});
  vpkAdd('song.new',P,'Add a song','any','Shift+KeyD',()=>beginNewSong());vpkAdd('song.next',P,'Next song in the playlist','any',null,()=>vpkSongStep(1));vpkAdd('song.prev',P,'Previous song in the playlist','any',null,()=>vpkSongStep(-1));
  vpkAdd('help.shortcuts',P,'Keyboard shortcuts','any','Shift+KeyS',()=>vpkOpen());vpkAdd('help.map',P,'Map mode (click a control, press a key)','any',null,()=>vpkMap(true));
  vpkAdd('layout.toggle',P,'Switch to LAYERS (asks; stays on in the playlist)','any','Shift+KeyL',()=>window.vpLayers?.want(window.vpLayers.on()?'single':'layers'));
@@ -4100,9 +4120,9 @@ let vpkArmed=null,vpkTarget='this',vpkMapKind='keys'; /* 'midi': MIDI MAP MODE (
 function vpkCmdFor(el){let t;if((t=el.closest('.vpm-item[data-vpk-cmd]')))return t.dataset.vpkCmd;if((t=el.closest('.vpl-col')))return'layers.column.'+(+t.dataset.col+1);if((t=el.closest('.vpl-cell')))return vpkTarget==='sel'?'layers.sel.clip.'+(+t.dataset.col+1):'layers.L'+(+t.dataset.layer+1)+'.clip.'+(+t.dataset.col+1);
  if((t=el.closest('.vpl-corner .vpl-x')))return'layers.clearAll';if((t=el.closest('.vpl-head'))){let n=+t.dataset.layer+1,a=el.closest('[data-a]')?.dataset.a,base=vpkTarget==='sel'?'layers.sel.':'layers.L'+n+'.';if(a==='clear'||a==='bypass'||a==='solo')return base+a;if(a==='opacity')return vpkMapKind==='midi'?(n<=8?'fader.L'+n+'.opacity':null):base+'opacityUp';return'layers.L'+n+'.select'}
  if((t=el.closest('#loopGroups .loop')))return(window.vpLayers?.on()?'layers.sel.loop.':'vj.loop.')+t.dataset.loop;if((t=el.closest('#transitions [data-t]')))return{FADE:'vj.transition.fade',CUT:'vj.transition.cut',FTB:'vj.transition.ftb'}[t.dataset.t];if((t=el.closest('[data-duration]')))return'vj.duration.'+(+t.dataset.duration+1);
- if(el.closest('#showLyricsButton'))return'lyrics.show';if(el.closest('#hideLyricsButton'))return'lyrics.hide';if(el.closest('#projectOutput'))return'output.project';if(el.closest('#overlayOutput'))return'output.overlay';if(el.closest('#outputSettings'))return'output.settings';if(el.closest('#openShortcuts'))return'help.shortcuts';if(el.closest('#new'))return'song.new';
+ if(el.closest('#showLyricsButton'))return'lyrics.show';if(el.closest('#hideLyricsButton'))return'lyrics.hide';if(el.closest('#autoShowButton'))return'lyrics.auto';if(el.closest('#projectOutput'))return'output.project';if(el.closest('#overlayOutput'))return'output.overlay';if(el.closest('#outputSettings'))return'output.settings';if(el.closest('#openShortcuts'))return'help.shortcuts';if(el.closest('#new'))return'song.new';
  if((t=el.closest('.vp-layout-toggle [data-layout]')))return'layout.'+t.dataset.layout;if((t=el.closest('#lyriclist .lyric')))return null;return null}
-const VPK_MAPPABLE='.vpl-col,.vpl-cell,.vpl-corner .vpl-x,.vpl-head,.vpl-head [data-a],#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout],.vpm-item[data-vpk-cmd]';
+const VPK_MAPPABLE='.vpl-col,.vpl-cell,.vpl-corner .vpl-x,.vpl-head,.vpl-head [data-a],#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout],.vpm-item[data-vpk-cmd]';
 function vpkBadges(){if(!document.body.classList.contains('vp-map-mode')){all('[data-vpk-key]').forEach(x=>{x.removeAttribute('data-vpk-key');x.classList.remove('vpk-armed')});return}
  all(VPK_MAPPABLE).forEach(el=>{let id=vpkCmdFor(el),k=id?(vpkMapKind==='midi'?(window.vpMidiBadge?vpMidiBadge(id):''):window.vpKeyLabel(id)):'';if(k)el.setAttribute('data-vpk-key',k);else el.removeAttribute('data-vpk-key');el.classList.toggle('vpk-armed',!!vpkArmed&&vpkArmed.el===el)})}
 /* the area being mapped glows, the rest of the app dims, and a tag names it; controls the armed one acts on get a gold frame */
@@ -4515,7 +4535,7 @@ vfxKick();
  P.geo=null;P.geom=g=>{if(g&&g.w>0&&g.h>0){P.geo=g;crop()}};
  function crop(){/* stretch (Output Settings / Screen Output): the output fills its window across and down separately; drawn into the stage's box of the canvas shape, the picture has its true shape again */v.style.objectFit=S.outStretch===true&&typeof curRes==='function'&&curRes()?'fill':'';let vw=v.videoWidth,vh=v.videoHeight,g=P.geo||(P.src&&P.src.width>0?{w:P.src.width,h:P.src.height,s:null}:null);if(!vw||!vh||!g){v.style.objectViewBox='';return}
   let s=g.s||(()=>{let sw=Math.min(g.w,g.h*16/9),sh=Math.min(g.h,g.w*9/16);return[(g.w-sw)/2,(g.h-sh)/2,sw,sh]})(),k=Math.min(vw/g.w,vh/g.h),L=(vw-g.w*k)/2+s[0]*k,T=(vh-g.h*k)/2+s[1]*k,W=s[2]*k,H=s[3]*k,f=n=>Math.max(0,n).toFixed(2)+'px';
-  v.style.objectViewBox='inset('+f(T)+' '+f(vw-L-W)+' '+f(vh-T-H)+' '+f(L)+')';P.crop=[L,T,W,H].map(n=>Math.round(n))}
+  v.style.objectViewBox='inset('+f(T)+' '+f(vw-L-W)+' '+f(vh-T-H)+' '+f(L)+')';P.crop=[L,T,W,H].map(n=>Math.round(n));window.vpGhostFit?.()}
  v.addEventListener('resize',crop);v.addEventListener('loadedmetadata',crop);P.cropNow=crop;
  const off=()=>document.body.classList.remove('vp-proxy-on');
  const stop=()=>{clearTimeout(P.timer);P.geo=null;let s=P.stream;P.stream=null;if(s)s.getTracks().forEach(t=>t.stop());v.srcObject=null;off()};
@@ -4538,6 +4558,8 @@ vfxKick();
  function fit(){if(!B.classList.contains('vp-proxy-on')||!stg)return;let a=getComputedStyle(stg),aw=stg.clientWidth-parseFloat(a.paddingLeft)-parseFloat(a.paddingRight),ah=stg.clientHeight-parseFloat(a.paddingTop)-parseFloat(a.paddingBottom);if(!(aw>0&&ah>0))return;/* the closed-output rules: a fixed resolution fits its shape (fit-w / fit-h); "auto" is full height, 16:9 wide at most */
   let r=typeof curRes==='function'?curRes():null,w,h;if(r&&r.w>0&&r.h>0){let k=Math.min(aw/r.w,ah/r.h);w=r.w*k;h=r.h*k}else{h=ah;w=Math.min(aw,ah*16/9)}
   scr.style.setProperty('--vpp-w',w.toFixed(3)+'px');scr.style.setProperty('--vpp-h',h.toFixed(3)+'px')}
+ /* 2.0.17: another output size while the output is open changes the stage's shape at once (it kept the old one, and Stretch to Fill squashed the picture into it) */
+ let aos=window.applyOutputSettings;if(typeof aos==='function')window.applyOutputSettings=function(){let r=aos.apply(this,arguments);fit();crop();return r};
  P.fit=fit;look();if(stg&&window.ResizeObserver)new ResizeObserver(()=>{look();fit()}).observe(stg);addEventListener('resize',fit);
  new MutationObserver(()=>{look();fit()}).observe(B,{attributes:true,attributeFilter:['class']});
  function sync(){let on=!!outputConnected;if(on===P.want)return;P.want=on;P.tries=0;if(on)start();else stop()}
@@ -4546,6 +4568,50 @@ vfxKick();
  let rvm=window.renderVJStillMonitor;if(typeof rvm==='function'){window.renderVJStillMonitor=function(){if(document.body.classList.contains('vp-proxy-on')){P.monitorStale=true;return}return rvm.apply(this,arguments)};
   new MutationObserver(()=>{if(P.monitorStale&&!document.body.classList.contains('vp-proxy-on')){P.monitorStale=false;try{renderVJStillMonitor()}catch(e){}}}).observe(document.body,{attributes:true,attributeFilter:['class']})}
  P.start=start;P.stop=stop})();
+/* ===== 2.0.17 Hidden lyrics =====
+   1. While the lyrics are hidden, the operator's stage shows the live lyric at 30% (#vpGhost), so its place, size and look
+      can be set before it shows. It is an element of its own in the main window: the lyric itself (#outputText), whose
+      opacity and animations drive the outputs, is left alone, and no output has it. With the operator's preview on (the
+      stage shows Project Output) it is laid out at the output's own size and scaled onto the picture (vpGhostFit).
+   2. Show by itself (S.autoShow, the icon after SHOW / HIDE, command lyrics.auto): hidden lyrics show again when another
+      lyric is chosen. While a line is still going out, the new one waits for it (`want`). Choosing the live line itself
+      (its row, the phone, First / Last lyric: vpPickLyric) shows it too; opening a song does not. */
+(function(){
+ if(!VP141.ui)return;const scr=$('#outputScreen'),out=$('#outputText'),body=document.body;if(!scr||!out)return;
+ const box=document.createElement('div'),txt=document.createElement('div');box.id='vpGhost';box.setAttribute('aria-hidden','true');
+ txt.className='screen-text';txt.innerHTML='<span class="lyric-face"></span>';box.append(txt);out.after(box);
+ function paint(){let on=!!song()&&(!lyricsVisible||lyricsHiding);
+  if(on){let t=out.querySelector('.lyric-face')?.textContent||'';if(txt.dataset.lyric!==t)setLyricText(txt,t);if(!box.classList.contains('on'))fit()}
+  box.classList.toggle('on',on)}
+ function fit(){let P=window.vpProxy;if(!body.classList.contains('vp-proxy-on')||!P){if(box.classList.contains('px')){box.classList.remove('px');box.removeAttribute('style')}return}
+  let r=curRes(),g=P.geo,W=1920,H=1080,pad=38.4,cw=scr.clientWidth,ch=scr.clientHeight;
+  if(r){W=r.w;H=r.h;pad=r.w*.02}else if(g&&g.s){W=g.s[2];H=g.s[3];pad=g.w*.02}
+  if(!(W>0&&H>0&&cw>0&&ch>0))return;let sx=cw/W,sy=ch/H;if(!(r&&S.outStretch===true))sx=sy=Math.min(sx,sy);
+  box.classList.add('px');Object.assign(box.style,{width:W+'px',height:H+'px',padding:pad+'px',transform:'translate('+((cw-W*sx)/2).toFixed(2)+'px,'+((ch-H*sy)/2).toFixed(2)+'px) scale('+sx.toFixed(5)+','+sy.toFixed(5)+')'})}
+ window.vpGhostFit=fit;new ResizeObserver(fit).observe(scr);new MutationObserver(fit).observe(body,{attributes:true,attributeFilter:['class']});
+ const wrap=(name,f)=>{let o=window[name];window[name]=function(){return f.call(this,o,arguments)}};
+ wrap('renderScreens',function(o,a){let r=o.apply(this,a);paint();return r});
+
+ let want=false;
+ wrap('renderLyricsVisibility',function(o,a){let r=o.apply(this,a);
+  if(want&&!lyricsHiding){want=false;if(!lyricsVisible&&S.autoShow&&song())showLyrics()}
+  paint();return r});
+ wrap('cancelLyricMotion',function(o,a){want=false;return o.apply(this,a)});
+ wrap('hideLyrics',function(o,a){want=false;return o.apply(this,a)});$('#hideLyricsButton').onclick=()=>hideLyrics();
+ wrap('showLyric',function(o,a){let hidden=!lyricsVisible&&!lyricsHiding,was=S.live,r=o.apply(this,a);
+  if(S.autoShow&&S.live!==was){if(lyricsHiding)want=true;else if(hidden&&!lyricsVisible)showLyrics()}
+  return r});
+ window.vpPickLyric=i=>{if(S.autoShow&&song()?.lines.length&&i===S.live&&pendingLyric===null&&(!lyricsVisible||lyricsHiding))showLyrics();else showLyric(i)};
+ $('#lyriclist').addEventListener('click',e=>{if(e.shiftKey||e.ctrlKey||e.metaKey||e.altKey||e.target.closest('.lyric-loop-badge i,.lyric-look i'))return;
+  let t=e.target.closest('.lyric');if(t&&Number(t.dataset.line)===S.live)vpPickLyric(S.live)},true);
+
+ const b=document.createElement('button');b.type='button';b.id='autoShowButton';b.innerHTML=vpIcon('autoshow',14);b.setAttribute('aria-label','Show by itself');$('#hideLyricsButton').after(b);
+ function mark(){let on=!!S.autoShow;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));b.title='Show by itself: '+(on?'ON. Hidden lyrics show again when you go to another lyric.':'OFF. Turn on to show hidden lyrics again when you go to another lyric.')}
+ function set(v){v=!!v;if(!!S.autoShow===v)return;S.autoShow=v;if(!v)want=false;mark();save();msg(v?'Hidden lyrics show again on the next lyric':'Hidden lyrics stay hidden until SHOW')}
+ b.onclick=()=>set(!S.autoShow);
+ vpkAdd('lyrics.auto','LYRICS','Show by itself on a new lyric (on / off)','any',null,()=>set(!S.autoShow));VPK_BY['lyrics.auto'].get=()=>!!S.autoShow;VPK_BY['lyrics.auto'].set=set;
+ if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
+ mark();applyStyle();fit();paint()})();
 /* ===== .vpc playback off the main thread =====
    The control window and Project Output share one renderer main thread, so the 1.3.16 .vpc player (a requestAnimationFrame
    loop that read, inflated and drew each frame on that thread) stuttered whenever the operator's window was busy, e.g. on
@@ -5024,7 +5090,7 @@ function vpcCommand(c){if(!c||!vpBooted)return;let a=c.action,run=id=>{try{VPK_B
  const layers=S.vjLayout==='layers';
  if(a==='song'){let b=document.querySelector('#songs .song[data-song-index="'+c.index+'"]');if(b)b.click()}
  else if(a==='playlist'){if(c.id&&c.id!==S.playlistId)window.vpLibrary?.switchTo(c.id)}
- else if(a==='lyric'){let s=song();if(s&&c.index>=0&&c.index<s.lines.length)showLyric(c.index)}
+ else if(a==='lyric'){let s=song();if(s&&c.index>=0&&c.index<s.lines.length)(window.vpPickLyric||showLyric)(c.index)}
  else if(a==='next')run('lyrics.next');else if(a==='prev')run('lyrics.prev');
  else if(a==='show')showLyrics();else if(a==='hide')hideLyrics();
  else if(a==='loop'){if(!layers&&c.index>=1&&c.index<=S.vjLoops.length)changeVJLoop(c.index)}
@@ -6781,7 +6847,7 @@ function wkBasic(){const ex=wkExample();return[
  /* live */
  {when:hasSong,t:'.panel.songlines',also:'.stage',title:'Go live',text:'Click a slide to put it on the screen. The stage shows what the audience sees.',act:'Click a slide.',enter:hitLyric,done:wentLive},
  {when:hasSong,t:'.panel.songlines',title:'Next line',text:'The arrow keys work from anywhere, except while you type.',act:()=>'Press '+wkK('lyrics.next','↓')+'. '+wkK('lyrics.prev','↑')+' goes back.',enter:c=>{c.l=S.live},done:c=>S.live!==c.l},
- {t:'.lyrics-visibility',title:'Hide and show',text:'Hide the words between songs; the loop keeps playing.',act:()=>'Press '+wkK('lyrics.hide','X')+', then '+wkK('lyrics.show','Z')+'.',...hideShow,at:'left'},
+ {t:'.lyrics-visibility',title:'Hide and show',text:'Hide the words between songs; the loop keeps playing. Your own stage still shows them faintly.',act:()=>'Press '+wkK('lyrics.hide','X')+', then '+wkK('lyrics.show','Z')+'.',...hideShow,at:'left'},
  {t:'#lyricPresets',title:'Pick a look',text:'One click restyles the lyric.',act:'Click a preset.',enter:c=>wkOn(c,'#lyricPresets','click',e=>{if(e.target.closest('.vp-pre-tile'))c.hit=true}),done:c=>!!c.hit},
  /* save */
  {when:hasSong,t:()=>curSong()||'#songs',also:'#songMenu',away:'#songMenu',title:'Save the song',text:'A <b>.vpsong</b> file keeps the lyrics, the look and the loops together.',act:'Right-click the song, then click <b>Save song</b>.',enter:c=>{c.n=wkCalls.song},done:c=>wkCalls.song>c.n},
@@ -6813,7 +6879,7 @@ function wkFull(){const ex=wkExample(),P='Playlists',G='Songs',D='Slides',L='The
  {ch:D,when:hasSong,t:['#lyrTools','.panel.songlines'],title:'Select slides',text:()=>'Shift+click or Ctrl+click selects without going live; '+wkKeys('Ctrl+A')+' selects all. Copy, cut, paste or duplicate them here or with '+wkKeys('Ctrl+C Ctrl+X Ctrl+V Ctrl+D')+'; '+wkKeys('Ctrl+Z')+' undoes.',
   act:'Shift+click two slides.',done:()=>typeof lyrSel!=='undefined'&&lyrSel&&lyrSel.size>1,at:'left'},
  {ch:D,t:'#lyricViewToggle',title:'List or grid',text:'LIST shows lines of text; GRID shows small frames with each slide’s loop behind it.',act:'Switch to the other view.',enter:c=>{c.v=S.lyricView},done:c=>S.lyricView!==c.v,at:'left'},
- {ch:D,t:'.lyrics-visibility',title:'Hide and show',text:'The label says ON OUTPUT, HIDDEN, or WAIT during a transition.',act:'Click <b>HIDE</b>, then <b>SHOW</b>.',...hideShow,at:'left'},
+ {ch:D,t:'.lyrics-visibility',title:'Hide and show',text:'The label says ON OUTPUT, HIDDEN, or WAIT during a transition. Hidden words stay on your own stage at 30%, so you can still place them. The <b>eye</b> icon shows them again by itself when you go to another lyric.',act:'Click <b>HIDE</b>, then <b>SHOW</b>.',...hideShow,at:'left'},
  {ch:D,t:'.stage',title:'The stage',text:()=>'Exactly what the output shows.'+(wkShown(wq('#vjStillMonitor'))?' Beside it: every VJ loop at a glance.':'')+' While Project Output is open, it shows the real output window.',at:'below'},
  {ch:D,t:'.panel.songlines',wide:1,title:'Keys for the service',text:()=>{let r=[['lyrics.next','Next slide','↓'],['lyrics.prev','Previous slide','↑'],['lyrics.show','Show the lyric','Z'],['lyrics.hide','Hide the lyric','X'],['lyrics.first','First slide'],['lyrics.last','Last slide'],['vj.transition.fade','Loop transition FADE / CUT / F-T-B','Q'],['output.project','Project Output','Shift+F'],['layout.toggle','SINGLE / LAYERS','Shift+L'],['playlist.manager','Playlist Manager','Shift+P']].filter(x=>wkK(x[0],x[2]));
   return 'Change any of them in Settings › Keyboard Settings'+pk('help.shortcuts','Shift+S')+'.<ul>'+r.map(x=>'<li><span>'+(x[0]==='vj.transition.fade'?wkK('vj.transition.fade','Q')+' '+wkK('vj.transition.cut','W')+' '+wkK('vj.transition.ftb','E'):wkK(x[0],x[2]))+'</span><span>'+x[1]+'</span></li>').join('')+'</ul>'},at:'left'},

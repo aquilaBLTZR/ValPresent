@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.17
+
+- **Hidden lyrics stay visible to you**: when you hide the lyrics, your own stage still shows them at 30%, exactly where they will come back. You can set the position, size, font and colors before showing them. Nothing shows on Project Output, Lyrics Output, Subtitle Output or Chroma Output
+- **Show by itself**: a new icon next to SHOW and HIDE. Turn it on and hidden lyrics come back when you go to another lyric, with the keys, a click, a phone or a MIDI controller. Clicking the hidden lyric itself shows it too. Opening another song keeps the lyrics hidden until you choose a line. You can also give it a key or a MIDI pad (Keyboard Settings, LYRICS). It is off at first
+- **Fix**: changing the output size while Project Output is open now changes the shape of your stage right away. Before, it kept the old shape, and Stretch to Fill looked squashed there
+
 ## What's new in vPresenter 2.0.16
 
 - **Medleys: drag a preset onto a lyric**: drag any text or animation preset from the Presets onto a line in the Lyrics panel, the way you drag a VJ loop. The song uses it from that lyric on, until the next lyric that has its own. The line shows a small mark: click its × to take it off, or press Ctrl+Z. Each part changes together with its first line, on every output

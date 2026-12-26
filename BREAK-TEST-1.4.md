@@ -648,6 +648,20 @@ Test helper fix found in this round: `overlay.mjs`'s `stop()` killed only the fi
 another one, so the headless browsers of batches J, K and L stayed open and their pages stayed connected (J27 and L22 then
 saw connected pages that were closed, and L21 ran slower). `stop()` now also ends the headless Edge that owns its DevTools port.
 
+## 2.0.17 (X1-X7: hidden lyrics at 30% on the stage, show by itself)
+
+- Batch X, 7 of 7. X1: with Project Output closed, the hidden lyric stays on the stage at 30%, exactly in its place, and
+  follows position, size and look. X2: over the live preview it lies within 0.4% of where the output shows the line, for auto,
+  Full HD, square and square stretched. X3: Project Output, Lyrics Output and Subtitle Output show nothing. X4: with the icon on,
+  the next lyric (key or click) shows on every output with its own animation. X5: fast keys while the old line is going out. X6:
+  the live line itself, Ctrl + click, the last line, another song. X7: command, MAP MODE, phone, restart.
+- Found on the way: with Project Output open, another output size left the stage in its old shape until it was resized, so
+  Stretch to Fill looked squashed there. Fixed (`applyOutputSettings` in the preview code), checked in X2.
+- Passing on this code: A 17, C 19, G 10, H 24, M 22, T 5, V 7, W 13, X 7. The rest of the round was stopped to release: J was
+  cut short (J9 and J10 failed only because W had run before it and left its playlists, which J expects not to be there; run J
+  before W), and I, K, L, N, O, P were not run to the end for 2.0.17. Not run: B, D, F, Q, R, S, U.
+- Batch M now forgets its stand-in update at the end: its "ready" window opened over the presets in a later batch (W5).
+
 ## 2.0.16 (W1-W13: zoom fix, no text drops, My Presets, a look per part of a song, clips changing places, My effects)
 
 - Batch W, 13 of 13. W1: Zoom In and Zoom Out, measured on every frame: the size changes as fast while the line leaves
