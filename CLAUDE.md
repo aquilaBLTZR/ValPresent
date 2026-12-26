@@ -18,6 +18,9 @@
   `proEng` / `carry` keep another song's clips playing when the song changes. T-Bar: message `vp-tbar`.
 - `feeds.js`: `S.feeds`; the main window opens each source once, other windows take the stream from `window.opener` / `parent` `.vpFeeds`.
   Shell: `electron/feeds.cjs`, NDI in `electron/ndi-worker.cjs` (koffi + the installed NDI runtime; `koffi.view` does not work in Electron).
+  NDI (1.0.2): the worker starts with the app when a feed uses it; one finder knows every typed IP (`look`), receivers open by address and are
+  opened again when not connected; `ndiConfigDir` sets plain TCP (UDP does not come back across networks: listed, connected, no picture);
+  each receiver holds a libuv thread while it waits (`UV_THREADPOOL_SIZE` 64 in feeds.cjs); frames go over the port to a Web Worker (`NDW` in feeds.js), never the main thread. `vpFeeds.count(id)` counts them.
   Chromium cannot leave the mouse pointer out of a capture. `transform.js`: handles and keys on the Preview (`window.proKey` comes first).
 
 Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry).

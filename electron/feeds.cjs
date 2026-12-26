@@ -1,7 +1,22 @@
 // vPresenter Pro: Feed Layers. Screens and windows to capture (desktopCapturer; the page then calls getDisplayMedia, which gets
 // the source chosen here) and NDI (electron/ndi-worker.cjs, a process of its own).
-const { ipcMain, desktopCapturer, session, utilityProcess, MessageChannelMain } = require("electron");
-const path = require("node:path");
+const { app, ipcMain, desktopCapturer, session, utilityProcess, MessageChannelMain } = require("electron");
+const path = require("node:path"), fs = require("node:fs");
+// NDI's own settings for Pro's receiver: this computer's (groups, discovery server…, from NDI Access Manager), but the picture comes
+// over one plain TCP connection. NDI's other ways send it back over UDP, which does not get through between two networks, a phone's
+// or a laptop's hotspot, or many firewalls: the source is then listed and connects, and no picture ever comes.
+function ndiConfigDir() {
+  const dir = path.join(app.getPath("userData"), "ndi"), name = "ndi-config.v1.json";
+  let c = {};
+  for (const d of [process.env.NDI_CONFIG_DIR, path.join(process.env.ProgramData || "C:\\ProgramData", "NDI")]) {
+    if (d) try { c = JSON.parse(fs.readFileSync(path.join(d, name), "utf8").replace(/^\uFEFF/, "")); break; } catch {}
+  }
+  const n = c && typeof c === "object" && c.ndi && typeof c.ndi === "object" ? c.ndi : {};
+  for (const k of ["rudp", "unicast", "multicast", "tcp"]) n[k] = { ...n[k], recv: { ...(n[k] && n[k].recv), enable: false } };
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, name), JSON.stringify({ ...c, ndi: n }));
+  return dir;
+}
 function createFeeds({ getMainWindow, isMainSender }) {
   let next = null, worker = null, seq = 0;
   const asks = new Map();
@@ -31,7 +46,9 @@ function createFeeds({ getMainWindow, isMainSender }) {
   });
   function ask(msg, ports) {
     if (!worker) {
-      worker = utilityProcess.fork(path.join(__dirname, "ndi-worker.cjs"), [], { serviceName: "vPresenter Pro NDI" });
+      const env = { ...process.env, UV_THREADPOOL_SIZE: "64" }; // each receiver holds a thread while it waits for a frame: with the usual 4, a few feeds starve each other
+      try { env.NDI_CONFIG_DIR = ndiConfigDir(); } catch (e) { console.error("NDI settings", e); }
+      worker = utilityProcess.fork(path.join(__dirname, "ndi-worker.cjs"), [], { serviceName: "vPresenter Pro NDI", env });
       worker.on("message", m => { const f = asks.get(m.ask); asks.delete(m.ask); if (f) f(m); });
       worker.on("exit", () => { worker = null; for (const f of asks.values()) f({ ok: false, error: "NDI stopped" }); asks.clear(); });
     }
