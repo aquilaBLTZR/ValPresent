@@ -1,7 +1,7 @@
 {
-  "name": "vpresenter",
-  "version": "2.0.17",
-  "description": "vPresenter desktop presentation and VJ application",
+  "name": "vpresenter-pro",
+  "version": "1.0.0",
+  "description": "vPresenter Pro, standalone VJ software",
   "main": "electron/main.cjs",
   "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases/latest",
   "author": "ValPresent",
@@ -16,10 +16,10 @@
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "com.valpresent.desktop",
-    "productName": "vPresenter 2.0",
+    "appId": "com.valpresent.vpresenterpro",
+    "productName": "vPresenter Pro 1",
     "directories": {
-      "output": "dist"
+      "output": "dist/pro"
     },
     "files": [
       "index.html",
@@ -61,19 +61,18 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "vPresenter 2.0",
-      "artifactName": "vPresenter-Setup-${version}.${ext}"
+      "shortcutName": "vPresenter Pro 1",
+      "artifactName": "vPresenter-Pro-1-Setup.${ext}"
     },
     "icon": "assets/icon.ico",
-    "publish": [
-      {
-        "provider": "github",
-        "owner": "aquilaBLTZR",
-        "repo": "ValPresent"
-      }
+    "publish": null,
+    "asarUnpack": [
+      "node_modules/koffi/**",
+      "node_modules/@koromix/**"
     ]
   },
   "dependencies": {
-    "electron-updater": "^6.8.11"
+    "electron-updater": "^6.8.11",
+    "koffi": "^3.5.1"
   }
 }

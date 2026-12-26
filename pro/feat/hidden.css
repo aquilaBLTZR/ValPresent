@@ -1,0 +1,10 @@
+/* 2.0.17 hidden lyrics: the operator still sees them on the stage at 30% (#vpGhost, only in the main window) */
+#vpGhost{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:inherit;box-sizing:border-box;pointer-events:none;z-index:1;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility 0s linear .2s}
+#vpGhost.on{opacity:.3;visibility:visible;transition:opacity .25s ease}
+#vpGhost .screen-text{will-change:auto}
+/* over the operator's preview: laid out at Project Output's own size and scaled down onto the picture, so the words sit
+   exactly where they will show (the same rules as .output-mode .screen / .screen-text) */
+#vpGhost.px{inset:auto;left:0;top:0;z-index:61;container-type:size;transform-origin:0 0}
+body.output-connected #vpGhost.px .screen-text{font-size:calc(clamp(16px,2.5cqw,max(42px,2.2786cqw)) * var(--lyric-size,1));max-width:calc(100% + var(--lyric-bleed-x)*2);max-height:none;overflow:visible}
+/* show by itself: the icon after SHOW / HIDE */
+.lyrics-visibility #autoShowButton{display:inline-grid;place-items:center;align-self:stretch;min-height:19px;padding:0 5px}

@@ -1,0 +1,42 @@
+/* ===== 1.4.2 Chroma Output dialog, subtitle mode, Subtitle Output data sources (vMix, OBS text file) ===== */
+#chromaModal .modal{width:min(460px,calc(100vw - 28px))}
+.vp-chroma-lead{margin:6px 0 10px;font-size:12px;line-height:1.45;opacity:.85}
+#chromaModal .preset-colors{display:flex;align-items:center;gap:8px;margin:6px 0}
+#chromaModal .preset-colors [data-chroma]{width:34px;height:26px;border-radius:5px;border:2px solid transparent;box-shadow:0 0 0 1px rgba(0,0,0,.4);cursor:pointer;padding:0}
+#chromaModal .preset-colors [data-chroma].on{border-color:#fff;box-shadow:0 0 0 2px var(--k174,#58a7ff)}
+#chromaModal .preset-colors span{font-size:11px;letter-spacing:.08em;opacity:.75}
+.vp-chroma-now{margin-left:auto;width:60px;height:26px;border-radius:5px;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+#chromaModal .chroma-custom-row{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:11px;letter-spacing:.08em}
+#chromaModal .chroma-custom-row input[type=color]{width:40px;height:28px;padding:0;border:0;background:none}
+#chromaModal .chroma-custom-row .hex-input{width:90px}
+.vp-sub-row{display:flex;align-items:flex-start;gap:8px;margin:10px 0;padding:8px 10px;border-radius:7px;background:var(--k25,#1a2b3e);font-size:12px;line-height:1.4;cursor:pointer}
+.vp-sub-row input{margin-top:2px;flex:none}
+.vp-sub-row b{letter-spacing:.06em;margin-right:4px}
+.vp-sub-mirror span{color:var(--muted,#9fb0c3)}
+.vp-sub-mirror b{color:var(--text,#fff)}
+.vp-chroma-foot{display:flex;justify-content:flex-end;margin-top:12px}
+.vp-lyr-data{margin-top:12px;padding-top:4px;border-top:1px solid var(--k181,#2c4560)}
+.vp-lyr-data h4{margin:12px 0 4px;font-size:11px;letter-spacing:.1em;color:var(--k174,#58a7ff)}
+.vp-lyr-data p{font-size:12px}
+.vp-lyr-data code{font-size:11px;padding:1px 4px;border-radius:3px;background:rgba(255,255,255,.08)}
+.vp-lyr-data .ov-url-row{display:flex;align-items:center;gap:6px;margin:5px 0}
+.vp-lyr-data .ov-url-row input{flex:1 1 auto;min-width:0}
+.vp-lyr-k{flex:0 0 42px;font:700 10px system-ui,sans-serif;letter-spacing:.08em;opacity:.75}
+.vp-lyr-dl{margin-right:6px}
+.vp-lyr-err{color:#ff7a7a}
+html[data-theme-light="1"] .vp-sub-row{background:var(--lt-card);border:1.5px solid var(--lt-line-soft)}
+html[data-theme-light="1"] .vp-lyr-data{border-top-color:var(--lt-line-soft)}
+html[data-theme-light="1"] .vp-lyr-data h4{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vp-lyr-data code{background:var(--lt-card)}
+/* 1.4.2 trimmed Lyrics Output: short headings instead of how-to text */
+#overlayModal .vp-lyr-h{margin:14px 0 4px;font-size:11px;letter-spacing:.1em;color:var(--k174,#58a7ff)}
+html[data-theme-light="1"] #overlayModal .vp-lyr-h{color:var(--lt-acc-text)}
+.vp-lyr-title{margin:8px 0 2px}
+/* 1.4.2 Subtitle Output dialog: the same look as the Lyrics Output dialog */
+#subtitleModal .modal,#vp20WebModal .modal{width:min(560px,calc(100vw - 28px));max-height:calc(100vh - 40px);overflow:auto}
+#subtitleModal p,#vp20WebModal p{margin:10px 0;font-size:12px;line-height:1.45;color:var(--k162)}
+#subtitleModal .ov-off,#vp20WebModal .ov-off{display:none}
+#subtitleModal .vp-lyr-h,#vp20WebModal .vp-lyr-h{margin:14px 0 4px;font-size:11px;letter-spacing:.1em;color:var(--k174,#58a7ff)}
+html[data-theme-light="1"] #subtitleModal .vp-lyr-h,html[data-theme-light="1"] #vp20WebModal .vp-lyr-h{color:var(--lt-acc-text)}
+/* 1.4.2 VJ Loop Output: Project Output without the lyrics */
+body.vj-only-output #outputScreen .screen-text{visibility:hidden!important;opacity:0!important}

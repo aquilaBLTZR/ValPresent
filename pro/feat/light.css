@@ -1,0 +1,37 @@
+/* ===== 1.4.1 light mode: clear layers (page < card < panel < controls), 1.5-2px borders, darker captions, a strong selected state ===== */
+html[data-theme-light="1"] body,html[data-theme-light="1"] .app{background:var(--lt-page)!important}
+html[data-theme-light="1"] .app-header{background:var(--lt-panel)!important;border:1.5px solid var(--lt-line-soft)!important;border-radius:4px;box-shadow:0 1px 3px rgba(20,30,45,.12)!important}
+html[data-theme-light="1"] .panel{background:var(--lt-panel)!important;border:1.5px solid var(--lt-line-soft)!important;box-shadow:0 1px 4px rgba(20,30,45,.13)!important}
+html[data-theme-light="1"] :is(.setting,.loop-group,.duration-card,.color-control,.vp-dlg .vp-sec,.lyrics-header .view-toggle){background:var(--lt-card)!important;border:1.5px solid var(--lt-line-soft)!important}
+html[data-theme-light="1"] .stage{background:var(--lt-card)!important;border:1.5px solid var(--lt-line-soft)!important}
+/* 2.0.2: buttons are filled (the accent, blue in the default light mode) with white text, for contrast; the playlist's
+   songs and the lyric lines stay white rows */
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(.vpl-x):not(.vpl-b):not(.vpl-s):not(.vpl-col):not(.vfx-hbtn):not(.song):not(.lyric):not(.vpm-danger):not(.danger){background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important;box-shadow:0 1px 1px rgba(20,30,45,.18)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.song,.lyric):not(.swatch):not(.loop):not(.vp-cell){background:var(--lt-btn)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important;box-shadow:0 1px 0 rgba(20,30,45,.06)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(.vpl-x):not(.vpl-b):not(.vpl-s):not(.vpl-col):not(.vfx-hbtn):not(.song):not(.lyric):not(.vpm-danger):not(.danger):not(:disabled):hover{background:var(--lt-fill-hover)!important;border-color:var(--lt-fill-line)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.song,.lyric):not(.swatch):not(.loop):not(.vp-cell):hover{background:var(--lt-hover)!important;border-color:var(--lt-acc)!important}
+/* on / selected: a deep navy with a white inner ring, so it stands out among the blue buttons */
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(button,.choice,.toggle,.pill,.duration-pick,.loop-import,.action,.add,.chroma-font-button):not(.swatch):not(.loop):not(.vj-multiview-tile):not(.vp-cell):not(.vp-key):not(.vp-pre-tile):not(.vp-rv-t):not(.vpm-x):not(.vpl-x):not(.vpl-b):not(.vpl-s):not(.vpl-col):not(.vfx-hbtn):not(.song):not(.lyric):not(.vpm-danger):not(.danger){background:var(--lt-fill-on)!important;border:2px solid var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
+html[data-theme-light="1"] :is(.panel,.app-header,.modal,.vp-dlg,.ui-pop) :is(.on,.selected,.active,[aria-pressed="true"],[aria-checked="true"]):is(.song,.lyric):not(.swatch):not(.loop):not(.vp-cell){background:var(--lt-acc-bg)!important;border:2px solid var(--lt-acc)!important;color:var(--lt-acc-text)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)!important}
+html[data-theme-light="1"] .lyric.pending{border-color:#b7791f!important;box-shadow:inset 0 0 0 1px #b7791f!important}
+html[data-theme-light="1"] :is(.panel,.app-header) button:disabled{opacity:.42!important}
+html[data-theme-light="1"] :is(.panel,.modal,.vp-dlg,.ui-pop) :is(input:not([type=range]):not([type=color]):not([type=checkbox]),select,textarea){background:#fff!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
+html[data-theme-light="1"] :is(.panel,.modal,.vp-dlg) :is(input,select,textarea):focus{outline:2px solid var(--lt-acc)!important;outline-offset:0}
+html[data-theme-light="1"] :is(.panel h3,.panel .section,.modal strong,.vp-dlg h3){color:var(--lt-acc-text)!important;font-weight:800!important}
+html[data-theme-light="1"] :is(.caption,.caption span,.loop-group-title,.panel label,.style-tools label,.color-control,.duration-card label span){color:var(--lt-muted)!important;font-weight:700!important}
+html[data-theme-light="1"] .panel output{color:var(--lt-acc-text)!important;font-weight:800!important}
+html[data-theme-light="1"] :is(.song,.lyric,.lyric-text){font-weight:600!important}
+html[data-theme-light="1"] .lyriclist.grid-mode .lyric{background:var(--lt-card)!important}
+html[data-theme-light="1"] .splitter{background:var(--lt-line-soft)!important}
+html[data-theme-light="1"] .splitter:hover,html[data-theme-light="1"] .splitter.dragging{background:var(--lt-acc)!important}
+html[data-theme-light="1"] .lyrics-state{font-weight:800!important}
+html[data-theme-light="1"] .lyrics-state.visible{color:#0d6b3b!important}
+html[data-theme-light="1"] input[type=range]{accent-color:var(--lt-acc)}
+html[data-theme-light="1"] input[type=range]:not(.vpl-op input):not(.vp-sp2 input)::-webkit-slider-runnable-track{background:var(--lt-line)!important;height:4px!important;border-radius:2px}
+html[data-theme-light="1"] input[type=range]:not(.vpl-op input):not(.vp-sp2 input)::-webkit-slider-thumb{background:var(--lt-acc)!important;border:2px solid #fff!important;box-shadow:0 0 0 1.5px var(--lt-acc)!important}
+html[data-theme-light="1"] .swatch{border:1.5px solid var(--lt-line)!important}
+html[data-theme-light="1"] .swatch.on{outline:2.5px solid var(--lt-acc)!important;outline-offset:1px}
+html[data-theme-light="1"] ::-webkit-scrollbar-thumb{background:var(--lt-line)!important;border-radius:6px}
+html[data-theme-light="1"] ::-webkit-scrollbar-track{background:var(--lt-card)!important}
+html[data-theme-light="1"] :is(.modal,.vp-dlg,.ui-pop,.song-menu,.loop-menu,.vp-menu){background:var(--lt-panel)!important;border:1.5px solid var(--lt-line)!important;color:var(--lt-text)!important}
+html[data-theme-light="1"] .brand{color:var(--lt-text)!important}

@@ -1,0 +1,182 @@
+/* ===== 1.4.1 lyric presets ===== */
+.vp-presets{display:flex;flex-direction:column;gap:6px}
+.vp-pre-head{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.vp-pre-head .caption{margin:0}
+.vp-pre-tabs{display:flex;gap:3px}
+.vp-pre-tabs button{height:22px;min-width:30px;padding:0 6px;font:800 11px/1 Montserrat,system-ui,sans-serif;display:inline-flex;align-items:center;justify-content:center}
+.vp-pre-tabs .vp-pre-fold{min-width:22px;padding:0}
+.vp-presets.folded .vp-pre-body{display:none}
+.vp-presets.folded .vp-pre-fold svg{transform:rotate(-90deg)}
+.vp-presets.folded [data-pt]{opacity:.8}
+.vp-presets.folded [data-pt].on{outline:none}
+.vp-pre-name{font:800 10px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;opacity:.85;min-height:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vp-pre-grid{display:none;gap:5px;max-height:262px;overflow:auto;padding:1px 3px 1px 1px;scrollbar-width:thin}
+.vp-presets[data-tab="style"] .vp-pre-style{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.vp-presets[data-tab="motion"] .vp-pre-motion{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.vp-pre-tile{position:relative;height:54px;flex-direction:column;gap:4px;padding:0!important;display:flex;align-items:center;justify-content:center;overflow:hidden;contain:layout paint style;background:linear-gradient(160deg,#1d222b,#0c0f14)!important;border:1.5px solid #2c333e!important;border-radius:4px;cursor:pointer}
+.vp-pre-tile:hover{border-color:#5f8fd6!important}
+.vp-pre-tile.on{border:2px solid #58a7ff!important;box-shadow:0 0 0 1px #58a7ff55!important}
+html[data-theme-light="1"] .vp-pre-tile{border-color:var(--lt-line)!important}
+html[data-theme-light="1"] .vp-pre-tile.on{border-color:var(--lt-acc)!important;box-shadow:0 0 0 2px var(--lt-acc-bg)!important}
+.vp-pre-aa{font-size:23px;line-height:1;letter-spacing:0;pointer-events:none;white-space:nowrap}
+.vp-pre-mtile{height:60px;flex-direction:column;gap:3px}
+.vp-pre-abc{display:flex;gap:1px;font:800 17px/1 Montserrat,system-ui,sans-serif;color:#f2f5f9;pointer-events:none}
+.vp-pre-abc>span{display:inline-block}
+.vp-pre-label{font:700 7.5px/1.12 Montserrat,system-ui,sans-serif;color:#b8c3d1;letter-spacing:.02em;text-transform:uppercase;max-width:96%;text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;pointer-events:none}
+.vp-pre-speed{display:none;flex-direction:column;gap:4px;padding:6px 7px;border:1.5px dashed #3c4a5c;border-radius:4px}
+.vp-presets[data-tab="motion"] .vp-pre-speed.show{display:flex}
+html[data-theme-light="1"] .vp-pre-speed{border-color:var(--lt-line)}
+
+.vp-pre-style .vp-pre-label{-webkit-line-clamp:1;font-size:8px;text-transform:none;letter-spacing:0}
+.vp-pre-big.on{background:#1d4f8f!important;border-color:#58a7ff!important;color:#fff!important}
+/* big preset view: wide panel over the stage, 16:9 tiles with the current lyric line */
+.vp-pb{position:fixed;z-index:8500;display:flex;flex-direction:column;background:#11151b;border:1px solid #3a4452;border-radius:6px;box-shadow:0 18px 50px rgba(0,0,0,.65);color:#e8edf3;overflow:hidden}
+.vp-pb-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 12px;border-bottom:1px solid #262c35}
+.vp-pb-title{font:800 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.1em;color:#58a7ff}
+.vp-pb-tabs{display:flex;gap:4px}
+.vp-pb-tabs button{height:28px;padding:0 14px;font:800 10px/1 Montserrat,system-ui,sans-serif;letter-spacing:.06em}
+.vp-pb-tabs button.on{background:#1d4f8f!important;border-color:#58a7ff!important;color:#fff!important}
+.vp-pb-cur{font:800 10px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.05em;color:#9fb2c8;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.vp-pb-speed{display:none;gap:14px;margin-left:auto}
+.vp-pb[data-tab="motion"] .vp-pb-speed{display:flex}
+.vp-pb-x{width:30px;height:28px;padding:0!important;display:inline-flex!important;align-items:center;justify-content:center;margin-left:auto}
+.vp-pb[data-tab="motion"] .vp-pb-x{margin-left:0}
+.vp-pb-tip{margin:0;padding:7px 12px 0;font:600 10px/1.3 Montserrat,system-ui,sans-serif;color:#8693a3}
+.vp-pb-grid{flex:1 1 auto;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;align-content:start;padding:10px 12px 14px;scrollbar-width:thin}
+.vp-pb-tile{display:flex;flex-direction:column;gap:6px;padding:0!important;background:none!important;border:0!important;color:inherit;text-align:left;cursor:pointer}
+.vp-pb-stage{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;overflow:hidden;contain:layout paint style;background:radial-gradient(ellipse at 50% 40%,#1f2836,#07090c 75%);border:2px solid #262d38;border-radius:5px;transition:border-color .12s}
+.vp-pb-tile:hover .vp-pb-stage,.vp-pb-tile:focus-visible .vp-pb-stage{border-color:#5f8fd6}
+.vp-pb-tile:focus-visible{outline:none}
+.vp-pb-tile.on .vp-pb-stage{border-color:#58a7ff;box-shadow:0 0 0 2px #58a7ff55}
+.vp-pb-text{display:inline-block;max-width:90%;padding:.2em .3em;font-size:19px;line-height:1.2;text-align:center;white-space:normal;overflow-wrap:normal;overflow:visible;pointer-events:none}
+.vp-pb-w{display:inline-block;white-space:nowrap}
+.vp-pb-c{display:inline-block;white-space:pre}
+.vp-pb-name{display:flex;flex-direction:column;gap:2px;padding:0 2px;font:800 10px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.03em;color:#dfe6ee;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vp-pb-name b{font-weight:800;overflow:hidden;text-overflow:ellipsis}
+.vp-pb-name small{font:600 9px/1.2 Montserrat,system-ui,sans-serif;color:#8693a3;overflow:hidden;text-overflow:ellipsis}
+.vp-pb-tile.on .vp-pb-name b{color:#58a7ff}
+html[data-theme-light="1"] .vp-pb{background:var(--lt-panel);border-color:var(--lt-line);color:var(--lt-text)}
+html[data-theme-light="1"] .vp-pb-head{border-color:var(--lt-line-soft)}
+html[data-theme-light="1"] .vp-pb-title{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vp-pb-cur,html[data-theme-light="1"] .vp-pb-tip,html[data-theme-light="1"] .vp-pb-name small{color:var(--lt-muted)}
+html[data-theme-light="1"] .vp-pb-name{color:var(--lt-text)}
+html[data-theme-light="1"] .vp-pb-tabs button.on{background:var(--lt-fill-on)!important;border:2px solid var(--lt-fill-on)!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)!important}
+html[data-theme-light="1"] .vp-pb-tile.on .vp-pb-name b{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vp-pb-tile.on .vp-pb-stage{border-color:var(--lt-acc)}
+
+/* one IN / OUT speed slider (vpSpeed2): two half-width ranges on one track, OUT runs right to left */
+.vp-sp2{display:flex;flex-direction:column;gap:4px;width:100%;min-width:0;--sp-in:0;--sp-out:0}
+.vp-pb-speed .vp-sp2{width:300px}
+.vp-sp2-lab{display:flex;justify-content:space-between;font:800 8.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.05em}
+.vp-sp2-lab b{color:#8fc3ff}.vp-sp2-lab span:last-child b{color:#ffbf6b}
+.vp-sp2-lab output{font:800 9px/1 Montserrat,system-ui,sans-serif}
+.vp-sp2-track{position:relative;display:flex;height:18px;align-items:center}
+.vp-sp2-track::before{content:"";position:absolute;left:0;right:0;top:7px;height:4px;border-radius:2px;background:#2a313b}
+.vp-sp2-fin,.vp-sp2-fout{position:absolute;top:7px;height:4px;pointer-events:none}
+.vp-sp2-fin{left:0;width:calc(var(--sp-in) * 50%);border-radius:2px 0 0 2px;background:linear-gradient(90deg,#1d4f8f,#58a7ff)}
+.vp-sp2-fout{right:0;width:calc(var(--sp-out) * 50%);border-radius:0 2px 2px 0;background:linear-gradient(270deg,#7a4a12,#ffb057)}
+.vp-sp2 .vp-sp2-track input[type=range]{position:relative;flex:1 1 50%;width:50%;min-width:0;height:18px;margin:0;padding:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+.vp-sp2 .vp-sp2-track input[type=range]::-webkit-slider-runnable-track{height:18px;background:transparent;border:0;border-radius:0}
+.vp-sp2 .vp-sp2-track input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:2.5px;border-radius:50%;background:#58a7ff;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+.vp-sp2 .vp-sp2-track input[type=range][dir=rtl]::-webkit-slider-thumb{background:#ffb057}
+.vp-sp2-track input:focus-visible{outline:2px solid #58a7ff;outline-offset:1px;border-radius:3px}
+[data-theme-light="1"] .vp-sp2-track::before{background:#c9d2de}
+[data-theme-light="1"] .vp-sp2-lab b{color:#1f5fae}[data-theme-light="1"] .vp-sp2-lab span:last-child b{color:#9a5a00}
+/* reveal-in (IN side, blue) and reveal-out (OUT side, orange) under the speed slider; the divider sits in the middle of the
+   gap between them; tiles are 30 px, a little smaller only when the panel is very narrow, and the current choice's name gives
+   way first (the labels never widen a group) */
+.vp-sp2-rv{display:flex;justify-content:space-between;align-items:stretch;gap:11px;margin-top:2px;padding-top:6px;border-top:1px solid #2a313b;container-type:inline-size}
+.vp-rv-div{flex:none;width:1px;background:#2a313b}
+.vp-rv{flex:1 1 0;display:flex;flex-direction:column;gap:4px}
+.vp-rv-out{align-items:flex-end}
+.vp-rv-lab{contain:inline-size;align-self:stretch;display:flex;gap:5px;align-items:baseline;font:800 8.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.05em;white-space:nowrap;overflow:hidden}
+.vp-rv-out .vp-rv-lab{justify-content:flex-end}
+.vp-rv-lab b{flex:none}
+.vp-rv-in .vp-rv-lab b{color:#8fc3ff}
+.vp-rv-out .vp-rv-lab b{color:#ffbf6b}
+.vp-rv-lab em{min-width:0;overflow:hidden;text-overflow:ellipsis;font-style:normal;font-weight:700;color:#9aa7b8}
+.vp-rv-row{display:flex;flex:none;gap:3px}
+.vp-rv-t{flex:none;display:flex;align-items:center;justify-content:center;width:clamp(22px,calc((100cqw - 36px) / 6),30px);height:20px;padding:0;border:1px solid #3c4a5c;border-radius:3px;background:#161b22;color:#c3cdda;cursor:pointer;overflow:hidden}
+.vp-rv-t .mp-stage.mp-word{width:auto;height:14px}
+.vp-rv-t .mp-word .mp-l{font-size:9px!important}
+.vp-rv-t .mp-word .mp-l.mp-gap{margin-left:2px}
+.vp-rv-t:hover{border-color:#5b6b80;color:#fff}
+.vp-rv-in .vp-rv-t.on{border-color:#58a7ff;background:#163a68;color:#fff}
+.vp-rv-out .vp-rv-t.on{border-color:#ffb057;background:#4d300d;color:#fff}
+.vp-rv-t:focus-visible{outline:2px solid #58a7ff;outline-offset:1px}
+[data-theme-light="1"] .vp-sp2-rv{border-top-color:#c9d2de}
+[data-theme-light="1"] .vp-rv-div{background:#c9d2de}
+[data-theme-light="1"] .vp-rv-in .vp-rv-lab b{color:#1f5fae}
+[data-theme-light="1"] .vp-rv-out .vp-rv-lab b{color:#9a5a00}
+[data-theme-light="1"] .vp-rv-lab em{color:#4a5566}
+[data-theme-light="1"] .vp-rv-t{background:var(--lt-btn,#fff);border:1.5px solid var(--lt-line,#b9c3d0);color:var(--lt-text,#1d2733)}
+[data-theme-light="1"] .vp-rv-in .vp-rv-t.on{background:#dcebff;border-color:#1f5fae;color:#0f2f57}
+[data-theme-light="1"] .vp-rv-out .vp-rv-t.on{background:#ffe9cc;border-color:#9a5a00;color:#4a2a00}
+
+/* 2.0: the presets as their own column on a wide window (html.vpp-col): playlist | Lyrics Settings | Presets | stage */
+#vpPresetsPanel,#split-presets{display:none}
+html.vpp-col .app{grid-template-columns:minmax(145px,var(--playlist-width,220px)) 6px minmax(160px,var(--settings-width,250px)) 6px minmax(200px,var(--presets-width,260px)) 6px minmax(0,1fr)}
+html.vpp-col .app>aside.sidebar{grid-column:1;grid-row:2}
+html.vpp-col .app>#split-playlist{grid-column:2;grid-row:2}
+html.vpp-col .app>aside.settings{grid-column:3;grid-row:2}
+html.vpp-col .app>#split-settings{grid-column:4;grid-row:2}
+html.vpp-col .app>#vpPresetsPanel{display:flex;grid-column:5;grid-row:2}
+html.vpp-col .app>#split-presets{display:block;grid-column:6;grid-row:2}
+html.vpp-col body:not(.vp-layers-mode) .app>main.main{grid-column:7}
+html.vpp-col body.vp-layers-mode .app>:is(#vpPresetsPanel,#split-presets){z-index:3}
+html.vpf-on.vpp-col body:not(.vp-layers-mode) .app>:is(#vpFiles,#vpFilesSplit){grid-column:1/6}
+#vpPresetsPanel{flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+/* aside.settings rules of the main script and LAYERS must not move it */
+html.vpp-col body.vp-layers-mode .app>#vpPresetsPanel{grid-column:5;grid-row:2}
+#vpPresetsPanel .vp-presets{flex:1;min-height:0}
+#vpPresetsPanel .vp-pre-head .caption,#vpPresetsPanel .vp-pre-fold{display:none}
+#vpPresetsPanel .vp-pre-body,#vpPresetsPanel .vp-presets.folded .vp-pre-body{display:flex;flex-direction:column;flex:1;min-height:0}
+#vpPresetsPanel .vp-pre-grid{max-height:none;flex:1;min-height:0;align-content:start}
+
+/* 2.0.16: MY PRESETS tab, tiles that can be dragged onto a lyric, and the marks they leave in the lyric list */
+.vp-pre-head{flex-wrap:wrap}
+.vp-presets[data-tab="mine"] .vp-pre-mine{display:block}
+.vp-my-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 6px;grid-column:1/-1}
+.vp-my-g+.vp-my-h{margin-top:14px}
+.vp-my-h b{font:800 10px/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#9fb2c8}
+.vp-my-h .vp-my-save{height:24px;padding:0 9px;font:800 9px/1 Montserrat,system-ui,sans-serif;letter-spacing:.04em;white-space:nowrap;border:1px solid #3d84e6;border-radius:4px;background:#1d4f8f;color:#fff;cursor:pointer}
+.vp-my-h .vp-my-save:hover{background:#2561ad}
+.vp-my-g{display:grid;gap:5px;grid-column:1/-1}
+.vp-pre-mine .vp-my-t{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vp-pre-mine .vp-my-m{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vp-pb-grid .vp-my-g{gap:10px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.vp-pre-mine .vp-pre-label{text-transform:none;letter-spacing:0;font-size:8px}
+.vp-my-none{grid-column:1/-1;margin:0;padding:9px 10px;border:1px dashed #3c4a5c;border-radius:4px;font:600 10px/1.4 Montserrat,system-ui,sans-serif;color:#8693a3}
+.vp-confirm .vp-my-place{display:flex;align-items:center;gap:8px;margin:-4px 0 14px;font:600 11.5px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer}
+.vp-confirm .vp-my-place input{width:15px;height:15px;margin:0;accent-color:#3d84e6}
+:is(.vp-pre-tile,.vp-pb-tile)[draggable="true"]{-webkit-user-drag:element}
+.vp-pb.vp-pb-away{opacity:.08;pointer-events:none}
+body.vp-dragging-preset #lyriclist .lyric{outline:1px dashed #58a7ff;outline-offset:-2px}
+body.vp-dragging-preset #lyriclist .lyric.drop-over{outline:2px dashed #58a7ff;background-color:#1d3a5f}
+.lyric-looks{display:flex;gap:3px;z-index:2;flex:none;margin:-2px 0}
+/* LIST: beside the words, never over them; only the icons on a narrow list */
+.lyriclist:not(.grid-mode) .lyric:has(.lyric-looks){display:flex;align-items:center;gap:6px;padding-right:4px;container-type:inline-size}
+.lyriclist:not(.grid-mode) .lyric:has(.lyric-looks) .lyric-text{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.lyriclist:not(.grid-mode) .lyric:has(.lyric-looks):has(.lyric-loop-badge){padding-right:52px}
+.lyriclist:not(.grid-mode) .lyric:has(.lyric-looks):has(.vpl-col-badge){padding-right:70px}
+@container (max-width:380px){.lyriclist:not(.grid-mode) .lyric-look em{display:none}}
+.lyric-look{display:flex;align-items:center;gap:4px;padding:1px 3px 1px 6px;border-radius:9px;background:#1d4f8f;color:#fff;font:700 9px/1.6 system-ui,sans-serif}
+.lyric-look.look-m{background:#33475f}
+.lyric-look b{font-weight:800}
+.lyric-look em{font-style:normal;max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lyric-look i{font-style:normal;width:14px;height:14px;line-height:13px;text-align:center;border-radius:50%;background:rgba(0,0,0,.32);cursor:pointer}
+.lyric-look i:hover{background:rgba(0,0,0,.6)}
+.lyriclist.grid-mode .lyric .lyric-looks{margin:0;position:absolute;bottom:3px;left:3px;right:3px;justify-content:center}
+.lyriclist.grid-mode .lyric-look{min-width:0}
+.lyriclist.grid-mode .lyric-look em{max-width:52px}
+html[data-theme-light="1"] .vp-my-h b,html[data-theme-light="1"] .vp-my-none{color:var(--lt-muted)}
+html[data-theme-light="1"] .vp-my-none{border-color:var(--lt-line)}
+html[data-theme-light="1"] body.vp-dragging-preset #lyriclist .lyric{outline-color:var(--lt-acc)}
+html[data-theme-light="1"] body.vp-dragging-preset #lyriclist .lyric.drop-over{background-color:var(--lt-acc-bg)!important;outline-color:var(--lt-acc)}
+html[data-theme-light="1"] .lyric-look{background:var(--lt-fill);color:#fff}
+html[data-theme-light="1"] .lyric-look.look-m{background:#4a5b70}
+.vp-pre-tabs [data-pt].on{background:#1d4f8f!important;border-color:#58a7ff!important;color:#fff!important}
+/* always two lines high: the tiles must not move under the pointer when the name gets longer */
+.vp-presets[data-tab="mine"] .vp-pre-name{white-space:normal;height:24px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+html[data-theme-light="1"] .vp-pre-tabs [data-pt].on{background:var(--lt-fill-on)!important;border-color:var(--lt-fill-on)!important}
+html[data-theme-light] .vp-confirm .vpk-name{background:#fff;color:#0b1a2c;border-color:#8a97a8}

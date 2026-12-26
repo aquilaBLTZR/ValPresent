@@ -1,0 +1,43 @@
+/* 2.0.11 VISUALS: the video effect over the outputs, and the file manager's VISUALS tab */
+#vpVis{position:absolute;inset:0;z-index:1;pointer-events:none;background:no-repeat 0 0/100% 100%;display:none}
+#vpVis.on{display:block}
+body.vp-proxy-on #outputScreen>#vpVis{visibility:hidden!important}
+.vpf:not(.both)[data-root="visuals"] .vpf-pane[data-root="visuals"]{display:flex}
+.vpf.both .vpf-pane[data-root="visuals"],.vpf:not([data-root="visuals"]) .vpf-pane[data-root="visuals"]{display:none}
+.vpf-tabs button[data-root=visuals]{flex:none}
+.vpf-tabs [data-root=visuals] .vpf-tic{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221.5%22%20y%3D%223%22%20width%3D%2213%22%20height%3D%2210%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M6.5%206.2v3.6L9.8%208z%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221.5%22%20y%3D%223%22%20width%3D%2213%22%20height%3D%2210%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M6.5%206.2v3.6L9.8%208z%22%2F%3E%3C%2Fsvg%3E")}
+.vis-pane{flex-direction:column;min-width:0;min-height:0}
+.vis-pane .vpf-bar{gap:6px}
+.vis-title{font-weight:700;font-size:10px;letter-spacing:.08em;color:var(--muted,#9aabbd);white-space:nowrap}
+.vis-body{flex:1;min-height:0;overflow:auto;padding:2px 6px 8px;scrollbar-width:thin}
+.vis-sec{outline:none}
+.vis-cat{margin:9px 2px 5px;font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.1em;color:#58a7ff}
+.vis-ftile{min-width:0;padding:3px;border:1px solid transparent;border-radius:5px;cursor:grab;user-select:none;outline:none}
+.vis-ftile:hover{background:rgba(127,127,127,.12)}
+.vis-ftile.sel{background:rgba(88,167,255,.16);border-color:rgba(88,167,255,.5)}
+.vis-ftile:focus-visible{border-color:#58a7ff}
+.vis-fth{position:relative;aspect-ratio:16/9;border-radius:3px;overflow:hidden;background:#05080c}
+.vis-name{display:block;margin-top:4px;font-size:11px;font-weight:600;line-height:1.2;color:var(--text,#e7edf5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* video effects: a row per type, a tile per speed */
+.vis-fxrow{margin:0 0 8px}
+.vis-fxname{display:flex;align-items:baseline;gap:6px;margin:0 2px 4px;min-width:0}
+.vis-fxname b{font-size:11.5px;font-weight:700;color:var(--text,#e7edf5);white-space:nowrap}
+.vis-fxname span{font-size:10.5px;color:var(--muted,#9aabbd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vis-fxgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-width:520px}
+.vis-fpat{position:absolute;inset:0;background:no-repeat 0 0/100% 100%}
+.vis-fth{background:linear-gradient(135deg,#0b1a2c,#05080c 60%,#101c2a);border:1px solid #1f2935}
+.vis-on{position:absolute;left:4px;top:4px;padding:2px 4px;border-radius:3px;background:#58a7ff;color:#04121f;font-weight:700;font-size:8.5px;letter-spacing:.08em;line-height:1.1;display:none}
+.vis-ftile.on .vis-on{display:block}
+/* already a VJ loop in this playlist */
+.vis-inl{position:absolute;right:4px;bottom:4px;padding:2px 4px;border-radius:3px;background:rgba(5,8,12,.82);color:#58a7ff;font-weight:700;font-size:8px;letter-spacing:.08em;line-height:1.1;display:none}
+.vis-ftile.used .vis-inl{display:block}
+.vis-ftile.on .vis-fth{border-color:#58a7ff;box-shadow:0 0 0 1px #58a7ff}
+.vis-ftile .vis-name{text-align:center}
+.vis-foot{flex:none;padding:4px 8px 5px;border-top:1px solid var(--line,#2a3342);font-size:10px;line-height:1.3;color:var(--muted,#9aabbd);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* light theme: the light theme's own accent and lines */
+html[data-theme-light="1"] .vis-cat{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vis-ftile.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
+html[data-theme-light="1"] .vis-on{background:var(--lt-fill);color:#fff}
+html[data-theme-light="1"] .vis-inl{color:#fff;background:var(--lt-fill)}
+html[data-theme-light="1"] .vis-ftile.on .vis-fth{border-color:var(--lt-fill);box-shadow:0 0 0 1px var(--lt-fill)}
+html[data-theme-light="1"] .vis-foot{border-top-color:var(--lt-line)}

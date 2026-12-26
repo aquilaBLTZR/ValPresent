@@ -1,0 +1,17 @@
+/* ===== 2.0 VPCodec progress on its buttons, drop zones ===== */
+[data-vpc-prog]::after{content:' · ' attr(data-vpc-prog);color:#7fd4a8;letter-spacing:.04em}
+html[data-theme-light="1"] [data-vpc-prog]::after{color:#0b7a46}
+.vp20-drop{outline:2px dashed #58a7ff!important;outline-offset:-3px;background-color:rgba(88,167,255,.08)!important}
+#vplGrid .vpl-cell.vp20-drop{outline-offset:-2px}
+#vp20WebModal .vp20-web-what{margin:0 0 10px;opacity:.8}
+
+/* LYRIC POSITION: each slider stays with its own label (more room above a label than under it), and CENTER POSITION
+   spans the whole block */
+.position-setting>.caption{margin-bottom:9px}
+.position-setting .motion-block .caption{margin-bottom:5px}
+.position-setting .motion-block+.motion-block{margin-top:11px}
+.position-setting .choices{grid-template-columns:minmax(0,1fr);margin-top:12px}
+
+/* 2.0.1: Alpha output checkbox of the web outputs */
+.vp20-alpha{display:block;margin-top:8px}
+.vp20-alpha span{color:var(--muted,#9aabbd);font-weight:400}

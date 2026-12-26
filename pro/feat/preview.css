@@ -1,0 +1,15 @@
+/* operator's preview: a live copy of Project Output fills the stage's 16:9 screen instead of lyric text + thumbnails.
+   The screen keeps the size and frame it has while Project Output is closed; the picture is cropped to the output's screen
+   and, if that box is not 16:9 (a narrow window with "auto" resolution), sits in it on the screen's own background */
+#vpProxy{display:none}
+/* the stage keeps its layers to itself: the preview (z-index 60) stays above the stage lyric and the layer labels but
+   under the dialogs, menus and messages (New Song is z-index 5). Without this, in SINGLE (where .main makes no stacking
+   context; LAYERS gives it z-index 1) the preview was drawn over any of them that overlapped the stage. */
+.stage{isolation:isolate}
+body.output-connected.vp-proxy-on .vj-still-monitor,body.output-connected.vp-proxy-on .vj-monitor-splitter{display:none!important}
+body.output-connected.vp-proxy-on .stage{padding:var(--vpp-pad,8px) var(--vpp-padx,8px)!important;gap:0!important}
+body.output-connected.vp-proxy-on .screen,body.output-connected.vp-proxy-on.lyric-position-adjusting .screen{flex:none!important;width:var(--vpp-w,auto)!important;height:var(--vpp-h,100%)!important;max-width:100%!important;max-height:100%!important;margin:0;aspect-ratio:auto;border-color:var(--vpp-bc,#393b3e);background:var(--vpp-bg,#05080d)}
+body.vp-proxy-on #vpProxy{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--vpp-bg,#05080d);z-index:60;pointer-events:none}
+body.vp-proxy-on #outputScreen>:not(#vpProxy):not(#vpGhost){visibility:hidden!important}
+/* the covered stage lyric keeps its timing (it drives the transitions) but its letter pieces are not drawn or composited */
+body.vp-proxy-on #outputScreen .lyric-split,body.vp-proxy-on #vpLayers{content-visibility:hidden}

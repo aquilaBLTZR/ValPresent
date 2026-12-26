@@ -1,0 +1,9 @@
+/* ===== 1.4.1 icon buttons ===== */
+.top-actions.vp-icon-row{gap:5px}
+.vp-icon-btn{display:inline-flex!important;align-items:center;justify-content:center;gap:0!important;padding:0!important;min-width:34px;width:34px;height:30px;letter-spacing:0!important;position:relative}
+.vp-icon-btn .vp-ic{display:block;flex:0 0 auto;pointer-events:none}
+.top-actions .vp-icon-btn{width:36px;height:30px}
+#overlayOutput.vp-icon-btn .ov-dot{position:absolute;right:3px;top:3px;margin:0!important;width:7px;height:7px}
+#lyrTools .vp-icon-btn{width:30px;height:24px;min-width:30px}
+#lyricViewToggle .vp-icon-btn{width:30px;height:24px;min-width:30px}
+.vp-icon-btn:disabled .vp-ic{opacity:.55}

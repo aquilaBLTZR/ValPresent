@@ -53,7 +53,8 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
   }
 
   function setup() {
-    if (!app.isPackaged && !TEST) { upd.state = "unsupported"; return; }
+    // Pro 1 has no update feed of its own yet (2.0's releases must not replace it), so only the test feed works
+    if (!TEST) { upd.state = "unsupported"; return; }
     try { updater = require("electron-updater").autoUpdater; } catch (e) { console.error("updater", e); upd.state = "unsupported"; return; }
     if (TEST) {
       // the test feed and its own download folder, inside the test profile (never %LOCALAPPDATA%\vpresenter-updater)

@@ -10,19 +10,22 @@ const { createFiles } = require("./files.cjs");
 // C:\Users\<name>\vPresenter. Not Documents: Windows Security's Controlled folder access (ransomware protection)
 // stops apps it does not know from writing into Documents, Desktop, Pictures, Videos and Music, and the user's own
 // folder itself is not one of those.
-const vpHomeDir = () => path.join(app.getPath("home"), "vPresenter");
+const vpHomeDir = () => path.join(app.getPath("home"), "vPresenter Pro");
 const { createControlServer } = require("./control-server.cjs");
 const { createControlRtc } = require("./control-rtc.cjs");
 const { createScreens } = require("./screens.cjs");
 const { createUpdates } = require("./updates.cjs");
 const fsp = require("node:fs").promises;
 
-const APP_ID = "com.valpresent.desktop";
+const APP_ID = "com.valpresent.vpresenterpro";
+const { createFeeds } = require("./feeds.cjs");
+const { bringLibrary } = require("./bring-library.cjs");
+let feeds = null;
 const INDEX_FILE = path.join(__dirname, "..", "index.html");
 // The vPresenter icon on every window (taskbar, Alt-Tab, the output windows). Without it a copy run from the source
 // (npm start) shows Electron's logo; the installed app has the icon in its program file as well.
 const APP_ICON = path.join(__dirname, "..", "assets", "icon.ico");
-const APP_TITLE = "vPresenter 2.0";
+const APP_TITLE = "vPresenter Pro 1";
 // Taskbar details on Windows: the name and icon a pinned button or the jump list shows. A copy run from the source
 // otherwise shows "Electron" there (the name of electron.exe); the installed app gets them from its shortcut.
 function brandWindow(win) {
@@ -252,7 +255,7 @@ function createSplashWindow() {
     resizable: false,
     show: false,
     icon: APP_ICON,
-    backgroundColor: "#0a62c8",
+    backgroundColor: "#f59a0a",
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false,
@@ -458,7 +461,7 @@ app.on("render-process-gone", (event, contents, details) => {
 
 if (isPrimaryInstance) {
   // Started before "ready" so the process check runs while Electron is still starting up.
-  const olderCheck = findOlderVPresenter();
+  const olderCheck = Promise.resolve(null); // Pro has its own profile, so 2.0 (or older) may be open beside it
   app.whenReady().then(async () => {
     gpuInfo().catch(() => {}); // the graphics chip's name, for Performance Check
     const older = await olderCheck;
@@ -474,6 +477,7 @@ if (isPrimaryInstance) {
       app.quit();
       return;
     }
+    await bringLibrary({ home: app.getPath("home"), proHome: vpHomeDir() });
     // Lyrics overlay for OBS / vMix. Started with the app so a source in OBS connects without opening anything.
     // --vp-overlay-port=N picks another port (the break tests use their own).
     overlay = createOverlayServer({
@@ -624,6 +628,8 @@ if (isPrimaryInstance) {
     // Screen Output (2.0). --vp-test-screens: stand-in screens inside the main window's screen (tests).
     screens = createScreens({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow, icon: APP_ICON, testMode: app.commandLine.hasSwitch("vp-test-screens") });
 
+    feeds = createFeeds({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow });
+
     // Updates (2.0): GitHub releases, downloaded in the background, installed on Restart & Update or at the next close.
     let updatePage = "";
     try { updatePage = require("../package.json").updatePage || ""; } catch (e) {}
@@ -642,7 +648,7 @@ if (isPrimaryInstance) {
   });
 }
 
-app.on("will-quit", () => { stopGpuReader(); if (broadcast) broadcast.close(); if (overlay) overlay.close(); if (control) control.close(); if (codec) codec.stopAll(); if (files) files.stop(); });
+app.on("will-quit", () => { stopGpuReader(); if (feeds) feeds.stop(); if (broadcast) broadcast.close(); if (overlay) overlay.close(); if (control) control.close(); if (codec) codec.stopAll(); if (files) files.stop(); });
 
 app.on("window-all-closed", () => {
   if (process.platform !== "darwin") app.quit();

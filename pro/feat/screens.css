@@ -1,0 +1,2 @@
+/* 2.0 Screen Output: no mouse pointer on the screen an output fills */
+html.vp-screen-out,html.vp-screen-out *{cursor:none!important}

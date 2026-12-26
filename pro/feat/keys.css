@@ -1,0 +1,139 @@
+/* ===== 1.4.1 keyboard customization + map mode ===== */
+#shortcutsModal.vp-keys-bg .modal.vpk{width:min(1200px,96vw);max-width:none;height:min(880px,94vh);max-height:none;padding:0;display:flex;flex-direction:column;overflow:hidden;background:#16191e;border:1px solid #343b46;border-radius:8px;color:#e4e9ef;--u:clamp(22px,2.45vw,34px)}
+.vpk-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #2c323c;background:#1b1f25}
+.vpk-head strong{font:800 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.1em;margin-right:8px}
+.vpk-preset{height:26px;min-width:190px;padding:0 6px;font:700 11px/1 Montserrat,system-ui,sans-serif;background:#0f1216;color:#e4e9ef;border:1px solid #3a424e;border-radius:4px}
+.vpk-head button,.vpk-foot button,.vpk-modbar button{height:26px;padding:0 10px;display:inline-flex;align-items:center;gap:5px;font:800 10px/1 Montserrat,system-ui,sans-serif;letter-spacing:.05em;background:#252a32;color:#dfe5ec;border:1px solid #3a424e;border-radius:4px;cursor:pointer}
+.vpk-head button:hover,.vpk-foot button:hover,.vpk-modbar button:hover{border-color:#58a7ff}
+.vpk-more{width:30px;justify-content:center;padding:0!important;font-size:8px!important;letter-spacing:1px!important}
+.vpk-dirty{font:800 9px/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#ffb84d;padding:4px 7px;border:1px solid #6b4f22;border-radius:3px}
+.vpk-mapbtn{margin-left:auto}
+.vpk-kb{padding:10px 14px 12px;border-bottom:1px solid #2c323c;background:#121418}
+.vpk-modbar{display:flex;align-items:center;gap:6px;margin-bottom:9px;font:800 9px/1 Montserrat,system-ui,sans-serif;letter-spacing:.07em;color:#8f9bab}
+.vpk-modbar button{height:22px;padding:0 9px}
+.vpk-modbar button.on{background:#1d4f8f;border-color:#58a7ff;color:#fff}
+.vpk-legend{margin-left:auto;display:flex;align-items:center;gap:6px;font-style:normal;text-transform:uppercase}
+.vp-key-sw{display:inline-block;width:14px;height:11px;border-radius:2px;border:1px solid #3a414c;margin-left:8px}
+.vp-key-sw.on{background:repeating-linear-gradient(135deg,#5b86bd 0 2px,#2c4566 2px 5px)}
+.vp-key-sw.rsv{background:repeating-linear-gradient(135deg,#7a3a40 0 2px,#3a1d22 2px 5px)}
+.vpk-board{display:flex;gap:calc(var(--u)*.45);justify-content:center;overflow-x:auto}
+.vpk-block{display:flex;flex-direction:column;gap:4px}
+.vpk-row{display:flex;gap:4px;height:calc(var(--u)*.88)}
+.vpk-row:first-child{margin-bottom:5px}
+.vpk-gap{flex:0 0 calc(var(--u)*var(--w,1) + 4px*(var(--w,1) - 1))}
+.vp-key{flex:0 0 calc(var(--u)*var(--w,1) + 4px*(var(--w,1) - 1));height:100%;padding:0 3px!important;display:flex;align-items:flex-start;justify-content:flex-start;background:#2a2f37!important;border:1px solid #3c434e!important;border-bottom-width:2px!important;border-radius:4px!important;color:#e7ecf2!important;font:800 calc(var(--u)*.3)/1 Montserrat,system-ui,sans-serif!important;cursor:pointer;overflow:hidden;position:relative}
+.vp-key.small{font-size:calc(var(--u)*.24)!important}
+.vp-key span{padding:3px 1px;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.vp-key:hover{border-color:#7fb6f5!important}
+.vp-key.on{background:repeating-linear-gradient(135deg,#5b86bd 0 3px,#2c4566 3px 7px)!important;border-color:#6d98cf!important}
+.vp-key.rsv{background:repeating-linear-gradient(135deg,#5e2f35 0 3px,#30191d 3px 7px)!important;border-color:#6d3a41!important;color:#d7b4b8!important}
+.vp-key.mod-on{background:#1d4f8f!important;border-color:#58a7ff!important;color:#fff!important}
+.vp-key.act{outline:2px solid #ffb84d;outline-offset:1px;z-index:1}
+.vpk-low{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(230px,300px) minmax(0,1fr)}
+.vpk-low h4{margin:0;font:800 10px/1 Montserrat,system-ui,sans-serif;letter-spacing:.1em;color:#9aa7b7}
+.vpk-active{display:flex;flex-direction:column;min-height:0;padding:12px 12px 10px 14px;border-right:1px solid #2c323c}
+.vpk-active h4{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.vpk-akey{font:800 12px/1 Montserrat,system-ui,sans-serif;color:#ffb84d;letter-spacing:.02em}
+.vpk-acols,.vpk-lhead{display:grid;grid-template-columns:42% 58%;padding:0 8px 5px;font:800 8.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#7d8899;border-bottom:1px solid #2c323c}
+.vpk-alist{overflow:auto;min-height:0;padding-top:4px}
+.vpk-alist button{display:grid;grid-template-columns:42% 58%;width:100%;padding:6px 8px;text-align:left;background:transparent;border:0;border-radius:3px;color:#dfe5ec;font:600 10.5px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer}
+.vpk-alist button span:first-child{color:#8f9bab;font-size:9px;font-weight:800;letter-spacing:.04em}
+.vpk-alist button:hover{background:#22324a}
+.vpk-empty{margin:8px;font:500 11px/1.4 Montserrat,system-ui,sans-serif;color:#8f9bab}
+.vpk-cmds{display:flex;flex-direction:column;min-height:0;padding:12px 14px 10px 12px}
+.vpk-ctools{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.vpk-search{flex:1 1 auto;height:26px;padding:0 9px;font:600 11px/1 Montserrat,system-ui,sans-serif;background:#0f1216;color:#e4e9ef;border:1px solid #3a424e;border-radius:4px}
+.vpk-filter{height:26px;padding:0 6px;font:700 10.5px/1 Montserrat,system-ui,sans-serif;background:#0f1216;color:#e4e9ef;border:1px solid #3a424e;border-radius:4px}
+.vpk-split{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(170px,230px) minmax(0,1fr);border:1px solid #2c323c;border-radius:5px;overflow:hidden}
+.vpk-tree{overflow:auto;background:#121418;border-right:1px solid #2c323c;padding:4px}
+.vpk-tree button{display:flex;align-items:center;gap:6px;width:100%;padding:7px 8px;text-align:left;background:transparent;border:0;border-radius:3px;color:#cfd7e1;font:800 9.5px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}
+.vpk-tree button em{margin-left:auto;font-style:normal;font-size:9px;color:#7d8899}
+.vpk-tree button:hover{background:#1e2631}
+.vpk-tree button.on{background:#1d4f8f;color:#fff}
+.vpk-tree button.on em{color:#cfe4ff}
+.vpk-list{display:flex;flex-direction:column;min-height:0}
+.vpk-lhead{padding:7px 10px 6px}
+.vpk-lbody{overflow:auto;min-height:0}
+.vpk-item{display:grid;grid-template-columns:42% 58%;align-items:center;min-height:30px;padding:2px 10px;border-bottom:1px solid #20252d;font:600 11px/1.25 Montserrat,system-ui,sans-serif}
+.vpk-item:hover{background:#1a2029}
+.vpk-item.changed .vpk-cl::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:50%;background:#ffb84d;vertical-align:middle}
+.vpk-item.capturing{background:#2b2414}
+.vpk-cl small{margin-left:7px;padding:1px 4px;border-radius:2px;background:#26303d;color:#8fb6e6;font:800 7.5px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.05em;vertical-align:middle}
+.vpk-ks{display:flex;align-items:center;gap:5px;flex-wrap:wrap;cursor:pointer;min-height:24px}
+.vpk-chip{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 4px 0 8px;font:800 10.5px/1 Montserrat,system-ui,sans-serif;background:#2a2f37;color:#f1f4f8;border:1px solid #444c58;border-bottom-width:2px;border-radius:4px;cursor:pointer}
+.vpk-chip:hover{border-color:#58a7ff}
+.vpk-chip i{font-style:normal;width:15px;height:15px;display:inline-flex;align-items:center;justify-content:center;border-radius:2px;color:#9aa6b6;font-size:12px}
+.vpk-chip i:hover{background:#a3222d;color:#fff}
+.vpk-add{width:22px;height:22px;padding:0;background:transparent;color:#8f9bab;border:1px dashed #444c58;border-radius:4px;font:800 13px/1 Montserrat,system-ui,sans-serif;cursor:pointer;opacity:0}
+.vpk-item:hover .vpk-add,.vpk-add:focus-visible{opacity:1}
+.vpk-press{font:800 10px/1 Montserrat,system-ui,sans-serif;color:#ffb84d;letter-spacing:.05em;animation:vpk-blink 1s steps(2) infinite}
+@keyframes vpk-blink{50%{opacity:.35}}
+.vpk-foot{display:flex;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid #2c323c;background:#1b1f25}
+.vpk-hint{margin-right:auto;font:600 10.5px/1.3 Montserrat,system-ui,sans-serif;color:#8f9bab}
+.vpk-foot .vpk-save{background:#1d63c9;border-color:#3d84e6;color:#fff}
+.vp-confirm .vpk-name{width:100%;box-sizing:border-box;height:30px;margin:4px 0 14px;padding:0 9px;font:600 12px/1 Montserrat,system-ui,sans-serif;background:#0f1216;color:#e4e9ef;border:1px solid #3a424e;border-radius:4px}
+.vp-confirm button.primary{background:#1d63c9;border-color:#3d84e6;color:#fff}
+.vpl-map{display:inline-flex;align-items:center;gap:4px}
+/* map mode */
+body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f!important;outline-offset:-1.5px;cursor:crosshair!important}
+body.vp-map-mode .vpl-head:not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline:1.5px dashed #ffd23f;outline-offset:-1.5px;cursor:crosshair}
+body.vp-map-mode [data-vpk-key]:not(.vpl-head):not(.vpl-col):not(.vpl-cell){position:relative}
+body.vp-map-mode [data-vpk-key]::after{content:attr(data-vpk-key);position:absolute;right:1px;top:1px;z-index:6;padding:1px 3px;border-radius:2px;background:#ffd23f;color:#141414;font:800 8.5px/1.15 Montserrat,system-ui,sans-serif;letter-spacing:0;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+body.vp-map-mode .vpk-armed{outline:2.5px solid #ffd23f!important;outline-offset:-2.5px;animation:vpk-arm .9s ease-in-out infinite}
+@keyframes vpk-arm{50%{outline-color:#ff8a00}}
+.vpk-mapbar{position:fixed;left:50%;top:48px;transform:translateX(-50%);z-index:2147479000;display:flex;align-items:center;gap:12px;padding:8px 10px 8px 14px;background:#0f2540;border:1.5px solid #ffd23f;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);color:#e8f6ff;font:600 11px/1.3 Montserrat,system-ui,sans-serif;max-width:94vw}
+.vpk-mapbar[hidden]{display:none}
+.vpk-mapbar b{display:inline-flex;align-items:center;gap:6px;font:800 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.08em;color:#ffd23f;white-space:nowrap}
+.vpk-mapmsg{min-width:0}
+.vpk-mapbar button{height:24px;padding:0 9px;font:800 9.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.05em;background:#17324f;color:#d9efff;border:1px solid #2f6a96;border-radius:3px;cursor:pointer;white-space:nowrap}
+.vpk-mapbar button.on{background:#2fd0ff;border-color:#2fd0ff;color:#04202e}
+.vpk-mapbar .vpk-mapdone{background:#ffd23f;border-color:#ffd23f;color:#141414}
+/* light mode */
+html[data-theme-light="1"] #shortcutsModal.vp-keys-bg .modal.vpk{background:var(--lt-panel);color:var(--lt-text);border:1.5px solid var(--lt-line)}
+html[data-theme-light="1"] :is(.vpk-head,.vpk-foot){background:var(--lt-card);border-color:var(--lt-line-soft)}
+html[data-theme-light="1"] :is(.vpk-kb,.vpk-tree){background:var(--lt-page)}
+html[data-theme-light="1"] :is(.vpk-search,.vpk-filter){background:#fff!important;color:var(--lt-text)!important;border:1.5px solid var(--lt-line)!important}
+html[data-theme-light="1"] :is(.vpk-head button,.vpk-foot button,.vpk-modbar button,.vpk-preset){background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vpk-foot .vpk-save{background:var(--lt-acc)!important;border-color:var(--lt-acc)!important;color:#fff!important}
+html[data-theme-light="1"] .vpk-modbar button.on,html[data-theme-light="1"] .vpk-tree button.on{background:var(--lt-fill-on)!important;color:#fff!important;border-color:var(--lt-fill-on)!important}
+html[data-theme-light="1"] .vp-key{background:#fff!important;border:1.5px solid var(--lt-line)!important;border-bottom-width:2.5px!important;color:var(--lt-text)!important}
+html[data-theme-light="1"] .vp-key.on{background:repeating-linear-gradient(135deg,#9cc0ee 0 3px,#e3eefc 3px 7px)!important;border-color:var(--lt-acc)!important}
+html[data-theme-light="1"] .vp-key.rsv{background:repeating-linear-gradient(135deg,#e9b6bb 0 3px,#fbecee 3px 7px)!important;color:#7a2730!important}
+html[data-theme-light="1"] .vp-key.mod-on{background:var(--lt-acc)!important;color:#fff!important}
+html[data-theme-light="1"] :is(.vpk-low h4,.vpk-modbar,.vpk-acols,.vpk-lhead,.vpk-hint,.vpk-empty,.vpk-tree button em){color:var(--lt-muted)}
+html[data-theme-light="1"] :is(.vpk-active,.vpk-tree,.vpk-acols,.vpk-lhead,.vpk-split){border-color:var(--lt-line-soft)}
+html[data-theme-light="1"] .vpk-item{border-color:var(--lt-line-soft)}
+html[data-theme-light="1"] .vpk-item:hover,html[data-theme-light="1"] .vpk-alist button:hover,html[data-theme-light="1"] .vpk-tree button:hover{background:var(--lt-hover)}
+html[data-theme-light="1"] :is(.vpk-alist button,.vpk-tree button){color:var(--lt-text)}
+html[data-theme-light="1"] .vpk-chip{background:#fff;color:var(--lt-text);border:1.5px solid var(--lt-line);border-bottom-width:2.5px}
+html[data-theme-light="1"] .vpk-cl small{background:var(--lt-acc-bg);color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vpk-item.capturing{background:#fff3dc}
+html[data-theme-light="1"] :is(.vpk-akey,.vpk-press,.vpk-dirty){color:#a35f00}
+
+/* map mode: the area being mapped and the result of a key press */
+body.vpk-zoning :is(.app-header,aside.sidebar,aside.settings,section.stage,.panel.controls,.panel.songlines):not(.vpk-zone){opacity:.3;filter:saturate(.3);transition:opacity .15s,filter .15s}
+.vpk-zone{box-shadow:0 0 0 2px #ffd23f,0 0 24px rgba(255,210,63,.3)!important}
+.vpk-rel{box-shadow:inset 0 0 0 2px rgba(255,210,63,.8)!important}
+.vpk-zonetag{position:fixed;z-index:2147478999;padding:3px 9px;border-radius:10px;background:#ffd23f;color:#141414;font:800 9px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.08em;pointer-events:none;box-shadow:0 3px 10px rgba(0,0,0,.45)}
+body.vp-map-mode .vpk-armed{outline:3px solid #ffd23f!important;outline-offset:-3px;box-shadow:0 0 0 3px rgba(255,210,63,.35),0 0 18px rgba(255,210,63,.65)!important}
+body.vp-map-mode .vpk-flash{outline:3px solid #4fd17f!important;outline-offset:-3px;animation:vpk-flash 1.3s ease-out}
+body.vp-map-mode .vpk-flash-x{outline:3px solid #f0a53a!important;outline-offset:-3px;animation:vpk-flashx 1.3s ease-out}
+body.vp-map-mode .vpk-flash[data-vpk-key]::after{animation:vpk-pop .6s ease-out;background:#4fd17f}
+@keyframes vpk-flash{0%{box-shadow:0 0 0 0 rgba(79,209,127,.95),0 0 20px rgba(79,209,127,.9)}100%{box-shadow:0 0 0 16px rgba(79,209,127,0),0 0 0 rgba(79,209,127,0)}}
+@keyframes vpk-flashx{0%{box-shadow:0 0 0 0 rgba(240,165,58,.95)}100%{box-shadow:0 0 0 16px rgba(240,165,58,0)}}
+@keyframes vpk-pop{0%{transform:scale(1.9)}60%{transform:scale(.9)}100%{transform:scale(1)}}
+.vpk-mapbar.ok{border-color:#4fd17f;background:#0e2b20;transition:background .2s}
+.vpk-mapbar.rm{border-color:#f0a53a;background:#2e2210}
+.vpk-mapbar .vpk-path{color:#ffd23f;font-weight:800}
+.vpk-mapbar kbd{display:inline-block;padding:1px 6px;border-radius:3px;background:#ffd23f;color:#141414;font:800 10px/1.4 Montserrat,system-ui,sans-serif}
+.vpk-mapbar.ok kbd{background:#4fd17f}
+.vpk-mapbar .vpk-ok{color:#4fd17f;font-weight:800}
+.vpk-mapbar small{opacity:.75}
+/* MAP MODE marks are yellow (the app's own selected / focus borders are blue), so what can be mapped never looks like a
+   normal selection; light mode uses a deeper gold that shows on light controls */
+html[data-theme-light="1"] body.vp-map-mode :is(.vpl-col,.vpl-cell,.vpl-head,.vpl-head [data-a],.vpl-corner .vpl-x,#loopGroups .loop,#transitions [data-t],[data-duration],#showLyricsButton,#hideLyricsButton,#autoShowButton,#projectOutput,#overlayOutput,#outputSettings,#openShortcuts,#new,.vp-layout-toggle [data-layout]):not(.vpk-armed):not(.vpk-flash):not(.vpk-flash-x){outline-color:#c98f00!important}
+html[data-theme-light="1"] .vpk-zone{box-shadow:0 0 0 2px #c98f00,0 0 24px rgba(201,143,0,.3)!important}
+
+/* 2.0 MIDI MAP MODE: the same map mode, MIDI badges in violet */
+body.vp-midimap [data-vpk-key]::after{background:#b794ff;color:#160a2b}
+.vpk-mapbar .vpk-midipick{margin-left:6px}

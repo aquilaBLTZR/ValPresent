@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>vPresenter 2.0</title>
+<title>vPresenter Pro 1</title>
 <style>
   * { box-sizing: border-box; }
-  html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #0066c3; -webkit-user-select: none; user-select: none; cursor: default; }
+  html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #f59a0a; -webkit-user-select: none; user-select: none; cursor: default; }
   body { -webkit-app-region: drag; font-family: Montserrat, "Segoe UI", sans-serif; }
   /* The nine pictures (assets/splash, 1920x750 for the 960x375 window) share the same blue panel on the left, so a
      fade only changes the photo. The new one fades in on top of the old one, which is hidden once it is covered. */
@@ -13,11 +13,11 @@
   .art.first { transition-duration: .35s; }
   .art.on { opacity: 1; }
   /* Under "VJ software for MCGI Productions": that text's middle is 206 px from the left in this window. */
-  .load { position: absolute; left: 26px; top: 312px; width: 360px; text-align: center; z-index: 50; }
-  .track { position: relative; height: 4px; margin: 0 80px; border-radius: 2px; background: rgba(0, 32, 90, .38); overflow: hidden; }
+  .load { position: absolute; left: 14px; top: 312px; width: 360px; text-align: center; z-index: 50; }
+  .track { position: relative; height: 4px; margin: 0 80px; border-radius: 2px; background: rgba(120, 50, 0, .38); overflow: hidden; }
   .fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 2px; background: #fff; box-shadow: 0 0 6px rgba(255, 255, 255, .5); }
   .msg { margin-top: 9px; height: 14px; color: rgba(255, 255, 255, .93); font-weight: 500; font-size: 10.5px; letter-spacing: .2px;
-         white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 2px rgba(0, 30, 80, .45); }
+         white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 2px rgba(110, 45, 0, .5); }
 </style>
 </head>
 <body>
@@ -27,7 +27,7 @@
   </div>
 <script>
 // ---------- pictures: a random order, a new one every 2 s (fading) ----------
-const PICTURES = 9, EVERY = 2000;
+const PICTURES = 1, EVERY = 2000;
 const order = Array.from({ length: PICTURES }, (_, i) => i + 1);
 for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
 let at = 0, current = null, z = 1;
@@ -35,7 +35,7 @@ function picture(n) {
   const img = new Image();
   img.className = 'art';
   img.alt = '';
-  img.src = '../assets/splash/' + n + '.webp';
+  img.src = '../assets/splash/pro.webp';
   return img.decode().then(() => img, () => img);
 }
 let next = picture(order[0]);
@@ -51,7 +51,7 @@ async function showNext() {
   if (old) setTimeout(() => old.remove(), 1000);
   at = (at + 1) % order.length;
   next = picture(order[at]);
-  setTimeout(showNext, old ? EVERY : EVERY - 350);
+  if (PICTURES > 1) setTimeout(showNext, old ? EVERY : EVERY - 350);
 }
 showNext();
 
@@ -113,14 +113,14 @@ const steps = [
       return i.screens ? plural(i.screens, 'screen', 'screens') + ' found for Screen Output' : 'Screens ready';
     } },
   { at: 4150, text: 'Opening song & loop storage (IndexedDB)…' },
-  { at: 4700, text: 'Restoring last playlist…', run: () => {
+  { at: 4700, text: 'Restoring last project…', run: () => {
       try {
         const s = JSON.parse(localStorage.getItem('vp-html-1.3-v1') || 'null');
         if (!s) return 'Opening playlist…';
         const n = Array.isArray(s.songs) ? s.songs.length : 0;
         const p = Array.isArray(s.playlists) && s.playlists.find(x => x && x.id === s.playlistId);
         return 'Restoring ' + (p && p.name ? '“' + p.name + '” — ' : 'last playlist — ') + plural(n, 'song', 'songs');
-      } catch { return 'Restoring last playlist…'; }
+      } catch { return 'Restoring last project…'; }
     } },
   { at: 5300, text: 'Loading lyric presets & transitions…' },
   { at: 5850, text: 'Opening Playlist Manager…' },

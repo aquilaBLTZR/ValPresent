@@ -99,6 +99,14 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     test: cmd => ipcRenderer.invoke("vp:screens-test", cmd && typeof cmd === "object" ? { op: String(cmd.op || ""), id: Number(cmd.id) || 0, kind: String(cmd.kind || ""), width: Number(cmd.width) || 0, height: Number(cmd.height) || 0 } : null),
     onStatus: callback => { ipcRenderer.on("vp:screens", (event, status) => callback(status)); }
   },
+  // Feed Layers (Pro, electron/feeds.cjs): screens, windows, NDI. NDI frames come over a port handed to the page.
+  feeds: {
+    sources: thumbs => ipcRenderer.invoke("feed:sources", thumbs === true),
+    open: (id, source, audio) => ipcRenderer.invoke("feed:open", String(id), String(source), audio === "mute" ? "mute" : audio === true),
+    ndiList: ips => ipcRenderer.invoke("ndi:list", String(ips || "")),
+    ndiStart: (id, cfg) => ipcRenderer.invoke("ndi:start", String(id), cfg && typeof cfg === "object" ? cfg : {}),
+    ndiStop: id => ipcRenderer.invoke("ndi:stop", String(id))
+  },
   // Updates (2.0, electron/updates.cjs). state: idle | checking | latest | available (portable, or waiting for Download Now) | downloading | ready | error | unsupported
   update: {
     state: () => ipcRenderer.invoke("vp:update-state"),
@@ -114,3 +122,5 @@ contextBridge.exposeInMainWorld("vpDesktop", {
   // The path of a file dropped from Explorer ("" when it has none).
   pathFor: file => { try { return webUtils.getPathForFile(file) || ""; } catch { return ""; } }
 });
+
+ipcRenderer.on("ndi:port", (event, id) => window.postMessage({ vpNdi: id }, "*", event.ports));
