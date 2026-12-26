@@ -1,131 +1,22 @@
-## What's new in vPresenter 2.0.17
+## vPresenter Pro 1
 
-- **Hidden lyrics stay visible to you**: when you hide the lyrics, your own stage still shows them at 30%, exactly where they will come back. You can set the position, size, font and colors before showing them. Nothing shows on Project Output, Lyrics Output, Subtitle Output or Chroma Output
-- **Show by itself**: a new icon next to SHOW and HIDE. Turn it on and hidden lyrics come back when you go to another lyric, with the keys, a click, a phone or a MIDI controller. Clicking the hidden lyric itself shows it too. Opening another song keeps the lyrics hidden until you choose a line. You can also give it a key or a MIDI pad (Keyboard Settings, LYRICS). It is off at first
-- **Fix**: changing the output size while Project Output is open now changes the shape of your stage right away. Before, it kept the old shape, and Stretch to Fill looked squashed there
+A standalone VJ app for the LED wall, built on vPresenter 2.0.17. It installs beside vPresenter 2.0 as its own app, and offers to copy your 2.0 library the first time it opens. 2.0 is not changed.
 
-## What's new in vPresenter 2.0.16
+- **Preview and Output**: left-click a clip to play it on Output, right-click it to see it on Preview first. FADE, CUT, F-T-B or the T-Bar between the two screens sends Preview to Output. The clip's menu is now on Shift+right-click, or on a right-click on its name
+- **Decks**: each song has its own decks of VJ loops, under the layers. Playing loops carry on when you open another song
+- **Feed Layers**: screens, windows, capture cards, cameras and NDI as clips, on layers of their own. Drag the divider to give more room to the VJ layers or to the feeds
+- **Transform on Preview**: click the VJ loops (all as one frame), a feed or the lyrics on Preview and drag. Shift stretches, Alt works from the center, Ctrl on a corner distorts, and the arrow keys nudge
+- **Lyrics Settings change Preview only**, until you send it. Turn on EDIT LIVE to change Output right away
+- **UI Size**: Settings > UI Size makes the whole window smaller or larger, from 70% to 125%. Your outputs keep their size
+- **Projects**: playlists are now projects, in the Project Manager. VJ LAYERS is the only mode
 
-- **Medleys: drag a preset onto a lyric**: drag any text or animation preset from the Presets onto a line in the Lyrics panel, the way you drag a VJ loop. The song uses it from that lyric on, until the next lyric that has its own. The line shows a small mark: click its × to take it off, or press Ctrl+Z. Each part changes together with its first line, on every output
-- While a part with its own preset is live, a change in Lyrics Settings belongs to that part only
-- **My Presets**: a new tab in Presets (the star). **SAVE TEXT** and **SAVE ANIMATION** keep the look you made under a name, and you can use it in any song or drag it onto a lyric. For text you can also save the size and position. Right-click a preset to rename it, update it to what is in use now, or delete it
-- **My effects**: your own overlay videos (light leaks, particles, flashes, anything on black), kept in a library of their own: file manager, EFFECTS tab, **MY EFFECTS**. Add them with **+ ADD VIDEO**, drop them there, or right-click a video in the file manager. Drag one onto a clip in VJ LAYERS and it goes on the layer above it, with the black see-through. Your clip stays where it is. They are there in every song and playlist
-- **VJ LAYERS: clips change places**: drag a clip onto another and the two swap, each with its effects. Before, the clip that was there was lost. Ctrl+drag still copies a clip over the one in the slot
-- **30 new animation presets** (80 in all) with Tracking In / Out and Wave, at the end of the animation tab
-- **Fix**: with Zoom In or Zoom Out, the line no longer jumps to a slightly different size just before it goes out
-- **Removed**: dropping text or a .txt file on vPresenter. Highlighted text can no longer be dragged by accident either. To bring in lyrics, use **IMPORT .TXT** in the song editor, or double-click a .txt in the file manager
+### Installing
 
-## What's new in vPresenter 2.0.15
+Download **vPresenter-Pro-1-Windows.zip**, open it and run the installer. Windows may say it does not know the publisher: choose **More info**, then **Run anyway**.
 
-- **New lyric animation: Tracking In / Tracking Out**: the letters close in to their places, or spread out from them. Both are in TRANSITION-IN and in TRANSITION-OUT, so a line can come in from spread letters and leave by spreading again. They work with Line, Word and Letter reveal
-- **New movement: Wave**: the line moves softly like water the whole time it is on screen. It works with every font, outline and glow, on Project Output, Lyrics Output and Chroma Output (and on subtitles with Mirror presentation)
-- **Movement speed**: a slider under MOVEMENT sets how fast Zoom In, Zoom Out and Wave move, from ¼× to 4×, also while a line is on screen. Double-click it for normal speed. It is saved with the song and in lyrics files
-- **Smoother columns in VJ LAYERS**: the clips you are likely to play next are now loaded beforehand, and all layers of a column change together. Before, each layer waited for its own clip, so the picture lagged before the transition. This uses more memory (about 45 MB for each Full HD clip kept ready, 12 at most)
-- **Broadcast Link**: the link is now shown only when it really works. Cloudflare needs about half a minute to publish a new address, and opening it before that gave "site can't be reached" or a Cloudflare error, on Subtitle Output and on every other page. Turning it on now takes about 40 seconds. vPresenter also keeps checking the link: if Cloudflare drops it, a new link is made and the dialog tells you to copy it again
-- **Video effects are drag and drop only**: a click on a Flash or Fade Flash tile no longer plays it over the show. Drag it to a layer slot or the VJ loops (or right-click it). Keys and MIDI pads you set for the effects still play them
-- **Fix**: with vPresenter minimized, running it from a phone or a MIDI controller now works fully. Before, the next lyric never came and MIDI faders and knobs did nothing until the window was opened again
-- **Fix**: after an effect tile is dragged onto a layer, the arrow keys change the lyrics again instead of moving between the tiles
+### Good to know
 
-## What's new in vPresenter 2.0.14
-
-- **VPCodec is about ten times faster**: turning a video into a VJ loop (.vpc) is now done by a new converter built into vPresenter. It uses Windows' own video decoders (on the graphics chip when there is one) and every processor core but one. On our test laptop a 10-second 1080p clip at Max 1280 wide now takes about 6 seconds instead of about a minute
-- **Cleaner loops**: each picture is compressed more carefully, so gradients and soft edges show fewer blocks, at about the same file size. It is the same .vpc format: your loops play as before, and new ones play in older versions too
-- Converting runs at a lower priority than the show, so it does not slow the outputs during an event
-- A video Windows cannot decode is converted the old way, by itself
-
-## What's new in vPresenter 2.0.13
-
-- **Subtitles sit higher**: Subtitle Output and Chroma Output's subtitle mode now keep the bottom 30% of the picture free, so lower thirds no longer cover the lyric. A second line grows upwards. The vMix title is placed the same way: click **SAVE THE vMIX TITLE** again to get it
-- **Mirror presentation** (in Subtitle Output, and in Chroma Output under Subtitle Mode): the subtitles take the lyric's own look and animation from the presentation (font, colours, outline, glow, shadow, the way lines come in and go out), still low on the screen at subtitle size. It can also go on a key or a MIDI control (Keyboard Settings / MIDI Shortcuts: "Subtitles: Mirror presentation on / off")
-
-## What's new in vPresenter 2.0.12
-
-- **Video effects as VJ loops**: drag a Flash or Fade Flash tile from the VISUALS tab onto a layer slot (or onto the VJ loops) and it becomes a VJ loop clip you can play like any other, in the group VISUALS. Right-click a tile for **Put in the selected layer** / **Add to the VJ loops**
-- A layer that holds only these effects is set to **Screen**, so only the white bars cover the layers under it. On a layer with picture clips, set its blend to Screen or Add yourself
-- Clicking a tile still switches the effect on or off over everything, and press and hold still plays it while held
-- **Playlist Manager**: each playlist's picture now shows the playlist's name, not a line from one of its songs
-
-## What's new in vPresenter 2.0.11
-
-- **Visuals**: a new **VISUALS** tab in the file manager (between your playlist and EFFECTS), with ready-made video effects for the presentation
-- **Video Effects**: the **Flash** group, with **Flash** (bars that cut on and off) and **Fade Flash** (bars that flash and fade out), each **Fast**, **Medium** or **Slow**. They play over the VJ picture and under the lyrics, on every output. Click one to switch it on or off, or press and hold it to play it only while held
-- The Flash effects can go on keys (Settings > Keyboard Settings) and MIDI pads (Settings > MIDI Shortcuts), group VISUALS; a MIDI pad plays the effect while it is held
-
-## What's new in vPresenter 2.0.10
-
-- **Broadcast Link for Wireless Control**: phones and tablets can now control vPresenter from anywhere over the internet, not only on the same Wi-Fi. In Control > Wireless Control (while it is on), tick **Broadcast Link** under the three links: Full Control, Lyric Control and VJ Loop Control each get an internet address to send to the person who uses it. It is the same Broadcast Link as the outputs', so it turns on and off for both
-- Over the internet the phone's preview of Project Output is a picture about 3 times a second (the smooth live video needs the same network). Everything else works as on the same Wi-Fi: one device per link, DISCONNECT and NEW LINK, and the Wireless Control window shows which devices are connected over the internet
-- These links control vPresenter: give each one only to the person who uses it. NEW LINK (in Wireless Control for one link, or in Broadcast Link for all) makes the old address stop working
-
-## What's new in vPresenter 2.0.9
-
-- **Broadcast Link**: Lyrics Output, Subtitle Output, Project Output and VJ Loop Output in a web browser now also work from anywhere over the internet, not only on the same Wi-Fi. Open the output's dialog (Output menu, or the globe next to Project Output / VJ Loop Output) and tick **Broadcast Link** under "Allow other computers": after a few seconds you get a link to copy into OBS, vMix or any browser. It looks the same as on this computer, with the same transparency, subtitle look and Alpha output, and the vMix data source is there too. It is one link for all outputs, so turning it on in one dialog turns it on in all
-- The link comes from Cloudflare, free and without sign-up. It changes each time you turn Broadcast Link on, and Cloudflare gives no uptime guarantee for these quick links. For a link that stays the same, use **OWN DOMAIN…** with a tunnel on your own Cloudflare account and a domain you own
-- Anyone with the link can watch. **NEW LINK** makes a new one and the old link stops working. Broadcast Link is off each time vPresenter starts (a link on your own domain reconnects by itself)
-- Each page over the link gets the VJ loops from this computer, so the first play of a big loop depends on this computer's upload speed
-
-## What's new in vPresenter 2.0.8
-
-- **Fix**: in VJ LAYERS, a clip that is playing now goes off the preview and the outputs at once when you take it off the grid: Remove clip, Remove all clips in column, Delete column, Remove all clips from layer or Delete layer. Before, it kept playing until you clicked an empty clip. Undo brings the clip back to the grid
-
-## What's new in vPresenter 2.0.7
-
-- **Fix**: deleting a VJ loop while it plays on a layer now takes it off the preview and the outputs at once. Before, it stayed there until you clicked an empty clip
-- **Fix**: a VJ loop could freeze in Project Output for many seconds. vPresenter now notices a loop that stops moving and starts it again right away
-- **Smoother preview**: while Project Output is open, the preview on the stage now runs at up to 60 frames a second (it was 30), so fast loops look as smooth there as on the output
-
-## What's new in vPresenter 2.0.6
-
-- **Fix**: vPresenter 2.0.5 could open half-drawn — no menu bar, no file manager, an empty layer grid and song list — when the playlist opened in VJ LAYERS with an effect on a clip. It opens whole again. Your songs, loops and settings were not changed
-
-## What's new in vPresenter 2.0.5
-
-- **Layer effects while held**: new commands "Layer 1: effects while held" (to Layer 8) for MIDI and keys. Give one a pad (Settings > MIDI Shortcuts: LEARN next to it, then tap the pad) and that layer's effects show only while you hold the pad, like a manual effect hit. While it waits, the clip's FX mark is grey with a dashed outline and Effects Settings says WHILE HELD (HELD while you hold it). A toggle button or a fader works too (effects on while it is on); a key turns them on at one press and off at the next. Remove the pad to go back to normal
-
-## What's new in vPresenter 2.0.4
-
-- **MIDI Hold**: hold a pad for an effect, like a manual flash: white while you hold the pad, gone when you let go. It works with Flash, Blackout, Strobe, effects off, bypass, solo and show / hide lyrics, now also from pads that send Notes (most pads do). To set it up, press LEARN next to the command in Settings > MIDI Shortcuts, then press the pad and keep it down for a moment: the row says **Hold**. A quick tap gives **Press** (once per press); you can switch between Press, Hold and Toggle in the row's list. Flash is learned as Hold by default
-- **Momentary fixes**: a held effect always goes away when you let go of the pad (also while learning another command, or when the controller is unplugged), a long press while learning no longer turns into a toggle, and Hold no longer switches off an effect that was already on
-- **Flash, Blackout and Strobe** work together: a Flash during a Blackout shows white, and Strobe keeps flickering after a Flash
-
-## What's new in vPresenter 2.0.3
-
-- **Update automatically**: a new checkbox in the update window (Help > Check for Updates, or Settings > Update Automatically). On, as before, new versions download by themselves. Off, vPresenter shows a new version first and asks: **Download Now**, **Remind Me Tomorrow** or **Skip This Version**
-- When an update has finished downloading, the update window opens again so you can click **Restart & Update** (or later)
-- **FX on / off**: click the FX mark on a clip to switch its effects off and on (the settings are kept). Effects Settings has the same switch: CLIP EFFECTS ON / OFF
-
-## What's new in vPresenter 2.0.2
-
-- **Light mode**: buttons are now filled blue with white text instead of hollow, for better contrast. The selected ones are a deep navy, DELETE buttons stay red, and the song list and lyric lines stay white
-
-## What's new in vPresenter 2.0.1
-
-- **Effects for VJ LAYERS**: a new EFFECTS tab in the file manager with 34 effects — Chroma Key (with an eyedropper), Luma Key, Shape Mask, Invert, Brightness / Contrast, Hue / Saturation, Colorize, Duotone, Black & White, Color Balance, Posterize, Threshold, Solarize, Hue Cycle, Blur, Glow, Zoom Blur, Sharpen, Transform, Mirror, Kaleidoscope, Tile, Wave, Twirl, Shake, Pixelate, RGB Split, Edge Detect, Vignette, Film Grain, Scanlines, Trails, Strobe and Pulse. Drag one onto a clip (or right-click a clip > Add effect…). Its settings show in the new Effects Settings strip under the layers and belong to that clip: they stay with it when you move or copy it, and Undo brings them back
-- **Flash, Blackout and Strobe**: new commands for the keyboard and MIDI that cover the VJ picture (the lyrics stay on top)
-- **LAYERS stays on in its playlist**: a playlist starts in SINGLE. Clicking LAYERS asks first, every time, in a small box next to where you clicked; once you switch, that playlist stays in LAYERS (no switching back by mistake). SINGLE comes back only in another playlist or a new one
-- **MIDI**: on / off commands follow your controller — a Note switches once per press, Momentary is on only while you hold the pad (a manual flash), Toggle follows the button's own on / off, a fader switches past the middle. A Program Change runs the command it is set to; one set to nothing plays the column (LAYERS) or VJ loop (SINGLE) of its number (a box in MIDI Shortcuts turns this off)
-- **Alpha output** for Project Output and VJ Loop Output in a web browser (OBS / vMix): see-through where there is no picture, such as keyed parts; off, those parts stay black
-- **File manager**: with several files selected, drag them from anywhere on their rows, not only from the icon; on a narrow file manager the other tabs show as icons
-- The Window menu is now called **Output**
-
-## What's new in vPresenter 2.0
-
-- **Walkthrough**: learn vPresenter by doing it, in the app itself. The Basic Walkthrough starts when you open vPresenter (until you finish it, or tick "Don't show this when vPresenter opens") and takes you through one whole song: make a playlist, find a song, find your videos in the file manager and drag one in as a VJ loop, open Project Output, go live, then save the song, the lyrics and the playlist. The Full Walkthrough covers every feature the same hands-on way, chapter by chapter. Both are in the new Walkthrough menu and can be skipped at any time
-- **Playlist Manager**: every playlist at a glance when vPresenter opens; each playlist keeps its own aspect ratio and its own folder of files. A new vPresenter starts with an empty library: make your first playlist with NEW PLAYLIST
-- **Automatic updates**: vPresenter tells you when a new version is out, downloads it in the background and installs it when you click Restart & Update (or the next time you close it)
-- **Menu bar**: File, Edit, Output, Control, Settings, Show, Walkthrough and Help
-- **vPresenter Library**: several playlists, saved and opened as .vplibrary files
-- **Outputs**: Chroma Output, Subtitle Output, VJ Loop Output, and Project Output / VJ Loop Output in OBS or vMix as a browser source
-- **Screen Output**: send Project Output or VJ Loop Output straight to a screen or LED wall, with Stretch to Fill for square LED walls
-- **Wireless Control**: run lyrics and VJ loops from a phone or tablet, with a smooth live preview
-- **MIDI Shortcuts** and new **Keyboard Settings**
-- **File manager**: Desktop, drives and the open playlist's own folder side by side (adjustable), half the window high, thumbnails, list (the default) and icon views, undo / redo
-- **Its own folder**: vPresenter keeps its files in vPresenter in your user folder (C:\Users\<name>\vPresenter), not in Documents, so Windows Security's ransomware protection no longer blocks it; playlist folders from Documents\vPresenter are copied over by themselves
-- **New layout**: Playlist, Lyrics Settings and Presets side by side on top; the preview is smaller, so the VJ loops and lyrics get 60% of the right side
-- **VPCodec**: convert videos to smooth .vpc loops
-- The live lyric stays in the middle of the lyrics list, in the app and on Wireless Control
-- **New splash screen** with pictures from MCGI events
-
-### Install
-
-Download vPresenter-2.0-Windows.zip, unzip it and run vPresenter-2.0-Setup.exe. If Windows SmartScreen warns, click More info, then Run anyway. Once installed, vPresenter updates itself.
+- NDI needs the free NDI Tools on the computer. The sound of an NDI source is not received
+- The mouse pointer always shows in screen and window captures
+- Feeds are not in the web outputs (the browser sources for OBS and vMix)
+- vPresenter Pro does not update itself yet: install a new version over this one. Your songs, loops and settings are kept

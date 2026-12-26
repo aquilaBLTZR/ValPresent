@@ -4,6 +4,11 @@
    shortcuts keep working. Submenus use the triangle rule: while the pointer heads for an open submenu it may cross the
    items below its parent without switching to them. ===== */
 const VPM_DESK=!!(window.vpDesktop&&window.vpDesktop.win);
+/* Pro: Settings > UI Size. The zoom of the main window alone (webFrame, electron/preload.cjs): the outputs keep their size. */
+const VPM_UI=[[70,'Extra Small'],[80,'Small'],[90,'Compact'],[100,'Normal'],[110,'Large'],[125,'Extra Large']],VPM_UIOK=VPM_DESK&&!!window.vpDesktop.uiSize;
+let vpmUi=(()=>{let v=0;try{v=+localStorage.getItem('vp-ui-size')}catch(e){}return VPM_UI.some(x=>x[0]===v)?v:100})();
+function vpmUiSet(v){vpmUi=v;try{localStorage.setItem('vp-ui-size',v)}catch(e){}window.vpDesktop.uiSize(v/100)}
+if(VPM_UIOK)window.vpDesktop.uiSize(vpmUi/100);
 const vpmEsc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const vpmHasSong=()=>!!(S.songs&&S.songs[S.song]);
 let vpmPerfOn=false,vpmPerfTimer=0,vpmFps={n:0,t:0,v:0,raf:0},vpmBar=null,vpmLayer=null,vpmTop=null,vpmMouse=[],vpmAimTimer=0;
@@ -43,7 +48,7 @@ function vpmModel(){const L=window.vpLibrary;return[
   {label:'Subtitle Output',cmd:'output.subtitleOut',run:()=>window.vpOpenSubtitleOutput&&vpOpenSubtitleOutput(),dot:()=>typeof overlayStatus!=='undefined'&&overlayStatus?overlayStatus.subtitleClients||0:0}]},
  {id:'control',label:'Control',items:[{label:'Wireless Control…',cmd:'control.wireless',on:()=>!!(typeof vpcStatus!=='undefined'&&vpcStatus&&vpcStatus.on),run:()=>window.vpOpenControl&&vpOpenControl()},'-',
   ...VPC_ROLES.map(([r,n])=>({label:n,run:()=>window.vpOpenControl&&vpOpenControl(),dot:()=>{let d=typeof vpcStatus!=='undefined'&&vpcStatus?.devices?.[r];return d&&d.online?1:0},get tip(){let d=typeof vpcStatus!=='undefined'&&vpcStatus?.devices?.[r];return d?d.name+(d.online?'':' (away)'):'Not connected'}}))]},
- {id:'settings',label:'Settings',items:[{label:'Output Settings',cmd:'output.settings',run:()=>$('#outputSettings').click()},'-',{label:'Keyboard Settings',cmd:'help.shortcuts',run:()=>vpkOpen()},{label:'MIDI Shortcuts',cmd:'settings.midi',run:()=>window.vpOpenMidi&&vpOpenMidi()},'-',{label:'Themes',run:()=>$('#uiLook').click()},
+ {id:'settings',label:'Settings',items:[{label:'Output Settings',cmd:'output.settings',run:()=>$('#outputSettings').click()},'-',{label:'Keyboard Settings',cmd:'help.shortcuts',run:()=>vpkOpen()},{label:'MIDI Shortcuts',cmd:'settings.midi',run:()=>window.vpOpenMidi&&vpOpenMidi()},'-',{label:'Themes',run:()=>$('#uiLook').click()},{label:'UI Size',if:()=>VPM_UIOK,sub:VPM_UI.map(([n,t])=>({label:t,hint:n+'%',on:()=>vpmUi===n,run:()=>vpmUiSet(n)}))},
   '-',{label:'Update Automatically',if:()=>!!(window.vpUpdate&&vpUpdate.canAuto()),on:()=>!!(window.vpUpdate&&vpUpdate.auto()),tip:'On: new versions download by themselves and install the next time vPresenter restarts or closes. Off: vPresenter shows a new version first (Download Now, Remind Me Tomorrow or Skip This Version).',run:()=>vpUpdate.setAuto(!vpUpdate.auto())},{label:'High-Performance Graphics',if:()=>!!vpmGpu&&vpmGpu.count>1,on:()=>!!vpmGpu&&vpmGpu.next!=='saving',get tip(){return vpmGpu?'Now drawing on: '+(vpmGpu.name||'unknown')+'. On: the faster graphics chip. Off: Windows chooses (power saving). Applies the next time vPresenter starts.':''},run:()=>vpmGpuToggle()}]},
  {id:'show',label:'Show',items:[{label:'Performance Check',cmd:'show.performance',on:()=>vpmPerfOn,run:()=>vpmPerf(!vpmPerfOn)},...(VPM_DESK?['-',{label:'Full Screen',cmd:'show.fullscreen',on:()=>!!vpmWinState.fullscreen,run:()=>vpmWin('fullscreen')}]:[])]},
  {id:'walk',label:'Walkthrough',items:[{label:'Basic Walkthrough',tip:'The essentials, in the real app',run:()=>window.vpWalkthrough&&vpWalkthrough.start('basic')},{label:'Full Walkthrough',tip:'Every part of vPresenter, chapter by chapter',run:()=>window.vpWalkthrough&&vpWalkthrough.start('full')}]},

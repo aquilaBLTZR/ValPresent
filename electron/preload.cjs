@@ -2,7 +2,7 @@
 // the operator's preview of Project Output, Project Output's fullscreen, the window buttons and the performance check;
 // 2.0: VPCodec in its own window, reading a file the app was given (converted loops, files dropped from Explorer).
 // The page sees window.vpDesktop only when it runs inside the desktop app.
-const { contextBridge, ipcRenderer, webUtils } = require("electron");
+const { contextBridge, ipcRenderer, webFrame, webUtils } = require("electron");
 
 contextBridge.exposeInMainWorld("vpDesktop", {
   overlay: {
@@ -24,6 +24,8 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     action: name => ipcRenderer.invoke("vp:win", String(name)),
     onState: callback => { ipcRenderer.on("vp:win-state", (event, state) => callback(state)); }
   },
+  // Settings > UI Size: the size of this window's page only (Project Output and the other windows keep theirs).
+  uiSize: factor => webFrame.setZoomFactor(Math.max(0.5, Math.min(2, Number(factor) || 1))),
   // Performance check: {cpu %, ram bytes, ramTotal, vram bytes or null, vramTotal, processes}.
   perf: () => ipcRenderer.invoke("vp:perf"),
   gpu: () => ipcRenderer.invoke("vp:gpu"),

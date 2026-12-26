@@ -84,7 +84,11 @@ async function capturePreview() {
   let img = null;
   try {
     if (outputWindow && !outputWindow.isDestroyed() && outputWindow.isVisible()) img = await (controlOutputRect ? outputWindow.webContents.capturePage(controlOutputRect) : outputWindow.webContents.capturePage());
-    else if (mainWindow && !mainWindow.isDestroyed() && controlStageRect && !mainWindow.isMinimized()) img = await mainWindow.webContents.capturePage(controlStageRect);
+    else if (mainWindow && !mainWindow.isDestroyed() && controlStageRect && !mainWindow.isMinimized()) {
+      // the page reports the stage in its own pixels: UI Size makes them larger or smaller than the window's
+      const z = mainWindow.webContents.getZoomFactor() || 1, q = controlStageRect, n = v => Math.round(v * z);
+      img = await mainWindow.webContents.capturePage({ x: n(q.x), y: n(q.y), width: n(q.width), height: n(q.height) });
+    }
   } catch { img = null; }
   if (!img || img.isEmpty()) return null;
   if (img.getSize().width > 480) img = img.resize({ width: 480, quality: "good" });

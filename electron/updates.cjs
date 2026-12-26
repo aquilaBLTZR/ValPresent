@@ -53,7 +53,8 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
   }
 
   function setup() {
-    // Pro 1 has no update feed of its own yet (2.0's releases must not replace it), so only the test feed works
+    // Pro has no update feed of its own: its releases (tags pro-v*) are never the repository's latest, which belongs to 2.0,
+    // and 2.0's must not replace it. So only the test feed works; the update window links to Pro's releases (updatePage).
     if (!TEST) { upd.state = "unsupported"; return; }
     try { updater = require("electron-updater").autoUpdater; } catch (e) { console.error("updater", e); upd.state = "unsupported"; return; }
     if (TEST) {

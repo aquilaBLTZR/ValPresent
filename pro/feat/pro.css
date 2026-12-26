@@ -45,3 +45,22 @@ body.chroma-mode #vpFeedsOut{display:none}body.vp-proxy-on #vpFeedsOut{content-v
 .prf-srcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-height:210px;overflow:auto}.prf-win .prf-srcs button{padding:4px;text-align:left}.prf-srcs button.on{border-color:var(--pro)!important;box-shadow:0 0 0 1px var(--pro)}.prf-srcs img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}.prf-srcs i{display:block;font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* the old VJ size editor is replaced by the transform on Preview */
 .vp-sec:has(.vp-vj){display:none!important}
+/* ---- the Layers panel, minimal: icons with tooltips instead of texts, 16:9 slots, decks and tools in one row under the grid ---- */
+body.vp-layers-mode .panel.controls{gap:5px}
+body.vp-layers-mode .panel.controls>h3.vp-title-row,body.vp-layers-mode .vpl-trans>h3,body.vp-layers-mode .vpl-trans>.caption{display:none!important}
+#vpDeck>.vpl-bar{order:2;flex-wrap:nowrap;gap:8px;margin:5px 0 0}
+#vpDeck #proDecks{flex:1 1 auto;min-width:0;scrollbar-width:none}
+.vpl-tools{flex:0 0 auto;flex-wrap:nowrap;gap:3px}
+.vpl-tools button,.vpl-tools .vpl-hist{width:26px;height:24px;padding:0;justify-content:center}
+.vpl-tools .vpl-codec{width:auto;min-width:32px;padding:0 6px}
+.vpl-corner{gap:4px;padding:0 4px}.vpl-corner>span{flex:1 1 auto;min-width:0;overflow:hidden;white-space:nowrap}
+.vpl-cell{height:calc(var(--sq,36px) + 15px)}
+.vpl-head{height:calc(var(--sq,36px) + 15px);min-height:47px;gap:3px;padding-top:2px;padding-bottom:2px}
+.vpl-cell>.vpl-strip{flex-basis:12px;height:12px;padding:0 4px!important}
+.vpl-strip i{font-size:8px;line-height:12px}
+.vpl-strip .vpl-add{width:100%;font-size:11px;line-height:11px;text-align:center;opacity:.45}
+body.vp-layers-mode .vpl-trans{gap:4px 10px;padding-top:5px}
+body.vp-layers-mode .vpl-trans .duration-card{padding:0;border:0!important;background:none!important}
+body.vp-layers-mode .vpl-trans .duration-card label,body.vp-layers-mode .vpl-trans .duration-card.editing .duration-pick,body.vp-layers-mode .vpl-trans .duration-card label span{display:none}
+body.vp-layers-mode .vpl-trans .duration-card.editing label{display:flex}
+.prf-ic{font-size:9px}

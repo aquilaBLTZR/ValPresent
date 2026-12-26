@@ -4,6 +4,11 @@
 - Feature files are in `pro/feat` (committed, unlike 2.0's `.dev/feat`); splice with `node pro/feat/inject.cjs`. Never run 2.0's inject on this branch.
 - Its own app: package name `vpresenter-pro` (profile `%APPDATA%\vpresenter-pro`), folder `C:\Users\<name>\vPresenter Pro`, no update feed
   (`updates.cjs`: 2.0's releases must not replace it). `electron/bring-library.cjs` offers to copy 2.0's library once.
+- The Layers panel is minimal on purpose (the user's wish): icons with tooltips, no hints or titles; the grid corners hold the title and the
+  + buttons, `.vpl-bar` (under the grid) the decks and tools. `VPL_SQ` 36 / `VPL_CW` 67. UI Size: `vpmUiSet`, the main window's own zoom.
+- Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
+  `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
+  No `latest.yml`. `RELEASE-NOTES.md` on this branch is Pro's only.
 - `pro.js`: Output is 2.0's path unchanged (`S.style`, live clips, `outputBus`). Preview is an iframe `?output=1&pv=1` on channel
   `vpresenter-pro-preview`, fed by `proPv()`. Staged state: `proS()` (`next`, `fnext`, `st`), `S.frame` / feed cells `{tf, out}`; `proTake()` sends it.
   Style controls run between `proEnter` / `proExit`, where `S.style` is the staged look; `proUi` / `proText` split `applyStyle`.

@@ -202,6 +202,6 @@ window.addEventListener('keydown',async e=>{if(!document.body.classList.contains
 if(VP141.ui){S.keys=vpkClean(S.keys);if(S.keyPresets&&typeof S.keyPresets==='object'){let o={};for(const[n,m]of Object.entries(S.keyPresets).slice(0,50))o[String(n).slice(0,40)]=vpkClean(m);S.keyPresets=o}else S.keyPresets={};if(typeof S.keyPreset!=='string'||(S.keyPreset&&!S.keyPresets[S.keyPreset]))S.keyPreset='';
  vpkReindex();
  let ob=$('#openShortcuts');if(ob)ob.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();vpkOpen()},true);
- let bar=$('.vpl-bar .vpl-tools');if(bar){let b=document.createElement('button');b.type='button';b.className='vpl-map';b.title='Map mode: click a control, then press a key';b.innerHTML=vpIcon('map',12)+' MAP KEYS';b.onclick=()=>vpkMap(true);bar.prepend(b)}
+ let bar=$('.vpl-bar .vpl-tools');if(bar){let b=document.createElement('button');b.type='button';b.className='vpl-map';b.title='Map keys: click a control, then press a key';b.setAttribute('aria-label','Map keys');b.innerHTML=vpIcon('map',13);b.onclick=()=>vpkMap(true);bar.prepend(b)}
  new MutationObserver(()=>{let bg=$('#shortcutsModal');if(bg?.classList.contains('open')&&!vpkEd)vpkOpen();if(bg&&!bg.classList.contains('open')&&vpkEd)vpkEd=null}).observe($('#shortcutsModal'),{attributes:true,attributeFilter:['class']});
  vpkApplied()}
