@@ -1,6 +1,6 @@
 /* ===== 2.0.1 EFFECTS ===== */
 /* a clip drawn with its effects: laid exactly over its (hidden) video */
-.vpl-fxc{position:absolute;inset:auto;left:calc(50% + var(--vj-x,0)*1%);top:calc(50% + var(--vj-y,0)*1%);width:calc(var(--vj-w,100)*1%);height:calc(var(--vj-h,100)*1%);transform:translate(-50%,-50%);object-fit:var(--vj-fit,cover);background:transparent;pointer-events:none}
+.vpl-fxc{position:absolute;inset:0;width:100%;height:100%;object-fit:var(--fit,cover);background:transparent;pointer-events:none}
 /* Flash / Blackout / Strobe: over the VJ picture, under the lyric */
 /* 2.0.4: two layers, so they combine: the box is the Blackout (black), its ::after the white of a held Flash, a Flash pulse
    and Strobe, over the black (a flash during Blackout is white and the black stays; Strobe works after a pulse) */

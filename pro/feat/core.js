@@ -24,6 +24,8 @@ const VPI={
  layers:'<path d="M12 4 3 8.5l9 4.5 9-4.5Z"/><path d="m3 12.5 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>',
  single:'<rect x="4" y="5" width="16" height="14" rx="1.5"/>',
  expand:'<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path d="M4 4l6 6M20 4l-6 6M20 20l-6-6M4 20l6-6"/>',
+ gear:'<circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="12" r="6.4"/><path stroke-width="3" stroke-linecap="butt" d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3M5.300 5.300l2.100 2.100M16.600 16.600l2.100 2.100M5.300 18.700l2.100-2.100M16.600 7.400l2.100-2.100"/>',
+ reset:'<path d="M4 12a8 8 0 1 0 3-6.200M4 3v5h5"/>',
  map:'<rect x="2" y="7" width="20" height="11" rx="2"/><path d="M6 11h.01M10 11h.01M14 11h.01M18 11h.01M8 14.5h8"/><path d="M12 7V3.5M9.5 5.5 12 3l2.5 2.5"/>'
 };
 function vpIcon(name,size=16,extra=''){return '<svg class="vp-ic" viewBox="0 0 24 24" width="'+size+'" height="'+size+'" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"'+extra+'>'+(VPI[name]||'')+'</svg>'}

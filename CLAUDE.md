@@ -4,29 +4,38 @@
 - Feature files are in `pro/feat` (committed, unlike 2.0's `.dev/feat`); splice with `node pro/feat/inject.cjs`. Never run 2.0's inject on this branch.
 - Its own app: package name `vpresenter-pro` (profile `%APPDATA%\vpresenter-pro`), folder `C:\Users\<name>\vPresenter Pro`, its own update feed
   (`build.publish`: the release `pro-update`, which the workflow fills with the newest installer and `latest.yml`; never 2.0's latest release). `electron/bring-library.cjs` offers to copy 2.0's library once.
-- The Layers panel is minimal on purpose (the user's wish): icons with tooltips, no hints or titles; the grid corners hold the title and the
-  + buttons, `.vpl-bar` (under the grid) the decks and tools. `VPL_SQ` 36 / `VPL_CW` 67. UI Size: `vpmUiSet`, the main window's own zoom.
+- The Layers panel is minimal (the user's wish): icons with tooltips, no hints or titles; the grid corner holds the title and the + buttons, `.vpl-bar`
+  (under the grid) the decks and tools. 1.1: bigger (`VPL_SQ` 66 / `VPL_CW` 118). UI Size: `vpmUiSet`, the main window's own zoom.
+- 1.1 panels (`dock.js`, `window.vpDock`, `S.dock` {L, I}: a layout for the layers alone and one for Input mode): a tree of tab groups. Panels never move in
+  the page, they only get a rectangle (`position: fixed`, set with !important), or the Preview iframe would load again: no transform / contain / container-type on
+  their ancestors. The old column rules (`--vpl-stage-x`, splitters, `applyPaneSizes`) still run but no longer decide anything. New look: `proui.css` (`--ui` variables).
+- 1.1 layers hold sources too: a cell is a loop id or a source id (`feed-…`, `vplIsFeed`, `vplKnown()`); `vplMig` turns 1.0.4's feed layers (`S.feeds.layers`, kept in the data)
+  into layers, once per composition (`mig`). Clip settings (`clip.js`, `window.vpClip`): `S.comp.fx[layer|column].set` (place `tf`, `CS_NUM`, mask, border; checked by
+  `vplCsClean`), and `out` = what Output still shows while an edit waits in Preview. Each engine video sits in `.vpl-box` > `.vpl-pic`, painted by `csPaint`. Engines: `VPL` and `VPL.all`.
+- 1.1 Input mode (`inputs.js`, `window.vpInp`, `S.inp`, for all songs; messages `vp-inputs`, `vp-tbar`): every output draws the inputs in `#vpInputs`. The layers' own stack moves
+  into the input that shows it (`moveBefore`, so nothing restarts); a second place at the same time gets a copy engine until the first goes. One own Layers input, the rest virtual (`of`).
+  `proTake` sends inputs first (`vpInp.take`), then the staged clips. Tests: `tools/break-test/pro-inputs.mjs`, `pro-effects.mjs` (against a running test copy).
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.
 - 2.0's changes come in with a merge of `vpresenter-2.0`; the feature files are merged into `pro/feat` one by one, then injected.
-- The two monitors (1.0.4, `monitors.js`, `window.vpMon`): nothing between them (the user's wish; the T-Bar is gone). Each has a title bar (`.pro-head`):
-  Preview's holds `#proSend`, Output's `#scrollModeButton`, both the zoom. One fitted size for both (`--pro-w` / `--pro-h`); Preview is really laid out larger
-  when zoomed, Output is a transform on `#outputScreen` (measure it with `clientWidth`, not its rect; `vpMon.seen()` is the part that shows).
+- The two monitors (`monitors.js`, `window.vpMon`): nothing between them, except in Input mode (`#proMix`: transitions and the horizontal T-Bar). Each has a title bar
+  (`.pro-head`, also the handle that moves the panel): Preview's holds `#proSend`, Output's `#scrollModeButton`, both the zoom. One fitted size for both (`--pro-w` / `--pro-h`);
+  Preview is really laid out larger when zoomed, Output is a transform on `#outputScreen` (measure it with `clientWidth`, not its rect; `vpMon.seen()` is the part that shows).
   Zoomed in, the operator's preview is captured again at the output's full size (`vpProxy.sharp`: a running capture cannot change its size).
   The monitors' lyric size is the real output's formula scaled down (end of `pro.css`): change it together with `.output-mode .screen-text`.
 - `pro.js`: Output is 2.0's path unchanged (`S.style`, live clips, `outputBus`). Preview is an iframe `?output=1&pv=1` on channel
-  `vpresenter-pro-preview`, fed by `proPv()`. Staged state: `proS()` (`next`, `fnext`, `st`), `S.frame` / feed cells `{tf, out}`; `proTake()` sends it.
+  `vpresenter-pro-preview`, fed by `proPv()`. Staged state: `proS()` (`next`, `st`), `S.frame` {tf, out} (all layers as one); `proTake()` sends it.
   Style controls run between `proEnter` / `proExit`, where `S.style` is the staged look; `proUi` / `proText` split `applyStyle`.
 - Decks: `S.comp.decks` + `deck` (the open deck is comp's own cells; `proDeckStore` writes them back). Layers are shared by all decks.
   `proEng` / `carry` keep another song's clips playing when the song changes.
-- `feeds.js`: `S.feeds`; the main window opens each source once, other windows take the stream from `window.opener` / `parent` `.vpFeeds`.
+- `feeds.js`: the sources (`S.feeds.src`) and the Add Source window (`vpAddSource({layer, col} | {input: true})`); not in the browser outputs. The main window opens each source once, other windows take the stream from `window.opener` / `parent` `.vpFeeds`.
   Shell: `electron/feeds.cjs`, NDI in `electron/ndi-worker.cjs` (koffi + the installed NDI runtime; `koffi.view` does not work in Electron).
   NDI (1.0.2): the worker starts with the app when a feed uses it; one finder knows every typed IP (`look`; whole addresses only, as a new
   finder starts empty), receivers open by address (at once when it is `known`) and are
   opened again when not connected; `ndiConfigDir` sets plain TCP (UDP does not come back across networks: listed, connected, no picture);
   each receiver holds a libuv thread while it waits (`UV_THREADPOOL_SIZE` 64 in feeds.cjs); frames go over the port to a Web Worker (`NDW` in feeds.js), never the main thread. `vpFeeds.count(id)` counts them.
-  Chromium cannot leave the mouse pointer out of a capture. `transform.js`: handles and keys on the Preview (`window.proKey` comes first).
+  Chromium cannot leave the mouse pointer out of a capture. `transform.js`: handles and keys on the Preview (`window.proKey` comes first, only while Preview has the focus).
 
 Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry).
 

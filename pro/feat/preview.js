@@ -51,7 +51,7 @@
    if(!P.want){s.getTracks().forEach(t=>t.stop());return}
    P.stream=s;P.tries=0;s.getVideoTracks()[0]?.addEventListener('ended',()=>{if(P.stream!==s)return;P.stream=null;v.srcObject=null;off();retry()});
    v.srcObject=s;await v.play().catch(()=>{});if(P.stream===s){document.body.classList.add('vp-proxy-on');crop()}}
-  catch(e){P.error=String(e&&e.message||e);retry()}finally{P.busy=false}}
+  catch(e){P.error=String(e&&e.message||e);retry()}finally{P.busy=false;P.sharp()/* zoomed while it was starting */}}
  /* follows the main script's outputConnected (it toggles body.output-connected) */
  /* same stage as with Project Output closed: its padding, frame colours and screen size are read while the output is
     closed and kept while the preview is on (the open-output layout and the main script's sizing are overridden in CSS) */

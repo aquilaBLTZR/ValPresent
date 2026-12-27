@@ -125,21 +125,23 @@ function vfxRun(gl,src,c,w,h,chain,now){let cv=VFXE.cv;if(cv.width<w||cv.height<
   gl.bindFramebuffer(gl.FRAMEBUFFER,pair.fb[k]);gl.useProgram(pr.p);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,read);gl.uniform1i(pr.u.tex,0);
   if(d.prev){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,VFXE.prev);gl.uniform1i(pr.u.prev,1);gl.activeTexture(gl.TEXTURE0)}
   gl.uniform2f(pr.u.res,w,h);gl.uniform1f(pr.u.time,now);
-  for(const q of d.p){let val=vfxParam(d,q,fx.p),u=pr.u['p_'+q.k];if(!u)continue;if(q.t==='c')gl.uniform3fv(u,vfxHex(val));else{let f=q.t==='b'?(val?1:0):val;if(d.prev&&q.k==='amount'&&(c.fresh||!usesPrev))f=0;gl.uniform1f(u,f)}}
+  for(const q of d.p){let val=vfxParam(d,q,fx.p),u=pr.u['p_'+q.k];if(!u)continue;if(q.t==='c')gl.uniform3fv(u,vfxHex(val));else{let f=q.t==='b'?(val?1:0):val;if(d.prev&&q.k==='amount')f=c.fresh?0:Math.pow(f,Math.min(.1,c.dt)*60);/* the same trail at any frame rate */gl.uniform1f(u,f)}}
   gl.drawArrays(gl.TRIANGLES,0,3);read=pair.tex[k];k^=1}
  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,w,h);gl.useProgram(VFXE.present.p);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,read);gl.uniform1i(VFXE.present.u.tex,0);gl.uniform2f(VFXE.present.u.res,w,h);gl.drawArrays(gl.TRIANGLES,0,3);
  let ctx=c.__ctx||(c.__ctx=c.getContext('2d'));ctx.globalCompositeOperation='copy';ctx.drawImage(cv,0,cv.height-h,w,h,0,0,w,h);ctx.globalCompositeOperation='source-over';c.fresh=false;return true}
 function vfxDrop(el){if(el.__fxc){el.__fxc.remove();el.__fxc=null}el.style.filter=''}
 /* one video (or the thumbnail) of a layer that has effects */
-function vfxDraw(el,chain,now){let isV=el.tagName==='VIDEO',c=el.__fxc;
+function vfxDraw(el,chain,now){/* the stage is hidden behind the live picture of Project Output */if(document.body.classList.contains('vp-proxy-on'))return;let isV=el.tagName==='VIDEO',c=el.__fxc;
  if(!c){c=document.createElement('canvas');c.className='vpl-fxc';c.width=c.height=2;c.fresh=true;el.after(c);el.__fxc=c;el.style.filter='opacity(0)'}
  c.style.opacity=isV?getComputedStyle(el).opacity:(el.hidden?'0':'1');
  let vw=isV?el.videoWidth:el.naturalWidth,vh=isV?el.videoHeight:el.naturalHeight;if(!vw||!vh||(isV?el.readyState<2:!el.complete))return;
  let dpr=window.devicePixelRatio||1,bw=(el.offsetWidth||vw)*dpr,bh=(el.offsetHeight||vh)*dpr,s=Math.min(1,Math.max(bw/vw,bh/vh),Math.sqrt(2073600/(vw*vh)));
  let w=Math.max(2,Math.round(vw*s)),h=Math.max(2,Math.round(vh*s));if(c.width!==w||c.height!==h){c.width=w;c.height=h;c.fresh=true}
- let gl=vfxGL();if(!gl){vfxDrop(el);return}vfxRun(gl,el,c,w,h,chain,now)}
+ /* only for a new frame of the loop: a draw for every screen refresh, in every window, starved the loops. A loop without new frames is still drawn 10 times a second (sliders, effects that move) */
+ if(isV){if(!el.__fxn){el.__fxn=1;let f=()=>{el.__fxn++;el.requestVideoFrameCallback(f)};el.requestVideoFrameCallback(f)}if(!c.fresh&&c.n===el.__fxn&&now-c.at<.1)return;c.n=el.__fxn}
+ c.dt=now-(c.at||now);c.at=now;let gl=vfxGL();if(!gl){vfxDrop(el);return}vfxRun(gl,el,c,w,h,chain,now)}
 function vfxFrame(){VFXE.raf=0;if(typeof VPL==='undefined')return;let need=false,now=performance.now()/1000;
- for(const st of VPL.map.values()){let chainOf=id=>id&&!st.fxOff?st.fx.get(id):null;
+ for(const E of VPL.all)for(const st of E.map.values()){let chainOf=id=>id&&!st.fxOff?st.fx.get(id):null;
   if(st.mode==='thumb'){let ch=!st.img.hidden&&chainOf(st.id);if(ch){need=true;vfxDraw(st.img,ch,now)}else if(st.img.__fxc)vfxDrop(st.img);st.vids.forEach(v=>{if(v.__fxc)vfxDrop(v)})}
   else{if(st.img.__fxc)vfxDrop(st.img);for(const v of st.vids){let ch=chainOf(v.dataset.loopId);if(ch){need=true;vfxDraw(v,ch,now)}else if(v.__fxc)vfxDrop(v)}if(chainOf(st.id))need=true}}
  if(need&&!VFXE.failed)VFXE.raf=requestAnimationFrame(vfxFrame)}
@@ -162,9 +164,9 @@ if(typeof isOutputWindow!=='undefined'&&isOutputWindow&&!isOverlayPage&&!isChrom
 
 /* ---------- control window ---------- */
 let vfxPanel=null,vfxPanelSig='',vfxDragType=null,vfxPickEl=null;
-function vfxClipName(L,c){let id=L?.cells[c],l=id&&S.vjLoops.find(x=>x.id===id);return l?l.name:''}
+function vfxClipName(L,c){let id=L?.cells[c],l=id&&vplKnown().get(id);return l?l.l.name:''}
 function vfxSelected(){let C=S.comp,k=C?.fxSel;if(!k)return null;let [lid,cid]=k.split('|'),li=C.layers.findIndex(l=>l.id===lid),c=C.colIds.indexOf(cid);if(li<0||c<0||!C.layers[li].cells[c])return null;return{li,c,L:C.layers[li],key:k,list:vplFxOf(C.layers[li],c)||[]}}
-function vfxSelect(li,c,quiet){let C=S.comp,L=C.layers[li];if(!L||!L.cells[c])return;C.fxSel=vplFxKey(L,c);vplRender();vfxPanelPaint();if(!quiet&&!vplFxOf(L,c)?.length)msg('Drag an effect from EFFECTS onto this clip')}
+function vfxSelect(li,c,quiet){let C=S.comp,L=C.layers[li];if(!L||!L.cells[c])return;C.fxSel=vplFxKey(L,c);vplRender();vfxPanelPaint();if(!quiet&&!vplFxOf(L,c)?.length)msg('Drag an effect from EFFECTS onto this clip');window.vpClip?.show()}
 function vfxOut(){vplOutput()}
 /* 2.0.5: "Layer N: effects while held" (fx.L<n>.hold). Once that command has a control (a MIDI pad, button or fader, or a
    key), Layer N's effects show only while the control is on: held (Hold), switched on (Toggle, a fader past the middle),
@@ -179,7 +181,7 @@ function vplFxHasCtl(id){try{if(typeof S==='undefined'||!VPK_BY[id])return false
 function vplFxGated(L,li){try{if(typeof S==='undefined'||!S.comp||!VFXH)return false;if(li==null)li=S.comp.layers.indexOf(L);if(li<0||li>7)return false;return!VFXH.has(li)&&vplFxHasCtl('fx.L'+(li+1)+'.hold')}catch(e){return false}}
 function vfxHoldRefresh(){if(typeof VP141==='undefined'||!VP141.ui||S.vjLayout!=='layers'||!S.comp)return;try{vplRender();vfxOut()}catch(e){console.error(e)}}
 function vfxHoldSet(i,v){v=!!v;if(VFXH.has(i)===v)return;if(v)VFXH.add(i);else VFXH.delete(i);vfxHoldRefresh()}
-function vfxAdd(li,c,t){if(!vplOn()){msg('Effects work on clips in VJ LAYERS');return false}let C=S.comp,L=C.layers[li],d=VFX.get(t);if(!L||!d)return false;let id=L.cells[c];if(!id){msg('Put a VJ loop in this slot first, then drop the effect on it');return false}
+function vfxAdd(li,c,t){if(!vplOn()){msg('Effects work on clips in VJ LAYERS');return false}let C=S.comp,L=C.layers[li],d=VFX.get(t);if(!L||!d)return false;let id=L.cells[c];if(!id){msg('Put a clip in this slot first, then drop the effect on it');return false}
  C.fx=C.fx||{};let k=vplFxKey(L,c),e=C.fx[k];if(!e||e.loop!==id)e=C.fx[k]={loop:id,list:[]};if(e.list.length>=VPL_FX_MAX){msg('Up to '+VPL_FX_MAX+' effects on one clip');return false}
  e.list.push({id:vplUid(),t,on:true,p:vfxDefaults(t)});C.fxSel=k;vplCommit();vfxOut();vfxPanelPaint();msg(d.name+' on '+vfxClipName(L,c));return true}
 function vfxEntry(){let s=vfxSelected();return s?S.comp.fx[s.key]:null}
@@ -189,11 +191,11 @@ function vfxClipToggle(li,c){let C=S.comp,L=C.layers[li];if(!L||!L.cells[c]||!C.
  let lit=!e.off&&!L.fxOff&&e.list.some(x=>x.on);
  if(lit)e.off=true;else{delete e.off;if(!e.list.some(x=>x.on))e.list.forEach(x=>x.on=true);if(L.fxOff){L.fxOff=false;msg('The effects of '+vplLayerName(L,li)+' are on again')}}
  C.fxSel=k;vplCommit();vfxOut();vfxPanelPaint();return !lit}
-function vfxClear(li,c){let C=S.comp,L=C.layers[li];if(!L)return;delete C.fx?.[vplFxKey(L,c)];vplCommit();vfxOut();vfxPanelPaint()}
+function vfxClear(li,c){let C=S.comp,L=C.layers[li],e=L&&C.fx?.[vplFxKey(L,c)];if(!e)return;e.list=[];delete e.off;vplCommit();vfxOut();vfxPanelPaint()}
 /* Effects Settings: between the layers and the transitions, for the clip in S.comp.fxSel (shown while it has effects) */
 function vfxPanelBuild(){if(vfxPanel)return vfxPanel;let ctl=$('.panel.controls'),tr=ctl?.querySelector('.vpl-trans');if(!ctl)return null;
  let p=document.createElement('section');p.id='vpFxPanel';p.className='vfx-panel';p.setAttribute('aria-label','Effects settings');p.hidden=true;
- if(tr)tr.before(p);else ctl.append(p);vfxPanel=p;
+ vfxPanel=p;(document.getElementById('vpClipFx')||ctl).append(p);
  p.addEventListener('input',e=>{let el=e.target,card=el.closest('.vfx-card'),fx=card&&vfxEntry()?.list.find(x=>x.id===card.dataset.id);if(!fx)return;let q=VFX.get(fx.t)?.p.find(x=>x.k===el.dataset.k);if(!q)return;
   if(q.t==='n'){fx.p[q.k]=Number(el.value);let o=el.parentElement.querySelector('output');if(o)o.textContent=vfxFmt(q,fx.p[q.k]);el.style.setProperty('--v',((el.value-q.mn)/(q.mx-q.mn)*100)+'%')}
   else if(q.t==='c')fx.p[q.k]=el.value.toLowerCase();else if(q.t==='b')fx.p[q.k]=el.checked;else if(q.t==='s')fx.p[q.k]=+el.value;let s=vfxSelected();if(s)vfxPanelSig=vfxSig(s);vfxOutSoon()});
@@ -227,16 +229,15 @@ function vfxParamHtml(fx,q){let v=vfxParam(VFX.get(fx.t),q,fx.p),id='vfx_'+fx.id
  if(q.t==='c'){let pick=fx.t==='chroma';return'<div class="vfx-p vfx-pc"><span>'+vfxEsc(q.l)+'</span><input type="color" data-k="'+q.k+'" value="'+v+'" aria-label="'+vfxEsc(q.l)+'">'+(pick||window.EyeDropper?'<button type="button" class="vfx-eye" data-fa="eyedrop" data-k="'+q.k+'" title="'+(window.EyeDropper?'Pick the color anywhere on the screen (the stage shows the output)':'Pick the color from the picture below')+'" aria-label="Eyedropper"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M10.6 1.9a1.9 1.9 0 0 1 2.7 2.7l-1.5 1.5.8.8-1.1 1.1-.8-.8-5.4 5.4H3v-2.3l5.4-5.4-.8-.8 1.1-1.1.8.8z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></button>':'')+'</div>'}
  if(q.t==='b')return'<label class="vfx-p vfx-pb"><input type="checkbox" data-k="'+q.k+'"'+(v?' checked':'')+'><span>'+vfxEsc(q.l)+'</span></label>';
  return'<label class="vfx-p" for="'+id+'"><span>'+vfxEsc(q.l)+'</span><select id="'+id+'" data-k="'+q.k+'">'+q.o.map((t,i)=>'<option value="'+i+'"'+(i===v?' selected':'')+'>'+vfxEsc(t)+'</option>').join('')+'</select></label>'}
-function vfxPanelPaint(){let p=vfxPanelBuild();if(!p)return;let s=vplOn()?vfxSelected():null,show=!!s&&s.list.length>0;
+function vfxPanelPaint(){let p=vfxPanelBuild();if(!p)return;let s=vplOn()?vfxSelected():null,show=!!s;
  if(!show){if(!p.hidden){p.hidden=true;vfxPanelSig='';dispatchEvent(new Event('resize'))}return}
  let sig=vfxSig(s);
  if(sig!==vfxPanelSig){vfxPanelSig=sig;let nm=vplLayerName(s.L,s.li),clip=vfxClipName(s.L,s.c),live=s.L.liveCol===s.c;
-  p.innerHTML='<div class="vfx-head"><b>EFFECTS SETTINGS</b><span class="vfx-clip" title="'+vfxEsc(clip)+'">'+vfxEsc(nm)+' · column '+(s.c+1)+' · '+vfxEsc(clip)+(live?' <em>LIVE</em>':'')+'</span>'+
-   (live?'':'<button type="button" class="vfx-hbtn" data-fa="play" title="Play this clip">PLAY</button>')+
-   '<button type="button" class="vfx-hbtn'+(S.comp.fx[s.key]?.off?' on':'')+'" data-fa="clipoff" aria-pressed="'+!!S.comp.fx[s.key]?.off+'" title="Turn this clip\'s effects off (the FX mark on the clip does the same)">'+(S.comp.fx[s.key]?.off?'CLIP EFFECTS OFF':'CLIP EFFECTS ON')+'</button>'+
-   '<button type="button" class="vfx-hbtn'+(s.L.fxOff?' on':'')+'" data-fa="layeroff" aria-pressed="'+!!s.L.fxOff+'" title="Turn the effects of '+vfxEsc(nm)+' off (its clips keep them)">'+(s.L.fxOff?'LAYER EFFECTS OFF':'LAYER EFFECTS ON')+'</button>'+
+  p.innerHTML='<div class="vfx-head"><b>EFFECTS</b><span class="vfx-clip"></span>'+(!s.list.length?'':
+   '<button type="button" class="vfx-hbtn'+(S.comp.fx[s.key]?.off?' on':'')+'" data-fa="clipoff" aria-pressed="'+!!S.comp.fx[s.key]?.off+'" title="Turn this clip\'s effects off (the FX mark on the clip does the same)">'+(S.comp.fx[s.key]?.off?'CLIP OFF':'CLIP ON')+'</button>'+
+   '<button type="button" class="vfx-hbtn'+(s.L.fxOff?' on':'')+'" data-fa="layeroff" aria-pressed="'+!!s.L.fxOff+'" title="Turn the effects of '+vfxEsc(nm)+' off (its clips keep them)">'+(s.L.fxOff?'LAYER OFF':'LAYER ON')+'</button>')+
    (vplFxHasCtl('fx.L'+(s.li+1)+'.hold')?'<span class="vfx-held'+(VFXH.has(s.li)?' on':'')+'" title="Layer '+(s.li+1)+': effects while held has a control: this layer\'s effects show only while it is held">'+(VFXH.has(s.li)?'HELD':'WHILE HELD')+'</span>':'')+
-   '<button type="button" class="vfx-x" data-fa="close" title="Hide Effects Settings" aria-label="Hide Effects Settings">×</button></div>'+
+   '</div>'+
    '<div class="vfx-cards">'+s.list.map((fx,i)=>{let d=VFX.get(fx.t);if(!d)return'<section class="vfx-card" data-id="'+fx.id+'"><header><b>'+vfxEsc(fx.t)+'</b><button type="button" class="vfx-x" data-fa="del" aria-label="Remove">×</button></header><p class="vfx-unk">Not in this version of vPresenter.</p></section>';
     return'<section class="vfx-card'+(fx.on?'':' off')+'" data-id="'+fx.id+'" aria-label="'+vfxEsc(d.name)+'"><header><label class="vfx-on" title="On / off"><input type="checkbox" data-fa="on"'+(fx.on?' checked':'')+' aria-label="'+vfxEsc(d.name)+' on"></label><b title="'+vfxEsc(d.desc)+'"><i class="vfx-ic" data-cat="'+d.cat+'"></i>'+vfxEsc(d.name)+'</b>'+
      '<span class="vfx-tools"><button type="button" data-fa="left" title="Earlier in the chain"'+(i?'':' disabled')+' aria-label="Move left">‹</button><button type="button" data-fa="right" title="Later in the chain"'+(i<s.list.length-1?'':' disabled')+' aria-label="Move right">›</button><button type="button" data-fa="reset" title="Back to the default settings" aria-label="Reset">↺</button><button type="button" class="vfx-x" data-fa="del" title="Remove '+vfxEsc(d.name)+'" aria-label="Remove '+vfxEsc(d.name)+'">×</button></span></header>'+
@@ -246,7 +247,7 @@ function vfxPanelPaint(){let p=vfxPanelBuild();if(!p)return;let s=vplOn()?vfxSel
   if(p.hidden){p.hidden=false;dispatchEvent(new Event('resize'))}}
  p.classList.toggle('vfx-flashing',VFXO.flash||VFXO.strobe)}
 /* the clip's thumbnail (a frame of the loop), for picking the key color */
-function vfxPickPaint(cv,s){let l=S.vjLoops.find(x=>x.id===s.L.cells[s.c]),ctx=cv.getContext('2d',{willReadFrequently:true});ctx.fillStyle='#111';ctx.fillRect(0,0,cv.width,cv.height);if(!l?.thumbnail)return;
+function vfxPickPaint(cv,s){let l=S.vjLoops.find(x=>x.id===s.L.cells[s.c]),ctx=cv.getContext('2d',{willReadFrequently:true});ctx.fillStyle='#111';ctx.fillRect(0,0,cv.width,cv.height);if(vplIsFeed(s.L.cells[s.c])){window.vpFeeds?.shot(s.L.cells[s.c],cv);return}if(!l?.thumbnail)return;
  let im=new Image();im.onload=()=>{let r=Math.max(cv.width/im.naturalWidth,cv.height/im.naturalHeight),w=im.naturalWidth*r,h=im.naturalHeight*r;ctx.drawImage(im,(cv.width-w)/2,(cv.height-h)/2,w,h)};im.src=l.thumbnail}
 async function vfxEyeDropper(fx,k){if(!window.EyeDropper){msg('Click the color in the clip picture under the eyedropper');return}
  try{let r=await new EyeDropper().open();if(!r?.sRGBHex)return;let hex=r.sRGBHex.toLowerCase();if(!/^#[0-9a-f]{6}$/.test(hex)){let m=/(\d+),\s*(\d+),\s*(\d+)/.exec(hex);if(!m)return;hex='#'+[m[1],m[2],m[3]].map(n=>(+n).toString(16).padStart(2,'0')).join('')}
@@ -276,7 +277,7 @@ function vfxLibKey(e){let a=document.activeElement,pane=a?.closest?.('.vfx-libpa
 window.vfxLibKey=vfxLibKey;
 window.vfxLibPane=function(el){if(!el||el.__vfx)return;el.__vfx=true;el.classList.add('vfx-libpane');
  el.innerHTML='<div class="vpf-bar"><span class="vpf-tag">EFFECTS</span><input class="vfx-search" type="search" placeholder="Search effects" aria-label="Search effects" spellcheck="false"></div>'+
-  '<p class="vfx-hint">Drag an effect onto a clip in VJ LAYERS. Its settings show under the layers.</p><div class="vfx-lib" role="listbox" aria-label="Effects" tabindex="0"></div>';
+  '<p class="vfx-hint">Drag an effect onto a clip in VJ LAYERS. Its settings show in Clip Settings.</p><div class="vfx-lib" role="listbox" aria-label="Effects" tabindex="0"></div>';
  vfxLibWire(el)};
 /* right-click on a clip: Add effect… opens the library at the click */
 function vfxPick(li,c,x,y){vfxPickClose();let box=document.createElement('div');box.id='vfxPick';box.className='vfx-pickbox vfx-libpane';box.setAttribute('role','dialog');box.setAttribute('aria-label','Add an effect');

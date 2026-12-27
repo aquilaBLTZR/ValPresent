@@ -5,12 +5,12 @@ const VPC_ROLES=[['full','Full Control','Lyrics, presets and VJ loops'],['lyrics
 let vpcStatus=null,vpcModal=null,vpcLast='',vpcThumbSig='',vpcStageSig='';
 function vpcOk(){return!!window.vpDesktop?.control&&!(typeof isOutputWindow!=='undefined'&&(isOutputWindow||isChromaWindow))&&!(typeof isOverlayPage!=='undefined'&&isOverlayPage)}
 /* what the phones see: projects, songs, the song's lines, the live line, the loops, the layers */
-function vpcState(){let s=song(),L=S.vjLayout==='layers'&&S.comp?S.comp:null,known=new Set(S.vjLoops.map(l=>l.id));
+function vpcState(){let s=song(),L=S.vjLayout==='layers'&&S.comp?S.comp:null,known=vplKnown();
  return JSON.stringify({playlists:(S.playlists||[]).filter(p=>!p.auto).map(p=>({id:p.id,name:p.name})),playlistId:S.playlistId||'',songs:S.songs.map(x=>x.name),song:s?S.song:-1,title:s?s.name:'',
   lines:s?s.lines.slice(0,400):[],live:s?S.live:-1,visible:!!(lyricsVisible&&!lyricsHiding),layout:L?'layers':'single',
   loops:S.vjLoops.map(l=>({id:l.id,name:l.name,thumb:!!l.thumbnail})),liveLoop:Number(S.liveLoop)||0,
   presets:window.vpPresets?{...window.vpPresets.on(),rev:window.vpPresets.rev}:null,
-  comp:L?{cols:L.cols,sel:L.sel|0,layers:L.layers.map((x,i)=>({name:vplLayerName(x,i),cells:x.cells.map(id=>id&&known.has(id)?id:null),liveCol:x.liveId?x.liveCol:null}))}:null})}
+  comp:L?{src:S.feeds.src.map(x=>({id:x.id,name:x.name})),cols:L.cols,sel:L.sel|0,layers:L.layers.map((x,i)=>({name:vplLayerName(x,i),cells:x.cells.map(id=>id&&known.has(id)?id:null),liveCol:x.liveId?x.liveCol:null}))}:null})}
 function vpcTick(){if(!vpcStatus||!vpcStatus.running)return;let D=window.vpDesktop.control;
  let j;try{j=vpcState()}catch(e){return}if(j!==vpcLast){vpcLast=j;D.publish(j)}
  let ts=S.vjLoops.map(l=>l.id+(l.thumbnail?l.thumbnail.length:0)).join('|');if(ts!==vpcThumbSig){vpcThumbSig=ts;D.thumbs(S.vjLoops.map(l=>({id:l.id,thumbnail:l.thumbnail||''})))}

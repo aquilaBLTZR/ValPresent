@@ -363,7 +363,7 @@ function vpfPaneHtml(root){return '<div class="vpf-pane" data-root="'+root+'"><d
  '<button type="button" data-view="icons" title="Icon view (Ctrl + mouse wheel: icon size)" aria-label="Icon view" aria-pressed="false"><svg viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="9" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="2.5" y="9" width="4.5" height="4.5" rx="1"/><rect x="9" y="9" width="4.5" height="4.5" rx="1"/></svg></button></div>'+
  '<button type="button" class="vpf-new" title="New folder (Ctrl+Shift+N)" aria-label="New folder"><svg viewBox="0 0 16 16"><path d="M1.5 4.2c0-.5.4-.9.9-.9h3.3l1.3 1.4h6.6c.5 0 .9.4.9.9v6.2c0 .5-.4.9-.9.9H2.4a.9.9 0 0 1-.9-.9z"/><path d="M8 7v4M6 9h4"/></svg></button></div>'+
  '<div class="vpf-list" tabindex="0" role="listbox" aria-multiselectable="true" aria-label="'+(root==='desktop'?'Desktop':'Project')+' files"></div></div>'}
-function vpfLayout(){if(!vpfEl)return;let app=document.querySelector('.app');if(!app)return;
+function vpfLayout(){if(!vpfEl)return;let app=document.querySelector('.app');if(!app)return;vpfState.folded=false;
  vpfEl.classList.toggle('both',!!vpfState.both);vpfEl.classList.toggle('folded',!!vpfState.folded);vpfEl.dataset.root=vpfState.root;
  vpfEl.querySelectorAll('.vpf-tabs [data-root]').forEach(b=>{let on=vpfState.both?b.dataset.root!=='effects'&&b.dataset.root!=='visuals':b.dataset.root===vpfState.root;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
  vpfEl.querySelector('.vpf-both').classList.toggle('on',!!vpfState.both);vpfEl.querySelector('.vpf-both').setAttribute('aria-pressed',String(!!vpfState.both));
@@ -397,7 +397,7 @@ function vpfSplitKey(e){let k=e.key,v=vpfSplitNow();if(e.ctrlKey||e.altKey||e.me
  if(k==='ArrowLeft'||k==='ArrowUp')vpfSplitSet(v-.05);else if(k==='ArrowRight'||k==='ArrowDown')vpfSplitSet(v+.05);
  else if(k==='Home')vpfSplitSet(VPF_SPLIT[0]);else if(k==='End')vpfSplitSet(VPF_SPLIT[1]);else if(k==='Enter'||k===' ')vpfSplitSet(.5);else return false;
  return true}
-function vpfOn(){return!!vpfEl&&matchMedia('(min-width:1101px)').matches}
+function vpfOn(){return!!vpfEl}/* Pro 1.1: a panel like the others (dock.js) */
 function vpfApplyOn(){document.documentElement.classList.toggle('vpf-on',vpfOn());vpfLayout()}
 async function vpfStart(){const D=window.vpDesktop;if(!D?.files||typeof isOutputWindow!=='undefined'&&(isOutputWindow||isChromaWindow)||typeof isOverlayPage!=='undefined'&&isOverlayPage||!VP141.ui)return;
  let app=document.querySelector('.app');if(!app)return;

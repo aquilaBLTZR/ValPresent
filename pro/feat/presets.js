@@ -227,7 +227,7 @@ const vpMotTip=p=>'In: '+VP_MOTION_NAMES[p[1]].toLowerCase()+(p[2]!=='FULL'?' ('
  let spl=document.createElement('div');spl.className='splitter vertical';spl.id='split-presets';spl.setAttribute('role','separator');spl.setAttribute('aria-label','Resize the presets');
  sp.after(pan,spl);S.panes=S.panes||{};if(!(+S.panes.presets>0))S.panes.presets=260;
  const place=()=>{let w=innerWidth,p=+S.panes.playlist||220,s=+S.panes.settings||250,pw=Math.round(Math.max(200,Math.min(420,+S.panes.presets||260)));
-  let on=w>1100&&w-p-s-pw-50>=1000;root.classList.toggle('vpp-col',on);root.style.setProperty('--presets-width',pw+'px');
+  let on=true;/* Pro 1.1: always a panel of its own (dock.js places it) */root.classList.toggle('vpp-col',on);root.style.setProperty('--presets-width',pw+'px');
   if(on&&box.parentNode!==pan)pan.append(box);else if(!on&&box.parentNode!==set){let h=set.querySelector('h3');if(h)h.after(box);else set.prepend(box)}};
  let ap=window.applyPaneSizes;if(typeof ap==='function')window.applyPaneSizes=function(){place();return ap.apply(this,arguments)};
  /* the main script's own resize listener runs first (by reference): size again when the column comes or goes */

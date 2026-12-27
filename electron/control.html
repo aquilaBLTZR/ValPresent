@@ -235,7 +235,7 @@ function render(){if(!S)return;
   if(box.dataset.sig!==sig2){box.dataset.sig=sig2;box.innerHTML=(S.loops||[]).map((l,i)=>'<button type="button" class="tile" data-n="'+(i+1)+'" title="'+esc(l.name)+'">'+(l.thumb?'<img alt="" loading="lazy" src="'+BASE+'/thumb/'+encodeURIComponent(l.id)+'">':'')+'<b>'+(i+1)+'</b><span>'+esc(l.name)+'</span></button>').join('')||'<p style="color:var(--muted)">No VJ loops.</p>'}
   box.querySelectorAll('.tile').forEach(t=>t.classList.toggle('live',+t.dataset.n===S.liveLoop))}
  else{let g=$('#grid'),C=S.comp||{layers:[],cols:0},cols=C.cols||0,tmpl='64px repeat('+cols+',minmax(78px,1fr))';
-  let by=new Map((S.loops||[]).map(l=>[l.id,l])),sig3=JSON.stringify(C)+'|'+(S.loops||[]).length;
+  let by=new Map([...(S.loops||[]),...(C.src||[])].map(l=>[l.id,l])),sig3=JSON.stringify(C)+'|'+(S.loops||[]).length;
   if(g.dataset.sig!==sig3){g.dataset.sig=sig3;
    let head='<div class="lr" style="grid-template-columns:'+tmpl+'"><span></span>'+Array.from({length:cols},(_,c)=>'<button type="button" class="colh" data-col="'+c+'">▸ '+(c+1)+'</button>').join('')+'</div>';
    let rows=C.layers.map((L,li)=>({L,li})).reverse().map(({L,li})=>'<div class="lr" style="grid-template-columns:'+tmpl+'"><button type="button" class="ln" data-clear="'+li+'" title="Clear this layer">'+esc(L.name)+'</button>'+

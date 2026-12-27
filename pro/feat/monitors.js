@@ -3,7 +3,8 @@
    the picture's middle away from the monitor's, in parts of the fitted picture (so they hold when the panels are resized).
    Preview's picture is really laid out larger (its handles keep their size); Output's is a transform on #outputScreen, whose
    layout, and with it everything measured from it, stays as it is.
-   Wheel: zoom at the pointer. Middle button, or Space, and drag: move the picture (Output: any drag). Ctrl + = / - / 0. ===== */
+   Wheel: zoom at the pointer. Middle button and drag: move the picture (Output: any drag; Space and drag too, when Space is no
+   command's key: it sends Preview to Output unless changed). Ctrl + = / - / 0. ===== */
 /* Preview's own page (pro.css: the lyric's size there) */if(PRO_PV)document.documentElement.classList.add('pro-pv');
 (function(){if(!VP141.ui)return;const pv=$('#proPv'),st=$('.stage'),scr=$('#outputScreen');if(!pv||!st||!scr)return;
  const BAR=24,PAD=6,MIN=.2,root=document.documentElement.style,box=pv.querySelector('.pro-scr'),frm=box.querySelector('iframe'),
@@ -30,9 +31,9 @@
   g.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let a=b.dataset.z;b.blur();if(a==='in')zoom(m,m.z*STEP);else if(a==='out')zoom(m,m.z/STEP);else if(a==='fit')whole(m);
    else{let r=b.getBoundingClientRect(),now=Math.round(pct(m)*100);vpMenu(r.left,r.bottom+2,[{label:'Whole picture',hint:m.z===1?'\u2713':'',act:()=>whole(m)},{sep:true},...[25,50,75,100,150,200,400].map(p=>({label:p+'%',hint:now===p&&m.z!==1?'\u2713':'',act:()=>zoom(m,m.z*p/100/pct(m))}))])}});
   m.el.addEventListener('pointerenter',()=>{hover=m});m.el.addEventListener('pointerleave',()=>{if(hover===m)hover=null;hand()});
-  m.el.addEventListener('wheel',e=>{if(e.target.closest('.pro-head,#proNum'))return;e.preventDefault();let d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);if(d)zoom(m,m.z*Math.exp(-Math.max(-240,Math.min(240,d))*(e.ctrlKey&&Math.abs(d)<40?.01:.0018)),[e.clientX,e.clientY])},{passive:false});
+  m.el.addEventListener('wheel',e=>{if(e.target.closest('.pro-head'))return;e.preventDefault();let d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);if(d)zoom(m,m.z*Math.exp(-Math.max(-240,Math.min(240,d))*(e.ctrlKey&&Math.abs(d)<40?.01:.0018)),[e.clientX,e.clientY])},{passive:false});
   /* first of all (capture): a drag that moves the picture never reaches the handles */
-  m.el.addEventListener('pointerdown',e=>{if(e.target.closest('.pro-head,#proNum'))return;if(e.button===1||e.button===0&&(space||m===OUT))grab(e)},true);
+  m.el.addEventListener('pointerdown',e=>{if(e.target.closest('.pro-head'))return;if(e.button===1||e.button===0&&(space||m===OUT))grab(e)},true);
   m.el.addEventListener('mousedown',e=>{if(e.button===1)e.preventDefault()});
   m.el.addEventListener('pointermove',e=>{if(!drag||drag.m!==m)return;m.x=drag.x+(e.clientX-drag.px)/W;m.y=drag.y+(e.clientY-drag.py)/H;put(m);e.stopPropagation()},true);
   for(const ev of['pointerup','pointercancel','lostpointercapture'])m.el.addEventListener(ev,()=>{if(drag&&drag.m===m){drag=null;hand()}},true)}

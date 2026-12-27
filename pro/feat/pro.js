@@ -11,10 +11,11 @@ function proEng(L){return proS().eng.get(L.id)||L.id}
 function proCarryId(L){return proS().carry.get(L.id)?.id||null}
 function proCarryFx(L){return proS().carry.get(L.id)?.fx||null}
 function proFx(L){let f=proS().from.get(L.id);return L.liveCol==null&&f&&f.id===L.liveId?f.fx:vplFxLive(L)}
+function proCs(L,k){let f=proS().from.get(L.id);return L.liveCol==null&&f&&f.id===L.liveId?f.cs||null:vplCsLive(L,k)}
 function proCarryBefore(){try{return vplPayload().layers}catch(e){return null}}
 function proCarryAfter(was){let P=proS();P.st=null;P.next.clear();P.carry.clear();P.from.clear();if(!was)return;let used=new Set();
  S.comp.layers.forEach((L,i)=>{let w=was[i],id=w?w.id:L.id;if(used.has(id)||(!w&&was.some(x=>x.id===id)))id=vplUid();used.add(id);P.eng.set(L.id,id);L.liveId=null;L.liveCol=null;
-  if(w&&w.liveId){let c=S.vjLoops.some(l=>l.id===w.liveId)?L.cells.indexOf(w.liveId):-1;if(c>=0){L.liveId=w.liveId;L.liveCol=c}else P.carry.set(L.id,{id:w.liveId,fx:w.fx})}});S.comp.liveCol=null}
+  if(w&&w.liveId){let c=L.cells.indexOf(w.liveId);if(c>=0){L.liveId=w.liveId;L.liveCol=c}else P.carry.set(L.id,{id:w.liveId,fx:w.fx,cs:w.cs})}});S.comp.liveCol=null}
 function proUnstage(L){let P=proS();P.next.delete(L.id);P.carry.delete(L.id);P.from.delete(L.id)}
 /* ---------- frames (place and size): x, y, w, h as parts of the screen, r degrees, fx / fy flips, c crop [l,t,r,b], q corner offsets ---------- */
 function proFrame(k){let f=S.frame;return f&&f[k]||null}
@@ -24,16 +25,16 @@ function proTf(el,tf,ms){let s=el.style,j=JSON.stringify(tf||null);if(el.__tfj==
  if(!tf){['left','top','right','bottom','width','height','transform','transformOrigin','clipPath'].forEach(k=>s[k]='');return}
  s.right=s.bottom='auto';s.left=tf.x*100+'%';s.top=tf.y*100+'%';s.width=tf.w*100+'%';s.height=tf.h*100+'%';
  let c=tf.c||[0,0,0,0],q=tf.q&&tf.q.some(Boolean)?tf.q:null,rs='rotate('+(tf.r||0)+'deg) scale('+(tf.fx?-1:1)+','+(tf.fy?-1:1)+')';s.clipPath=c.some(Boolean)?'inset('+[c[1],c[2],c[3],c[0]].map(n=>n*100+'%').join(' ')+')':'';
- if(q){let P=el.parentElement&&el.parentElement.closest('#outputScreen')||document.getElementById('outputScreen'),w=P.clientWidth*tf.w||1,h=P.clientHeight*tf.h||1;s.transformOrigin='0 0';s.transform='translate('+w/2+'px,'+h/2+'px) '+rs+' translate('+-w/2+'px,'+-h/2+'px) '+proQuad(w,h,q)}
+ if(q){let P=el.parentElement||el,w=P.clientWidth*tf.w||1,h=P.clientHeight*tf.h||1;s.transformOrigin='0 0';s.transform='translate('+w/2+'px,'+h/2+'px) '+rs+' translate('+-w/2+'px,'+-h/2+'px) '+proQuad(w,h,q)}
  else{s.transformOrigin='50% 50%';s.transform=rs}}
-if(window.ResizeObserver&&$('#outputScreen'))new ResizeObserver(()=>all('#vpLayers,.prf-layer').forEach(el=>{if(el.__tf&&el.__tf.q)proTf(el,el.__tf)})).observe($('#outputScreen'));
+if(window.ResizeObserver&&$('#outputScreen'))new ResizeObserver(()=>all('#vpLayers').forEach(el=>{if(el.__tf&&el.__tf.q)proTf(el,el.__tf)})).observe($('#outputScreen'));
 /* ---------- decks: sets of clips over the same layers, kept in the song's composition (S.comp.decks; the open one is comp's own cells) ---------- */
 function proDeckOne(d,layers,n){let cols=Math.max(1,Math.min(VPL_MAX_COLS,parseInt(d?.cols,10)||8)),seen=new Set(),colIds=Array.from({length:cols},(_,k)=>{let v=d?.colIds?.[k];v=typeof v==='string'&&v.length<=24&&!seen.has(v)?v:vplUid();seen.add(v);return v}),cells={};
  layers.forEach(l=>{let a=d?.cells?.[l.id];cells[l.id]=Array.from({length:cols},(_,k)=>Array.isArray(a)&&typeof a[k]==='string'?a[k]:null)});
  return{id:typeof d?.id==='string'&&d.id.length<=24?d.id:vplUid(),name:String(d?.name||'Deck '+n).slice(0,40),cols,colIds,cells,fx:vplFxClean(d?.fx,layers.map(l=>({id:l.id,cells:cells[l.id]})),colIds),baseC:Array.isArray(d?.baseC)?d.baseC.filter(x=>typeof x==='string'):null}}
 function proDeckClean(out,c){let ds=Array.isArray(c.decks)&&c.decks.length?c.decks.slice(0,24):[{}];out.decks=ds.map((d,i)=>proDeckOne(d,out.layers,i+1));out.deck=Math.max(0,Math.min(ds.length-1,parseInt(c.deck,10)||0));proDeckStore(out)}
 function proDeckStore(C=S.comp){if(!C)return;if(!Array.isArray(C.decks)||!C.decks.length){C.decks=[proDeckOne({},C.layers,1)];C.deck=0}let d=C.decks[C.deck];if(!d)return;d.cols=C.cols;d.colIds=C.colIds.slice();d.cells={};C.layers.forEach(L=>d.cells[L.id]=L.cells.slice());d.fx=JSON.parse(JSON.stringify(C.fx||{}));d.baseC=C.base?.C?.slice()||null}
-function proDeckGo(i,quiet){let C=S.comp,P=proS();proDeckStore();if(i===C.deck||!C.decks[i])return;C.layers.forEach(L=>{if(L.liveId&&L.liveCol!=null)P.from.set(L.id,{id:L.liveId,col:C.colIds[L.liveCol],fx:vplFxLive(L)})});
+function proDeckGo(i,quiet){let C=S.comp,P=proS();proDeckStore();if(i===C.deck||!C.decks[i])return;C.layers.forEach(L=>{if(L.liveId&&L.liveCol!=null)P.from.set(L.id,{id:L.liveId,col:C.colIds[L.liveCol],fx:vplFxLive(L),cs:vplCsLive(L,'out')})});
  let d=C.decks[i];C.deck=i;C.cols=d.cols;C.colIds=d.colIds.slice();C.fx=JSON.parse(JSON.stringify(d.fx||{}));C.fxSel=null;C.liveCol=null;
  C.layers.forEach(L=>{let a=d.cells[L.id]||[];L.cells=Array.from({length:d.cols},(_,k)=>a[k]||null);let f=P.from.get(L.id),c=f&&f.id===L.liveId?C.colIds.indexOf(f.col):-1;L.liveCol=c>=0&&L.cells[c]===L.liveId?c:null});
  if(C.base)C.base.C=d.baseC?d.baseC.slice():C.colIds.slice();
@@ -52,26 +53,28 @@ function proDeckBadge(b,v,i){let k=proDeckOfLink(v);if(k<0)return;let d=S.comp.d
 function proDeckPaint(){let bar=$('#proDecks');if(!bar||!S.comp)return;if(!S.comp.decks)proDeckStore();let h=S.comp.decks.map((d,i)=>'<button type="button" class="prd-b'+(i===S.comp.deck?' on':'')+'" data-deck="'+i+'" title="'+vplEsc(d.name)+' · double-click to rename · right-click for more">'+vplEsc(d.name)+'</button>').join('')+'<button type="button" class="prd-add" data-deck-add title="Add a deck to this song" aria-label="Add a deck">+</button>';if(bar.__h!==h){bar.innerHTML=h;bar.__h=h}}
 /* ---------- staging clips ---------- */
 function proIsStaged(L,c){let n=proS().next.get(L.id);return !!n&&n.deck===S.comp.deck&&n.col===c}
-function proStageClip(li,col){let L=S.comp.layers[li],P=proS();if(!L)return;let id=L.cells[col]||null,o=L.liveCol;if(id){let was=L.liveId;L.liveId=id;L.liveCol=col;let fx=vplFxLive(L);L.liveId=was;L.liveCol=o;P.next.set(L.id,{id,col,deck:S.comp.deck,fx})}else P.next.set(L.id,{id:null,col,deck:S.comp.deck,fx:null});S.comp.sel=li;vplRender();proPv();proMark()}
+function proStageClip(li,col){let L=S.comp.layers[li],P=proS();if(!L)return;let id=L.cells[col]||null;P.next.set(L.id,{id,col,deck:S.comp.deck});S.comp.sel=li;if(id){S.comp.fxSel=vplFxKey(L,col);window.vpClip?.show()}window.vpInp?.showLayers();vplRender();proPv();proMark()}
+/* a waiting clip's effects and settings, as they are now (its deck may be another one) */
+function proNext(L,n){let C=S.comp,d=n.deck===C.deck?C:C.decks[n.deck],e=n.id&&d&&d.fx&&d.fx[L.id+'|'+d.colIds[n.col]];if(!e||e.loop!==n.id)return{fx:null,cs:null};let l=e.off?[]:e.list.filter(x=>x.on).map(x=>({t:x.t,p:x.p}));return{fx:l.length?l:null,cs:e.set||null}}
 function proStageColumn(c){S.comp.layers.forEach((L,i)=>proStageClip(i,c))}
 /* ---------- what Preview shows ---------- */
-function proPvLayers(){let p=vplPayload(),P=proS();p.layers.forEach((l,i)=>{let n=P.next.get(S.comp.layers[i].id);if(n){l.liveId=n.id;l.fx=n.fx}});p.frame=proFrame('tf');return p}
+function proPvLayers(){let p=vplPayload(),P=proS();p.layers.forEach((l,i)=>{let L=S.comp.layers[i],n=P.next.get(L.id);if(n){l.liveId=n.id;Object.assign(l,proNext(L,n))}else if(L.liveId)l.cs=proCs(L,'set')});p.frame=proFrame('tf');return p}
 function proStyle(){let P=proS();if(P.st&&P.stBase!==JSON.stringify(S.style)){P.st=null}return P.st||S.style}
 function proPv(force){let P=proS();if(!P.bus)return;if(force)P.sent={};if(P.due)return;P.due=true;queueMicrotask(()=>{P.due=false;try{if(P.staging)return;
   let put=(k,m)=>{let j=JSON.stringify(m);if(P.sent[k]!==j){P.sent[k]=j;P.bus.postMessage(m)}},s=song(),i=pendingLyric===null?S.live:pendingLyric;
   put('settings',{type:'settings',resolution:S.resolution,vjSize:S.vjSize,stretch:S.outStretch===true});
   let look=proStyle(),scroll=window.vpScroll?vpScroll.state(P.st):{on:0};if(scroll.on)scroll={...scroll,v:1};
   put('sync',{type:'sync',...lyricLookFontsMsg(),scroll,text:s?formatOutputLyric(s.lines[i]||''):'',style:{...look},visible:true,loopId:null,loops:[],transition:S.transition,durations:S.vjDurations.slice(),durationIndex:S.durationIndex});
-  put('layers',proPvLayers());put('feeds',proFeedsPayload(true));proMark();window.proBoxPaint&&proBoxPaint()}catch(e){console.error(e)}})}
-function proDirty(){let P=proS(),st=P.st&&JSON.stringify(P.st)!==JSON.stringify(S.style),out=false;try{let a=vplPayload(),b=proPvLayers();out=JSON.stringify([a.layers.map(l=>[l.liveId,l.fx]),a.frame])!==JSON.stringify([b.layers.map(l=>[l.liveId,l.fx]),b.frame])||JSON.stringify(proFeedsPayload(false))!==JSON.stringify(proFeedsPayload(true))}catch(e){}return !!st||out}
-function proMark(){let m=$('#proSend');if(!m)return;m.classList.toggle('ready',proDirty());m.querySelectorAll('[data-pt]').forEach(b=>b.classList.toggle('on',b.dataset.pt===S.transition));let l=m.querySelector('[data-plive]');l.classList.toggle('on',!!S.proLive);l.setAttribute('aria-pressed',String(!!S.proLive))}
+  put('layers',proPvLayers());if(window.vpInp)put('inputs',vpInp.payload(true));proMark();window.proBoxPaint&&proBoxPaint()}catch(e){console.error(e)}})}
+function proDirty(){let P=proS(),st=P.st&&JSON.stringify(P.st)!==JSON.stringify(S.style),out=false;try{let a=vplPayload(),b=proPvLayers();out=JSON.stringify([a.layers.map(l=>[l.liveId,l.fx,l.cs]),a.frame])!==JSON.stringify([b.layers.map(l=>[l.liveId,l.fx,l.cs]),b.frame])}catch(e){}return !!st||out}
+function proMark(){let m=$('#proSend');if(!m)return;m.classList.toggle('ready',proDirty()||!!window.vpInp?.waiting());m.querySelectorAll('[data-pt]').forEach(b=>b.classList.toggle('on',b.dataset.pt===S.transition));let l=m.querySelector('[data-plive]');l.classList.toggle('on',!!S.proLive);l.setAttribute('aria-pressed',String(!!S.proLive))}
 /* ---------- TAKE ---------- */
-function proTake(tr){let P=proS();if(!proDirty()){msg('Preview and Output are the same');return false}let keep=S.transition;if(tr)S.transition=tr;let d=S.transition==='CUT'?0:Number(S.vjDurations[S.durationIndex])||300;try{
+/* went: how the inputs went already (inputs.js), else they are taken here */
+function proTake(tr,went){let P=proS();tr=tr||window.vpInp?.tr()||null;went=went||window.vpInp?.take(tr);if(!proDirty()){if(!went)msg('Preview and Output are the same');return !!went}let keep=S.transition;if(went==='in')tr='CUT';/* they come in with their input */if(tr)S.transition=['CUT','FTB'].includes(tr)?tr:'FADE';let d=S.transition==='CUT'?0:Number(S.vjDurations[S.durationIndex])||300;try{
   if(P.st){let st=proStyle();P.st=null;if(st!==S.style){let move=S.style.x!==st.x||S.style.y!==st.y;S.style=st;if(move&&d)proGlide(d);applyStyle();}}
   if(JSON.stringify(proFrame('tf'))!==JSON.stringify(proFrame('out')))S.frame.out=JSON.parse(JSON.stringify(S.frame.tf));
-  proFeedsTake();
-  for(const L of S.comp.layers){let n=P.next.get(L.id);if(!n)continue;proUnstage(L);L.liveId=n.id;L.liveCol=n.id&&n.deck===S.comp.deck&&L.cells[n.col]===n.id?n.col:null;if(n.id&&L.liveCol==null)P.from.set(L.id,{id:n.id,col:S.comp.decks[n.deck]?.colIds[n.col],fx:n.fx})}
-  P.next.clear();P.move=d;vplCommitLive();proFeedsOut();publishOutput()}finally{P.move=0;S.transition=keep}proPv();save();return true}
+  if(went!=='only')for(const L of S.comp.layers){vplCsSync(L);let n=P.next.get(L.id);if(!n)continue;let nx=proNext(L,n);proUnstage(L);L.liveId=n.id;L.liveCol=n.id&&n.deck===S.comp.deck&&L.cells[n.col]===n.id?n.col:null;if(n.id&&L.liveCol==null)P.from.set(L.id,{id:n.id,col:S.comp.decks[n.deck]?.colIds[n.col],...nx});vplCsSync(L)}
+  if(went!=='only')P.next.clear();P.move=d;vplCommitLive();publishOutput()}finally{P.move=0;S.transition=keep}proPv();save();return true}
 function proGlide(d){all('.screen-text').forEach(t=>{t.style.transition='left '+d+'ms,top '+d+'ms';setTimeout(()=>t.style.transition='',d+80)});try{outputBus.postMessage({type:'pro-glide',d})}catch(e){}}
 if(isOutputWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='pro-glide')proGlide0(e.data.d)});
 function proGlide0(d){all('.screen-text').forEach(t=>{t.style.transition='left '+d+'ms,top '+d+'ms';setTimeout(()=>t.style.transition='',d+80)})}
@@ -88,10 +91,10 @@ function proStage(fn){let mine=proEnter();try{fn()}finally{if(mine)proExit()}}
  let vo=window.vplOutput;window.vplOutput=function(){let r=vo.apply(this,arguments);proPv();return r};
  let vr=window.vplRender;window.vplRender=function(){let r=vr.apply(this,arguments);proDeckPaint();return r};
  let rs=window.renderScreens;if(typeof rs==='function')window.renderScreens=function(){let r=rs.apply(this,arguments);proPv();return r};
- const inStyle=t=>t&&t.closest&&t.closest('aside.settings,#vpPresetsPanel,#lyricPresets')&&!t.closest('#proFeeds');
+ const inStyle=t=>t&&t.closest&&t.closest('aside.settings,#vpPresetsPanel,#lyricPresets');
  for(const ev of['input','change','click'])addEventListener(ev,e=>{if(!inStyle(e.target)||!proEnter())return;setTimeout(proExit,0)},true),addEventListener(ev,()=>proExit());
  P.bus=new BroadcastChannel('vpresenter-pro-preview');P.bus.onmessage=e=>{if(e.data?.type==='request')proPv(true)};
- document.body.classList.add('pro-ui');let main=$('.main'),pv=document.createElement('section');pv.id='proPv';pv.setAttribute('aria-label','Preview');pv.innerHTML='<div class="pro-head"><span class="pro-tag pv">PREVIEW</span><div id="proSend">'+[['FADE','FADE'],['CUT','CUT'],['FTB','F-T-B']].map(([v,t])=>'<button type="button" data-pt="'+v+'" title="Send Preview to Output with '+t+'">'+t+'</button>').join('')+'<button type="button" data-plive title="On: sliders and Preview moves go straight to Output">EDIT LIVE</button></div></div><div class="pro-scr"><iframe title="Preview" tabindex="-1" src="'+location.pathname+'?output=1&pv=1"></iframe><div id="proBox" tabindex="0" aria-label="Preview: click an element to move or size it"></div></div>';
+ document.body.classList.add('pro-ui');let main=$('.main'),pv=document.createElement('section');pv.id='proPv';pv.setAttribute('aria-label','Preview');pv.innerHTML='<div class="pro-head"><span class="pro-tag pv">PREVIEW</span><div id="proSend">'+[['FADE','FADE'],['CUT','CUT'],['FTB','F-T-B']].map(([v,t])=>'<button type="button" data-pt="'+v+'" title="Send Preview to Output with '+t+' (Space: with the one that is lit)">'+t+'</button>').join('')+'<button type="button" data-plive title="On: sliders and Preview moves go straight to Output">EDIT LIVE</button></div></div><div class="pro-scr"><iframe title="Preview" tabindex="-1" src="'+location.pathname+'?output=1&pv=1"></iframe><div id="proBox" tabindex="0" aria-label="Preview: click an element to move or size it"></div></div>';
  let oh=document.createElement('div');oh.className='pro-head';oh.innerHTML='<span class="pro-tag out">OUTPUT</span>';$('.stage').append(oh);main.append(pv);let scb=$('#scrollModeButton');if(scb){scb.setAttribute('aria-label','Scrolling mode');oh.append(scb);scb.addEventListener('click',()=>scb.blur())}
  let ao=window.applyOutputSettings;window.applyOutputSettings=function(){let r=ao.apply(this,arguments);window.vpMon?.fit();proPv();return r};
  $('#proSend').addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.pt){document.querySelector('.pill[data-t="'+b.dataset.pt+'"]')?.click();proTake()}else{S.proLive=!S.proLive;if(S.proLive&&proDirty())proTake();save();msg(S.proLive?'Edits go straight to Output':'Edits wait in Preview')}proMark();b.blur()});
@@ -106,6 +109,6 @@ function proStage(fn){let mine=proEnter();try{fn()}finally{if(mine)proExit()}}
  bar.addEventListener('dblclick',e=>{let b=e.target.closest('[data-deck]');if(b)ren(+b.dataset.deck)});
  bar.addEventListener('contextmenu',e=>{let b=e.target.closest('[data-deck]');if(!b)return;e.preventDefault();e.stopPropagation();let i=+b.dataset.deck,C=S.comp,mv=k=>{proDeckStore();let cur=C.decks[C.deck];C.decks.splice(i+k,0,C.decks.splice(i,1)[0]);C.deck=C.decks.indexOf(cur);save();proDeckPaint()};
   vpMenu(e.clientX,e.clientY,[{label:'Rename deck',act:()=>ren(i)},{label:'Duplicate deck',act:()=>{proDeckGo(i,true);proDeckAdd(true)}},{label:'Move left',disabled:!i,act:()=>mv(-1)},{label:'Move right',disabled:i>=C.decks.length-1,act:()=>mv(1)},{sep:true},{label:'Delete deck',danger:true,disabled:C.decks.length<2,act:()=>proDeckDelete(i)}])});
- vpkAdd('pro.take','PREVIEW / OUTPUT','Send Preview to Output','any',null,()=>proTake());vpkAdd('pro.cut','PREVIEW / OUTPUT','Cut Preview to Output','any',null,()=>proTake('CUT'));vpkAdd('pro.deckNext','DECKS','Next deck','layers',null,()=>proDeckGo((S.comp.deck+1)%S.comp.decks.length));vpkAdd('pro.deckPrev','DECKS','Previous deck','layers',null,()=>proDeckGo((S.comp.deck-1+S.comp.decks.length)%S.comp.decks.length));
+ vpkAdd('pro.take','PREVIEW / OUTPUT','Send Preview to Output','any','Space',()=>proTake());vpkAdd('pro.cut','PREVIEW / OUTPUT','Cut Preview to Output','any',null,()=>proTake('CUT'));vpkAdd('pro.deckNext','DECKS','Next deck','layers',null,()=>proDeckGo((S.comp.deck+1)%S.comp.decks.length));vpkAdd('pro.deckPrev','DECKS','Previous deck','layers',null,()=>proDeckGo((S.comp.deck-1+S.comp.decks.length)%S.comp.decks.length));
  window.vpPro={state:proS,take:proTake,stage:proStageClip,deck:proDeckGo,addDeck:proDeckAdd,dirty:proDirty};
  proMark();proPv()})();

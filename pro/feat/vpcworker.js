@@ -9,7 +9,8 @@
  if(typeof VPCLoop!=='object'||!VPCLoop||typeof Worker!=='function'||typeof MediaStreamTrackGenerator!=='function'||typeof OffscreenCanvas!=='function'||typeof VideoFrame!=='function')return;
  const SRC=`'use strict';
 let run=false,held=false,paced=false,rb=null,rl=0,rw=[],ra=null,v=null,writer=null,gl=null,ext=null,cv=null,cache=new Map(),pend=new Set(),shown=-1,t0=0,ts=0,timer=0;
-const inflate=async u8=>new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+/* n: the unpacked size. Straight in and out: a Blob and a Response for every frame cost most of a processor core with three loops */
+async function inflate(u8,n){let ds=new DecompressionStream('deflate-raw'),w=ds.writable.getWriter(),r=ds.readable.getReader(),out=new Uint8Array(n),o=0;w.write(u8).catch(()=>{});w.close().catch(()=>{});for(;;){let x=await r.read();if(x.done)return out.subarray(0,o);out.set(x.value,o);o+=x.value.length}}
 /* web outputs: the file comes down while it plays (rb fills up to rl); a frame waits until its bytes are in */
 function rget(a,b){return rl>=b?Promise.resolve(rb.subarray(a,b)):new Promise((ok,no)=>rw.push({e:b,ok:()=>ok(rb.subarray(a,b)),no}))}
 async function rfetch(url){for(let tries=0;run&&rl<rb.length&&tries<6;tries++){ra=new AbortController();
@@ -18,7 +19,7 @@ async function rfetch(url){for(let tries=0;run&&rl<rb.length&&tries<6;tries++){r
   for(;;){let x=await rd.read();if(x.done)break;let c=x.value;if(rl+c.length>rb.length)c=c.subarray(0,rb.length-rl);rb.set(c,rl);rl+=c.length;if(rw.length)rw=rw.filter(w=>rl>=w.e?(w.ok(),false):true)}}
  catch(e){if(!run)return}if(rl<rb.length)await new Promise(r=>setTimeout(r,400*(tries+1)))}
  if(rl<rb.length){rw.forEach(w=>w.no(new Error('download failed')));rw=[]}}
-async function frame(i){let b=v.url?await rget(v.off[i],v.off[i]+v.len[i]):new Uint8Array(await v.blob.slice(v.off[i],v.off[i]+v.len[i]).arrayBuffer());b=v.z?await inflate(b):b;if(b.length!==v.w*v.h/2)throw new Error('Corrupt .vpc frame.');return b}
+async function frame(i){let b=v.url?await rget(v.off[i],v.off[i]+v.len[i]):new Uint8Array(await v.blob.slice(v.off[i],v.off[i]+v.len[i]).arrayBuffer());b=v.z?await inflate(b,v.w*v.h/2):b;if(b.length!==v.w*v.h/2)throw new Error('Corrupt .vpc frame.');return b}
 function want(i){if(cache.has(i)||pend.has(i))return;pend.add(i);frame(i).then(d=>{pend.delete(i);if(run)cache.set(i,d)},()=>pend.delete(i))}
 function setup(){cv=new OffscreenCanvas(v.w,v.h);gl=cv.getContext('webgl',{antialias:false,alpha:false,depth:false,stencil:false,premultipliedAlpha:false});ext=gl&&gl.getExtension('WEBGL_compressed_texture_s3tc');if(!gl||!ext)return false;
  const sh=(t,s)=>{let o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},p=gl.createProgram();
@@ -29,7 +30,8 @@ function setup(){cv=new OffscreenCanvas(v.w,v.h);gl=cv.getContext('webgl',{antia
  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]].forEach(q=>gl.texParameteri(gl.TEXTURE_2D,q[0],q[1]));gl.viewport(0,0,v.w,v.h);return true}
 function emit(d){gl.compressedTexImage2D(gl.TEXTURE_2D,0,ext.COMPRESSED_RGB_S3TC_DXT1_EXT,v.w,v.h,0,d);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
  let f=new VideoFrame(cv,{timestamp:ts});ts+=Math.round(1e6/v.fps);
- if(writer.desiredSize===null||writer.desiredSize>0)writer.write(f).catch(()=>stop());else f.close()}
+ /* up to two frames wait while the track is busy (they were dropped: effects made loops skip) */
+ if(writer.desiredSize===null||writer.desiredSize>-2)writer.write(f).catch(()=>stop());else f.close()}
 function tick(){if(!run||held)return;let now=performance.now(),pos=(now-t0)*v.fps/1000,idx=Math.floor(pos)%v.n;
  for(let k=0;k<8;k++)want((idx+k)%v.n);for(const k of cache.keys())if(((k-idx+v.n)%v.n)>16)cache.delete(k);
  if(idx!==shown&&cache.has(idx)){emit(cache.get(idx));shown=idx}
