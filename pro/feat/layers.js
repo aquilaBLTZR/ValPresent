@@ -99,9 +99,11 @@ function csPath(cs,bw,bh,inset){let c=cs.tf&&cs.tf.c||[0,0,0,0],m=cs.mask,x=c[0]
  let r=(cs.rad||0)/100*Math.min(w,h)/2;return r?'M'+(x+r)+' '+y+'h'+(w-2*r)+'a'+r+' '+r+' 0 0 1 '+r+' '+r+'v'+(h-2*r)+'a'+r+' '+r+' 0 0 1 '+-r+' '+r+'h'+-(w-2*r)+'a'+r+' '+r+' 0 0 1 '+-r+' '+-r+'v'+-(h-2*r)+'a'+r+' '+r+' 0 0 1 '+r+' '+-r+'Z':P([[0,0],[1,0],[1,1],[0,1]])}
 const csSvg=(w,h,body)=>'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none">'+body+'</svg>')+'")';
 /* d: the picture's own size; A: the shape of the screen it is on (sizes are counted on a 1920 wide one) */
-function csPaint(b,cs,d,feed,ms){let par=b.parentElement,A=(par&&par.clientWidth/par.clientHeight)||16/9,j=JSON.stringify([cs||null,d,feed,+A.toFixed(4),cs&&(cs.blur||cs.tf&&cs.tf.q)?par.clientWidth:0]),pic=b.pic,s=pic.style;if(b.__j===j)return;b.__j=j;
+/* the size of the picture, measured once for all layers of one message: every measuring after a change laid out the page again */
+let csSz=null;function csSize(p){if(!p)return[0,0];let k=p.classList.contains('vpl-layer')&&p.parentElement||p;if(!csSz){csSz=new Map();queueMicrotask(()=>csSz=null)}let z=csSz.get(k);if(!z)csSz.set(k,z=[k.clientWidth,k.clientHeight]);return z}
+function csPaint(b,cs,d,feed,ms){let par=b.parentElement,[pw,ph]=csSize(par),A=pw/ph||16/9,j=JSON.stringify([cs||null,d,feed,+A.toFixed(4),cs&&(cs.blur||cs.tf&&cs.tf.q)?pw:0]),pic=b.pic,s=pic.style;if(b.__j===j)return;b.__j=j;
  let fit=vplFitOf(cs,feed),tf=cs&&cs.tf||(fit==='contain'?vplNat(fit,d,A):null);proTf(b,tf?{...tf,c:null}:null,ms);s.setProperty('--fit',fit==='cover'?'cover':'fill');if(!cs){s.filter=s.clipPath=s.maskImage=b.style.opacity='';b.bd.hidden=true;return}
- b.style.opacity=cs.op==null?'':cs.op/100;let f='';for(const[k,n]of[['bri','brightness'],['con','contrast'],['sat','saturate']])if(cs[k]!=null)f+=n+'('+cs[k]+'%) ';if(cs.hue)f+='hue-rotate('+cs.hue+'deg) ';if(cs.blur)f+='blur('+(cs.blur*.0004*par.clientWidth).toFixed(2)+'px)';s.filter=f;
+ b.style.opacity=cs.op==null?'':cs.op/100;let f='';for(const[k,n]of[['bri','brightness'],['con','contrast'],['sat','saturate']])if(cs[k]!=null)f+=n+'('+cs[k]+'%) ';if(cs.hue)f+='hue-rotate('+cs.hue+'deg) ';if(cs.blur)f+='blur('+(cs.blur*.0004*pw).toFixed(2)+'px)';s.filter=f;
  let bw=Math.round((tf?tf.w:1)*1920),bh=Math.round((tf?tf.h:1)*1920/A),c=tf&&tf.c||[0,0,0,0],m=cs.mask,line='';
  if(m){let sd=m.f/100*Math.min(bw*m.w/100,bh*m.h/100)/5,p=csPath({...cs,tf},bw,bh,m.inv?0:sd*2);s.clipPath='';s.maskImage=csSvg(bw,bh,(sd?'<filter id="f" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="'+sd.toFixed(1)+'"/></filter>':'')+'<path fill="#fff" fill-rule="evenodd" d="'+(m.inv?'M'+-bw+' '+-bh+'H'+bw*2+'V'+bh*2+'H'+-bw+'Z':'')+p+'"'+(sd?' filter="url(#f)"':'')+'/>')}
  else{s.maskImage='';s.clipPath=c.some(Boolean)?'inset('+[c[1],c[2],c[3],c[0]].map(n=>n*100+'%').join(' ')+')':'';if(cs.rad){s.clipPath='';s.maskImage=csSvg(bw,bh,'<path fill="#fff" d="'+csPath({...cs,tf},bw,bh)+'"/>')}}
@@ -135,19 +137,22 @@ async function vplFill(v,id){let job=v.__job=(v.__job||0)+1,ok=()=>{if(v.__job!=
  if(isVpc){v.dataset.objectUrl='vpc:'+id+':'+Date.now();let pl=null;try{pl=await VPCLoop.play(blob,{hold:true})}catch(e){}if(v.__job!==job){try{pl&&pl.stop()}catch(e){}ok()}if(!pl)throw new Error('Could not load saved VJ video');v.__vpc=pl;v.srcObject=pl.stream}
  else{v.preload='auto';v.src=v.dataset.objectUrl=URL.createObjectURL(blob);v.load();v.__job=job}
  await ready;ok()}
-function vplGo(v){try{v.__vpc&&v.__vpc.go&&v.__vpc.go()}catch(e){}v.play().catch(()=>{})}
+/* 1.4: a layer that does not show (bypassed, not the solo one, opacity 0) kept its decoder busy. After 2 s its video rests; when it shows again it is where it would have been */
+function vplWake(v){let r=v.__rest;if(!r)return;v.__rest=null;if(!v.dataset.loopId||v.srcObject)return;let d=v.duration;if(d>0)try{v.currentTime=(r.at+(performance.now()-r.t)/1000*v.playbackRate)%d}catch(e){}v.play().catch(()=>{})}
+setInterval(()=>{let now=performance.now();for(const E of VPL.all)if(!E.inp)for(const st of E.map.values())if(st.hid&&now-st.hid>2000&&now>VPLP.quiet&&st.mode==='video')for(const v of st.vids)if(v.dataset.loopId&&!v.__rest&&!v.srcObject&&!v.__vpc&&v.loop&&!v.paused&&v.readyState>=2){v.__rest={t:now,at:v.currentTime};v.pause()}},700);
+function vplGo(v){v.__rest=null;try{v.__vpc&&v.__vpc.go&&v.__vpc.go()}catch(e){}v.play().catch(()=>{})}
 /* the slot's video leaves it (a new empty one takes its place). Only hidden here: pausing, moving or unloading a video can
    hold the thread for tens of ms, so vplTendNow does that later, one video at a time (vplPark) */
 function vplRetire(st,i){let v=st.vids[i],n=vplVideo();if(v.__fxc&&typeof vfxDrop==='function')vfxDrop(v);v.getAnimations().forEach(a=>a.cancel());v.style.opacity='0';v.__paint=null;st.vids[i]=n;v.after(n);
  if(!v.dataset.loopId){v.remove();return}v.style.visibility='hidden';VPLP.old.push(v);vplTend(60)}
 /* kept ready when it may be played again, else unloaded */
-function vplPark(v){let id=v.dataset.loopId;v.style.visibility='';v.pause();v.playbackRate=1;
- if(id&&!vplIsFeed(id)&&VPLP.want.includes(id)&&!VPLP.map.has(id)&&v.readyState>=2&&!v.error&&(!v.__vpc||v.__vpc.hold)){vplBox().append(v);try{if(v.__vpc)v.__vpc.hold();else v.currentTime=0}catch(e){}VPLP.map.set(id,{v,p:Promise.resolve()})}
+function vplPark(v){let id=v.dataset.loopId;v.style.visibility='';v.__rest=null;v.pause();v.playbackRate=1;
+ if(id&&!v.__lend&&!vplIsFeed(id)&&VPLP.want.includes(id)&&!VPLP.map.has(id)&&v.readyState>=2&&!v.error&&(!v.__vpc||v.__vpc.hold)){vplBox().append(v);try{if(v.__vpc)v.__vpc.hold();else v.currentTime=0}catch(e){}VPLP.map.set(id,{v,p:Promise.resolve()})}
  else{v.remove();VPLP.trash.push(v)}}
 function vplWarm(ids){let web=typeof isWebOutput!=='undefined'&&isWebOutput;VPLP.want=!web&&Array.isArray(ids)?ids.filter(x=>typeof x==='string').slice(0,VPL_WARM):[];vplTend(0)}
 function vplTend(ms){clearTimeout(VPLP.timer);VPLP.timer=setTimeout(vplTendNow,ms)}
 function vplWarmFit(){let px=0,out=new Set();for(const id of VPLP.want){let v=VPLP.map.get(id)?.v;px+=(v&&v.videoWidth*v.videoHeight)||2073600;if(px>VPL_WARM_PX&&out.size)break;out.add(id)}return out}
-function vplTendNow(){let now=performance.now();if(now<VPLP.quiet){vplTend(VPLP.quiet-now+20);return}
+function vplTendNow(){let now=performance.now();/* clips changed without a pause: what they leave behind must go all the same, or the graphics memory fills up */let many=VPLP.old.length+VPLP.trash.length>4;if(now<VPLP.quiet&&!many){vplTend(Math.min(VPLP.quiet-now+20,400));return}if(VPLP.trash.length>2){vplClearVideo(VPLP.trash.shift());vplTend(40);return}
  if(VPLP.old.length){vplPark(VPLP.old.shift());vplTend(60);return}
  if(VPLP.trash.length){vplClearVideo(VPLP.trash.shift());vplTend(40);return}
  let fit=vplWarmFit();for(const[id,e]of VPLP.map)if(!fit.has(id)){VPLP.map.delete(id);e.v.remove();vplClearVideo(e.v);vplTend(40);return}
@@ -174,13 +179,13 @@ async function vplSwitch(st,id,tr,dur,grp){let token=++st.token,ease='cubic-bezi
 /* p: {on, layers:[{id,liveId,opacity,blend,bypass,solo}], transition, duration}; o: {thumbs, thumb(id)} */
 function vplApply(p,o={},E=VPL){if(E===VPL){VPL.last=p;for(const X of VPL.all)if(X!==VPL&&!X.inp)vplApply(p,X.e?.__mon?{}:o,X)/* a copy that is only looked at (inputs.js) always plays */}let root=E===VPL?vplRoot():E.root;if(!root)return;let on=!!p?.on,layers=on&&Array.isArray(p.layers)?p.layers:[],anySolo=layers.some(l=>l.solo),keep=new Set(layers.map(l=>l.id)),sw=[];root.classList.toggle('on',on&&layers.length>0);if(typeof proTf==='function')proTf(root,p.frame||null,p.move);
  for(const[id,st]of[...E.map]){if(!keep.has(id)){st.token++;st.vids.forEach(vplClearVideo);st.wrap.remove();E.map.delete(id)}}
- layers.forEach((l,i)=>{let st=E.map.get(l.id);if(!st){st=vplMakeState();E.map.set(l.id,st);root.append(st.wrap)}st.wrap.style.zIndex=String(i+1);st.wrap.style.mixBlendMode=l.blend||'normal';let vis=!l.bypass&&(!anySolo||l.solo);st.wrap.style.opacity=vis?String(Math.max(0,Math.min(1,Number(l.opacity)))):'0';let id=l.liveId||null;
+ layers.forEach((l,i)=>{let st=E.map.get(l.id);if(!st){st=vplMakeState();E.map.set(l.id,st);root.append(st.wrap)}st.wrap.style.zIndex=String(i+1);st.wrap.style.mixBlendMode=l.blend||'normal';let vis=!l.bypass&&(!anySolo||l.solo);st.wrap.style.opacity=vis?String(Math.max(0,Math.min(1,Number(l.opacity)))):'0';if(st.wrap.style.opacity!=='0'){st.hid=0;st.vids.forEach(vplWake)}else if(!st.hid)st.hid=performance.now();let id=l.liveId||null;
   /* 2.0.1: the effects of the clip each loop came from (the effects code draws them, per video) */
   st.fxOff=!!l.fxOff||!!p.fxAllOff;if(id){st.fx.set(id,Array.isArray(l.fx)&&l.fx.length?l.fx:null);st.cs.set(id,l.cs||null)}
   if(o.thumbs){if(st.mode!=='thumb'){st.token++;st.vids.forEach(vplClearVideo);st.mode='thumb'}let t=id&&o.thumb?o.thumb(id):'';if(st.img.dataset.src!==t){st.img.dataset.src=t;if(t)st.img.src=t;else st.img.removeAttribute('src')}st.img.hidden=!t;st.id=id}
   else{if(st.mode!=='video'){st.mode='video';st.img.hidden=true;st.img.removeAttribute('src');st.img.dataset.src='';st.id=undefined}if(st.id!==id){st.id=id;sw.push([st,id])}st.vids.forEach((v,i)=>vplPaint(st,i,p.move))}});
  if(sw.length){VPLP.quiet=Math.max(VPLP.quiet,performance.now()+300);let g=sw.length>1?vplGroup(sw.length):null;sw.forEach(([st,id])=>vplSwitch(st,id,p.transition,p.duration,g))}
- [...root.children].sort((a,b)=>(+a.style.zIndex)-(+b.style.zIndex)).forEach(c=>root.append(c));if(typeof vfxKick==='function')vfxKick()}
+ /* only when the order changed: putting them back at every message laid out the whole picture again */{let l=[...root.children],o=l.slice().sort((a,b)=>(+a.style.zIndex)-(+b.style.zIndex));if(o.some((c,i)=>c!==l[i]))o.forEach(c=>root.append(c))}if(typeof vfxKick==='function')vfxKick()}
 if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='vp-layers')vplApply(e.data);else if(e.data?.type==='vp-warm')vplWarm(e.data.ids);else if(e.data?.type==='vp-feeds-refresh')vplRebind()});
 if(window.ResizeObserver&&$('#outputScreen'))new ResizeObserver(()=>{for(const E of VPL.all)for(const st of E.map.values())st.vids.forEach((v,i)=>vplPaint(st,i))}).observe($('#outputScreen'));
 /* ---------- control window ---------- */

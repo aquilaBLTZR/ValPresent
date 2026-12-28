@@ -458,6 +458,21 @@ function createMainWindow() {
   return mainWindow;
 }
 
+// Pro 1.4: other programs that keep the processor busy took the turns of the pictures (measured with 6 of 8 threads busy: a
+// column change at 31 pictures a second, 82 with this). The shell, the page's process (all windows) and the graphics process
+// go one step above normal, as other live video programs do. Chromium sets the page's back when a window is covered or
+// shown again, so it is looked at every few seconds. The helper windows (thumbnails, VPCodec) stay normal.
+function keepAhead() {
+  const above = os.constants.priority.PRIORITY_ABOVE_NORMAL, pids = [process.pid];
+  try { if (mainWindow && !mainWindow.isDestroyed()) pids.push(mainWindow.webContents.getOSProcessId()); } catch {}
+  for (const m of app.getAppMetrics()) if (m.type === "GPU" || m.serviceName === "audio.mojom.AudioService") pids.push(m.pid);
+  for (const pid of pids) try { if (pid && os.getPriority(pid) > above) os.setPriority(pid, above); } catch {}
+}
+app.whenReady().then(() => { keepAhead(); setInterval(keepAhead, 4000); });
+// Chromium holds saved settings back from the disk for minutes when a page saves often: a power cut lost all of it.
+const keepSaved = () => { try { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.session.flushStorageData(); } catch {} };
+app.whenReady().then(() => setInterval(keepSaved, 5000));
+
 // The main window and its output windows share one renderer process, so a single crash
 // (for example a video decoder failure) freezes the controls and the projector together.
 // Reload any window whose page died; the playlist, live lyric and VJ loop come back from saved state.

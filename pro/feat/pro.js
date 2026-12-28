@@ -89,7 +89,7 @@ function proStage(fn){let mine=proEnter();try{fn()}finally{if(mine)proExit()}}
 (function(){if(!VP141.ui)return;const P=proS();
  S.vjSize=cleanVj({});if(!S.frame||typeof S.frame!=='object')S.frame={tf:null,out:null};
  let as=window.applyStyle,ap=window.applyLyricPosition,half=f=>function(){let P=proS();if(P.staging)proText=false;else if(P.st)proUi=false;try{return f.apply(this,arguments)}finally{proText=proUi=true}};window.applyStyle=half(as);window.applyLyricPosition=half(ap);
- let sv=window.save;window.save=function(){let P=proS();if(!P.staging)return sv.apply(this,arguments);let st=S.style;S.style=P.prog;P.staging=false;try{return sv.apply(this,arguments)}finally{S.style=st;P.staging=true}};
+ for(const k of['save','saveNow']){let sv=window[k];window[k]=function(){let P=proS();if(!P.staging)return sv.apply(this,arguments);let st=S.style;S.style=P.prog;P.staging=false;try{return sv.apply(this,arguments)}finally{S.style=st;P.staging=true}}}
  let po=window.publishOutput;window.publishOutput=function(){if(proS().staging)return;let r=po.apply(this,arguments);proPv();return r};
  let vo=window.vplOutput;window.vplOutput=function(){let r=vo.apply(this,arguments);proPv();return r};
  let vr=window.vplRender;window.vplRender=function(){let r=vr.apply(this,arguments);proDeckPaint();return r};

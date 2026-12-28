@@ -1,33 +1,20 @@
-## vPresenter Pro 1.3.0
+## vPresenter Pro 1.4.0
 
-**Undo and redo everything**
-- Ctrl+Z and Ctrl+Y (also in the Edit menu) now work for every change in the project: inputs, sources, transitions, layers, clips, effects, lyrics, songs, looks, audio and presets. What is live stays live
+This version is about one thing: smooth playback, even while other programs keep the computer busy.
 
-**Transitions**
-- Each transition has its own duration. Click the arrow next to it to change its time or turn it into another transition, for example three Fades with different times
-- New: Reverse Wipe, Vertical Wipe, Slide, Vertical Slide, Zoom, Cross Zoom, Fly, Fly Rotate, Cube and Cube Zoom
-- An input that is in both Preview and Output can be moved in Preview and sent with Merge: it glides to its new place
+**Smoother**
+- The Output comes first. When the computer is short of power, Preview and the recordings slow down a little so the Output does not, and they come back by themselves
+- Preview, Output, VJ Loop Output and recordings now share one playback of each clip, so the same video is no longer played two or three times
+- 8 layers of Full HD 60 fps video, or 3 layers of 4K 60, play at their full speed on our test laptop. Before, they dropped to about half
+- Effects, the Wave animation, transitions and column changes are much lighter
+- Layers that cannot be seen rest until they are needed
+- Sliders, Clip Settings and undo answer at once, also in big projects
+- Big projects (150 songs with 50 loops each) no longer slow down the show
 
-**Inputs**
-- **vMix titles (.gtzip)**: add them as inputs, overlays or clips. TransitionIn plays when they go on air and TransitionOut when they leave. Texts can be your own, the live lyric, the next lyric or the song title, and pictures can be replaced
-- **Right-click an input's picture** to change what it shows: your sources, NDI, cameras, screens, videos or a file. Titles also have TransitionIn and TransitionOut there
-- Color groups are color boxes with their name inside
-- Presentation shows only the VJ loops and the lyrics
-
-**Audio**
-- New Audio panel next to Output (you can move it): meters, volume and mute for the master and each sound
-- Add audio inputs, music files and streaming addresses. Sources and video inputs with sound are there too
-
-**Recording**
-- RECORD is at the bottom, next to the VJ loop transitions. Its settings follow vMix's Recording Setup: file name, size, frame rate, format, bit rates, audio channel, audio delay, a new file every few minutes, and a second recording
-- It records the Output even when no output window is open
-
-**Also**
-- Drag effects onto clips, onto Clip Settings or onto inputs. Flash and My Effects play over them
-- My Effects is now in Visuals, under Video Effects
-- Clip Settings have sliders with a number you can type
-- Text and animation presets are bigger
-- Reset Layout is in the Settings menu
-- FIX: dragging no longer selects all the text in the app
+**Safer**
+- FIX: opening another song could give it the clips, layers and look of the song before it. Each song now keeps its own. Songs that 1.3.0 already changed this way cannot be repaired by the update: open an earlier saved project, or put their clips back
+- FIX: a very big project could stop being saved without a word. It now takes much less room, and you are told if it ever does not fit
+- FIX: after a power cut, minutes of work could be missing. Changes are now on the disk within a few seconds
+- A new song starts with empty layers (your live sources stay). The first song of a project takes the layers you already made
 
 Windows may say the publisher is unknown: choose More info, then Run anyway.

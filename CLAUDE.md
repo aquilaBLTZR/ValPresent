@@ -29,6 +29,12 @@
 - 1.3 audio (`audio.js`, `window.vpAudio`, `S.audio`, per project): the only AudioContext; feeds go through `vpAudio.feed`; video inputs with `snd` play their file again in time with the picture (`vpInpVid`).
 - 1.3 recording (`recorder.js`, `electron/recorder.cjs`, `S.rec`, this computer's): records hidden output windows (`?output=1&rec=1|2`, `vj=1` = without lyrics; their messages are `vjOnly`). MP4 is written in pieces and gets one index
   when it ends (`indexMp4`). Files: `C:\Users\<name>\vPresenter Pro\Recordings`. Test: `pro-media.mjs <folder>`.
+- 1.4 smooth playback. All windows share one renderer main thread and one GPU process; that thread is the limit. `share.js`: `vpLend` = Preview, VJ Loop Output and recording windows show Output's decoded pictures instead of
+  playing the clip again (`v.__lend`, `v.__from`; effects too, from `__fxc`); `vpPace` = those windows give way when Output's clips fall under 87% of their rate and come back step by step. Pictures are looked at some ms AFTER the refresh
+  (at it, the count is just changing: a third missed). A video behind an effect keeps a 5% corner in the picture (quite outside, Chromium hands its frames over a few times a second). Unseen layers rest (`v.__rest`, `vplWake`).
+  `save()` is deferred (250 ms, at most 1 s; `saveNow`, `saveFlush`), loop pictures are stored once (`vpThumbs`, `vpSlim` / `vpFat`, `vlibSlim` / `vlibFat`), undo compares when changes rest (`soon` / `flush`).
+  main.cjs: `keepAhead` (priority one step up), `keepSaved` (Chromium holds localStorage back from the disk for minutes). Opening a song must not write the current clips down first (`snap(true)`): S.song is already the new one.
+  Test: `node tools/break-test/pro-stress.mjs <folder with h1-h8, k4a-k4d .mp4, v1-v2 .vpc, tone.mp3> [scenario…] [--load] [--gpu]` on a running test copy.
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.

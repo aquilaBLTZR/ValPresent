@@ -14,13 +14,13 @@
  const view=m=>({w:m.el.clientWidth,h:m.el.clientHeight-BAR});
  /* the picture's middle on the screen while it is not moved */
  const mid=m=>{let r=m.el.getBoundingClientRect(),v=view(m);return[r.left+m.el.clientLeft+v.w/2,r.top+m.el.clientTop+BAR+v.h/2]};
- function put(m){let v=view(m),lim=(s,p)=>m.z<=1?0:(Math.max(0,(p*m.z-s)/2)+s*.25)/p;m.z=Math.max(MIN,Math.min(max(),m.z));
+ function put(m,v=view(m)){let lim=(s,p)=>m.z<=1?0:(Math.max(0,(p*m.z-s)/2)+s*.25)/p;m.z=Math.max(MIN,Math.min(max(),m.z));
   let a=lim(v.w,W),b=lim(v.h,H);m.x=Math.max(-a,Math.min(a,m.x));m.y=Math.max(-b,Math.min(b,m.y));let on=m.z!==1,tr=on?'translate('+(m.x*W).toFixed(2)+'px,'+(m.y*H).toFixed(2)+'px)':'';
   if(m===PV){let c=cnv(),vw=Math.min(1280,c.w);box.style.width=W*m.z+'px';box.style.height=H*m.z+'px';box.style.transform=tr;frm.style.width=vw+'px';frm.style.height=vw*c.h/c.w+'px';frm.style.transform='scale('+W*m.z/vw+')';proBoxPaint()}
   else{scr.style.transform=on?tr+' scale('+m.z+')':'';window.vpProxy?.sharp?.()}
   m.el.classList.toggle('mon-zoom',on);m.el.classList.toggle('mon-in',m.z>1);m.lab.textContent=Math.round(pct(m)*100)+'%';m.fit.classList.toggle('on',!on);m.fit.setAttribute('aria-pressed',String(!on))}
  /* both monitors have the same size, so one fitted size does for both */
- function fit(){let v=view(PV),c=cnv(),k=Math.min((v.w-PAD*2)/c.w,(v.h-PAD*2)/c.h);if(!(k>0))return;W=c.w*k;H=c.h*k;root.setProperty('--pro-w',W+'px');root.setProperty('--pro-h',H+'px');root.setProperty('--pro-k',c.w/W);ALL.forEach(put)}
+ function fit(){/* measured before anything is written: each write meant a new layout of the whole window */let vs=ALL.map(view),v=vs[0],c=cnv(),k=Math.min((v.w-PAD*2)/c.w,(v.h-PAD*2)/c.h);if(!(k>0))return;W=c.w*k;H=c.h*k;root.setProperty('--pro-w',W+'px');root.setProperty('--pro-h',H+'px');root.setProperty('--pro-k',c.w/W);ALL.forEach((m,i)=>put(m,vs[i]))}
  function zoom(m,z,at){z=Math.max(MIN,Math.min(max(),z));if((m.z-1)*(z-1)<0||Math.abs(z-1)<.004)z=1;
   if(z<=1)m.x=m.y=0;else if(at){let c=mid(m),px=at[0]-c[0],py=at[1]-c[1];m.x=(px-(px-m.x*W)/m.z*z)/W;m.y=(py-(py-m.y*H)/m.z*z)/H}else{m.x*=z/m.z;m.y*=z/m.z}
   m.z=z;put(m)}

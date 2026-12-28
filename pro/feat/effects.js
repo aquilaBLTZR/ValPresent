@@ -94,7 +94,7 @@ const VFX_PRE='#version 300 es\nprecision highp float;\nuniform sampler2D u_tex;
  'vec4 T(vec2 uv){return texture(u_tex,uv);}\nvec2 mrep(vec2 uv){return 1.-abs(1.-mod(uv,2.));}\n'+
  'vec3 hueRot(vec3 c,float a){mat3 toY=mat3(.299,.596,.211,.587,-.274,-.523,.114,-.322,.312),toR=mat3(1.,1.,1.,.956,-.272,-1.106,.621,-.647,1.703);vec3 y=toY*c;float s=sin(a),k=cos(a);y.yz=mat2(k,s,-s,k)*y.yz;return toR*y;}\n';
 function vfxGL(){if(VFXE.gl&&!VFXE.lost)return VFXE.gl;if(VFXE.failed||VFXE.lost)return null;
- let cv=VFXE.cv;if(!cv){cv=VFXE.cv=document.createElement('canvas');cv.width=cv.height=2;
+ let cv=VFXE.cv;if(!cv){cv=VFXE.cv=new OffscreenCanvas(2,2);
   cv.addEventListener('webglcontextlost',e=>{e.preventDefault();VFXE.lost=true;VFXE.gl=null},false);
   cv.addEventListener('webglcontextrestored',()=>{VFXE.lost=false;VFXE.gl=null;vfxKick()},false)}
  let gl=null;try{gl=cv.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:false,powerPreference:'high-performance'})}catch(e){}
@@ -116,7 +116,7 @@ function vfxPair(gl,w,h){let i=VFXE.pairs.findIndex(x=>x.w===w&&x.h===h);if(i>=0
  VFXE.pairs.unshift(x);while(VFXE.pairs.length>4){let o=VFXE.pairs.pop();o.tex.forEach(t=>gl.deleteTexture(t));o.fb.forEach(f=>gl.deleteFramebuffer(f))}return x}
 const vfxHex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
 /* one frame of one clip: src (video or picture) through the chain into the 2D canvas c (w x h) */
-function vfxRun(gl,src,c,w,h,chain,now){let cv=VFXE.cv;if(cv.width<w||cv.height<h){cv.width=Math.max(cv.width,w);cv.height=Math.max(cv.height,h)}
+function vfxRun(gl,src,c,w,h,chain,now){let cv=VFXE.cv;if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,VFXE.src);try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src)}catch(e){return false}
  let usesPrev=chain.some(x=>VFX.get(x.t)?.prev);if(usesPrev&&!c.fresh){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,VFXE.prev);try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c)}catch(e){}gl.activeTexture(gl.TEXTURE0)}
@@ -128,24 +128,31 @@ function vfxRun(gl,src,c,w,h,chain,now){let cv=VFXE.cv;if(cv.width<w||cv.height<
   for(const q of d.p){let val=vfxParam(d,q,fx.p),u=pr.u['p_'+q.k];if(!u)continue;if(q.t==='c')gl.uniform3fv(u,vfxHex(val));else{let f=q.t==='b'?(val?1:0):val;if(d.prev&&q.k==='amount')f=c.fresh?0:Math.pow(f,Math.min(.1,c.dt)*60);/* the same trail at any frame rate */gl.uniform1f(u,f)}}
   gl.drawArrays(gl.TRIANGLES,0,3);read=pair.tex[k];k^=1}
  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,w,h);gl.useProgram(VFXE.present.p);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,read);gl.uniform1i(VFXE.present.u.tex,0);gl.uniform2f(VFXE.present.u.res,w,h);gl.drawArrays(gl.TRIANGLES,0,3);
- let ctx=c.__ctx||(c.__ctx=c.getContext('2d'));ctx.globalCompositeOperation='copy';ctx.drawImage(cv,0,cv.height-h,w,h,0,0,w,h);ctx.globalCompositeOperation='source-over';c.fresh=false;return true}
-function vfxDrop(el){if(el.__fxc){el.__fxc.remove();el.__fxc=null}el.style.filter=''}
+ /* handed over, not copied (1.4) */c.getContext('bitmaprenderer').transferFromImageBitmap(cv.transferToImageBitmap());c.fresh=false;return true}
+function vfxDrop(el){if(el.__fxc){el.__fxc.remove();el.__fxc=null}el.style.translate=''}
 /* one video (or the thumbnail) of a layer that has effects */
+const vfxKeys=new WeakMap(),VFX_PV=/[?&]pv=1/.test(location.search);/* Preview, small and only looked at: every second picture is enough */
 function vfxDraw(el,chain,now){/* the stage is hidden behind the live picture of Project Output */if(document.body.classList.contains('vp-proxy-on'))return;let isV=el.tagName==='VIDEO',c=el.__fxc;
- if(!c){c=document.createElement('canvas');c.className='vpl-fxc';c.width=c.height=2;c.fresh=true;el.after(c);el.__fxc=c;el.style.filter='opacity(0)'}
+ /* a picture shared with another window (share.js) that has the same effects is taken as that window drew it. A canvas has one kind of context for good */
+ let key=vfxKeys.get(chain);if(!key)vfxKeys.set(chain,key=JSON.stringify(chain));let f=el.__from?.__fxc,got=!!f&&f.__key===key&&!f.fresh&&f.width>2;
+ if(c&&c.__got!==undefined&&c.__got!==got){let n=c.cloneNode();n.fresh=true;n.at=c.at;c.replaceWith(n);el.__fxc=c=n}
+ if(!c){c=document.createElement('canvas');c.className='vpl-fxc';c.width=c.height=2;c.fresh=true;el.after(c);el.__fxc=c;el.style.translate='calc(5% - 100%) calc(5% - 100%)';el.style.filter='opacity(0)'/* out of the picture but for a corner: quite outside, Chromium takes it for hidden and hands its pictures over a few times a second. Hidden by a filter, it cost the graphics process a picture of its own, twice */}
  c.style.opacity=isV?getComputedStyle(el).opacity:(el.hidden?'0':'1');
  let vw=isV?el.videoWidth:el.naturalWidth,vh=isV?el.videoHeight:el.naturalHeight;if(!vw||!vh||(isV?el.readyState<2:!el.complete))return;
  let dpr=window.devicePixelRatio||1,bw=(el.offsetWidth||vw)*dpr,bh=(el.offsetHeight||vh)*dpr,s=Math.min(1,Math.max(bw/vw,bh/vh),Math.sqrt(2073600/(vw*vh)));
  let w=Math.max(2,Math.round(vw*s)),h=Math.max(2,Math.round(vh*s));if(c.width!==w||c.height!==h){c.width=w;c.height=h;c.fresh=true}
  /* only for a new frame of the loop: a draw for every screen refresh, in every window, starved the loops. A loop without new frames is still drawn 10 times a second (sliders, effects that move) */
- if(isV){if(!el.__fxn){el.__fxn=1;let f=()=>{el.__fxn++;el.requestVideoFrameCallback(f)};el.requestVideoFrameCallback(f)}if(!c.fresh&&c.n===el.__fxn&&now-c.at<.1)return;c.n=el.__fxn}
- c.dt=now-(c.at||now);c.at=now;let gl=vfxGL();if(!gl){vfxDrop(el);return}vfxRun(gl,el,c,w,h,chain,now)}
-function vfxFrame(){VFXE.raf=0;if(typeof VPL==='undefined')return;let need=false,now=performance.now()/1000;
+ if(isV){/* counted, not requestVideoFrameCallback: that one came only at every second refresh, 36 pictures a second of a 60 one */let n=el.getVideoPlaybackQuality().totalVideoFrames;if(!c.fresh&&(c.n===n&&now-c.at<.1||VFXE.slow))return;c.n=n}
+ c.dt=now-(c.at||now);c.at=now;c.__got=got;
+ if(got){let x=c.__ctx||(c.__ctx=c.getContext('2d'));x.globalCompositeOperation='copy';x.drawImage(f,0,0,w,h);x.globalCompositeOperation='source-over';c.fresh=false;return}
+ let gl=vfxGL();if(!gl){vfxDrop(el);return}if(vfxRun(gl,el,c,w,h,chain,now))c.__key=key}
+/* a moment after the refresh: at the refresh itself the count of pictures is just changing, and up to every third one was missed */function vfxSoon(){setTimeout(vfxFrame,4)}
+function vfxFrame(){VFXE.raf=0;if(typeof VPL==='undefined')return;let need=false,now=performance.now()/1000,gap=window.vpPace?.()||0;if(VFX_PV)gap=Math.max(22,gap);VFXE.slow=now*1000-(VFXE.gate||0)<gap;if(!VFXE.slow)VFXE.gate=now*1000;
  for(const E of VPL.all)for(const st of E.map.values()){let chainOf=id=>id&&!st.fxOff?st.fx.get(id):null;
   if(st.mode==='thumb'){let ch=!st.img.hidden&&chainOf(st.id);if(ch){need=true;vfxDraw(st.img,ch,now)}else if(st.img.__fxc)vfxDrop(st.img);st.vids.forEach(v=>{if(v.__fxc)vfxDrop(v)})}
   else{if(st.img.__fxc)vfxDrop(st.img);for(const v of st.vids){let ch=chainOf(v.dataset.loopId);if(ch){need=true;vfxDraw(v,ch,now)}else if(v.__fxc)vfxDrop(v)}if(chainOf(st.id))need=true}}
- if(need&&!VFXE.failed)VFXE.raf=requestAnimationFrame(vfxFrame)}
-function vfxKick(){try{if(!VFXE.raf&&!VFXE.failed)VFXE.raf=requestAnimationFrame(vfxFrame)}catch(e){/* before this code has run */}}
+ if(need&&!VFXE.failed)VFXE.raf=requestAnimationFrame(vfxSoon)}
+function vfxKick(){try{if(!VFXE.raf&&!VFXE.failed)VFXE.raf=requestAnimationFrame(vfxSoon)}catch(e){/* before this code has run */}}
 
 /* ---------- Flash / Blackout / Strobe over the whole VJ picture (under the lyric) ---------- */
 const VFXO={flash:false,black:false,strobe:false,pulse:0};

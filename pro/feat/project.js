@@ -6,14 +6,14 @@
 (function(){if(!VP141.ui)return;const cp=o=>JSON.parse(JSON.stringify(o)),auto=()=>S.autoSave!==false;let held=new Set(),saved={sig:'',at:0},dbp=null,tm=0;
  const db=()=>dbp||(dbp=new Promise((ok,no)=>{let r=indexedDB.open('VPresenterSaved',1);r.onupgradeneeded=()=>r.result.createObjectStore('saved',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>{dbp=null;no(r.error)}}));
  const tx=(mode,f)=>db().then(d=>new Promise((ok,no)=>{let t=d.transaction('saved',mode),q=f(t.objectStore('saved'));t.oncomplete=()=>ok(q.result);t.onerror=t.onabort=()=>no(t.error)}));
- const point=()=>tx('readonly',s=>s.get('open')).then(r=>r&&r.pid===S.playlistId?r:null);
- const now=()=>{persistSongSettings();return{songs:cp(S.songs),song:S.song,x:vlibX(),shape:vlibShape()}};
+ const point=()=>tx('readonly',s=>s.get('open')).then(r=>{if(r)vlibFat(r.data);return r&&r.pid===S.playlistId?r:null});
+ const now=()=>{persistSongSettings();let T={},songs=vpFat(cp(vpSlim(S.songs,T)),T);return{songs,song:S.song,x:vlibX(),shape:vlibShape()}};
  /* what counts as a change: not what happens to play, or which song is open */
  const LIVE=new Set(['liveLoop','liveLoopId','liveId','liveCol','sel','fxSel','deck','pgm','pv','layout']);
- const sig=d=>{let i=vpInp.clean(d.x?.inp);return JSON.stringify([d.songs,{...i,on:0,ov:i.ov.map(o=>[o.tr,o.ms])},d.x?.src,d.x?.frame?.tf||null,vpAudio.clean(d.x?.au),!!d.x?.scroll,d.shape],(k,v)=>LIVE.has(k)||k==='preset'&&v&&typeof v==='object'?undefined:v)};
+ const sig=d=>{let i=vpInp.clean(d.x?.inp);return JSON.stringify([vpSlim(d.songs,{}),{...i,on:0,ov:i.ov.map(o=>[o.tr,o.ms])},d.x?.src,d.x?.frame?.tf||null,vpAudio.clean(d.x?.au),!!d.x?.scroll,d.shape],(k,v)=>LIVE.has(k)||k==='preset'&&v&&typeof v==='object'?undefined:v)};
  const dirty=()=>sig(now())!==saved.sig;
  const sweep=async ids=>{for(const id of ids)if(!mediaIsReferenced(id))await deleteVJMedia(id).catch(()=>{})};
- async function mark(){let d=now(),was=held,at=Date.now();await tx('readwrite',s=>s.put({id:'open',pid:S.playlistId,at,data:d}));saved={sig:sig(d),at};held=vlibRecIds(d);await sweep([...was].filter(i=>!held.has(i)));title()}
+ async function mark(){let d=now(),was=held,at=Date.now();await tx('readwrite',s=>s.put({id:'open',pid:S.playlistId,at,data:vlibSlim(d)}));saved={sig:sig(d),at};held=vlibRecIds(d);await sweep([...was].filter(i=>!held.has(i)));title()}
  async function restore(d){let mine=vlibRecIds(now()),m=vlibMeta(S.playlistId);if(m&&d.shape)Object.assign(m,d.shape);vlibShow(S.playlistId,d);save();let keep=vlibRecIds(d);await sweep([...mine].filter(i=>!keep.has(i)))}
  let uses=window.vpLibraryUses;window.vpLibraryUses=id=>held.has(id)||!!uses?.(id)||vlibXIds(vlibX()).has(id);
  function title(){let e=document.querySelector('.vlib-name');if(!e)return;let on=!auto()&&dirty();e.classList.toggle('unsaved',on);if(on)e.title='Not saved yet (Ctrl+S). Double-click to rename'}

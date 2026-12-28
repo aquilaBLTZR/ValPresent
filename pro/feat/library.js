@@ -12,7 +12,9 @@ function vlibSigOf(){return S.songs.length+':'+S.songs.reduce((a,x)=>a+(Array.is
 let vlibSig={id:'',sig:''},vlibDbP=null,vlibMedia=new Map(),vlibBusy=false,vlibPanel=null;
 function vlibDb(){if(!vlibDbP)vlibDbP=new Promise((ok,no)=>{let r=indexedDB.open(VLIB_DB,1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains('playlists'))r.result.createObjectStore('playlists',{keyPath:'id'})};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});return vlibDbP}
 function vlibTx(mode,fn){return vlibDb().then(db=>new Promise((ok,no)=>{let tx=db.transaction('playlists',mode),st=tx.objectStore('playlists'),out;let req=fn(st);if(req)req.onsuccess=()=>{out=req.result};tx.oncomplete=()=>ok(out);tx.onerror=()=>no(tx.error);tx.onabort=()=>no(tx.error)}))}
-const vlibGet=id=>vlibTx('readonly',st=>st.get(id)),vlibPut=rec=>vlibTx('readwrite',st=>st.put(rec)),vlibDel=id=>vlibTx('readwrite',st=>st.delete(id)),vlibAll=()=>vlibTx('readonly',st=>st.getAll());
+/* a record keeps each loop's picture once (thumbs), as the open project does (saveNow) */
+const vlibFat=r=>{if(r&&r.thumbs){vpFat(r.songs,r.thumbs);delete r.thumbs}return r},vlibSlim=r=>{let T={};return r&&Array.isArray(r.songs)?{...r,songs:vpSlim(r.songs,T),thumbs:T}:r};
+const vlibGet=id=>vlibTx('readonly',st=>st.get(id)).then(vlibFat),vlibPut=rec=>vlibTx('readwrite',st=>st.put(vlibSlim(rec))),vlibDel=id=>vlibTx('readwrite',st=>st.delete(id)),vlibAll=()=>vlibTx('readonly',st=>st.getAll()).then(l=>{(l||[]).forEach(vlibFat);return l});
 function vlibIds(songs){let set=new Set();(songs||[]).forEach(s=>{(s&&s.settings&&Array.isArray(s.settings.vjLoops)?s.settings.vjLoops:[]).forEach(l=>{if(l&&typeof l.id==='string')set.add(l.id)});try{(JSON.stringify(s&&s.settings&&s.settings.comp||'').match(/"vj-[^"]+"/g)||[]).forEach(x=>set.add(x.slice(1,-1)))}catch(e){}});return set}
 /* Pro 1.2: what a project keeps beside its songs: its inputs, its sources, the place of all layers, scrolling mode. The open one's are S.inp,
    S.feeds.src, S.frame, S.scrollMode; the others' are x in their record. The saved point and Save / Discard: project.js */
