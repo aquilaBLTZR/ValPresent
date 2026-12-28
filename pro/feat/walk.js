@@ -94,7 +94,7 @@ const hideShow={enter:c=>{c.h=!lyricsVisible},keep:c=>{if(!lyricsVisible)c.h=tru
 function wkExample(){let L=typeof libraryEntries!=='undefined'?libraryEntries:[],e=L.find(x=>/^A SONG IN OUR HEARTS$/i.test(x.title))||L.find(x=>(x.lines||[]).length>8)||L[0];
  return e?String(e.title).replace(/\s*\(.*$/,'').toLowerCase():''}
 const libCount=()=>{let n=typeof libraryEntries!=='undefined'?libraryEntries.length:0;return n?n.toLocaleString('en-US'):'Many'};
-const findAct=ex=>()=>wq('#libraryResults.open .library-result')?'Click a song to open it.':'Type a title in the search box'+(ex?', like <i>'+wkEsc(ex)+'</i>':'')+'.';
+const findAct=ex=>()=>wq('#libraryResults.open .library-result')?'Click a song to open it.':'Type a title or some of the lyrics in the search box'+(ex?', like <i>'+wkEsc(ex)+'</i>':'')+'.';
 
 /* ---------- the steps ----------
    {t: the lit part (selector / element / list / function), also: other parts that stay usable (not ringed), title, text
@@ -112,7 +112,7 @@ function wkBasic(){const ex=wkExample();return[
  {nc:1,when:askOpen,t:'#vpPM .vppm-askbox',title:'Name it',text:'Each project keeps its own screen shape.',act:'Type a name, then click <b>CREATE</b>.',
   enter:c=>{c.n=plCount()},done:c=>plCount()>c.n&&!pmOpen()?true:pmOpen()&&!askOpen()?'back':false},
  /* song */
- {t:['#librarySearch','#libraryResults.open'],title:'Find a song',text:()=>'The library has '+libCount()+' songs. Search by title.',act:findAct(ex),enter:focusSearch,done:edOpen},
+ {t:['#librarySearch','#libraryResults.open'],title:'Find a song',text:()=>'The library has '+libCount()+' songs. Search by title or by the lyrics.',act:findAct(ex),enter:focusSearch,done:edOpen},
  {nc:1,when:edOpen,t:'#modal .modal',title:'Check the lyrics',text:'Each line becomes one slide.',act:'Click <b>SAVE AND EXIT</b>.',
   enter:c=>{c.n=S.songs.length},done:c=>edOpen()?false:S.songs.length>c.n?true:'back'},
  /* files, then the loop */
@@ -151,7 +151,7 @@ function wkFull(){const ex=wkExample(),P='Playlists',G='Songs',D='Slides',L='The
  {ch:P,t:()=>menuTop('file'),title:'The File menu',text:'Songs and projects in and out.',act:'Open the <b>File</b> menu.',done:()=>menuIs('file'),at:'right'},
  {ch:P,t:menuPanel,...inMenu('file'),title:'Import and save',text:'<b>Import</b>: songs (.vpsong), lyrics (.vplyrics) or projects (.vplibrary). <b>Save as..</b>: the open song. <b>Delete</b>: the song or the project.',act:'Point at <b>Import</b> to open its list.',done:subOpen,at:'right'},
  /* songs */
- {ch:G,t:['#librarySearch','#libraryResults.open'],title:'The song library',text:()=>libCount()+' songs built in. Search by title; '+wkKeys('↓')+' and <kbd>Enter</kbd> work too.',act:findAct(ex),enter:focusSearch,done:edOpen},
+ {ch:G,t:['#librarySearch','#libraryResults.open'],title:'The song library',text:()=>libCount()+' songs built in. Search by title or by any line you remember; '+wkKeys('↓')+' and <kbd>Enter</kbd> work too.',act:findAct(ex),enter:focusSearch,done:edOpen},
  {ch:G,when:edOpen,t:'#modal .modal',title:'The song editor',text:'One line is one slide. <b>AUTO-SEPARATE</b> splits pasted verses into lines, <b>REMOVE MARKERS</b> deletes labels like CHORUS, <b>IMPORT .TXT</b> reads a text file.',act:'Click <b>SAVE AND EXIT</b> (or <b>CANCEL</b>).',done:()=>!edOpen()},
  {ch:G,t:'#new',title:'Write your own',text:'<b>＋ Add Songs</b> opens an empty editor: type or paste any lyrics.',act:()=>'Press '+wkK('song.new','Shift+D')+' (or click it), then <b>CANCEL</b>.',keep:c=>{if(edOpen())c.seen=true},done:c=>!!c.seen&&!edOpen()},
  {ch:G,t:['#loadSongsButton','#loadVPLyrics'],title:'Song files',text:'<b>⇧ Load Songs</b> brings in .vpsong files: lyrics, look and loops. <b>＋ Load .vplyrics</b> brings in the words only.'},

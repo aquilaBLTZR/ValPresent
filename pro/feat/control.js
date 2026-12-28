@@ -36,7 +36,7 @@ function vpcCommand(c){if(!c||!vpBooted)return;let a=c.action,run=id=>{try{VPK_B
    ({ok, ...} or {ok:false, error}), which the phone shows. ---------- */
 const vpcBad=error=>({ok:false,error}),vpcUps=new Map();/* loops on their way: token -> the song (and layer) they are for */
 async function vpcAsk(c){if(!vpBooted)return vpcBad('vPresenter is still starting. Try again.');let a=c.action,r;
- if(a==='library'){let f=searchLibrary(c.q);return{ok:true,total:f.length,list:f.slice(0,40).map(x=>({i:x.index,t:x.title,l:vpcEntryLines(x.entry).filter(l=>l.trim()).slice(0,3).join(' / ').slice(0,120)}))}}
+ if(a==='library'){let f=searchLibrary(c.q);return{ok:true,total:f.length,list:f.slice(0,40).map(x=>({i:x.index,t:x.title,l:x.line||vpcEntryLines(x.entry).filter(l=>l.trim()).slice(0,3).join(' / ').slice(0,120)}))}}
  if(a==='librarysong'){let e=libraryEntries[c.index];return e?{ok:true,name:String(e.title||''),lyrics:vpcEntryLines(e).join('\n')}:vpcBad('That song is not in the library.')}
  if(a==='songadd')r=vpcSongAdd(c);else if(a==='songdelete')r=await vpcSongDelete(c);
  else if(a==='presets')return window.vpPresets?{ok:true,...window.vpPresets.list(),fonts:document.querySelector('link[href^="https://fonts.googleapis.com/css2"]')?.href||''}:vpcBad('The presets are not ready.');
