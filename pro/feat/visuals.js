@@ -29,7 +29,7 @@ function visFrames(pat){if(VISG[pat])return VISG[pat];let P=VIS_FLASH[pat],E=P.e
 /* ---------- the player: every window that shows the VJ picture (main window's stage, Project / VJ Loop Output, web pages) ---------- */
 const VISP={id:null,seq:-1,t0:0,raf:0,last:-1};
 function visEl(){let scr=$('#outputScreen');if(!scr)return null;let e=document.getElementById('vpVis');
- if(!e||!e.isConnected){try{if(typeof vfxoEl==='function')vfxoEl()}catch(x){}e=document.createElement('div');e.id='vpVis';e.setAttribute('aria-hidden','true');scr.insertBefore(e,$('#outputText'))}return e}
+ if(!e||!e.isConnected){try{if(typeof vfxoEl==='function')vfxoEl()}catch(x){}e=document.createElement('div');e.id='vpVis';e.setAttribute('aria-hidden','true');$('#outputText').before(e)}return e}
 function visApply(id,seq){let d=id&&VIS_FXBY.get(id);
  if(!d){VISP.id=null;if(VISP.raf)cancelAnimationFrame(VISP.raf);VISP.raf=0;let e=document.getElementById('vpVis');if(e){e.style.backgroundImage='';e.classList.remove('on')}return}
  if(VISP.id!==id||VISP.seq!==seq){VISP.id=id;VISP.seq=seq;VISP.t0=performance.now();VISP.last=-1}

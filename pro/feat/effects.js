@@ -149,7 +149,7 @@ function vfxKick(){try{if(!VFXE.raf&&!VFXE.failed)VFXE.raf=requestAnimationFrame
 
 /* ---------- Flash / Blackout / Strobe over the whole VJ picture (under the lyric) ---------- */
 const VFXO={flash:false,black:false,strobe:false,pulse:0};
-function vfxoEl(){let scr=$('#outputScreen');if(!scr)return null;let e=document.getElementById('vpFxo');if(!e||!e.isConnected){e=document.createElement('div');e.id='vpFxo';e.setAttribute('aria-hidden','true');scr.insertBefore(e,$('#outputText'))}return e}
+function vfxoEl(){let scr=$('#outputScreen');if(!scr)return null;let e=document.getElementById('vpFxo');if(!e||!e.isConnected){e=document.createElement('div');e.id='vpFxo';e.setAttribute('aria-hidden','true');$('#outputText').before(e)}return e}
 function vfxoApply(s){let e=vfxoEl();if(!e)return;e.classList.toggle('black',!!s.black);e.classList.toggle('strobe',!!s.strobe);e.classList.toggle('flash',!!s.flash);
  /* a pulse plays once and its class goes again (2.0.4: a pulse class left on held Strobe's animation off) */
  if(s.pulse&&s.pulse!==e.__pulse&&Date.now()-s.pulse<1000){e.__pulse=s.pulse;e.classList.remove('pulse');void e.offsetWidth;e.classList.add('pulse');clearTimeout(e.__pt);e.__pt=setTimeout(()=>e.classList.remove('pulse'),480)}}

@@ -35,7 +35,8 @@ function vpmModel(){const L=window.vpLibrary;return[
   {label:'Project Manager…',cmd:'project.manager',run:()=>window.vpPlaylistManager&&vpPlaylistManager.open()},
   {label:'New Playlist',run:vpmNewPlaylist,cmd:'project.new'},'-',
   {label:'Import',sub:[{label:'Add Song…',hint:'.vpsong',run:()=>$('#loadSongsButton').click()},{label:'Load Lyrics…',hint:'.vplyrics',run:()=>$('#loadVPLyrics').click()},{label:'Load Project…',hint:'.vplibrary',run:()=>L&&L.pickFile()}]},'-',
-  {label:'Save as..',sub:[{label:'Save Song…',hint:'.vpsong',off:()=>!vpmHasSong(),run:async()=>{try{await exportSong(S.song)}catch(e){msg(e.message||'Could not save this song.')}}},{label:'Save Lyric…',hint:'.vplyrics',off:()=>!vpmHasSong(),run:async()=>{try{await exportLyrics(S.song)}catch(e){msg(e.message||'Could not save lyrics.')}}}]},'-',
+  {label:'Save Project',cmd:'project.save',run:()=>vpProject.save()},{label:'Auto-Save',on:()=>vpProject.auto(),tip:'On: opening another project saves this one by itself. Off: vPresenter asks first. Closing vPresenter always asks when something changed.',run:()=>vpProject.setAuto(!vpProject.auto())},
+  {label:'Save as..',sub:[{label:'Save Project to a File…',hint:'.vplibrary',run:()=>L&&L.exportPlaylist().catch(e=>msg(e.message||'Could not save the project.'))},{label:'Save Song…',hint:'.vpsong',off:()=>!vpmHasSong(),run:async()=>{try{await exportSong(S.song)}catch(e){msg(e.message||'Could not save this song.')}}},{label:'Save Lyric…',hint:'.vplyrics',off:()=>!vpmHasSong(),run:async()=>{try{await exportLyrics(S.song)}catch(e){msg(e.message||'Could not save lyrics.')}}}]},'-',
   {label:'Delete',sub:[{label:'Delete Current Song…',off:()=>!vpmHasSong(),run:vpmDeleteSong},{label:'Delete Project…',run:()=>L&&L.removeActive()}]}]},
  {id:'edit',label:'Edit',items:[{label:'Edit Song…',off:()=>!vpmHasSong(),run:()=>openSongEditor(S.song)},{label:'Delete Song…',off:()=>!vpmHasSong(),run:vpmDeleteSong}]},
  {id:'window',label:'Output',items:[

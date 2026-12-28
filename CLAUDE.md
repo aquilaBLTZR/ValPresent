@@ -14,7 +14,14 @@
   `vplCsClean`), and `out` = what Output still shows while an edit waits in Preview. Each engine video sits in `.vpl-box` > `.vpl-pic`, painted by `csPaint`. Engines: `VPL` and `VPL.all`.
 - 1.1 Input mode (`inputs.js`, `window.vpInp`, `S.inp`, for all songs; messages `vp-inputs`, `vp-tbar`): every output draws the inputs in `#vpInputs`. The layers' own stack moves
   into the input that shows it (`moveBefore`, so nothing restarts); a second place at the same time gets a copy engine until the first goes. One own Layers input, the rest virtual (`of`).
+  1.2: the Layers input is "Presentation": layers and lyrics. `#vpPres` (PRES; holds `#vpFxo`, `#vpVis`, `#outputText`, `#vpScroll`) moves with `VPL.root`; in Input mode those
+  are not children of `#outputScreen` (insert next to `#outputText`, never into the screen). Other places show clones (`.pc-outputText` …). Views in the main window
+  (settings, monitors: `view()`, `e.__mon`) never take the layers. Transitions `INP_TR`, overlays `INP_OVTR`. A clip or source is in the list once (`clean`, `prfKey`).
+  Stinger = an input with `sq`; `seq.js` packs pictures into one file and answers through `VPCLoop`.
   `proTake` sends inputs first (`vpInp.take`), then the staged clips. Tests: `tools/break-test/pro-inputs.mjs`, `pro-effects.mjs` (against a running test copy).
+- 1.2 projects (`library.js`, `project.js`, `window.vpProject`): each project's record has `x` = {inp, src, frame, scroll} beside its songs; anything new that belongs to a project
+  goes in `vlibX` / `vlibXSet` / `vlibXIds` (its media ids, or they are deleted). The saved point is a copy in IndexedDB `VPresenterSaved`; main.cjs asks the page before closing
+  (`vp:close-ask` / `-ack` / `-answer`, its own box after 3 s without an answer). Test: `tools/break-test/pro-projects.mjs` (closes the copy at the end; then run it with `after`).
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.

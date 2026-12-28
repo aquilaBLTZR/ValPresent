@@ -1,0 +1,28 @@
+/* ===== vPresenter Pro 1.2: an image sequence as one file: 'VPSQ', the header's length (uint32 LE), the header {w, h, fps, off: [n + 1]} and the
+   pictures as WebP (see-through parts kept). It plays as .vpc loops do: VPCLoop.is / open / thumb / play answer for both, so layers and inputs
+   need nothing more. A worker opens the pictures ahead and writes them into the track that the video plays. ===== */
+(function(){if(typeof VPCLoop!=='object'||!VPCLoop)return;const O={is:VPCLoop.is,open:VPCLoop.open,thumb:VPCLoop.thumb,play:VPCLoop.play};
+ const isSeq=async b=>{try{return b&&!b.__vpRemote&&await b.slice(0,4).text()==='VPSQ'}catch(e){return false}};
+ async function head(b){let n=new DataView(await b.slice(4,8).arrayBuffer()).getUint32(0,true);if(!(n>0&&n<5e6))throw new Error('Not a valid image sequence');let h=JSON.parse(await b.slice(8,8+n).text());if(!(h.w>0&&h.h>0&&h.fps>0&&Array.isArray(h.off)&&h.off.length>1))throw new Error('Not a valid image sequence');return{...h,n:h.off.length-1,at:8+n,seq:true}}
+ const pic=(b,h,i)=>b.slice(h.at+h.off[i],h.at+h.off[i+1],'image/webp');
+ /* the pictures of a sequence into one file; the first one gives the size (at most 1920 x 1080: stingers and lower thirds) */
+ async function pack(files,fps,say){if(files.length>1800)throw new Error('At most 1800 pictures');let a=await createImageBitmap(files[0]),k=Math.min(1,1920/a.width,1080/a.height),w=Math.max(2,Math.round(a.width*k)),h=Math.max(2,Math.round(a.height*k)),out=new Array(files.length),next=0,did=0;a.close();
+  const one=async()=>{let c=new OffscreenCanvas(w,h),x=c.getContext('2d');for(;;){let i=next++;if(i>=files.length)return;let p=await createImageBitmap(files[i]).catch(()=>{throw new Error(files[i].name+' cannot be opened')});x.clearRect(0,0,w,h);x.drawImage(p,0,0,w,h);p.close();out[i]=await c.convertToBlob({type:'image/webp',quality:.9});say?.(++did,files.length)}};await Promise.all([one(),one(),one(),one()]);
+  let off=[0];out.forEach(b=>off.push(off[off.length-1]+b.size));let H=new TextEncoder().encode(JSON.stringify({w,h,fps,off})),n=new Uint8Array(4);new DataView(n.buffer).setUint32(0,H.length,true);return new Blob(['VPSQ',n,H,...out],{type:'application/x-vp-seq'})}
+ const SRC=`'use strict';let v=null,wr=null,run=false,held=true,once=false,fps=30,t0=0,ts=0,shown=-1,timer=0,C=new Map();
+const AHEAD=()=>Math.min(v.n,10);function want(i){if(!C.has(i)){let p=createImageBitmap(v.blob.slice(v.at+v.off[i],v.at+v.off[i+1],'image/webp')).then(b=>{if(C.get(i)!==p)b.close();else p.b=b;return b},()=>null);C.set(i,p)}return C.get(i)}
+function drop(i){let p=C.get(i);C.delete(i);p&&p.b&&p.b.close()}
+function emit(b){let f=new VideoFrame(b,{timestamp:ts,alpha:'keep'});ts+=Math.round(1e6/fps);if(wr.desiredSize===null||wr.desiredSize>-2)wr.write(f).catch(()=>{});else f.close()}
+/* the first picture again and again while it waits: the video that shows it may start listening later */
+async function first(k=0){let b=await want(0);if(!(b&&held&&run))return;emit(b);shown=0;clearTimeout(timer);if(k<60)timer=setTimeout(()=>first(k+1),50)}
+function tick(){clearTimeout(timer);if(!run||held)return;let raw=Math.floor((performance.now()-t0)*fps/1000),end=once&&raw>=v.n-1,i=end?v.n-1:raw%v.n;for(let k=0;k<AHEAD();k++)want((i+k)%v.n);for(const k of[...C.keys()])if((k-i+v.n)%v.n>=AHEAD()&&k!==0)drop(k);
+ let p=C.get(i);if(i!==shown&&p.b){emit(p.b);shown=i}if(end&&shown===i){timer=setInterval(()=>p.b&&C.get(i)===p&&emit(p.b),500);return}timer=setTimeout(tick,end?8:Math.max(1,t0+(raw+1)*1000/fps-performance.now()+.5))}
+onmessage=async e=>{let m=e.data;if(m.v){v=m.v;wr=m.out.getWriter();fps=v.fps;run=true;let b=await want(0);if(!b){postMessage({ok:false});return}emit(b);shown=0;for(let k=1;k<AHEAD();k++)want(k);postMessage({ok:true});held=!!m.held;if(!held){t0=performance.now();tick()}else first();return}
+ if(m.stop){run=false;clearTimeout(timer);[...C.keys()].forEach(drop);try{wr.close()}catch(x){}}else if(m.go){if(held){held=false;clearTimeout(timer);t0=performance.now();tick()}}else if(m.hold){held=true;clearTimeout(timer);for(let k=0;k<AHEAD();k++)want(k);first()}
+ else if('once'in m){once=m.once;if(run&&!held){let i=Math.max(0,shown);t0=performance.now()-(!once&&i>=v.n-1?0:i)*1000/fps;tick()}}else if(m.fps){let i=Math.max(0,shown);fps=m.fps;if(run&&!held){t0=performance.now()-i*1000/fps;tick()}}}`;let url='';
+ async function play(b,opt){let h=await head(b),gen=new MediaStreamTrackGenerator({kind:'video'}),wk=new Worker(url||(url=URL.createObjectURL(new Blob([SRC],{type:'text/javascript'})))),ok=await new Promise(r=>{let t=setTimeout(()=>r(false),8000);wk.onmessage=e=>{clearTimeout(t);r(e.data.ok)};wk.onerror=()=>r(false);wk.postMessage({v:{n:h.n,off:h.off,at:h.at,fps:h.fps,blob:b},out:gen.writable,held:!!opt?.hold},[gen.writable])}),dead=false,to=m=>{if(!dead)wk.postMessage(m)};
+  if(!ok){wk.terminate();gen.stop();throw new Error('Could not play the image sequence')}
+  return{stream:new MediaStream([gen]),w:h.w,h:h.h,fps:h.fps,seq:true,go:()=>to({go:1}),hold:()=>to({hold:1}),loop:on=>to({once:!on}),rate:f=>to({fps:f}),stop(){to({stop:1});dead=true;setTimeout(()=>wk.terminate(),100);try{gen.stop()}catch(e){}}}}
+ async function thumb(b){let h=await head(b),p=await createImageBitmap(pic(b,h,Math.floor(h.n/2))),c=document.createElement('canvas');c.width=160;c.height=90;let k=Math.min(160/p.width,90/p.height);c.getContext('2d').drawImage(p,(160-p.width*k)/2,(90-p.height*k)/2,p.width*k,p.height*k);p.close();return c.toDataURL('image/png')}
+ for(const[k,f]of Object.entries({open:head,thumb,play}))VPCLoop[k]=async function(b){return await isSeq(b)?f.apply(this,arguments):O[k].apply(this,arguments)};VPCLoop.is=async b=>await isSeq(b)||O.is(b);
+ window.vpSeq={pack,is:isSeq,head}})();

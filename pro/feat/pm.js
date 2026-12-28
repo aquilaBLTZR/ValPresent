@@ -137,7 +137,7 @@ function pmKey(e){if(!pmIsOpen()||pmYield())return;let t=e.target instanceof Ele
 /* ---------- actions ---------- */
 function pmMenu(id,x,y){if(!id){vpMenu(x,y,[{label:'New Project…',hint:'Ctrl+N',act:pmNew},{label:'Import Project…',hint:'Ctrl+O',act:()=>pmAct('import')}]);return}
  let p=vlibMeta(id),n=pmSongs(id).length;if(!p)return;
- vpMenu(x,y,[{label:id===S.playlistId?'Back to This Playlist':'Open',hint:'Enter',act:()=>pmOpenPl(id)},{label:'Rename',hint:'F2',act:()=>pmRename(id)},{label:'Duplicate',hint:'Ctrl+D',act:()=>pmAct('duplicate',id)},{label:'Save Project…',hint:'Ctrl+S',disabled:!n,act:()=>pmAct('export',id)},{sep:true},{label:'Delete Project…',hint:'Del',danger:true,act:()=>pmAct('delete',id)}])}
+ vpMenu(x,y,[{label:id===S.playlistId?'Back to This Playlist':'Open',hint:'Enter',act:()=>pmOpenPl(id)},{label:'Rename',hint:'F2',act:()=>pmRename(id)},{label:'Duplicate',hint:'Ctrl+D',act:()=>pmAct('duplicate',id)},{label:'Save Project to a File…',hint:'Ctrl+S',disabled:!n,act:()=>pmAct('export',id)},{sep:true},{label:'Delete Project…',hint:'Del',danger:true,act:()=>pmAct('delete',id)}])}
 async function pmAct(a,id){if(a==='close')return pmClose();if(a==='new')return pmNew();if(a==='open')return pmOpenPl(id||pmSel);if(a==='rename')return pmRename(id);
  if(a==='import'){let i=document.createElement('input');i.type='file';i.accept='.vplibrary';i.multiple=true;i.onchange=()=>{let fs=[...(i.files||[])];if(fs.length)pmImport(fs)};i.click();return}
  if(!vlibMeta(id)||pmBusy)return;

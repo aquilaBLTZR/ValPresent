@@ -40,6 +40,7 @@ function brandWindow(win) {
   } catch {}
 }
 app.on("browser-window-created", (event, win) => brandWindow(win));
+let closeAsk = 0, closeLate = false; // the timer of the question the page was asked before closing; it did not take it
 let splashWindow;
 // The splash (2.0) stays 7 s: its pictures fade every 2 s and its loading lines name what really starts behind it.
 // --vp-splash-ms=N changes that (the break tests' second-screen.cjs passes 0, so a test start is not slowed down).
@@ -350,8 +351,19 @@ function createMainWindow() {
 
   // Closing the main window also closes Project Output and stops the lyrics overlay in OBS / vMix.
   // Ask first while an output window is open or an overlay is connected.
+  // Pro 1.2: the page asks (its own box: save or discard the project, and what closing would interrupt) and answers with
+  // vp:close-answer. When it does not take the question within 3 s (busy, crashed), the system's box asks as before.
   mainWindow.on("close", event => {
     if (allowMainClose) return;
+    const page = mainWindow.webContents;
+    if (closeAsk && !closeLate) { event.preventDefault(); return; }
+    if (!closeLate && !page.isCrashed() && !page.isLoadingMainFrame()) {
+      event.preventDefault();
+      if (mainWindow.isMinimized()) mainWindow.restore();
+      closeAsk = setTimeout(() => { closeLate = true; if (mainWindow && !mainWindow.isDestroyed()) mainWindow.close(); closeAsk = 0; closeLate = false; }, 3000);
+      page.send("vp:close-ask", closeCost());
+      return;
+    }
     const cost = closeCost();
     if (!cost) return;
     const { message, detail } = cost;
@@ -518,6 +530,8 @@ if (isPrimaryInstance) {
     ipcMain.handle("broadcast:own", (event, cfg) => fromMainWindow(event) && cfg && typeof cfg === "object"
       ? broadcast.setOwn({ use: cfg.use === true, host: String(cfg.host || "").slice(0, 260), token: String(cfg.token || "").slice(0, 4000), clear: cfg.clear === true })
       : broadcast.info());
+    ipcMain.on("vp:close-ack", event => { if (fromMainWindow(event)) { clearTimeout(closeAsk); closeAsk = 0; } });
+    ipcMain.on("vp:close-answer", (event, ok) => { if (fromMainWindow(event) && ok === true) { allowMainClose = true; mainWindow.close(); } });
     ipcMain.on("overlay:publish", (event, message) => { if (fromMainWindow(event)) overlay.publish(message); });
     ipcMain.on("web:publish", (event, message) => { if (fromMainWindow(event)) overlay.publishOutput(message); });
     ipcMain.on("vp:answer", (event, id, value) => {

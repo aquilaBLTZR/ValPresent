@@ -14,6 +14,12 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     showTextFile: () => ipcRenderer.invoke("vp:show-text-file"),
     onStatus: callback => { ipcRenderer.on("overlay:status", (event, status) => callback(status)); }
   },
+  // Before the main window closes: the page is asked (cost: what closing interrupts, or null), says it has the question, and answers.
+  close: {
+    onAsk: callback => { ipcRenderer.on("vp:close-ask", (event, cost) => callback(cost)); },
+    ack: () => ipcRenderer.send("vp:close-ack"),
+    answer: ok => ipcRenderer.send("vp:close-answer", ok === true)
+  },
   copyText: text => ipcRenderer.invoke("vp:copy-text", String(text)),
   // Operator's preview: {id, width, height} for capturing the open Project Output page (null when none is open).
   outputPreview: { source: () => ipcRenderer.invoke("vp:output-preview-source") },
