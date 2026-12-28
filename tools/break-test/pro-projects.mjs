@@ -10,7 +10,7 @@ if (process.argv[2] === 'after') { ok('after DISCARD AND EXIT: the saved project
 await ev(`vpPlaylistManager.close();document.querySelector('#vpExit')?.remove();vpInp.dlg()?.close();vpInp.mode(true);vpProject.setAuto(true)`);
 const A = await ev(`S.playlistId`);
 ok('auto-save is on unless switched off', await ev(`(()=>{let v=S.autoSave;delete S.autoSave;let r=vpProject.auto();S.autoSave=v;return r})()`));
-await ev(`vpInp.add([S.vjLoops[2].id]);vpInp.by(S.inp.pv).name='ONLY A';S.inp.gn={'#c0392b':'Group A'};save()`);
+await ev(`vpInp.add([(S.vjLoops[2]||S.vjLoops[0]).id]);vpInp.by(S.inp.pv).name='ONLY A';S.inp.gn={'#c0392b':'Group A'};save()`);
 // a new project starts empty, with nothing of A
 await ev(`vpLibrary.add()`); await until(`S.playlistId!==${JSON.stringify(A)}`); await sleep(300); const B = await ev(`S.playlistId`);
 ok('a new project has its own, empty inputs', (d = await J(`[S.inp.list.map(x=>x.name),S.inp.gn,S.feeds.src.length]`))[0].join() === 'Presentation,Blank' && !Object.keys(d[1]).length && !d[2], d);

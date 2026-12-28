@@ -1,24 +1,33 @@
-## vPresenter Pro 1.2.0
+## vPresenter Pro 1.3.0
 
-**Projects**
-- **Save or discard when you close**: if the project has changes, vPresenter asks SAVE AND EXIT or DISCARD AND EXIT. The × takes you back. Discard brings the project back to how it was when it was last opened or saved
-- **Every project has its own inputs, sources and picture settings**. Nothing from one project shows up in another. Deleting a project also removes its inputs and their files
-- Save Project (Ctrl+S) and Auto-Save (on by default) are in the File menu. A project saved to a file now includes its inputs
+**Undo and redo everything**
+- Ctrl+Z and Ctrl+Y (also in the Edit menu) now work for every change in the project: inputs, sources, transitions, layers, clips, effects, lyrics, songs, looks, audio and presets. What is live stays live
 
-**Input mode**
-- **Presentation**: the layers and the lyrics are now one input, which you can rename. Lyrics show only where Presentation shows, never on top of other inputs
-- **Transitions**: Quick Play, Cut, Fade, Merge, FTB and Stinger. Merge glides a picture that is in both inputs to its new place
-- **Stingers**: add an image sequence (PNG) or a video (WebM with see-through parts, MP4, MOV) and set the cut point in its settings. Right-click STINGER to choose one
-- Overlays 1 to 8 are above the T-Bar, and the T-Bar goes back to the left after each change
-- Each input has CLOSE, QUICK PLAY, CUT and LOOP, and a monitor icon that opens it in a small window
-- **Bigger input settings**: every value has a slider and a number, next to a live picture you can drag and resize with the mouse or the arrow keys
-- Double-click an input for its settings. Right-click its title to hide or show it. The menu is on the cogwheel only
-- **Color groups** above ADD INPUT: drag an input to a color, right-click a color to name it, click it to show only that group
-- An input or source that is already used is not added twice
+**Transitions**
+- Each transition has its own duration. Click the arrow next to it to change its time or turn it into another transition, for example three Fades with different times
+- New: Reverse Wipe, Vertical Wipe, Slide, Vertical Slide, Zoom, Cross Zoom, Fly, Fly Rotate, Cube and Cube Zoom
+- An input that is in both Preview and Output can be moved in Preview and sent with Merge: it glides to its new place
+
+**Inputs**
+- **vMix titles (.gtzip)**: add them as inputs, overlays or clips. TransitionIn plays when they go on air and TransitionOut when they leave. Texts can be your own, the live lyric, the next lyric or the song title, and pictures can be replaced
+- **Right-click an input's picture** to change what it shows: your sources, NDI, cameras, screens, videos or a file. Titles also have TransitionIn and TransitionOut there
+- Color groups are color boxes with their name inside
+- Presentation shows only the VJ loops and the lyrics
+
+**Audio**
+- New Audio panel next to Output (you can move it): meters, volume and mute for the master and each sound
+- Add audio inputs, music files and streaming addresses. Sources and video inputs with sound are there too
+
+**Recording**
+- RECORD is at the bottom, next to the VJ loop transitions. Its settings follow vMix's Recording Setup: file name, size, frame rate, format, bit rates, audio channel, audio delay, a new file every few minutes, and a second recording
+- It records the Output even when no output window is open
 
 **Also**
-- New default panel layout (if you moved yours, get it with Show, Panels, Reset Layout)
-- FIX: input pictures no longer disappear
-- FIX: dragging a panel no longer selects text
+- Drag effects onto clips, onto Clip Settings or onto inputs. Flash and My Effects play over them
+- My Effects is now in Visuals, under Video Effects
+- Clip Settings have sliders with a number you can type
+- Text and animation presets are bigger
+- Reset Layout is in the Settings menu
+- FIX: dragging no longer selects all the text in the app
 
 Windows may say the publisher is unknown: choose More info, then Run anyway.

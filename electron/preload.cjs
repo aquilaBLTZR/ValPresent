@@ -125,6 +125,17 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     ndiStart: (id, cfg) => ipcRenderer.invoke("ndi:start", String(id), cfg && typeof cfg === "object" ? cfg : {}),
     ndiStop: id => ipcRenderer.invoke("ndi:stop", String(id))
   },
+  // Recording (Pro 1.3, electron/recorder.cjs).
+  recorder: {
+    folder: () => ipcRenderer.invoke("rec:folder"),
+    pick: now => ipcRenderer.invoke("rec:pick", now),
+    open: (dir, name, ext) => ipcRenderer.invoke("rec:open", dir, name, ext),
+    write: (id, data) => ipcRenderer.invoke("rec:write", id, data),
+    close: id => ipcRenderer.invoke("rec:close", id),
+    space: dir => ipcRenderer.invoke("rec:space", dir),
+    show: file => ipcRenderer.invoke("rec:show", file),
+    source: n => ipcRenderer.invoke("rec:source", n)
+  },
   // Updates (2.0, electron/updates.cjs). state: idle | checking | latest | available (portable, or waiting for Download Now) | downloading | ready | error | unsupported
   update: {
     state: () => ipcRenderer.invoke("vp:update-state"),

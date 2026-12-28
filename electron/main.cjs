@@ -19,8 +19,9 @@ const fsp = require("node:fs").promises;
 
 const APP_ID = "com.valpresent.vpresenterpro";
 const { createFeeds } = require("./feeds.cjs");
+const { createRecorder } = require("./recorder.cjs");
 const { bringLibrary } = require("./bring-library.cjs");
-let feeds = null;
+let feeds = null, recorder = null;
 const INDEX_FILE = path.join(__dirname, "..", "index.html");
 // The vPresenter icon on every window (taskbar, Alt-Tab, the output windows). Without it a copy run from the source
 // (npm start) shows Electron's logo; the installed app has the icon in its program file as well.
@@ -303,14 +304,16 @@ function closeCost() {
   const watching = bc && bc.viewers ? Object.values(bc.viewers).reduce((a, n) => a + n, 0) : 0;
   const converting = codec ? codec.busy() : 0;
   const remotes = control ? control.connected() : 0;
-  if (!windowOpen && !overlays && !converting && !remotes) return null;
+  const recording = recorder ? recorder.busy() : 0;
+  if (!windowOpen && !overlays && !converting && !remotes && !recording) return null;
   const detail = [];
+  if (recording) detail.push("The recording stops here; what is recorded so far is kept.");
   if (remotes) detail.push("Wireless Control: " + remotes + " device" + (remotes === 1 ? " is" : "s are") + " connected and will be disconnected.");
   if (converting) detail.push("VPCodec is still converting a video; closing stops it and removes the unfinished file.");
   if (windowOpen) detail.push("Closing vPresenter also closes its output windows (Project Output, VJ Loop Output, Chroma Output), and the screen will go dark.");
   if (overlays - watching > 0) detail.push("Browser sources in OBS / vMix (" + (overlays - watching) + " connected: Lyrics, Subtitle, Project or VJ Loop Output) will stop showing.");
   if (watching) detail.push("Broadcast Link: " + watching + (watching === 1 ? " page is" : " pages are") + " watching over the internet and will stop showing.");
-  const message = windowOpen ? "An output window is still open." : overlays ? "A browser source is still connected." : converting ? "VPCodec is still converting." : "Devices are connected through Wireless Control.";
+  const message = recording ? "A recording is running." : windowOpen ? "An output window is still open." : overlays ? "A browser source is still connected." : converting ? "VPCodec is still converting." : "Devices are connected through Wireless Control.";
   return { message, detail };
 }
 
@@ -410,6 +413,7 @@ function createMainWindow() {
       const isChromaOutput = target.searchParams.get("chroma") === "1";
 
       if (isLocalApp && (isProjectOutput || isChromaOutput)) {
+        if (isProjectOutput && target.searchParams.has("rec")) return recorder ? { action: "allow", overrideBrowserWindowOptions: recorder.options(url) } : { action: "deny" };
         // Screen Output: only the screen asked for just before (vp:screen-send), with no frame and that screen's bounds
         const onScreen = isProjectOutput && screens ? screens.windowOptions(url) : null;
         if (onScreen) return onScreen.deny ? { action: "deny" } : { action: "allow", overrideBrowserWindowOptions: onScreen };
@@ -439,6 +443,7 @@ function createMainWindow() {
     return { action: "deny" };
   });
   mainWindow.webContents.on("did-create-window", (win, details) => {
+    if (recorder && /[?&]output=1&rec=/.test(details.url)) { recorder.created(win, details.url); return; }
     if (screens) screens.created(win, details.url);
     // Only Project Output is "the" output window (operator's preview capture, its full screen); not VJ Loop Output.
     try {
@@ -458,6 +463,7 @@ function createMainWindow() {
 // Reload any window whose page died; the playlist, live lyric and VJ loop come back from saved state.
 const recentReloads = new WeakMap();
 app.on("render-process-gone", (event, contents, details) => {
+  if (recorder && mainWindow && !mainWindow.isDestroyed() && contents === mainWindow.webContents) recorder.endAll(); // keep what was recorded
   if (details.reason === "clean-exit") return;
   const win = BrowserWindow.fromWebContents(contents);
   if (!win || win.isDestroyed() || win === splashWindow) return;
@@ -666,6 +672,8 @@ if (isPrimaryInstance) {
     screens = createScreens({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow, icon: APP_ICON, testMode: app.commandLine.hasSwitch("vp-test-screens") });
 
     feeds = createFeeds({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow });
+    recorder = createRecorder({ getMainWindow: () => mainWindow, isMainSender: fromMainWindow, homeDir: vpHomeDir });
+    app.on("will-quit", () => recorder.endAll());
 
     // Updates (2.0): GitHub releases, downloaded in the background, installed on Restart & Update or at the next close.
     let updatePage = "";

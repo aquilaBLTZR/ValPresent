@@ -51,7 +51,7 @@ let visEl0=null;
 function visFxHtml(){return '<div class="vis-cat" role="presentation">FLASH</div>'+VIS_TYPES.map(([t,desc])=>'<div class="vis-fxrow"><div class="vis-fxname"><b>'+t+'</b><span>'+desc+'</span></div><div class="vis-fxgrid" role="presentation">'+
   VIS_FX.filter(d=>d.type===t).map(d=>'<div class="vis-ftile" role="option" tabindex="-1" draggable="true" data-vfx="'+d.id+'" aria-label="'+t+' '+d.speed+'" title="'+t+' · '+d.speed+'\nDrag onto a layer slot or the VJ loops to use it as a VJ loop">'+
   '<div class="vis-fth"><i class="vis-fpat"></i><span class="vis-on">ON</span><span class="vis-inl">IN LOOPS</span></div><span class="vis-name">'+d.speed+'</span></div>').join('')+'</div></div>').join('')}
-function visPaintFx(){let el=visEl0;if(!el)return;el.querySelectorAll('.vis-ftile').forEach(t=>{let on=VISS.id===t.dataset.vfx;t.classList.toggle('on',on);t.classList.toggle('used',!!visLoopOf(t.dataset.vfx));visTileAnim(t,on||t.matches(':hover'))});
+function visPaintFx(){let el=visEl0;if(!el)return;el.querySelectorAll('.vis-ftile[data-vfx]').forEach(t=>{let on=VISS.id===t.dataset.vfx;t.classList.toggle('on',on);t.classList.toggle('used',!!visLoopOf(t.dataset.vfx));visTileAnim(t,on||t.matches(':hover'))});
  let f=el.querySelector('.vis-foot');if(f){let t=VISS.id?'ON: '+(d=>d.type+' · '+d.speed)(VIS_FXBY.get(VISS.id))+' · Esc: stop':'Drag to a layer slot or the VJ loops';if(f.textContent!==t)f.textContent=t}}
 /* the effect tiles' small moving pictures (while the pointer is on one, and while it plays) */
 const visAnim=new Map();let visAnimRaf=0;
@@ -78,6 +78,8 @@ function visAdd(id,z,to){let d=VIS_FXBY.get(id);if(!d)return Promise.resolve(fal
 async function visAddNow(d,z,to){let layers=S.vjLayout==='layers'&&S.comp?.layers?.length&&typeof vplSetCell==='function',li=-1,col=-1;
  if(layers&&z&&z.kind==='cell'){li=+z.el.dataset.layer;col=+z.el.dataset.col}
  else if(layers&&(to==='layer'||(z&&z.kind==='vj'))){li=S.comp.sel|0;let L=S.comp.layers[li]||S.comp.layers[0];li=S.comp.layers.indexOf(L);col=L.cells.findIndex(x=>!x);if(col<0)col=S.comp.cols}
+ /* on a slot with a clip: over that clip, in a layer above (as My effects) */
+ if(li>=0&&col<S.comp.cols&&S.comp.layers[li].cells[col]&&!visIsFxLoop(S.comp.layers[li].cells[col])&&typeof mfxOver==='function'){let k=mfxOver(li,col);if(k<0){msg('No layer above has a free slot in column '+(col+1)+'.');return false}li=k}
  let ex=visLoopOf(d.id);
  if(ex){let n=S.vjLoops.indexOf(ex)+1;if(li<0){msg(visName(d)+' is already VJ loop '+n+'.');return false}
   if(col>=S.comp.cols){msg(visName(d)+' is VJ loop '+n+'; '+vplLayerName(S.comp.layers[li],li)+' has no empty slot.');return false}
@@ -123,7 +125,7 @@ window.vpVisPane=function(el){if(!el||el.__vis||!VIS_UI)return;el.__vis=true;vis
  visPaintFx()};
 (function(){if(!VIS_UI)return;
  /* an effect dragged onto the VJ loops or a layer slot */
- const isVis=e=>!!e.dataTransfer?.types?.includes(VIS_DRAG),zone=e=>{let z=typeof vp20DropZone==='function'?vp20DropZone(e.target):null;return z&&(z.kind==='cell'||z.kind==='vj')?z:null},light=z=>{try{vp20Light(z)}catch(x){}};
+ const isVis=e=>!!e.dataTransfer?.types?.includes(VIS_DRAG)&&!e.target.closest?.('#vpInputsPanel')/* inputs.js */,zone=e=>{let z=typeof vp20DropZone==='function'?vp20DropZone(e.target):null;return z&&(z.kind==='cell'||z.kind==='vj')?z:null},light=z=>{try{vp20Light(z)}catch(x){}};
  document.addEventListener('dragover',e=>{if(!isVis(e))return;e.stopImmediatePropagation();let z=zone(e);light(z);if(!z)return;e.preventDefault();e.dataTransfer.dropEffect='copy'},true);
  document.addEventListener('drop',e=>{if(!isVis(e))return;e.stopImmediatePropagation();let z=zone(e);light(null);if(!z)return;e.preventDefault();visAdd(e.dataTransfer.getData(VIS_DRAG),z)},true);
  document.addEventListener('dragend',()=>light(null),true);

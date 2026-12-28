@@ -1,5 +1,5 @@
 /* ===== 2.0.16 MY EFFECTS: the user's own overlay videos (light leaks, particles, flashes on black), a library of its own
-   in the file manager's EFFECTS tab (BUILT-IN / MY EFFECTS). S.myEffects [{id, n name, t picture, z size}] is for every song
+   in the file manager's VISUALS tab, under VIDEO EFFECTS (Pro 1.3; before, in EFFECTS). S.myEffects [{id, n name, t picture, z size}] is for every song
    and project; the videos are in the loop store (IndexedDB) under the same id, and window.vpLibraryUses keeps them there
    while they are in the library. Added with + ADD VIDEO, by dropping files on the tab, or from a video's right-click menu in
    the file manager. A tile (drag type application/x-vp-overlay, or its right-click menu) goes in as a VJ loop with the same
@@ -63,15 +63,13 @@ async function mfxRename(id){let e=mfxOf(id);if(!e)return;let v=await vpkAsk('Re
 async function mfxRemove(id){let e=mfxOf(id);if(!e||!await vpConfirm('Remove “'+e.n+'” from My effects?',mfxLoop(id)?'The VJ loop made from it stays.':'Its video is deleted from vPresenter. The file it was added from stays where it is.','REMOVE'))return false;
  S.myEffects=S.myEffects.filter(x=>x!==e);save();if(!mediaIsReferenced(id)){try{await deleteVJMedia(id)}catch(x){}}mfxPaint();return true}
 /* ---------- the tab ---------- */
-function mfxPaint(){let el=mfxEl;if(!el)return;let g=el.querySelector('.mfx-grid'),q=(el.classList.contains('mfx-on')&&el.querySelector('.vfx-search').value||'').trim().toLowerCase(),sel=g.querySelector('.sel')?.dataset.mfx,foc=g.contains(document.activeElement),L=S.myEffects.filter(e=>!q||e.n.toLowerCase().includes(q));
+function mfxPaint(){let el=mfxEl;if(!el)return;let g=el.querySelector('.mfx-grid'),sb=el.querySelector('.mfx-search'),q=sb.value.trim().toLowerCase(),sel=g.querySelector('.sel')?.dataset.mfx,foc=g.contains(document.activeElement),L=S.myEffects.filter(e=>!q||e.n.toLowerCase().includes(q));sb.hidden=!q&&S.myEffects.length<13;
  g.innerHTML=L.map(e=>'<div class="vis-ftile mfx-tile'+(mfxLoop(e.id)?' used':'')+(e.id===sel?' sel':'')+'" role="option" tabindex="-1" draggable="true" aria-selected="'+(e.id===sel)+'" data-mfx="'+vfxEsc(e.id)+'" title="'+vfxEsc(e.n)+'\nDrag onto a layer slot or the VJ loops · right-click for more"><div class="vis-fth"><img src="'+vfxEsc(e.t)+'" alt="" draggable="false"><span class="vis-inl">IN LOOPS</span></div><span class="vis-name">'+vfxEsc(e.n)+'</span></div>').join('')||
   '<div class="mfx-none">'+(S.myEffects.length?'No effect of yours has that name.':'<b>Drop your overlay videos here</b>Light leaks, particles, flashes: anything on black.<br>MP4, MOV or VPC')+'</div>';
  if(foc)g.querySelector('.sel')?.focus({preventScroll:true})}
 /* only the IN LOOPS marks (renderLoops runs on every loop change: the tiles are not made again for it) */
 function mfxMarks(){mfxEl?.querySelectorAll('.mfx-tile').forEach(t=>t.classList.toggle('used',!!mfxLoop(t.dataset.mfx)))}
-function mfxShow(on){let el=mfxEl;if(!el)return;let s=el.querySelector('.vfx-search');if(el.classList.contains('mfx-on')!==!!on&&s.value){s.value='';s.dispatchEvent(new Event('input'))}
- el.classList.toggle('mfx-on',!!on);el.querySelectorAll('[data-fxv]').forEach(b=>{let me=(b.dataset.fxv==='mine')===!!on;b.classList.toggle('on',me);b.setAttribute('aria-selected',String(me))});
- s.placeholder=on?'Search my effects':'Search effects';s.setAttribute('aria-label',s.placeholder);mfxPaint()}
+function mfxShow(){let el=mfxEl;if(!el)return;mfxPaint();el.querySelector('.mfx-view').scrollIntoView({block:'nearest'})}
 function mfxSelect(t){if(!t)return;mfxEl.querySelectorAll('.mfx-tile.sel').forEach(x=>{x.classList.remove('sel');x.setAttribute('aria-selected','false')});t.classList.add('sel');t.setAttribute('aria-selected','true');t.focus({preventScroll:true});t.scrollIntoView({block:'nearest'})}
 /* after one was put somewhere the arrow keys go back to the lyrics */
 function mfxLeave(){let a=document.activeElement;if(a&&mfxEl?.contains(a))a.blur()}
@@ -80,37 +78,34 @@ function mfxMenu(t,x,y){let id=t.dataset.mfx,ex=mfxLoop(id),items=[];
  else items.push({label:ex?'Already VJ loop '+(S.vjLoops.indexOf(ex)+1):'Add to the VJ loops',disabled:!!ex,act:()=>{mfxLeave();mfxPut(id)}});
  items.push({sep:true},{label:'Rename…',act:()=>mfxRename(id)},{label:'Remove from My effects…',danger:true,act:()=>mfxRemove(id)});vpMenu(x,y,items)}
 function mfxPick(){let i=document.createElement('input');i.type='file';i.multiple=true;i.accept='video/mp4,video/quicktime,.mp4,.mov,.vpc';i.onchange=()=>mfxAddFiles(i.files);i.click()}
-function mfxBuild(el){mfxEl=el;let bar=el.querySelector('.vpf-bar'),tabs=document.createElement('div'),v=document.createElement('div');
- tabs.className='mfx-tabs';tabs.setAttribute('role','tablist');tabs.innerHTML='<button type="button" role="tab" data-fxv="built" title="The effects that come with vPresenter">BUILT-IN</button><button type="button" role="tab" data-fxv="mine" title="Your own overlay videos">MY EFFECTS</button>';bar.after(tabs);
- v.className='mfx-view';v.innerHTML='<div class="mfx-head"><p>Drag one onto a layer: it plays over the picture, and its black is see-through.</p><button type="button" class="mfx-add" title="Add MP4, MOV or VPC videos to My effects">+ ADD VIDEO</button></div><div class="mfx-grid" role="listbox" aria-label="My effects" tabindex="0"></div>';el.append(v);
- tabs.onclick=e=>{let b=e.target.closest('[data-fxv]');if(b)mfxShow(b.dataset.fxv==='mine')};v.querySelector('.mfx-add').onclick=mfxPick;
- el.querySelector('.vfx-search').addEventListener('input',()=>{if(el.classList.contains('mfx-on'))mfxPaint()});
+function mfxBuild(el){mfxEl=el;let v=document.createElement('div');
+ v.className='mfx-view';v.innerHTML='<div class="vis-cat" role="presentation">MY EFFECTS</div><div class="mfx-head"><p>Your own overlay videos. Drag one onto a clip: it plays over it, and its black is see-through.</p><input class="mfx-search" type="search" placeholder="Search" aria-label="Search my effects" spellcheck="false" hidden><button type="button" class="mfx-add" title="Add MP4, MOV or VPC videos to My effects">+ ADD VIDEO</button></div><div class="mfx-grid" role="listbox" aria-label="My effects" tabindex="0"></div>';el.querySelector('.vis-body').append(v);
+ v.querySelector('.mfx-add').onclick=mfxPick;
+ v.querySelector('.mfx-search').addEventListener('input',mfxPaint);
  let g=v.querySelector('.mfx-grid'),tile=e=>e.target.closest('.mfx-tile');
  g.addEventListener('pointerdown',e=>{let t=tile(e);if(t&&e.button===0)mfxSelect(t)});
  g.addEventListener('dragstart',e=>{let t=tile(e);if(!t)return;try{e.dataTransfer.effectAllowed='copy';e.dataTransfer.setData(MFX_DRAG,t.dataset.mfx);e.dataTransfer.setDragImage(t.querySelector('.vis-fth'),40,22)}catch(x){}});
  g.addEventListener('dragend',mfxLeave);
  v.addEventListener('contextmenu',e=>{let t=tile(e);e.preventDefault();if(t){mfxSelect(t);mfxMenu(t,e.clientX,e.clientY)}else vpMenu(e.clientX,e.clientY,[{label:'Add videos…',act:mfxPick}])});
- /* video files dropped on the EFFECTS tab (BUILT-IN too) go in My effects */
+ /* video files dropped anywhere on the tab go in My effects */
  const files=e=>{let t=e.dataTransfer?.types;return!!t&&(t.includes('Files')||t.includes('application/x-vp-files'))},lit=on=>el.classList.toggle('mfx-drop',on);
  el.addEventListener('dragover',e=>{if(!files(e))return;e.preventDefault();e.stopPropagation();e.dataTransfer.dropEffect='copy';lit(true)});
  el.addEventListener('dragleave',e=>{if(!el.contains(e.relatedTarget))lit(false)});
- el.addEventListener('drop',async e=>{lit(false);if(!files(e))return;e.preventDefault();e.stopPropagation();let f=await vp20PathFiles(e.dataTransfer);if(f===null)f=await vp20DroppedFiles(e.dataTransfer);mfxShow(true);await mfxAddFiles(f)});
- mfxShow(false)}
+ el.addEventListener('drop',async e=>{lit(false);if(!files(e))return;e.preventDefault();e.stopPropagation();let f=await vp20PathFiles(e.dataTransfer);if(f===null)f=await vp20DroppedFiles(e.dataTransfer);await mfxAddFiles(f);mfxShow()});
+ mfxPaint()}
 S.myEffects=(Array.isArray(S.myEffects)?S.myEffects:[]).filter(e=>e&&typeof e==='object'&&/^vj-[\w-]+$/.test(e.id)).map(e=>({id:e.id,n:String(e.n||'Effect').slice(0,80),f:String(e.f||e.n||''),x:/^\.(mp4|mov|vpc)$/.test(e.x)?e.x:'.mp4',t:/^data:image\//.test(e.t)?e.t:'',z:+e.z||0})).slice(0,MFX_MAX);
 /* a video in the library is never cleaned up with the last loop that used it */
 {let uses=window.vpLibraryUses;window.vpLibraryUses=id=>S.myEffects.some(e=>e.id===id)||!!uses?.(id)}
-(function(){if(!VIS_UI||typeof vfxLibHtml!=='function')return;
- let lp=window.vfxLibPane;if(typeof lp==='function')window.vfxLibPane=function(el){lp.apply(this,arguments);if(el&&el.__vfx&&!el.__mfx){el.__mfx=true;mfxBuild(el)}};
- let k0=window.vfxLibKey;window.vfxLibKey=function(e){let a=document.activeElement,pane=a?.closest?.('.vfx-libpane.mfx-on');
-  if(!pane){if(a?.closest?.('.mfx-tabs'))return/^Arrow/.test(e.key)||e.key===' '||e.key==='Enter';return k0(e)}
-  let items=[...pane.querySelectorAll('.mfx-tile')],t=a.closest('.mfx-tile');
-  if(a.classList.contains('vfx-search')){if(e.key==='ArrowDown'&&items.length){e.preventDefault();mfxSelect(items[0]);return true}return false}
-  if(/^Arrow/.test(e.key)){if(a.closest('.mfx-grid')&&items.length){e.preventDefault();let i=items.indexOf(t),top=items[0].offsetTop,per=Math.max(1,items.filter(x=>x.offsetTop===top).length),d={ArrowLeft:-1,ArrowRight:1,ArrowUp:-per,ArrowDown:per}[e.key],j=i<0?0:i+d;if(items[j])mfxSelect(items[j])}return true}
+(function(){if(!VIS_UI)return;
+ let lp=window.vpVisPane;window.vpVisPane=function(el){lp.apply(this,arguments);if(el&&el.__vis&&!el.__mfx){el.__mfx=true;mfxBuild(el)}};
+ /* the arrows go over all tiles of the tab (visLibKey); Delete and F2 are for these */
+ let k0=window.visLibKey;window.visLibKey=function(e){let a=document.activeElement,t=a?.closest?.('.mfx-tile');
+  if(a?.classList.contains('mfx-search')){let f=e.key==='ArrowDown'&&mfxEl.querySelector('.mfx-tile');if(f){e.preventDefault();mfxSelect(f);return true}return false}
+  if(a?.closest?.('.mfx-head'))return e.key===' '||e.key==='Enter';
   if(t&&e.key==='Delete'){e.preventDefault();mfxRemove(t.dataset.mfx);return true}if(t&&e.key==='F2'){e.preventDefault();mfxRename(t.dataset.mfx);return true}
-  if(e.key.length===1&&e.key!==' '&&!e.ctrlKey&&!e.metaKey&&!e.altKey){pane.querySelector('.vfx-search').focus();return false}
-  return e.key===' '||e.key==='Enter'};
+  return k0(e)};
  /* one dragged onto a layer slot or the VJ loops */
- const mine=e=>!!e.dataTransfer?.types?.includes(MFX_DRAG),zone=e=>{let z=vp20DropZone(e.target);return z&&(z.kind==='cell'||z.kind==='vj')?z:null};
+ const mine=e=>!!e.dataTransfer?.types?.includes(MFX_DRAG)&&!e.target.closest?.('#vpInputsPanel')/* inputs.js */,zone=e=>{let z=vp20DropZone(e.target);return z&&(z.kind==='cell'||z.kind==='vj')?z:null};
  document.addEventListener('dragover',e=>{if(!mine(e))return;e.stopImmediatePropagation();let z=zone(e);vp20Light(z);if(!z)return;e.preventDefault();e.dataTransfer.dropEffect='copy'},true);
  document.addEventListener('drop',e=>{if(!mine(e))return;e.stopImmediatePropagation();let z=zone(e);vp20Light(null);if(!z)return;e.preventDefault();mfxPut(e.dataTransfer.getData(MFX_DRAG),z)},true);
  /* the IN LOOPS marks follow the VJ loops */

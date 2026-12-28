@@ -16,10 +16,10 @@ const vlibGet=id=>vlibTx('readonly',st=>st.get(id)),vlibPut=rec=>vlibTx('readwri
 function vlibIds(songs){let set=new Set();(songs||[]).forEach(s=>{(s&&s.settings&&Array.isArray(s.settings.vjLoops)?s.settings.vjLoops:[]).forEach(l=>{if(l&&typeof l.id==='string')set.add(l.id)});try{(JSON.stringify(s&&s.settings&&s.settings.comp||'').match(/"vj-[^"]+"/g)||[]).forEach(x=>set.add(x.slice(1,-1)))}catch(e){}});return set}
 /* Pro 1.2: what a project keeps beside its songs: its inputs, its sources, the place of all layers, scrolling mode. The open one's are S.inp,
    S.feeds.src, S.frame, S.scrollMode; the others' are x in their record. The saved point and Save / Discard: project.js */
-const vlibX=()=>JSON.parse(JSON.stringify({inp:S.inp||null,src:(S.feeds&&S.feeds.src||[]).filter(s=>!s.draft),frame:S.frame||null,scroll:!!S.scrollMode}));
+const vlibX=()=>JSON.parse(JSON.stringify({inp:S.inp||null,src:(S.feeds&&S.feeds.src||[]).filter(s=>!s.draft),frame:S.frame||null,scroll:!!S.scrollMode,au:S.audio||null}));
 function vlibXIds(x){return new Set((JSON.stringify(x||'').match(/"(?:vj|img)-[^"]+"/g)||[]).map(m=>m.slice(1,-1)))}
 function vlibRecIds(r){let a=vlibIds(r&&r.songs);vlibXIds(r&&r.x).forEach(i=>a.add(i));return a}
-function vlibXSet(x){x=x||{inp:{on:!!S.inp?.on}};window.vpFeeds?.load(x.src||[]);S.frame=x.frame&&typeof x.frame==='object'?x.frame:{tf:null,out:null};if(!!x.scroll!==!!S.scrollMode)try{VPK_BY['lyrics.scroll'].set(!!x.scroll)}catch(e){}}
+function vlibXSet(x){x=x||{inp:{on:!!S.inp?.on}};window.vpFeeds?.load(x.src||[]);window.vpAudio?.load(x.au);S.frame=x.frame&&typeof x.frame==='object'?x.frame:{tf:null,out:null};if(!!x.scroll!==!!S.scrollMode)try{VPK_BY['lyrics.scroll'].set(!!x.scroll)}catch(e){}}
 window.vpLibraryUses=id=>{for(const [pid,set] of vlibMedia)if(pid!==S.playlistId&&set.has(id))return true;return false};
 const vlibMeta=id=>(S.playlists||[]).find(p=>p.id===id);
 const vlibNewId=()=>'pl-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);
@@ -92,7 +92,7 @@ async function vlibImport(file){if(!file||file.size<12||!/\.vplibrary$/i.test(fi
    let id='vj-'+now+'-'+Math.random().toString(36).slice(2,10)+'-L'+i;await storeVJMedia(id,blob);stored.push(id);idMap.set(a.id,id);cursor+=size}
   if(cursor!==file.size)throw new Error('The library file has unexpected data at the end.');
   let x=h.pro&&h.pro.x&&typeof h.pro.x==='object'?h.pro.x:null;
-  if(x){for(const[k,p]of Object.entries(h.pro.pics||{}).slice(0,500)){if(!/^img-/.test(k)||typeof p?.d!=='string')continue;let id='img-'+Math.random().toString(36).slice(2,12),b=new Blob([Uint8Array.from(atob(p.d),c=>c.charCodeAt(0))],{type:/^(image\/[\w.+-]+|application\/x-vp-seq|video\/webm)$/.test(p.t)?p.t:'image/png'});await storeVJMedia(id,b);stored.push(id);idMap.set(k,id)}
+  if(x){for(const[k,p]of Object.entries(h.pro.pics||{}).slice(0,500)){if(!/^img-/.test(k)||typeof p?.d!=='string')continue;let id='img-'+Math.random().toString(36).slice(2,12),b=new Blob([Uint8Array.from(atob(p.d),c=>c.charCodeAt(0))],{type:/^((?:image|audio)\/[\w.+-]+|application\/x-vp-(?:seq|title)|video\/webm)$/.test(p.t)?p.t:'image/png'});await storeVJMedia(id,b);stored.push(id);idMap.set(k,id)}
    x=JSON.parse(JSON.stringify(x).replace(/"((?:vj|img)-[^"]+)"/g,(m,k)=>idMap.has(k)?'"'+idMap.get(k)+'"':m));for(const s of Array.isArray(x.src)?x.src:[])if(s&&/^feed-/.test(s.id))idMap.set(s.id,s.id)}
   let songs=[];for(const e of h.songs){let name=String(e?.song?.name||'').trim().slice(0,300),lines=Array.isArray(e?.song?.lines)?e.song.lines.filter(l=>typeof l==='string').map(l=>l.trim()).filter(Boolean):[];if(!name||!lines.length)continue;
    let loops=Array.isArray(e.settings?.vjLoops)?e.settings.vjLoops:[];let settings=safeImportedSongSettings({...e.settings,vjLoops:loops.filter(l=>l&&idMap.has(l.id))},idMap);songs.push({name,lines,settings})}

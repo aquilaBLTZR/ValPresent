@@ -22,6 +22,13 @@
 - 1.2 projects (`library.js`, `project.js`, `window.vpProject`): each project's record has `x` = {inp, src, frame, scroll} beside its songs; anything new that belongs to a project
   goes in `vlibX` / `vlibXSet` / `vlibXIds` (its media ids, or they are deleted). The saved point is a copy in IndexedDB `VPresenterSaved`; main.cjs asks the page before closing
   (`vp:close-ask` / `-ack` / `-answer`, its own box after 3 s without an answer). Test: `tools/break-test/pro-projects.mjs` (closes the copy at the end; then run it with `after`).
+- 1.3 undo (`undo.js`, `window.vpHistory`): one timeline of whole project states, compared after every `save()`; `VPH` / `lyrUndo` are only leftovers. A change that calls `save()` is a step by itself. Keys in `LIVE` (what plays,
+  what is open) and `AUTO` never are: add new live state there. New project data needs a part in `snap()` and a way back in `apply()`. Media of steps is kept through `vpLibraryUses`. Test: `pro-undo.mjs`.
+- 1.3 titles (`gtz.js`): `gtzRead(blob)`, `gtzWorker()` draws a vMix `.gtzip`; source kind `title` in `feeds.js` (`vpFeeds.title`): on air = TransitionIn, off = TransitionOut. vMix's own title files are never shipped.
+- 1.3 inputs: `S.inp.tb` = the transition buttons {t, ms}; `held` / `wait(x)` = an input in both Preview and Output keeps its Output look until the next take; `vpInp.change` (another source), `vpInp.fxOn` (effects dropped on it).
+- 1.3 audio (`audio.js`, `window.vpAudio`, `S.audio`, per project): the only AudioContext; feeds go through `vpAudio.feed`; video inputs with `snd` play their file again in time with the picture (`vpInpVid`).
+- 1.3 recording (`recorder.js`, `electron/recorder.cjs`, `S.rec`, this computer's): records hidden output windows (`?output=1&rec=1|2`, `vj=1` = without lyrics; their messages are `vjOnly`). MP4 is written in pieces and gets one index
+  when it ends (`indexMp4`). Files: `C:\Users\<name>\vPresenter Pro\Recordings`. Test: `pro-media.mjs <folder>`.
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.

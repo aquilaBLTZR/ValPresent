@@ -164,7 +164,7 @@ const vpMotTip=p=>'In: '+VP_MOTION_NAMES[p[1]].toLowerCase()+(p[2]!=='FULL'?' ('
   paint()}
  function pbPaint(){if(!pb)return;pb.querySelector('.vp-pb-cur').textContent='IN USE: '+(pbTab==='mine'?inUse('t')+' / '+inUse('m'):inUse(pbTab==='style'?'t':'m'));
   pb.querySelectorAll('.vp-pb-tile').forEach(t=>{let on=isOn(t.__it);t.classList.toggle('on',on);t.setAttribute('aria-selected',String(on));if(t.__it.k==='m'){if(on&&!t.__pb)pbPlay(t,motArr(t.__it));else if(!on&&t.__pb&&!t.matches(':hover,:focus'))pbStop(t)}})}
- function pbPlace(){if(!pb)return;let r=panel.getBoundingClientRect(),left=r.right+6,w=Math.min(1080,innerWidth-left-8),top=Math.max(8,r.top);if(w<560){left=8;w=innerWidth-16}pb.style.left=left+'px';pb.style.top=top+'px';pb.style.width=w+'px';pb.style.height=Math.min(780,innerHeight-top-8)+'px'}
+ function pbPlace(){if(!pb)return;let r=panel.getBoundingClientRect(),left=r.right+6,w=Math.min(1360,innerWidth-left-8),top=Math.max(8,r.top);if(w<560){left=8;w=innerWidth-16}pb.style.left=left+'px';pb.style.top=top+'px';pb.style.width=w+'px';pb.style.height=Math.min(1000,innerHeight-top-8)+'px'}
  function pbClose(){if(!pb)return;pbAnim.forEach(pbStop);pb.remove();pb=null;box.querySelector('.vp-pre-big')?.classList.remove('on')}
  function pbOpen(t){if(pb){pbClose();return}pbTab=t||tab;pb=document.createElement('div');pb.id='vpPreBrowser';pb.className='vp-pb';pb.setAttribute('role','dialog');pb.setAttribute('aria-label','Lyric presets');
   pb.innerHTML='<div class="vp-pb-head"><b class="vp-pb-title">PRESETS</b><div class="vp-pb-tabs" role="tablist"><button type="button" role="tab" data-pbt="style">STYLES</button><button type="button" role="tab" data-pbt="motion">ANIMATIONS</button><button type="button" role="tab" data-pbt="mine">MY PRESETS</button></div><span class="vp-pb-cur" aria-live="polite"></span>'
@@ -210,7 +210,7 @@ const vpMotTip=p=>'In: '+VP_MOTION_NAMES[p[1]].toLowerCase()+(p[2]!=='FULL'?' ('
     from which lyric (0 = the whole song); rev changes when My Presets does */
  {const T=(it,r)=>{let v=valOf(it);return[r,it.n,v.font,v.bold?1:0,v.italic?1:0,v.color,v.gradient?v.colorEnd:'',v.glow?[v.glowStrength,v.glowColor]:0,+v.outlineSize?[v.outlineSize,v.outlineColor]:0,v.shadow?[v.shadowStrength,v.shadowColor]:0]},M=(it,r)=>{let p=motArr(it);return[r,it.n,...p.slice(1,6),vpMotTip(p)]};
   const mine=k=>S.myPresets[k].map(e=>({k,id:e.id,n:e.n,v:e.v})),all_=k=>(k==='t'?T_ITEMS:M_ITEMS).map((it,i)=>[k+i,it]).concat(mine(k).map(it=>[it.id,it]));
-  window.vpPresets={rev:1,list:()=>({t:T_ITEMS.map((it,i)=>T(it,'t'+i)),m:M_ITEMS.map((it,i)=>M(it,'m'+i)),mt:mine('t').map(it=>T(it,it.id)),mm:mine('m').map(it=>M(it,it.id)),rev:window.vpPresets.rev}),
+  window.vpPresets={mine:()=>mineBuild(),rev:1,list:()=>({t:T_ITEMS.map((it,i)=>T(it,'t'+i)),m:M_ITEMS.map((it,i)=>M(it,'m'+i)),mt:mine('t').map(it=>T(it,it.id)),mm:mine('m').map(it=>M(it,it.id)),rev:window.vpPresets.rev}),
    on:()=>{let o={};for(const k of['t','m']){o[k]=all_(k).filter(([,it])=>isOn(it)).map(([r])=>r);o[k+'n']=nameOf(k,S.style)||'Custom';o[k+'f']=from(k)}return o},
    use:(k,r)=>{let x=all_(k).find(([key])=>key===r);if(!x)return null;use(x[1]);return{name:x[1].n,from:from(k)}}}}
 

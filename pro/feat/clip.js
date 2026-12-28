@@ -37,6 +37,9 @@ function csWire(root,at,edit,redraw){
  root.addEventListener('click',e=>{let b=e.target.closest('[data-csa]');if(!b)return;let a=at();if(!a)return;edit(o=>csOp(o,b.dataset.csa,a.t,a.d,a.feed));redraw()});
  root.addEventListener('toggle',e=>{let d=e.target;if(d.dataset?.sec){(S.panes.csOpen=S.panes.csOpen||{})[d.dataset.sec]=d.open}},true);
  root.addEventListener('keydown',e=>{if(e.target.matches('input[type=number]')&&e.key==='Enter'){e.stopPropagation();e.target.blur()}})}
+/* the other controls of the place follow the one that moves (or the box in the picture) */
+function csFollow(form,a){if(!a)return;let R=csCanvas(),t=a.t,c=t.c||[0,0,0,0],W=t.w*R.w,H=t.h*R.h,N=vplNat(vplFitOf(a.cs,a.feed),a.d,R.w/R.h),v={x:t.x*R.w,y:t.y*R.h,w:W,h:H,r:t.r||0,z:t.w/N.w*100,c0:c[0]*W,c2:c[2]*W,c1:c[1]*H,c3:c[3]*H};
+ form.querySelectorAll('[data-cs]').forEach(e=>{let n=v[e.dataset.cs];if(n==null||e===document.activeElement&&(e.type==='number'||e.matches(':active')))return;n=Math.round(n*10)/10;if(+e.value!==n)e.value=n;if(e.type==='range')e.style.setProperty('--v',Math.max(0,Math.min(100,(n-e.min)/(e.max-e.min)*100))+'%')})}
 (function(){if(!VP141.ui)return;
  let el=document.createElement('aside');el.className='panel vpc-panel';el.id='vpClip';el.setAttribute('aria-label','Clip settings');el.innerHTML='<h3>CLIP SETTINGS</h3><div class="cs-head"></div><div class="cs-form"></div><div id="vpClipFx"></div>';$('.app').append(el);
  const head=el.querySelector('.cs-head'),form=el.querySelector('.cs-form');let fxp=document.getElementById('vpFxPanel');if(fxp)$('#vpClipFx').append(fxp);
@@ -51,14 +54,17 @@ function csWire(root,at,edit,redraw){
   if(now)e.set=now;else delete e.set;if(live&&!S.proLive&&!('out'in e))e.out=was;if('out'in e&&(S.proLive||!live||JSON.stringify(e.out)===JSON.stringify(now)))delete e.out;
   let n=proS().next.get(L.id),shown=n?n.deck===C.deck&&n.col===c:live;if(!shown&&!S.proLive){n={id,col:c,deck:C.deck};proS().next.set(L.id,n);vplRender()}
   if(live&&S.proLive)vplOutput();proPv();later()}
- const editSel=fn=>{let s=sel();if(s)edit(s.li,s.c,fn);else{let o={tf:csClone(proFrame('tf'))};fn(o);S.frame.tf=o.tf||null;if(S.proLive){S.frame.out=csClone(S.frame.tf);vplOutput()}proPv();later()}};
+ const editSel=fn=>{let s=sel();if(s)edit(s.li,s.c,fn);else{let o={tf:csClone(proFrame('tf'))};fn(o);S.frame.tf=o.tf||null;if(S.proLive){S.frame.out=csClone(S.frame.tf);vplOutput()}proPv();later()}csFollow(form,at())};
  function paint(force){let s=sel(),known=s&&vplKnown().get(s.id),a=at(),R=csCanvas();
   let h=s&&known?'<span class="cs-pic"'+(vplIsFeed(s.id)?' data-feed="'+vplEsc(s.id)+'"':known.l.thumbnail?' style="background-image:url('+known.l.thumbnail+')"':'')+'></span><b title="'+vplEsc(known.l.name)+'">'+vplEsc(vplShort(known.l.name))+'<small>'+vplEsc(vplLayerName(s.L,s.li))+' · column '+(s.c+1)+(s.L.liveCol===s.c?' · <em>OUTPUT</em>':'')+'</small></b>':'<b>ALL LAYERS<small>Click a clip to set it alone</small></b>';
   h+='<span class="cs-tools">'+(s?'<button type="button" data-h="copy" title="Copy these settings, then click the clips that get them" aria-label="Copy settings to other clips"'+(arm?' class="on"':'')+'>'+vpIcon('copy',14)+'</button>'+(vplIsFeed(s.id)?'<button type="button" data-h="src" title="Source settings" aria-label="Source settings">'+vpIcon('gear',14)+'</button>':''):'')+(s?'<button type="button" data-h="reset" title="All settings back to normal (the effects stay)" aria-label="Reset the settings">'+vpIcon('reset',14)+'</button><button type="button" data-h="all" title="All layers as one picture">ALL</button>':'')+'</span>';
   if(head.__h!==h){head.innerHTML=h;head.__h=h;try{window.vpFeeds&&all('#vpClip [data-feed]').forEach(e=>e.__pic=null)}catch(e){}}
   if(!force&&form.contains(document.activeElement)&&document.activeElement.type==='number'&&form.__k===(s?s.k:'all'))return;
-  let N=s?vplNat(vplFitOf(a.cs,a.feed),a.d,R.w/R.h):{w:1},f=csHtml(s?['pos','crop','look','mask','border']:['pos','crop'],a.cs,a.t,{feed:a.feed,loop:s&&!a.feed,frame:!s,z:a.t.w/N.w});form.__k=s?s.k:'all';if(form.__h!==f){let y=el.scrollTop;form.innerHTML=f;form.__h=f;el.scrollTop=y}}
+  let N=s?vplNat(vplFitOf(a.cs,a.feed),a.d,R.w/R.h):{w:1},f=csHtml(s?['pos','crop','look','mask','border']:['pos','crop'],a.cs,a.t,{feed:a.feed,loop:s&&!a.feed,frame:!s,z:a.t.w/N.w,wide:true});form.__k=s?s.k:'all';if(form.__h!==f){let y=el.scrollTop;form.innerHTML=f;form.__h=f;el.scrollTop=y}}
  const soon=()=>{if(!due)due=setTimeout(()=>{due=0;if(!form.matches(':active'))try{paint()}catch(e){console.error(e)}},60)};
+ /* an effect dropped anywhere on this panel goes on the chosen clip */
+ el.addEventListener('dragover',e=>{if(!vfxDragging(e)||!sel())return;e.preventDefault();e.dataTransfer.dropEffect='copy';el.classList.add('fx-over')});el.addEventListener('dragleave',e=>{if(!el.contains(e.relatedTarget))el.classList.remove('fx-over')});
+ el.addEventListener('drop',e=>{let t=vfxDragging(e),s=sel();el.classList.remove('fx-over');if(!t)return;e.preventDefault();e.stopPropagation();if(t==='?')t=e.dataTransfer.getData('application/x-vp-effect');if(s)vfxAdd(s.li,s.c,t);else msg('Click a clip first')});
  csWire(form,at,editSel,()=>{form.__h='';paint(true)});
  head.addEventListener('click',e=>{let b=e.target.closest('[data-h]')?.dataset.h,s=sel();if(b==='copy'){if(arm)stop();else if(s){copy(s.li,s.c);arm=true;document.body.classList.add('cs-copy');msg('Click the clips that get these settings. Esc stops.')}head.__h='';paint()}else if(b==='src'&&s)window.vpFeeds.dialog(s.id);else if(b==='reset'&&s){edit(s.li,s.c,o=>Object.keys(o).forEach(k=>delete o[k]));paint(true)}else if(b==='all'){S.comp.fxSel=null;vplRender();try{vfxPanelPaint()}catch(x){}proPv();window.proBoxPaint?.();paint(true)}});
  const stop=()=>{arm=false;document.body.classList.remove('cs-copy');head.__h='';paint()};
