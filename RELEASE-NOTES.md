@@ -1,3 +1,9 @@
+## What's new in vPresenter 2.0.21
+
+- **Search songs by their lyrics**: type any words you remember in the song search, not only the title. Songs with those words show up with the line they are in, and your words stand out
+- You can leave out apostrophes and accents: "mayrong lumbay" finds "May’rong lumbay". Words that go over two lines are found too
+- It also works in SONGS on phones and tablets (Wireless Control)
+
 ## What's new in vPresenter 2.0.20
 
 - **Low bandwidth** for Broadcast Link, for slow internet. Turn it on under Broadcast Link; it is one option for Lyrics, Subtitle, Project and VJ Loop Output
