@@ -375,6 +375,9 @@ const VPCLoop=(()=>{
 </script>
 <script>window.addEventListener('keydown',e=>{if(window.proKey&&window.proKey(e)){e.preventDefault();e.stopImmediatePropagation()}},true);
 /* ===== VPresenter - CHANGELOG =====
+   vPresenter Pro 1.7.1
+   - CHANGED: a hidden input is an upright strip (proui.css .inp-t.min, --w); the group color fills the banner; Preview and Output are outlines.
+   - FIX: the old file manager divider (#vpFilesSplit) no longer shows between the panels.
    vPresenter Pro 1.7.0
    - NEW: per input, in its General settings: keep playing when it is not in Output (kp), start from the beginning each time it comes to Output (rs). inputs.js airs, audio.js airSync.
    vPresenter Pro 1.6.0
@@ -1230,7 +1233,7 @@ const VPCLoop=(()=>{
      click, so it counts as a user gesture) instead of a 2-second toast. Applies to
      Project Output and Chroma Output, buttons and Shift+F / Shift+G.
    ============================================== */
-const VP_VERSION='1.7.0';
+const VP_VERSION='1.7.1';
 /* Lyrics overlay for OBS / vMix: this page served by the desktop app at http://127.0.0.1:<port>/overlay
    (electron/overlay-server.cjs). It reuses the renderer of the former Chroma Output (isChromaWindow), with a
    transparent background, and keeps nothing in the browser's storage: everything comes from the main window. */
@@ -3361,7 +3364,7 @@ html[data-theme-light="1"]{--ui:#f1f3f6;--ui2:#e4e8ee;--ui3:#d5dbe3;--uiw:#fff;-
 body.vp-dock .app{background:var(--uil)}
 body.vp-dock .app>main.main{position:static!important;z-index:auto!important;pointer-events:none;overflow:visible}
 body.vp-dock .app>main.main>section.lower{position:static!important;z-index:auto!important;overflow:visible;transform:none!important;contain:none!important;container-type:normal!important}
-body.vp-dock .app .splitter{display:none!important}
+body.vp-dock :is(.app .splitter,#vpFilesSplit){display:none!important}
 body.vp-dock :is(aside.sidebar,aside.settings,.panel.controls,.panel.songlines,#vpPresetsPanel,#vpFiles,#proPv,section.stage,#vpClip,#vpInputsPanel,#proMix){pointer-events:auto;box-sizing:border-box;border:1px solid var(--uil);border-radius:0;background:var(--ui);box-shadow:none}
 body.vp-dock .dk-tabbed{border-top:0}
 .dk-bar{position:fixed;z-index:4;display:flex;align-items:stretch;overflow:hidden;background:var(--uiw);box-sizing:border-box;border:1px solid var(--uil);border-bottom:0}
@@ -3428,9 +3431,9 @@ body.cs-copy #vplGrid .vpl-cell:not(.empty){cursor:copy;outline:1px dashed #58a7
 #inpBlack{position:absolute;inset:0;z-index:40;background:#000;opacity:0;pointer-events:none;transition:opacity .3s linear}#inpBlack.on{opacity:1}
 body.vp-proxy-on #vpInputs{content-visibility:hidden}body.chroma-mode :is(.inp-c,#inpBlack){display:none}
 #vpInputsPanel{flex-direction:column;padding:6px;gap:6px;min-height:0}.inp-bar{display:flex;align-items:center;gap:10px;flex:none}.inp-bar span{margin-right:auto;color:var(--uim);font:600 10px var(--font)}.inp-panel .inp-add{height:28px;gap:5px;padding:0 14px;background:var(--pro);border-color:var(--pro);color:#1c0f00}
-.inp-grid{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:6px;align-content:start}
-.inp-t{display:flex;flex-direction:column;min-width:0;border:2px solid var(--uil);background:var(--ui2)}.inp-t.pv{border-color:var(--pro)}.inp-t.pgm{border-color:#d0291c}
-.inp-h{display:flex;align-items:center;gap:6px;height:22px;padding:0 2px 0 6px;background:var(--ic,var(--ui3));color:var(--uit);font:600 10.5px var(--font);cursor:default}.inp-t[style] .inp-h{color:#fff}.inp-t.pv .inp-h{background:var(--pro);color:#1c0f00}.inp-t.pgm .inp-h{background:#c2261b;color:#fff}
+.inp-grid{flex:1;min-height:0;overflow:auto;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;container-type:inline-size;scrollbar-gutter:stable}
+/* --w: as many tiles of at least 178px as fit; a hidden input is an upright strip, the others keep their size */.inp-t{--n:max(1,round(down,(100cqw + 6px) / 184px,1));--w:calc((100cqw + 6px) / var(--n) - 6.1px);display:flex;flex-direction:column;flex:none;box-sizing:border-box;width:var(--w);min-width:0;border:2px solid var(--uil);background:var(--ui2)}.inp-t.pv{border-color:var(--pro);box-shadow:0 0 0 1px var(--pro)}.inp-t.pgm{border-color:#e5281a;box-shadow:0 0 0 1px #e5281a}
+.inp-h{display:flex;align-items:center;gap:6px;height:22px;padding:0 2px 0 6px;background:var(--ic,var(--ui3));color:var(--uit);font:600 10.5px var(--font);cursor:default}.inp-t[style] .inp-h{color:#fff}
 .inp-h span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.inp-h i{opacity:.75}.inp-panel .inp-h button{min-width:18px;height:18px;padding:0;background:none;border-color:transparent;color:inherit;font-size:14px}
 .inp-panel .inp-p{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/9;padding:0;border:0;border-radius:0;background:#000;overflow:hidden}.inp-pic,.inp-pic i{position:absolute;inset:0;background:#000 center/cover}.inp-pic i{background-color:transparent}.inp-pic em{position:absolute;left:5px;bottom:4px;padding:2px 5px;background:#000a;color:#fff;font:700 8.5px var(--font)}.inp-panel.file-over{outline:2px dashed var(--pro);outline-offset:-4px}.inp-pic.au{display:grid;place-items:center;color:var(--pro);background:#0d1117}.inp-panel .inp-f .pz{flex:.6 1 0}.inp-panel .inp-f .pz.on,.inp-p small.psd{color:#ffd08a}.inp-panel .inp-f .pz.on{border-color:var(--pro)}.inp-p small.psd{letter-spacing:.08em}.inp-p small{position:absolute;inset:auto 0 0;padding:3px;background:#000b;color:#ffd08a;font:600 9px var(--font)}
 .inp-f{display:flex;gap:1px;padding:2px}.inp-panel .inp-f button{flex:1 1 0;min-width:0;height:21px;padding:0;font-size:9.5px}.inp-panel .inp-f [data-i=cut]{flex:1.9 1 0}.inp-panel .inp-f .gear{flex:1.4 1 0}.inp-panel .inp-f .ov.on{background:#c2261b;border-color:#c2261b;color:#fff}.inp-panel .inp-f .ov.pvo:not(.on){border-color:var(--pro);color:var(--pro)}
@@ -3459,7 +3462,7 @@ body.pres-off #vpGhost{display:none}
 #vpInputsPanel{gap:5px}.inp-cols{display:flex;flex-wrap:wrap;gap:3px;flex:none}
 .inp-panel .inp-cols button{height:20px;min-width:24px;padding:0 6px;gap:5px;border:0;border-bottom:2px solid transparent;background:var(--c,var(--ui3));color:#fff;font-size:9px;opacity:.45}.inp-panel .inp-cols button.used{opacity:.85}.inp-panel .inp-cols button:hover{opacity:1}.inp-panel .inp-cols button.on{opacity:1;border-bottom-color:var(--pro);box-shadow:inset 0 0 0 1px var(--pro)}
 .inp-cols button[data-g=""]{color:var(--uit)!important}.inp-cols b{padding:1px 4px;border-radius:6px;background:#0006;font-size:8px}.inp-cols input{width:84px;height:16px;padding:0 3px;border:0;background:#0008;color:#fff;font:600 10px var(--font)}
-.inp-t[data-c] .inp-h{color:#fff}.inp-t[data-c]:is(.pv,.pgm) .inp-h{box-shadow:inset 6px 0 var(--ic)}.inp-t[data-c]:is(.pv,.pgm) .inp-h b{margin-left:5px}.inp-t.min{align-self:start}
+.inp-t[data-c] .inp-h{color:#fff}.inp-t:is(.pv,.pgm) .inp-h{box-shadow:inset 0 0 0 1px #000a}.inp-t.min{width:28px;min-height:calc(var(--w)*9/16 + 70px);contain:size}.inp-t.min .inp-h{flex:1;min-height:0;width:100%;height:auto;padding:6px 0;writing-mode:vertical-rl}.inp-t.min .inp-h b{text-combine-upright:all}.inp-t.min .inp-h span{min-width:auto;min-height:0}
 .inp-pic u{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:4%;text-align:center;text-decoration:none;color:#fff;font:700 9px/1.25 var(--font);text-shadow:0 1px 3px #000;overflow:hidden;white-space:pre-line}
 .inp-panel .inp-f button{font-size:8.5px;letter-spacing:.01em}.inp-panel .inp-f [data-i=cut]{flex:.8 1 0}.inp-panel .inp-f [data-i=quick]{flex:1.7 1 0}.inp-f:not(.ovs){padding-bottom:0}.inp-panel .inp-f [data-i=loop].on{background:var(--ui);border-color:var(--pro);color:var(--pro)}.inp-panel .inp-f .gear.on{border-color:var(--pro);color:var(--pro)}
 .mix-o{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}#proMix .mix-o button{min-width:0;height:24px;padding:0;border:1px solid var(--uil);border-radius:2px;background:var(--ui3);color:var(--uit);font:700 11px/1 var(--font);cursor:pointer}#proMix .mix-o button:hover{border-color:#58a7ff}#proMix .mix-o button.on{background:#c2261b;border-color:#c2261b;color:#fff}

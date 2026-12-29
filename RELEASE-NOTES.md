@@ -1,11 +1,11 @@
-## vPresenter Pro 1.7.0
+## vPresenter Pro 1.7.1
 
-**Choose what each input does when it is not in Output**
+**A tidier Inputs panel**
+- CHANGED: right-click an input's banner to hide it: it is now a narrow upright strip, so it saves space and the other inputs keep their size. Right-click the strip to open it again
+- CHANGED: an input's color fills its whole banner, also while it is in Preview or Output
+- CHANGED: orange (Preview) and red (Output) are now an outline around the input
+- FIX: a stray line that could show between the Inputs and the Layers is gone
 
-Two new boxes in an input's settings, under General, for videos and audio:
-- NEW: **Keep playing when it is not in Output**. The input does not stop when you switch to another one, and it is further on when you show it again. An audio input is still heard while it plays on; a video's own sound is heard only in Output
-- NEW: **Start from the beginning each time it comes to Output**
-
-Tick one, both or none, for each input on its own. They are saved with the project. With both off an input works as before: it stops when it leaves Output, and goes on from there the next time.
+New in 1.7.0: in an input's settings, under General, you choose if it keeps playing when it is not in Output, and if it starts from the beginning each time it comes to Output.
 
 Windows may say the publisher is unknown: choose More info, then Run anyway.
