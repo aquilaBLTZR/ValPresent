@@ -7,11 +7,11 @@
    command's key: it sends Preview to Output unless changed). Ctrl + = / - / 0. ===== */
 /* Preview's own page (pro.css: the lyric's size there) */if(PRO_PV)document.documentElement.classList.add('pro-pv');
 (function(){if(!VP141.ui)return;const pv=$('#proPv'),st=$('.stage'),scr=$('#outputScreen');if(!pv||!st||!scr)return;
- const BAR=24,PAD=6,MIN=.2,root=document.documentElement.style,box=pv.querySelector('.pro-scr'),frm=box.querySelector('iframe'),
+ const BAR=24,FOOT=26,PAD=6,MIN=.2,root=document.documentElement.style,box=pv.querySelector('.pro-scr'),frm=box.querySelector('iframe'),
   mk=(id,el)=>({id,el,z:1,x:0,y:0}),PV=mk('pv',pv),OUT=mk('out',st),ALL=[PV,OUT];
  let W=0,H=0,hover=null,space=false,drag=null;
  const cnv=()=>curRes()||{w:1920,h:1080},pct=(m,z=m.z)=>W*z*(devicePixelRatio||1)/cnv().w,max=()=>Math.max(12,4/Math.max(.001,pct(PV,1)));
- const view=m=>({w:m.el.clientWidth,h:m.el.clientHeight-BAR});
+ const foot=()=>document.body.classList.contains('inp-mode')?FOOT:0,view=m=>({w:m.el.clientWidth,h:m.el.clientHeight-BAR-foot()});
  /* the picture's middle on the screen while it is not moved */
  const mid=m=>{let r=m.el.getBoundingClientRect(),v=view(m);return[r.left+m.el.clientLeft+v.w/2,r.top+m.el.clientTop+BAR+v.h/2]};
  function put(m,v=view(m)){let lim=(s,p)=>m.z<=1?0:(Math.max(0,(p*m.z-s)/2)+s*.25)/p;m.z=Math.max(MIN,Math.min(max(),m.z));
@@ -31,14 +31,22 @@
   g.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let a=b.dataset.z;b.blur();if(a==='in')zoom(m,m.z*STEP);else if(a==='out')zoom(m,m.z/STEP);else if(a==='fit')whole(m);
    else{let r=b.getBoundingClientRect(),now=Math.round(pct(m)*100);vpMenu(r.left,r.bottom+2,[{label:'Whole picture',hint:m.z===1?'\u2713':'',act:()=>whole(m)},{sep:true},...[25,50,75,100,150,200,400].map(p=>({label:p+'%',hint:now===p&&m.z!==1?'\u2713':'',act:()=>zoom(m,m.z*p/100/pct(m))}))])}});
   m.el.addEventListener('pointerenter',()=>{hover=m});m.el.addEventListener('pointerleave',()=>{if(hover===m)hover=null;hand()});
-  m.el.addEventListener('wheel',e=>{if(e.target.closest('.pro-head'))return;e.preventDefault();let d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);if(d)zoom(m,m.z*Math.exp(-Math.max(-240,Math.min(240,d))*(e.ctrlKey&&Math.abs(d)<40?.01:.0018)),[e.clientX,e.clientY])},{passive:false});
+  m.el.addEventListener('wheel',e=>{if(e.target.closest('.pro-head,.pro-tl'))return;e.preventDefault();let d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?400:1);if(d)zoom(m,m.z*Math.exp(-Math.max(-240,Math.min(240,d))*(e.ctrlKey&&Math.abs(d)<40?.01:.0018)),[e.clientX,e.clientY])},{passive:false});
   /* first of all (capture): a drag that moves the picture never reaches the handles */
-  m.el.addEventListener('pointerdown',e=>{if(e.target.closest('.pro-head'))return;if(e.button===1||e.button===0&&(space||m===OUT))grab(e)},true);
+  m.el.addEventListener('pointerdown',e=>{if(e.target.closest('.pro-head,.pro-tl'))return;if(e.button===1||e.button===0&&(space||m===OUT))grab(e)},true);
   m.el.addEventListener('mousedown',e=>{if(e.button===1)e.preventDefault()});
   m.el.addEventListener('pointermove',e=>{if(!drag||drag.m!==m)return;m.x=drag.x+(e.clientX-drag.px)/W;m.y=drag.y+(e.clientY-drag.py)/H;put(m);e.stopPropagation()},true);
   for(const ev of['pointerup','pointercancel','lostpointercapture'])m.el.addEventListener(ev,()=>{if(drag&&drag.m===m){drag=null;hand()}},true)}
+ /* ---- 1.6: the playhead of the video or sound in each monitor (Input mode): play, where it is, how long it is, how much is left ---- */
+ const clock=(s,f)=>{s=Math.max(0,s);let h=Math.floor(s/3600),m=Math.floor(s/60)%60,q=Math.floor(s%60);return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(q).padStart(2,'0')+(f?'.'+Math.floor(s*10%10):'')};
+ for(const m of ALL){let k=m.id,b=document.createElement('div'),n=k==='pv'?'Preview':'Output',R,P,T,L,D=null,due=0;b.className='pro-tl';b.innerHTML='<button type="button"></button><time></time><input type="range" min="0" max="1000" step="any" value="0" aria-label="Playhead of '+n+'"><time title="Time left"></time>';[P,T,R,L]=b.children;m.el.append(b);
+  const end=()=>{if(!D)return;let d=D;D=null;clearTimeout(due);due=0;vpInp.seek(d.id,d.t,false);R.blur();draw()},go=()=>{due=0;if(D)vpInp.seek(D.id,D.t,true)};
+  const draw=()=>{let h=window.vpInp?.head(k);b.classList.toggle('none',!h);if(!h)return;let t=D?D.t:h.t,on=D?D.on:h.on;if(P.__on!==on){P.__on=on;P.innerHTML='<svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="'+(on?'M8 5v14M16 5v14':'M7 4l13 8-13 8z')+'"/></svg>';P.title=on?'Pause':'Play';P.setAttribute('aria-label',P.title+' the input in '+n)}
+   /* tenths only while it stands: each new text is a layout, in the middle of a show */let a=clock(t,!on||D)+(h.d?' / '+clock(h.d):''),l=h.d?'-'+clock(Math.ceil(h.d-t-.05)):'';if(T.textContent!==a)T.textContent=a;if(L.textContent!==l)L.textContent=l;R.disabled=!h.d;if(h.d&&R.max!==String(h.d))R.max=h.d;if(!D)R.value=t;let w=(h.d?t/h.d*100:0).toFixed(1)+'%';if(R.__w!==w)R.style.setProperty('--v',R.__w=w);R.setAttribute('aria-valuetext',a)};
+  P.onclick=()=>{let h=vpInp.head(k);P.blur();if(h)vpInp.pause(h.id)};R.addEventListener('input',()=>{let h=vpInp.head(k);if(!D&&!h)return;D=D||{id:h.id,on:h.on};D.t=+R.value;/* at most about 14 jumps a second */if(!due)due=setTimeout(go,70);draw()});R.addEventListener('change',end);for(const v of['pointerup','pointercancel'])R.addEventListener(v,()=>setTimeout(end));
+  setInterval(()=>{if(!document.hidden&&document.body.classList.contains('inp-mode'))draw()},200)}
  function grab(e){let m=st.contains(e.target)?OUT:PV;e.preventDefault();e.stopPropagation();if(m.z<=1)return;drag={m,px:e.clientX,py:e.clientY,x:m.x,y:m.y};try{m.el.setPointerCapture(e.pointerId)}catch(x){}hand()}
- st.addEventListener('dblclick',e=>{if(!e.target.closest('.pro-head'))whole(OUT)});
+ st.addEventListener('dblclick',e=>{if(!e.target.closest('.pro-head,.pro-tl'))whole(OUT)});
  function hand(){for(const m of ALL){m.el.classList.toggle('mon-hand',space&&hover===m);m.el.classList.toggle('mon-drag',!!drag&&drag.m===m)}}
  /* Space only while the pointer is over a monitor, nothing is being typed and no command uses it */
  const typing=()=>document.activeElement?.closest?.('input:not([type=range]):not([type=checkbox]),textarea,select,[contenteditable="true"]');

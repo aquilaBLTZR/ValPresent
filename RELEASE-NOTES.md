@@ -1,17 +1,18 @@
-## vPresenter Pro 1.5.0
+## vPresenter Pro 1.6.0
 
-**Pause inputs**
-- Each input has a pause button. A paused input stands still on its picture everywhere it shows, and goes on from there when you press play
-- It works for videos, VPC loops, cameras, screens, windows, NDI, vMix titles and Presentation (the loops stand still, the lyrics keep working)
-- A paused camera, screen, window or NDI source is really closed, so it takes no power from the show
-- PAUSE OTHERS pauses every input that is not in Output, Preview or an overlay. When all of them are paused it becomes PLAY ALL
-- QUICK PLAY always starts from the first frame, also for a paused input
-- Keys and MIDI: pause the previewed input, the one in Output, the others, or an input by its number (Keyboard and MIDI Shortcuts)
+**Videos no longer start again**
+- FIX: a video started from the beginning when it went from Preview to Output, and again when Project Output, Output to Screen, VJ Loop Output, a recording or a web output was opened or closed. Now each video has one position for the whole app: whatever you open or close, it goes on from the picture that is showing
+- The same for VPC loops, for the sound of a video, for audio inputs (MP3 and the others), and for the clips in the layers
 
-**Drop files on the inputs**
-- Drop pictures (PNG, JPG, WEBP, GIF), audio (MP3, WAV, M4A, FLAC, OGG), videos (MP4, MOV, WEBM, VPC) or vMix titles on the Inputs panel, from Windows or from the file manager. Each one becomes an input
-- NEW: audio inputs. The sound starts when the input goes to Output and fades out when it leaves. Its play button also plays it without Output, for music under the show. Volume and mute are in the Audio panel
-- A dropped WEBM is now a video input. For a stinger, use Add stinger… in the menu of the STINGER transition
-- FIX: files dropped from Windows on the Inputs panel, the Audio panel or the Add Input window did not arrive there
+**Videos wait until you play them**
+- A new video input waits on its first frame. It starts when you press play, or when it goes to Output
+- When it leaves Output it stops where it was, and goes on from there the next time. QUICK PLAY always starts from the first frame
+- An audio input works the same way
+
+**Playhead**
+- NEW: under Preview and under Output, a play button, the time, the length, the time left and a slider. Drag the slider to move through the video or the sound. Every output follows
+- A video that does not loop stands on its last frame at the end. Play starts it again
+
+- FIX: now and then a VPC clip did not start
 
 Windows may say the publisher is unknown: choose More info, then Run anyway.

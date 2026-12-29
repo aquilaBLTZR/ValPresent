@@ -20,8 +20,8 @@
  function drop(s,v){let p=PUMP.get(s);if(!p)return;p.users.delete(v);if(!p.users.size){PUMP.delete(s);p.w.close().catch(()=>{});try{p.g.stop()}catch(e){}}}
  const still=v=>vplStill(v);
  function take(v,s){let p=pump(s);still(v);p.users.add(v);LENT.set(v,s);v.__lend=true;v.__from=s;v.removeAttribute('src');v.srcObject=p.stream;v.play().catch(()=>{})}
- async function back(v){let s=LENT.get(v),id=v.dataset.loopId;LENT.delete(v);v.__lend=false;v.__from=null;if(id)still(v);drop(s,v);if(!id||!v.srcObject)return;let at=v.__pzt??(s.currentTime||0),job=v.__job;if(!v.dataset.objectUrl){let b=null;try{b=await loadVJMedia(id)}catch(e){}if(v.__job!==job||v.dataset.loopId!==id)return;if(!b){return}v.dataset.objectUrl=URL.createObjectURL(b)}
-  v.srcObject=null;v.src=v.dataset.objectUrl;v.addEventListener('loadedmetadata',()=>{try{v.currentTime=at%(v.duration||1e9)}catch(e){}},{once:true});if(!v.__pz)v.play().catch(()=>{})}
+ async function back(v){let s=LENT.get(v),id=v.dataset.loopId;v.__on=false;/* not at its place yet: the clock is not read from it */LENT.delete(v);v.__lend=false;v.__from=null;if(id)still(v);drop(s,v);if(!id||!v.srcObject)return;let at=v.__pzt??(s.currentTime||0),job=v.__job;if(!v.dataset.objectUrl){let b=null;try{b=await loadVJMedia(id)}catch(e){}if(v.__job!==job||v.dataset.loopId!==id)return;if(!b){return}v.dataset.objectUrl=URL.createObjectURL(b)}
+  v.srcObject=null;v.src=v.dataset.objectUrl;v.addEventListener('loadedmetadata',()=>{if(v.__re&&!v.__pz){v.__re();return}try{v.currentTime=at%(v.duration||1e9)}catch(e){}},{once:true});if(!v.__pz&&!v.__re)v.play().catch(()=>{})}
  window.vpLend.back=back;
  /* a clip that opens here while Output plays it: no decoder at all */
  const fill=window.vplFill;window.vplFill=async function(v,id){let s=!vplIsFeed(id)&&from(id);

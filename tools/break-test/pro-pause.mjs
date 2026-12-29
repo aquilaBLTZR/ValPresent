@@ -28,6 +28,8 @@ async function type(name, src, live) {
   if (live) ok(`${name}: the source is closed`, !(await J('vpFeeds.open()')).includes(src));
   // away and back: a new video of it stands on the same picture
   await ev(`vpInp.cut('in-blank');vpInp.preview('in-blank');1`); await sleep(1200); await show(id);
+  // 1.6: a video that comes to Output plays, from where it stood; a source stays as it was
+  if (!live && await ev(`!S.inp.list.find(x=>x.id==='${id}').psd`)) { ok(`${name}: comes back playing`, await moves(src) > .3); return id; }
   ok(`${name}: comes back on the same picture`, far(a, await pic(src)) < 4, far(a, await pic(src)));
   const step = await J('vpHistory.state?.()??null'); await ev(`vpInp.pause('${id}')`); await sleep(live ? 3500 : 700);
   ok(`${name}: goes on`, await moves(src) > .3 && await moves(src, true) > .3, [await moves(src), await moves(src, true)]);
@@ -54,10 +56,10 @@ if (NDI) { const n = await ev(`(async()=>{for(let i=0;i<20;i++){let r=await vpDe
   await ev(`vpInp.pause('in-layers')`); await sleep(700); ok('Presentation: goes on', (await get()).some(x => !x[0] && x[1] > .2), await get()); }
 // it is not a change of the project: no undo step
 { await ev(`vpHistory.flush?.();1`); const u = `document.querySelector('#vpUndo,[data-undo]')?.disabled+'|'+JSON.stringify(vpHistory.info?.()??vpHistory.size?.()??null)`, a = await ev(u); await ev(`vpInp.pause('${v}')`); await ev(`vpHistory.flush?.();1`); await sleep(1200); ok('no undo step', a === await ev(u), [a, await ev(u)]);
-  await ev(`saveFlush?.();1`); ok('kept with the project', await ev(`S.inp.list.find(x=>x.id==='${v}').psd===true&&vpInp.clean(JSON.parse(JSON.stringify(S.inp))).list.find(x=>x.id==='${v}').psd===true`)); }
+  await ev(`vpInp.pause('${v}',true)`); await ev(`saveFlush?.();1`); ok('kept with the project', await ev(`S.inp.list.find(x=>x.id==='${v}').psd===true&&vpInp.clean(JSON.parse(JSON.stringify(S.inp))).list.find(x=>x.id==='${v}').psd===true`)); }
 // the buttons
 { const q = `.inp-i[data-id="${v}"],[data-id="${v}"]`; await show('in-layers'); ok('tile says PAUSED', await ev(`/PAUSED/.test(document.querySelector('#vpInputsPanel').textContent)`)); await ev(`document.querySelector('#vpInputsPanel [data-i=pause].on').click();1`); await sleep(400); ok('the button on the tile plays it', await ev(`!S.inp.list.find(x=>x.id==='${v}').psd`));
   await ev(`document.querySelector('[data-i=rest]').click();1`); await sleep(1500); const l = await J(`S.inp.list.map(x=>[x.kind,x.id===S.inp.pgm||x.id===S.inp.pv,!!x.psd])`); ok('PAUSE OTHERS: what shows plays, the clips wait', l.every(x => !x[1] || !x[2]) && l.filter(x => x[0] === 'clip' && !x[1]).some(x => x[2]), l);
-  await ev(`document.querySelector('[data-i=rest]').click();1`); await sleep(500); ok('PLAY ALL', await ev(`S.inp.list.every(x=>!x.psd)`)); }
+  await ev(`document.querySelector('[data-i=rest]').click();1`); await sleep(500); ok('PLAY ALL: what PAUSE OTHERS stopped plays again', await ev(`!S.inp.list.find(x=>x.id==='${v}').psd`)); }
 const er = m.logs?.filter(l => /error/i.test(JSON.stringify(l)) && !/favicon/.test(JSON.stringify(l))) || []; ok('no errors', !er.length, er.slice(0, 4));
 console.log(bad ? bad + ' FAILED' : 'ALL PASSED'); process.exit(bad ? 1 : 0);

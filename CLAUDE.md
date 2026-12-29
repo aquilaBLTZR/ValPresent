@@ -40,6 +40,10 @@
   gives its last picture as a stream until it is open again. Test: `pro-pause.mjs <folder> [--ndi]`.
 - 1.5 drops on the inputs (`vpInp.addFiles`): v20.js's document-wide drop handler leaves `#vpInputsPanel`, `#vpAudio`, `#prfDlg` alone (`inEditor`); a new place that takes files itself must be added there. Audio input = source kind `audio` (a see-through picture)
   whose `au` is a `music` strip of audio.js; it has no `psd`, it plays or not (`stands(x)`), and `airSync` starts and fades it with Output. Input, source and strip go together. Test: `pro-drop.mjs <folder>`.
+- 1.6 one position for each video: the main window's clock (`CK` in inputs.js, root input -> {k, p, o, v, g}; `vpInp.at(id)`, sent as `ck` in `spec`; not saved). Playing = no `psd` and an entry in `CK`: use `start` / `stop`, never `psd` alone.
+  `k` goes up with each start or jump; every window then joins there (`inpJoin` > `vplJoin`: a jump a little ahead; again, further ahead, when jumping takes long). `g`: all wait for Output's first picture (`began`). The clock is read from one video (`lead`: Output's, the main window's, Preview's),
+  only when it is at its place (`v.__on`). `airs()`: what comes to Output starts, what leaves it stops after the transition; effect videos (`deco`) always run. The layers do the same with `VPLS` / `vplSpots` (only a window's first picture joins; a clip that is played starts at its first frame).
+  Video sound follows `vpInp.where`. Playheads: `.pro-tl` in monitors.js (`vpInp.head`, `seek`; `FOOT` px of both monitors). Tests: `pro-playhead.mjs <folder>`, `pro-playhead-outs.mjs <folder> <recordings>` (`OVERLAY_PORT=7398`).
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.

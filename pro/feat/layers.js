@@ -136,7 +136,7 @@ async function vplFill(v,id){let job=v.__job=(v.__job||0)+1,ok=()=>{if(v.__job!=
  let blob=null;try{blob=await loadVJMedia(id)}catch(e){}ok();if(!blob)throw new Error('The saved video is missing. Add that VJ loop again.');
  let isVpc=false;try{isVpc=await VPCLoop.is(blob)}catch(e){}ok();
  let ready=new Promise((res,rej)=>{let t=setTimeout(()=>rej(new Error('Timed out loading saved VJ video')),15000);v.addEventListener('loadeddata',()=>{clearTimeout(t);res()},{once:true});v.addEventListener('error',()=>{clearTimeout(t);rej(new Error('Could not load saved VJ video'))},{once:true})});ready.catch(()=>{});
- if(isVpc){v.dataset.objectUrl='vpc:'+id+':'+Date.now();let pl=null;try{pl=await VPCLoop.play(blob,{hold:true})}catch(e){}if(v.__job!==job){try{pl&&pl.stop()}catch(e){}ok()}if(!pl)throw new Error('Could not load saved VJ video');v.__vpc=pl;v.srcObject=pl.stream}
+ if(isVpc){v.dataset.objectUrl='vpc:'+id+':'+Date.now();let pl=null;try{pl=await VPCLoop.play(blob,{hold:true})}catch(e){}if(v.__job!==job){try{pl&&pl.stop()}catch(e){}ok()}if(!pl)throw new Error('Could not load saved VJ video');v.__vpc=pl;v.srcObject=pl.stream;if(pl.again){let t=setInterval(()=>{if(v.__job!==job||v.readyState>=2)clearInterval(t);else pl.again()},150)}}
  else{v.preload='auto';v.src=v.dataset.objectUrl=URL.createObjectURL(blob);v.load();v.__job=job}
  await ready;ok()}
 /* 1.4: a layer that does not show (bypassed, not the solo one, opacity 0) kept its decoder busy. After 2 s its video rests; when it shows again it is where it would have been */
@@ -146,6 +146,29 @@ setInterval(()=>{let now=performance.now();for(const E of VPL.all)if(!E.inp)for(
 function vplHold(v,on){if(!!v.__pz===!!on)return;let pl=v.__vpc;v.__pz=on?vplIsFeed(v.dataset.loopId)&&!pl?2:1:0;if(!on)v.__pzt=null;if(v.__pz===2||!v.dataset.loopId)return;if(pl&&pl.rest){pl.rest(on);v.play().catch(()=>{})}else if(on){/* a borrowed picture (share.js) stands by itself, and still gets the last one */if(!v.__lend)v.pause()}else if(v.__rest)vplWake(v);else if(v.readyState&&!(v.ended&&!v.loop))v.play().catch(()=>{})}
 /* all layers: Presentation is paused. A clip that comes in meanwhile stands on its first picture */
 function vplHoldAll(on){on=!!on;if(!!VPL.pz===on)return;VPL.pz=on;for(const E of VPL.all)if(!E.inp)for(const st of E.map.values())st.vids.forEach(v=>v.dataset.loopId&&vplHold(v,on))}
+/* 1.6: starts a video where the same one already is in another window. at(): that place in seconds (it goes on counting, round after round). The video is sought a little ahead and let go when the other one gets there. lead 0: at() stands still, start exactly there */
+const vplCirc=(x,d)=>d>0?((x+d/2)%d+d)%d-d/2:x;
+async function vplJoin(v,...a){/* until it is there, its place says nothing (vplSpots) */v.__far=(v.__far||0)+1;try{await vplJoinTo(v,...a)}finally{v.__far--}}
+async function vplJoinTo(v,at,loop=true,lead=.12){v.__rest=null;if(v.__lend||vplIsFeed(v.dataset.loopId)){v.play().catch(()=>{});return}let job=v.__job,me=v.__jn=(v.__jn||0)+1,ok=()=>v.__job===job&&v.__jn===me&&!v.__lend&&!v.__pz,pl=v.__vpc;
+ if(pl){pl.go?.();let i=Math.round(at()*pl.fps),n=pl.n||1e9;pl.seek?.(loop?i%n:Math.min(i,n-1));v.play().catch(()=>{});return}
+ let d=v.duration;if(!(d>0)||d===Infinity){v.play().catch(()=>{});return}
+ v.pause();let r=v.playbackRate||1,D=loop?d:0,T=at()+lead*r;if(!loop&&T>=d-.03){v.currentTime=d;return}
+ const jump=async T=>{let t0=performance.now();if(loop)T%=d;else T=Math.min(T,d-.03);if(Math.abs(v.currentTime-T)>.015)await new Promise(k=>{v.addEventListener('seeked',k,{once:true});setTimeout(k,2500);try{v.currentTime=T}catch(e){k()}});return(performance.now()-t0)/1000};
+ let took=await jump(T);if(!ok())return;if(!lead){await v.play().catch(()=>{});return}
+ /* there too early: wait. Too late (a jump takes long with few key frames, or on a busy computer): jump again, as far ahead as the last one took; the last bit is played a little faster */
+ for(let t0=performance.now(),n=0;ok()&&!v.ended&&performance.now()-t0<9000;){let x=vplCirc(at()-v.currentTime,D)/r;
+  if(x<-.02&&x>-3){v.pause();await lyricWait(-x*1000-3);if(ok())await v.play().catch(()=>{});return}
+  if(v.paused)await v.play().catch(()=>{});if(Math.abs(x)<.03)break;
+  if(x>.3&&n<4){n++;took=await jump(at()+(took*1.15+.05)*r);continue}
+  if(v.readyState<3){await lyricWait(30);continue}/* the decoder is still starting */
+  v.playbackRate=r*2;await lyricWait(Math.min(300,x*1000));if(v.playbackRate===r*2)v.playbackRate=r}}
+/* where the clip of each layer is, noted by the main window from the window that plays them (Project Output, or itself): a window that opens, or takes over, goes on from there and not from the first frame */
+const vplBoss=(()=>{try{return VP141.ui?window:/[?&]pv=1/.test(location.search)?window.parent:window.opener}catch(e){return null}})(),VPLS=new Map();
+async function vplSpots(){let l=[];for(const[id,st]of VPL.map){let v=st.vids.find(v=>v.dataset.loopId&&v.dataset.loopId===st.id&&!vplIsFeed(st.id)&&v.readyState>=2);if(!v||v.__lend||v.__rest||v.__far||v.seeking||v.paused&&!v.__pz)continue;let pl=v.__vpc,p=pl?pl.where?await pl.where()/pl.fps:null:v.currentTime;if(p!=null)l.push([id,st.id,Math.max(0,p),v.__pz?0:v.playbackRate])}return l}
+async function vplNote(){try{let w=outputConnected&&window.__outWin&&!__outWin.closed?__outWin:window,l=await w.vplSpots?.()||[],t=performance.now();for(const[id,src,p,r]of l)VPLS.set(id,{src,p,r,t})}catch(e){}}
+function vplSpotAt(id,src){let s=VPLS.get(id);return s&&s.src===src?s.p+(performance.now()-s.t)/1000*s.r:null}
+function vplFrom(id,src){try{if(vplBoss?.vplSpotAt)return vplBoss.vplSpotAt(id,src)}catch(e){}let a=VPL.last?.at?.[id];return a&&a[0]===src?a[1]+(performance.now()-VPL.lastAt)/1000*a[2]:null}
+if(VP141.ui)setInterval(()=>{if(vplOn())vplNote()},250);
 function vplGo(v){v.__rest=null;try{v.__vpc&&v.__vpc.go&&v.__vpc.go()}catch(e){}v.play().catch(()=>{})}
 /* the slot's video leaves it (a new empty one takes its place). Only hidden here: pausing, moving or unloading a video can
    hold the thread for tens of ms, so vplTendNow does that later, one video at a time (vplPark) */
@@ -168,7 +191,7 @@ function vplTendNow(){let now=performance.now();/* clips changed without a pause
  e.p.catch(()=>{if(VPLP.map.get(id)===e){VPLP.map.delete(id);VPLP.bad.set(id,performance.now());v.remove();vplClearVideo(v)}}).then(()=>{VPLP.filling=false;vplTend(60)})}
 /* several layers change together: all wait until each has its first frame (0.8 s at most) */
 function vplGroup(n){let g={};g.p=new Promise(r=>{let t=setTimeout(r,800);g.done=()=>{if(--n<=0){clearTimeout(t);r()}}});return g}
-async function vplSwitch(st,id,tr,dur,grp){let token=++st.token,ease='cubic-bezier(.4,0,.2,1)';
+async function vplSwitch(st,id,tr,dur,grp,lid){let token=++st.token,ease='cubic-bezier(.4,0,.2,1)';
  let ops=st.vids.map(v=>v.dataset.loopId?Number(getComputedStyle(v).opacity)||0:0),fi=ops[1]>ops[0]?1:0;st.vids.forEach((v,i)=>{v.getAnimations().forEach(a=>a.cancel());v.style.opacity=String(ops[i])});
  st.cur=fi;if(st.vids[1-fi].dataset.loopId)vplRetire(st,1-fi);let from=st.vids[fi],to=st.vids[1-fi];
  let d=tr==='CUT'?0:Math.max(0,Number(dur)||0);
@@ -178,19 +201,19 @@ async function vplSwitch(st,id,tr,dur,grp){let token=++st.token,ease='cubic-bezi
  let e=VPLP.map.get(id);if(e){VPLP.map.delete(id);VPLP.hot++;to.replaceWith(e.v);to=st.vids[1-fi]=e.v}else VPLP.cold++;
  try{await(e?e.p:vplFill(to,id))}catch(err){grp&&grp.done();if(token!==st.token)return;vplRetire(st,1-fi);if(VP141.ui&&!err.stale)msg(err.message||'Could not load saved VJ video.');return}
  if(grp){grp.done();await grp.p}if(token!==st.token)return;
- vplPaint(st,1-fi);vplGo(to);if(VPL.pz)vplHold(to,true);VPLP.quiet=Math.max(VPLP.quiet,performance.now()+d+250);
+ vplPaint(st,1-fi);if(lid&&vplFrom(lid,id)!=null){await vplJoin(to,()=>vplFrom(lid,id)??0,true,VPL.pz?0:.12);if(token!==st.token)return}else vplGo(to);if(VPL.pz)vplHold(to,true);VPLP.quiet=Math.max(VPLP.quiet,performance.now()+d+250);
  if(tr==='FTB'&&d){if(from.dataset.loopId)await from.animate([{opacity:ops[fi]},{opacity:0}],{duration:d/2,easing:ease,fill:'forwards'}).finished.catch(()=>null);if(token!==st.token)return;vplRetire(st,fi);await to.animate([{opacity:0},{opacity:1}],{duration:d/2,easing:ease,fill:'forwards'}).finished.catch(()=>null)}
  else if(d){await Promise.all([from.dataset.loopId?from.animate([{opacity:ops[fi]},{opacity:0}],{duration:d,easing:ease,fill:'forwards'}).finished.catch(()=>null):null,to.animate([{opacity:0},{opacity:1}],{duration:d,easing:ease,fill:'forwards'}).finished.catch(()=>null)])}
  if(token!==st.token)return;to.getAnimations().forEach(a=>a.cancel());to.style.opacity='1';if(st.vids[fi].dataset.loopId)vplRetire(st,fi);st.cur=1-fi}
 /* p: {on, layers:[{id,liveId,opacity,blend,bypass,solo}], transition, duration}; o: {thumbs, thumb(id)} */
-function vplApply(p,o={},E=VPL){if(E===VPL){VPL.last=p;for(const X of VPL.all)if(X!==VPL&&!X.inp)vplApply(p,X.e?.__mon?{}:o,X)/* a copy that is only looked at (inputs.js) always plays */}let root=E===VPL?vplRoot():E.root;if(!root)return;let on=!!p?.on,layers=on&&Array.isArray(p.layers)?p.layers:[],anySolo=layers.some(l=>l.solo),keep=new Set(layers.map(l=>l.id)),sw=[];root.classList.toggle('on',on&&layers.length>0);if(typeof proTf==='function')proTf(root,p.frame||null,p.move);
+function vplApply(p,o={},E=VPL){if(E===VPL){VPL.last=p;VPL.lastAt=performance.now();for(const X of VPL.all)if(X!==VPL&&!X.inp)vplApply(p,X.e?.__mon?{}:o,X)/* a copy that is only looked at (inputs.js) always plays */}let root=E===VPL?vplRoot():E.root;if(!root)return;let on=!!p?.on,layers=on&&Array.isArray(p.layers)?p.layers:[],anySolo=layers.some(l=>l.solo),keep=new Set(layers.map(l=>l.id)),sw=[];root.classList.toggle('on',on&&layers.length>0);if(typeof proTf==='function')proTf(root,p.frame||null,p.move);
  for(const[id,st]of[...E.map]){if(!keep.has(id)){st.token++;st.vids.forEach(vplClearVideo);st.wrap.remove();E.map.delete(id)}}
  layers.forEach((l,i)=>{let st=E.map.get(l.id);if(!st){st=vplMakeState();E.map.set(l.id,st);root.append(st.wrap)}st.wrap.style.zIndex=String(i+1);st.wrap.style.mixBlendMode=l.blend||'normal';let vis=!l.bypass&&(!anySolo||l.solo);st.wrap.style.opacity=vis?String(Math.max(0,Math.min(1,Number(l.opacity)))):'0';if(st.wrap.style.opacity!=='0'){st.hid=0;st.vids.forEach(vplWake)}else if(!st.hid)st.hid=performance.now();let id=l.liveId||null;
   /* 2.0.1: the effects of the clip each loop came from (the effects code draws them, per video) */
   st.fxOff=!!l.fxOff||!!p.fxAllOff;if(id){st.fx.set(id,Array.isArray(l.fx)&&l.fx.length?l.fx:null);st.cs.set(id,l.cs||null)}
   if(o.thumbs){if(st.mode!=='thumb'){st.token++;st.vids.forEach(vplClearVideo);st.mode='thumb'}let t=id&&o.thumb?o.thumb(id):'';if(st.img.dataset.src!==t){st.img.dataset.src=t;if(t)st.img.src=t;else st.img.removeAttribute('src')}st.img.hidden=!t;st.id=id}
-  else{if(st.mode!=='video'){st.mode='video';st.img.hidden=true;st.img.removeAttribute('src');st.img.dataset.src='';st.id=undefined}if(st.id!==id){st.id=id;sw.push([st,id])}st.vids.forEach((v,i)=>vplPaint(st,i,p.move))}});
- if(sw.length){VPLP.quiet=Math.max(VPLP.quiet,performance.now()+300);let g=sw.length>1?vplGroup(sw.length):null;sw.forEach(([st,id])=>vplSwitch(st,id,p.transition,p.duration,g))}
+  else{if(st.mode!=='video'){st.mode='video';st.img.hidden=true;st.img.removeAttribute('src');st.img.dataset.src='';st.id=undefined}if(st.id!==id){/* first picture of this window: the clip may already run elsewhere */sw.push([st,id,st.id===undefined&&id?l.id:null]);st.id=id}st.vids.forEach((v,i)=>vplPaint(st,i,p.move))}});
+ if(sw.length){VPLP.quiet=Math.max(VPLP.quiet,performance.now()+300);let g=sw.length>1?vplGroup(sw.length):null;sw.forEach(([st,id,lid])=>vplSwitch(st,id,p.transition,p.duration,g,lid))}
  /* only when the order changed: putting them back at every message laid out the whole picture again */{let l=[...root.children],o=l.slice().sort((a,b)=>(+a.style.zIndex)-(+b.style.zIndex));if(o.some((c,i)=>c!==l[i]))o.forEach(c=>root.append(c))}if(typeof vfxKick==='function')vfxKick()}
 if(isOutputWindow&&!isOverlayPage&&!isChromaWindow&&typeof outputBus!=='undefined'&&outputBus)outputBus.addEventListener('message',e=>{if(e.data?.type==='vp-layers')vplApply(e.data);else if(e.data?.type==='vp-warm')vplWarm(e.data.ids);else if(e.data?.type==='vp-feeds-refresh')vplRebind()});
 if(window.ResizeObserver&&$('#outputScreen'))new ResizeObserver(()=>{for(const E of VPL.all)for(const st of E.map.values())st.vids.forEach((v,i)=>vplPaint(st,i))}).observe($('#outputScreen'));
@@ -200,7 +223,7 @@ function vplOn(){return S.vjLayout==='layers'}
 /* Input mode: sources are inputs of their own, the layers (Presentation) show the VJ loops alone */
 function vplNoFeed(id){return id&&S.inp?.on&&vplIsFeed(id)?null:id}
 function vplPayload(){let known=vplKnown();return{type:'vp-layers',on:vplOn(),transition:S.transition,duration:proS().dur??(Number(S.vjDurations[S.durationIndex])||300),fxAllOff:vplFxAllOff,frame:proFrame('out'),move:proS().move||0,layers:S.comp.layers.map(l=>({id:proEng(l),liveId:vplNoFeed(l.liveId&&known.has(l.liveId)?l.liveId:proCarryId(l)),opacity:l.opacity,blend:l.blend,bypass:l.bypass,solo:l.solo,fx:l.liveId?proFx(l):proCarryFx(l),cs:l.liveId?proCs(l,'out'):proS().carry.get(l.id)?.cs||null,fxOff:!!l.fxOff||vplFxGated(l)}))}}
-function vplOutput(){if(!VP141.ui)return;let p=vplPayload();try{VPLO.sent=JSON.stringify(p);VPLO.on=!!p.on}catch(e){}vplApply(p,{thumbs:outputConnected,thumb:id=>S.vjLoops.find(l=>l.id===id)?.thumbnail||''});try{if(outputBus&&vpBooted)outputBus.postMessage(p)}catch(e){}vplWarmSoon()}
+function vplOutput(){if(!VP141.ui)return;let p=vplPayload();try{VPLO.sent=JSON.stringify(p);VPLO.on=!!p.on}catch(e){}/* for the web pages, which cannot ask */p.at={};for(const l of p.layers){let t=vplSpotAt(l.id,l.liveId);if(t!=null)p.at[l.id]=[l.liveId,t,VPLS.get(l.id).r]}vplApply(p,{thumbs:outputConnected,thumb:id=>S.vjLoops.find(l=>l.id===id)?.thumbnail||''});try{if(outputBus&&vpBooted)outputBus.postMessage(p)}catch(e){}vplWarmSoon()}
 /* the clips to keep ready (see VPLP), sent to the window that plays them: Project Output, or the stage while it is closed */
 function vplWarmList(){if(!vplOn())return[];let C=S.comp,known=new Set(S.vjLoops.map(l=>l.id)),live=new Set(C.layers.map(l=>l.liveId)),out=[],put=id=>{if(id&&known.has(id)&&!live.has(id)&&!out.includes(id))out.push(id)},col=c=>{if(c!=null&&c>=0&&c<C.cols)C.layers.forEach(L=>put(L.cells[c]))};
  col(VPLP.hover);let s=song();if(s){let m=getLyricMap(s),at=pendingLyric===null?S.live:pendingLyric;for(let i=at+1;i<=at+8&&i<s.lines.length;i++)if(m[i]){if(vplIsCol(m[i]))col(vplColIndex(m[i]));else put(m[i]);break}}

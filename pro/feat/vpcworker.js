@@ -43,6 +43,8 @@ function stop(){run=false;clearTimeout(timer);cache.clear();try{ra&&ra.abort()}c
 onmessage=async e=>{let m=e.data||{};if(m.stop){stop();return}
  /* 2.0.15: a loop kept ready waits on its first frame (hold) until it is played (go) */
  if(m.where){postMessage({at:shown});return}
+ /* the standing picture once more: one written before the video was there is lost */
+ if(m.again){if(run&&(held||rest))frame(Math.max(0,shown)).then(d=>{if(run&&(held||rest))emit(d)},()=>{});return}
  /* from this picture on (a copy that takes over from another one) */
   /* Pro 1.5, a paused input: stands on its picture (seek chooses it) until it goes on from there */
  if('rest'in m){if(m.rest===rest)return;rest=m.rest;clearTimeout(timer);if(!rest&&run&&!held){t0=performance.now()-Math.max(0,shown)*1000/v.fps;tick()}return}
@@ -88,6 +90,6 @@ if(m.tick){if(run)tick();return}
    if(res.ok&&blob&&blob.__vpRemote){let u=blob.url;wk.onmessage=e=>{if(e.data&&e.data.keep)keepPut(u,e.data.keep)}}
    if(!res.ok)throw new Error(res.why||'worker failed');
    let stopped=false,raf=0;if(paced){const step=()=>{if(stopped)return;try{wk.postMessage({tick:1})}catch(e){}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
-   return{stream:new MediaStream([gen]),w:v.w,h:v.h,fps:v.fps,worker:true,paced,go(){if(!stopped)wk.postMessage({go:1})},hold(){if(!stopped)wk.postMessage({hold:1})},rest(on){if(!stopped)wk.postMessage({rest:!!on})},loop(on){if(!stopped)wk.postMessage({once:!on})},where(){return new Promise(ok=>{let f=e=>{if(e.data&&e.data.at!=null){wk.removeEventListener('message',f);ok(e.data.at)}};wk.addEventListener('message',f);wk.postMessage({where:1});setTimeout(()=>ok(0),300)})},seek(i){if(!stopped)wk.postMessage({seek:i})},stop(){if(stopped)return;stopped=true;cancelAnimationFrame(raf);try{wk.postMessage({stop:true})}catch(e){}setTimeout(()=>{try{wk.terminate()}catch(e){}},100);try{gen.stop()}catch(e){}}}}
+   return{stream:new MediaStream([gen]),w:v.w,h:v.h,fps:v.fps,n:v.n,worker:true,paced,go(){if(!stopped)wk.postMessage({go:1})},hold(){if(!stopped)wk.postMessage({hold:1})},rest(on){if(!stopped)wk.postMessage({rest:!!on})},again(){if(!stopped)wk.postMessage({again:1})},loop(on){if(!stopped)wk.postMessage({once:!on})},where(){return new Promise(ok=>{let f=e=>{if(e.data&&e.data.at!=null){wk.removeEventListener('message',f);ok(e.data.at)}};wk.addEventListener('message',f);wk.postMessage({where:1});setTimeout(()=>ok(0),300)})},seek(i){if(!stopped)wk.postMessage({seek:i})},stop(){if(stopped)return;stopped=true;cancelAnimationFrame(raf);try{wk.postMessage({stop:true})}catch(e){}setTimeout(()=>{try{wk.terminate()}catch(e){}},100);try{gen.stop()}catch(e){}}}}
   catch(err){try{wk&&wk.terminate()}catch(e){}try{gen&&gen.stop()}catch(e){}VPCLoop.workerError=String(err&&err.message||err);return oldPlay.apply(this,arguments)}};
 })();
