@@ -44,6 +44,7 @@
   `k` goes up with each start or jump; every window then joins there (`inpJoin` > `vplJoin`: a jump a little ahead; again, further ahead, when jumping takes long). `g`: all wait for Output's first picture (`began`). The clock is read from one video (`lead`: Output's, the main window's, Preview's),
   only when it is at its place (`v.__on`). `airs()`: what comes to Output starts, what leaves it stops after the transition; effect videos (`deco`) always run. The layers do the same with `VPLS` / `vplSpots` (only a window's first picture joins; a clip that is played starts at its first frame).
   Video sound follows `vpInp.where`. Playheads: `.pro-tl` in monitors.js (`vpInp.head`, `seek`; `FOOT` px of both monitors). Tests: `pro-playhead.mjs <folder>`, `pro-playhead-outs.mjs <folder> <recordings>` (`OVERLAY_PORT=7398`).
+- 1.7 `kp` / `rs` on the root input (General settings): goes on while not in Output (`airs` does not stop it; an audio input stays heard) / starts at 0 each time it comes to Output. Project data, with undo. Test: `pro-keep.mjs <folder>`.
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.
