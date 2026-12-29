@@ -142,9 +142,9 @@ function vfxDraw(el,chain,now){/* the stage is hidden behind the live picture of
  let dpr=window.devicePixelRatio||1,bw=(el.offsetWidth||vw)*dpr,bh=(el.offsetHeight||vh)*dpr,s=Math.min(1,Math.max(bw/vw,bh/vh),Math.sqrt(2073600/(vw*vh)));
  let w=Math.max(2,Math.round(vw*s)),h=Math.max(2,Math.round(vh*s));if(c.width!==w||c.height!==h){c.width=w;c.height=h;c.fresh=true}
  /* only for a new frame of the loop: a draw for every screen refresh, in every window, starved the loops. A loop without new frames is still drawn 10 times a second (sliders, effects that move) */
- if(isV){/* counted, not requestVideoFrameCallback: that one came only at every second refresh, 36 pictures a second of a 60 one */let n=el.getVideoPlaybackQuality().totalVideoFrames;if(!c.fresh&&(c.n===n&&now-c.at<.1||VFXE.slow))return;c.n=n}
+ if(isV){/* counted, not requestVideoFrameCallback: that one came only at every second refresh, 36 pictures a second of a 60 one */let n=el.getVideoPlaybackQuality().totalVideoFrames;/* paused: its effects stand too, until one is changed */if(el.__pz&&!c.fresh&&c.__key===key&&(el.__pz===2||c.n===n))return;if(!c.fresh&&(c.n===n&&now-c.at<.1||VFXE.slow))return;c.n=n}
  c.dt=now-(c.at||now);c.at=now;c.__got=got;
- if(got){let x=c.__ctx||(c.__ctx=c.getContext('2d'));x.globalCompositeOperation='copy';x.drawImage(f,0,0,w,h);x.globalCompositeOperation='source-over';c.fresh=false;return}
+ if(got){let x=c.__ctx||(c.__ctx=c.getContext('2d'));x.globalCompositeOperation='copy';x.drawImage(f,0,0,w,h);x.globalCompositeOperation='source-over';c.fresh=false;c.__key=key;return}
  let gl=vfxGL();if(!gl){vfxDrop(el);return}if(vfxRun(gl,el,c,w,h,chain,now))c.__key=key}
 /* a moment after the refresh: at the refresh itself the count of pictures is just changing, and up to every third one was missed */function vfxSoon(){setTimeout(vfxFrame,4)}
 function vfxFrame(){VFXE.raf=0;if(typeof VPL==='undefined')return;let need=false,now=performance.now()/1000,gap=window.vpPace?.()||0;if(VFX_PV)gap=Math.max(22,gap);VFXE.slow=now*1000-(VFXE.gate||0)<gap;if(!VFXE.slow)VFXE.gate=now*1000;

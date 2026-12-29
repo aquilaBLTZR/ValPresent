@@ -113,10 +113,12 @@ function vplPaint(st,i,ms){let v=st.vids[i],id=v.dataset.loopId;if(!id)return;v.
 function vplDim(id){for(const E of VPL.all)for(const st of E.map.values())for(const v of st.vids)if(v.dataset.loopId===id&&v.videoWidth)return[v.videoWidth,v.videoHeight];return null}
 /* a source: the main window opened it, this window's video plays the same stream. Never waits long: it shows when it comes */
 function vplHost(){try{return VP141.ui?window.vpFeeds:(/[?&]pv=1/.test(location.search)?window.parent:window.opener)?.vpFeeds||null}catch(e){return null}}
-function vplBind(v){let id=v.dataset.loopId,h=vplHost(),st=h&&h.stream(id)||null;if(v.srcObject!==st){v.srcObject=st;if(st)v.play().catch(()=>{})}let k=h&&h.look(id);if(k){v.style.setProperty('dynamic-range-limit',k.hdr);v.style.imageRendering=k.px?'pixelated':''}}
+/* the picture that stands there while a video changes where it comes from */
+function vplStill(v,max=960){if(v.readyState<2||!v.videoWidth||!v.parentElement)return;let c=document.createElement('canvas');c.width=Math.min(max,v.videoWidth);c.height=Math.round(c.width*v.videoHeight/v.videoWidth);c.className='vpl-video vpl-still';c.style.opacity=v.__fxc?0:v.style.opacity;try{c.getContext('2d').drawImage(v,0,0,c.width,c.height)}catch(e){return}v.after(c);let off=()=>c.remove();v.requestVideoFrameCallback(()=>v.requestVideoFrameCallback(off));setTimeout(off,900)}
+function vplBind(v){let id=v.dataset.loopId,h=vplHost(),st=h&&h.stream(id)||null;if(v.srcObject!==st){if(v.srcObject&&st)vplStill(v,3840);v.srcObject=st;if(st)v.play().catch(()=>{})}let k=h&&h.look(id);if(k){v.style.setProperty('dynamic-range-limit',k.hdr);v.style.imageRendering=k.px?'pixelated':''}}
 function vplRebind(){for(const E of VPL.all)for(const st of E.map.values())st.vids.forEach(v=>{if(vplIsFeed(v.dataset.loopId))vplBind(v)})}
 function vplMakeState(){let wrap=document.createElement('div');wrap.className='vpl-layer';let box=[0,1].map(()=>{let b=vplBoxNew();wrap.append(b);return b}),vids=[0,1].map(i=>{let v=vplVideo();box[i].pic.append(v);return v}),img=document.createElement('img');img.className='vpl-thumb';img.alt='';img.hidden=true;wrap.append(img);return{wrap,box,vids,img,cur:0,id:undefined,token:0,mode:'video',fx:new Map(),cs:new Map(),fxOff:false}}
-function vplClearVideo(v){v.__job=(v.__job||0)+1;v.getAnimations().forEach(a=>a.cancel());v.pause();let u=v.dataset.objectUrl||'';v.removeAttribute('src');v.load();if(v.srcObject)v.srcObject=null;delete v.dataset.objectUrl;delete v.dataset.loopId;if(u&&!u.startsWith('vpc:'))URL.revokeObjectURL(u);v.style.opacity='0'}
+function vplClearVideo(v){v.__pz=0;v.__pzt=null;v.__job=(v.__job||0)+1;v.getAnimations().forEach(a=>a.cancel());v.pause();let u=v.dataset.objectUrl||'';v.removeAttribute('src');v.load();if(v.srcObject)v.srcObject=null;delete v.dataset.objectUrl;delete v.dataset.loopId;if(u&&!u.startsWith('vpc:'))URL.revokeObjectURL(u);v.style.opacity='0'}
 /* ---------- 2.0.15: clips ready before they are played ----------
    A column used to load its clips when it was played: up to 0.7 s until the change began, each layer at its own time, and
    the clips still playing stalled while the new ones were opened. Now the clips most likely to be played next (vplWarmList
@@ -138,15 +140,19 @@ async function vplFill(v,id){let job=v.__job=(v.__job||0)+1,ok=()=>{if(v.__job!=
  else{v.preload='auto';v.src=v.dataset.objectUrl=URL.createObjectURL(blob);v.load();v.__job=job}
  await ready;ok()}
 /* 1.4: a layer that does not show (bypassed, not the solo one, opacity 0) kept its decoder busy. After 2 s its video rests; when it shows again it is where it would have been */
-function vplWake(v){let r=v.__rest;if(!r)return;v.__rest=null;if(!v.dataset.loopId||v.srcObject)return;let d=v.duration;if(d>0)try{v.currentTime=(r.at+(performance.now()-r.t)/1000*v.playbackRate)%d}catch(e){}v.play().catch(()=>{})}
+function vplWake(v){let r=v.__rest;if(!r||v.__pz)return;v.__rest=null;if(!v.dataset.loopId||v.srcObject)return;let d=v.duration;if(d>0)try{v.currentTime=(r.at+(performance.now()-r.t)/1000*v.playbackRate)%d}catch(e){}v.play().catch(()=>{})}
 setInterval(()=>{let now=performance.now();for(const E of VPL.all)if(!E.inp)for(const st of E.map.values())if(st.hid&&now-st.hid>2000&&now>VPLP.quiet&&st.mode==='video')for(const v of st.vids)if(v.dataset.loopId&&!v.__rest&&!v.srcObject&&!v.__vpc&&v.loop&&!v.paused&&v.readyState>=2){v.__rest={t:now,at:v.currentTime};v.pause()}},700);
+/* 1.5: a paused input. A file's video and a .vpc's worker stop where they are; a source's video goes on showing the still that feeds.js gives (2: only its effects stand) */
+function vplHold(v,on){if(!!v.__pz===!!on)return;let pl=v.__vpc;v.__pz=on?vplIsFeed(v.dataset.loopId)&&!pl?2:1:0;if(!on)v.__pzt=null;if(v.__pz===2||!v.dataset.loopId)return;if(pl&&pl.rest){pl.rest(on);v.play().catch(()=>{})}else if(on){/* a borrowed picture (share.js) stands by itself, and still gets the last one */if(!v.__lend)v.pause()}else if(v.__rest)vplWake(v);else if(v.readyState&&!(v.ended&&!v.loop))v.play().catch(()=>{})}
+/* all layers: Presentation is paused. A clip that comes in meanwhile stands on its first picture */
+function vplHoldAll(on){on=!!on;if(!!VPL.pz===on)return;VPL.pz=on;for(const E of VPL.all)if(!E.inp)for(const st of E.map.values())st.vids.forEach(v=>v.dataset.loopId&&vplHold(v,on))}
 function vplGo(v){v.__rest=null;try{v.__vpc&&v.__vpc.go&&v.__vpc.go()}catch(e){}v.play().catch(()=>{})}
 /* the slot's video leaves it (a new empty one takes its place). Only hidden here: pausing, moving or unloading a video can
    hold the thread for tens of ms, so vplTendNow does that later, one video at a time (vplPark) */
 function vplRetire(st,i){let v=st.vids[i],n=vplVideo();if(v.__fxc&&typeof vfxDrop==='function')vfxDrop(v);v.getAnimations().forEach(a=>a.cancel());v.style.opacity='0';v.__paint=null;st.vids[i]=n;v.after(n);
  if(!v.dataset.loopId){v.remove();return}v.style.visibility='hidden';VPLP.old.push(v);vplTend(60)}
 /* kept ready when it may be played again, else unloaded */
-function vplPark(v){let id=v.dataset.loopId;v.style.visibility='';v.__rest=null;v.pause();v.playbackRate=1;
+function vplPark(v){let id=v.dataset.loopId;v.style.visibility='';v.__rest=null;v.__pz=0;v.__pzt=null;v.pause();v.playbackRate=1;
  if(id&&!v.__lend&&!vplIsFeed(id)&&VPLP.want.includes(id)&&!VPLP.map.has(id)&&v.readyState>=2&&!v.error&&(!v.__vpc||v.__vpc.hold)){vplBox().append(v);try{if(v.__vpc)v.__vpc.hold();else v.currentTime=0}catch(e){}VPLP.map.set(id,{v,p:Promise.resolve()})}
  else{v.remove();VPLP.trash.push(v)}}
 function vplWarm(ids){let web=typeof isWebOutput!=='undefined'&&isWebOutput;VPLP.want=!web&&Array.isArray(ids)?ids.filter(x=>typeof x==='string').slice(0,VPL_WARM):[];vplTend(0)}
@@ -172,7 +178,7 @@ async function vplSwitch(st,id,tr,dur,grp){let token=++st.token,ease='cubic-bezi
  let e=VPLP.map.get(id);if(e){VPLP.map.delete(id);VPLP.hot++;to.replaceWith(e.v);to=st.vids[1-fi]=e.v}else VPLP.cold++;
  try{await(e?e.p:vplFill(to,id))}catch(err){grp&&grp.done();if(token!==st.token)return;vplRetire(st,1-fi);if(VP141.ui&&!err.stale)msg(err.message||'Could not load saved VJ video.');return}
  if(grp){grp.done();await grp.p}if(token!==st.token)return;
- vplPaint(st,1-fi);vplGo(to);VPLP.quiet=Math.max(VPLP.quiet,performance.now()+d+250);
+ vplPaint(st,1-fi);vplGo(to);if(VPL.pz)vplHold(to,true);VPLP.quiet=Math.max(VPLP.quiet,performance.now()+d+250);
  if(tr==='FTB'&&d){if(from.dataset.loopId)await from.animate([{opacity:ops[fi]},{opacity:0}],{duration:d/2,easing:ease,fill:'forwards'}).finished.catch(()=>null);if(token!==st.token)return;vplRetire(st,fi);await to.animate([{opacity:0},{opacity:1}],{duration:d/2,easing:ease,fill:'forwards'}).finished.catch(()=>null)}
  else if(d){await Promise.all([from.dataset.loopId?from.animate([{opacity:ops[fi]},{opacity:0}],{duration:d,easing:ease,fill:'forwards'}).finished.catch(()=>null):null,to.animate([{opacity:0},{opacity:1}],{duration:d,easing:ease,fill:'forwards'}).finished.catch(()=>null)])}
  if(token!==st.token)return;to.getAnimations().forEach(a=>a.cancel());to.style.opacity='1';if(st.vids[fi].dataset.loopId)vplRetire(st,fi);st.cur=1-fi}

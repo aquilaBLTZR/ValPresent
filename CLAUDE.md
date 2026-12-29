@@ -35,6 +35,11 @@
   `save()` is deferred (250 ms, at most 1 s; `saveNow`, `saveFlush`), loop pictures are stored once (`vpThumbs`, `vpSlim` / `vpFat`, `vlibSlim` / `vlibFat`), undo compares when changes rest (`soon` / `flush`).
   main.cjs: `keepAhead` (priority one step up), `keepSaved` (Chromium holds localStorage back from the disk for minutes). Opening a song must not write the current clips down first (`snap(true)`): S.song is already the new one.
   Test: `node tools/break-test/pro-stress.mjs <folder with h1-h8, k4a-k4d .mp4, v1-v2 .vpc, tone.mp3> [scenario…] [--load] [--gpu]` on a running test copy.
+- 1.5 pause (`vpInp.pause(ids, on)`, `others`): `psd` / `pst` (seconds) on the root input, sent as `pz` in `spec`; live state (`LIVE` in undo.js and project.js), never an undo step, never held back in Preview. Output's video is stopped first, then read (`inpPos`),
+  so every window seeks to the same picture. `vplHold(v)` / `v.__pz` (1 file or .vpc, 2 source), `vplHoldAll` = Presentation. A video lent by share.js is never paused itself, and a loan needs both sides paused or both playing. A paused source is closed: `FRZ` in feeds.js
+  gives its last picture as a stream until it is open again. Test: `pro-pause.mjs <folder> [--ndi]`.
+- 1.5 drops on the inputs (`vpInp.addFiles`): v20.js's document-wide drop handler leaves `#vpInputsPanel`, `#vpAudio`, `#prfDlg` alone (`inEditor`); a new place that takes files itself must be added there. Audio input = source kind `audio` (a see-through picture)
+  whose `au` is a `music` strip of audio.js; it has no `psd`, it plays or not (`stands(x)`), and `airSync` starts and fades it with Output. Input, source and strip go together. Test: `pro-drop.mjs <folder>`.
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.

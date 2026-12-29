@@ -39,8 +39,8 @@ async function vp20DroppedFiles(dt){let items=[...(dt.items||[])].filter(i=>i.ki
  if(entries.length&&entries.some(e=>e.isDirectory)){let out=[];for(const e of entries)out.push(...await vp20Entries(e));return vp20PreferVpc(out,f=>f.vpPath||f.name)}
  return [...(dt.files||[])]}
 /* files from the in-app file manager carry their paths (application/x-vp-files) */
-async function vp20PathFiles(dt){let raw='';try{raw=dt.getData('application/x-vp-files')}catch(e){}if(!raw)return null;let paths=[];try{paths=JSON.parse(raw)}catch(e){return null}
- const D=window.vpDesktop;if(!D?.readFile)return[];let out=[];for(const p of paths){if(!VP20_KNOWN.test(p)){if(window.vpFiles?.list){try{let ls=await window.vpFiles.walk(p);for(const q of ls)if(VP20_KNOWN.test(q))out.push(q)}catch(e){}}continue}out.push(p)}
+async function vp20PathFiles(dt,known=VP20_KNOWN){let raw='';try{raw=dt.getData('application/x-vp-files')}catch(e){}if(!raw)return null;let paths=[];try{paths=JSON.parse(raw)}catch(e){return null}
+ const D=window.vpDesktop;if(!D?.readFile)return[];let out=[];for(const p of paths){if(!known.test(p)){if(window.vpFiles?.list){try{let ls=await window.vpFiles.walk(p);for(const q of ls)if(known.test(q))out.push(q)}catch(e){}}continue}out.push(p)}
  out=vp20PreferVpc(out,p=>p);let files=[];for(const p of out.slice(0,60)){try{let u=await D.readFile(p);files.push(new File([u],p.split(/[\\/]/).pop(),{type:/\.txt$/i.test(p)?'text/plain':'application/octet-stream'}))}catch(e){}}return files}
 async function vp20Import(files,z,opened){/* opened: from the file manager's Open, not dropped (2.0.16: a dropped .txt does nothing) *//* a layer slot takes videos only and says what it skipped (as in 1.4.1) */if(z&&z.kind==='cell'){await vplImportFiles(files,+z.el.dataset.layer,+z.el.dataset.col);return}
  let videos=files.filter(f=>VP20_VIDEO.test(f.name)),txt=files.filter(f=>/\.txt$/i.test(f.name)),songs=files.filter(f=>/\.vpsong$/i.test(f.name)),pkgs=files.filter(f=>/\.vplyrics$/i.test(f.name)),libs=files.filter(f=>/\.vplibrary$/i.test(f.name));
@@ -53,7 +53,7 @@ async function vp20Import(files,z,opened){/* opened: from the file manager's Ope
  if(!videos.length&&!txt.length&&!songs.length&&!pkgs.length&&!libs.length&&files.length)msg('vPresenter takes MP4, MOV, VPC, VPSONG, VPLYRICS and VPLIBRARY files.')}
 (function(){if(!VP20_MAIN||(typeof isOverlayPage!=='undefined'&&isOverlayPage))return;
  const fileDrag=e=>{let t=e.dataTransfer?.types;return!!t&&(t.includes('Files')||t.includes('application/x-vp-files'))};
- const inEditor=t=>!!(t&&t.closest&&t.closest('#modal textarea,#modal input,#vpFiles,#vpPM')); // the file manager and the Project Manager take their own drops
+ const inEditor=t=>!!(t&&t.closest&&t.closest('#modal textarea,#modal input,#vpFiles,#vpPM,#vpInputsPanel,#vpAudio,#prfDlg')); // the file manager and the Project Manager take their own drops; so do the inputs, the audio panel and Add Input
  /* only text files: no drop */const onlyText=dt=>{let f=[...(dt.items||[])].filter(i=>i.kind==='file');return f.length>0&&f.every(i=>i.type==='text/plain')};
  document.addEventListener('dragover',e=>{if(!fileDrag(e)||inEditor(e.target))return;e.preventDefault();if(onlyText(e.dataTransfer)){e.dataTransfer.dropEffect='none';vp20Light(null);return}e.dataTransfer.dropEffect='copy';vp20Light(vp20DropZone(e.target))},true);
  document.addEventListener('dragleave',e=>{if(!e.relatedTarget||e.relatedTarget===document.documentElement)vp20Light(null)},true);

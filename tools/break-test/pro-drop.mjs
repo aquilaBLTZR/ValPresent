@@ -1,0 +1,38 @@
+// vPresenter Pro 1.5: files dropped on the Inputs panel. Run against a running TEST copy only (it changes the open song's inputs; plays a quiet tone with the speakers off):
+//   BT_SAFE=1 PORT=9371 node tools/break-test/pro-drop.mjs <folder with h3.mp4, w1.webm, tone.mp3>
+import { connect, isMain, sleep } from './bt.mjs';
+const DIR = process.argv[2].replace(/\\/g, '/').replace(/\/?$/, '/'), m = await connect(isMain, +process.env.PORT || 9371), ev = s => m.ev(s), J = async s => JSON.parse(await ev(`(async()=>JSON.stringify(await (${s})))()`));
+let bad = 0; const ok = (n, v, x) => { if (!v) bad++; console.log(v ? 'PASS' : 'FAIL', n, v ? '' : JSON.stringify(x ?? '')); };
+const until = async (s, ms = 15000) => { for (const t = Date.now(); Date.now() - t < ms; await sleep(100)) if (await ev(s)) return true; return false; };
+await ev(`vpPlaylistManager.close();vpWalkthrough.stop();vpInp.mode(true);S.inp.ov.forEach(o=>o.id=null);vpInp.cut('in-layers');vpInp.preview('in-blank');[...S.inp.list].forEach(x=>{if(x.id!=='in-layers'&&x.id!=='in-blank')vpInp.remove(x.id)});S.audio.m.sp=false;vpAudio.levels();
+ window.PIC=async(n,c,t='png')=>{let k=new OffscreenCanvas(320,180),x=k.getContext('2d');x.fillStyle=c;x.fillRect(0,0,320,180);return new File([await k.convertToBlob({type:'image/'+t})],n,{type:'image/'+t})};window.DISK=async(n,type='')=>new File([await vpDesktop.readFile('${DIR}'+n)],n,{type});
+ window.DROP=(files,q='#vpInputsPanel .inp-grid',data)=>{let d=new DataTransfer();files.forEach(f=>d.items.add(f));if(data)d.setData(...data);let e=document.querySelector(q),o={bubbles:true,cancelable:true,dataTransfer:d};let ov=new DragEvent('dragover',o);e.dispatchEvent(ov);let lit=document.querySelector('#vpInputsPanel').classList.contains('file-over');e.dispatchEvent(new DragEvent('drop',o));return[ov.defaultPrevented,lit,document.querySelector('#vpInputsPanel').classList.contains('file-over')]};1`);
+const loops = await ev(`S.vjLoops.length`), n = () => ev(`S.inp.list.length`), last = () => J(`(x=>({id:x.id,name:x.name,kind:prfSrc(x.src)?.kind||'video',src:x.src,snd:!!x.snd}))(S.inp.list.at(-1))`), n0 = await n();
+let d = await J(`(async()=>DROP([await PIC('Red.png','#ff0000')]))()`); ok('the panel lights up, then not', d.join() === 'true,true,false', d);
+await until(`S.inp.list.length===${n0 + 1}`); let x = await last(); ok('PNG: an Image input, in Preview', x.kind === 'image' && x.name === 'Red' && await ev(`S.inp.pv==='${x.id}'`), x);
+await ev(`(async()=>DROP([await PIC('Red again.png','#ff0000')]))()`); await sleep(800); ok('the same picture again: no second one', await n() === n0 + 1);
+await ev(`(async()=>DROP([await PIC('Green.jpg','#00ff00','jpeg'),await PIC('Blue.webp','#0000ff','webp')]))()`); await until(`S.inp.list.length===${n0 + 3}`); ok('two pictures: two inputs, the first in Preview', await ev(`S.inp.list.slice(-2).map(x=>x.name).join()+'|'+S.inp.list.findIndex(x=>x.id===S.inp.pv)`) === `Green,Blue|${n0 + 1}`);
+await ev(`(async()=>DROP([await DISK('h3.mp4','video/mp4'),await DISK('w1.webm','video/webm')]))()`); await until(`S.inp.list.length===${n0 + 5}`, 30000); await sleep(500); ok('MP4 and WebM: two video inputs', await ev(`S.inp.list.slice(-2).every(x=>/^vj-/.test(x.src)&&x.thumb)`), await J(`S.inp.list.map(x=>x.name)`));
+await ev(`vpInp.preview(S.inp.list.at(-1).id)`); await sleep(1500); ok('WebM plays', await ev(`(w=>{let v=w.vpInpVid(S.inp.list.at(-1).src);return !!v&&!v.paused&&v.videoWidth===640})([...document.querySelectorAll('iframe')].map(f=>f.contentWindow).find(w=>{try{return /pv=1/.test(w.location.search)}catch(e){}}))`));
+ok('nothing went to the VJ loops', await ev(`S.vjLoops.length`) === loops);
+await ev(`(async()=>DROP([await DISK('tone.mp3','audio/mpeg')]))()`); await until(`S.inp.list.length===${n0 + 6}`); await sleep(500); const a = await last(), au = await ev(`prfSrc('${a.src}').au`); ok('MP3: an Audio input, not playing yet', a.kind === 'audio' && !(await ev(`vpAudio.playing('${au}')`)), a);
+ok('its tile: PAUSED, and its strip in the mixer', await ev(`/PAUSED/.test(document.querySelector('.inp-t[data-id="${a.id}"]').textContent)&&vpAudio.strips().some(s=>s.id==='${au}')`));
+await ev(`vpInp.cut('${a.id}')`); await sleep(700); ok('in Output: it plays, with a level', await ev(`vpAudio.playing('${au}')&&vpAudio.level('${au}')>.001`), await ev(`vpAudio.level('${au}')`));
+await ev(`vpInp.cut('in-layers')`); await sleep(500); const t0 = await ev(`vpAudio.el('${au}').currentTime`); ok('away from Output: it stops', !(await ev(`vpAudio.playing('${au}')`)) && await ev(`vpAudio.el('${au}').paused`));
+const btn = k => ev(`document.querySelector('.inp-t[data-id="${a.id}"] [data-i=${k}]').click()`);
+await btn('pause'); await sleep(400); ok('PLAY on the tile: goes on, without Output', await ev(`vpAudio.playing('${au}')&&vpAudio.el('${au}').currentTime>=${t0}&&S.inp.pgm==='in-layers'`)); await btn('pause'); await sleep(200); ok('PAUSE on the tile', !(await ev(`vpAudio.playing('${au}')`)));
+await btn('loop'); ok('LOOP on the tile', await ev(`S.audio.l.find(x=>x.id==='${au}').loop===true`)); await btn('loop');
+await ev(`vpAudio.el('${au}').currentTime=1;1`); await btn('quick'); await sleep(400); ok('QUICK PLAY: from the start, in Output', await ev(`vpAudio.playing('${au}')&&vpAudio.el('${au}').currentTime<.95&&S.inp.pgm==='${a.id}'`)); await ev(`vpInp.cut('in-layers')`); await sleep(300);
+await ev(`(()=>{let e=vpAudio.el('${au}');vpAudio.play('${au}',true);e.currentTime=e.duration-.4})()`); await sleep(1300); ok('at its end it stops', !(await ev(`vpAudio.playing('${au}')`)));
+// everything together, some of it not for here
+await ev(`(async()=>DROP([await PIC('Mixed.png','#884400'),await DISK('tone.mp3','audio/mpeg'),new File(['x'],'notes.docx')]))()`); await until(`S.inp.list.length===${n0 + 8}`); ok('a mixed drop: what can be used comes in', await n() === n0 + 8);
+await ev(`DROP([new File(['x'],'notes.docx')])`); await sleep(400); ok('a file of another kind: nothing, and it says so', await n() === n0 + 8);
+await ev(`DROP([new File(['not a picture'],'broken.png',{type:'image/png'})])`); await sleep(600); ok('a broken picture: nothing left behind', await n() === n0 + 8 && await ev(`S.feeds.src.every(s=>s.name!=='broken')`));
+// kept, undone, closed
+ok('kept with the project', await ev(`(v=>v.src.some(s=>s.au==='${au}')&&v.au.l.some(x=>x.id==='${au}')&&v.inp.list.some(x=>x.id==='${a.id}'))(vlibX())`));
+await ev(`vpInp.remove('${a.id}')`); await sleep(1200); ok('CLOSE takes its sound along', await ev(`!S.audio.l.some(x=>x.id==='${au}')&&!S.feeds.src.some(s=>s.au==='${au}')&&!vpAudio.state().includes('${au}')`));
+await ev(`vpHistory.undo()`); await sleep(1500); ok('undo brings both back', await ev(`S.audio.l.some(x=>x.id==='${au}')&&S.inp.list.some(x=>x.id==='${a.id}')&&S.feeds.src.some(s=>s.au==='${au}')`)); await ev(`vpInp.cut('${a.id}')`); await sleep(900); ok('and it plays', await ev(`vpAudio.playing('${au}')`)); await ev(`vpInp.cut('in-layers')`);
+// elsewhere a drop is as before; the audio panel takes its own
+await ev(`(async()=>DROP([await DISK('tone.mp3','audio/mpeg')],'#vpAudio .au-row'))()`); await sleep(900); ok('audio panel: a music strip, no input', await ev(`S.audio.l.at(-1).k==='music'&&!vpInp.audioOf(S.audio.l.at(-1).id)`)); await ev(`vpAudio.remove(S.audio.l.at(-1).id)`);
+const er = m.logs.filter(l => /error/i.test(JSON.stringify(l)) && !/favicon/.test(JSON.stringify(l))); ok('no errors', !er.length, er.slice(0, 4)); await ev(`S.audio.m.sp=true;vpAudio.levels()`);
+console.log(bad ? bad + ' FAILED' : 'ALL PASSED'); process.exit(bad ? 1 : 0);

@@ -9,7 +9,7 @@
  const point=()=>tx('readonly',s=>s.get('open')).then(r=>{if(r)vlibFat(r.data);return r&&r.pid===S.playlistId?r:null});
  const now=()=>{persistSongSettings();let T={},songs=vpFat(cp(vpSlim(S.songs,T)),T);return{songs,song:S.song,x:vlibX(),shape:vlibShape()}};
  /* what counts as a change: not what happens to play, or which song is open */
- const LIVE=new Set(['liveLoop','liveLoopId','liveId','liveCol','sel','fxSel','deck','pgm','pv','layout']);
+ const LIVE=new Set(['liveLoop','liveLoopId','liveId','liveCol','sel','fxSel','deck','pgm','pv','psd','pst','layout']);
  const sig=d=>{let i=vpInp.clean(d.x?.inp);return JSON.stringify([vpSlim(d.songs,{}),{...i,on:0,ov:i.ov.map(o=>[o.tr,o.ms])},d.x?.src,d.x?.frame?.tf||null,vpAudio.clean(d.x?.au),!!d.x?.scroll,d.shape],(k,v)=>LIVE.has(k)||k==='preset'&&v&&typeof v==='object'?undefined:v)};
  const dirty=()=>sig(now())!==saved.sig;
  const sweep=async ids=>{for(const id of ids)if(!mediaIsReferenced(id))await deleteVJMedia(id).catch(()=>{})};

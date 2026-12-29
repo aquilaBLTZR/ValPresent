@@ -4,7 +4,7 @@
    Going back puts only the parts that differ. Not a step, and left alone by one: what plays, is in Preview / Output, or which song,
    line and deck is open (LIVE), and pictures made by the app (AUTO). An undone change to what is on air waits in Preview, as any edit does.
    Media a step needs is kept (vpLibraryUses) and removed when no step needs it (KEEP: also after a restart, when the steps are gone). ===== */
-(function(){if(!VP141.ui)return;const MAX=100,KEEP='vp-undo-media',LIVE=new Set(['liveLoop','liveLoopId','liveId','liveCol','sel','fxSel','deck','pgm','pv','pid','on','out','layout','preset']),AUTO=new Set(['thumb','thumbnail','fz']);
+(function(){if(!VP141.ui)return;const MAX=100,KEEP='vp-undo-media',LIVE=new Set(['liveLoop','liveLoopId','liveId','liveCol','sel','fxSel','deck','pgm','pv','psd','pst','pid','on','out','layout','preset']),AUTO=new Set(['thumb','thumbnail','fz']);
  const NAME={order:'songs',bare:'layers',inp:'inputs',src:'sources',au:'audio',look:'lyrics settings',frame:'layers',scroll:'scrolling',shape:'output size',fx:'my effects',my:'my presets'};
  let past=[],future=[],last=null,busy=0,at=0,ids=new WeakMap(),seq=0,memo=new Map();const sid=s=>{let i=ids.get(s);if(!i)ids.set(s,i='s'+ ++seq);return i},cp=o=>JSON.parse(JSON.stringify(o));
  /* the part as text (f, to put back) and as compared (c) */

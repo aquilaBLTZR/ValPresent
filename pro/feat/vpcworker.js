@@ -8,7 +8,7 @@
 (function(){
  if(typeof VPCLoop!=='object'||!VPCLoop||typeof Worker!=='function'||typeof MediaStreamTrackGenerator!=='function'||typeof OffscreenCanvas!=='function'||typeof VideoFrame!=='function')return;
  const SRC=`'use strict';
-let run=false,held=false,paced=false,once=false,rb=null,rl=0,rw=[],ra=null,v=null,writer=null,gl=null,ext=null,cv=null,cache=new Map(),pend=new Set(),shown=-1,t0=0,ts=0,timer=0;
+let run=false,held=false,rest=false,paced=false,once=false,rb=null,rl=0,rw=[],ra=null,v=null,writer=null,gl=null,ext=null,cv=null,cache=new Map(),pend=new Set(),shown=-1,t0=0,ts=0,timer=0;
 /* n: the unpacked size. Straight in and out: a Blob and a Response for every frame cost most of a processor core with three loops */
 async function inflate(u8,n){let ds=new DecompressionStream('deflate-raw'),w=ds.writable.getWriter(),r=ds.readable.getReader(),out=new Uint8Array(n),o=0;w.write(u8).catch(()=>{});w.close().catch(()=>{});for(;;){let x=await r.read();if(x.done)return out.subarray(0,o);out.set(x.value,o);o+=x.value.length}}
 /* web outputs: the file comes down while it plays (rb fills up to rl); a frame waits until its bytes are in */
@@ -32,7 +32,7 @@ function emit(d){gl.compressedTexImage2D(gl.TEXTURE_2D,0,ext.COMPRESSED_RGB_S3TC
  let f=new VideoFrame(cv,{timestamp:ts});ts+=Math.round(1e6/v.fps);
  /* up to two frames wait while the track is busy (they were dropped: effects made loops skip) */
  if(writer.desiredSize===null||writer.desiredSize>-2)writer.write(f).catch(()=>stop());else f.close()}
-function tick(){if(!run||held)return;let now=performance.now(),pos=(now-t0)*v.fps/1000,end=once&&pos>=v.n-1,idx=end?v.n-1:Math.floor(pos)%v.n;
+function tick(){if(!run||held||rest)return;let now=performance.now(),pos=(now-t0)*v.fps/1000,end=once&&pos>=v.n-1,idx=end?v.n-1:Math.floor(pos)%v.n;
  for(let k=0;k<8;k++)want((idx+k)%v.n);for(const k of cache.keys())if(((k-idx+v.n)%v.n)>16)cache.delete(k);
  if(idx!==shown&&cache.has(idx)){emit(cache.get(idx));shown=idx}
  if(end&&shown===idx){timer=paced?0:setTimeout(()=>{if(once&&run&&!held&&cache.has(idx)){shown=-1;tick()}},500);return} /* Pro: played once: its last frame, now and then, for a video that opens later */
@@ -44,9 +44,12 @@ onmessage=async e=>{let m=e.data||{};if(m.stop){stop();return}
  /* 2.0.15: a loop kept ready waits on its first frame (hold) until it is played (go) */
  if(m.where){postMessage({at:shown});return}
  /* from this picture on (a copy that takes over from another one) */
+  /* Pro 1.5, a paused input: stands on its picture (seek chooses it) until it goes on from there */
+ if('rest'in m){if(m.rest===rest)return;rest=m.rest;clearTimeout(timer);if(!rest&&run&&!held){t0=performance.now()-Math.max(0,shown)*1000/v.fps;tick()}return}
+ if(m.seek!=null&&rest){let i=Math.max(0,Math.min(v.n-1,m.seek|0));held=false;frame(i).then(d=>{if(run&&rest){emit(d);shown=i}},()=>{});return}
  if(m.seek!=null){if(run&&!held){let i=Math.max(0,Math.min(v.n-1,m.seek|0));clearTimeout(timer);shown=i-1;t0=performance.now()-i*1000/v.fps;tick()}return}
  if(m.go){if(run&&held){held=false;shown=0;t0=performance.now();tick()}return}
- if(m.hold){if(run&&!held){held=true;clearTimeout(timer);for(let k=0;k<8;k++)want(k%v.n);frame(0).then(d=>{if(run&&held){emit(d);shown=0}},()=>{})}return}
+ if(m.hold){rest=false;if(run&&!held){held=true;clearTimeout(timer);for(let k=0;k<8;k++)want(k%v.n);frame(0).then(d=>{if(run&&held){emit(d);shown=0}},()=>{})}return}
 if(m.tick){if(run)tick();return}
  if('once'in m){once=m.once;if(run&&!held){let i=Math.max(0,shown);clearTimeout(timer);t0=performance.now()-(!once&&i>=v.n-1?0:i)*1000/v.fps;tick()}return}
  try{v=m.v;paced=!!m.paced;held=!!m.held;writer=m.writable.getWriter();if(!setup()){postMessage({ok:false,why:'webgl'});return}
@@ -85,6 +88,6 @@ if(m.tick){if(run)tick();return}
    if(res.ok&&blob&&blob.__vpRemote){let u=blob.url;wk.onmessage=e=>{if(e.data&&e.data.keep)keepPut(u,e.data.keep)}}
    if(!res.ok)throw new Error(res.why||'worker failed');
    let stopped=false,raf=0;if(paced){const step=()=>{if(stopped)return;try{wk.postMessage({tick:1})}catch(e){}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
-   return{stream:new MediaStream([gen]),w:v.w,h:v.h,fps:v.fps,worker:true,paced,go(){if(!stopped)wk.postMessage({go:1})},hold(){if(!stopped)wk.postMessage({hold:1})},loop(on){if(!stopped)wk.postMessage({once:!on})},where(){return new Promise(ok=>{let f=e=>{if(e.data&&e.data.at!=null){wk.removeEventListener('message',f);ok(e.data.at)}};wk.addEventListener('message',f);wk.postMessage({where:1});setTimeout(()=>ok(0),300)})},seek(i){if(!stopped)wk.postMessage({seek:i})},stop(){if(stopped)return;stopped=true;cancelAnimationFrame(raf);try{wk.postMessage({stop:true})}catch(e){}setTimeout(()=>{try{wk.terminate()}catch(e){}},100);try{gen.stop()}catch(e){}}}}
+   return{stream:new MediaStream([gen]),w:v.w,h:v.h,fps:v.fps,worker:true,paced,go(){if(!stopped)wk.postMessage({go:1})},hold(){if(!stopped)wk.postMessage({hold:1})},rest(on){if(!stopped)wk.postMessage({rest:!!on})},loop(on){if(!stopped)wk.postMessage({once:!on})},where(){return new Promise(ok=>{let f=e=>{if(e.data&&e.data.at!=null){wk.removeEventListener('message',f);ok(e.data.at)}};wk.addEventListener('message',f);wk.postMessage({where:1});setTimeout(()=>ok(0),300)})},seek(i){if(!stopped)wk.postMessage({seek:i})},stop(){if(stopped)return;stopped=true;cancelAnimationFrame(raf);try{wk.postMessage({stop:true})}catch(e){}setTimeout(()=>{try{wk.terminate()}catch(e){}},100);try{gen.stop()}catch(e){}}}}
   catch(err){try{wk&&wk.terminate()}catch(e){}try{gen&&gen.stop()}catch(e){}VPCLoop.workerError=String(err&&err.message||err);return oldPlay.apply(this,arguments)}};
 })();
