@@ -1,13 +1,14 @@
 /* ===== 2.0 WIRELESS CONTROL (main window): the Control menu and dialog, the state the phones see, and their commands.
    The server is electron/control-server.cjs; the phones' page is electron/control.html. Every command does what the
    same button / key does here, so everything a phone changes reaches every output. ===== */
-const VPC_ROLES=[['full','Full Control','Lyrics, presets and VJ loops'],['lyrics','Lyric Control','Lyrics and presets'],['vj','VJ Loop Control','VJ loops only']];
+const VPC_ROLES=[['full','Full Control','Lyrics, presets, scrolling and VJ loops'],['lyrics','Lyric Control','Lyrics and presets'],['vj','VJ Loop Control','VJ loops only'],['scroll','Scrolling Control','The scrolling lyrics only']];
 let vpcStatus=null,vpcModal=null,vpcLast='',vpcThumbSig='',vpcStageSig='';
 function vpcOk(){return!!window.vpDesktop?.control&&!(typeof isOutputWindow!=='undefined'&&(isOutputWindow||isChromaWindow))&&!(typeof isOverlayPage!=='undefined'&&isOverlayPage)}
 /* what the phones see: projects, songs, the song's lines, the live line, the loops, the layers */
 function vpcState(){let s=song(),L=S.vjLayout==='layers'&&S.comp?S.comp:null,known=vplKnown();
  return JSON.stringify({playlists:(S.playlists||[]).filter(p=>!p.auto).map(p=>({id:p.id,name:p.name})),playlistId:S.playlistId||'',songs:S.songs.map(x=>x.name),song:s?S.song:-1,title:s?s.name:'',
   lines:s?s.lines.slice(0,400):[],live:s?S.live:-1,visible:!!(lyricsVisible&&!lyricsHiding),layout:L?'layers':'single',
+  scroll:window.vpScroller?window.vpScroller.remote():null,
   loops:S.vjLoops.map(l=>({id:l.id,name:l.name,thumb:!!l.thumbnail})),liveLoop:Number(S.liveLoop)||0,
   presets:window.vpPresets?{...window.vpPresets.on(),rev:window.vpPresets.rev}:null,
   comp:L?{src:S.feeds.src.map(x=>({id:x.id,name:x.name})),cols:L.cols,sel:L.sel|0,layers:L.layers.map((x,i)=>({name:vplLayerName(x,i),cells:x.cells.map(id=>id&&known.has(id)?id:null),liveCol:x.liveId?x.liveCol:null}))}:null})}
@@ -21,6 +22,7 @@ function vpcTick(){if(!vpcStatus||!vpcStatus.running)return;let D=window.vpDeskt
 function vpcCommand(c){if(!c||!vpBooted)return;let a=c.action,run=id=>{try{VPK_BY[id]?.run()}catch(e){console.error('control',id,e)}};
  const layers=S.vjLayout==='layers';
  if(a==='song'){let b=document.querySelector('#songs .song[data-song-index="'+c.index+'"]');if(b)b.click()}
+ else if(/^scroll/.test(a))window.vpScroller?.command(a,c.index);
  else if(a==='playlist'){if(c.id&&c.id!==S.playlistId)window.vpLibrary?.switchTo(c.id)}
  else if(a==='lyric'){let s=song();if(s&&c.index>=0&&c.index<s.lines.length)(window.vpPickLyric||showLyric)(c.index)}
  else if(a==='next')run('lyrics.next');else if(a==='prev')run('lyrics.prev');

@@ -1,7 +1,7 @@
 // Installs the converted library into the VPresenter project.
 const fs=require('fs'),path=require('path');const [,,SRC,PROJ]=process.argv;
 const libDir=path.join(PROJ,'assets','library');
-const old=fs.readdirSync(libDir).filter(f=>f.endsWith('.vplyrics'));old.forEach(f=>fs.unlinkSync(path.join(libDir,f)));
+const old=fs.readdirSync(libDir).filter(f=>f.endsWith('.vplyrics')&&!f.includes('__mmtk-'));old.forEach(f=>fs.unlinkSync(path.join(libDir,f)));
 const neu=fs.readdirSync(path.join(SRC,'library'));neu.forEach(f=>fs.copyFileSync(path.join(SRC,'library',f),path.join(libDir,f)));
 const index=JSON.parse(fs.readFileSync(path.join(SRC,'library-index.json'),'utf8'));
 const js='window.VPRESENTER_LIBRARY = '+JSON.stringify(index).replace(/<\//g,'<\\/')+';';

@@ -1,0 +1,79 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ALWAYS ON MY MIND (Adaptation)",
+    "lines": [
+      "Maybe I didn’t love you",
+      "Quite as much as I should have",
+      "Maybe I didn’t treat you",
+      "Quite as good as I must have",
+      "If I failed to do my very best",
+      "God forgive me I was blunt",
+      "You were always on my mind",
+      "And you were always in my heart",
+      "And maybe I have ignored you",
+      "In your low and lonely times",
+      "I guess I never told you",
+      "I’m here for you all the time",
+      "Little things I should have said and done",
+      "I’m sorry I just wasted my chance",
+      "But you were always on my mind",
+      "And you were always in my heart",
+      "Forgive me, may God forgive me",
+      "I let it pass",
+      "Forgive me, if I’ll have more chance",
+      "I’ll make it up to you",
+      "With God’s help I will do",
+      "Little things I should have said and done",
+      "I’m sorry I just wasted my chance",
+      "But you were always on my mind",
+      "You were always on my mind",
+      "And you were always in my heart",
+      "In my mind and in my heart"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "ALWAYS ON MY MIND (Adaptation)",
+    "picture": "Adaptation - Always on My Mind - Fil, BP, ES.jpg",
+    "pictureId": "1mdTmiM7E6hvEmSPA1z9OHDA3I1H-PrNg",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

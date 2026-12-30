@@ -1,0 +1,83 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BIGAY NG DIOS (NEW VERSION)",
+    "lines": [
+      "’Pagka’t kayo’y bigay sa ’min ng Dios Ama",
+      "Kayo ang s’yang nagmulat ng isipan",
+      "Nagturo sa ’min ng daan ng kat’wiran",
+      "Kayo ang sa ami’y naging kasangkapan",
+      "Upang makilala ang katotohanan",
+      "Inibig ang Dios ng higit pa sa buhay",
+      "Buong lakas at isip ay inialay",
+      "Upang ang bayan N’ya ay inyong maakay",
+      "Tungo sa landas ng walang hanggang buhay",
+      "Karamay n’yo kami sa hirap man at ginhawa",
+      "Kasama n’yo maging sa lungkot man at ligaya",
+      "Ilalaan namin ang buhay at magagawa",
+      "’Pagka’t kayo y bigay sa ’min ng Dios Ama",
+      "Mga pag-uusig inyong binabata",
+      "Sampu na ng paghamak at pangungutya",
+      "’Di n’yo alintana ang hirap at dusa",
+      "Upang matupad ang tungkuling dakila",
+      "Karamay n’yo kami sa hirap man at ginhawa",
+      "Kasama n’yo maging sa lungkot man at ligaya",
+      "Ilalaan namin ang buhay at magagawa",
+      "’Pagka’t kayo’y bigay sa ’min ng Dios Ama",
+      "Kaya sa Dios nagpapasalamat",
+      "Sa mga kabutihan",
+      "N’ya at paglingap",
+      "At aming nakilala mga sugong tapat",
+      "Karamay n’yo kami sa hirap man at ginhawa",
+      "Kasama n’yo maging sa lungkot man at ligaya",
+      "Ilalaan namin ang buhay at magagawa",
+      "’Pagka’t kayo’y bigay sa ’min",
+      "’Pagka’t kayo’y bigay sa ’min",
+      "’Pagka’t kayo y bigay sa ’min ng Dios Ama"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "BIGAY NG DIOS (NEW VERSION)",
+    "picture": "Bigay ng Dios (New Version) - Fil, ES.jpg",
+    "pictureId": "1WLpqcvgqNNzGz3GQoBv4R9rwynp4GEMx",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

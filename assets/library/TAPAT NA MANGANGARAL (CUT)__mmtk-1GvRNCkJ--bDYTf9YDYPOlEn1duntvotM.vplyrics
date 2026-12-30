@@ -1,0 +1,77 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "TAPAT NA MANGANGARAL (CUT)",
+    "lines": [
+      "Dati ang buhay ay walang saysay",
+      "’di alam ang patutunguhan",
+      "Pusong lugmok sa mga kalayawan",
+      "Sa salang luminlang sa buhay",
+      "Nguni’t salamat sa pag-ibig Mo",
+      "Sa amin ay ibinigay",
+      "Isip namin ay naliwanagan",
+      "Dahil sa Espiritung Banal",
+      "Nag-alay ng buhay sa tungkulin",
+      "Dunong nila kalakasa’t tangkilik",
+      "Kaligayahang pansarili’y ’di pansin",
+      "Dahil sa pag-akay sa amin",
+      "Salamat sa Iyo, Amang banal",
+      "sa mga tapat na Mangangaral",
+      "Alay kanilang buhay at kaligayahan",
+      "Sa ’Yong Iglesia na minamahal",
+      "Tanging ganti namin sa Iyo",
+      "Maglingkod ng tunay sa ngalan Mo",
+      "Patnubayan lang ang bayan Mo",
+      "Salamat sa Iyo, Amang banal",
+      "Sa bawa’t butil ng aral Mong wagas",
+      "At sa Bugtong Mong Anak sa ’mi’y ibinigay",
+      "Na sa ’min ay umibig ng tapat",
+      "Na sa ’min ay umibig ng tapat",
+      "ng tapat"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "TAPAT NA MANGANGARAL (CUT)",
+    "picture": "Tapat na Mangangaral (Cut) - Fil, EN, BP, ES (UNOFFICIAL EN).jpg",
+    "pictureId": "1GvRNCkJ--bDYTf9YDYPOlEn1duntvotM",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

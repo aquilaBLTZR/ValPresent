@@ -1,0 +1,74 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "GOD KNOWS (AWIT NG SAMBAHAYAN DEC 2020) (Adaptation)",
+    "lines": [
+      "Nalalaman ng Ama",
+      "Ga’nong iniibig Kita",
+      "Mula sa walang hangga",
+      "Kahilingan Ko na",
+      "Magkaro’n ng kapatid",
+      "Na Aking ligaya",
+      "Galak ng Aking puso",
+      "Nasa’y ’di nabigo",
+      "Nang tao’y likhain na makasuyo",
+      "Paraisong walang hanggan",
+      "Makakapisan",
+      "Mula sa walang hangga",
+      "Kahilingan Ko na",
+      "Magkaro’n ng kapatid",
+      "Na Aking ligaya",
+      "Galak ng Aking puso",
+      "Nasa’y ’di nabigo",
+      "Nang tao’y likhain na makasuyo",
+      "Paraisong walang hanggan",
+      "Makakapisan",
+      "Paraisong walang hanggan",
+      "Kaligayahan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "GOD KNOWS (AWIT NG SAMBAHAYAN DEC 2020) (Adaptation)",
+    "picture": "Adaptation - God Knows (Awit ng Sambahayan Dec 2020) - Fil, BP.jpg",
+    "pictureId": "1GhAeJ3zL0NN_gRfzpOwYWNB6SyBhNtXa",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

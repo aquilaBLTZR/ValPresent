@@ -27,8 +27,8 @@
  const isCtl=m=>m&&m.id==='vpControlModal';
  const ctl=()=>typeof vpcStatus!=='undefined'&&vpcStatus?vpcStatus:null;
  // which addresses a dialog shows: [label, links key, viewers key]
- function rowsFor(m){if(isCtl(m))return[['FULL','c:full'],['LYRIC','c:lyrics'],['VJ LOOP','c:vj']];if(m.id==='subtitleModal')return[['SUBTITLE','subtitle','subtitle'],['vMIX DATA','json']];
-  if(m.id==='vp20WebModal')return typeof vp20WebKind!=='undefined'&&vp20WebKind==='vjloop'?[['','vjloop','vjloop']]:[['','project','project']];
+ function rowsFor(m){if(isCtl(m))return[['FULL','c:full'],['LYRIC','c:lyrics'],['VJ LOOP','c:vj'],['SCROLLING','c:scroll']];if(m.id==='subtitleModal')return[['SUBTITLE','subtitle','subtitle'],['vMIX DATA','json']];
+  if(m.id==='vp20WebModal')return typeof vp20WebKind!=='undefined'&&vp20WebKind==='scroll'?[['','scroll','scroll']]:typeof vp20WebKind!=='undefined'&&vp20WebKind==='vjloop'?[['','vjloop','vjloop']]:[['','project','project']];
   return[['','overlay','lyrics']]}
  function wire(box){
   const on=box.querySelector('[data-bc-on]');
@@ -62,7 +62,7 @@
   else{stEl.className='ov-state vp-bc-state';stEl.textContent=b.wait==='internet'?'○ Cannot reach Cloudflare. Checking the internet connection…':b.wait==='address'?'○ Waiting for Cloudflare to put the address online… (up to a minute)':'○ Making the link'+(own?' on '+b.own.host:' with Cloudflare')+'…'}
   let lw=box.querySelector('[data-bc-low]'),left=b.low&&b.on&&window.vpLow?vpLow.left():0;lw.checked=!!b.low;lw.parentElement.querySelector('span').textContent=left?'— making small VJ loops… '+left+' left':'— smaller VJ loops (480p), for slow internet';
   let links=box.querySelector('.vp-bc-links'),L=Object.assign({},b.links||{});
-  if(c)for(const r of ['full','lyrics','vj'])L['c:'+r]=b.base&&c.keys&&c.keys[r]?b.base+'/control/'+c.keys[r]:'';
+  if(c)for(const r of ['full','lyrics','vj','scroll'])L['c:'+r]=b.base&&c.keys&&c.keys[r]?b.base+'/control/'+c.keys[r]:'';
   let sig=rows.map(r=>L[r[1]]||'').join('|')+'|'+rows.length;
   if(links.dataset.sig!==sig){links.dataset.sig=sig;links.innerHTML=b.base?rows.map(([label,k])=>'<div class="ov-url-row">'+(label?'<span class="vp-bc-k">'+label+'</span>':'')+
    '<input readonly value="'+esc(L[k])+'" aria-label="'+(label||'Broadcast')+' link"><button class="action" type="button" data-copy="'+esc(L[k])+'">COPY</button></div>').join(''):''}

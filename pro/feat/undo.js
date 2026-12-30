@@ -14,7 +14,7 @@
  const look=()=>{let P=proS();return P.staging?S.style:P.st?proStyle():lyricLookBase()};
  /* the loops' pictures are kept once, not in every step of every song */const TH={},slim=s=>vpSlim([s],TH)[0],fat=s=>vpFat([s],TH)[0];
  function snap(keep){if(!keep)persistSongSettings();let m=new Map();for(const s of S.songs)m.set('song:'+sid(s),part('song:'+sid(s),slim(s),songCmp));m.set('order',part('order',S.songs.map(sid)));/* a project without songs has layers and loops too */if(!song())proDeckStore();m.set('bare',part('bare',song()?null:slim({settings:{comp:S.comp,vjLoops:S.vjLoops}}),v=>v?songCmp(v):'null'));
-  let i=S.inp?{...S.inp,ov:S.inp.ov.map(o=>({...o,id:null,pid:null}))}:null;m.set('inp',part('inp',i,v=>JSON.stringify(v&&{...v,list:v.list.map(x=>x)},strip)));m.set('src',part('src',S.feeds.src.filter(s=>!s.draft)));m.set('au',part('au',S.audio));m.set('look',part('look',look()));m.set('frame',part('frame',S.frame?.tf||null));m.set('scroll',part('scroll',!!S.scrollMode));m.set('shape',part('shape',[S.resolution,S.outStretch===true]));m.set('fx',part('fx',S.myEffects));m.set('my',part('my',S.myPresets));return m}
+  let i=S.inp?{...S.inp,ov:S.inp.ov.map(o=>({...o,id:null,pid:null}))}:null;m.set('inp',part('inp',i,v=>JSON.stringify(v&&{...v,list:v.list.map(x=>x)},strip)));m.set('src',part('src',S.feeds.src.filter(s=>!s.draft)));m.set('au',part('au',S.audio));m.set('look',part('look',look()));m.set('frame',part('frame',S.frame?.tf||null));m.set('scroll',part('scroll',vpScroller.look(S.scroller)));m.set('shape',part('shape',[S.resolution,S.outStretch===true]));m.set('fx',part('fx',S.myEffects));m.set('my',part('my',S.myPresets));return m}
  const differ=(a,b)=>[...new Set([...a.keys(),...b.keys()])].filter(k=>a.get(k)?.c!==b.get(k)?.c);
  /* one value changed again within a moment (a slider, typing): the same step. Its path, or '' */
  function leaf(a,b){let out=[];(function go(x,y,p){if(out.length>2||x===y)return;if(x&&y&&typeof x==='object'&&typeof y==='object'){let k=new Set([...Object.keys(x),...Object.keys(y)]);if(Array.isArray(x)!==Array.isArray(y)||Array.isArray(x)&&x.length!==y.length){out.push('*','*','*');return}for(const q of k)go(x[q],y[q],p+'/'+q);return}out.push(typeof y==='object'||typeof y==='boolean'||typeof x==='object'&&x?'*':p)})(a,b,'');return out.length&&out.length<3&&!out.includes('*')?out.join():''}
@@ -50,7 +50,7 @@
    if(has('look')){let v=JSON.parse(to.get('look').f),P=proS();if(S.proLive){P.st=null;S.style={...DEFAULT_STYLE,...v};applyStyle()}else{P.stBase=JSON.stringify(S.style);P.st=JSON.stringify(v)===P.stBase?null:{...DEFAULT_STYLE,...v};if(proEnter()){try{applyStyle()}finally{proExit()}}}}
    if(has('frame')){S.frame.tf=JSON.parse(to.get('frame').f);if(S.proLive)S.frame.out=cp(S.frame.tf)}
    if(has('shape')){let[r,x]=JSON.parse(to.get('shape').f);S.resolution=cleanRes(r);S.outStretch=x;outputSettingsChanged()}
-   if(has('scroll')&&JSON.parse(to.get('scroll').f)!==!!S.scrollMode)VPK_BY['lyrics.scroll'].set(!S.scrollMode);
+   if(has('scroll'))vpScroller.back(JSON.parse(to.get('scroll').f));
    if(has('my')){S.myPresets=JSON.parse(to.get('my').f);window.vpPresets?.mine()}if(has('au'))window.vpAudio.put(JSON.parse(to.get('au').f));
    if(reopen){if(S.songs.length){S.live=0;restoreSongSettings(S.song)}else{stopVJPlayback();S.vjLoops=[]}}
    if(has('inp'))window.vpInp.put(JSON.parse(to.get('inp').f));

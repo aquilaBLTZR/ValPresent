@@ -1,0 +1,9 @@
+/* 3.0 scrolling lyrics: the picture itself, in the main window's viewport and in electron/scroll.html. DHN Prompter's look and
+   sizes; --u is one pixel of a 1920 wide picture, so every size of screen breaks the lines at the same words. */
+.vpsv{position:relative;overflow:hidden;--u:1px;background:linear-gradient(90deg,#a9c9f3,#fff 24%,#fff 76%,#a9c9f3);color:#000}
+.vpsv-doc{position:absolute;left:0;top:0;width:100%;box-sizing:border-box;padding:calc(40*var(--u)) calc(76*var(--u)) 0;margin:0;font:600 calc(143.8*var(--u))/1.12 Garamond,'EB Garamond','Times New Roman',serif;letter-spacing:calc(1.5*var(--u));text-align:center;text-wrap:balance;overflow-wrap:break-word;will-change:transform}
+.vpsv-doc p{margin:0 0 .42em;padding:0;font:inherit;color:inherit;white-space:pre-line}
+.vpsv-doc span{display:block;color:#000;font:inherit;letter-spacing:inherit}
+.vpsv.multi .vpsv-doc{font-size:calc(94.3*var(--u));line-height:1.02;letter-spacing:calc(1*var(--u))}
+.vpsv.multi .vpsv-doc p{margin-bottom:.9em}
+.vpsv-doc .e{color:#9900ff}.vpsv-doc .p{color:#0000ff}.vpsv-doc .s{font-style:italic;font-weight:400}.vpsv-doc .c{font-size:.8em}

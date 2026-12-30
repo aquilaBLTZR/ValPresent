@@ -82,6 +82,17 @@ Test VJ loops are small MP4 clips recorded inside the app, so no video files are
 | O | Lyrics overlay for OBS / vMix: what the server answers (read-only, this computer only), starts hidden, true transparency (only the lyric is drawn, soft edges partly transparent), connected count, two overlays, main window restart, close warning, VPresenter closed (lyric fades out) and reopened (reconnects by itself), overlay loaded while VPresenter is closed, busy port |
 | E | (in `run.mjs`) a second launch hands over to the running copy |
 
+## Scrolling mode (Pro 1.8, from 3.0)
+
+Three checks that run against a test copy that is already open (its own profile; the songs in it are replaced), about 25 s each:
+
+- `scroll.mjs [folder for pictures]` (`PORT`, `OVERLAY_PORT`, `BT_SAFE=1`): the button and its viewport, DHN Prompter's keys and speeds, multilanguage with every
+  lyric in its place, Sync both ways, the Scrolling Output window, the browser page, changing songs.
+- `scroll-control.mjs`: the Scrolling Control link next to Lyric Control (each keeps to its own), Sync from a phone, and scrolling while the window is minimized.
+- `pro-scroll.mjs`: Pro's own part: the panel and its place, Input mode, when Space is Preview to Output, undo, each project's own settings, a stand-in screen and the stand-in link.
+
+`BT_OFFSCREEN=1` keeps every test window left of all screens and off the taskbar. Use it: a test window that is minimized draws nothing, and checks then fail.
+
 ## Not covered automatically
 
 "Allow other computers" (overlay on another PC) and Wireless Control from a real phone: listening on the network makes

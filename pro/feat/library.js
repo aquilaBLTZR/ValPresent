@@ -16,12 +16,12 @@ function vlibTx(mode,fn){return vlibDb().then(db=>new Promise((ok,no)=>{let tx=d
 const vlibFat=r=>{if(r&&r.thumbs){vpFat(r.songs,r.thumbs);delete r.thumbs}return r},vlibSlim=r=>{let T={};return r&&Array.isArray(r.songs)?{...r,songs:vpSlim(r.songs,T),thumbs:T}:r};
 const vlibGet=id=>vlibTx('readonly',st=>st.get(id)).then(vlibFat),vlibPut=rec=>vlibTx('readwrite',st=>st.put(vlibSlim(rec))),vlibDel=id=>vlibTx('readwrite',st=>st.delete(id)),vlibAll=()=>vlibTx('readonly',st=>st.getAll()).then(l=>{(l||[]).forEach(vlibFat);return l});
 function vlibIds(songs){let set=new Set();(songs||[]).forEach(s=>{(s&&s.settings&&Array.isArray(s.settings.vjLoops)?s.settings.vjLoops:[]).forEach(l=>{if(l&&typeof l.id==='string')set.add(l.id)});try{(JSON.stringify(s&&s.settings&&s.settings.comp||'').match(/"vj-[^"]+"/g)||[]).forEach(x=>set.add(x.slice(1,-1)))}catch(e){}});return set}
-/* Pro 1.2: what a project keeps beside its songs: its inputs, its sources, the place of all layers, scrolling mode. The open one's are S.inp,
-   S.feeds.src, S.frame, S.scrollMode; the others' are x in their record. The saved point and Save / Discard: project.js */
-const vlibX=()=>JSON.parse(JSON.stringify({inp:S.inp||null,src:(S.feeds&&S.feeds.src||[]).filter(s=>!s.draft),frame:S.frame||null,scroll:!!S.scrollMode,au:S.audio||null}));
+/* Pro 1.2: what a project keeps beside its songs: its inputs, its sources, the place of all layers, its scrolling lyrics. The open one's are S.inp,
+   S.feeds.src, S.frame, S.scroller; the others' are x in their record. The saved point and Save / Discard: project.js */
+const vlibX=()=>JSON.parse(JSON.stringify({inp:S.inp||null,src:(S.feeds&&S.feeds.src||[]).filter(s=>!s.draft),frame:S.frame||null,scroll:S.scroller||null,au:S.audio||null}));
 function vlibXIds(x){return new Set((JSON.stringify(x||'').match(/"(?:vj|img)-[^"]+"/g)||[]).map(m=>m.slice(1,-1)))}
 function vlibRecIds(r){let a=vlibIds(r&&r.songs);vlibXIds(r&&r.x).forEach(i=>a.add(i));return a}
-function vlibXSet(x){x=x||{inp:{on:!!S.inp?.on}};window.vpFeeds?.load(x.src||[]);window.vpAudio?.load(x.au);S.frame=x.frame&&typeof x.frame==='object'?x.frame:{tf:null,out:null};if(!!x.scroll!==!!S.scrollMode)try{VPK_BY['lyrics.scroll'].set(!!x.scroll)}catch(e){}}
+function vlibXSet(x){x=x||{inp:{on:!!S.inp?.on}};window.vpFeeds?.load(x.src||[]);window.vpAudio?.load(x.au);S.frame=x.frame&&typeof x.frame==='object'?x.frame:{tf:null,out:null};window.vpScroller?.load(x.scroll)}
 window.vpLibraryUses=id=>{for(const [pid,set] of vlibMedia)if(pid!==S.playlistId&&set.has(id))return true;return false};
 const vlibMeta=id=>(S.playlists||[]).find(p=>p.id===id);
 const vlibNewId=()=>'pl-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);

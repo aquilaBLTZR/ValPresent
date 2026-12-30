@@ -1,10 +1,22 @@
-/* 2.0.19 scrolling mode: the previous line above, the live one in the middle, the next one below (:is(#vpScroll,.pc-vpScroll), scroll.js) */
-:is(#vpScroll,.pc-vpScroll){display:none;position:absolute;inset:0;padding:inherit;box-sizing:border-box;z-index:1;pointer-events:none;opacity:0;transition:opacity var(--vps-f,300ms) ease}
-body.vp-scroll-on :is(#vpScroll,.pc-vpScroll){display:block}:is(#vpScroll,.pc-vpScroll).vis{opacity:1}
-body.vp-scroll-on :is(#outputText,.pc-outputText),body.vp-scroll-on :is(#outputText,.pc-outputText) *{visibility:hidden!important}
-.vps-track{position:relative;width:100%;height:100%}
-.vps-line{position:absolute;left:0;right:0;top:50%;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;transform-origin:center;will-change:transform;transition:transform var(--vps-d,600ms) cubic-bezier(.35,0,.15,1)}
-:is(#vpScroll,.pc-vpScroll) .vps-line>.screen-text{grid-area:1/1;left:0!important;top:0!important;max-height:none!important;overflow:visible!important;will-change:auto;opacity:0;transition:opacity var(--vps-d,600ms) ease}
-:is(#vpScroll,.pc-vpScroll) .vps-line.near>.vps-plain{opacity:.34}:is(#vpScroll,.pc-vpScroll) .vps-line.now>.vps-full{opacity:1}
-:is(#vpScroll,.pc-vpScroll) .vps-line.still,:is(#vpScroll,.pc-vpScroll) .vps-line.still>.screen-text{transition:none!important}
-/* its button is in the middle, between Preview and Output (pro.js, pro.css): the stage keeps its whole height */
+/* Pro 1.8: the scrolling lyrics' panel (scroll.js): its buttons, and under them the 16:9 picture, as large as fits */
+#vpScroller{display:none;flex-direction:column}
+#vpsBar{flex:none;display:flex;flex-wrap:wrap;gap:6px;padding:6px}
+.vps-fit{flex:1;min-height:0;margin:0 6px 6px;display:flex;align-items:center;justify-content:center;container-type:size}
+#vpsView{width:min(100cqw,177.778cqh);aspect-ratio:16/9;outline:1px solid var(--uil);cursor:default;user-select:none}
+#vpsView:focus{outline:2px solid #58a7ff;outline-offset:0}
+#vpsView .vps-none{position:absolute;inset:0;display:none;place-items:center;font:600 12px var(--font);color:#51606f}
+#vpsView.none .vps-none{display:grid}
+/* the reading line */
+.vps-mk{position:absolute;left:0;right:0;height:14px;margin-top:-7px;cursor:ns-resize;touch-action:none;z-index:2}
+.vps-mk:before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:#1e7bf2;opacity:.55}
+.vps-mk:after{content:"";position:absolute;left:0;top:1px;border:6px solid transparent;border-left:9px solid #1e7bf2}
+.vps-mk:hover:before{opacity:1}
+#vpsBar button,#vpsBar .n{width:auto;height:24px;min-height:0;min-width:0;margin:0;padding:0 9px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1px solid var(--uil);border-radius:2px;background:var(--ui3);color:var(--uit);font:700 9.5px/1 var(--font);white-space:nowrap;cursor:pointer}
+#vpsBar button.on{background:#1e6fd6;border-color:#58a7ff;color:#fff}
+#vpsBar button:disabled{opacity:.4;cursor:default}
+#vpsBar button:focus-visible{outline:2px solid #58a7ff;outline-offset:-1px}
+#vpsBar .g{display:flex}#vpsBar .g>*+*{margin-left:-1px}
+#vpsBar .n{min-width:26px;padding:0;background:var(--uiw);font-size:11px;font-variant-numeric:tabular-nums;cursor:default}
+#vpsBar .sq{padding:0;width:28px}
+html[data-theme-light="1"] #vpsBar button:not(.on){background:#fff;border-color:var(--uil);color:var(--uit)}
+html[data-theme-light="1"] #vpsBar button.on{background:var(--lt-fill,#1e6fd6);color:#fff}

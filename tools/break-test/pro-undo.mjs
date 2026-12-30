@@ -28,7 +28,7 @@ await t('audio strip',`vpAudio.add('url',{name:'Radio'})`,`S.audio.l.map(x=>x.na
 await t('master volume',`S.audio.m.v=55;vpAudio.levels();save()`,`S.audio.m.v`);
 await t('output size',`S.resolution=cleanRes({...S.resolution,w:1080,h:1080,mode:'fixed',on:true});S.outStretch=true;outputSettingsChanged()`,`!!S.outStretch`);
 await ev(`window.__songs=S.songs;S.songs=[];S.song=0;save();vpHistory.sync(true)`);console.log('without songs:');await bare();await ev(`S.songs=__songs;restoreSongSettings(0);save();render();vpHistory.sync(true)`);
-await t('scrolling mode',`VPK_BY['lyrics.scroll'].set(!S.scrollMode);save()`,`!!S.scrollMode`);
+await t('scrolling lyrics',`vpScroller.set(true);vpScroller.text(!S.scroller.multi)`,`S.scroller.multi`);await ev(`vpScroller.set(false);1`);
 await t('my preset',`S.myPresets.t.push({id:'my-1',n:'Mine',v:{...S.style}});save()`,`S.myPresets.t.length`);
 await t('all layers place',`S.frame.tf={x:.1,y:0,w:.5,h:.5};save()`,`S.frame.tf`);
 let n0=(await J('vpHistory.state().past')).length;for(let i=0;i<8;i++){await ev(`S.audio.m.v=${20+i};save()`);await sleep(30)}let n1=(await J('vpHistory.state().past')).length;console.log(n1===n0+1?'ok   slider = one step':'FAIL slider '+(n1-n0));

@@ -14,7 +14,7 @@
   `vplCsClean`), and `out` = what Output still shows while an edit waits in Preview. Each engine video sits in `.vpl-box` > `.vpl-pic`, painted by `csPaint`. Engines: `VPL` and `VPL.all`.
 - 1.1 Input mode (`inputs.js`, `window.vpInp`, `S.inp`, for all songs; messages `vp-inputs`, `vp-tbar`): every output draws the inputs in `#vpInputs`. The layers' own stack moves
   into the input that shows it (`moveBefore`, so nothing restarts); a second place at the same time gets a copy engine until the first goes. One own Layers input, the rest virtual (`of`).
-  1.2: the Layers input is "Presentation": layers and lyrics. `#vpPres` (PRES; holds `#vpFxo`, `#vpVis`, `#outputText`, `#vpScroll`) moves with `VPL.root`; in Input mode those
+  1.2: the Layers input is "Presentation": layers and lyrics. `#vpPres` (PRES; holds `#vpFxo`, `#vpVis`, `#outputText`) moves with `VPL.root`; in Input mode those
   are not children of `#outputScreen` (insert next to `#outputText`, never into the screen). Other places show clones (`.pc-outputText` …). Views in the main window
   (settings, monitors: `view()`, `e.__mon`) never take the layers. Transitions `INP_TR`, overlays `INP_OVTR`. A clip or source is in the list once (`clean`, `prfKey`).
   Stinger = an input with `sq`; `seq.js` packs pictures into one file and answers through `VPCLoop`.
@@ -45,6 +45,18 @@
   only when it is at its place (`v.__on`). `airs()`: what comes to Output starts, what leaves it stops after the transition; effect videos (`deco`) always run. The layers do the same with `VPLS` / `vplSpots` (only a window's first picture joins; a clip that is played starts at its first frame).
   Video sound follows `vpInp.where`. Playheads: `.pro-tl` in monitors.js (`vpInp.head`, `seek`; `FOOT` px of both monitors). Tests: `pro-playhead.mjs <folder>`, `pro-playhead-outs.mjs <folder> <recordings>` (`OVERLAY_PORT=7398`).
 - 1.7 `kp` / `rs` on the root input (General settings): goes on while not in Output (`airs` does not stop it; an audio input stays heard) / starts at 0 each time it comes to Output. Project data, with undo. Test: `pro-keep.mjs <folder>`.
+- 1.8 scrolling lyrics, from 3.0 (`scroll.js` / `.css`, `window.vpScroller`, `S.scroller` {on, multi, sync, mk, sp}): the whole song scrolls as in DHN Prompter (its keys, speeds and look), in a panel of its own,
+  `#vpScroller` = `scroll` in dock.js. That panel is there only while the mode is on (`use(id)`, as `inputs` and `mix` with Input mode); its place in the tree is kept, a layout without one gets it above the lyrics.
+  Its keys (`vpScrollKey`) are asked first and only while `#vpsView` has the focus; a press anywhere else takes the focus away, so Space is Preview to Output again.
+  Clock `E` {y, t, pl, dir} in the main window only (a worker ticks it, so it goes on minimized). y = pixels of a 1920 wide page; places travel as {p, f} (paragraph, part of the way to the next one, at the
+  reading line), never as pixels. `scrollview.js` / `.css` draw it, in the panel and in `electron/scroll.html` (written by inject.cjs from `scrollpage.html`: edit that one).
+  Messages `vp-scroll-doc` (the text), `vp-scroll-st` (place, speed) on BroadcastChannel `vpresenter-scroll` and `vpDesktop.web.publish`; pages say `hello` and send `key`.
+  Sync (eclyrics' rule, with their team's OK): the lyric at the reading line (`mk`, 0 to 1 of the height) goes live through `showLyric`; a lyric chosen elsewhere moves the scroll. It never shows hidden lyrics.
+  Multilanguage: `vpMulti(song)` finds the library's multilanguage text (title first, then by its words) and places every lyric in it. Library entries carry `g` (one letter per line: o, e, p, s, c credits,
+  - blank) and `m: 1` (read from the MMTK pictures by text recognition: words can be wrong; `tools/dhn-library/MULTILANGUAGE-TO-CHECK.md`). Made by `tools/dhn-library/multi.cjs`, after `install.cjs`.
+  Project data: `x.scroll` = `S.scroller` (an older project's true / false counts as none); undo steps and unsaved changes are only multi, sync and mk (`vpScroller.look` / `back`).
+  Scrolling Output: `?output=1&scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`); Wireless Control's fourth link (role `scroll`,
+  commands `scroll…`). Tests: `scroll.mjs`, `scroll-control.mjs`, `pro-scroll.mjs`. `BT_OFFSCREEN=1` (second-screen.cjs) keeps test windows left of all screens.
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.
@@ -182,11 +194,7 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `lyrics.auto`): the `showLyric` wrapper shows hidden lyrics when the live line changes; while a line is going out the new one waits
   (`want`). A choice of one line (row, phone, First / Last lyric) goes through `vpPickLyric(i)`, which also shows the live line itself;
   opening a song never shows anything.
-  2.0.19 Scrolling mode (files `scroll.js` / `scroll.css`, after `hidden`): `S.scrollMode` (`#scrollModeButton` in a strip of the stage above the
-  output, command `lyrics.scroll`): previous / live / next line in `#vpScroll`, a layer of its own in every window that shows the lyric except
-  subtitles and VJ Loop Output; `#outputText` runs on behind it, hidden by `visibility` only (its opacity and frames drive the outputs).
-  `window.vpScroll.state()` is sent as `vp-scroll` and in every `sync` (`vpScrollMsg`); its lines are `.screen-text`, so whatever writes to all of
-  those must be followed by `redress` (wrappers on `applyStyle` / `applyLyricPosition`).
+  Scrolling mode: Pro 1.8's, see the top (2.0.19's three lines are gone).
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
@@ -464,9 +472,9 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   over WebRTC (no ICE servers; `WebRtcHideLocalIpsWithMdns` is off so phones get real addresses). Signalling: the phone POSTs
   its offer to `/<key>/rtc` and gets the answer. `control:rtc-stats` reports each connection (tests).
 - `electron/control-server.cjs` + `control.html` — Wireless Control: its own server, only while it is on
-  (`control.json` in the profile: on / off and the three secret link words), default port 7380 (next free;
+  (`control.json` in the profile: on / off and the four secret link words), default port 7380 (next free;
   `--vp-control-port`), listening on the network (`--vp-control-host=127.0.0.1` keeps it on this computer, as tests
-  do). Links `/<key>` (Full / Lyric / VJ Loop Control), one device each (held 2 minutes after it goes away), `/hello`,
+  do). Links `/<key>` (Full / Lyric / VJ Loop / Scrolling Control), one device each (held 2 minutes after it goes away), `/hello`,
   `/events` (state), `/cmd` (checked against the link), `/rtc` (the live preview's WebRTC offer / answer), `/preview` (JPEG
   stream of Project Output, or of the stage: the fallback for a phone without WebRTC),
   `/thumb/<id>`. 2.0.18: `/ask` (questions the main window answers: `onAsk` in main.cjs, `control:ask` / `control:answer`, `vpcAsk` in control.js;

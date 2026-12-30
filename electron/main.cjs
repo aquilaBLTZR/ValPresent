@@ -310,8 +310,8 @@ function closeCost() {
   if (recording) detail.push("The recording stops here; what is recorded so far is kept.");
   if (remotes) detail.push("Wireless Control: " + remotes + " device" + (remotes === 1 ? " is" : "s are") + " connected and will be disconnected.");
   if (converting) detail.push("VPCodec is still converting a video; closing stops it and removes the unfinished file.");
-  if (windowOpen) detail.push("Closing vPresenter also closes its output windows (Project Output, VJ Loop Output, Chroma Output), and the screen will go dark.");
-  if (overlays - watching > 0) detail.push("Browser sources in OBS / vMix (" + (overlays - watching) + " connected: Lyrics, Subtitle, Project or VJ Loop Output) will stop showing.");
+  if (windowOpen) detail.push("Closing vPresenter also closes its output windows (Project Output, VJ Loop Output, Chroma Output, Scrolling Output), and the screen will go dark.");
+  if (overlays - watching > 0) detail.push("Browser sources in OBS / vMix (" + (overlays - watching) + " connected: Lyrics, Subtitle, Project, VJ Loop or Scrolling Output) will stop showing.");
   if (watching) detail.push("Broadcast Link: " + watching + (watching === 1 ? " page is" : " pages are") + " watching over the internet and will stop showing.");
   const message = recording ? "A recording is running." : windowOpen ? "An output window is still open." : overlays ? "A browser source is still connected." : converting ? "VPCodec is still converting." : "Devices are connected through Wireless Control.";
   return { message, detail };
@@ -424,7 +424,7 @@ function createMainWindow() {
             height: 720,
             minWidth: 640,
             minHeight: 360,
-            backgroundColor: isChromaOutput ? "#00ff00" : "#000000",
+            backgroundColor: isChromaOutput ? "#00ff00" : target.searchParams.get("scroll") === "1" ? "#ffffff" : "#000000",
             icon: APP_ICON,
             autoHideMenuBar: true,
             webPreferences: {
@@ -448,7 +448,7 @@ function createMainWindow() {
     // Only Project Output is "the" output window (operator's preview capture, its full screen); not VJ Loop Output.
     try {
       const params = new URL(details.url).searchParams;
-      if (params.get("output") !== "1" || params.get("vj") === "1") return;
+      if (params.get("output") !== "1" || params.get("vj") === "1" || params.get("scroll") === "1") return;
     } catch (error) { return; }
     outputWindow = win;
     win.on("closed", () => { if (outputWindow === win) outputWindow = null; if (controlRtc) controlRtc.update(); });

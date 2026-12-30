@@ -1,0 +1,81 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG BAYANG HINIRANG",
+    "lines": [
+      "Walang hanggang pasasalamatan",
+      "’Pagka’t kami’y Iyong iningatan",
+      "Buong taon ang nagdaan",
+      "Kami ay kinaawaan",
+      "Bayan Mo sa silangan",
+      "Hanggang kalunuran",
+      "Narito’t nagpipisan",
+      "Sa ngalan Mo’y tumatawag",
+      "Nagmula pa sa ibang dako",
+      "Ngayo’y nagsama-sama",
+      "Walang hanggang pasasalamatan",
+      "’Pagka’t kami’y Iyong iningatan",
+      "Buong taon ang nagdaan",
+      "Kami ay kinaawaan",
+      "Pupurihi’t pasasalamatan",
+      "Buong galak naming aawitan",
+      "Hanggang wakas nitong buhay",
+      "Hanggang sa magpakailanman",
+      "Ang bayan Mo dukha man at hinamak",
+      "Iyo ngang kinalugdan",
+      "Walang hanggang pasasalamatan",
+      "’Pagka’t kami’y Iyong iningatan",
+      "Buong taon ang nagdaan",
+      "Kami ay kinaawaan",
+      "Pupurihi’t pasasalamatan",
+      "Buong galak naming aawitan",
+      "Hanggang wakas nitong buhay",
+      "Hanggang sa magpakailanman",
+      "Amen"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "ANG BAYANG HINIRANG",
+    "picture": "Ang Bayang Hinirang - Fil, EN, BP, ES.jpg",
+    "pictureId": "1d9OBYPGseNfLxTg1DLll15jrc-081QAl",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

@@ -79,18 +79,18 @@ let vp20Web=null;
   if(q.start==null||q.end==null)return r;r.data=new Uint8Array(await b.slice(Math.max(0,+q.start),Math.min(b.size,+q.end)).arrayBuffer());return r});
 })();
 let vp20WebModal=null,vp20WebKind='project';
-function vp20WebPaint(){let m=vp20WebModal;if(!m)return;let s=vp20Web||(typeof overlayStatus!=='undefined'?overlayStatus:null),st=m.querySelector('#vp20WebState'),vj=vp20WebKind==='vjloop';
- m.querySelector('.modalhead strong').textContent=(vj?'VJ LOOP OUTPUT':'PROJECT OUTPUT')+' · WEB BROWSER';
- m.querySelector('.vp20-web-what').textContent=vj?'The VJ loops only, without the lyrics.':'The lyrics and the VJ loops, as Project Output shows them.';
+function vp20WebPaint(){let m=vp20WebModal;if(!m)return;let s=vp20Web||(typeof overlayStatus!=='undefined'?overlayStatus:null),st=m.querySelector('#vp20WebState'),vj=vp20WebKind==='vjloop',sc=vp20WebKind==='scroll';
+ m.querySelector('.modalhead strong').textContent=(sc?'SCROLLING OUTPUT':vj?'VJ LOOP OUTPUT':'PROJECT OUTPUT')+' · WEB BROWSER';m.querySelector('.vp20-alpha').hidden=sc;
+ m.querySelector('.vp20-web-what').textContent=sc?'The scrolling lyrics, for another device or a browser source.':vj?'The VJ loops only, without the lyrics.':'The lyrics and the VJ loops, as Project Output shows them.';
  m.querySelectorAll('[data-desktop]').forEach(el=>el.classList.toggle('ov-off',!window.vpDesktop?.web));
  let al=m.querySelector('#vp20WebAlpha');if(al&&typeof vfxAlpha==='function')al.checked=vfxAlpha()[vj?'vjloop':'project'];
  if(!window.vpDesktop?.web){st.className='ov-state bad';st.textContent='Needs the vPresenter desktop app.';return}
  if(!s){st.className='ov-state';st.textContent='Starting…';return}
  if(!s.running){st.className='ov-state bad';st.textContent='Could not start'+(s.error?': '+s.error:'.');return}
- let c=(vj?s.vjloopClients:s.projectClients)||0;st.className='ov-state'+(c?' ok':'');st.textContent=(c?'● Connected: '+c:'○ Not connected')+(s.port!==s.preferredPort?' · port '+s.preferredPort+' was busy, using '+s.port:'');
- let url=(vj?s.vjloop:s.project)||'',u=m.querySelector('#vp20WebUrl');if(u.value!==url){u.value=url;u.nextElementSibling.dataset.copy=url}
- m.querySelector('#vp20WebLan').checked=!!s.lan;let lan=m.querySelector('#vp20WebLanUrls'),net=(vj?s.networkVjloop:s.networkProject)||[],html=s.lan?(net.length?net.map(x=>overlayUrlRow(x)).join(''):'<p>No network connection found on this computer.</p>'):'';if(lan.dataset.html!==html){lan.dataset.html=html;lan.innerHTML=html}}
-window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'?'vjloop':'project';if(!vp20WebModal){
+ let c=(sc?s.scrollClients:vj?s.vjloopClients:s.projectClients)||0;st.className='ov-state'+(c?' ok':'');st.textContent=(c?'● Connected: '+c:'○ Not connected')+(s.port!==s.preferredPort?' · port '+s.preferredPort+' was busy, using '+s.port:'');
+ let url=(sc?s.scroll:vj?s.vjloop:s.project)||'',u=m.querySelector('#vp20WebUrl');if(u.value!==url){u.value=url;u.nextElementSibling.dataset.copy=url}
+ m.querySelector('#vp20WebLan').checked=!!s.lan;let lan=m.querySelector('#vp20WebLanUrls'),net=(sc?s.networkScroll:vj?s.networkVjloop:s.networkProject)||[],html=s.lan?(net.length?net.map(x=>overlayUrlRow(x)).join(''):'<p>No network connection found on this computer.</p>'):'';if(lan.dataset.html!==html){lan.dataset.html=html;lan.innerHTML=html}}
+window.vpOpenWebOutput=function(kind){vp20WebKind=kind==='vjloop'||kind==='scroll'?kind:'project';if(kind==='scroll')window.vpScroller?.set(true);if(!vp20WebModal){
   vp20WebModal=makeModal('vp20WebModal','PROJECT OUTPUT · WEB BROWSER','<div class="ov-state" id="vp20WebState"></div><div data-desktop>'+
    '<p class="vp20-web-what"></p><h4 class="vp-lyr-h">BROWSER SOURCE · 1920 × 1080</h4>'+overlayUrlRow('','vp20WebUrl')+
    /* 2.0.1: Alpha output: see-through where nothing is shown (a chroma keyed clip, no loop), else black */

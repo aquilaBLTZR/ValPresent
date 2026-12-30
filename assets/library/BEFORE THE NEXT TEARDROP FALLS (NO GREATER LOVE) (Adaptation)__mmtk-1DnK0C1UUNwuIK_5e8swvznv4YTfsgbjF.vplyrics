@@ -1,0 +1,80 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "BEFORE THE NEXT TEARDROP FALLS (NO GREATER LOVE) (Adaptation)",
+    "lines": [
+      "That He may give true happiness",
+      "The Lord Jesus offered Himself",
+      "He laid down His life for His love of us all",
+      "For there is no greater love",
+      "Than to die for those you love",
+      "It’s His love, no other love can make us whole",
+      "That He may give true happiness",
+      "The Lord Jesus offered Himself",
+      "He laid down His life for His love of us all",
+      "For there is no greater love",
+      "Than to die for those you love",
+      "It’s His love, no other love can make us whole",
+      "He is there everytime",
+      "We need Him by our side",
+      "To wipe away all the tears from our eyes",
+      "And at times we feel so blue",
+      "And have no one to turn to",
+      "It’s His love, no other love",
+      "Can make it through",
+      "He is there everytime",
+      "We need Him by our side",
+      "To wipe away all the tears from our eyes",
+      "And at times we feel so blue",
+      "And have no one to turn to",
+      "It’s His love, no other love",
+      "Can make it through",
+      "He is there and His pure love",
+      "Can make it through"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "BEFORE THE NEXT TEARDROP FALLS (NO GREATER LOVE) (Adaptation)",
+    "picture": "Adaptation - Before the Next Teardrop Falls (No Greater Love) - EN, BP, ES - NO SPANISH.jpg",
+    "pictureId": "1DnK0C1UUNwuIK_5e8swvznv4YTfsgbjF",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

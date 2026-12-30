@@ -1,0 +1,80 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HILING NAMIN (ORIGINAL)",
+    "lines": [
+      "Sa pagtahak namin dito sa mundo",
+      "Sari-saring pagsubok ay narito",
+      "Sulirani’t balakid, hirap nitong puso",
+      "Nararamdaman ay tila susuko",
+      "May mga ilang kasamang nawala",
+      "Napigilan sa tungkuli’t paggawa",
+      "Pangako ay nilimot, sigla’y naparam na",
+      "Dati ay naglilingkod ng masaya",
+      "Hiling namin Ama, kami ay samahan Mo",
+      "Tulungan Mo itong puso, paging dapatin Mo",
+      "Kami ay patnubayan hanggang sa kawakasan",
+      "Sapitin ang buhay walang hanggan",
+      "Ngayon ang puso nami’y nahahanda",
+      "At maglilingkod na may buong sigla",
+      "Magbabata ng hirap sa tulong Mo Ama",
+      "Upang kamtin ang tunay na ligaya",
+      "Hiling namin Ama, kami ay samahan Mo",
+      "Tulungan Mo itong puso, paging dapatin Mo",
+      "Kami ay patnubayan hanggang sa kawakasan",
+      "Sapitin ang buhay walang hanggan",
+      "Kami’y sumusumpang tanging sa ’Yo, Ama",
+      "Ang awa Mo’t habag ang aming pag-asa",
+      "Hiling namin Ama, kami ay samahan Mo",
+      "Tulungan Mo itong puso, paging dapatin Mo",
+      "Kami ay patnubayan hanggang sa kawakasan",
+      "Sapitin ang buhay walang hanggan",
+      "Kami ay patnubayan hanggang sa kawakasan",
+      "Sapitin ang buhay walang hanggan"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "HILING NAMIN (ORIGINAL)",
+    "picture": "Hiling Namin (Original) - Fil, BP, ES.jpg",
+    "pictureId": "1HizL82Bv_Csy1xW33q5kcvHd7JIkF19Y",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

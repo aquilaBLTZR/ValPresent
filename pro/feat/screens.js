@@ -10,7 +10,7 @@
  /* output page on a screen: no mouse pointer */
  if(typeof isOutputWindow!=='undefined'&&isOutputWindow){if(queryParams.get('screen')==='1')document.documentElement.classList.add('vp-screen-out');return}
  const D=window.vpDesktop;if(!VP141.ui||!D||!D.screens)return;
- const KIND={project:'Project Output',vjloop:'VJ Loop Output'};
+ const KIND={project:'Project Output',vjloop:'VJ Loop Output',scroll:'Scrolling Output'};
  let st=null,noteTimer=0;
  function note(t,ms){let el=$('#toast');if(!el){msg(t);return}el.textContent=t;el.classList.add('show');clearTimeout(noteTimer);noteTimer=setTimeout(()=>el.classList.remove('show'),ms||6000)}
  const differs=d=>!!(st&&d&&!d.primary&&d.hz&&st.primaryHz&&Math.abs(d.hz-st.primaryHz)>1);
@@ -28,7 +28,7 @@
   let r=null;try{r=await D.screens.send(kind,id)}catch(e){r=null}
   if(!r||!r.ok){note((r&&r.why)||'Could not use that screen.',5000);return false}
   /* a new name each time: a window just closed by the desktop app may still hold the old one for a moment */
-  if(!r.moved){let w=window.open(location.pathname+'?output=1'+(kind==='vjloop'?'&vj=1':'')+'&v=zoom100&screen=1',(kind==='vjloop'?'VPresenterVJLoopScreen':'VPresenterProjectScreen')+Date.now(),'popup=yes,width=640,height=360');
+  if(!r.moved){if(kind==='scroll')window.vpScroller?.set(true);let w=window.open(kind==='scroll'?vpScrollPage()+'&screen=1':location.pathname+'?output=1'+(kind==='vjloop'?'&vj=1':'')+'&v=zoom100&screen=1',({vjloop:'VPresenterVJLoopScreen',scroll:'VPresenterScrollScreen'}[kind]||'VPresenterProjectScreen')+Date.now(),'popup=yes,width=640,height=360');
    if(!w){note('Could not open '+KIND[kind]+' on '+r.name+'.',5000);return false}
    setTimeout(publishOutput,250)}
   let d=st&&st.displays.find(x=>x.id===Number(id));
@@ -46,6 +46,7 @@
     run:()=>{if(!(o&&!o.waiting&&o.id===d.id))window.vpScreenSend(kind,d.id)}}});
   if(o&&o.waiting)items.push({label:o.name,hint:'not connected, waiting',on:()=>true,off:()=>true,tip:KIND[kind]+' comes back on '+o.name+' when it is connected again.'});
   if(!items.length)items.push({label:'No screens found',off:()=>true});
+  if(kind==='scroll'){items.push('-',{label:'Off',on:()=>!o,run:()=>window.vpScreenOff(kind)});return items}/* it takes the screen's own shape */
   /* the picture's shape on the screen: kept (black bars) or stretched over the whole screen, for an LED processor that
      scales the whole picture onto the wall (a square wall: Square LED or a custom size in Output Settings) */
   let r=S.resolution||{},fixed=r.preset&&r.preset!=='auto',shape=fixed?r.w+' \u00d7 '+r.h:'16:9, follows the window';

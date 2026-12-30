@@ -1,0 +1,82 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "RAIN (SI HESUS ANG TANGING LIGAYA) (Adaptation)",
+    "lines": [
+      "Kristo Hesus ako ay sumasamo",
+      "Alipin Mong nalulumbay",
+      "Pusong lugmok sa kalungkutan",
+      "Sa salang taglay sa buhay",
+      "Ikaw ang tanging ligaya",
+      "Ng puso kong nalulumbay",
+      "Sa buhay ko’y kalasag Ka",
+      "Pag-asa ng kaluluwa",
+      "Kaya ako’y lumuluhog",
+      "Oh Hesus kong sinta",
+      "Ingatan Mo ako sagipin sa dusa",
+      "At sa wakas nakikiusap sa ’Yo",
+      "Alalahanin Mo ako",
+      "Sa bayan Mo na Paraiso",
+      "Marapatin Mo Hesus ko",
+      "Ikaw ang tanging ligaya",
+      "Ng puso kong nalulumbay",
+      "Sa buhay ko’y kalasag Ka",
+      "Pag-asa ng kaluluwa",
+      "Kaya ako’y lumuluhog",
+      "Oh Hesus kong sinta",
+      "Ingatan Mo ako sagipin sa dusa",
+      "Ikaw ang tanging ligaya",
+      "Ng puso kong nalulumbay",
+      "Sa buhay ko’y kalasag Ka",
+      "Pag-asa ng kaluluwa",
+      "Kaya ako’y lumuluhog",
+      "Oh Hesus kong sinta",
+      "Ingatan Mo ako sagipin sa dusa",
+      "Ingatan Mo ako sagipin sa dusa"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "RAIN (SI HESUS ANG TANGING LIGAYA) (Adaptation)",
+    "picture": "Adaptation - Rain (Si Hesus ang Tanging Ligaya) - Fil, EN, BP, ES.jpg",
+    "pictureId": "1PcwBHA4YlQs5zsGxiYoKAv-FO0eYsAYj",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

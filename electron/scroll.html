@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- Made by pro/feat/inject.cjs from pro/feat/scrollpage.html, scrollview.css and scrollview.js: change those, not this file.
+     The Scrolling Output (3.0): the scrolling lyrics by themselves, for a window or a screen (fed over BroadcastChannel
+     "vpresenter-scroll") and for a browser on any device (/scroll of electron/overlay-server.cjs; Broadcast Link polls). -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>vPresenter · Scrolling Output</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,400&display=swap" media="print" onload="this.media='all'">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}#v{position:fixed!important;inset:0}html.quiet{cursor:none}
+/* 3.0 scrolling lyrics: the picture itself, in the main window's viewport and in electron/scroll.html. DHN Prompter's look and
+   sizes; --u is one pixel of a 1920 wide picture, so every size of screen breaks the lines at the same words. */
+.vpsv{position:relative;overflow:hidden;--u:1px;background:linear-gradient(90deg,#a9c9f3,#fff 24%,#fff 76%,#a9c9f3);color:#000}
+.vpsv-doc{position:absolute;left:0;top:0;width:100%;box-sizing:border-box;padding:calc(40*var(--u)) calc(76*var(--u)) 0;margin:0;font:600 calc(143.8*var(--u))/1.12 Garamond,'EB Garamond','Times New Roman',serif;letter-spacing:calc(1.5*var(--u));text-align:center;text-wrap:balance;overflow-wrap:break-word;will-change:transform}
+.vpsv-doc p{margin:0 0 .42em;padding:0;font:inherit;color:inherit;white-space:pre-line}
+.vpsv-doc span{display:block;color:#000;font:inherit;letter-spacing:inherit}
+.vpsv.multi .vpsv-doc{font-size:calc(94.3*var(--u));line-height:1.02;letter-spacing:calc(1*var(--u))}
+.vpsv.multi .vpsv-doc p{margin-bottom:.9em}
+.vpsv-doc .e{color:#9900ff}.vpsv-doc .p{color:#0000ff}.vpsv-doc .s{font-style:italic;font-weight:400}.vpsv-doc .c{font-size:.8em}
+</style></head><body><div id="v" role="document" aria-label="Scrolling lyrics"></div><script>
+/* ===== 3.0 scrolling lyrics: the picture =====
+   Used by the main window's viewport (scroll.js) and by electron/scroll.html (the Scrolling Output: a window, a screen, a browser).
+   doc = {k, multi, ps:[paragraph: [[language, text], ...]]}. A place in it is {p, f}: paragraph p and the part f of the way to the
+   next one, at the reading line (`mk` of the height). Places travel as {p, f}, never pixels, so a screen of another shape, or one
+   whose font breaks the lines elsewhere, still has the same words at the reading line. y = pixels of a 1920 wide picture.
+   follow({k, p, f, pl, v, mk}): be there, and go on at v a second while pl. Each page runs on its own clock and eases onto the
+   main window's, so the scroll is smooth however late a message comes. */
+function vpScrollView(root){
+ root.classList.add('vpsv');root.innerHTML='<div class="vpsv-doc"></div>';
+ const el=root.firstChild,V={u:1,H:1080,end:0,mk:.5,y:0,doc:null};let P=[],tops=[],st=null,at=0,last=0,raf=0,fresh=true;
+ const clamp=y=>Math.max(0,Math.min(V.max(),y));
+ V.max=()=>V.end+V.H*V.mk;
+ V.top=()=>V.H*V.mk;/* the first words at the top of the picture */
+ V.yOf=(p,f)=>{let n=tops.length;if(!n)return 0;p=Math.max(0,Math.min(n-1,p));return tops[p]+f*((p+1<n?tops[p+1]:V.end)-tops[p])};
+ V.of=y=>{let n=tops.length,i=0;if(!n)return{p:0,f:0};while(i+1<n&&tops[i+1]<=y+.01)i++;return{p:i,f:(y-tops[i])/(((i+1<n?tops[i+1]:V.end)-tops[i])||1)}};
+ const draw=()=>{el.style.transform='translate3d(0,'+((V.H*V.mk-V.y)*V.u).toFixed(2)+'px,0)'};
+ const target=now=>clamp(V.yOf(st.p,st.f)+(st.pl?st.v*(now-at)/1000:0));
+ function measure(){let w=root.clientWidth,h=root.clientHeight;if(!w||!h)return;let a=V.of(V.y),b=V.hold?V.of(V.hold()):null;
+  V.u=w/1920;V.H=h/V.u;root.style.setProperty('--u',V.u.toFixed(5)+'px');tops=P.map(p=>p.offsetTop/V.u);let l=P[P.length-1];V.end=l?(l.offsetTop+l.offsetHeight)/V.u:0;
+  V.y=V.yOf(a.p,a.f);if(b&&V.moved)V.moved(V.yOf(b.p,b.f));draw();run()}
+ V.set=doc=>{V.doc=doc;el.textContent='';P=[];root.classList.toggle('multi',!!(doc&&doc.multi));
+  for(const rows of doc?doc.ps:[]){let p=document.createElement('p');for(const[l,t]of rows){let s=document.createElement('span');s.className=/^[oepsc]$/.test(l)?l:'o';s.lang={e:'en',p:'pt',s:'es'}[l]||'tl';s.textContent=String(t).replace(/-(?=\p{L})/gu,'-\u2060');/* pag-ibig stays on one line */p.append(s)}el.append(p);P.push(p)}
+  tops=[];V.y=0;fresh=true;measure();if(st&&doc&&st.k===doc.k)V.follow(st,at)};
+ V.follow=(m,when)=>{st=m;at=when||performance.now();if(m.mk>0&&m.mk<1)V.mk=m.mk;if(!V.doc||m.k!==V.doc.k)return;if(fresh){fresh=false;V.y=target(performance.now())}run()};
+ function run(){if(!raf&&st&&V.doc&&st.k===V.doc.k){last=performance.now();raf=requestAnimationFrame(frame)}}
+ function frame(){raf=0;if(!st||!V.doc||st.k!==V.doc.k)return;let now=performance.now(),dt=Math.min(1,(now-last)/1000),t=target(now);last=now;
+  V.y=clamp(V.y+(st.pl?st.v*dt:0));V.y+=(t-V.y)*(1-Math.exp(-dt*7));if(Math.abs(t-V.y)<.05)V.y=t;draw();
+  if(st.pl||V.y!==t)raf=requestAnimationFrame(frame)}
+ new ResizeObserver(measure).observe(root);try{document.fonts.addEventListener('loadingdone',measure)}catch(e){}
+ V.measure=measure;return V}
+const V=vpScrollView(document.getElementById('v')),Q=new URLSearchParams(location.search);
+const got=m=>{if(!m)return;if(m.type==='vp-scroll-doc')V.set(m.doc);else if(m.type==='vp-scroll-st')V.follow(m)};
+if(location.protocol==='file:'){const bus=new BroadcastChannel('vpresenter-scroll');bus.onmessage=e=>got(e.data);bus.postMessage({type:'hello'});
+ if(Q.get('screen')==='1')document.documentElement.classList.add('quiet');
+ /* the prompter's keys work in its own window too; F: full screen */
+ addEventListener('keydown',e=>{if(e.metaKey)return;if(e.key.toLowerCase()==='f'&&!e.ctrlKey&&!e.altKey){e.preventDefault();document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});return}
+  if(/^( |[0-9]|Arrow(Up|Down))$/.test(e.key)||/^(Digit|Numpad)\d$/.test(e.code)){e.preventDefault();bus.postMessage({type:'key',key:e.key,code:e.code,altKey:e.altKey,ctrlKey:e.ctrlKey})}});
+}else{const base=(/^(\/[a-z0-9]{20})\/scroll\/?$/.exec(location.pathname)||[])[1]||'';
+ if(base){const id=Math.random().toString(36).slice(2,12)+Date.now().toString(36);let since=0,fails=0;
+  const next=()=>fetch(base+'/poll?ch=scroll&kind=scroll&id='+id+'&since='+since,{cache:'no-store',signal:AbortSignal.timeout?AbortSignal.timeout(35000):undefined}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{fails=0;since=j.seq||0;(j.msgs||[]).forEach(got);next()}).catch(()=>{fails++;setTimeout(next,Math.min(5000,800*fails))});next()}
+ else{const open=()=>{const s=new EventSource('/output/events?kind=scroll');s.onmessage=e=>{try{got(JSON.parse(e.data))}catch(x){}};s.onerror=()=>{if(s.readyState===2){s.close();setTimeout(open,2000)}}};open()}
+ try{navigator.wakeLock?.request('screen').catch(()=>{})}catch(e){}}
+</script></body></html>

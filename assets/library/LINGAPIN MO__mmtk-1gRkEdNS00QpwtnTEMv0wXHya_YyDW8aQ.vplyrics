@@ -1,0 +1,81 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LINGAPIN MO",
+    "lines": [
+      "Sa buhay mayro’ng iba’t ibang dumarating",
+      "May mga pagluha at pagdaramdam",
+      "Suliranin ay sadyang ating makakasalunga",
+      "Subalit kung minsan ay tila nanghihina",
+      "Sa mga pagsubok na dumaratal",
+      "H’wag matakot, dumulog lamang",
+      "sa Dios sa tuwina",
+      "Lingapin Mo, Oh Dios ang sumasamo",
+      "Pahirin ang mga luha ng lingkod Mo",
+      "Oh Dios, Ikaw lamang ang pag-asa ko",
+      "Na S’yang nakikinig sa mga dalangin ko",
+      "Ama’y tulungan Mo ang abang alipin Mo",
+      "At ngayon tayo’y manangan lamang sa Kan’ya",
+      "Magtiwala tayo’y ’di iiwan N’ya",
+      "Manalanging matamo ang buhay na walang hanggan",
+      "Lingapin Mo, Oh Dios ang sumasamo",
+      "Pahirin ang mga luha ng lingkod Mo",
+      "Oh Dios, Ikaw lamang ang pag-asa ko",
+      "Na S’yang nakikinig sa mga dalangin ko",
+      "Ama’y tulungan Mo ang abang alipin Mo",
+      "’Pagka’t ang lahat ng mga ito",
+      "Ay alay lamang at handog sa ’Yo",
+      "Lingapin Mo, Oh Dios ang sumasamo",
+      "Pahirin ang mga luha ng lingkod Mo",
+      "Oh Dios, Ikaw lamang ang pag-asa ko",
+      "Na S’yang nakikinig sa mga dalangin ko",
+      "Ama’y tulungan Mo ang abang alipin Mo",
+      "Ama’y tulungan Mo ang abang alipin Mo",
+      "Alipin Mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "LINGAPIN MO",
+    "picture": "Lingapin Mo - Fil, BP, ES.jpg",
+    "pictureId": "1gRkEdNS00QpwtnTEMv0wXHya_YyDW8aQ",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

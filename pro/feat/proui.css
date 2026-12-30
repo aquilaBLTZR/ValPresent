@@ -6,7 +6,7 @@ body.vp-dock .app{background:var(--uil)}
 body.vp-dock .app>main.main{position:static!important;z-index:auto!important;pointer-events:none;overflow:visible}
 body.vp-dock .app>main.main>section.lower{position:static!important;z-index:auto!important;overflow:visible;transform:none!important;contain:none!important;container-type:normal!important}
 body.vp-dock :is(.app .splitter,#vpFilesSplit){display:none!important}
-body.vp-dock :is(aside.sidebar,aside.settings,.panel.controls,.panel.songlines,#vpPresetsPanel,#vpFiles,#proPv,section.stage,#vpClip,#vpInputsPanel,#proMix){pointer-events:auto;box-sizing:border-box;border:1px solid var(--uil);border-radius:0;background:var(--ui);box-shadow:none}
+body.vp-dock :is(aside.sidebar,aside.settings,.panel.controls,.panel.songlines,#vpPresetsPanel,#vpFiles,#proPv,section.stage,#vpClip,#vpInputsPanel,#proMix,#vpScroller){pointer-events:auto;box-sizing:border-box;border:1px solid var(--uil);border-radius:0;background:var(--ui);box-shadow:none}
 body.vp-dock .dk-tabbed{border-top:0}
 .dk-bar{position:fixed;z-index:4;display:flex;align-items:stretch;overflow:hidden;background:var(--uiw);box-sizing:border-box;border:1px solid var(--uil);border-bottom:0}
 .dk-tab{flex:0 1 auto;min-width:0;padding:0 11px;border:0;border-right:1px solid var(--uil);border-top:2px solid transparent;background:transparent;color:var(--uim);font:700 9px/1 var(--font);letter-spacing:.07em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:grab}
@@ -98,7 +98,7 @@ html[data-theme-light="1"] :is(.cs-head,.inp-win) button{background:var(--ui3);c
 /* ---- 1.2: Input mode as in vMix ---- */
 .dk-bar,.pro-head{user-select:none}
 .pres-box{position:absolute;left:0;top:0;transform-origin:0 0;box-sizing:border-box;display:flex;flex-direction:column;container-type:size;text-align:center;pointer-events:none;z-index:1}
-.pc-vpFxo{position:absolute;inset:0}body.vj-only-output .pres-box :is(.pc-outputText,.pc-vpScroll){display:none}
+.pc-vpFxo{position:absolute;inset:0}body.vj-only-output .pres-box .pc-outputText{display:none}
 body.pres-off #vpGhost{display:none}
 #vpInputsPanel{gap:5px}.inp-cols{display:flex;flex-wrap:wrap;gap:3px;flex:none}
 .inp-panel .inp-cols button{height:20px;min-width:24px;padding:0 6px;gap:5px;border:0;border-bottom:2px solid transparent;background:var(--c,var(--ui3));color:#fff;font-size:9px;opacity:.45}.inp-panel .inp-cols button.used{opacity:.85}.inp-panel .inp-cols button:hover{opacity:1}.inp-panel .inp-cols button.on{opacity:1;border-bottom-color:var(--pro);box-shadow:inset 0 0 0 1px var(--pro)}

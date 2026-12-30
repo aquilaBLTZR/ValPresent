@@ -68,7 +68,7 @@ try {
     got.subtitle.text === w.line && /Arial/.test(got.subtitle.font) &&
     got.project.text === w.line && got.project.loop === w.loop && got.project.ready >= 2 &&
     got.vjloop.vjOnly && got.vjloop.loop === w.loop && got.vjloop.ready >= 2 &&
-    J(s.viewers) === J({ lyrics: 1, subtitle: 1, project: 1, vjloop: 1 }) && st.l >= 1 && st.s >= 1 && st.p >= 1 && st.v >= 1,
+    J(s.viewers) === J({ lyrics: 1, subtitle: 1, project: 1, vjloop: 1, scroll: 0 }) && st.l >= 1 && st.s >= 1 && st.p >= 1 && st.v >= 1,
     J({ want: w, got, viewers: s.viewers, st }));
 } catch (e) { rec('R3', 'The pages over the link', false, String(e && e.message || e)); }
 
@@ -158,8 +158,8 @@ try {
   ctlKeys = JSON.parse(await ev(`JSON.stringify(vpcStatus.keys)`));
   const shown = JSON.parse(await ev(`JSON.stringify([...vpControlModal.querySelectorAll('.vp-bc-links input')].map(i=>i.value))`));
   const place = await ev(`(()=>{let b=vpControlModal.querySelector('.vp-bc'),n=vpControlModal.querySelector('.vpc-note');return !!b&&!!b.offsetParent&&n.nextElementSibling===b})()`);
-  rec('R9', 'Wireless Control: the Broadcast Link option sits under its links (only while it is on) and gives Full / Lyric / VJ Loop Control each an address over the internet',
-    hiddenOff && place && J(shown) === J(['full', 'lyrics', 'vj'].map(r => cbase + '/control/' + ctlKeys[r])),
+  rec('R9', 'Wireless Control: the Broadcast Link option sits under its links (only while it is on) and gives Full / Lyric / VJ Loop / Scrolling Control each an address over the internet',
+    hiddenOff && place && J(shown) === J(['full', 'lyrics', 'vj', 'scroll'].map(r => cbase + '/control/' + ctlKeys[r])),
     J({ hiddenOff, place, shown, keys: ctlKeys }));
 } catch (e) { rec('R9', 'Wireless Control dialog', false, String(e && e.message || e)); }
 

@@ -111,7 +111,9 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   const clients = new Set();
   const subtitleClients = new Set(); // the ones that are Subtitle Output pages (also in clients)
   // 2.0 browser Project Output / VJ Loop Output pages (not in clients: they are not lyric overlays)
-  const webClients = new Map(); // res -> "project" | "vjloop"
+  const webClients = new Map(); // res -> "project" | "vjloop" | "scroll"
+  const lastScroll = new Map(); // 3.0 the scrolling lyrics (messages "vp-scroll-…"): the latest text and place, always kept, only for /scroll pages
+  const scrollPage = path.join(__dirname, "scroll.html");
   const lastWeb = new Map(); // message type -> its latest JSON, for a page that connects later
   const webCount = kind => [...webClients.values()].filter(k => k === kind).length;
 
@@ -120,7 +122,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   let bcControl = null; // Wireless Control's requests over the link: (req, res, "/<control key>/...")
   const bcViewers = new Map(); // page id -> { kind: lyrics | subtitle | project | vjloop, at }
   const bcChan = () => ({ seq: 1, list: [], bytes: 0, waiters: new Set(), syncAt: 0, syncData: "" }); // seq starts at 1: since=0 means a new page
-  const bcChans = { overlay: bcChan(), output: bcChan() };
+  const bcChans = { overlay: bcChan(), output: bcChan(), scroll: bcChan() };
   const bcCount = kind => { let n = 0; for (const v of bcViewers.values()) if (v.kind === kind) n++; return n; };
   const bcOutputs = () => bcCount("project") + bcCount("vjloop");
   const bcLow = () => { try { return !!(bcInfo && bcInfo().low); } catch { return false; } }; // 2.0.20 Low bandwidth
@@ -146,6 +148,9 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       networkProject: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/project`) : [],
       networkVjloop: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/vjloop`) : [],
       // connected pages, Broadcast Link's included (its own counts are in broadcast.viewers)
+      scroll: boundPort ? `http://127.0.0.1:${boundPort}/scroll` : "",
+      networkScroll: boundPort && settings.lan ? lanAddresses().map(ip => `http://${ip}:${boundPort}/scroll`) : [],
+      scrollClients: webCount("scroll") + bcCount("scroll"),
       projectClients: webCount("project") + bcCount("project"),
       vjloopClients: webCount("vjloop") + bcCount("vjloop"),
       lan: settings.lan,
@@ -166,9 +171,9 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     const at = p => base ? base + p : "";
     return {
       ...b,
-      links: { overlay: at("/overlay"), subtitle: at("/subtitle"), project: at("/project"), vjloop: at("/vjloop"),
+      links: { overlay: at("/overlay"), subtitle: at("/subtitle"), project: at("/project"), vjloop: at("/vjloop"), scroll: at("/scroll"),
         json: at("/data/lyrics.json"), xml: at("/data/lyrics.xml"), text: at("/data/lyrics.txt") },
-      viewers: { lyrics: bcCount("lyrics"), subtitle: bcCount("subtitle"), project: bcCount("project"), vjloop: bcCount("vjloop") }
+      viewers: { lyrics: bcCount("lyrics"), subtitle: bcCount("subtitle"), project: bcCount("project"), vjloop: bcCount("vjloop"), scroll: bcCount("scroll") }
     };
   }
   const changed = () => { try { onStatus && onStatus(status()); } catch {} };
@@ -205,6 +210,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       return res.end();
     }
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(url.pathname)) return serveIndex(req, res);
+    if (/^\/scroll\/?$/.test(url.pathname)) return serveIndex(req, res, null, scrollPage);
     if (url.pathname === "/favicon.ico") return serveIcon(req, res);
     if (url.pathname === "/overlay-sw.js") {
       res.writeHead(200, { "Content-Type": "text/javascript; charset=utf-8", "Cache-Control": "no-store" });
@@ -217,8 +223,9 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       req.socket.setTimeout(0);
       res.writeHead(200, { "Content-Type": "text/event-stream; charset=utf-8", "Cache-Control": "no-store", Connection: "keep-alive" });
       res.write("retry: 1000\n\n");
-      for (const data of lastWeb.values()) res.write(`data: ${data}\n\n`);
-      webClients.set(res, url.searchParams.get("kind") === "vjloop" ? "vjloop" : "project");
+      const kind = ["vjloop", "scroll"].includes(url.searchParams.get("kind")) ? url.searchParams.get("kind") : "project";
+      for (const data of (kind === "scroll" ? lastScroll : lastWeb).values()) res.write(`data: ${data}\n\n`);
+      webClients.set(res, kind);
       req.on("close", () => dropClient(res));
       res.on("error", () => dropClient(res));
       changed();
@@ -252,8 +259,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     res.end("Not found");
   }
 
-  function serveIndex(req, res, headers) {
-    fs.readFile(indexFile, (err, html) => {
+  function serveIndex(req, res, headers, file) {
+    fs.readFile(file || indexFile, (err, html) => {
       if (err) { res.writeHead(500); return res.end(); }
       res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", ...(headers || {}) });
       res.end(req.method === "HEAD" ? undefined : html);
@@ -313,7 +320,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     const c = bcChans[name];
     const first = c.list.length ? c.list[0].seq : c.seq + 1;
     if (!since || since > c.seq || since < first - 1) {
-      const state = name === "overlay" ? (lastSync ? [lastSync] : []) : [...lastWeb.values()];
+      const state = name === "overlay" ? (lastSync ? [lastSync] : []) : [...(name === "scroll" ? lastScroll : lastWeb).values()];
       return { reset: true, msgs: state };
     }
     const msgs = [];
@@ -327,8 +334,8 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     res.end(body);
   }
   function bcPoll(req, res, q) {
-    const name = q.get("ch") === "output" ? "output" : "overlay";
-    const kinds = name === "output" ? ["project", "vjloop"] : ["lyrics", "subtitle"];
+    const name = ["output", "scroll"].includes(q.get("ch")) ? q.get("ch") : "overlay";
+    const kinds = name === "scroll" ? ["scroll"] : name === "output" ? ["project", "vjloop"] : ["lyrics", "subtitle"];
     const kind = kinds.includes(q.get("kind")) ? q.get("kind") : kinds[0];
     const id = String(q.get("id") || "").replace(/[^\w-]/g, "").slice(0, 40);
     const since = Math.max(0, Math.floor(Number(q.get("since")) || 0));
@@ -388,6 +395,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     if (rest.startsWith("/control/") && bcControl) return bcControl(req, res, rest.slice(8));
     if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(rest)) return serveIndex(req, res, quiet);
+    if (/^\/scroll\/?$/.test(rest)) return serveIndex(req, res, quiet, scrollPage);
     if (rest === "/poll" && req.method === "GET") return bcPoll(req, res, url.searchParams);
     if (rest === "/output/request") { bcAsk(); res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
     if (rest.startsWith("/media/") && readMedia) return serveMedia(req, res, decodeURIComponent(rest.slice(7)), bcLow());
@@ -525,8 +533,14 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
       if (!message || typeof message !== "object" || typeof message.type !== "string") return;
       let data;
       try { data = JSON.stringify(message); } catch { return; }
+      if (message.type.startsWith("vp-scroll-")) {
+        lastScroll.set(message.type, data);
+        for (const [res, kind] of [...webClients]) if (kind === "scroll") send(res, `data: ${data}\n\n`);
+        if (bcCount("scroll")) bcPush("scroll", data, message.type);
+        return;
+      }
       if (message.type === "sync" || message.type === "vp-layers") lastWeb.set(message.type, data);
-      for (const res of [...webClients.keys()]) send(res, `data: ${data}\n\n`);
+      for (const [res, kind] of [...webClients]) if (kind !== "scroll") send(res, `data: ${data}\n\n`);
       if (bcOutputs()) bcPush("output", data, message.type);
     },
     publish(message) {

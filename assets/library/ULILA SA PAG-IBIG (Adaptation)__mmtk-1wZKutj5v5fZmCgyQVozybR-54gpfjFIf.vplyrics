@@ -1,0 +1,69 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ULILA SA PAG-IBIG (Adaptation)",
+    "lines": [
+      "Sa oras ng pagsikat",
+      "ng araw ng katuwiran",
+      "Ang dilim ay naglalaho",
+      "hanggang sa kalunuran",
+      "Mga alinlangan sa puso’y nananahan",
+      "Pawang naglalaho sa liwanag ng aral",
+      "Mga pagkaligaw tunay katotohanan",
+      "Malaong panahon",
+      "na bumihag sa tanan",
+      "Ngayo’y napalaya ng aral na dalisay",
+      "Kristo Hesus ang sa atin ay umakay",
+      "Mula Pilipinas, bayan ng Dios natatag",
+      "Ngayo’y nakasapit sa ibayo ng dagat",
+      "Binhing kaligtasan",
+      "mararating ang lahat",
+      "Luwalhati sa ’Yo",
+      "Oh Dios naming liyag"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "ULILA SA PAG-IBIG (Adaptation)",
+    "picture": "Adaptation - Ulila sa Pag-ibig - Fil, EN, BP, ES.jpg",
+    "pictureId": "1wZKutj5v5fZmCgyQVozybR-54gpfjFIf",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

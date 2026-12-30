@@ -1,0 +1,79 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "LAKAS AT SANDIGAN",
+    "lines": [
+      "Panginoon, pakinggan Mo",
+      "Itong wagas na pagsamo",
+      "Na sana ay laging samahan Mo",
+      "Tulungan ang aming mga puso",
+      "Ikaw ang S’yang inaasam",
+      "Pag-ibig ay sa ’Yo lamang",
+      "Sampu na ng buhay ilalaan",
+      "Kami’y Iyo magpakailan pa man",
+      "Panginoon, salamat sa Iyo",
+      "Sa paglingap at kabutihan Mo",
+      "Kami’y iniligtas sa siphayo",
+      "Lakas at sandigan ang awa Mo",
+      "Sa paglakad ’Yong samahan",
+      "Ingatan Mo sa paghakbang",
+      "Upang sapitin ang ’Yong tahanan",
+      "Doon sa buhay na walang hanggan",
+      "Panginoon, salamat sa Iyo",
+      "Sa paglingap at kabutihan Mo",
+      "Kami’y iniligtas sa siphayo",
+      "Lakas at sandigan ang awa Mo",
+      "Pangalan Mo’y laging sasambahin",
+      "Ikaw lamang ang S’yang pupurihin",
+      "Panginoon, salamat sa Iyo",
+      "Sa paglingap at kabutihan Mo",
+      "Kami’y iniligtas sa siphayo",
+      "Lakas at sandigan ang awa Mo",
+      "Hindi magmamaliw, wagas na pagsuyo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "LAKAS AT SANDIGAN",
+    "picture": "Lakas at Sandigan - Fil, EN, BP (UNOFFICIAL EN).jpg",
+    "pictureId": "1btdia0S5x2x7gcsMxCta2IF6YwVrtPtf",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

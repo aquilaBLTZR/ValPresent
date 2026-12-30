@@ -14,7 +14,7 @@ const INP={root:null,cur:null,nxt:null,ov:[],last:null,run:null,black:null};
 const INPE={map:new Map(),inp:true,root:null};/* the video that shows a clip here: the main window plays its sound with it (audio.js) */window.vpInpVid=src=>{for(const st of INPE.map.values()){let v=st.vids[0];if(v?.dataset.loopId===src)return v}return null};
 function inpMoveIn(p,e,before=null){try{p.moveBefore(e,before)}catch(x){p.insertBefore(e,before)}}
 /* ---- the lyrics as a part of the Presentation input ---- */
-const PRES={w:null,at:null,copies:new Map(),ids:['vpFxo','vpVis','outputText','vpScroll']};
+const PRES={w:null,at:null,copies:new Map(),ids:['vpFxo','vpVis','outputText']};
 const presParts=()=>PRES.ids.map(i=>document.getElementById(i)).filter(Boolean);
 /* a box laid out as the whole screen, then scaled to the picture it is in */
 function presFit(b,pic){let sc=$('#outputScreen'),c=getComputedStyle(sc),w=sc.clientWidth,h=sc.clientHeight,s=b.style;if(!w||!h)return;s.width=w+'px';s.height=h+'px';s.padding=c.padding;s.alignItems=c.alignItems;s.justifyContent=c.justifyContent;let x=pic?pic.clientWidth/w:1,y=pic?pic.clientHeight/h:1;s.transform=pic&&(Math.abs(x-1)>.002||Math.abs(y-1)>.002)?'scale('+x+','+y+')':''}

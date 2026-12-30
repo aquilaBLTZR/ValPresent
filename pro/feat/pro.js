@@ -63,8 +63,8 @@ function proStyle(){let P=proS();if(P.st&&P.stBase!==JSON.stringify(S.style)){P.
 function proPv(force){let P=proS();if(!P.bus)return;if(force)P.sent={};if(P.due)return;P.due=true;queueMicrotask(()=>{P.due=false;try{if(P.staging)return;
   let put=(k,m)=>{let j=JSON.stringify(m);if(P.sent[k]!==j){P.sent[k]=j;P.bus.postMessage(m)}},s=song(),i=pendingLyric===null?S.live:pendingLyric;
   put('settings',{type:'settings',resolution:S.resolution,vjSize:S.vjSize,stretch:S.outStretch===true});
-  let look=proStyle(),scroll=window.vpScroll?vpScroll.state(P.st):{on:0};if(scroll.on)scroll={...scroll,v:1};
-  put('sync',{type:'sync',...lyricLookFontsMsg(),scroll,text:s?formatOutputLyric(s.lines[i]||''):'',style:{...look},visible:true,loopId:null,loops:[],transition:S.transition,durations:S.vjDurations.slice(),durationIndex:S.durationIndex});
+  let look=proStyle();
+  put('sync',{type:'sync',...lyricLookFontsMsg(),text:s?formatOutputLyric(s.lines[i]||''):'',style:{...look},visible:true,loopId:null,loops:[],transition:S.transition,durations:S.vjDurations.slice(),durationIndex:S.durationIndex});
   put('layers',proPvLayers());if(window.vpInp)put('inputs',vpInp.payload(true));proMark();window.proBoxPaint&&proBoxPaint()}catch(e){console.error(e)}})}
 function proDirty(){let P=proS(),st=P.st&&JSON.stringify(P.st)!==JSON.stringify(S.style),out=false;try{let a=vplPayload(),b=proPvLayers();out=JSON.stringify([a.layers.map(l=>[l.liveId,l.fx,l.cs]),a.frame])!==JSON.stringify([b.layers.map(l=>[l.liveId,l.fx,l.cs]),b.frame])}catch(e){}return !!st||out}
 /* the transition from Preview to Output in Layer mode: S.pvTr {t, ms: {FADE, FTB}}, apart from the VJ loops' own (S.transition). In Input mode: inputs.js */

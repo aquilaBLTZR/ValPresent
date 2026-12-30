@@ -1,0 +1,81 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IF WE HOLD ON TOGETHER (MAGSAMA-SAMA TAYO) (Adaptation)",
+    "lines": [
+      "H’wag bibitaw sa Kanyang aral",
+      "’Pagka’t ito ang iyong buhay",
+      "Kalimutan ang kalayawan",
+      "Lumakad sa kat’wiran",
+      "Magtiis hanggang kawakasan",
+      "Upang mangagtagumpay",
+      "Magsama-sama tayo",
+      "Tumiwalang buong puso",
+      "Nang tamuhin ang pangako",
+      "Pangarap mo, pangarap ko",
+      "Nagagalak ang aming puso",
+      "Pagka’t nakilala ang Ama",
+      "Siya sa atin kumakandili",
+      "Karamay sa tuwina",
+      "H’wag matakot at h’wag mangamba",
+      "Tumiwala sa Kanya",
+      "Magsama-sama tayo",
+      "Tumiwalang buong puso",
+      "Nang tamuhin ang pangako",
+      "Pangarap mo, pangarap ko",
+      "Sa buhay na walang hangga,",
+      "Tayo’y liligaya",
+      "Wala na ang pangamba",
+      "mga pagdurusa",
+      "Magsama-sama tayo",
+      "Tumiwalang buong puso",
+      "Nang tamuhin ang pangako",
+      "Ni Kristong kasuyo",
+      "Na mahal mo, na mahal ko..."
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "IF WE HOLD ON TOGETHER (MAGSAMA-SAMA TAYO) (Adaptation)",
+    "picture": "Adaptation - If We Hold On Together (Magsama-sama Tayo) - Fil, EN, BP (UNOFFICIAL EN).jpg",
+    "pictureId": "1s9K1GRaR3UfEo6lCsw0p-BRpkY1oqey9",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}
