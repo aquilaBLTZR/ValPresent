@@ -1,0 +1,82 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "PAKIUSAP",
+    "lines": [
+      "Kami noon ay nabuyo sa kalayawan",
+      "Sa awa Mo’y tinawag mula sa kadiliman",
+      "Mga gawang masasama’y aming tinalikuran",
+      "Upang ang ’Yong kautusa’y sundin kailan pa man",
+      "Pagpupuri’t pasasalamat",
+      "Sa Iyo, Panginoon ang tanging maiaalay",
+      "Sinasamba ang ’Yong banal na ngalan",
+      "Salamat sa Iyong kagandahang-loob",
+      "Maging sa ’di na namin alam",
+      "Lakip nito Panginoon ang aming karaingan",
+      "Patawarin Mo sa salang aming nagagawa",
+      "Sa kabila ng tiisin, hirap at kalungkutan",
+      "Bigyan Mo ng kakayahang kami ay tumibay",
+      "Pagpupuri’t pasasalamat",
+      "Sa Iyo, Panginoon ang tanging maiaalay",
+      "Sinasamba ang ’Yong banal na ngalan",
+      "Salamat sa Iyong kagandahang-loob",
+      "Maging sa ’di na namin alam",
+      "Nawa’y magampanan namin ang tungkulin",
+      "Manatili sa banal na gawain",
+      "Katapus-tapusan ng lahat ng ito",
+      "Kami’y mga walang kabuluhang alipin",
+      "Pagpupuri’t pasasalamat",
+      "Sa Iyo, Panginoon ang tanging maiaalay",
+      "Sinasamba ang ’Yong banal na ngalan",
+      "Salamat sa Iyong kagandahang-loob",
+      "Maging sa ’di na namin alam",
+      "Sapagka’t Iyo ang kaharian,",
+      "kapangyariha’t kaluwalhatian",
+      "Magpakailanman"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "PAKIUSAP",
+    "picture": "Pakiusap - Fil, EN, BP, ES.jpg",
+    "pictureId": "1Trr9qi5vzOXtlovg1UJjywAwrUc5gCXo",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

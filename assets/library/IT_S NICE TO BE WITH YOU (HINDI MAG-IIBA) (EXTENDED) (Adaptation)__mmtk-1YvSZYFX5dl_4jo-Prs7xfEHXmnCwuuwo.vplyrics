@@ -1,0 +1,78 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "IT’S NICE TO BE WITH YOU (HINDI MAG-IIBA) (EXTENDED) (Adaptation)",
+    "lines": [
+      "Hindi mag-iiba",
+      "Mananatiling",
+      "Hamak na lingkod Niya",
+      "Hindi mag-iiba",
+      "Hindi mag-iiba",
+      "Ako’y katulong",
+      "Kawal sa Iglesia",
+      "Hindi mag-iiba",
+      "Pakiusap ko sa ’Yo Amang Banal",
+      "Ay tulungan Mo",
+      "Ang aking kahinaan",
+      "At ako’y Iyong-iyo lamang kailanman",
+      "Ako’y...",
+      "Hindi mag-iiba",
+      "Mananatiling",
+      "Hamak na lingkod Niya",
+      "Hindi mag-iiba",
+      "Pakiusap ko sa ’Yo Amang Banal",
+      "Ay tulungan Mo",
+      "Ang aking kahinaan",
+      "At ako’y Iyong-iyo lamang kailanman",
+      "Ako’y...",
+      "Hindi mag-iiba",
+      "Ako’y katulong",
+      "Kawal sa Iglesia",
+      "Hindi mag-iiba"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "IT’S NICE TO BE WITH YOU (HINDI MAG-IIBA) (EXTENDED) (Adaptation)",
+    "picture": "Adaptation - It_s Nice to be With You (Hindi Mag-iiba) (Extended Version) - Fil, EN, BP.jpg",
+    "pictureId": "1YvSZYFX5dl_4jo-Prs7xfEHXmnCwuuwo",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

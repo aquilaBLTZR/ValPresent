@@ -961,3 +961,17 @@ The test runner now always uses its own throw-away profile (`tools/break-test/.p
 
 - Released without test runs, as asked: the code was parsed, and `vpWebm`'s file checked with ffprobe (VP9 frames, length, seeking). To test: a page over
   the link with the option on (MP4 and .vpc), the wait for a copy, turning it off, LAYERS, the CPU while copies are made.
+
+## 3.0.0-beta.1 (Scrolling mode as in DHN Prompter, Sync, Multilanguage, Scrolling Output, Scrolling Control)
+
+- `scroll.mjs`: all passed (the button and its viewport, DHN Prompter's keys and speeds, multilanguage with all 32 lyrics of LAHAT NG BAGAY in their places, Sync
+  both ways one lyric at a time, the output window, the browser page, another song, off).
+- `scroll-control.mjs`: all passed (its own link beside Lyric Control, each kept to its own; Sync from a phone; the scroll and the lyrics go on while minimized).
+- By hand in a test copy: the scroll over a stand-in Broadcast Link, on a stand-in screen, the reading line dragged, LAYERS, a square output, light mode.
+- R: 12 passed. It found that Scrolling Control had no address over the link: fixed. Y: 22 passed. M: 21 of 22 (M19 failed after batch R left its folder; it
+  passed when M ran first), with the update from beta 1 to beta 2. K: 37 of 38: K36 (the phone's preview at 30 pictures a second) got 12 on a busy computer.
+- Multilanguage texts read from the MMTK pictures, against the library's own text where it has the same words: original 98.3%, English 97.5%, Portuguese 99.4%,
+  Spanish 99.5% of the words right. Not read by a person yet: `tools/dhn-library/MULTILANGUAGE-TO-CHECK.md`.
+- A test window that is minimized draws nothing, and checks fail: use `BT_OFFSCREEN=1`.
+- O: 12 passed when run alone, as on 2.0.21. Twice before, on a busy computer, it failed at O2, O8 and O11 (the closed app let its port go too late).
+- Not run: the other batches, a real Cloudflare tunnel, a real second screen, a real phone.

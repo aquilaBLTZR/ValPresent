@@ -1,0 +1,69 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SA ARAW NA ITO",
+    "lines": [
+      "Sa araw na ito pag-iisahin tayo",
+      "Ikaw ay magiging asawa ko",
+      "Alam kong kalooban ng Dios ang araw na ito",
+      "Upang ikaw ay tanggapin ko",
+      "Ang pag-ibig ko ay laan para sa iyo",
+      "magpakailan-kailanman",
+      "Ang pangako sa ’yo sa harap ng Panginoon",
+      "Ikaw ay pakaiibigin ko",
+      "At ang tanging hiling sa Dios sana ay dinggin",
+      "Samahan ang sambahayan natin",
+      "Ang pag-ibig ko ay laan para sa iyo",
+      "magpakailanman, habang buhay",
+      "Sa araw na ito pag-iisahin tayo",
+      "Ikaw ay magiging asawa ko",
+      "Ang pangako sa ’yo sa harap ng Panginoon",
+      "Ikaw ay pakaiibigin ko",
+      "Mahal ko"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "SA ARAW NA ITO",
+    "picture": "Sa Araw na Ito - Fil, ES.jpg",
+    "pictureId": "1OdQG9G3UtpkH4iFXvfZ3eTf69gKR2p5j",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,72 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ONCE THERE WAS A LOVE (Adaptation)",
+    "lines": [
+      "Kung nag-iisa, aking naaalala",
+      "Ang aking bukas, oh Dios na Ama",
+      "Ingatan sana",
+      "Ako’y marupok, walang maaasahan",
+      "Paki-usap ko ay tulungan Mo",
+      "Sa kalungkutan",
+      "Ang hinanakit ng puso ko",
+      "Lunasan Mo oh Hesus ko",
+      "Magtitiis habang buhay",
+      "Sa piling Mo",
+      "Pagkatao ko’y iniaalay ko sa ’Yo",
+      "Papanaw ako, ’di magbabago",
+      "Ako’y Iyong-iyo",
+      "Ang hinanakit ng puso ko",
+      "Lunasan Mo oh Hesus ko",
+      "Magtitiis habang buhay",
+      "Sa piling Mo",
+      "Pagkatao ko’y iniaalay ko sa ’Yo",
+      "Papanaw ako, ’di magbabago",
+      "Ako’y Iyong-iyo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "ONCE THERE WAS A LOVE (Adaptation)",
+    "picture": "Adaptation - Once There Was a Love - Fil, BP, ES.jpg",
+    "pictureId": "1uUL81Hl1ZE-slspHhK4LiBvab42Cb92E",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,51 @@
+/* ===== 2.0 MIDI SHORTCUTS dialog (midi.js) ===== */
+#vpMidiModal .modal{width:min(760px,calc(100vw - 28px));max-height:calc(100vh - 40px);display:flex;flex-direction:column}
+#vpMidiModal .vpmi-body{display:flex;flex-direction:column;min-height:0;flex:1}
+.vpmi-lead{margin:4px 0 10px;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.vpmi-devs{display:grid;gap:6px}
+.vpmi-dev{display:grid;grid-template-columns:auto auto 1fr auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;padding:9px 10px;border:1px solid var(--line);border-radius:8px;transition:border-color .15s,background .15s}
+.vpmi-dev .vpmi-dot{grid-row:1/3}
+.vpmi-dev b{font-size:13px}
+.vpmi-dev span{font-size:11px;color:var(--muted)}
+.vpmi-dev em{grid-column:2/4;grid-row:2;font-style:normal;font-size:11.5px;color:var(--muted);font-family:ui-monospace,Consolas,monospace;min-height:15px}
+.vpmi-dev button{grid-column:4;grid-row:1/3}
+.vpmi-dev.cur{border-color:rgba(88,167,255,.45)}
+.vpmi-dev.hit{border-color:#34d27b;background:rgba(52,210,123,.08)}
+.vpmi-dot{width:9px;height:9px;border-radius:50%;background:#59606c;flex:none}
+.vpmi-dev.hit .vpmi-dot,.vpmi-dot.on{background:#34d27b}
+.vpmi-none,.vpmi-note{font-size:12px;color:var(--muted);line-height:1.45;margin:10px 2px 0}
+.vpmi-head{display:flex;align-items:center;gap:8px;padding:2px 0 10px}
+.vpmi-head b{font-size:13px}
+.vpmi-head span{font-size:11.5px;color:var(--muted)}
+.vpmi-head .vpmi-last{margin-left:auto;font-style:normal;font-size:11.5px;color:var(--muted);font-family:ui-monospace,Consolas,monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.vpmi-head button{margin-left:8px;flex:none}
+.vpmi-tools{display:flex;gap:6px;margin-bottom:8px}
+.vpmi-tools select,.vpmi-tools input{background:var(--well,rgba(0,0,0,.2));color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px;font:inherit;font-size:12px;min-width:0}
+.vpmi-tools select{flex:1.2}.vpmi-tools input{flex:1}
+.vpmi-list{overflow:auto;min-height:120px;max-height:52vh;border:1px solid var(--line);border-radius:8px}
+.vpmi-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,auto) auto auto auto;gap:6px;align-items:center;padding:5px 8px;border-bottom:1px solid var(--line);transition:background .15s}
+.vpmi-row:last-child{border-bottom:0}
+.vpmi-row:not(:has(.vpmi-kind)){grid-template-columns:minmax(0,1fr) minmax(120px,auto) auto auto}
+.vpmi-label{font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vpmi-label small{margin-left:6px;font-size:9.5px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.vpmi-chip{font-size:11.5px;font-family:ui-monospace,Consolas,monospace;color:var(--muted);text-align:right;white-space:nowrap}
+.vpmi-row.set .vpmi-chip{color:#58a7ff}
+.vpmi-row.learn{background:rgba(233,185,73,.1)}.vpmi-row.learn .vpmi-chip{color:#e9b949}
+.vpmi-row.hit{background:rgba(52,210,123,.14)}
+.vpmi-kind{background:var(--well,rgba(0,0,0,.2));color:inherit;border:1px solid var(--line);border-radius:5px;padding:3px 4px;font:inherit;font-size:11px}
+.vpmi-row .action{font-size:10px;padding:4px 9px}
+.vpmi-row .vpmi-x{padding:4px 7px}
+.vpmi-row .action:disabled{opacity:.35}
+html[data-theme-light="1"] .vpmi-row.set .vpmi-chip{color:var(--lt-acc-text)}
+.vpmi-head .vpmi-mapbtn{display:inline-flex;align-items:center;gap:6px}
+
+/* 2.0.1: Program Change plays columns / loops */
+/* 2.0.4: Hold (on while pressed) stands out in the list, and how to set it up is said under it */
+.vpmi-kind.hold{border-color:#58a7ff;color:#58a7ff;font-weight:700}
+.vpmi-note.vpmi-hold{margin-top:8px;padding:7px 10px;border-left:3px solid #58a7ff;background:rgba(88,167,255,.08);border-radius:0 6px 6px 0;color:inherit}
+.vpmi-note.vpmi-hold b{color:#58a7ff}
+html[data-theme-light="1"] .vpmi-kind.hold{border-color:var(--lt-fill);color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vpmi-note.vpmi-hold{border-left-color:var(--lt-fill);background:rgba(24,96,191,.07)}
+html[data-theme-light="1"] .vpmi-note.vpmi-hold b{color:var(--lt-acc-text)}
+.vpmi-pc{display:flex;align-items:center;gap:6px;margin:6px 0 0;font-size:11px;color:var(--muted,#9aabbd);cursor:pointer}
+.vpmi-pc input{margin:0}

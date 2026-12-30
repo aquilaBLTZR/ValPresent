@@ -1,0 +1,38 @@
+/* 2.0 updates: the title-bar pill (downloading / ready) and the update window */
+.vpu-pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:7px;align-self:center;height:24px;margin:0 8px 0 4px;padding:0 12px;border-radius:999px;border:1px solid rgba(61,220,132,.55);background:rgba(61,220,132,.12);color:var(--text,#e6e9ee);font:600 11px/1 inherit;letter-spacing:.02em;white-space:nowrap;cursor:pointer;-webkit-app-region:no-drag;flex:none}
+.vpu-pill[hidden]{display:none}
+.vpu-pill:hover{border-color:#3ddc84;background:rgba(61,220,132,.2)}
+.vpu-pill .vpu-dot{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 3px rgba(61,220,132,.22);flex:none}
+.vpu-pill .vpu-bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:#ffb23d;transition:width .3s}
+.vpu-pill.dl{border-color:rgba(255,178,61,.45);background:rgba(255,178,61,.08);color:var(--muted,#8d96a5)}
+.vpu-pill.dl:hover{color:var(--text,#e6e9ee)}
+.vpu-pill.dl .vpu-dot{background:#ffb23d;box-shadow:none}
+.vpu-pill.ready .vpu-bar{display:none}
+#vpmUpdates .modal{width:min(520px,calc(100vw - 28px));overflow-x:hidden}
+#vpmUpdates .vpm-info{max-width:none}
+.vpu-head>div{min-width:0}
+.vpu-head{display:flex;align-items:center;gap:14px;margin:4px 0 12px}
+.vpu-head img{width:48px;height:48px;border-radius:11px;flex:none}
+.vpu-head b{font-size:16px;overflow-wrap:anywhere}
+.vpu-head p{margin:3px 0 0}
+.vpu-prog{height:6px;border-radius:3px;background:rgba(127,127,127,.2);overflow:hidden;margin:0 0 12px}
+.vpu-prog[hidden],.vpu-notes-wrap[hidden]{display:none}
+.vpu-prog i{display:block;height:100%;width:0;background:#ffb23d;transition:width .3s}
+.vpu-notes-h{font-weight:700;font-size:10.5px;letter-spacing:.1em;color:#3ddc84;margin:0 0 6px}
+.vpu-notes{white-space:pre-line;font-size:12.5px;line-height:1.55;background:rgba(127,127,127,.1);border:1px solid var(--line,#2a3039);border-radius:8px;padding:10px 12px;max-height:240px;overflow:auto;user-select:text}
+.vpu-err{font:500 11px Consolas,monospace;opacity:.7;word-break:break-word;margin-top:8px}
+.vpu-err:empty{display:none}
+.vpu .vpm-btns{align-items:center}
+.vpu .vpu-fine{flex:1;font-size:11.5px}
+.vpu-act{background:#3ddc84;border-color:#3ddc84;color:#06170d;font-weight:800}
+.vpu-act[hidden]{display:none}
+/* 2.0.3: "Update automatically" and the three choices of a version waiting for DOWNLOAD NOW */
+.vpu-auto{display:flex;align-items:flex-start;gap:10px;margin:14px 0 2px;padding:12px 0 0;border-top:1px solid var(--line,#2a3039);cursor:pointer;user-select:none}
+.vpu-auto[hidden]{display:none}
+.vpu-auto input{width:15px;height:15px;margin:1px 0 0;flex:none;accent-color:#58a7ff;cursor:pointer}
+.vpu-auto b{display:block;font-size:12.5px}
+.vpu-auto small{display:block;margin-top:3px;font-size:11.5px;line-height:1.4}
+.vpu .vpm-btns button[hidden]{display:none!important}
+.vpu .vpm-btns{flex-wrap:wrap;row-gap:8px}
+html[data-theme-light="1"] #vpmUpdates .vpu-act{background:var(--lt-fill-on,#0b3975)!important;border-color:var(--lt-fill-on,#0b3975)!important;color:#fff!important}
+html[data-theme-light="1"] .vpu-notes-h{color:#1f8a57}

@@ -1,0 +1,76 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "THIS IS MY SONG (AWIT NG SAMBAHAYAN JAN 2021) (Adaptation)",
+    "lines": [
+      "Sa puso’y kay gaan",
+      "Nitong pakiramdam",
+      "Nawala ang bigat",
+      "Madlang kasalanan",
+      "Kaluluwang pagal",
+      "Bagabag ng buhay",
+      "Pinaginhawa Mo",
+      "Oh Hesus na hirang",
+      "Ngayon kami’y malaya na",
+      "Laging maligaya",
+      "May hirap mang binabaka",
+      "Puso ay masaya",
+      "Awit na ito",
+      "Alay sa ’Yo, harana ng puso",
+      "Hindi magbabago",
+      "Sa tulong Mo, Hesus ko",
+      "Pangarap ng aming puso",
+      "Pag-asang ’di maglalaho",
+      "Hesus, tanggapin Mo",
+      "Alay sa ’Yo ang awit na ito",
+      "Pangarap ng aming puso",
+      "Pag-asang ’di maglalaho",
+      "Hesus, tanggapin Mo",
+      "Alay sa ’Yo ang awit na ito"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "THIS IS MY SONG (AWIT NG SAMBAHAYAN JAN 2021) (Adaptation)",
+    "picture": "Adaptation - This Is My Song (Awit ng Sambahayan Jan 2021) - Fil, EN, BP.jpg",
+    "pictureId": "1DB-0NqWi8RVqrF3Yrvilv6p8Lke-mjKL",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

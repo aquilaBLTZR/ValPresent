@@ -46,19 +46,21 @@ const PORT_TRIES = 10;
 const GRACE_MS = 2 * 60 * 1000;
 const POLL_WAIT = 20000;
 const POLL_SEEN = 30000; // a page over the link that asked in the last 30 s counts as connected
-const ROLES = ["full", "lyrics", "vj"];
-const ROLE_NAME = { full: "Full Control", lyrics: "Lyric Control", vj: "VJ Loop Control" };
+const ROLES = ["full", "lyrics", "vj", "scroll"];
+const ROLE_NAME = { full: "Full Control", lyrics: "Lyric Control", vj: "VJ Loop Control", scroll: "Scrolling Control" };
 const COMMON = ["song", "playlist"];
 const LYRICS = ["lyric", "next", "prev", "show", "hide"];
 const VJ = ["loop", "vjstop", "vjnext", "vjprev", "cell", "column", "clearlayer"];
+const SCROLL = ["scrollon", "scrollplay", "scrollspeed", "scrollmove", "scrolltop", "scrollto", "scrollmulti", "scrollsync"]; // 3.0 the scrolling lyrics
 const ALLOWED = {
-  full: new Set([...COMMON, ...LYRICS, ...VJ]),
+  scroll: new Set([...COMMON, ...SCROLL]),
+  full: new Set([...COMMON, ...LYRICS, ...VJ, ...SCROLL]),
   lyrics: new Set([...COMMON, ...LYRICS]),
   vj: new Set([...COMMON, ...VJ])
 };
 const SONGS = ["library", "librarysong", "songadd", "songdelete"];
 const PRESETS = ["presets", "preset"];
-const ASKS = { full: new Set([...SONGS, ...PRESETS]), lyrics: new Set([...SONGS, ...PRESETS]), vj: new Set(SONGS) };
+const ASKS = { full: new Set([...SONGS, ...PRESETS]), lyrics: new Set([...SONGS, ...PRESETS]), vj: new Set(SONGS), scroll: new Set(SONGS) };
 const SENDS_LOOPS = new Set(["full", "vj"]);
 const newKey = () => {
   // 10 letters and digits (no look-alikes), easy to type on a phone

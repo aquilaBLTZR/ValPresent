@@ -1,9 +1,31 @@
 # VPresenter
 
+## vPresenter 3.0 (branch `vpresenter-3.0`; everything below about 2.0 still holds unless said here)
+- Feature files are in `feat` (committed, unlike 2.0's `.dev/feat`); splice with `node feat/inject.cjs`. Never run 2.0's or Pro's inject here.
+- The beta is its own app beside 2.0: package name `vpresenter-3-beta` (profile `%APPDATA%\vpresenter-3-beta`), folder `C:\Users\<name>\vPresenter 3.0 Beta`,
+  `electron/bring-library.cjs` offers to copy 2.0's library once, its own update feed (`build.publish`: the release `v3-beta-update`, filled by the workflow).
+  Its releases stay `make_latest: false` and `prerelease: true`: the repository's latest release is what installed 2.0 copies update from. For the final 3.0, which
+  updates 2.0 in place: back to 2.0's `name`, `appId`, `publish`, artifact name, `vpHomeDir`, `APP_ID`, `findOlderVPresenter()` and `make_latest: true`; without bring-library.
+- Scrolling mode (`scroll.js`, `scroll.css`; `window.vpScroller`; `S.scroller` {on, multi, sync, mk, sp}): a second viewport (`#vpScroller` > `#vpsView`) in the stage's right
+  half that scrolls the whole song as DHN Prompter does (its keys, `vpScrollKey`, only while the viewport has the focus; its speeds and look). The lyrics' output is untouched.
+  Clock `E` {y, t, pl, dir} in the main window only (a worker ticks it while it plays, so it goes on minimized). y = pixels of a 1920 wide page; places travel as {p, f}
+  (paragraph, part of the way to the next one, at the reading line), never as pixels, so any screen shape and font shows the same words. `scrollview.js` / `.css` draw it, in the
+  viewport and in `electron/scroll.html` (written by inject.cjs from `scrollpage.html`: edit that one).
+  Messages `vp-scroll-doc` (the text), `vp-scroll-st` (place, speed) on BroadcastChannel `vpresenter-scroll` and `vpDesktop.web.publish`; pages say `hello` and send `key`.
+- Sync (eclyrics' rule, with their team's OK): `lyricAt` the reading line (`mk`, 0 to 1 of the height) goes live through `showLyric`; a lyric chosen elsewhere moves the scroll (`toLyric`).
+  Turned on while it stands, it goes to the live lyric first, so the output does not jump. It never shows hidden lyrics.
+- Multilanguage: `vpMulti(song)` finds the library's multilanguage text of the open song (title first, then by its words) and places every lyric in it: {ps, an: [{i, p, f}]}.
+  Library entries carry `g` (one letter per line: o original, e English, p Portuguese, s Spanish, c credits, - blank) and `m: 1` (read from the MMTK pictures by text
+  recognition: words can be wrong). Made by `tools/dhn-library/multi.cjs` (`--check` measures the letters), after `install.cjs`.
+- Scrolling Output: `?scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`).
+  Wireless Control has a fourth link, Scrolling Control (role `scroll`, commands `scroll…`), and SCROLLING in Full Control.
+- Tests: `tools/break-test/scroll.mjs` and `scroll-control.mjs`, against a running test copy (`PORT`, `OVERLAY_PORT`, `BT_SAFE=1`). `BT_OFFSCREEN=1` (second-screen.cjs)
+  keeps test windows left of all screens: a test window that gets minimized draws nothing, and checks then fail.
+
 Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry).
 
 ## Layout
-- `index.html` — the whole app (single large file, ~2.9 MB with the embedded library: UI, styles, logic).
+- `index.html` — the whole app (single large file, ~4.9 MB with the embedded library: UI, styles, logic).
   The 1.4.1 features (presets, letter previews, icons, light-mode contrast, VJ loop tools, VJ LAYERS, keyboard shortcuts)
   are one block just before `</body>`, between `<!-- VP141 BEGIN -->` and `<!-- VP141 END -->` (`#vp141Css`, `#vp141`).
   It runs after the main script and wraps main-script functions through `window.fn = wrapper(orig)` (top-level function
@@ -115,11 +137,7 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   `lyrics.auto`): the `showLyric` wrapper shows hidden lyrics when the live line changes; while a line is going out the new one waits
   (`want`). A choice of one line (row, phone, First / Last lyric) goes through `vpPickLyric(i)`, which also shows the live line itself;
   opening a song never shows anything.
-  2.0.19 Scrolling mode (files `scroll.js` / `scroll.css`, after `hidden`): `S.scrollMode` (`#scrollModeButton` in a strip of the stage above the
-  output, command `lyrics.scroll`): previous / live / next line in `#vpScroll`, a layer of its own in every window that shows the lyric except
-  subtitles and VJ Loop Output; `#outputText` runs on behind it, hidden by `visibility` only (its opacity and frames drive the outputs).
-  `window.vpScroll.state()` is sent as `vp-scroll` and in every `sync` (`vpScrollMsg`); its lines are `.screen-text`, so whatever writes to all of
-  those must be followed by `redress` (wrappers on `applyStyle` / `applyLyricPosition`).
+  Scrolling mode: 3.0's, see the top (2.0.19's three lines are gone).
   VJ Loop Output: `?output=1&vj=1` (`isVJOutput`, `body.vj-only-output` hides the lyric), opened by `vpOpenVJOutput`.
   Everything it posts on `outputBus` carries `vjOnly:true`; the main window answers its `request` with `publishOutput()`
   and ignores its other messages, so it never counts as Project Output (connection, preview, local playback).
@@ -397,9 +415,9 @@ Electron desktop presentation / VJ app (lyrics presenter for MCGI music ministry
   over WebRTC (no ICE servers; `WebRtcHideLocalIpsWithMdns` is off so phones get real addresses). Signalling: the phone POSTs
   its offer to `/<key>/rtc` and gets the answer. `control:rtc-stats` reports each connection (tests).
 - `electron/control-server.cjs` + `control.html` — Wireless Control: its own server, only while it is on
-  (`control.json` in the profile: on / off and the three secret link words), default port 7380 (next free;
+  (`control.json` in the profile: on / off and the four secret link words), default port 7380 (next free;
   `--vp-control-port`), listening on the network (`--vp-control-host=127.0.0.1` keeps it on this computer, as tests
-  do). Links `/<key>` (Full / Lyric / VJ Loop Control), one device each (held 2 minutes after it goes away), `/hello`,
+  do). Links `/<key>` (Full / Lyric / VJ Loop / Scrolling Control), one device each (held 2 minutes after it goes away), `/hello`,
   `/events` (state), `/cmd` (checked against the link), `/rtc` (the live preview's WebRTC offer / answer), `/preview` (JPEG
   stream of Project Output, or of the stage: the fallback for a phone without WebRTC),
   `/thumb/<id>`. 2.0.18: `/ask` (questions the main window answers: `onAsk` in main.cjs, `control:ask` / `control:answer`, `vpcAsk` in control.js;
@@ -481,7 +499,7 @@ and `package-lock.json` (use `npm version X.Y.Z --no-git-tag-version`); `index.h
 `.github/workflows/build-windows.yml` (branch, workflow and artifact names; the tag, release title and installer name
 follow package.json's version). The splash pictures `assets/splash/*.webp` have the
 version number in the picture; new ones come from the brand kit (`D:\MCGI\VPRESENTER\BRAND KIT`).
-Branches are per version (`vpresenter-1.3`, `vpresenter-1.4`, `vpresenter-2.0`).
+Branches are per version (`vpresenter-1.3`, `vpresenter-1.4`, `vpresenter-2.0`, `vpresenter-3.0`).
 
 Do NOT rename the storage keys when bumping (localStorage `vp-html-1.3-v1`, `vp-guide-seen-1.3`, `vp-files-2.0`, `vp-pm-2.0`, `vp-walk-2.0`,
 IndexedDB name, BroadcastChannels): users would lose their songs, loops and settings on upgrade.

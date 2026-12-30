@@ -1,0 +1,76 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SEALED WITH A KISS (Adaptation)",
+    "lines": [
+      "Kanyang katotohanan nagliwanag",
+      "Sa puso’t kaluluwa aking iingatan",
+      "Kay Hesus tatalima, magbabata",
+      "Ang Iglesia ng Dios kayamanan",
+      "Na hindi nasumpungan",
+      "Ng matatalino sa sanlibutan",
+      "Tayo ay mapapalad",
+      "Kahit mangmang at mahirap",
+      "Kaloob N’ya’y walang kupas",
+      "Aral na magliligtas",
+      "Ating pasalamatan",
+      "Ang Amang Dios",
+      "Sa Kanya’y huwag lilimot",
+      "Maglingkod ng tapat",
+      "Sa Kanya’y pasakop",
+      "Upang matubos",
+      "Halina’t ipagdiwang",
+      "Ng lahat na",
+      "Kayamanang nakikita",
+      "Hindi mahuhukay",
+      "Ng mga magnanakaw",
+      "Kailan pa man",
+      "Ang kat’wiran",
+      "Siyang tunay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "SEALED WITH A KISS (Adaptation)",
+    "picture": "Adaptation - Sealed with A Kiss - Fil, EN (UNOFFICIAL EN).jpg",
+    "pictureId": "1tgjGWyXKWdYr0J2ne-20uNM6EmjJ_5js",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

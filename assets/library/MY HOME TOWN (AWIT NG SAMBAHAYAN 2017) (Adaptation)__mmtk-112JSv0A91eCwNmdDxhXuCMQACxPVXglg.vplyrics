@@ -1,0 +1,80 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "MY HOME TOWN (AWIT NG SAMBAHAYAN 2017) (Adaptation)",
+    "lines": [
+      "Maligaya kaming naglalakbay",
+      "Sa pagtahak sa dagat ng buhay",
+      "Ay may pag-asang tinatanaw",
+      "Sinasalunga’y mga alon",
+      "Tiwala namin sa dako roon",
+      "Sa piling ng Amang Panginoon",
+      "Kahit may hirap ay maligaya",
+      "Ang kapatiran anong kay ganda",
+      "Kami’y mayroon din pag-aaway",
+      "Paminsan-minsa’y may tampuhan",
+      "Ay dali-daling napaparam",
+      "’Pagka narinig na ang aral",
+      "Halina at magsaya, tayo’y magsaya,",
+      "magsiawit na maligaya",
+      "Papurihan, sambahin ating Dios Ama",
+      "Mula ngayon at sa walang hangga",
+      "O what a feeling",
+      "Our hearts are reeling",
+      "The tune we’re singing",
+      "The birds are humming",
+      "And so we sing Gloria Aleluya",
+      "Rongyao Eiko Luwalhati Doxa",
+      "At pagpupuri na walang hangga",
+      "Hanggang sa langit kami’y kakanta",
+      "And so we sing Gloria Aleluya",
+      "Rongyao Eiko Luwalhati Doxa",
+      "At pagpupuri na walang hangga",
+      "Hanggang sa langit kami’y kakanta"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "MY HOME TOWN (AWIT NG SAMBAHAYAN 2017) (Adaptation)",
+    "picture": "Adaptation - My Home Town (Awit ng Sambahayan 2017) - Fil, EN (UNOFFICIAL EN).jpg",
+    "pictureId": "112JSv0A91eCwNmdDxhXuCMQACxPVXglg",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

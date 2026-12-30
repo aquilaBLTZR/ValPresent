@@ -1,0 +1,121 @@
+/* ===== 2.0.1 EFFECTS ===== */
+/* a clip drawn with its effects: laid exactly over its (hidden) video */
+.vpl-fxc{position:absolute;inset:auto;left:calc(50% + var(--vj-x,0)*1%);top:calc(50% + var(--vj-y,0)*1%);width:calc(var(--vj-w,100)*1%);height:calc(var(--vj-h,100)*1%);transform:translate(-50%,-50%);object-fit:var(--vj-fit,cover);background:transparent;pointer-events:none}
+/* Flash / Blackout / Strobe: over the VJ picture, under the lyric */
+/* 2.0.4: two layers, so they combine: the box is the Blackout (black), its ::after the white of a held Flash, a Flash pulse
+   and Strobe, over the black (a flash during Blackout is white and the black stays; Strobe works after a pulse) */
+#vpFxo{position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(0,0,0,0);transition:background-color .2s ease-out}
+#vpFxo.black{background:#000}
+#vpFxo::after{content:'';position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .22s ease-out}
+#vpFxo.pulse::after{animation:vpFxoPulse .45s ease-out}
+#vpFxo.strobe::after{transition:none;animation:vpFxoStrobe .1s steps(1,end) infinite}
+#vpFxo.flash::after{opacity:1;transition:none;animation:none}
+@keyframes vpFxoStrobe{0%{opacity:1}50%{opacity:0}}
+@keyframes vpFxoPulse{0%{opacity:1}100%{opacity:0}}
+body.vp-proxy-on #outputScreen>#vpFxo{visibility:hidden!important}
+/* Alpha output (browser Project Output / VJ Loop Output): see-through where no picture is */
+html.vp-alpha,html.vp-alpha body,html.vp-alpha .app,html.vp-alpha .main,html.vp-alpha .stage,html.vp-alpha .screen,html.vp-alpha #outputScreen{background:transparent!important;background-image:none!important;box-shadow:none!important;border-color:transparent!important}
+/* the FX mark on a clip that has effects, and the clip shown in Effects Settings (the app's own blues) */
+.vpl-fxb{position:absolute;right:3px;top:3px;z-index:2;height:13px;padding:0 4px;border-radius:2px;background:#3f7fd0;color:#fff;font:800 8px/13px Montserrat,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 0 0 1px rgba(0,0,0,.4)}
+.vpl-fxb.off{background:#39424f;color:#9fb2c8;text-decoration:line-through}
+.vpl-fxb:hover{background:#58a7ff;color:#fff}
+.vpl-cell.fxsel{outline:2px solid #58a7ff;outline-offset:1px}
+.vpl-cell.vfx-drop-on{border-color:#58a7ff!important;box-shadow:0 0 0 2px #58a7ff,0 0 12px rgba(88,167,255,.5)!important}
+body.vfx-dragging #vplGrid .vpl-cell:not(.empty){border-color:#3a5a86}
+/* Effects Settings: between the layers and the transitions, drawn like the rest of the VJ panel */
+.vfx-panel{display:none}
+body.vp-layers-mode .vfx-panel:not([hidden]){display:flex;flex-direction:column;gap:5px;flex:0 0 auto;max-height:min(212px,38%);min-height:0;padding-top:7px;border-top:1px solid var(--line,#262c35)}
+.vfx-panel.drop-on{box-shadow:inset 0 0 0 2px #58a7ff;border-radius:3px}
+.vfx-head{display:flex;align-items:center;gap:8px;min-width:0;flex:none}
+.vfx-head>b{font:700 10px Montserrat,"Segoe UI",sans-serif;letter-spacing:.14em;color:var(--blue-hi,#78aaff);white-space:nowrap}
+.vfx-clip{flex:1;min-width:0;font-size:10.5px;color:var(--muted,#9aabbd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vfx-clip em{font-style:normal;font-weight:800;font-size:9px;letter-spacing:.06em;color:#06200f;background:var(--green,#44ca91);border-radius:2px;padding:1px 4px;margin-left:4px}
+.vfx-hbtn{flex:none;display:inline-flex;align-items:center;height:24px;padding:0 8px;font:800 9px/1 Montserrat,system-ui,sans-serif;letter-spacing:.05em;white-space:nowrap}
+.vfx-hbtn.on{background:#d98a1c!important;border-color:#f0a53a!important;color:#111!important}
+.vfx-x{flex:none;width:22px;height:22px;display:grid;place-items:center;padding:0;border:1px solid transparent;border-radius:2px;background:transparent;color:var(--muted,#9aabbd);font:700 15px/1 system-ui,sans-serif;cursor:pointer}
+.vfx-x:hover{color:#fff;background:#a3222d;border-color:#c33a45}
+.vfx-cards{display:flex;gap:6px;min-height:0;overflow:auto hidden;padding-bottom:4px;scrollbar-width:thin}
+.vfx-card{flex:0 0 228px;display:flex;flex-direction:column;min-height:0;border:1px solid #303338;border-radius:2px;background:#101215}
+.vfx-card.off{opacity:.55}
+.vfx-card>header{display:flex;align-items:center;gap:5px;padding:4px 4px 4px 6px;border-bottom:1px solid #262a30;min-width:0;background:#191d24}
+.vfx-card>header>b{flex:1;min-width:0;display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--text,#e7edf5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vfx-on{display:flex;margin:0}
+.vfx-on input{margin:0;accent-color:#58a7ff}
+.vfx-tools{display:flex;gap:1px;flex:none}
+.vfx-tools button{width:20px;height:20px;display:grid;place-items:center;padding:0;border:1px solid transparent;border-radius:2px;background:transparent;color:var(--muted,#9aabbd);font:700 13px/1 system-ui,sans-serif;cursor:pointer}
+.vfx-tools button:hover:not(:disabled){background:#262c36;border-color:#39424f;color:#fff}
+.vfx-tools button:disabled{opacity:.3;cursor:default}
+.vfx-tools .vfx-x:hover{background:#a3222d;border-color:#c33a45}
+.vfx-params{display:flex;flex-direction:column;gap:4px;padding:6px 6px 6px;overflow:auto;min-height:0;scrollbar-width:thin}
+.vfx-p{display:grid;grid-template-columns:78px 1fr 30px;align-items:center;gap:5px;margin:0;font-size:10px;color:var(--muted,#9aabbd)}
+.vfx-p>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* sliders like a layer's opacity slider */
+.vfx-p input[type=range]{width:100%;min-width:0;height:12px;margin:0;-webkit-appearance:none;appearance:none;background:linear-gradient(90deg,#3f7fd0 0,#3f7fd0 var(--v,100%),#0f1217 var(--v,100%));border:1px solid #39424f;border-radius:2px;cursor:ew-resize}
+.vfx-p input[type=range]::-webkit-slider-runnable-track{height:12px;background:transparent;border:0}
+.vfx-p input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:3px;height:12px;margin-top:0;background:#fff;border:0;border-radius:1px}
+.vfx-p input[type=range]:focus-visible{outline:1px solid #58a7ff;outline-offset:1px}
+.vfx-p output{font:800 9px/1 Montserrat,system-ui,sans-serif;color:#9fb2c8;text-align:right;font-variant-numeric:tabular-nums}
+.vfx-p select{grid-column:2/4;min-width:0;height:20px;font-size:10px;padding:0 4px}
+.vfx-pc{grid-template-columns:78px 1fr 24px}
+.vfx-pc input[type=color]{width:100%;height:20px;padding:0;border:1px solid #39424f;border-radius:2px;background:transparent;cursor:pointer}
+.vfx-eye{width:24px;height:20px;display:grid;place-items:center;padding:0;border:1px solid #39424f;border-radius:2px;background:#262c36;color:#c9d2de;cursor:pointer}
+.vfx-eye:hover{border-color:#58a7ff;color:#fff}
+.vfx-pick{display:block;width:100%;max-width:150px;aspect-ratio:16/9;height:auto;border-radius:2px;border:1px solid #39424f;cursor:crosshair;margin:3px auto 1px}
+.vfx-pb{grid-template-columns:auto 1fr;gap:6px;cursor:pointer}
+.vfx-pb input{margin:0;accent-color:#58a7ff}
+.vfx-unk{margin:6px;font-size:10px;color:var(--muted,#9aabbd)}
+.vfx-dropzone{flex:0 0 110px;display:grid;place-items:center;text-align:center;border:1px dashed #2a313b;border-radius:3px;background:#0f1216;color:var(--muted,#9aabbd);font-size:10px;line-height:1.4;padding:6px}
+/* the library: EFFECTS tab of the file manager, and the Add effect… box; rows like the file manager's */
+.vfx-libpane{flex-direction:column;min-width:0;min-height:0}
+.vfx-libpane .vfx-search{flex:1;min-width:0;height:20px;padding:0 6px;font-size:10.5px;border-radius:3px}
+.vfx-hint{flex:none;margin:5px 8px 0;font-size:10px;color:var(--muted,#9aabbd);line-height:1.35}
+.vfx-lib{flex:1;min-height:0;overflow:auto;padding:4px 2px 8px;outline:none;scrollbar-width:thin}
+.vfx-cat{margin:9px 8px 3px;font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.1em;color:#58a7ff}
+.vfx-cat:first-child{margin-top:3px}
+.vfx-item{display:grid;grid-template-columns:16px auto 1fr;align-items:center;gap:6px;height:22px;padding:0 8px;margin:0 2px;border:1px solid transparent;border-radius:3px;cursor:grab;user-select:none;outline:none;box-sizing:border-box}
+.vfx-item:hover{background:rgba(127,127,127,.12)}
+.vfx-item.sel{background:rgba(88,167,255,.2);border-color:rgba(88,167,255,.55)}
+.vfx-item:focus-visible{border-color:#58a7ff}
+.vfx-item b{font-size:11.5px;font-weight:600;color:var(--text,#e7edf5);white-space:nowrap}
+.vfx-item span{font-size:11px;color:var(--muted,#9aabbd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vfx-none{margin:10px;font-size:10.5px;color:var(--muted,#9aabbd)}
+/* category marks: line icons in the app's blue, like the file manager's icons */
+.vfx-ic{display:inline-block;flex:none;width:14px;height:14px;background:#58a7ff;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.vfx-ic[data-cat=key]{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M2.5%2013.5%2013.5%202.5%22%2F%3E%3Cpath%20d%3D%22M5%202v3M2%205h3%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M2.5%2013.5%2013.5%202.5%22%2F%3E%3Cpath%20d%3D%22M5%202v3M2%205h3%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E")}
+.vfx-ic[data-cat=color]{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%226%22%2F%3E%3Cpath%20d%3D%22M8%202a6%206%200%200%201%200%2012z%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%226%22%2F%3E%3Cpath%20d%3D%22M8%202a6%206%200%200%201%200%2012z%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E")}
+.vfx-ic[data-cat=blur]{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%224.3%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%226.5%22%20stroke-opacity%3D%22.3%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%224.3%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%226.5%22%20stroke-opacity%3D%22.3%22%2F%3E%3C%2Fsvg%3E")}
+.vfx-ic[data-cat=dist]{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M1.5%206c2-3%204-3%206.5%200s4.5%203%206.5%200M1.5%2011c2-3%204-3%206.5%200s4.5%203%206.5%200%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M1.5%206c2-3%204-3%206.5%200s4.5%203%206.5%200M1.5%2011c2-3%204-3%206.5%200s4.5%203%206.5%200%22%2F%3E%3C%2Fsvg%3E")}
+.vfx-ic[data-cat=style]{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%201.5%209.6%206.4%2014.5%208%209.6%209.6%208%2014.5%206.4%209.6%201.5%208%206.4%206.4z%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%201.5%209.6%206.4%2014.5%208%209.6%209.6%208%2014.5%206.4%209.6%201.5%208%206.4%206.4z%22%2F%3E%3C%2Fsvg%3E")}
+.vfx-ic[data-cat=time]{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%226.2%22%2F%3E%3Cpath%20d%3D%22M8%204.5V8l2.4%201.6%22%2F%3E%3C%2Fsvg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%226.2%22%2F%3E%3Cpath%20d%3D%22M8%204.5V8l2.4%201.6%22%2F%3E%3C%2Fsvg%3E")}
+.vfx-pickbox{position:fixed;z-index:100002;display:flex;width:300px;height:min(420px,70vh);background:var(--panel,#141e2b);border:1px solid var(--line,#29394b);border-radius:8px;box-shadow:0 14px 36px rgba(0,0,0,.5);overflow:hidden}
+.vfx-pickbox .vpf-bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 8px;border-bottom:1px solid var(--line,#2a3342)}
+.vfx-pickbox .vpf-tag{display:inline;font-weight:700;font-size:9.5px;letter-spacing:.1em;color:#58a7ff}
+.vfx-pickbox .vfx-item{cursor:pointer}
+/* light theme: the light theme's own accent and lines */
+html[data-theme-light="1"] .vfx-card{background:#fff;border-color:var(--lt-line)}
+html[data-theme-light="1"] .vfx-card>header{background:var(--lt-acc-bg);border-bottom-color:var(--lt-line)}
+html[data-theme-light="1"] .vfx-head>b,html[data-theme-light="1"] .vfx-cat,html[data-theme-light="1"] .vfx-pickbox .vpf-tag{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vfx-ic,html[data-theme-light="1"] .vpl-fxb{background:var(--lt-acc)}
+html[data-theme-light="1"] .vfx-p input[type=range]{background:linear-gradient(90deg,var(--lt-acc) 0,var(--lt-acc) var(--v,100%),#fff var(--v,100%));border:1.5px solid var(--lt-line)}
+html[data-theme-light="1"] .vfx-p input[type=range]::-webkit-slider-thumb{background:#fff!important;border:0!important;box-shadow:0 0 0 1px var(--lt-acc)!important}
+html[data-theme-light="1"] .vfx-p output{color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vfx-dropzone{background:#fff;border-color:var(--lt-line)}
+html[data-theme-light="1"] .vfx-eye{background:#fff;border-color:var(--lt-line);color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vfx-tools button:hover:not(:disabled){background:var(--lt-acc-bg);color:var(--lt-acc-text);border-color:var(--lt-line)}
+html[data-theme-light="1"] .vfx-item.sel{background:var(--lt-acc-bg);border-color:var(--lt-acc)}
+html[data-theme-light="1"] .vpl-cell.fxsel{outline-color:var(--lt-acc)}
+html[data-theme-light="1"] .vfx-clip em{background:#1f9d63;color:#fff}
+html[data-theme-light="1"] .vfx-hbtn{background:var(--lt-fill)!important;border:1.5px solid var(--lt-fill-line)!important;color:#fff!important}
+html[data-theme-light="1"] .vfx-hbtn:hover{background:var(--lt-fill-hover)!important}
+html[data-theme-light="1"] .vfx-hbtn.on{background:#d98a1c!important;border-color:#a8620a!important;color:#111!important}
+/* 2.0.3: the FX mark is the clip's effects switch: off stays grey in light mode too */
+html[data-theme-light="1"] .vpl-fxb.off{background:#c9d1dc;color:#4a5566}
+html[data-theme-light="1"] .vpl-fxb:hover{background:var(--lt-fill-hover,#2f7ad8);color:#fff}
+
+/* 2.0.5: "effects while held": the layer's tag in Effects Settings, and a clip waiting for the pad (dashed FX mark) */
+.vfx-held{display:inline-flex;align-items:center;border:1px solid #58a7ff;color:#58a7ff;border-radius:4px;padding:2px 7px;font-size:10px;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.vfx-held.on{background:#58a7ff;color:#fff}
+.vpl-fxb.held{outline:1px dashed #58a7ff;outline-offset:1px}
+html[data-theme-light="1"] .vfx-held{border-color:var(--lt-fill);color:var(--lt-acc-text)}
+html[data-theme-light="1"] .vfx-held.on{background:var(--lt-fill);color:#fff}
+html[data-theme-light="1"] .vpl-fxb.held{outline-color:var(--lt-fill)}

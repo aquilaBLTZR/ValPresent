@@ -28,6 +28,7 @@ if (!app.commandLine.hasSwitch("vp-splash-ms")) app.commandLine.appendSwitch("vp
 function targetArea() {
   const primary = screen.getPrimaryDisplay();
   const other = screen.getAllDisplays().find(display => display.id !== primary.id);
+  if (OFF) return OFF_AREA;
   return (other || primary).workArea;
 }
 
@@ -54,6 +55,11 @@ app.on("browser-window-created", (event, win) => {
     win.setBounds({ x: area.x, y: area.y, width: area.width - outputWidth(area), height: area.height });
   };
   center(win);
+  if (OFF) { // no taskbar button, and back when Win+D minimizes it (a minimized window draws nothing); a test's own minimize stays
+    let own = false; const mini = win.minimize.bind(win); win.setSkipTaskbar(true);
+    win.minimize = () => { own = true; mini(); }; win.on("restore", () => { own = false; });
+    win.on("minimize", () => { if (!own) setTimeout(() => { if (!win.isDestroyed()) win.showInactive(); }, 60); });
+  }
 });
 
 // Output windows are opened from the page with window.open: create them hidden, move them into the
@@ -75,4 +81,11 @@ app.on("web-contents-created", (event, contents) => {
     win.setBounds({ x: area.x + area.width - width, y: area.y + (isChroma ? height + 10 : 0), width, height });
     win.showInactive();
   });
+});
+
+// BT_OFFSCREEN=1: every test window stays left of all screens, where nobody sees it; the stand-in screens (electron/screens.cjs) too.
+const OFF = process.env.BT_OFFSCREEN === "1", OFF_AREA = { x: -5200, y: 0, width: 2720, height: 1040 };
+if (OFF) app.whenReady().then(() => {
+  const { screen } = require("electron"), real = screen.getDisplayMatching.bind(screen);
+  screen.getDisplayMatching = r => r && r.x < -2400 ? { ...real(r), bounds: OFF_AREA, workArea: OFF_AREA, size: { width: OFF_AREA.width, height: OFF_AREA.height }, scaleFactor: 1 } : real(r);
 });

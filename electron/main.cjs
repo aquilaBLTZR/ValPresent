@@ -6,23 +6,24 @@ const { createOverlayServer } = require("./overlay-server.cjs");
 const { createBroadcast } = require("./broadcast.cjs");
 const { createCodec } = require("./vpcodec.cjs");
 const { createFiles } = require("./files.cjs");
+const { bringLibrary } = require("./bring-library.cjs");
 // vPresenter's own folder for files it makes (playlist folders, the OBS text file, VPCodec's spare folder):
 // C:\Users\<name>\vPresenter. Not Documents: Windows Security's Controlled folder access (ransomware protection)
 // stops apps it does not know from writing into Documents, Desktop, Pictures, Videos and Music, and the user's own
 // folder itself is not one of those.
-const vpHomeDir = () => path.join(app.getPath("home"), "vPresenter");
+const vpHomeDir = () => path.join(app.getPath("home"), "vPresenter 3.0 Beta");
 const { createControlServer } = require("./control-server.cjs");
 const { createControlRtc } = require("./control-rtc.cjs");
 const { createScreens } = require("./screens.cjs");
 const { createUpdates } = require("./updates.cjs");
 const fsp = require("node:fs").promises;
 
-const APP_ID = "com.valpresent.desktop";
+const APP_ID = "com.valpresent.vpresenter3beta";
 const INDEX_FILE = path.join(__dirname, "..", "index.html");
 // The vPresenter icon on every window (taskbar, Alt-Tab, the output windows). Without it a copy run from the source
 // (npm start) shows Electron's logo; the installed app has the icon in its program file as well.
 const APP_ICON = path.join(__dirname, "..", "assets", "icon.ico");
-const APP_TITLE = "vPresenter 2.0";
+const APP_TITLE = "vPresenter 3.0 Beta";
 // Taskbar details on Windows: the name and icon a pinned button or the jump list shows. A copy run from the source
 // otherwise shows "Electron" there (the name of electron.exe); the installed app gets them from its shortcut.
 function brandWindow(win) {
@@ -401,7 +402,7 @@ function createMainWindow() {
             height: 720,
             minWidth: 640,
             minHeight: 360,
-            backgroundColor: isChromaOutput ? "#00ff00" : "#000000",
+            backgroundColor: isChromaOutput ? "#00ff00" : target.searchParams.get("scroll") === "1" ? "#ffffff" : "#000000",
             icon: APP_ICON,
             autoHideMenuBar: true,
             webPreferences: {
@@ -424,7 +425,7 @@ function createMainWindow() {
     // Only Project Output is "the" output window (operator's preview capture, its full screen); not VJ Loop Output.
     try {
       const params = new URL(details.url).searchParams;
-      if (params.get("output") !== "1" || params.get("vj") === "1") return;
+      if (params.get("output") !== "1" || params.get("vj") === "1" || params.get("scroll") === "1") return;
     } catch (error) { return; }
     outputWindow = win;
     win.on("closed", () => { if (outputWindow === win) outputWindow = null; if (controlRtc) controlRtc.update(); });
@@ -458,7 +459,7 @@ app.on("render-process-gone", (event, contents, details) => {
 
 if (isPrimaryInstance) {
   // Started before "ready" so the process check runs while Electron is still starting up.
-  const olderCheck = findOlderVPresenter();
+  const olderCheck = Promise.resolve(null); // the beta has its own profile, so 2.0 may be open beside it (the final 3.0: findOlderVPresenter() again)
   app.whenReady().then(async () => {
     gpuInfo().catch(() => {}); // the graphics chip's name, for Performance Check
     const older = await olderCheck;
@@ -474,6 +475,7 @@ if (isPrimaryInstance) {
       app.quit();
       return;
     }
+    await bringLibrary({ home: app.getPath("home"), newHome: vpHomeDir() });
     // Lyrics overlay for OBS / vMix. Started with the app so a source in OBS connects without opening anything.
     // --vp-overlay-port=N picks another port (the break tests use their own).
     overlay = createOverlayServer({

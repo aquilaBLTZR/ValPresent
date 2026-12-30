@@ -291,7 +291,7 @@ await m.ev(`vpDesktop.screens.test({op:'resize',id:${LED.id},width:${LED.w},heig
    JSON.stringify({a,inList,b,c}));
 }
 // the feed's versions: newer than package.json's
-const PV=JSON.parse(fs.readFileSync(path.join(DIR,'..','..','package.json'),'utf8')).version.split('.').map(Number),NEXT=PV[0]+'.'+PV[1]+'.'+(PV[2]+1),NEXT2=PV[0]+'.'+PV[1]+'.'+(PV[2]+2),NX=NEXT.replace(/\./g,'\\.');
+const PV=JSON.parse(fs.readFileSync(path.join(DIR,'..','..','package.json'),'utf8')).version,up=n=>PV.replace(/\d+$/,d=>+d+n)/* 2.0.21 -> 2.0.22, 3.0.0-beta.1 -> 3.0.0-beta.2 */,NEXT=up(1),NEXT2=up(2),NX=NEXT.replace(/\./g,'\\.');
 // M20 updates (as in vSplits): a newer version on the feed (a stand-in on this computer: updatefeed.mjs) is downloaded in
 // the background into the test profile; the title-bar pill and a message tell the operator; Help offers the restart; the
 // update window shows what's new as text; RESTART & UPDATE asks first while Project Output is open (the close warning's

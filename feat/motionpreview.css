@@ -1,0 +1,43 @@
+/* ===== 1.4.1 letter-A motion previews ===== */
+#lyricMotionControls.mp-on .choices.mp-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(31px,1fr));gap:4px}
+#lyricMotionControls.mp-on .choices.mp-grid:has(> [data-mp^="in-"],> [data-mp^="out-"]){grid-template-columns:repeat(6,minmax(0,1fr))}
+#lyricMotionControls.mp-on .choice.mp-tile{grid-column:auto!important;width:auto!important;min-width:0;height:31px;padding:0!important;display:flex;align-items:center;justify-content:center;overflow:hidden;contain:layout paint style;font-size:0!important}
+.mp-stage{position:relative;display:block;width:22px;height:22px;pointer-events:none}
+.mp-stage>span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 15px/1 Montserrat,system-ui,sans-serif;color:currentColor;letter-spacing:0}
+.mp-stage>.mp-ghost,.mp-stage>.mp-ring{display:none;opacity:.3}
+.mp-stage>.mp-ring{border:1.5px solid currentColor;border-radius:50%;inset:-2px}
+.mp-tile:is(:hover,:focus-visible,.mp-play) .mp-ghost,.mp-tile:is(:hover,:focus-visible,.mp-play) .mp-ring{visibility:hidden}
+.mp-word{width:28px;display:flex!important;align-items:center;justify-content:center;gap:0}
+.mp-word .mp-l{position:static!important;display:inline-block!important;font:800 10.5px/1 Montserrat,system-ui,sans-serif!important;width:auto}
+.mp-word .mp-l.mp-gap{margin-left:3px}
+.mp-tile[data-mp^="rv-in"]:is(:hover,:focus-visible,.mp-play) .mp-l{animation:mp-rv-in 1.7s ease-out infinite;animation-delay:calc(var(--i)*.22s)}
+.mp-tile[data-mp^="rv-out"]:is(:hover,:focus-visible,.mp-play) .mp-l{animation:mp-rv-out 1.7s ease-in infinite;animation-delay:calc(var(--i)*.22s)}
+.mp-tile[data-mp="rv-in-character"]:not(:hover):not(.mp-play) .mp-l,.mp-tile[data-mp="rv-out-character"]:not(:hover):not(.mp-play) .mp-l{opacity:calc(1 - var(--i)*.3)}
+.mp-tile[data-mp="rv-in-word"]:not(:hover):not(.mp-play) .mp-l.mp-gap,.mp-tile[data-mp="rv-out-word"]:not(:hover):not(.mp-play) .mp-l.mp-gap{opacity:.4}
+@keyframes mp-rv-in{0%{opacity:0}30%,80%{opacity:1}95%,100%{opacity:0}}
+@keyframes mp-rv-out{0%,15%{opacity:1}45%,85%{opacity:0}100%{opacity:1}}
+.mp-frame{border:1.5px dashed currentColor;border-radius:2px;opacity:.45;inset:3px!important}
+.mp-tile[data-mp="mv-zoom-in"] .mp-frame{inset:0!important}
+.mp-tile[data-mp="mv-zoom-in"] .mp-a{transform:scale(.8)}
+.mp-tile[data-mp="mv-zoom-out"] .mp-frame{inset:7px!important;opacity:.6}
+.mp-tile[data-mp="mv-zoom-out"] .mp-a{transform:scale(1.12);opacity:.85}
+.mp-tile[data-mp="mv-still"] .mp-frame{inset:2px!important;border-style:solid;opacity:.25}
+.mp-tile[data-mp="mv-zoom-in"]:is(:hover,:focus-visible,.mp-play) .mp-a{animation:mp-zin 1.7s ease-in-out infinite}
+.mp-tile[data-mp="mv-zoom-out"]:is(:hover,:focus-visible,.mp-play) .mp-a{animation:mp-zout 1.7s ease-in-out infinite}
+@keyframes mp-zin{0%{transform:scale(.8)}85%{transform:scale(1.25)}100%{transform:scale(.8)}}
+@keyframes mp-zout{0%{transform:scale(1.25)}85%{transform:scale(.8)}100%{transform:scale(1.25)}}
+#lyricMotionControls .mp-name{font-style:normal;font-weight:700;opacity:.8;margin-left:6px;text-transform:uppercase;font-size:inherit;letter-spacing:.04em;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lyricMotionControls .caption{display:flex;align-items:center}
+#lyricMotionControls .caption output{margin-left:auto}
+
+/* 2.0.15: tracking (letters closing in / spreading out) and wave */
+#lyricMotionControls.mp-on .choices.mp-grid:has(> [data-mp^="in-"],> [data-mp^="out-"]){grid-template-columns:repeat(7,minmax(0,1fr))}
+.mp-trk{scale:.74}
+.mp-trk .mp-l{transform:translateX(calc(var(--d)*var(--k)*.45px))}
+.mp-tile[data-mp^="in-tracking"]:is(:hover,:focus-visible,.mp-play) .mp-l{animation:mp-trk-in 1.7s cubic-bezier(.22,.8,.3,1) infinite}
+.mp-tile[data-mp^="out-tracking"]:is(:hover,:focus-visible,.mp-play) .mp-l{animation:mp-trk-out 1.7s ease-in-out infinite}
+@keyframes mp-trk-in{0%{opacity:0;transform:translateX(calc(var(--d)*var(--k)*1px))}48%,80%{opacity:1;transform:none}92%,100%{opacity:0}}
+@keyframes mp-trk-out{0%,22%{opacity:1;transform:none}66%,84%{opacity:0;transform:translateX(calc(var(--d)*var(--k)*1px))}85%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+.mp-tile[data-mp="mv-wave"] .mp-l{transform:translateY(calc((var(--i) - 1)*(var(--i) - 1)*4px - 2px)) skewX(calc((var(--i) - 1)*10deg))}
+.mp-tile[data-mp="mv-wave"]:is(:hover,:focus-visible,.mp-play) .mp-l{animation:mp-wave 1.7s ease-in-out infinite;animation-delay:calc(var(--i)*-.4s)}
+@keyframes mp-wave{0%,100%{transform:translateY(-2px) skewX(10deg)}50%{transform:translateY(2px) skewX(-10deg)}}

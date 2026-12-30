@@ -19,7 +19,10 @@ used with the DHN Prompter team's permission.
    The last argument supplies the default lyric style. It prints a report (songs, translations, skipped).
 3. **Install:** `node install.cjs <work> ../..` replaces `assets/library/*.vplyrics`,
    `assets/library-index.js` and the library copy embedded in `index.html` (the one the app's search uses).
-4. Run the app, search a few songs, then commit.
+4. **Multilanguage:** `node multi.cjs` adds the texts read from the MMTK pictures (`*__mmtk-*.vplyrics`, which stay in
+   `assets/library`) and marks the language of every line of the multilanguage texts (`g`), for 3.0's Scrolling mode.
+   `node multi.cjs --check` measures those marks against the colours of the pictures.
+5. Run the app, search a few songs, then commit.
 
 ## Rules
 - `classify.cjs` keeps songs only. Playlists, event run-sheets (`[PROMPTER] …`, `LMI DAY …`, `PAGBATI …`, dated

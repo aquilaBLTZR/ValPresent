@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Made by feat/inject.cjs from feat/scrollpage.html, scrollview.css and scrollview.js: change those, not this file.
+     The Scrolling Output (3.0): the scrolling lyrics by themselves, for a window or a screen (fed over BroadcastChannel
+     "vpresenter-scroll") and for a browser on any device (/scroll of electron/overlay-server.cjs; Broadcast Link polls). -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>vPresenter · Scrolling Output</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,400&display=swap" media="print" onload="this.media='all'">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}#v{position:fixed!important;inset:0}html.quiet{cursor:none}
+/*VIEW-CSS*/
+</style></head><body><div id="v" role="document" aria-label="Scrolling lyrics"></div><script>
+/*VIEW-JS*/
+const V=vpScrollView(document.getElementById('v')),Q=new URLSearchParams(location.search);
+const got=m=>{if(!m)return;if(m.type==='vp-scroll-doc')V.set(m.doc);else if(m.type==='vp-scroll-st')V.follow(m)};
+if(location.protocol==='file:'){const bus=new BroadcastChannel('vpresenter-scroll');bus.onmessage=e=>got(e.data);bus.postMessage({type:'hello'});
+ if(Q.get('screen')==='1')document.documentElement.classList.add('quiet');
+ /* the prompter's keys work in its own window too; F: full screen */
+ addEventListener('keydown',e=>{if(e.metaKey)return;if(e.key.toLowerCase()==='f'&&!e.ctrlKey&&!e.altKey){e.preventDefault();document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});return}
+  if(/^( |[0-9]|Arrow(Up|Down))$/.test(e.key)||/^(Digit|Numpad)\d$/.test(e.code)){e.preventDefault();bus.postMessage({type:'key',key:e.key,code:e.code,altKey:e.altKey,ctrlKey:e.ctrlKey})}});
+}else{const base=(/^(\/[a-z0-9]{20})\/scroll\/?$/.exec(location.pathname)||[])[1]||'';
+ if(base){const id=Math.random().toString(36).slice(2,12)+Date.now().toString(36);let since=0,fails=0;
+  const next=()=>fetch(base+'/poll?ch=scroll&kind=scroll&id='+id+'&since='+since,{cache:'no-store',signal:AbortSignal.timeout?AbortSignal.timeout(35000):undefined}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{fails=0;since=j.seq||0;(j.msgs||[]).forEach(got);next()}).catch(()=>{fails++;setTimeout(next,Math.min(5000,800*fails))});next()}
+ else{const open=()=>{const s=new EventSource('/output/events?kind=scroll');s.onmessage=e=>{try{got(JSON.parse(e.data))}catch(x){}};s.onerror=()=>{if(s.readyState===2){s.close();setTimeout(open,2000)}}};open()}
+ try{navigator.wakeLock?.request('screen').catch(()=>{})}catch(e){}}
+</script></body></html>

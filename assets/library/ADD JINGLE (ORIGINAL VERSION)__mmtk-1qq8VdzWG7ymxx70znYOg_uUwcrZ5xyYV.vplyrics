@@ -1,0 +1,77 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ADD JINGLE (ORIGINAL VERSION)",
+    "lines": [
+      "Minsan ay nagtatanong",
+      "ng kahulugan ng buhay",
+      "Sa bawat landas na ’king tinatahak",
+      "Diwa ay naglalakbay",
+      "Naghahanap ng kat’wiran",
+      "Kapayapaan aking hinahanap",
+      "Akin ngang nakita ang landas ng buhay",
+      "Kay Kristo Hesus na minamahal",
+      "Sa bawat landas na ating lalakaran",
+      "Ipagtanong natin daan ng kat’wiran",
+      "Kung saan natin masusumpungan",
+      "Ang tunay na kapahingahan",
+      "Aral na sakdal tunay na madalisay",
+      "Sa kasulatan mapapatunayan",
+      "Kung saan natin masusumpungan",
+      "Ang Dating Daan katotohanan",
+      "Sa bawat landas na ating lalakaran",
+      "Ipagtanong natin daan ng kat’wiran",
+      "Kung saan natin masusumpungan",
+      "Ang tunay na kapahingahan",
+      "Aral na sakdal tunay na madalisay",
+      "Sa kasulatan mapapatunayan",
+      "Kung saan natin masusumpungan",
+      "Ang Dating Daan katotohanan",
+      "Ang Dating Daan tunay na buhay"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "ADD JINGLE (ORIGINAL VERSION)",
+    "picture": "ADD Jingle (Original Version) - Fil, EN, BP, ES (UNOFFICIAL EN).jpg",
+    "pictureId": "1qq8VdzWG7ymxx70znYOg_uUwcrZ5xyYV",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,82 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "ANG DALANGIN SA DIOS (BUONG PAGGAWA)",
+    "lines": [
+      "Kay palad ng bayan sa isang tulad mo",
+      "Sa taglay mong karunungan",
+      "Ang buhay mo’t lakas at buong paggawa",
+      "Sa Dios pinakasangkapan",
+      "Kahit dukhang naturingan",
+      "Kat’wiran ang kayamanan",
+      "Ang dalangin sa Dios",
+      "Ikaw ay maingatan",
+      "Hanggang sa pagbabalik",
+      "Hanggang sa pagbabalik",
+      "Ni Hesus na giliw",
+      "Hinirang ka ng Dios sa gitna ng bayan Niya",
+      "Sa huling kapanahunan",
+      "Dalisay ang puso, tapat kung magmahal",
+      "Kat’wira’y naunawaan",
+      "Ngunit higit sa lahat ay",
+      "taglay ang katotohanan",
+      "Ang dalangin sa Dios",
+      "Ikaw ay maingatan",
+      "Hanggang sa pagbabalik",
+      "Hanggang sa pagbabalik",
+      "Ni Hesus na giliw",
+      "Ang mithi ng puso mo’y maakay",
+      "Ang kapatiran sa pagtatapat",
+      "Ang dalangin sa Dios",
+      "Ikaw ay maingatan",
+      "Hanggang sa pagbabalik",
+      "Hanggang sa pagbabalik",
+      "Ni Hesus na giliw",
+      "Kay palad ng bayan sa isang sugong tulad mo"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "ANG DALANGIN SA DIOS (BUONG PAGGAWA)",
+    "picture": "Ang Dalangin sa Dios (Buong Paggawa) - Fil, BP, ES.jpg",
+    "pictureId": "1mdXyFDSDRcKgWofAAXWONyoM9B1_RUOy",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

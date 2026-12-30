@@ -1,0 +1,68 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "SLEEPLESS NIGHTS (AWIT NG SAMBAHAYAN DEC 2014) (Adaptation)",
+    "lines": [
+      "Pagdaramdam ng aking puso",
+      "Ay agad na naglalaho",
+      "Kung maalala tapat na pangako",
+      "Ang pangako Niya’y magbabalik",
+      "Upang pawiin itong sakit",
+      "Ako’y naghihintay na may pananabik",
+      "Dumating Ka, Oh Hesus ko",
+      "Pahirin Mo ang luha ko",
+      "Ang mga gabing walang idlip",
+      "Wakasan Mo ang pananabik",
+      "Ipagsama Mo, Paraisong langit",
+      "Parito Ka, Oh Hesus ko",
+      "Pahirin Mo ang luha ko",
+      "Ang pangako Niya’y magbabalik",
+      "Upang pawiin itong sakit",
+      "Ako’y naghihintay na may pananabik"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "SLEEPLESS NIGHTS (AWIT NG SAMBAHAYAN DEC 2014) (Adaptation)",
+    "picture": "Adaptation - Sleepless Nights (Awit ng Sambahayan Dec 2014) - Fil, EN, BP, ES.jpg",
+    "pictureId": "1al0iqMW62JNCWhCTuZykePyUOBlwOoW5",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}

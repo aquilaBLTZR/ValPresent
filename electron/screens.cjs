@@ -18,7 +18,8 @@
 // output window's bounds.
 const { BrowserWindow, ipcMain, screen } = require("electron");
 
-const KINDS = { project: "Project Output", vjloop: "VJ Loop Output" };
+const KINDS = { project: "Project Output", vjloop: "VJ Loop Output", scroll: "Scrolling Output" };
+const kindOf = p => p.get("scroll") === "1" ? "scroll" : p.get("vj") === "1" ? "vjloop" : "project";
 
 function createScreens({ getMainWindow, isMainSender, icon, testMode }) {
   const outputs = {}; // kind -> { win, id, label, name, waiting }
@@ -100,7 +101,7 @@ function createScreens({ getMainWindow, isMainSender, icon, testMode }) {
       if (w.isDestroyed() || w === mw) return false;
       try {
         const p = new URL(w.webContents.getURL()).searchParams;
-        return p.get("output") === "1" && (p.get("vj") === "1") === (kind === "vjloop");
+        return p.get("output") === "1" && kindOf(p) === kind;
       } catch { return false; }
     });
   }
@@ -129,7 +130,7 @@ function createScreens({ getMainWindow, isMainSender, icon, testMode }) {
     try {
       const p = new URL(url).searchParams;
       if (p.get("screen") !== "1" || p.get("output") !== "1") return null;
-      kind = p.get("vj") === "1" ? "vjloop" : "project";
+      kind = kindOf(p);
     } catch { return null; }
     const d = pending[kind] && byId(pending[kind].id);
     if (!d) return { deny: true };
@@ -148,7 +149,7 @@ function createScreens({ getMainWindow, isMainSender, icon, testMode }) {
     try {
       const p = new URL(url).searchParams;
       if (p.get("screen") !== "1") return false;
-      kind = p.get("vj") === "1" ? "vjloop" : "project";
+      kind = kindOf(p);
     } catch { return false; }
     const d = pending[kind] && byId(pending[kind].id);
     delete pending[kind];

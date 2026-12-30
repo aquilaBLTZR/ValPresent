@@ -22,7 +22,7 @@ button{background:var(--panel);border:1px solid var(--line);border-radius:10px;p
 button:active{transform:scale(.97)}
 header{position:relative;z-index:5;flex:none;display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:rgba(16,18,22,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header b{font-weight:800;letter-spacing:.02em}
-header .role{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(88,167,255,.4);border-radius:20px;padding:3px 8px}
+header .role{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(88,167,255,.4);border-radius:20px;padding:3px 8px;white-space:nowrap}
 header .who{margin-left:auto;font-size:12px;color:var(--muted);max-width:40vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #dot{width:9px;height:9px;border-radius:50%;background:#555;flex:none}#dot.on{background:var(--live)}#dot.wait{background:#e9b949}
 .card{max-width:420px;margin:12vh auto 0;padding:20px;text-align:center;overflow:auto}
@@ -44,16 +44,19 @@ select{flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid var(-
 .tabs button{flex:1;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
 .tabs button.on{color:var(--acc);border-color:rgba(88,167,255,.55);background:rgba(88,167,255,.1)}
 body[data-role=full] .tabs{display:flex}
-body[data-role=full][data-tab=lyrics] #vj,body[data-role=full][data-tab=vj] #lyrics{display:none}
-body[data-role=lyrics] #vj,body[data-role=vj] #lyrics{display:none}
+body[data-role=full]:not([data-tab=lyrics]) #lyrics,body[data-role=full]:not([data-tab=vj]) #vj,body[data-role=full]:not([data-tab=scroll]) #scroll{display:none}
+body:not([data-role=full]):not([data-role=lyrics]) #lyrics,body:not([data-role=full]):not([data-role=vj]) #vj,body:not([data-role=full]):not([data-role=scroll]) #scroll{display:none}
 h2{margin:2px 2px 6px;font-size:11px;letter-spacing:.12em;color:var(--muted);font-weight:800;text-transform:uppercase;display:flex;gap:8px;align-items:center}
 h2 i{font-style:normal;color:var(--text);letter-spacing:0;text-transform:none;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#lyrics,#vj{flex:1;min-height:0;display:flex;flex-direction:column}
-#lyrics>*,#vj>*{flex:none}
-#lines,#loops,#grid{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;align-content:start}
+#lyrics,#vj,#scroll{flex:1;min-height:0;display:flex;flex-direction:column}
+#lyrics>*,#vj>*,#scroll>*{flex:none}
+#lines,#para,#loops,#grid{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;align-content:start}
 .ctl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:6px}
 .ctl button{font-weight:800;letter-spacing:.06em;padding:14px 6px}
-.ctl.one{grid-template-columns:1fr}
+.ctl.one{grid-template-columns:1fr}.ctl.two{grid-template-columns:1fr 1fr}.ctl.nine{grid-template-columns:repeat(9,minmax(0,1fr));gap:4px}.ctl.nine button{padding:12px 0}
+.ctl button.on{color:#fff;background:#1e6fd6;border-color:var(--acc)}.ctl button:disabled{opacity:.4}
+#scroll:not(.on)>:not(#sOn),#scroll.on>#sOn{display:none}
+#para{list-style:none;margin:0;padding:0 0 4px;display:grid;gap:4px}#para button{width:100%;text-align:center;padding:8px 10px;font-size:14px;line-height:1.3;border-radius:8px;white-space:pre-line;background:#fff;color:#000;border-color:#cdd6e0}#para button.live{box-shadow:inset 0 0 0 3px var(--acc)}#para span{display:block}#para .e{color:#7a00cc}#para .p{color:#0000e6}#para .s{font-style:italic}#para .c{font-size:11px}#para .o{font-weight:700}
 #vis.off{color:#ffb4b4;border-color:rgba(255,120,120,.45)}
 #lines{list-style:none;margin:0;padding:0 0 4px;display:grid;gap:4px}
 #lines button{width:100%;text-align:left;padding:7px 10px;font-size:14px;line-height:1.28;border-radius:8px;white-space:pre-line}
@@ -97,9 +100,9 @@ h2 .sm{margin-left:auto;padding:6px 10px;border-radius:8px;letter-spacing:.06em}
 [hidden]{display:none!important}
 @media(min-width:900px){
  body[data-role=full] .tabs{display:none}
- body[data-role=full] main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);align-items:stretch}
+ body[data-role=full] main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto minmax(0,1fr);align-items:stretch}
  body[data-role=full] .pv,body[data-role=full] .row{grid-column:1/-1}
- body[data-role=full][data-tab] #vj,body[data-role=full][data-tab] #lyrics{display:flex}
+ body[data-role=full][data-tab] #vj.sec,body[data-role=full][data-tab] #lyrics.sec,body[data-role=full][data-tab] #scroll.sec{display:flex}
  .pv{height:min(calc((100vw - 20px)*.5625),40vh);height:min(calc((100vw - 20px)*.5625),40dvh)}
 }
 </style>
@@ -114,13 +117,21 @@ h2 .sm{margin-left:auto;padding:6px 10px;border-radius:8px;letter-spacing:.06em}
 <main id="app" hidden>
  <div class="pv"><video id="pvv" autoplay playsinline muted disablepictureinpicture hidden></video><img id="pv" alt="Project Output preview"><span>PROJECT OUTPUT</span></div>
  <div class="row"><select id="pl" aria-label="Playlist"></select><select id="song" aria-label="Song"></select><button type="button" id="songsB" class="sm" title="Add or delete songs">SONGS</button></div>
- <nav class="tabs"><button type="button" data-tab="lyrics" class="on">LYRICS</button><button type="button" data-tab="vj">VJ LOOPS</button></nav>
- <section id="lyrics">
+ <nav class="tabs"><button type="button" data-tab="lyrics" class="on">LYRICS</button><button type="button" data-tab="scroll">SCROLLING</button><button type="button" data-tab="vj">VJ LOOPS</button></nav>
+ <section id="lyrics" class="sec">
   <div class="ctl"><button type="button" id="prev">‹ PREV</button><button type="button" id="vis">HIDE</button><button type="button" id="next">NEXT ›</button></div>
   <h2>LYRICS <i id="title"></i><button type="button" id="preB" class="sm" title="Text and animation presets">PRESETS</button></h2>
   <ol id="lines"></ol>
  </section>
- <section id="vj">
+ <section id="scroll" class="sec">
+  <button type="button" id="sOn" style="padding:16px;font-weight:800;letter-spacing:.06em">OPEN SCROLLING MODE</button>
+  <div class="ctl"><button type="button" id="sTop">TOP</button><button type="button" id="sPlay">PLAY</button><button type="button" id="sSync" title="The scrolling and the lyrics move together">SYNC</button></div>
+  <div class="ctl nine" id="sSpd" role="group" aria-label="Speed"></div>
+  <div class="ctl two"><button type="button" data-mv="-250" aria-label="Up">▲</button><button type="button" data-mv="250" aria-label="Down">▼</button></div>
+  <div class="ctl two"><button type="button" data-mu="0">REGULAR</button><button type="button" data-mu="1">MULTILANGUAGE</button></div>
+  <ol id="para"></ol>
+ </section>
+ <section id="vj" class="sec">
   <div class="ctl"><button type="button" id="vprev">‹ PREV</button><button type="button" id="vstop">STOP</button><button type="button" id="vnext">NEXT ›</button></div>
   <h2><span id="vjh">VJ LOOPS</span><button type="button" id="upB" class="sm" title="Send VJ loops from this device">+ ADD LOOPS</button></h2>
   <div id="loops"></div>
@@ -228,6 +239,7 @@ function render(){if(!S)return;
  ol.classList.toggle('hidden',!S.visible);
  ol.querySelectorAll('button').forEach(b=>b.classList.toggle('live',+b.dataset.i===S.live));
  if(S.live!==lastLive||S.song!==lastSong){let b=ol.querySelector('button.live');if(!b||(!document.hidden&&center(ol,b,S.song!==lastSong))){lastLive=S.live;lastSong=S.song}}
+ scrolling();
  let vis=$('#vis');vis.textContent=S.visible?'HIDE':'SHOW';vis.classList.toggle('off',!S.visible);
  let layers=S.layout==='layers';$('#loops').hidden=layers;$('#grid').hidden=!layers;$('#vjh').textContent=layers?'VJ LAYERS':'VJ LOOPS';extras();
  $('#vprev').hidden=$('#vnext').hidden=layers;$('#vstop').parentNode.classList.toggle('one',layers);$('#vstop').textContent=layers?'CLEAR ALL':'STOP';
@@ -241,6 +253,19 @@ function render(){if(!S)return;
    let rows=C.layers.map((L,li)=>({L,li})).reverse().map(({L,li})=>'<div class="lr" style="grid-template-columns:'+tmpl+'"><button type="button" class="ln" data-clear="'+li+'" title="Clear this layer">'+esc(L.name)+'</button>'+
     L.cells.map((id,c)=>{let l=id&&by.get(id);return '<button type="button" class="tile'+(l?'':' empty')+(L.liveCol===c&&l?' live':'')+'" data-layer="'+li+'" data-col="'+c+'">'+(l&&l.thumb?'<img alt="" loading="lazy" src="'+BASE+'/thumb/'+encodeURIComponent(l.id)+'">':'')+(l?'<span>'+esc(l.name)+'</span>':'')+'</button>'}).join('')+'</div>').join('');
    g.innerHTML=head+rows}}}
+/* 3.0 Scrolling: the text as it scrolls, the paragraph at the reading line marked; a tap goes there */
+let lastAt=-2,lastPara='';
+function scrolling(){let z=S.scroll||{},box=$('#scroll'),on=!!z.on;box.classList.toggle('on',on);if(!on){lastAt=-2;return}
+ let ol=$('#para'),ps=z.ps||(S.lines||[]).map(t=>[['o',t]]),sig=JSON.stringify(ps);
+ if(lastPara!==sig){lastPara=sig;lastAt=-2;ol.innerHTML=ps.map((p,i)=>'<li><button type="button" data-i="'+i+'">'+p.map(r=>'<span class="'+(/^[oepsc]$/.test(r[0])?r[0]:'o')+'">'+esc(r[1]||' ')+'</span>').join('')+'</button></li>').join('')}
+ ol.querySelectorAll('button').forEach(b=>b.classList.toggle('live',+b.dataset.i===z.at));
+ if(z.at!==lastAt){let b=ol.querySelector('button.live');if(!b||(!document.hidden&&center(ol,b,lastAt===-2)))lastAt=z.at}
+ $('#sPlay').textContent=z.play?'PAUSE':'PLAY';$('#sPlay').classList.toggle('on',!!z.play);$('#sSync').classList.toggle('on',!!z.sync);
+ if(!$('#sSpd').firstChild)$('#sSpd').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');
+ $('#sSpd').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.n===Math.abs(z.sp)));
+ box.querySelectorAll('[data-mu]').forEach(b=>{b.classList.toggle('on',(b.dataset.mu==='1')===!!z.multi);if(b.dataset.mu==='1')b.disabled=!z.has})}
+$('#sOn').onclick=()=>cmd('scrollon',{index:1});$('#sTop').onclick=()=>cmd('scrolltop');$('#sPlay').onclick=()=>cmd('scrollplay',{index:S.scroll&&S.scroll.play?0:1});$('#sSync').onclick=()=>cmd('scrollsync',{index:S.scroll&&S.scroll.sync?0:1});
+$('#scroll').addEventListener('click',e=>{let b=e.target.closest('button');if(!b||b.id)return;let d=b.dataset;if(d.n)cmd('scrollspeed',{index:+d.n});else if(d.mv)cmd('scrollmove',{index:+d.mv});else if(d.mu)cmd('scrollmulti',{index:+d.mu});else if(d.i)cmd('scrollto',{index:+d.i})});
 $('#go').onclick=()=>{let n=$('#name').value.trim()||guess();localStorage.setItem('vp-control-name',n);hello()};
 $('#name').value=localStorage.getItem('vp-control-name')||guess();
 $('#name').addEventListener('keydown',e=>{if(e.key==='Enter')$('#go').click()});
@@ -317,7 +342,7 @@ function drawUp(){let busy=UP.find(u=>u.state==='up'||u.state==='add'),pc=u=>Mat
  for(const u of UP){let e=box.querySelector('[data-u="'+u.k+'"]');if(!e)continue;e.querySelector('u')?.style.setProperty('--p',pc(u)+'%');e.querySelector('span').textContent=u.state==='wait'?'Waiting':u.state==='up'?pc(u)+'% of '+(u.f.size/1048576).toFixed(1)+' MB'+(u.song?' · for “'+u.song+'”':''):u.state==='add'?'Adding to vPresenter…':u.msg}}
 $('#ul').addEventListener('click',e=>{let b=e.target.closest('[data-a]');if(!b)return;let u=UP.find(x=>x.k===+b.closest('.up').dataset.u);if(!u)return;if(b.dataset.a==='again'){u.state='wait';u.msg='';drawUp();runUp()}else{u.stop=true;if(u.id)fetch(BASE+'/upload/'+u.id+'/cancel?device='+device,{method:'POST'}).catch(()=>{});try{u.x?.abort()}catch(e){}UP.splice(UP.indexOf(u),1);drawUp()}});
 addEventListener('beforeunload',e=>{if(upOn)e.preventDefault()});
-if(ROLE!=='lyrics'){addEventListener('dragover',e=>{if([...e.dataTransfer.types].includes('Files'))e.preventDefault()});addEventListener('drop',e=>{let f=[...e.dataTransfer.files];if(!f.length)return;e.preventDefault();if($('#app').hidden)return;openSheet('up','ADD VJ LOOPS');addFiles(f)})}
+if(ROLE==='full'||ROLE==='vj'){addEventListener('dragover',e=>{if([...e.dataTransfer.types].includes('Files'))e.preventDefault()});addEventListener('drop',e=>{let f=[...e.dataTransfer.files];if(!f.length)return;e.preventDefault();if($('#app').hidden)return;openSheet('up','ADD VJ LOOPS');addFiles(f)})}
 /* what the panels show, at every change of the state */
 function extras(){if(!S||!pane)return;if(pane==='songs')songList();
  if(pane==='pre'){if(!pre||S.presets&&S.presets.rev!==pre.rev)loadPre();if(pre){if(!$('#pl2').firstChild)drawPre();markPre()}}

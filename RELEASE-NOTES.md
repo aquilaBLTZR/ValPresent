@@ -1,3 +1,16 @@
+## What's new in vPresenter 3.0 Beta 1
+
+The beta is an app of its own beside vPresenter 2.0, so you can try it without touching your live songs. The first time it opens, it offers to copy your 2.0 library.
+
+- **New Scrolling mode**: the button above the output opens a second screen beside the lyrics that scrolls the whole song, as DHN Prompter does. Click it, then: Space plays and pauses, 1 to 9 set the speed (with Alt: backwards), 0 pauses, the arrows move, Alt+0 goes to the top
+- **Sync**: one button ties the two together. The lyric at the blue reading line goes live as the text scrolls, and choosing a lyric scrolls to it. Off, each runs by itself. Drag the line to move it
+- **Multilanguage**: songs with Tagalog, English, Portuguese and Spanish together can scroll with every language, each lyric in its place. 490 texts have it, 247 of them new
+- **Scrolling Output**: its own window, straight to a screen, in a web browser or OBS, or over Broadcast Link
+- **Scrolling Control**: a new link in Wireless Control. One person runs the scroll from a phone or another computer while you run the lyrics. Full Control has it too
+- **93 new songs** in the library
+
+**Please check before a service:** the 247 new multilanguage texts were read from the MMTK pictures by text recognition. A word here and there can be wrong.
+
 ## What's new in vPresenter 2.0.21
 
 - **Search songs by their lyrics**: type any words you remember in the song search, not only the title. Songs with those words show up with the line they are in, and your words stand out

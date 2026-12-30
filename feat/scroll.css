@@ -1,0 +1,35 @@
+/* 3.0 Scrolling mode: its button above the output, and its own viewport beside the lyrics (scroll.js) */
+body.vps-ui .stage{padding-top:32px}
+body.vps-ui.output-connected .stage{padding-top:32px}
+body.vps-ui.output-connected.vp-proxy-on .stage{padding-top:32px!important;padding-bottom:8px!important}
+.stage>#scrollModeButton{position:absolute;top:5px;left:50%;transform:translateX(-50%);z-index:2;width:auto;height:22px;min-height:0;margin:0;padding:0 10px;display:inline-flex;align-items:center;gap:6px;font-size:9px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+body.vps-on.vps-ui .stage,body.vps-on.vps-ui.output-connected .stage,body.vps-on.vps-ui.output-connected.vp-proxy-on .stage{padding-right:calc(var(--vps-half,50%) + 5px)!important}
+body.vps-on .stage>#scrollModeButton{left:8px;transform:none}
+body.vps-on .stage>#outputScreen#outputScreen{width:var(--vps-w,100%)!important;height:var(--vps-h,auto)!important;max-width:none!important;max-height:none!important;flex:none!important;aspect-ratio:auto!important}
+body.vps-on .stage .vj-still-monitor,body.vps-on .stage .vj-monitor-splitter{display:none!important}
+#vpScroller{display:none;position:absolute;top:32px;bottom:8px;left:calc(50% + 5px);right:8px;align-items:center;justify-content:center;container-type:size}
+body.vps-on #vpScroller{display:flex}
+#vpsView{width:min(100cqw,177.778cqh);aspect-ratio:16/9;border-radius:2px;outline:1px solid #393b3e;cursor:default;user-select:none}
+#vpsView:focus{outline:2px solid #58a7ff;outline-offset:0}
+#vpsView .vps-none{position:absolute;inset:0;display:none;place-items:center;font:600 12px Inter,system-ui,sans-serif;color:#51606f}
+#vpsView.none .vps-none{display:grid}
+.vp20-alpha[hidden]{display:none!important}/* Scrolling Output's web dialog: its page is never see-through */
+/* the reading line */
+.vps-mk{position:absolute;left:0;right:0;height:14px;margin-top:-7px;cursor:ns-resize;touch-action:none;z-index:2}
+.vps-mk:before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:#1e7bf2;opacity:.55}
+.vps-mk:after{content:"";position:absolute;left:0;top:1px;border:6px solid transparent;border-left:9px solid #1e7bf2}
+.vps-mk:hover:before,.vps-mk:focus-visible:before{opacity:1}
+#vpsBar{display:none;position:absolute;top:5px;right:8px;max-width:calc(100% - 160px);height:22px;z-index:2;align-items:center;justify-content:flex-end;gap:6px;min-width:0}
+body.vps-on #vpsBar{display:flex}
+#vpsBar button{width:auto;height:22px;min-height:0;min-width:0;margin:0;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:9px;font-weight:700;letter-spacing:.06em;white-space:nowrap;border-radius:4px;border:1px solid var(--k58,#3b3f45);background:var(--k69,#1d2024);color:inherit;overflow:hidden;cursor:pointer}
+#vpsBar button.on{background:#1e6fd6;border-color:#58a7ff;color:#fff}
+#vpsBar button:disabled{opacity:.4;cursor:default}
+#vpsBar .g{display:flex;min-width:0}#vpsBar .g>*{border-radius:0!important;margin-left:-1px!important}
+#vpsBar .g>:first-child{border-radius:4px 0 0 4px!important;margin-left:0!important}#vpsBar .g>:last-child{border-radius:0 4px 4px 0!important}
+#vpsBar .g button{flex:0 1 auto}#vpsBar .g button>span{overflow:hidden;text-overflow:ellipsis}
+#vpsBar .n{min-width:24px;height:22px;box-sizing:border-box;display:grid;place-items:center;font-size:11px;font-weight:700;border:1px solid var(--k58,#3b3f45);font-variant-numeric:tabular-nums}
+#vpsBar .sq{padding:0;width:26px;flex:none}
+html[data-theme-light="1"] #vpsBar button:not(.on){background:#fff;border-color:var(--lt-line-soft,#c5cdd6);color:#24303c}
+html[data-theme-light="1"] #vpsBar .n{border-color:var(--lt-line-soft,#c5cdd6);color:#24303c}
+html[data-theme-light="1"] #vpsBar button.on{background:var(--lt-fill,#1e6fd6);color:#fff}
+html[data-theme-light="1"] body.vps-on .stage>#scrollModeButton{background:var(--lt-fill,#1e6fd6)!important;color:#fff!important}

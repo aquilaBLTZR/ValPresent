@@ -19,6 +19,7 @@ const path = require("path");
 function plainNotes(n) {
   if (Array.isArray(n)) n = n.map(x => (x && x.note) || "").join("\n");
   return String(n || "")
+    .replace(/^#+ +/gm, "").replace(/^- +/gm, "• ").replace(/\*\*/g, "") // the notes come as Markdown, in latest.yml
     .replace(/<li[^>]*>/gi, "• ").replace(/<br\s*\/?>|<\/(p|li|h\d|div|ul|ol)>/gi, "\n").replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&")
     .replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim().slice(0, 4000);
@@ -53,6 +54,8 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
   }
 
   function setup() {
+    // The beta's own feed (package.json build.publish): the release "v3-beta-update". Never the repository's latest release: that is
+    // what installed 2.0 copies update from, and the beta must not reach them.
     if (!app.isPackaged && !TEST) { upd.state = "unsupported"; return; }
     try { updater = require("electron-updater").autoUpdater; } catch (e) { console.error("updater", e); upd.state = "unsupported"; return; }
     if (TEST) {

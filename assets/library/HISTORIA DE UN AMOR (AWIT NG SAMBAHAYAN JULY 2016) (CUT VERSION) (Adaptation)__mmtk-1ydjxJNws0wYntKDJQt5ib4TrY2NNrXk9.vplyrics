@@ -1,0 +1,76 @@
+{
+  "format": "VPresentLyrics",
+  "version": 1,
+  "song": {
+    "name": "HISTORIA DE UN AMOR (AWIT NG SAMBAHAYAN JULY 2016) (CUT VERSION) (Adaptation)",
+    "lines": [
+      "’Di masabi ng labi ang ligaya",
+      "Sa pagkaunawa ng aral Niya",
+      "Salamat Oh aming Ama",
+      "Kaloob Mo na pag-asa",
+      "Kami ay sumasamba",
+      "Magpapasalamat sa habang buhay",
+      "’Pagka’t ’Yong hinango sa kadiliman",
+      "At sa kawalang pag-asa",
+      "Binigyan mo ng ligaya",
+      "Salamat sa ’Yo Ama",
+      "Ito ang kasaysayan ng aming pag-ibig",
+      "Na sa ami’y kaloob ng Dios ng langit",
+      "Kayamanang ’di malirip na walang kahulilip",
+      "Sa puso namin at isip ay ’di ipagpapalit",
+      "ay ’di ipagpapalit",
+      "Lagi Kang mamahalin Amang banal",
+      "Yamang Ikaw ang nagturo na magmahal",
+      "Sa bayan Mong walang hanggan",
+      "Ika’y aming aawitan magpakailan kailanman",
+      "Ito ang kasaysayan ng aming pag-ibig",
+      "Na sa ami’y kaloob ng Dios ng langit",
+      "Kayamanang ’di malirip na walang kahulilip",
+      "Sa puso namin at isip ay ’di ipagpapalit",
+      "ay ’di ipagpapalit"
+    ]
+  },
+  "lyricsSettings": {
+    "style": {
+      "font": "Montserrat",
+      "bold": true,
+      "italic": false,
+      "shadow": false,
+      "shadowStrength": 8,
+      "shadowColor": "#000000",
+      "glow": false,
+      "glowStrength": 10,
+      "glowColor": "#69b7ff",
+      "outlineSize": 0,
+      "outlineColor": "#000000",
+      "gradient": false,
+      "color": "#ffffff",
+      "colorEnd": "#3286d7",
+      "in": "FADE",
+      "movement": "STILL",
+      "out": "FADE",
+      "reveal": "FULL",
+      "inDur": 300,
+      "movDur": 800,
+      "outDur": 300,
+      "x": 0,
+      "y": 0,
+      "size": 100
+    },
+    "position": {
+      "x": 0,
+      "y": 0,
+      "size": 100
+    }
+  },
+  "source": {
+    "tab": "MMTK LYRICS",
+    "location": "MMTK lyrics pictures (Google Drive)",
+    "indexTitle": "HISTORIA DE UN AMOR (AWIT NG SAMBAHAYAN JULY 2016) (CUT VERSION) (Adaptation)",
+    "picture": "Adaptation - Historia De Un Amor (Awit ng Sambahayan July 2016) (CUT Version) - Fil, EN, BP, ES.jpg",
+    "pictureId": "1ydjxJNws0wYntKDJQt5ib4TrY2NNrXk9",
+    "language": "main",
+    "readBy": "text recognition"
+  },
+  "exportedAt": "2026-12-30T00:00:00.000Z"
+}
