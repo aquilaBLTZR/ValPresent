@@ -2,6 +2,7 @@
 
 The 247 multilanguage texts below were read from the MMTK pictures by text recognition: about 98 of 100 words are right where they could be measured against the library.
 Read each one against its picture before using it live. To correct one: edit its `*__mmtk-*.vplyrics` in `assets/library`, then run `node tools/dhn-library/multi.cjs`. A line you add or take out also needs its letter added or taken out in `langs`.
+The new songs' own texts in one language (93) were taken from the same reading: correct a mistake in both files.
 
 ## First: a row of the picture may be missing
 

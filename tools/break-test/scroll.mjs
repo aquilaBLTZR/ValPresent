@@ -40,7 +40,9 @@ ok('while it plays the lyrics follow, one by one', seen.length > 2 && seen.every
 await m.ev(`document.querySelector('#lyriclist .lyric').focus();1`); await m.key('ArrowDown'); await sleep(900); let n = await st(); ok('lyrics clicked: the arrow is the lyrics\' again', n.live === s.live + 1 && n.lyric === n.live, [s.live, n.live, n.lyric]);
 
 // 4. outputs: the window, the browser page
-await m.ev(`vpOpenScrollOutput();1`); await sleep(1500); const isSc = u => /scroll\.html/.test(u); const o = await connect(isSc, PORT); const at = p => p.ev(`(()=>{let m=V.of(V.y);return[V.doc?.k,m.p,+m.f.toFixed(3),V.doc?.ps.length,V.doc?.multi]})()`);
+const item = async t => { await m.clickSel('#vpScroller [data-out], [data-out]'); await sleep(200); const r = await m.ev(`(()=>{let b=[...document.querySelectorAll('#vpMenu button')],x=b.find(x=>x.textContent.includes(${JSON.stringify(t)}));if(!x)return b.map(x=>x.textContent);x.id='bt-item';return 1})()`); if (r === 1) await m.clickSel('#bt-item'); await sleep(300); return r; };
+let it = await item('Web Address'); ok('its menu: Web Address opens that window', it === 1 && await m.ev(`document.querySelector('#vp20WebModal').classList.contains('open')`), it); await m.ev(`document.querySelector('#vp20WebModal').classList.remove('open');1`);
+it = await item('Open as a Window'); await sleep(1500); ok('its menu: Open as a Window opens one', it === 1 && (await targets(PORT)).some(t => /scroll\.html/.test(t.url)), it); const isSc = u => /scroll\.html/.test(u); const o = await connect(isSc, PORT); const at = p => p.ev(`(()=>{let m=V.of(V.y);return[V.doc?.k,m.p,+m.f.toFixed(3),V.doc?.ps.length,V.doc?.multi]})()`);
 const mine = () => m.ev(`(()=>{let s=vpScroller.state(),a=vpScroller.view.of(s.y);return[s.doc.k,a.p,+a.f.toFixed(3),s.doc.ps.length,s.doc.multi]})()`);
 await sleep(500); let x = await at(o), y = await mine(); ok('the output window shows the same place', x[0] === y[0] && x[1] === y[1] && Math.abs(x[2] - y[2]) < .03, [x, y]);
 await o.key(' '); await sleep(1200); s = await st(); ok('its own keys work', s.play); x = await at(o); y = await mine(); ok('it keeps up while playing', Math.abs(x[1] + x[2] - y[1] - y[2]) < .12, [x, y]); await o.key('0'); if (PICS) await o.shot(PICS + '/window.png');
@@ -50,6 +52,9 @@ ok('a browser page gets the text and the place, and no lyrics messages', /vp-scr
 
 // 5. another song, and off
 await m.ev(`document.querySelectorAll('#songs .song')[1].click();1`); await sleep(500); s = await st(); ok('another song: from its first lyric, standing', !s.play && s.live === 0 && s.lyric === 0, [s.live, s.lyric]); x = await at(o); y = await mine(); ok('the output changed song too', x[0] === y[0]);
+// another playlist while it plays in Sync: that song stands at its live lyric, nothing of the old place
+const pl = await m.ev(`(async()=>{await vpLibrary.duplicate(S.playlistId);let o=vpLibrary.list().find(p=>!p.open);vpScroller.sync(true);vpScroller.go(9);vpScroller.play(true);await new Promise(r=>setTimeout(r,2500));let w=vpScroller.state();await vpLibrary.switchTo(o.id);return[w.play,w.lyric,S.playlistId===o.id]})()`); await sleep(500); s = await st();
+ok('another playlist while it plays: it stands at the live lyric', pl[0] && pl[1] > 0 && pl[2] && !s.play && s.live === 0 && s.lyric === 0, [pl, s.live, s.lyric]);
 await m.clickSel('#scrollModeButton'); await sleep(400); ok('off: the viewport goes, the output is empty', !(await st()).on && (await o.ev(`V.doc`)) === null); o.close(); for (const p of await targets(PORT)) if (isSc(p.url)) await fetch(`http://127.0.0.1:${PORT}/json/close/${p.id}`);
 ok('no errors', !m.logs.filter(l => /EXC|Scrolling mode/.test(l)).length, m.logs.filter(l => /EXC|Scrolling mode/.test(l)).slice(0, 3));
 console.log(bad ? bad + ' FAILED' : 'all passed'); process.exit(bad ? 1 : 0);

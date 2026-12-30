@@ -1,3 +1,7 @@
+## What's new in vPresenter 3.0 Beta 2
+
+- **Fixed**: the Scrolling Output button in the scrolling bar opened its menu, but its items did nothing. Open as a Window, Web Address and the screens work now
+
 ## What's new in vPresenter 3.0 Beta 1
 
 The beta is an app of its own beside vPresenter 2.0, so you can try it without touching your live songs. The first time it opens, it offers to copy your 2.0 library.
@@ -9,7 +13,7 @@ The beta is an app of its own beside vPresenter 2.0, so you can try it without t
 - **Scrolling Control**: a new link in Wireless Control. One person runs the scroll from a phone or another computer while you run the lyrics. Full Control has it too
 - **93 new songs** in the library
 
-**Please check before a service:** the 247 new multilanguage texts were read from the MMTK pictures by text recognition. A word here and there can be wrong.
+**Please check before a service:** the 247 new multilanguage texts and the 93 new songs were read from the MMTK pictures by text recognition. A word here and there can be wrong.
 
 ## What's new in vPresenter 2.0.21
 

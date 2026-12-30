@@ -118,8 +118,8 @@ const vpMulti=(function(){
  const page=()=>location.pathname.replace(/[^/]*$/,'')+'electron/scroll.html?output=1&scroll=1';
  window.vpOpenScrollOutput=function(){if(window.vpScreenBusy&&vpScreenBusy('scroll'))return;set(true);let w=window.open(page(),'VPresenterScrollOutput','popup=yes,width=1280,height=720');if(!w)msg('Could not open the Scrolling Output.')};
  window.vpScrollPage=page;
- function menu(x){let r=x.getBoundingClientRect(),it=[{label:'Open as a Window',run:()=>vpOpenScrollOutput()}];if(window.vpOpenWebOutput&&web)it.push({label:'Web Address…',run:()=>vpOpenWebOutput('scroll')});
-  if(window.vpScreenMenu){it.push({sep:1});for(const s of vpScreenMenu('scroll'))if(s!=='-')it.push({label:(s.on&&s.on()?'✓ ':'')+s.label,hint:s.hint,disabled:!!(s.off&&s.off()),run:s.run})}vpMenu(r.left,r.bottom+4,it)}
+ function menu(x){let r=x.getBoundingClientRect(),it=[{label:'Open as a Window',act:()=>vpOpenScrollOutput()}];if(window.vpOpenWebOutput&&web)it.push({label:'Web Address…',act:()=>vpOpenWebOutput('scroll')});
+  if(window.vpScreenMenu){it.push({sep:1});for(const s of vpScreenMenu('scroll'))if(s!=='-')it.push({label:(s.on&&s.on()?'✓ ':'')+s.label,hint:s.hint,disabled:!!(s.off&&s.off()),act:s.run})}vpMenu(r.left,r.bottom+4,it)}
 
  /* the lyrics' screen keeps its shape in the half that is left */
  const fit=()=>{stage.style.setProperty('--vps-half',stage.clientWidth/2+'px');/* a % padding would be of the box around the stage */let c=getComputedStyle(stage),w=stage.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight),h=stage.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom),r=curRes(),a=r?r.w/r.h:16/9,W=Math.floor(Math.min(w,h*a));if(Z().on&&W>0){stage.style.setProperty('--vps-w',W+'px');stage.style.setProperty('--vps-h',Math.round(W/a)+'px')}};new ResizeObserver(fit).observe(wrap);

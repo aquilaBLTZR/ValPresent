@@ -975,3 +975,8 @@ The test runner now always uses its own throw-away profile (`tools/break-test/.p
 - A test window that is minimized draws nothing, and checks fail: use `BT_OFFSCREEN=1`.
 - O: 12 passed when run alone, as on 2.0.21. Twice before, on a busy computer, it failed at O2, O8 and O11 (the closed app let its port go too late).
 - Not run: the other batches, a real Cloudflare tunnel, a real second screen, a real phone.
+
+## 3.0.0-beta.2 (the Scrolling Output button's menu)
+
+- `scroll.mjs`: all passed, now also through that button's menu (window, web address) and with another playlist opened while it plays in Sync. The menu's
+  screens by hand: sent to a stand-in screen, then off. Nothing else was run again: only the menu's three lines changed.
