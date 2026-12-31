@@ -64,9 +64,16 @@
   Project data: `x.scroll` = `S.scroller` (an older project's true / false counts as none); undo steps and unsaved changes are only multi, sync and mk (`vpScroller.look` / `back`).
   Scrolling Output: `?output=1&scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`); Wireless Control's fourth link (role `scroll`,
   commands `scroll…`). Tests: `scroll.mjs`, `scroll-control.mjs`, `pro-scroll.mjs`. `BT_OFFSCREEN=1` (second-screen.cjs) keeps test windows left of all screens.
+- New songs from DHPrompter (`electron/dhprompter.cjs`, `songsync.js`, `window.vpSongs`; Settings > DHPrompter Songs…): after a sign-in on DHPrompter's own page (its own partition `persist:dhprompter`, no preload), that page
+  is opened out of sight at the start and every 15 minutes; it updates its own copy (IndexedDB `prompterDB`), and `READ` takes the song texts from it once its change listener runs (`changelogUnsubscribe`). Its
+  presence database is blocked in that partition, so a check shows nobody as online. `electron/dhn-songs.cjs` turns the texts into library entries (the same code as `tools/dhn-library`); only what differs from the
+  packaged library is kept (`dhn-songs.json` in the profile) and merged into `libraryEntries` by title. If their page changes, checks end with "did not answer": follow it in `READ`. Never read their database
+  directly and never without a sign-in (the user's decision). Test: `dhprompter.mjs`, a copy started with `--vp-dhp-url=http://127.0.0.1:7451/`.
+- Credits (`credits.js` / `.css`): `vpCredit(name)` = logo and link, under the scroll and in Help > Credits. Links that may open the browser: `CREDIT_SITES` in main.cjs only.
+- The closing TO GOD BE THE GLORY! (`vpsTail`, `doc.tail`) is not in the scroll; Sync leaves it alone while it is live.
 - 1.9 hidden panels (`dock.js`): the x (`.dk-x`) or Show > Show Layout; `S.dock.hL` / `hI` (layers / Input mode) list them, their place in the tree stays (`vpDock.close`, `show`, `has`). The last one cannot be hidden. Anything that measures a panel
   must stand a size of 0 (Preview hidden: `monitors.js` fits by Output).
-- Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
+- Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-Windows.zip` (2.0: no number in the files' names; `tools/release/update-test.ps1` first runs the new installer over the last version, on GitHub only). It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.
 - 2.0's changes come in with a merge of `vpresenter-2.0`; the feature files are merged into `pro/feat` one by one, then injected.

@@ -20,7 +20,7 @@ await m.clickSel('#scrollModeButton'); await sleep(600);
 let s = await st(); ok('button opens the viewport', s.on && await m.ev(`document.querySelector('#vpsView').clientWidth>150`));
 for (let i = 0; i < 40 && !/DHN/.test((await look()).font); i++) await sleep(300); let lk = await look();
 ok("DHN Prompter's font is there (from its site the first time)", /DHN/.test(lk.font) && lk.own === 2, lk.font);
-ok('regular: its size, line height and empty lines between the verses', lk.size === 13.35 && lk.line === 1.12 && lk.top === 1 && lk.gaps.join() === '0,1.12' && lk.n === await m.ev(`libraryEntries.find(e=>e.title==='LAHAT NG BAGAY').lines.filter((l,i,a)=>l.trim()&&i&&!a[i-1].trim()).length+2`), lk); // and after the title, and before TO GOD BE THE GLORY!
+ok('regular: its size, line height and empty lines between the verses', lk.size === 13.35 && lk.line === 1.12 && lk.top === 1 && lk.gaps.join() === '0,1.12' && lk.n === await m.ev(`libraryEntries.find(e=>e.title==='LAHAT NG BAGAY').lines.filter((l,i,a)=>l.trim()&&i&&!a[i-1].trim()).length+1`), lk); // and after the title
 { const g = u => fetch(`http://127.0.0.1:${OV}${u}`).then(async r => [r.status, (await r.arrayBuffer()).byteLength]), f = await g('/scroll/font/bold.ttf'), x = await g('/scroll/font/other.ttf'); ok('the web page gets the font, and nothing else', f[0] === 200 && f[1] > 300000 && x[0] === 404, [f, x]); }
 ok('both screens are 16:9', await m.ev(`['#vpsView','#outputScreen'].every(q=>{let e=document.querySelector(q);return Math.abs(e.offsetWidth/e.offsetHeight-16/9)<.03})`));
 await m.ev(`document.activeElement.blur();1`); await m.key(' '); await sleep(200); ok('keys do nothing before a click on it', !(await st()).play);
@@ -35,7 +35,7 @@ await pic('regular', '.stage');
 ok('multilanguage is there', await m.ev(`!document.querySelector('[data-text="1"]').disabled`)); await m.clickSel('[data-text="1"]'); await sleep(500); s = await st();
 ok('multilanguage text', s.doc.multi); lk = await look();
 ok('multilanguage: its size, line height and empty line between the lyrics', lk.size === 20.35 && lk.line === 1 && lk.top === 1 && lk.gaps.join() === '1', lk);
-let col = await m.ev(`['o','e','p','s'].map(k=>{let c=getComputedStyle(document.querySelector('#vpsView .'+k));return[c.color,c.fontWeight,c.fontStyle].join(' ')})`); ok('its four colours', col.join('|') === 'rgb(0, 0, 0) 600 normal|rgb(153, 0, 255) 600 normal|rgb(0, 0, 255) 600 normal|rgb(0, 0, 0) 400 italic', col); let song = await m.ev(`song().lines`); ok('every lyric has its place', s.doc.an.length === song.length, s.doc.an.length + ' of ' + song.length);
+let col = await m.ev(`['o','e','p','s'].map(k=>{let c=getComputedStyle(document.querySelector('#vpsView .'+k));return[c.color,c.fontWeight,c.fontStyle].join(' ')})`); ok('its four colours', col.join('|') === 'rgb(0, 0, 0) 600 normal|rgb(153, 0, 255) 600 normal|rgb(0, 0, 255) 600 normal|rgb(0, 0, 0) 400 italic', col); let song = await m.ev(`song().lines`); ok('every lyric has its place', s.doc.an.length === song.length - 1 && /^TO GOD BE THE GLORY/i.test(song.at(-1)), s.doc.an.length + ' of ' + song.length);
 await pic('multi', '.stage');
 
 // 3. sync
@@ -47,6 +47,12 @@ await pic('sync', 'body');
 await m.clickSel('[data-text="0"]'); await sleep(300); ok('regular again: at the same lyric', (await st()).lyric === 9); await m.key('9'); await m.key(' '); let seen = []; for (let i = 0; i < 32; i++) { await sleep(100); let q = await st(); if (seen.at(-1) !== q.live) seen.push(q.live); } await m.key('0'); await m.clickSel('[data-text="1"]'); await sleep(300); s = await st();
 ok('while it plays the lyrics follow, one by one', seen.length > 2 && seen.every((x, i) => !i || x === seen[i - 1] + 1), seen); ok('live = the one at the line', s.live === s.lyric, [s.live, s.lyric]);
 await m.ev(`document.querySelector('#lyriclist .lyric').focus();1`); await m.key('ArrowDown'); await sleep(900); let n = await st(); ok('lyrics clicked: the arrow is the lyrics\' again', n.live === s.live + 1 && n.lyric === n.live, [s.live, n.live, n.lyric]);
+
+// the closing line is a lyric only: not in the scroll, and choosing it leaves the scroll where it is, also while SYNC is on
+{ const last = song.length - 1; for (const multi of [true, false]) { await m.ev(`vpScroller.text(${multi});vpScroller.sync(true);showLyric(${last - 1});1`); await sleep(500); const p = await st(); await m.ev(`showLyric(${last});1`); await sleep(500); const q = await st(); await m.ev(`vpScroller.go(1);vpScroller.play(true);1`); await sleep(500); const r = await st(); await m.ev(`vpScroller.play(false);1`);
+  ok((multi ? 'multilanguage' : 'regular') + ': TO GOD BE THE GLORY is not in the scroll, and stays live', !/glory!?"/i.test(await m.ev(`JSON.stringify(vpScroller.state().doc.ps.at(-1))`)) && p.live === last - 1 && q.y === p.y && q.live === last && r.live === last, [p.live, q.live, r.live, q.y - p.y]); } await m.ev(`vpScroller.text(true);showLyric(3);1`); await sleep(500); }
+ok('credits: both names with their logos and links', (await m.ev(`[...document.querySelectorAll('.vps-cr a')].map(a=>[a.href,a.textContent,a.querySelector('img').naturalWidth,a.getBoundingClientRect().height>10].join())`)).join(' ') === 'https://dhnprompter.web.app/,DHPrompter,128,true https://eclyrics.web.app/,ECLyrics,128,true');
+ok('credits: the sentence', (await m.ev(`document.querySelector('.vps-cr').innerText.replace(/\\s+/g,' ').trim()`)) === 'Lyrics outsourced from DHPrompter and ECLyrics');
 
 // 4. outputs: the window, the browser page
 await m.ev(`vpOpenScrollOutput();1`); await sleep(1500); const isSc = u => /scroll\.html/.test(u); const o = await connect(isSc, PORT); const at = p => p.ev(`(()=>{let m=V.of(V.y);return[V.doc?.k,m.p,+m.f.toFixed(3),V.doc?.ps.length,V.doc?.multi]})()`);

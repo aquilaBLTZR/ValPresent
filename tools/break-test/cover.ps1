@@ -30,7 +30,7 @@ $global:found = @{}
   }
   $true }, [IntPtr]::Zero) | Out-Null
 
-$main = ($global:found.Keys | Where-Object { $_ -match '^VPresenter \d' } | Select-Object -First 1)
+$main = ($global:found.Keys | Where-Object { $_ -match '^VPresenter (Pro )?\d' } | Select-Object -First 1)
 if ($Mode -eq 'close') {
   if (-not $main) { Write-Error 'Main window not found'; exit 1 }
   [void][BT.Win]::PostMessage($global:found[$main], 0x0010, [IntPtr]::Zero, [IntPtr]::Zero)  # WM_CLOSE

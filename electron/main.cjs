@@ -6,6 +6,7 @@ const { createOverlayServer } = require("./overlay-server.cjs");
 const { createScrollFonts } = require("./scroll-fonts.cjs");
 protocol.registerSchemesAsPrivileged([{ scheme: "vp-font", privileges: { standard: true, supportFetchAPI: true, corsEnabled: true } }]);
 const { createBroadcast } = require("./broadcast.cjs");
+const { createDhPrompter } = require("./dhprompter.cjs");
 const { createCodec } = require("./vpcodec.cjs");
 const { createFiles } = require("./files.cjs");
 // vPresenter's own folder for files it makes (playlist folders, the OBS text file, VPCodec's spare folder):
@@ -28,7 +29,9 @@ const INDEX_FILE = path.join(__dirname, "..", "index.html");
 // The vPresenter icon on every window (taskbar, Alt-Tab, the output windows). Without it a copy run from the source
 // (npm start) shows Electron's logo; the installed app has the icon in its program file as well.
 const APP_ICON = path.join(__dirname, "..", "assets", "icon.ico");
-const APP_TITLE = "vPresenter Pro 1";
+const APP_TITLE = "vPresenter Pro 2.0";
+// The credits' links (feature file credits.js): they open in the computer's own browser.
+const CREDIT_SITES = ["https://dhnprompter.web.app/", "https://eclyrics.web.app/"];
 // Taskbar details on Windows: the name and icon a pinned button or the jump list shows. A copy run from the source
 // otherwise shows "Electron" there (the name of electron.exe); the installed app gets them from its shortcut.
 function brandWindow(win) {
@@ -54,6 +57,7 @@ let mainWindow;
 let allowMainClose = false;
 let overlay = null;
 let broadcast = null; // 2.0.9 Broadcast Link (electron/broadcast.cjs)
+let dhPrompter = null; // new songs from DHPrompter (electron/dhprompter.cjs)
 // The open Project Output window, for the operator's preview (a live copy of it on the main window's stage).
 let outputWindow = null;
 // VPCodec's own window (2.0, electron/vpcodec.cjs); set up when the app is ready.
@@ -392,6 +396,7 @@ function createMainWindow() {
     if (screens) screens.stop(); // a hidden screen output (its screen gone) would keep the app running
     if (files) files.stopThumbs(); // so would the file manager's hidden thumbnail helper
     if (controlRtc) controlRtc.stop(); // and Wireless Control's live preview helper
+    if (dhPrompter) dhPrompter.close(); // and DHPrompter's page
     // VPCodec only hides when it is closed; with the main window gone it must close for real, or the app keeps running.
     if (codec) {
       codec.stopAll();
@@ -408,6 +413,7 @@ function createMainWindow() {
   // Chroma Output windows as native Electron windows.
   // (Lyrics Output and Subtitle Output for OBS / vMix are not windows: see electron/overlay-server.cjs.)
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
+    if (CREDIT_SITES.includes(url)) { shell.openExternal(url); return { action: "deny" }; }
     try {
       const target = new URL(url);
       const isLocalApp = target.protocol === "file:";
@@ -554,6 +560,14 @@ if (isPrimaryInstance) {
       test: app.commandLine.hasSwitch("vp-broadcast-test"),
       safeStorage
     });
+    // New songs from DHPrompter
+    dhPrompter = createDhPrompter({
+      file: path.join(app.getPath("userData"), "dhn-songs.json"),
+      libraryFile: path.join(__dirname, "..", "assets", "library-index.js"),
+      version: app.getVersion(),
+      onState: state => { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send("songs:state", state); }
+    });
+    ipcMain.handle("songs:do", (event, what) => fromMainWindow(event) && ["state", "songs", "check", "signIn", "signOut"].includes(what) ? dhPrompter[what]() : null);
     const fromMainWindow = event => mainWindow && !mainWindow.isDestroyed() && event.sender === mainWindow.webContents;
     ipcMain.handle("broadcast:set", (event, on) => !fromMainWindow(event) ? broadcast.info() : on === true ? broadcast.start() : broadcast.stop());
     ipcMain.handle("broadcast:new-link", event => fromMainWindow(event) ? broadcast.newLink() : broadcast.info());

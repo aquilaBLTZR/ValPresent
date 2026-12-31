@@ -340,7 +340,7 @@ function render(){if(!S)return;
    Scrolling Output and needs almost no network */
 const SV=vpScrollView($('#sView'),true,BASE+'/font/'),line=document.createElement('i');$('#sView').append(line);let svK=null;
 function scrolling(){let z=S.scroll||{},box=$('#scroll'),on=!!z.on,k=on&&z.st?z.st.k+(z.multi?'m':''):null;box.classList.toggle('on',on);
- if(k!==svK){svK=k;SV.set(k?{k:z.st.k,multi:z.multi,ps:z.ps||(S.lines||[]).map(t=>[['o',t]]),gap:z.gap}:null)}if(!on)return;
+ if(k!==svK){svK=k;SV.set(k?{k:z.st.k,multi:z.multi,ps:z.ps||(S.lines||[]).slice(0,z.n).map(t=>[['o',t]]),gap:z.gap}:null)}if(!on)return;
  if(z.st){SV.follow(z.st);line.style.top=z.st.mk*100+'%'}
  $('#sPlay').textContent=z.play?'PAUSE':'PLAY';$('#sPlay').classList.toggle('on',!!z.play);$('#sSync').classList.toggle('on',!!z.sync);
  if(!$('#sSpd').firstChild)$('#sSpd').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');

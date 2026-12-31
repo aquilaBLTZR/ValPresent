@@ -136,6 +136,15 @@ contextBridge.exposeInMainWorld("vpDesktop", {
     show: file => ipcRenderer.invoke("rec:show", file),
     source: n => ipcRenderer.invoke("rec:source", n)
   },
+  // New songs from DHPrompter (electron/dhprompter.cjs). state: {on, at, count, busy, signing, error}
+  songs: {
+    state: () => ipcRenderer.invoke("songs:do", "state"),
+    list: () => ipcRenderer.invoke("songs:do", "songs"),
+    check: () => ipcRenderer.invoke("songs:do", "check"),
+    signIn: () => ipcRenderer.invoke("songs:do", "signIn"),
+    signOut: () => ipcRenderer.invoke("songs:do", "signOut"),
+    onState: callback => { ipcRenderer.on("songs:state", (event, state) => callback(state)); }
+  },
   // Updates (2.0, electron/updates.cjs). state: idle | checking | latest | available (portable, or waiting for Download Now) | downloading | ready | error | unsupported
   update: {
     state: () => ipcRenderer.invoke("vp:update-state"),

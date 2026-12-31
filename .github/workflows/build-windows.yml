@@ -1,4 +1,4 @@
-name: Build vPresenter Pro 1 for Windows
+name: Build vPresenter Pro for Windows
 
 on:
   workflow_dispatch:
@@ -54,18 +54,24 @@ jobs:
             if (-not (Test-Path $f)) { throw "Missing from the packaged app: $f" }
           }
 
+      # Installed copies get this by themselves: nothing is published when the update does not work.
+      - name: Test the update from 1.9.1
+        shell: pwsh
+        timeout-minutes: 10
+        run: tools/release/update-test.ps1 -Old https://github.com/aquilaBLTZR/ValPresent/releases/download/pro-update/vPresenter-Pro-1-Setup-1.9.1.exe -New "dist/pro/vPresenter-Pro-Setup-${{ steps.ver.outputs.version }}.exe" -Name "vPresenter Pro 2.0" -Data vpresenter-pro -Version ${{ steps.ver.outputs.version }}
+
       - name: Zip installer to share
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force release | Out-Null
-          Copy-Item "dist/pro/vPresenter-Pro-1-Setup-${{ steps.ver.outputs.version }}.exe" "release/vPresenter-Pro-1-Setup.exe"
-          Compress-Archive -Force -Path "release/vPresenter-Pro-1-Setup.exe" -DestinationPath "release/vPresenter-Pro-1-Windows.zip"
+          Copy-Item "dist/pro/vPresenter-Pro-Setup-${{ steps.ver.outputs.version }}.exe" "release/vPresenter-Pro-Setup.exe"
+          Compress-Archive -Force -Path "release/vPresenter-Pro-Setup.exe" -DestinationPath "release/vPresenter-Pro-Windows.zip"
 
       - name: Upload installer
         uses: actions/upload-artifact@v4
         with:
-          name: vPresenter-Pro-1-Windows-Installer
-          path: release/vPresenter-Pro-1-Setup.exe
+          name: vPresenter-Pro-Windows-Installer
+          path: release/vPresenter-Pro-Setup.exe
           if-no-files-found: error
           retention-days: 30
 
@@ -82,8 +88,8 @@ jobs:
           make_latest: false
           fail_on_unmatched_files: true
           files: |
-            release/vPresenter-Pro-1-Windows.zip
-            release/vPresenter-Pro-1-Setup.exe
+            release/vPresenter-Pro-Windows.zip
+            release/vPresenter-Pro-Setup.exe
 
       # What installed copies of Pro update from (package.json build.publish): one release, "pro-update", whose latest.yml names
       # the newest installer. The installer goes up first, latest.yml after it, so an app never finds a version it cannot get.
@@ -98,8 +104,8 @@ jobs:
           make_latest: false
           fail_on_unmatched_files: true
           files: |
-            dist/pro/vPresenter-Pro-1-Setup-${{ steps.ver.outputs.version }}.exe
-            dist/pro/vPresenter-Pro-1-Setup-${{ steps.ver.outputs.version }}.exe.blockmap
+            dist/pro/vPresenter-Pro-Setup-${{ steps.ver.outputs.version }}.exe
+            dist/pro/vPresenter-Pro-Setup-${{ steps.ver.outputs.version }}.exe.blockmap
 
       - name: Update feed, latest.yml
         uses: softprops/action-gh-release@v2
