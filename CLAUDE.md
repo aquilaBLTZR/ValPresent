@@ -11,6 +11,9 @@
   Clock `E` {y, t, pl, dir} in the main window only (a worker ticks it while it plays, so it goes on minimized). y = pixels of a 1920 wide page; places travel as {p, f}
   (paragraph, part of the way to the next one, at the reading line), never as pixels, so any screen shape and font shows the same words. `scrollview.js` / `.css` draw it, in the
   viewport and in `electron/scroll.html` (written by inject.cjs from `scrollpage.html`: edit that one).
+  How it moves (beta 3): `vp-scroll-st` carries `t` (the wall clock) and is sent 40 ms ahead (`soon`); every window makes a plan of places in time (`way`) from it and runs ONE Web Animation along it
+  (`go`), so it is even while the page's thread is busy. Never move the text from requestAnimationFrame again. Pages on other computers (`far`) take the quickest of the last 20 messages as the difference of the clocks.
+  Scrolling Control draws the same picture (inject.cjs puts scrollview.css / .js into `electron/control.html` too, between the VIEW marks: edit the feature files).
   Messages `vp-scroll-doc` (the text), `vp-scroll-st` (place, speed) on BroadcastChannel `vpresenter-scroll` and `vpDesktop.web.publish`; pages say `hello` and send `key`.
 - Sync (eclyrics' rule, with their team's OK): `lyricAt` the reading line (`mk`, 0 to 1 of the height) goes live through `showLyric`; a lyric chosen elsewhere moves the scroll (`toLyric`).
   Turned on while it stands, it goes to the live lyric first, so the output does not jump. It never shows hidden lyrics.

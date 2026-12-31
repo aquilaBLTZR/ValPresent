@@ -980,3 +980,11 @@ The test runner now always uses its own throw-away profile (`tools/break-test/.p
 
 - `scroll.mjs`: all passed, now also through that button's menu (window, web address) and with another playlist opened while it plays in Sync. The menu's
   screens by hand: sent to a stand-in screen, then off. Nothing else was run again: only the menu's three lines changed.
+
+## 3.0.0-beta.3 (an even scroll, faster speeds, Scrolling Control)
+
+- `scroll.mjs` and `scroll-control.mjs`: all passed, with new checks: the speeds, the app and the Scrolling Output at the same place at the same time (under 3 px), and
+  the Scrolling Control page itself in headless Edge (its picture, keys, dragging, phone / tablet / laptop).
+- Measured in Pro 1.9.0, which has the same scroll code, with clips playing, Project Output open and Sync on: from an even line 1.03 px on average, 7.8 at worst before; now 0.47
+  and 2.1. A browser page with each message 5 to 125 ms late: 15.1 px at worst before, 4.4 now. Without Sync, with clips playing, old and new were about the same.
+- Not run: the other batches, a real phone, a real network, a real second screen.

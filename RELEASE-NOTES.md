@@ -1,3 +1,9 @@
+## What's new in vPresenter 3.0 Beta 3
+
+- **Fixed**: the scroll runs evenly. It no longer depends on how busy the app is, and the app, the Scrolling Output, web pages and phones show the same place at the same time, also over uneven Wi-Fi
+- **Faster speeds**: 5 is about a third faster than before, 7 twice as fast, and 9 two and a half times
+- **Scrolling Control** shows only the scroll itself, live, with its buttons: play, speeds 1 to 9, Sync, top, up, down and the languages. Drag the text to move it. On a computer the keys work too: Space, 1 to 9 (with Alt: backwards), 0 and the arrows
+
 ## What's new in vPresenter 3.0 Beta 2
 
 - **Fixed**: the Scrolling Output button in the scrolling bar opened its menu, but its items did nothing. Open as a Window, Web Address and the screens work now

@@ -38,7 +38,7 @@ const vpMulti=(function(){
 
 (function(){
  const stage=$('.stage');if(!VP141.ui||!stage||typeof BroadcastChannel==='undefined')return;
- const SPEEDS=[.5,.7,1,1.4,1.9,2.5,3.2,4,6],bus=new BroadcastChannel('vpresenter-scroll'),web=window.vpDesktop?.web;
+ const SPEEDS=[.5,.7,1,1.4,2.5,4,6.5,10,15],bus=new BroadcastChannel('vpresenter-scroll'),web=window.vpDesktop?.web;
  const num=(v,a,b,d)=>Number.isFinite(+v)&&v!==null?Math.max(a,Math.min(b,+v)):d;
  function Z(){let z=S.scroller;if(!z||typeof z!=='object'||!z.ok)z=S.scroller={on:!!z?.on,multi:!!z?.multi,sync:!!z?.sync,mk:num(z?.mk,.05,.95,.5),sp:Math.round(num(z?.sp,1,9,1)),ok:1};return z}
  delete S.scrollMode;
@@ -57,12 +57,14 @@ const vpMulti=(function(){
 
  /* where the scroll is: y0 at the time t0, v a second while it plays (y: scrollview.js) */
  const E={y:0,t:0,pl:false,dir:1};let doc=null,sig='',from=false,beat=0,clock=null,saveT=0;const run=Math.random().toString(36).slice(2,7);let rev=0;
- const now=()=>performance.now(),speed=()=>SPEEDS[Z().sp-1]*60*E.dir,cur=()=>Math.max(0,Math.min(V.max(),E.y+(E.pl?speed()*(now()-E.t)/1000:0))),put=y=>{E.y=Math.max(0,Math.min(V.max(),y));E.t=now()};
+ const now=()=>performance.now(),speed=()=>SPEEDS[Z().sp-1]*60*E.dir,cur=(t=now())=>Math.max(0,Math.min(V.max(),E.y+(E.pl?speed()*Math.max(0,t-E.t)/1000:0))),put=(y,t=now())=>{E.y=Math.max(0,Math.min(V.max(),y));E.t=t},
+  /* play, pause and a new speed begin a moment ahead, so every window gets word in time and does it at the same place */soon=()=>{let t=Math.max(E.t,now()+40);put(cur(t),t)};
  V.hold=cur;V.moved=put;
  const later=()=>{clearTimeout(saveT);saveT=setTimeout(save,700)},live=()=>pendingLyric!==null?pendingLyric:S.live;
  const send=m=>{try{bus.postMessage(m)}catch(e){}try{web?.publish(m)}catch(e){}};
- const state=()=>({type:'vp-scroll-st',k:doc?doc.k:'',...V.of(cur()),pl:E.pl,v:speed(),mk:Z().mk});
- function tell(){let m=state();beat=now();V.follow(m);send(m)}
+ const state=()=>{let t=Math.max(now(),E.t);return{type:'vp-scroll-st',k:doc?doc.k:'',...V.of(cur(t)),pl:E.pl,v:speed(),mk:Z().mk,t:performance.timeOrigin+t}};
+ let sent=null;/* for Wireless Control: again when something changed or another paragraph is there */
+ function tell(){let m=state();beat=now();V.follow(m);send(m);if(!sent||!m.pl||['k','p','pl','v','mk'].some(x=>m[x]!==sent[x])||Math.abs(m.t-sent.t-(V.yOf(m.p,m.f)-V.yOf(sent.p,sent.f))/m.v*1000)>30){sent=m;setTimeout(vpcTick)}}
  const tellAll=()=>{send({type:'vp-scroll-doc',doc:doc&&{k:doc.k,multi:doc.multi,ps:doc.ps}});tell()};
 
  /* the lyric at the reading line */
@@ -72,10 +74,10 @@ const vpMulti=(function(){
 
  /* while it plays: a worker's clock, as this window's own timers sleep while it is minimized */
  function tick(){if(!E.pl)return;let y=cur();if(E.dir>0?y>=V.max():y<=0){play(false);return}follow();if(now()-beat>1000)tell()}
- function play(on){on=!!on&&!!doc&&doc.ps.length>0;if(on===E.pl)return;put(cur());if(on&&E.dir>0&&E.y>=V.max()-1)put(V.top());E.pl=on;E.t=now();
+ function play(on){on=!!on&&!!doc&&doc.ps.length>0;if(on===E.pl)return;soon();if(on&&E.dir>0&&E.y>=V.max()-1)put(V.top(),E.t);E.pl=on;
   if(on){try{clock=new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(0),80)'],{type:'text/javascript'})));clock.onmessage=tick}catch(e){let t=setInterval(tick,80);clock={terminate:()=>clearInterval(t)}}}else{clock?.terminate();clock=null}
   tell();mark();if(on)tick();else follow()}
- function go(n,dir=1){put(cur());Z().sp=Math.max(1,Math.min(9,n));E.dir=dir;tell();mark();later()}
+ function go(n,dir=1){soon();Z().sp=Math.max(1,Math.min(9,n));E.dir=dir;tell();mark();later()}
  const move=(d,stop)=>{if(!doc)return;if(stop)play(false);put(cur()+d);tell();follow()};
  function reset(){play(false);E.dir=1;put(Z().sync?V.yOf(0,0):V.top());tell();follow();mark()}
  function section(d){if(!doc)return;play(false);let y=cur(),a=V.of(y),p=d>0?a.p+1:a.f>.15?a.p:a.p-1;put(V.yOf(Math.max(0,Math.min(doc.ps.length-1,p)),0));tell();follow()}
@@ -111,7 +113,7 @@ const vpMulti=(function(){
  bar.addEventListener('click',e=>{let x=e.target.closest('button');if(!x||x.disabled)return;if(x.dataset.out!==undefined){menu(x);return}if(x.dataset.text)text(x.dataset.text==='1');else VPK_BY[x.dataset.vps]?.run();box.focus({preventScroll:true})});
  box.addEventListener('wheel',e=>{e.preventDefault();move(Math.sign(e.deltaY)*Math.min(400,Math.abs(e.deltaY)*(e.deltaMode?40:1.2)))},{passive:false});
  box.addEventListener('pointerdown',e=>{if(!mk.contains(e.target))return;e.preventDefault();box.focus({preventScroll:true});mk.setPointerCapture(e.pointerId);
-  const at=v=>{let r=box.getBoundingClientRect(),o=Z().mk,n=Math.max(.05,Math.min(.95,(v.clientY-r.top)/r.height)),y=cur();Z().mk=V.mk=n;put(y+(n-o)*V.H);mk.style.top=n*100+'%';tell()},end=()=>{mk.removeEventListener('pointermove',at);mk.removeEventListener('pointerup',end);mk.removeEventListener('pointercancel',end);follow();mark();later()};
+  const at=v=>{let r=box.getBoundingClientRect(),o=Z().mk,n=Math.max(.05,Math.min(.95,(v.clientY-r.top)/r.height)),y=cur();Z().mk=n;V.line(n);put(y+(n-o)*V.H);mk.style.top=n*100+'%';tell()},end=()=>{mk.removeEventListener('pointermove',at);mk.removeEventListener('pointerup',end);mk.removeEventListener('pointercancel',end);follow();mark();later()};
   mk.addEventListener('pointermove',at);mk.addEventListener('pointerup',end);mk.addEventListener('pointercancel',end)});
 
  /* the Scrolling Output */
@@ -138,7 +140,7 @@ const vpMulti=(function(){
  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
 
  /* Wireless Control: what a phone sees, and its buttons */
- function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null}}
+ function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null,st:sent}}
  function command(a,n){if(a==='scrollon'){set(n===1);return}set(true);
   if(a==='scrollplay')play(n===1);else if(a==='scrollspeed'){if(n)go(Math.min(9,Math.abs(n)),n<0?-1:1)}else if(a==='scrollmove')move(Math.max(-1000,Math.min(1000,n)),true);else if(a==='scrolltop')reset();
   else if(a==='scrollto'){if(doc&&n>=0&&n<doc.ps.length){put(V.yOf(n,0));tell();follow()}}else if(a==='scrollmulti')text(n===1);else if(a==='scrollsync')sync(n===1)}

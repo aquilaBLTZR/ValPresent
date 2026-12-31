@@ -88,7 +88,7 @@ Two checks that run against a test copy that is already open (its own profile; t
 
 - `scroll.mjs [folder for pictures]` (`PORT`, `OVERLAY_PORT`, `BT_SAFE=1`): the button and its viewport, DHN Prompter's keys and speeds, multilanguage with every
   lyric in its place, Sync both ways, the Scrolling Output window, the browser page, changing songs.
-- `scroll-control.mjs`: the Scrolling Control link next to Lyric Control (each keeps to its own), Sync from a phone, and scrolling while the window is minimized.
+- `scroll-control.mjs`: the Scrolling Control link next to Lyric Control (each keeps to its own), Sync from a phone, the page itself in a browser (its picture, keys, dragging, three screen sizes), and scrolling while the window is minimized.
 
 `BT_OFFSCREEN=1` keeps every test window left of all screens and off the taskbar. Use it: a test window that is minimized draws nothing, and checks then fail.
 

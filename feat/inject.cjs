@@ -15,4 +15,8 @@ if (h.includes(B)) { const a = h.indexOf(B), b = h.indexOf(E) + E.length; h = h.
 else { const i = h.lastIndexOf('</body>'); if (i < 0) throw new Error('no </body>'); h = h.slice(0, i) + block + h.slice(i); }
 fs.writeFileSync(F, h);
 for (const m of h.matchAll(/<script(?: id="[^"]*")?>([\s\S]*?)<\/script>/g)) new Function(m[1]);
+/* Wireless Control's page has the same picture */
+const C = path.join(D, '..', 'electron', 'control.html'); let c = fs.readFileSync(C, 'utf8');
+for (const [k, f] of [['CSS', 'scrollview.css'], ['JS', 'scrollview.js']]) { const a = c.indexOf(`/*VIEW-${k}*/`), b = c.indexOf(`/*VIEW-${k}-END*/`); if (a < 0 || b < 0) throw new Error('no place for ' + f + ' in control.html'); c = c.slice(0, a) + `/*VIEW-${k}*/\n` + read(f) + '\n' + c.slice(b); }
+fs.writeFileSync(C, c);
 console.log('injected css', css.length, 'js', js.length);
