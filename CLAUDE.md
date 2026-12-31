@@ -53,6 +53,10 @@
   How it moves (1.9): `vp-scroll-st` carries `t` (the wall clock) and is sent 40 ms ahead (`soon`); every window makes a plan of places in time (`way`) from it and runs ONE Web Animation along it
   (`go`), so it is even while the page's thread is busy. Never move the text from requestAnimationFrame again. Pages on other computers (`far`) take the quickest of the last 20 messages as the difference of the clocks.
   Scrolling Control draws the same picture (inject.cjs puts scrollview.css / .js into `electron/control.html` too, between the VIEW marks: edit the feature files).
+  The look is DHN Prompter's, to the pixel (the user's wish: one design standard): numbers from its `prompter-window.css` / `prompter-view.js`, its background picture inside `scrollview.css`,
+  its two Garamond files. Those are Monotype's and this repository is public: never commit or package them; `electron/scroll-fonts.cjs` gets them from DHN Prompter's site once and keeps them in the profile
+  (`vp-font://f/` in the app's windows, `/scroll/font/` and `/<control key>/font/` for other devices; EB Garamond without them). Letter spacing is one real pixel in the Scrolling Output, as there; in the panels
+  it is scaled. Empty lines between verses come from the library's copy of the song (`vpMulti.verses`, `doc.gap`). `tops` leaves out the pixels a Spanish row is higher (`real`): keep y free of them, or windows of two sizes drift apart.
   Messages `vp-scroll-doc` (the text), `vp-scroll-st` (place, speed) on BroadcastChannel `vpresenter-scroll` and `vpDesktop.web.publish`; pages say `hello` and send `key`.
   Sync (eclyrics' rule, with their team's OK): the lyric at the reading line (`mk`, 0 to 1 of the height) goes live through `showLyric`; a lyric chosen elsewhere moves the scroll. It never shows hidden lyrics.
   Multilanguage: `vpMulti(song)` finds the library's multilanguage text (title first, then by its words) and places every lyric in it. Library entries carry `g` (one letter per line: o, e, p, s, c credits,

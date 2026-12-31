@@ -12,9 +12,16 @@ await m.ev(fs.readFileSync(DIR + '/setup.js', 'utf8'));
 await m.ev(`if(window.vpPlaylistManager?.isOpen())vpPlaylistManager.close();1`);
 await m.ev(`(()=>{const L=t=>libraryEntries.find(e=>e.title===t);vpScroller.set(false);S.scroller.sync=S.scroller.multi=false;S.scroller.sp=1;S.scroller.mk=.5;S.songs=['LAHAT NG BAGAY','AMA','A SONG IN OUR HEARTS'].filter(L).map(t=>({name:t,lines:standardSongLines(t,L(t).lines.join('\\n')),settings:defaultSongSettings()}));S.song=0;S.live=0;restoreSongSettings(0);render();save();showLyrics();return 1})()`);
 
+// DHN Prompter's numbers: prompter-window.css and prompter-view.js there. [font size as a part of the width, line height, above the first row, between two groups, font]
+const look = () => m.ev(`(()=>{let v=document.querySelector('#vpsView'),d=v.querySelector('.vpsv-doc'),c=getComputedStyle(d),z=parseFloat(c.fontSize),p=[...d.children],t=p.map(x=>x.getBoundingClientRect()),g=t.slice(1).map((x,i)=>+((x.top-t[i].bottom)/z).toFixed(2));return{size:+(v.getBoundingClientRect().width/z).toFixed(2),line:+(parseFloat(c.lineHeight)/z).toFixed(2),top:+((t[0].top-d.getBoundingClientRect().top)/z).toFixed(2),gaps:[...new Set(g)].sort(),n:g.filter(Boolean).length,font:c.fontFamily,own:[...document.fonts].filter(f=>/DHN/.test(f.family)&&f.status==='loaded').length}})()`);
+
 // 1. the button, the viewport, the keys
 await m.clickSel('#scrollModeButton'); await sleep(600);
 let s = await st(); ok('button opens the viewport', s.on && await m.ev(`document.querySelector('#vpsView').clientWidth>150`));
+for (let i = 0; i < 40 && !/DHN/.test((await look()).font); i++) await sleep(300); let lk = await look();
+ok("DHN Prompter's font is there (from its site the first time)", /DHN/.test(lk.font) && lk.own === 2, lk.font);
+ok('regular: its size, line height and empty lines between the verses', lk.size === 13.35 && lk.line === 1.12 && lk.top === 1 && lk.gaps.join() === '0,1.12' && lk.n === await m.ev(`libraryEntries.find(e=>e.title==='LAHAT NG BAGAY').lines.filter((l,i,a)=>l.trim()&&i&&!a[i-1].trim()).length+2`), lk); // and after the title, and before TO GOD BE THE GLORY!
+{ const g = u => fetch(`http://127.0.0.1:${OV}${u}`).then(async r => [r.status, (await r.arrayBuffer()).byteLength]), f = await g('/scroll/font/bold.ttf'), x = await g('/scroll/font/other.ttf'); ok('the web page gets the font, and nothing else', f[0] === 200 && f[1] > 300000 && x[0] === 404, [f, x]); }
 ok('both screens are 16:9', await m.ev(`['#vpsView','#outputScreen'].every(q=>{let e=document.querySelector(q);return Math.abs(e.offsetWidth/e.offsetHeight-16/9)<.03})`));
 await m.ev(`document.activeElement.blur();1`); await m.key(' '); await sleep(200); ok('keys do nothing before a click on it', !(await st()).play);
 await m.clickSel('#vpsView'); await m.key(' '); await sleep(100); let a = await st(); await sleep(1000); let b = await st();
@@ -26,7 +33,9 @@ await pic('regular', '.stage');
 
 // 2. multilanguage
 ok('multilanguage is there', await m.ev(`!document.querySelector('[data-text="1"]').disabled`)); await m.clickSel('[data-text="1"]'); await sleep(500); s = await st();
-ok('multilanguage text', s.doc.multi); let song = await m.ev(`song().lines`); ok('every lyric has its place', s.doc.an.length === song.length, s.doc.an.length + ' of ' + song.length);
+ok('multilanguage text', s.doc.multi); lk = await look();
+ok('multilanguage: its size, line height and empty line between the lyrics', lk.size === 20.35 && lk.line === 1 && lk.top === 1 && lk.gaps.join() === '1', lk);
+let col = await m.ev(`['o','e','p','s'].map(k=>{let c=getComputedStyle(document.querySelector('#vpsView .'+k));return[c.color,c.fontWeight,c.fontStyle].join(' ')})`); ok('its four colours', col.join('|') === 'rgb(0, 0, 0) 600 normal|rgb(153, 0, 255) 600 normal|rgb(0, 0, 255) 600 normal|rgb(0, 0, 0) 400 italic', col); let song = await m.ev(`song().lines`); ok('every lyric has its place', s.doc.an.length === song.length, s.doc.an.length + ' of ' + song.length);
 await pic('multi', '.stage');
 
 // 3. sync

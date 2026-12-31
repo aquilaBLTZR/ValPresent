@@ -1,8 +1,10 @@
-const { app, BrowserWindow, dialog, ipcMain, clipboard, shell, screen, safeStorage } = require("electron");
+const { app, BrowserWindow, dialog, ipcMain, clipboard, shell, screen, safeStorage, protocol, net } = require("electron");
 const path = require("node:path");
 const os = require("node:os");
 const { execFile, spawn } = require("node:child_process");
 const { createOverlayServer } = require("./overlay-server.cjs");
+const { createScrollFonts } = require("./scroll-fonts.cjs");
+protocol.registerSchemesAsPrivileged([{ scheme: "vp-font", privileges: { standard: true, supportFetchAPI: true, corsEnabled: true } }]);
 const { createBroadcast } = require("./broadcast.cjs");
 const { createCodec } = require("./vpcodec.cjs");
 const { createFiles } = require("./files.cjs");
@@ -515,9 +517,17 @@ if (isPrimaryInstance) {
       return;
     }
     await bringLibrary({ home: app.getPath("home"), proHome: vpHomeDir() });
+    // The scrolling lyrics' font (scroll-fonts.cjs), fetched now so it is there before the first song scrolls
+    const scrollFonts = createScrollFonts({ dir: path.join(app.getPath("userData"), "scroll-fonts"), fetch: (url, o) => net.fetch(url, o) });
+    protocol.handle("vp-font", async req => {
+      const data = await scrollFonts.read(new URL(req.url).pathname.slice(1));
+      return new Response(data, { status: data ? 200 : 404, headers: { "Content-Type": "font/ttf", "Access-Control-Allow-Origin": "*" } });
+    });
+    scrollFonts.read("bold.ttf"); scrollFonts.read("regular.ttf");
     // Lyrics overlay for OBS / vMix. Started with the app so a source in OBS connects without opening anything.
     // --vp-overlay-port=N picks another port (the break tests use their own).
     overlay = createOverlayServer({
+      scrollFont: scrollFonts.serve,
       indexFile: INDEX_FILE,
       settingsFile: path.join(app.getPath("userData"), "overlay.json"),
       // OBS text file (Lyrics Output > OBS text): written only after it is turned on. --vp-text-dir moves it (tests).
@@ -650,6 +660,7 @@ if (isPrimaryInstance) {
     });
     ipcMain.handle("control:upload-read", (event, id, off, len) => { if (!fromMainWindow(event)) throw new Error("not allowed"); return control.readUpload(id, off, len); });
     control = createControlServer({
+      scrollFont: scrollFonts.serve,
       settingsFile: path.join(app.getPath("userData"), "control.json"),
       pageFile: path.join(__dirname, "control.html"),
       iconFile: APP_ICON,
