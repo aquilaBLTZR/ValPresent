@@ -25,7 +25,8 @@ used with the DHN Prompter team's permission.
 5. Run the app, search a few songs, then commit.
 
 ## Rules
-- `classify.cjs` keeps songs only. Playlists, event run-sheets (`[PROMPTER] …`, `LMI DAY …`, `PAGBATI …`, dated
+- The rules are in `electron/dhn-songs.cjs`, which the app uses too (new songs from DHPrompter).
+- Songs only are kept. Playlists, event run-sheets (`[PROMPTER] …`, `LMI DAY …`, `PAGBATI …`, dated
   programs), empty entries and `[ARCHIVED] …` are left out. Add patterns to `PROGRAM` if new kinds appear.
 - Each song gives one main entry, plus one entry per ENGLISH / PORTUGUESE / SPANISH / MULTI-LANGUAGE version
   that differs from the main lyrics. The Black Prompter version is kept inside the main file (`alternateVersions`).

@@ -11,11 +11,13 @@
 
 /* The multilanguage version of a song: found by the words, not the title, so songs already in a playlist, renamed or shortened, have
    it too. {ps: paragraphs, an: where each lyric is: {i: lyric, p, f}} or null. */
+/* the closing line vPresenter adds to a song: for the lyrics only, the scroll ends with the song. Its number, or -1 */
+const vpsTail=s=>{let n=s.lines.length-1;return n>0&&/^to god be the glory!?$/i.test(s.lines[n].trim())?n:-1};
 const vpMulti=(function(){
  const nk=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),words=t=>nk(t).split(' ').filter(Boolean),base=t=>nk(String(t).replace(/\s*\((MULTI-LANGUAGE|ENGLISH|PORTUGUESE|SPANISH)\)\s*$/i,''));
  /* our copy of DHN Prompter's texts leaves the song's own title out */
  const titled=(ps,e)=>{if(ps[0]&&!ps[0].some(r=>r[0]==='o'))ps[0].unshift(['o',e.title.replace(/\s*\(MULTI-LANGUAGE\)$/,'')]);return ps};
- let IDX=null;const seen=new WeakMap();
+ let IDX=null,seen=new WeakMap();
  const index=()=>IDX||(IDX=libraryEntries.filter(e=>typeof e.g==='string'&&e.g.length===e.lines.length).map(e=>{let L={};for(const l of 'oeps'){let w=words(e.lines.filter((_,i)=>e.g[i]===l).join(' '));if(w.length>7)L[l]=w.join(' ')}return{e,b:base(e.title),L}}));
  /* how alike: the pairs of words both have (1 = the same text) */
  function like(G,text){let w=text.split(' '),hit=0,own=new Set();for(let i=1;i<w.length;i++){let g=w[i-1]+' '+w[i];if(G.has(g)){hit++;own.add(g)}}let a=hit/(w.length-1),b=own.size/G.size;return a+b?2*a*b/(a+b):0}
@@ -29,20 +31,22 @@ const vpMulti=(function(){
   for(let i=n-1;i>=0;i--)for(let j=k-1;j>=0;j--)T[i*(k+1)+j]=A[i][0]===W[j][0]?T[(i+1)*(k+1)+j+1]+1:Math.max(T[(i+1)*(k+1)+j],T[i*(k+1)+j+1]);
   let hit=s.lines.map(()=>[]);for(let i=0,j=0;i<n&&j<k;)if(A[i][0]===W[j][0]&&T[i*(k+1)+j]===T[(i+1)*(k+1)+j+1]+1){hit[A[i][1]].push([A[i][2],W[j]]);i++;j++}else if(T[(i+1)*(k+1)+j]>=T[i*(k+1)+j+1])i++;else j++;
   let pos=s.lines.map((t,i)=>{let h=hit[i];if(!h.length||h.length<words(t).length*.4)return null;let[a,[,p,q,c]]=h[0];return p+Math.max(0,(q-a)/c)});
-  if(pos.length&&pos[0]===null)pos[0]=0;let last=s.lines.length-1;if(last>0&&/^to god be the glory!?$/i.test(s.lines[last].trim())&&!/to god be the glory/i.test(ps.at(-1)?.map(r=>r[1]).join(' ')||'')){ps.push([['o',s.lines[last]]]);pos[last]=ps.length-1}
+  if(pos.length&&pos[0]===null)pos[0]=0;let tail=vpsTail(s);if(tail>0)pos[tail]=null;
   /* a lyric with other words here: between its neighbours */
   for(let i=0;i<pos.length;i++)if(pos[i]===null){let b=i;while(b<pos.length&&pos[b]===null)b++;if(b===pos.length)break;for(let q=i;q<b;q++)pos[q]=pos[i-1]+(pos[b]-pos[i-1])*(q-i+1)/(b-i+1);i=b}
   let an=[],was=-1;pos.forEach((v,i)=>{if(v===null)return;v=Math.max(v,was+.02);was=v;let p=Math.min(ps.length-1,Math.floor(v+1e-9));an.push({i,p,f:v-p})});
   return{ps,an,title:m.e.title,like:m.v}}
  /* where DHN Prompter has an empty line: our songs keep none, the library's copy of the same words does. [1: before this lyric] or null */
- let PLAIN=null;const kept=new WeakMap();
+ let PLAIN=null,kept=new WeakMap();
  function verses(s){let w=s.lines.flatMap(words),G=new Set();for(let i=1;i<w.length;i++)G.add(w[i-1]+' '+w[i]);if(G.size<6)return null;
   PLAIN||=libraryEntries.filter(e=>!e.g&&e.lines.some(l=>!l.trim())).map(e=>({e,b:base(e.title),t:e.lines.flatMap(words).join(' ')}));
   let b=base(s.name),best=null;const test=x=>{let v=like(G,x.t);if(v>=.6&&(!best||v>best.v))best={v,e:x.e}};PLAIN.filter(x=>x.b===b).forEach(test);if(!best)PLAIN.forEach(test);if(!best)return null;
   let L=[],e=true,j=0;for(const l of best.e.lines){let k=nk(l);if(k)L.push([k,e]);e=!k}
-  return s.lines.map((t,i)=>{let k=nk(t.split('\n')[0]),n=L.findIndex((r,x)=>x>=j&&r[0]===k);if(n<0)n=L.findIndex(r=>r[0]===k);if(n<0)return i===s.lines.length-1?1:0;/* TO GOD BE THE GLORY! */j=n+1;return i&&L[n][1]?1:0})}
+  return s.lines.map((t,i)=>{let k=nk(t.split('\n')[0]),n=L.findIndex((r,x)=>x>=j&&r[0]===k);if(n<0)n=L.findIndex(r=>r[0]===k);if(n<0)return 0;j=n+1;return i&&L[n][1]?1:0})}
  const of=s=>{if(!s||!s.lines.length)return null;let sig=s.name+'\n'+s.lines.join('\n'),c=seen.get(s);if(c&&c.sig===sig)return c.m;let f=find(s),m=f?make(s,f):null;seen.set(s,{sig,m});return m};
- of.verses=s=>{let sig=s.name+'\n'+s.lines.join('\n'),c=kept.get(s);if(!c||c.sig!==sig)kept.set(s,c={sig,g:verses(s)});return c.g};return of})();
+ of.verses=s=>{let sig=s.name+'\n'+s.lines.join('\n'),c=kept.get(s);if(!c||c.sig!==sig)kept.set(s,c={sig,g:verses(s)});return c.g};
+ /* the library has other songs now (songsync.js) */
+ of.fresh=()=>{IDX=PLAIN=null;seen=new WeakMap();kept=new WeakMap()};return of})();
 
 (function(){
  const stage=$('.stage');if(!VP141.ui||!stage||typeof BroadcastChannel==='undefined')return;
@@ -57,9 +61,9 @@ const vpMulti=(function(){
   '<div class="g"><button type="button" data-text="0"><span>REGULAR</span></button><button type="button" data-text="1"><span>MULTILANGUAGE</span></button></div>'+
   '<button type="button" data-vps="scroll.sync"><svg class="vp-ic" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.700-5.700l-1.300 1.300M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.700 5.700l1.300-1.300"/></svg><span>SYNC</span></button>'+
   '<button type="button" class="sq" data-out title="Scrolling Output" aria-label="Scrolling Output" aria-haspopup="menu">'+vpIcon('output',13)+'</button>';
- const wrap=document.createElement('div');wrap.id='vpScroller';wrap.innerHTML='<div id="vpsView" tabindex="0" role="application" aria-label="Scrolling lyrics. Space plays and pauses, 1 to 9 set the speed, the arrows move."></div>';
+ const wrap=document.createElement('div');wrap.id='vpScroller';wrap.innerHTML='<div class="vps-fit"><div id="vpsView" tabindex="0" role="application" aria-label="Scrolling lyrics. Space plays and pauses, 1 to 9 set the speed, the arrows move."></div></div>'+'<div class="vps-cr"><span>Lyrics outsourced from</span>'+vpCredit('DHPrompter')+'<span>and</span>'+vpCredit('ECLyrics')+'</div>';
  document.body.classList.add('vps-ui');stage.append(b,bar,wrap);
- const box=wrap.firstChild,V=vpScrollView(box,false,location.protocol==='file:'?'vp-font://f/':''),none=document.createElement('div'),mk=document.createElement('div');
+ const box=wrap.querySelector('#vpsView'),V=vpScrollView(box,false,location.protocol==='file:'?'vp-font://f/':''),none=document.createElement('div'),mk=document.createElement('div');
  none.className='vps-none';none.textContent='NO SONG';mk.className='vps-mk';mk.tabIndex=-1;mk.setAttribute('role','slider');mk.setAttribute('aria-label','Reading line');mk.title='Reading line: with SYNC, the lyric here is the live one. Drag to move it.';box.append(none,mk);
  {let l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,400&display=swap';document.head.append(l)}
 
@@ -77,8 +81,8 @@ const vpMulti=(function(){
 
  /* the lyric at the reading line */
  function lyricAt(y){let r=null;if(doc&&y<=V.end)for(const a of doc.an)if(V.yOf(a.p,a.f)<=y+.5)r=a.i;return r}
- function follow(){if(!Z().sync||!doc)return;let i=lyricAt(cur());if(i===null||i===live())return;from=true;try{showLyric(i)}finally{from=false}}
- function toLyric(i){let a=null;for(const x of doc?doc.an:[])if(x.i<=i)a=x;if(a){put(V.yOf(a.p,a.f));tell()}}
+ function follow(){if(!Z().sync||!doc)return;let i=lyricAt(cur());if(i===null||i===live()||live()===doc.tail&&i===doc.an.at(-1)?.i)return;from=true;try{showLyric(i)}finally{from=false}}
+ function toLyric(i){if(doc&&i===doc.tail)return;/* not in the scroll */let a=null;for(const x of doc?doc.an:[])if(x.i<=i)a=x;if(a){put(V.yOf(a.p,a.f));tell()}}
 
  /* while it plays: a worker's clock, as this window's own timers sleep while it is minimized */
  function tick(){if(!E.pl)return;let y=cur();if(E.dir>0?y>=V.max():y<=0){play(false);return}follow();if(now()-beat>1000)tell()}
@@ -100,7 +104,7 @@ const vpMulti=(function(){
  /* the text: again when the song, its lyrics or the choice changes; another song starts at its top, the other text stays at the same lyric */
  function build(){let s=Z().on?song():null,m=s?vpMulti(s):null,multi=!!m&&Z().multi,q=s?[S.playlistId,S.song,multi,s.name,...s.lines].join('\n'):'';if(q===sig)return;
   let same=doc&&s&&doc.id===[S.playlistId,S.song,s.name].join('\n'),i=same&&Math.abs(cur()-V.top())>1?lyricAt(cur()):null,was=sig;sig=q;
-  if(!same&&was){doc=null;/* no last lyric of the old song in the new one */play(false)}doc=s?{k:run+(++rev),id:[S.playlistId,S.song,s.name].join('\n'),multi,ps:multi?m.ps:s.lines.map(t=>[['o',t]]),gap:multi?null:vpMulti.verses(s),an:multi?m.an:s.lines.map((_,i)=>({i,p:i,f:0}))}:null;
+  if(!same&&was){doc=null;/* no last lyric of the old song in the new one */play(false)}let tail=s?vpsTail(s):-1,L=s?tail>0?s.lines.slice(0,tail):s.lines:[];doc=s?{k:run+(++rev),tail,id:[S.playlistId,S.song,s.name].join('\n'),multi,ps:multi?m.ps:L.map(t=>[['o',t]]),gap:multi?null:vpMulti.verses(s),an:multi?m.an:L.map((_,i)=>({i,p:i,f:0}))}:null;
   box.classList.toggle('none',!s||!s.lines.length);V.mk=Z().mk;V.set(doc);
   if(i!==null){let a=doc.an.filter(x=>x.i<=i).pop();put(a?V.yOf(a.p,a.f):V.top())}else{if(!same)E.dir=1;if(Z().sync&&doc)toLyric(live());else put(V.top())}
   tellAll();mark()}
@@ -148,7 +152,7 @@ const vpMulti=(function(){
  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
 
  /* Wireless Control: what a phone sees, and its buttons */
- function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null,gap:doc?.gap,st:sent}}
+ function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null,n:doc?.ps.length,gap:doc?.gap,st:sent}}
  function command(a,n){if(a==='scrollon'){set(n===1);return}set(true);
   if(a==='scrollplay')play(n===1);else if(a==='scrollspeed'){if(n)go(Math.min(9,Math.abs(n)),n<0?-1:1)}else if(a==='scrollmove')move(Math.max(-1000,Math.min(1000,n)),true);else if(a==='scrolltop')reset();
   else if(a==='scrollto'){if(doc&&n>=0&&n<doc.ps.length){put(V.yOf(n,0));tell();follow()}}else if(a==='scrollmulti')text(n===1);else if(a==='scrollsync')sync(n===1)}

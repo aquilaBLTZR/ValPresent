@@ -1,6 +1,6 @@
 node_modules/
 dist/
-release/
+/release/
 # Broadcast Link's cloudflared (tools/cloudflared/get.mjs) and VPCodec's converter (tools/vpcodec/build.mjs)
 vendor/
 # cargo's build output (native/vpcodec)

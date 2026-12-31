@@ -1,9 +1,9 @@
 {
-  "name": "vpresenter-3-beta",
-  "version": "3.0.0-beta.4",
+  "name": "vpresenter",
+  "version": "3.0.0",
   "description": "vPresenter desktop presentation and VJ application",
   "main": "electron/main.cjs",
-  "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases?q=%22vPresenter+3.0%22&expanded=true",
+  "updatePage": "https://github.com/aquilaBLTZR/ValPresent/releases/latest",
   "author": "ValPresent",
   "license": "UNLICENSED",
   "scripts": {
@@ -16,8 +16,8 @@
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "com.valpresent.vpresenter3beta",
-    "productName": "vPresenter 3.0 Beta",
+    "appId": "com.valpresent.desktop",
+    "productName": "vPresenter 3.0",
     "directories": {
       "output": "dist"
     },
@@ -61,20 +61,17 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "vPresenter 3.0 Beta",
-      "artifactName": "vPresenter-3.0-Beta-Setup-${version}.${ext}"
+      "shortcutName": "vPresenter 3.0",
+      "artifactName": "vPresenter-Setup-${version}.${ext}"
     },
     "icon": "assets/icon.ico",
     "publish": [
       {
-        "provider": "generic",
-        "url": "https://github.com/aquilaBLTZR/ValPresent/releases/download/v3-beta-update"
+        "provider": "github",
+        "owner": "aquilaBLTZR",
+        "repo": "ValPresent"
       }
-    ],
-    "detectUpdateChannel": false,
-    "releaseInfo": {
-      "releaseNotesFile": "RELEASE-NOTES.md"
-    }
+    ]
   },
   "dependencies": {
     "electron-updater": "^6.8.11"

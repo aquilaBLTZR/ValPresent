@@ -1,4 +1,4 @@
-name: Build vPresenter 3.0 Beta for Windows
+name: Build vPresenter 3.0 for Windows
 
 on:
   workflow_dispatch:
@@ -23,14 +23,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # The release tag follows package.json's version: v3.0.0-beta.4.
+      # The release tag and file names follow package.json's version. Installed copies update only to a higher version:
+      # bump it (npm version X.Y.Z --no-git-tag-version) for every build that should reach them.
       - name: Read the version
         id: ver
         shell: pwsh
         run: |
-          $p = Get-Content package.json -Raw | ConvertFrom-Json
-          if ($p.name -ne "vpresenter-3-beta") { throw "This workflow only releases the vPresenter 3.0 beta, not $($p.name)" }
-          "version=$($p.version)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+          $v = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
 
       # Broadcast Link's tunnel program (Cloudflare's cloudflared, Apache 2.0): the pinned version, checked against its
       # SHA-256, into vendor/cloudflared; electron-builder copies it into resources\cloudflared (build.extraResources).
@@ -42,6 +42,7 @@ jobs:
       - name: Build VPCodec's converter
         run: node tools/vpcodec/build.mjs
 
+      # Also writes dist/latest.yml and the installer's .blockmap: the in-app updater (electron/updates.cjs) reads them.
       - name: Build Windows installer
         run: npx electron-builder --win nsis --publish never
 
@@ -54,23 +55,29 @@ jobs:
             if (-not (Test-Path $f)) { throw "Missing from the packaged app: $f" }
           }
 
-      - name: Zip installer to share
+      # Installed 2.0 copies get this by themselves: nothing is published when the update does not work.
+      - name: Test the update from 2.0
         shell: pwsh
-        run: |
-          New-Item -ItemType Directory -Force release | Out-Null
-          Copy-Item "dist/vPresenter-3.0-Beta-Setup-${{ steps.ver.outputs.version }}.exe" "release/vPresenter-3.0-Beta-Setup.exe"
-          Compress-Archive -Force -Path "release/vPresenter-3.0-Beta-Setup.exe" -DestinationPath "release/vPresenter-3.0-Beta-Windows.zip"
+        timeout-minutes: 10
+        run: tools/release/update-test.ps1 -Old https://github.com/aquilaBLTZR/ValPresent/releases/download/v2.0.21/vPresenter-Setup-2.0.21.exe -New "dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe" -Name "vPresenter 3.0" -Data vpresenter -Version ${{ steps.ver.outputs.version }}
 
       - name: Upload installer
         uses: actions/upload-artifact@v4
         with:
-          name: vPresenter-3.0-Beta-Windows-Installer
-          path: release/vPresenter-3.0-Beta-Setup.exe
+          name: vPresenter-3.0-Windows-Installer
+          path: dist/*.exe
           if-no-files-found: error
           retention-days: 30
 
-      # make_latest stays false: installed copies of vPresenter 2.0 read their updates from the repository's latest release,
-      # and the website's download link opens it. A beta there would break both.
+      - name: Zip installer for the client
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force release | Out-Null
+          Copy-Item "dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe" "release/vPresenter-3.0-Setup.exe"
+          Compress-Archive -Path "release/vPresenter-3.0-Setup.exe" -DestinationPath "release/vPresenter-3.0-Windows.zip"
+
+      # latest.yml, vPresenter-Setup-<version>.exe and its .blockmap must stay in every release, unrenamed:
+      # installed copies look for them in the latest release. RELEASE-NOTES.md is shown in the app as "What's new".
       # target_commitish: without it GitHub puts the tag on main, not on the code this was built from.
       - name: Publish release
         uses: softprops/action-gh-release@v2
@@ -79,34 +86,11 @@ jobs:
           target_commitish: ${{ github.sha }}
           name: vPresenter ${{ steps.ver.outputs.version }}
           body_path: RELEASE-NOTES.md
-          prerelease: true
-          make_latest: false
+          make_latest: true
           fail_on_unmatched_files: true
           files: |
-            release/vPresenter-3.0-Beta-Windows.zip
-            release/vPresenter-3.0-Beta-Setup.exe
-
-      # What installed copies of the beta update from (package.json build.publish): one release, "v3-beta-update", whose latest.yml names
-      # the newest installer. The installer goes up first, latest.yml after it, so an app never finds a version it cannot get.
-      - name: Update feed, installer
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v3-beta-update
-          target_commitish: ${{ github.sha }}
-          name: vPresenter 3.0 Beta update files
-          body: Used by vPresenter 3.0 Beta to update itself. To install it, open the newest "vPresenter 3.0" release instead.
-          prerelease: true
-          make_latest: false
-          fail_on_unmatched_files: true
-          files: |
-            dist/vPresenter-3.0-Beta-Setup-${{ steps.ver.outputs.version }}.exe
-            dist/vPresenter-3.0-Beta-Setup-${{ steps.ver.outputs.version }}.exe.blockmap
-
-      - name: Update feed, latest.yml
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v3-beta-update
-          prerelease: true
-          make_latest: false
-          fail_on_unmatched_files: true
-          files: dist/latest.yml
+            dist/latest.yml
+            dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe
+            dist/vPresenter-Setup-${{ steps.ver.outputs.version }}.exe.blockmap
+            release/vPresenter-3.0-Windows.zip
+            release/vPresenter-3.0-Setup.exe

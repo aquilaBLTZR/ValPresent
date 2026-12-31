@@ -54,8 +54,6 @@ function createUpdates({ getMainWindow, isMainSender, page, feed, cacheDir, befo
   }
 
   function setup() {
-    // The beta's own feed (package.json build.publish): the release "v3-beta-update". Never the repository's latest release: that is
-    // what installed 2.0 copies update from, and the beta must not reach them.
     if (!app.isPackaged && !TEST) { upd.state = "unsupported"; return; }
     try { updater = require("electron-updater").autoUpdater; } catch (e) { console.error("updater", e); upd.state = "unsupported"; return; }
     if (TEST) {

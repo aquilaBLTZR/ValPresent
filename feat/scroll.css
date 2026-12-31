@@ -7,7 +7,9 @@ body.vps-on.vps-ui .stage,body.vps-on.vps-ui.output-connected .stage,body.vps-on
 body.vps-on .stage>#scrollModeButton{left:8px;transform:none}
 body.vps-on .stage>#outputScreen#outputScreen{width:var(--vps-w,100%)!important;height:var(--vps-h,auto)!important;max-width:none!important;max-height:none!important;flex:none!important;aspect-ratio:auto!important}
 body.vps-on .stage .vj-still-monitor,body.vps-on .stage .vj-monitor-splitter{display:none!important}
-#vpScroller{display:none;position:absolute;top:32px;bottom:8px;left:calc(50% + 5px);right:8px;align-items:center;justify-content:center;container-type:size}
+#vpScroller{display:none;position:absolute;top:32px;bottom:8px;left:calc(50% + 5px);right:8px;flex-direction:column}
+.vps-fit{flex:1;min-height:0;margin-bottom:4px;display:flex;align-items:center;justify-content:center;container-type:size}
+#vpScroller .vps-cr{padding:0}
 body.vps-on #vpScroller{display:flex}
 #vpsView{width:min(100cqw,177.778cqh);aspect-ratio:16/9;border-radius:2px;outline:1px solid #393b3e;cursor:default;user-select:none}
 #vpsView:focus{outline:2px solid #58a7ff;outline-offset:0}

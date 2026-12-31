@@ -2,10 +2,9 @@
 
 ## vPresenter 3.0 (branch `vpresenter-3.0`; everything below about 2.0 still holds unless said here)
 - Feature files are in `feat` (committed, unlike 2.0's `.dev/feat`); splice with `node feat/inject.cjs`. Never run 2.0's or Pro's inject here.
-- The beta is its own app beside 2.0: package name `vpresenter-3-beta` (profile `%APPDATA%\vpresenter-3-beta`), folder `C:\Users\<name>\vPresenter 3.0 Beta`,
-  `electron/bring-library.cjs` offers to copy 2.0's library once, its own update feed (`build.publish`: the release `v3-beta-update`, filled by the workflow).
-  Its releases stay `make_latest: false` and `prerelease: true`: the repository's latest release is what installed 2.0 copies update from. For the final 3.0, which
-  updates 2.0 in place: back to 2.0's `name`, `appId`, `publish`, artifact name, `vpHomeDir`, `APP_ID`, `findOlderVPresenter()` and `make_latest: true`; without bring-library.
+- 3.0.0 has 2.0's own identity (name `vpresenter`, `appId`, profile, folder, update feed), so installed 2.0 copies update in place; its releases are the repository's latest (`make_latest: true`). The workflow first runs the
+  new installer over 2.0.21 (`tools/release/update-test.ps1`, on GitHub only) and publishes nothing when that fails. The betas were an app of their own (`vpresenter-3-beta`, feed `v3-beta-update`):
+  `electron/bring-library.cjs` offers once to go on with a beta's library and keeps 2.0's in `library-before-3.0` in the profile (test: `bring-beta-unit.mjs`).
 - Scrolling mode (`scroll.js`, `scroll.css`; `window.vpScroller`; `S.scroller` {on, multi, sync, mk, sp}): a second viewport (`#vpScroller` > `#vpsView`) in the stage's right
   half that scrolls the whole song as DHN Prompter does (its keys, `vpScrollKey`, only while the viewport has the focus; its speeds and look). The lyrics' output is untouched.
   Clock `E` {y, t, pl, dir} in the main window only (a worker ticks it while it plays, so it goes on minimized). y = pixels of a 1920 wide page; places travel as {p, f}
@@ -26,6 +25,13 @@
   recognition: words can be wrong). Made by `tools/dhn-library/multi.cjs` (`--check` measures the letters), after `install.cjs`.
 - Scrolling Output: `?scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`).
   Wireless Control has a fourth link, Scrolling Control (role `scroll`, commands `scroll…`), and SCROLLING in Full Control.
+- New songs from DHPrompter (`electron/dhprompter.cjs`, `songsync.js`, `window.vpSongs`; Settings > DHPrompter Songs…): after a sign-in on DHPrompter's own page (its own partition `persist:dhprompter`, no preload), that page
+  is opened out of sight at the start and every 15 minutes; it updates its own copy (IndexedDB `prompterDB`), and `READ` takes the song texts from it once its change listener runs (`changelogUnsubscribe`). Its
+  presence database is blocked in that partition, so a check shows nobody as online. `electron/dhn-songs.cjs` turns the texts into library entries (the same code as `tools/dhn-library`); only what differs from the
+  packaged library is kept (`dhn-songs.json` in the profile) and merged into `libraryEntries` by title. If their page changes, checks end with "did not answer": follow it in `READ`. Never read their database
+  directly and never without a sign-in (the user's decision). Test: `dhprompter.mjs`, a copy started with `--vp-dhp-url=http://127.0.0.1:7451/`.
+- Credits (`credits.js` / `.css`): `vpCredit(name)` = logo and link, under the scroll and in Help > Credits. Links that may open the browser: `CREDIT_SITES` in main.cjs only.
+- The closing TO GOD BE THE GLORY! (`vpsTail`, `doc.tail`) is not in the scroll; Sync leaves it alone while it is live.
 - Tests: `tools/break-test/scroll.mjs` and `scroll-control.mjs`, against a running test copy (`PORT`, `OVERLAY_PORT`, `BT_SAFE=1`). `BT_OFFSCREEN=1` (second-screen.cjs)
   keeps test windows left of all screens: a test window that gets minimized draws nothing, and checks then fail.
 
