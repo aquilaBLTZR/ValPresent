@@ -14,4 +14,8 @@ for (const m of h.matchAll(/<script(?: id="[^"]*")?>([\s\S]*?)<\/script>/g)) new
 fs.writeFileSync(F, h);
 /* the Scrolling Output's page: a small one of its own, with the same viewport */
 fs.writeFileSync(path.join(D, '..', '..', 'electron', 'scroll.html'), read('scrollpage.html').replace('/*VIEW-CSS*/', () => read('scrollview.css')).replace('/*VIEW-JS*/', () => read('scrollview.js')) + '\n');
+/* Wireless Control's page has the same picture */
+const C = path.join(D, '..', '..', 'electron', 'control.html'); let c = fs.readFileSync(C, 'utf8');
+for (const [k, f] of [['CSS', 'scrollview.css'], ['JS', 'scrollview.js']]) { const a = c.indexOf(`/*VIEW-${k}*/`), b = c.indexOf(`/*VIEW-${k}-END*/`); if (a < 0 || b < 0) throw new Error('no place for ' + f + ' in control.html'); c = c.slice(0, a) + `/*VIEW-${k}*/\n` + read(f) + '\n' + c.slice(b); }
+fs.writeFileSync(C, c);
 console.log('injected css', css.length, 'js', js.length);

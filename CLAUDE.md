@@ -46,10 +46,13 @@
   Video sound follows `vpInp.where`. Playheads: `.pro-tl` in monitors.js (`vpInp.head`, `seek`; `FOOT` px of both monitors). Tests: `pro-playhead.mjs <folder>`, `pro-playhead-outs.mjs <folder> <recordings>` (`OVERLAY_PORT=7398`).
 - 1.7 `kp` / `rs` on the root input (General settings): goes on while not in Output (`airs` does not stop it; an audio input stays heard) / starts at 0 each time it comes to Output. Project data, with undo. Test: `pro-keep.mjs <folder>`.
 - 1.8 scrolling lyrics, from 3.0 (`scroll.js` / `.css`, `window.vpScroller`, `S.scroller` {on, multi, sync, mk, sp}): the whole song scrolls as in DHN Prompter (its keys, speeds and look), in a panel of its own,
-  `#vpScroller` = `scroll` in dock.js. That panel is there only while the mode is on (`use(id)`, as `inputs` and `mix` with Input mode); its place in the tree is kept, a layout without one gets it above the lyrics.
+  `#vpScroller` = `scroll` in dock.js. That panel is there only while the mode is on (`use(id)`, as `inputs` and `mix` with Input mode); its place in the tree is kept, a layout without one gets it beside Output (1.9; `S.dock.sc`: older layouts were moved once).
   Its keys (`vpScrollKey`) are asked first and only while `#vpsView` has the focus; a press anywhere else takes the focus away, so Space is Preview to Output again.
   Clock `E` {y, t, pl, dir} in the main window only (a worker ticks it, so it goes on minimized). y = pixels of a 1920 wide page; places travel as {p, f} (paragraph, part of the way to the next one, at the
   reading line), never as pixels. `scrollview.js` / `.css` draw it, in the panel and in `electron/scroll.html` (written by inject.cjs from `scrollpage.html`: edit that one).
+  How it moves (1.9): `vp-scroll-st` carries `t` (the wall clock) and is sent 40 ms ahead (`soon`); every window makes a plan of places in time (`way`) from it and runs ONE Web Animation along it
+  (`go`), so it is even while the page's thread is busy. Never move the text from requestAnimationFrame again. Pages on other computers (`far`) take the quickest of the last 20 messages as the difference of the clocks.
+  Scrolling Control draws the same picture (inject.cjs puts scrollview.css / .js into `electron/control.html` too, between the VIEW marks: edit the feature files).
   Messages `vp-scroll-doc` (the text), `vp-scroll-st` (place, speed) on BroadcastChannel `vpresenter-scroll` and `vpDesktop.web.publish`; pages say `hello` and send `key`.
   Sync (eclyrics' rule, with their team's OK): the lyric at the reading line (`mk`, 0 to 1 of the height) goes live through `showLyric`; a lyric chosen elsewhere moves the scroll. It never shows hidden lyrics.
   Multilanguage: `vpMulti(song)` finds the library's multilanguage text (title first, then by its words) and places every lyric in it. Library entries carry `g` (one letter per line: o, e, p, s, c credits,
@@ -57,6 +60,8 @@
   Project data: `x.scroll` = `S.scroller` (an older project's true / false counts as none); undo steps and unsaved changes are only multi, sync and mk (`vpScroller.look` / `back`).
   Scrolling Output: `?output=1&scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`); Wireless Control's fourth link (role `scroll`,
   commands `scroll…`). Tests: `scroll.mjs`, `scroll-control.mjs`, `pro-scroll.mjs`. `BT_OFFSCREEN=1` (second-screen.cjs) keeps test windows left of all screens.
+- 1.9 hidden panels (`dock.js`): the x (`.dk-x`) or Show > Show Layout; `S.dock.hL` / `hI` (layers / Input mode) list them, their place in the tree stays (`vpDock.close`, `show`, `has`). The last one cannot be hidden. Anything that measures a panel
+  must stand a size of 0 (Preview hidden: `monitors.js` fits by Output).
 - Releases: pushing `vpresenter-pro-1` publishes one, tag `pro-v<version>`, with the installer and `vPresenter-Pro-1-Windows.zip`. It must stay
   `make_latest: false`: the repository's latest release is what installed 2.0 copies update from and what the website links to.
   Its `latest.yml` is only in `pro-update`. Installed copies need a higher version. `RELEASE-NOTES.md` on this branch is Pro's only.

@@ -8,7 +8,7 @@
 /*VIEW-CSS*/
 </style></head><body><div id="v" role="document" aria-label="Scrolling lyrics"></div><script>
 /*VIEW-JS*/
-const V=vpScrollView(document.getElementById('v')),Q=new URLSearchParams(location.search);
+const V=vpScrollView(document.getElementById('v'),location.protocol!=='file:'),Q=new URLSearchParams(location.search);
 const got=m=>{if(!m)return;if(m.type==='vp-scroll-doc')V.set(m.doc);else if(m.type==='vp-scroll-st')V.follow(m)};
 if(location.protocol==='file:'){const bus=new BroadcastChannel('vpresenter-scroll');bus.onmessage=e=>got(e.data);bus.postMessage({type:'hello'});
  if(Q.get('screen')==='1')document.documentElement.classList.add('quiet');

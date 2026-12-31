@@ -20,7 +20,7 @@
   else{scr.style.transform=on?tr+' scale('+m.z+')':'';window.vpProxy?.sharp?.()}
   m.el.classList.toggle('mon-zoom',on);m.el.classList.toggle('mon-in',m.z>1);m.lab.textContent=Math.round(pct(m)*100)+'%';m.fit.classList.toggle('on',!on);m.fit.setAttribute('aria-pressed',String(!on))}
  /* both monitors have the same size, so one fitted size does for both */
- function fit(){/* measured before anything is written: each write meant a new layout of the whole window */let vs=ALL.map(view),v=vs[0],c=cnv(),k=Math.min((v.w-PAD*2)/c.w,(v.h-PAD*2)/c.h);if(!(k>0))return;W=c.w*k;H=c.h*k;root.setProperty('--pro-w',W+'px');root.setProperty('--pro-h',H+'px');root.setProperty('--pro-k',c.w/W);ALL.forEach((m,i)=>put(m,vs[i]))}
+ function fit(){/* measured before anything is written: each write meant a new layout of the whole window */let vs=ALL.map(view),v=vs.find(x=>x.w>PAD*2&&x.h>PAD*2)||vs[0]/* Preview's, or Output's while Preview is hidden */,c=cnv(),k=Math.min((v.w-PAD*2)/c.w,(v.h-PAD*2)/c.h);if(!(k>0))return;W=c.w*k;H=c.h*k;root.setProperty('--pro-w',W+'px');root.setProperty('--pro-h',H+'px');root.setProperty('--pro-k',c.w/W);ALL.forEach((m,i)=>put(m,vs[i]))}
  function zoom(m,z,at){z=Math.max(MIN,Math.min(max(),z));if((m.z-1)*(z-1)<0||Math.abs(z-1)<.004)z=1;
   if(z<=1)m.x=m.y=0;else if(at){let c=mid(m),px=at[0]-c[0],py=at[1]-c[1];m.x=(px-(px-m.x*W)/m.z*z)/W;m.y=(py-(py-m.y*H)/m.z*z)/H}else{m.x*=z/m.z;m.y*=z/m.z}
   m.z=z;put(m)}

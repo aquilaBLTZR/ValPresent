@@ -18,7 +18,7 @@ body.vp-layers-mode .pro-head{display:flex}
 #proSend [data-plive]{margin-left:5px}#proSend [data-plive].on{background:#c2261b;border-color:#c2261b;color:#fff}
 .pro-zoom{display:flex;gap:2px;margin-left:auto;flex:0 0 auto}.pro-zoom button{padding:0;width:18px}.pro-zoom [data-z=pct]{width:36px;font-weight:600;font-variant-numeric:tabular-nums}.pro-zoom [data-z=fit]{width:26px;margin-left:2px}.pro-zoom [data-z=fit].on{border-color:#58a7ff;color:#58a7ff}
 #proSend{flex:0 1 auto;overflow:hidden}
-@container (max-width:385px){#proSend button{padding:0 3px}#proSend [data-plive]{margin-left:0}.pro-zoom [data-z=pct]{width:33px}.pro-zoom [data-z=in],.pro-zoom [data-z=out]{display:none}}
+@container (max-width:440px){#proSend button{padding:0 3px}#proSend [data-plive]{margin-left:0}.pro-zoom [data-z=pct]{width:33px}.pro-zoom [data-z=in],.pro-zoom [data-z=out]{display:none}}
 #proBox{position:absolute;inset:0;touch-action:none;outline-offset:2px}
 /* zoomed out, the handles outside the picture and the empty room around it can be used too */
 #proBox::before{content:"";position:absolute;inset:-4000px}

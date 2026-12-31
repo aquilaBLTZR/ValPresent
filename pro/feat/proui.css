@@ -11,6 +11,8 @@ body.vp-dock .dk-tabbed{border-top:0}
 .dk-bar{position:fixed;z-index:4;display:flex;align-items:stretch;overflow:hidden;background:var(--uiw);box-sizing:border-box;border:1px solid var(--uil);border-bottom:0}
 .dk-tab{flex:0 1 auto;min-width:0;padding:0 11px;border:0;border-right:1px solid var(--uil);border-top:2px solid transparent;background:transparent;color:var(--uim);font:700 9px/1 var(--font);letter-spacing:.07em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:grab}
 .dk-tab:hover{background:var(--ui2);color:var(--uit)}.dk-tab.on{background:var(--ui);color:var(--uit);border-top-color:var(--pro)}.dk-tab:only-child{border-top-color:transparent}
+/* a panel's x, beside the handle that moves it */
+.dk-x,.pro-head .dk-x{flex:0 0 auto;width:16px;min-width:0;min-height:0;height:16px;align-self:center;margin:0;padding:0;border:0;border-radius:2px;display:grid;place-items:center;background:none;color:var(--uim);cursor:pointer}.dk-bar .dk-x{margin:0 3px 0 -7px}.dk-x:hover,.pro-head .dk-x:hover{background:#c2261b;color:#fff}.pro-head .dk-x{margin-left:-3px}#proMix>.dk-x{position:absolute;right:4px;top:5px}
 .dk-split{position:fixed;z-index:5;touch-action:none}.dk-split.h{cursor:col-resize}.dk-split.v{cursor:row-resize}.dk-split::after{content:"";position:absolute;inset:-2px}.dk-split:hover,.dk-drag .dk-split:active{background:#58a7ff}
 .dk-drop{position:fixed;z-index:99990;pointer-events:none;box-sizing:border-box;background:#58a7ff33;border:2px solid #58a7ff}.dk-drag,.dk-drag *{user-select:none!important}.dk-drag iframe{pointer-events:none}
 body.vp-dock .pro-tag{cursor:grab}
