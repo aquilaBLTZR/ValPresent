@@ -80,7 +80,7 @@ function lanAddresses() {
   return list.sort((a, b) => rank(a) - rank(b));
 }
 
-function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir, onWebRequest, readMedia }) {
+function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir, onWebRequest, readMedia, scrollFont }) {
   const preferredPort = port || DEFAULT_PORT;
   let settings = { lan: false, textFile: false };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
@@ -114,6 +114,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
   const webClients = new Map(); // res -> "project" | "vjloop" | "scroll"
   const lastScroll = new Map(); // 3.0 the scrolling lyrics (messages "vp-scroll-…"): the latest text and place, always kept, only for /scroll pages
   const scrollPage = path.join(__dirname, "scroll.html");
+  const FONT = /^\/scroll\/font\/([a-z]+\.ttf)$/; // the scrolling lyrics' font (scroll-fonts.cjs)
   const lastWeb = new Map(); // message type -> its latest JSON, for a page that connects later
   const webCount = kind => [...webClients.values()].filter(k => k === kind).length;
 
@@ -211,6 +212,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     }
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(url.pathname)) return serveIndex(req, res);
     if (/^\/scroll\/?$/.test(url.pathname)) return serveIndex(req, res, null, scrollPage);
+    if (scrollFont && FONT.test(url.pathname)) return scrollFont(req, res, FONT.exec(url.pathname)[1]);
     if (url.pathname === "/favicon.ico") return serveIcon(req, res);
     if (url.pathname === "/overlay-sw.js") {
       res.writeHead(200, { "Content-Type": "text/javascript; charset=utf-8", "Cache-Control": "no-store" });
@@ -396,6 +398,7 @@ function createOverlayServer({ indexFile, settingsFile, port, onStatus, textDir,
     if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405, { Allow: "GET, HEAD" }); return res.end(); }
     if (/^\/(overlay|subtitle|project|vjloop)\/?$/.test(rest)) return serveIndex(req, res, quiet);
     if (/^\/scroll\/?$/.test(rest)) return serveIndex(req, res, quiet, scrollPage);
+    if (scrollFont && FONT.test(rest)) return scrollFont(req, res, FONT.exec(rest)[1], quiet);
     if (rest === "/poll" && req.method === "GET") return bcPoll(req, res, url.searchParams);
     if (rest === "/output/request") { bcAsk(); res.writeHead(204, { "Cache-Control": "no-store" }); return res.end(); }
     if (rest.startsWith("/media/") && readMedia) return serveMedia(req, res, decodeURIComponent(rest.slice(7)), bcLow());

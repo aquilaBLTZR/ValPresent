@@ -6,9 +6,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,400&display=swap" media="print" onload="this.media='all'">
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}#v{position:fixed!important;inset:0}html.quiet{cursor:none}
 /*VIEW-CSS*/
+/* the output is as DHN Prompter's window, letter by letter */#v{--l:1px}#v .vpsv-doc{text-rendering:auto}
 </style></head><body><div id="v" role="document" aria-label="Scrolling lyrics"></div><script>
 /*VIEW-JS*/
-const V=vpScrollView(document.getElementById('v'),location.protocol!=='file:'),Q=new URLSearchParams(location.search);
+const V=vpScrollView(document.getElementById('v'),location.protocol!=='file:',location.protocol==='file:'?'vp-font://f/':((/^\/[a-z0-9]{20}(?=\/)/.exec(location.pathname)||[''])[0]+'/scroll/font/')),Q=new URLSearchParams(location.search);
 const got=m=>{if(!m)return;if(m.type==='vp-scroll-doc')V.set(m.doc);else if(m.type==='vp-scroll-st')V.follow(m)};
 if(location.protocol==='file:'){const bus=new BroadcastChannel('vpresenter-scroll');bus.onmessage=e=>got(e.data);bus.postMessage({type:'hello'});
  if(Q.get('screen')==='1')document.documentElement.classList.add('quiet');

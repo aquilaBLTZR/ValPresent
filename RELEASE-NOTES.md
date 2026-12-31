@@ -1,3 +1,9 @@
+## What's new in vPresenter 3.0 Beta 4
+
+- **Exactly DHN Prompter's look**: the scrolling lyrics have the same font, letter size, spacing, background and colors, in the app, the Scrolling Output, web pages and phones. The font comes from DHN Prompter the first time the app is online, and then works offline
+- **Verses**: an empty line between them, as in DHN Prompter, for songs that are in the library
+- **Fixed**: the language colors of 11 multilanguage songs. In a song with English first, such as HYMN #036, Tagalog is purple now
+
 ## What's new in vPresenter 3.0 Beta 3
 
 - **Fixed**: the scroll runs evenly. It no longer depends on how busy the app is, and the app, the Scrolling Output, web pages and phones show the same place at the same time, also over uneven Wi-Fi

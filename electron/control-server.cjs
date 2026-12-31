@@ -98,7 +98,7 @@ function deviceKind(ua) {
 }
 const cleanName = s => String(s || "").replace(/[\u0000-\u001f<>]/g, "").trim().slice(0, 40);
 
-function createControlServer({ settingsFile, pageFile, iconFile, port, host, onStatus, onCommand, onAsk, uploadDir, capture, rtc, low }) {
+function createControlServer({ settingsFile, pageFile, iconFile, port, host, onStatus, onCommand, onAsk, uploadDir, capture, rtc, low, scrollFont }) {
   const preferredPort = port || DEFAULT_PORT;
   let settings = { on: false, keys: {} };
   try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile, "utf8")) }; } catch {}
@@ -372,6 +372,7 @@ function createControlServer({ settingsFile, pageFile, iconFile, port, host, onS
       previewLoop();
       return;
     }
+    if (sub === "font" && parts[2] && scrollFont && req.method === "GET") return scrollFont(req, res, parts[2], quiet);
     if (sub === "thumb" && parts[2] && req.method === "GET") {
       const t = thumbs.get(decodeURIComponent(parts[2]));
       if (!t) { res.writeHead(404); return res.end(); }

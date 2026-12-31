@@ -34,7 +34,15 @@ const vpMulti=(function(){
   for(let i=0;i<pos.length;i++)if(pos[i]===null){let b=i;while(b<pos.length&&pos[b]===null)b++;if(b===pos.length)break;for(let q=i;q<b;q++)pos[q]=pos[i-1]+(pos[b]-pos[i-1])*(q-i+1)/(b-i+1);i=b}
   let an=[],was=-1;pos.forEach((v,i)=>{if(v===null)return;v=Math.max(v,was+.02);was=v;let p=Math.min(ps.length-1,Math.floor(v+1e-9));an.push({i,p,f:v-p})});
   return{ps,an,title:m.e.title,like:m.v}}
- return s=>{if(!s||!s.lines.length)return null;let sig=s.name+'\n'+s.lines.join('\n'),c=seen.get(s);if(c&&c.sig===sig)return c.m;let f=find(s),m=f?make(s,f):null;seen.set(s,{sig,m});return m}})();
+ /* where DHN Prompter has an empty line: our songs keep none, the library's copy of the same words does. [1: before this lyric] or null */
+ let PLAIN=null;const kept=new WeakMap();
+ function verses(s){let w=s.lines.flatMap(words),G=new Set();for(let i=1;i<w.length;i++)G.add(w[i-1]+' '+w[i]);if(G.size<6)return null;
+  PLAIN||=libraryEntries.filter(e=>!e.g&&e.lines.some(l=>!l.trim())).map(e=>({e,b:base(e.title),t:e.lines.flatMap(words).join(' ')}));
+  let b=base(s.name),best=null;const test=x=>{let v=like(G,x.t);if(v>=.6&&(!best||v>best.v))best={v,e:x.e}};PLAIN.filter(x=>x.b===b).forEach(test);if(!best)PLAIN.forEach(test);if(!best)return null;
+  let L=[],e=true,j=0;for(const l of best.e.lines){let k=nk(l);if(k)L.push([k,e]);e=!k}
+  return s.lines.map((t,i)=>{let k=nk(t.split('\n')[0]),n=L.findIndex((r,x)=>x>=j&&r[0]===k);if(n<0)n=L.findIndex(r=>r[0]===k);if(n<0)return i===s.lines.length-1?1:0;/* TO GOD BE THE GLORY! */j=n+1;return i&&L[n][1]?1:0})}
+ const of=s=>{if(!s||!s.lines.length)return null;let sig=s.name+'\n'+s.lines.join('\n'),c=seen.get(s);if(c&&c.sig===sig)return c.m;let f=find(s),m=f?make(s,f):null;seen.set(s,{sig,m});return m};
+ of.verses=s=>{let sig=s.name+'\n'+s.lines.join('\n'),c=kept.get(s);if(!c||c.sig!==sig)kept.set(s,c={sig,g:verses(s)});return c.g};return of})();
 
 (function(){
  const stage=$('.stage');if(!VP141.ui||!stage||typeof BroadcastChannel==='undefined')return;
@@ -51,7 +59,7 @@ const vpMulti=(function(){
   '<button type="button" class="sq" data-out title="Scrolling Output" aria-label="Scrolling Output" aria-haspopup="menu">'+vpIcon('output',13)+'</button>';
  const wrap=document.createElement('div');wrap.id='vpScroller';wrap.innerHTML='<div id="vpsView" tabindex="0" role="application" aria-label="Scrolling lyrics. Space plays and pauses, 1 to 9 set the speed, the arrows move."></div>';
  document.body.classList.add('vps-ui');stage.append(b,bar,wrap);
- const box=wrap.firstChild,V=vpScrollView(box),none=document.createElement('div'),mk=document.createElement('div');
+ const box=wrap.firstChild,V=vpScrollView(box,false,location.protocol==='file:'?'vp-font://f/':''),none=document.createElement('div'),mk=document.createElement('div');
  none.className='vps-none';none.textContent='NO SONG';mk.className='vps-mk';mk.tabIndex=-1;mk.setAttribute('role','slider');mk.setAttribute('aria-label','Reading line');mk.title='Reading line: with SYNC, the lyric here is the live one. Drag to move it.';box.append(none,mk);
  {let l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,400&display=swap';document.head.append(l)}
 
@@ -65,7 +73,7 @@ const vpMulti=(function(){
  const state=()=>{let t=Math.max(now(),E.t);return{type:'vp-scroll-st',k:doc?doc.k:'',...V.of(cur(t)),pl:E.pl,v:speed(),mk:Z().mk,t:performance.timeOrigin+t}};
  let sent=null;/* for Wireless Control: again when something changed or another paragraph is there */
  function tell(){let m=state();beat=now();V.follow(m);send(m);if(!sent||!m.pl||['k','p','pl','v','mk'].some(x=>m[x]!==sent[x])||Math.abs(m.t-sent.t-(V.yOf(m.p,m.f)-V.yOf(sent.p,sent.f))/m.v*1000)>30){sent=m;setTimeout(vpcTick)}}
- const tellAll=()=>{send({type:'vp-scroll-doc',doc:doc&&{k:doc.k,multi:doc.multi,ps:doc.ps}});tell()};
+ const tellAll=()=>{send({type:'vp-scroll-doc',doc:doc&&{k:doc.k,multi:doc.multi,ps:doc.ps,gap:doc.gap}});tell()};
 
  /* the lyric at the reading line */
  function lyricAt(y){let r=null;if(doc&&y<=V.end)for(const a of doc.an)if(V.yOf(a.p,a.f)<=y+.5)r=a.i;return r}
@@ -92,7 +100,7 @@ const vpMulti=(function(){
  /* the text: again when the song, its lyrics or the choice changes; another song starts at its top, the other text stays at the same lyric */
  function build(){let s=Z().on?song():null,m=s?vpMulti(s):null,multi=!!m&&Z().multi,q=s?[S.playlistId,S.song,multi,s.name,...s.lines].join('\n'):'';if(q===sig)return;
   let same=doc&&s&&doc.id===[S.playlistId,S.song,s.name].join('\n'),i=same&&Math.abs(cur()-V.top())>1?lyricAt(cur()):null,was=sig;sig=q;
-  if(!same&&was){doc=null;/* no last lyric of the old song in the new one */play(false)}doc=s?{k:run+(++rev),id:[S.playlistId,S.song,s.name].join('\n'),multi,ps:multi?m.ps:s.lines.map(t=>[['o',t]]),an:multi?m.an:s.lines.map((_,i)=>({i,p:i,f:0}))}:null;
+  if(!same&&was){doc=null;/* no last lyric of the old song in the new one */play(false)}doc=s?{k:run+(++rev),id:[S.playlistId,S.song,s.name].join('\n'),multi,ps:multi?m.ps:s.lines.map(t=>[['o',t]]),gap:multi?null:vpMulti.verses(s),an:multi?m.an:s.lines.map((_,i)=>({i,p:i,f:0}))}:null;
   box.classList.toggle('none',!s||!s.lines.length);V.mk=Z().mk;V.set(doc);
   if(i!==null){let a=doc.an.filter(x=>x.i<=i).pop();put(a?V.yOf(a.p,a.f):V.top())}else{if(!same)E.dir=1;if(Z().sync&&doc)toLyric(live());else put(V.top())}
   tellAll();mark()}
@@ -140,7 +148,7 @@ const vpMulti=(function(){
  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
 
  /* Wireless Control: what a phone sees, and its buttons */
- function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null,st:sent}}
+ function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null,gap:doc?.gap,st:sent}}
  function command(a,n){if(a==='scrollon'){set(n===1);return}set(true);
   if(a==='scrollplay')play(n===1);else if(a==='scrollspeed'){if(n)go(Math.min(9,Math.abs(n)),n<0?-1:1)}else if(a==='scrollmove')move(Math.max(-1000,Math.min(1000,n)),true);else if(a==='scrolltop')reset();
   else if(a==='scrollto'){if(doc&&n>=0&&n<doc.ps.length){put(V.yOf(n,0));tell();follow()}}else if(a==='scrollmulti')text(n===1);else if(a==='scrollsync')sync(n===1)}
