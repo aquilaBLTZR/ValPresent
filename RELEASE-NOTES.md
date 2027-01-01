@@ -1,3 +1,8 @@
+## What's new in vPresenter 3.0.1
+
+- **Fixed**: 157 songs had no title when scrolling in Multilanguage. Every song now starts with its title
+- **Fixed**: wrong letters in titles of multilanguage songs
+
 ## What's new in vPresenter 3.0
 
 Your songs, playlists, VJ loops and settings stay as they are.

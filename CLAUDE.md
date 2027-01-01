@@ -23,6 +23,8 @@
 - Multilanguage: `vpMulti(song)` finds the library's multilanguage text of the open song (title first, then by its words) and places every lyric in it: {ps, an: [{i, p, f}]}.
   Library entries carry `g` (one letter per line: o original, e English, p Portuguese, s Spanish, c credits, - blank) and `m: 1` (read from the MMTK pictures by text
   recognition: words can be wrong). Made by `tools/dhn-library/multi.cjs` (`--check` measures the letters), after `install.cjs`.
+  Titles (3.0.1 / Pro 2.0.1): a multilanguage entry's `t` = its title rows [[letter, text]], kept apart from `lines` (search and the DHPrompter comparison use those); made by `entryOf` (dhn-songs.cjs) and
+  multi.cjs (from `markerAudit.removed` of the .vplyrics file), put on top by `titled` in scroll.js. `doc.named` = the regular scroll got the song's name as its first paragraph (then lyric i is paragraph i + 1).
 - Scrolling Output: `?scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`).
   Wireless Control has a fourth link, Scrolling Control (role `scroll`, commands `scroll…`), and SCROLLING in Full Control.
 - New songs from DHPrompter (`electron/dhprompter.cjs`, `songsync.js`, `window.vpSongs`; Settings > DHPrompter Songs…): after a sign-in on DHPrompter's own page (its own partition `persist:dhprompter`, no preload), that page

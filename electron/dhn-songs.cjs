@@ -53,7 +53,7 @@ function cleanLines(raw, title) {
   if (blank > 0 && blank <= 4) {
     const head = L.slice(0, blank), nt = norm(title);
     const headerish = l => { const n = norm(l.text); return l.italic || CREDIT.test(l.text) || /^\(.*\)$/.test(l.text) || isUpper(l.text) || (n && (nt.includes(n) || n.includes(nt))); };
-    if (headerish(head[0]) && head.every(headerish)) { head.forEach((l, i) => removed.push({ line: i + 1, text: l.text, type: "header (title/credit)" })); L = L.slice(blank); }
+    if (headerish(head[0]) && head.every(headerish)) { head.forEach((l, i) => removed.push({ line: i + 1, text: l.text, type: "header (title/credit)", k: l.k })); L = L.slice(blank); }
   } else if (L.length && norm(L[0].text) === norm(title)) { removed.push({ line: 1, text: L[0].text, type: "header (title)" }); L.shift(); }
   const out = [];
   L.forEach((l, i) => {
@@ -107,4 +107,11 @@ function tagger(index) {
     if(b===blocks[0]&&!two)for(const[n,i]of t.entries())if(norm(title.replace(/\(MULTI-LANGUAGE\)$/,'')).includes(norm(lines[i]))&&(!n||n===1&&g[t[0]]==='o'&&norm(lines[i])!==norm(lines[t[0]])))g[i]='o'}
    return lines.map((l,i)=>l.trim()?CREDITS.test(l.trim())?'c':g[i]:'-').join('')};
 }
-module.exports = { classify, htmlToLines, songsOf, tagger };
+// A text of songsOf as the library keeps it. A multilanguage one: g = the language of each line, t = the title rows that were taken off its top,
+// [[language, text], ...], for the scrolling lyrics. tag(): the tagger, for a text without colours.
+function entryOf({ title, lines, g, removed, language }, tag) {
+  if (language !== "multi") return { title, lines };
+  const head = removed.filter(r => /^header/.test(r.type)), k = g ? head.map(r => CREDITS.test(r.text) ? "c" : r.k || "o") : head.length ? tag()([...head.map(r => r.text), "", ...lines], title) : "";
+  return { title, lines, g: g || tag()(lines, title), ...(head.length ? { t: head.map((r, i) => [k[i], r.text]) } : {}) };
+}
+module.exports = { classify, htmlToLines, songsOf, tagger, entryOf };
