@@ -65,6 +65,11 @@ ok('a browser page gets the text and the place, and no lyrics messages', /vp-scr
 
 // 5. another song, and off
 await m.ev(`document.querySelectorAll('#songs .song')[1].click();1`); await sleep(500); s = await st(); ok('another song: from its first lyric, standing', !s.play && s.live === 0 && s.lyric === 0, [s.live, s.lyric]); x = await at(o); y = await mine(); ok('the output changed song too', x[0] === y[0]);
+// 6. every song starts with its title: a multilanguage text with its title rows, and a song loaded without its title with its name
+{ const r = JSON.parse(await m.ev(`(()=>{let by=new Map(libraryEntries.map(e=>[e.title,e])),no=[],n=0;for(const e of libraryEntries){if(!/ \\(MULTI-LANGUAGE\\)$/.test(e.title))continue;let b=e.title.replace(/ \\(MULTI-LANGUAGE\\)$/,''),L=by.get(b)?.lines||e.lines.filter((_,i)=>e.g[i]==='o'),q=vpMulti({name:b,lines:standardSongLines(b,L.join('\\n'))});if(!q)continue;n++;if(!q.ps[0].some(r=>r[0]==='o'&&(r[1]===r[1].toUpperCase()||r[1]===b))||q.an[0]?.p!==0)no.push(b)}return JSON.stringify([n,no])})()`)); ok('every multilanguage song starts with its title', r[0] > 400 && !r[1].length, r); }
+await m.ev(`(()=>{let s=S.songs[S.song];window.__ln=s.lines;s.lines=s.lines.slice(1);S.live=0;render();showLyrics();vpScroller.text(false);return 1})()`); await sleep(400);
+{ const r = await m.ev(`(()=>{let p=[...document.querySelectorAll('#vpsView p')].map(x=>x.textContent);return[p[0],p[1],S.songs[S.song].name,S.songs[S.song].lines[0],vpScroller.state().lyric]})()`); ok('regular: a song without its title starts with its name, and its first lyric is still the first', r[0] === r[2] && r[1] === r[3] && r[4] === 0, r); }
+await m.ev(`S.songs[S.song].lines=__ln;render();1`); await sleep(200);
 await m.clickSel('#scrollModeButton'); await sleep(400); ok('off: the viewport goes, the output is empty', !(await st()).on && (await o.ev(`V.doc`)) === null); o.close(); for (const p of await targets(PORT)) if (isSc(p.url)) await fetch(`http://127.0.0.1:${PORT}/json/close/${p.id}`);
 ok('no errors', !m.logs.filter(l => /EXC|Scrolling mode/.test(l)).length, m.logs.filter(l => /EXC|Scrolling mode/.test(l)).slice(0, 3));
 console.log(bad ? bad + ' FAILED' : 'all passed'); process.exit(bad ? 1 : 0);

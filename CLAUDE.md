@@ -27,6 +27,8 @@
 - 1.3 titles (`gtz.js`): `gtzRead(blob)`, `gtzWorker()` draws a vMix `.gtzip`; source kind `title` in `feeds.js` (`vpFeeds.title`): on air = TransitionIn, off = TransitionOut. vMix's own title files are never shipped.
 - 1.3 inputs: `S.inp.tb` = the transition buttons {t, ms}; `held` / `wait(x)` = an input in both Preview and Output keeps its Output look until the next take; `vpInp.change` (another source), `vpInp.fxOn` (effects dropped on it).
 - 1.3 audio (`audio.js`, `window.vpAudio`, `S.audio`, per project): the only AudioContext; feeds go through `vpAudio.feed`; video inputs with `snd` play their file again in time with the picture (`vpInpVid`).
+- 2.0.1 mixer: source -> delay -> balance -> fader `c.g` (feeds.js sets a source's) -> meter -> send `c.ms` -> master; balance -> solo `c.so` -> `sob` -> speakers, past mute and send. While a solo is on, `spk` (the master's speakers) is 0
+  and `prog` (the recording) goes on. `SOLO` is live only: never saved, never an undo step. Kept per strip: `v` / `vol` in % (100 = 0 dB), `mute`, `nm` (not to the master), `pan`. Test (no sound device): `pro-mixer.mjs [pictures]`.
 - 1.3 recording (`recorder.js`, `electron/recorder.cjs`, `S.rec`, this computer's): records hidden output windows (`?output=1&rec=1|2`, `vj=1` = without lyrics; their messages are `vjOnly`). MP4 is written in pieces and gets one index
   when it ends (`indexMp4`). Files: `C:\Users\<name>\vPresenter Pro\Recordings`. Test: `pro-media.mjs <folder>`.
 - 1.4 smooth playback. All windows share one renderer main thread and one GPU process; that thread is the limit. `share.js`: `vpLend` = Preview, VJ Loop Output and recording windows show Output's decoded pictures instead of
@@ -61,6 +63,8 @@
   Sync (eclyrics' rule, with their team's OK): the lyric at the reading line (`mk`, 0 to 1 of the height) goes live through `showLyric`; a lyric chosen elsewhere moves the scroll. It never shows hidden lyrics.
   Multilanguage: `vpMulti(song)` finds the library's multilanguage text (title first, then by its words) and places every lyric in it. Library entries carry `g` (one letter per line: o, e, p, s, c credits,
   - blank) and `m: 1` (read from the MMTK pictures by text recognition: words can be wrong; `tools/dhn-library/MULTILANGUAGE-TO-CHECK.md`). Made by `tools/dhn-library/multi.cjs`, after `install.cjs`.
+  Titles (3.0.1 / Pro 2.0.1): a multilanguage entry's `t` = its title rows [[letter, text]], kept apart from `lines` (search and the DHPrompter comparison use those); made by `entryOf` (dhn-songs.cjs) and
+  multi.cjs (from `markerAudit.removed` of the .vplyrics file), put on top by `titled` in scroll.js. `doc.named` = the regular scroll got the song's name as its first paragraph (then lyric i is paragraph i + 1).
   Project data: `x.scroll` = `S.scroller` (an older project's true / false counts as none); undo steps and unsaved changes are only multi, sync and mk (`vpScroller.look` / `back`).
   Scrolling Output: `?output=1&scroll=1` window (`vpOpenScrollOutput`), Screen Output kind `scroll`, `/scroll` on the overlay server and over Broadcast Link (`ch=scroll`); Wireless Control's fourth link (role `scroll`,
   commands `scroll…`). Tests: `scroll.mjs`, `scroll-control.mjs`, `pro-scroll.mjs`. `BT_OFFSCREEN=1` (second-screen.cjs) keeps test windows left of all screens.

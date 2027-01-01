@@ -1,21 +1,15 @@
-## vPresenter Pro 2.0.0
+## vPresenter Pro 2.0.1
 
-**Songs**
-- NEW: songs from **DHPrompter** by themselves. Open **Settings › DHPrompter Songs…** and sign in once with your DHPrompter account. Songs added or changed there then appear in the song search. Songs already in your projects are not changed
+**Audio mixer**
+- NEW: bigger meters, wider than the volume slider, with a decibel (dB) scale and a line that holds the last peak
+- NEW: the highest level of each strip in dB. It turns red when the sound was too loud. Click it to start again
+- NEW: **M** mutes a strip. **S** is solo: only that strip is heard on this computer, and the recording keeps the whole mix. The S on the Master ends every solo
+- NEW: **MASTER** sends a strip to the master, or leaves it out of the speakers and the recording
+- NEW: left and right balance for each strip
+- CHANGED: volume is shown in dB. Double-click a slider for 0 dB. Your volumes stay as they were
 
 **Scrolling**
-- CHANGED: the scroll ends with the song. TO GOD BE THE GLORY! is only in the lyrics now
-- NEW: credits to **DHPrompter** and **ECLyrics** under the scrolling lyrics. Click a logo to open their site
-
-**Audio**
-- CHANGED: the audio mixer has the same look as the rest of vPresenter Pro, in the dark and the light theme
-
-**Outputs**
-- FIXED: an output could show "TEXT 1" for a moment while it opened
-
-**Help**
-- NEW: **Credits**. Thank you to DHPrompter and ECLyrics for collaborating on the lyrics database and the features
-
-If vPresenter Pro was pinned to your taskbar, pin it again: its name is now vPresenter Pro 2.0.
+- FIXED: 157 songs had no title in Multilanguage. Every song now starts with its title
+- FIXED: wrong letters in titles of multilanguage songs
 
 Windows may say the publisher is unknown: choose More info, then Run anyway.

@@ -8,7 +8,7 @@
 const { app, BrowserWindow, session } = require("electron");
 const fs = require("node:fs");
 const path = require("node:path");
-const { songsOf, tagger } = require("./dhn-songs.cjs");
+const { songsOf, tagger, entryOf } = require("./dhn-songs.cjs");
 
 const SITE = app.commandLine.getSwitchValue("vp-dhp-url") || "https://dhnprompter.web.app/";
 const EVERY = 15 * 60000, LIMIT = 90000;
@@ -47,11 +47,7 @@ function createDhPrompter({ file, libraryFile, version, onState }) {
     const library = JSON.parse(fs.readFileSync(libraryFile, "utf8").replace(/^[^[]*/, "").replace(/;\s*$/, ""));
     const have = new Map(library.map(x => [x.title.toUpperCase(), x.lines.join("\n")])), songs = new Set();
     let tag = null;
-    kept.songs = songsOf(rows).filter(x => have.get(x.title.toUpperCase()) !== x.lines.join("\n")).map(({ title, lines, g, song, language }) => {
-      songs.add(song.id);
-      if (language === "multi") g ||= (tag ||= tagger(library))(lines, title);
-      return { title, lines, ...(g ? { g } : {}) };
-    });
+    kept.songs = songsOf(rows).filter(x => have.get(x.title.toUpperCase()) !== x.lines.join("\n")).map(x => { songs.add(x.song.id); return entryOf(x, () => tag ||= tagger(library)); });
     kept.count = songs.size;
   }
 

@@ -17,8 +17,8 @@
 const vpsTail=s=>{let n=s.lines.length-1;return n>0&&/^to god be the glory!?$/i.test(s.lines[n].trim())?n:-1};
 const vpMulti=(function(){
  const nk=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),words=t=>nk(t).split(' ').filter(Boolean),base=t=>nk(String(t).replace(/\s*\((MULTI-LANGUAGE|ENGLISH|PORTUGUESE|SPANISH)\)\s*$/i,''));
- /* our copy of DHN Prompter's texts leaves the song's own title out */
- const titled=(ps,e)=>{if(ps[0]&&!ps[0].some(r=>r[0]==='o'))ps[0].unshift(['o',e.title.replace(/\s*\(MULTI-LANGUAGE\)$/,'')]);return ps};
+ /* our copy of DHN Prompter's texts leaves the title out: all of its rows (e.t, a paragraph of their own) or only the song's own. Without e.t: the song's name */
+ const titled=(ps,e)=>{let a=ps[0],own=e.t?.length,T=own?e.t.map(r=>r.slice()):[['o',e.title.replace(/\s*\(MULTI-LANGUAGE\)$/,'')]];if(a&&!a.some(r=>r[0]==='o'))a.unshift(...T);else if(a&&(own||!a.some(r=>/\p{L}/u.test(r[1])&&r[1]===r[1].toUpperCase())))ps.unshift(T);return ps};
  let IDX=null,seen=new WeakMap();
  const index=()=>IDX||(IDX=libraryEntries.filter(e=>typeof e.g==='string'&&e.g.length===e.lines.length).map(e=>{let L={};for(const l of 'oeps'){let w=words(e.lines.filter((_,i)=>e.g[i]===l).join(' '));if(w.length>7)L[l]=w.join(' ')}return{e,b:base(e.title),L}}));
  /* how alike: the pairs of words both have (1 = the same text) */
@@ -106,7 +106,7 @@ const vpMulti=(function(){
  /* the text: again when the song, its lyrics or the choice changes; another song starts at its top, the other text stays at the same lyric */
  function build(){let s=Z().on?song():null,m=s?vpMulti(s):null,multi=!!m&&Z().multi,q=s?[S.playlistId,S.song,multi,s.name,...s.lines].join('\n'):'';if(q===sig)return;
   let same=doc&&s&&doc.id===[S.playlistId,S.song,s.name].join('\n'),i=same&&Math.abs(cur()-V.top())>1?lyricAt(cur()):null,was=sig;sig=q;
-  if(!same&&was){doc=null;/* no last lyric of the old song in the new one */play(false)}let tail=s?vpsTail(s):-1,L=s?tail>0?s.lines.slice(0,tail):s.lines:[];doc=s?{k:run+(++rev),tail,id:[S.playlistId,S.song,s.name].join('\n'),multi,ps:multi?m.ps:L.map(t=>[['o',t]]),gap:multi?null:vpMulti.verses(s),an:multi?m.an:L.map((_,i)=>({i,p:i,f:0}))}:null;
+  if(!same&&was){doc=null;/* no last lyric of the old song in the new one */play(false)}let tail=s?vpsTail(s):-1,L=s?tail>0?s.lines.slice(0,tail):s.lines:[],/* a loaded lyrics file can be without its title */h=!multi&&L.length&&L[0].toLowerCase()!==s.name.toLowerCase()?1:0,g=s&&!multi?vpMulti.verses(s):null;doc=s?{k:run+(++rev),tail,id:[S.playlistId,S.song,s.name].join('\n'),multi,named:h,ps:multi?m.ps:[...(h?[s.name]:[]),...L].map(t=>[['o',t]]),gap:h&&g?[0,1,...g.slice(1)]:g,an:multi?m.an:L.map((_,i)=>({i,p:i+h,f:0}))}:null;
   box.classList.toggle('none',!s||!s.lines.length);V.mk=Z().mk;V.set(doc);
   if(i!==null){let a=doc.an.filter(x=>x.i<=i).pop();put(a?V.yOf(a.p,a.f):V.top())}else{if(!same)E.dir=1;if(Z().sync&&doc)toLyric(live());else put(V.top())}
   tellAll();mark()}
@@ -159,7 +159,7 @@ const vpMulti=(function(){
  if(typeof vpkReindex==='function')try{vpkReindex()}catch(e){}
 
  /* Wireless Control: what a phone sees, and its buttons */
- function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:mu&&doc?doc.ps:null,n:doc?.ps.length,gap:doc?.gap,st:sent}}
+ function remote(){let z=Z(),m=z.on?vpMulti(song()):null;if(!z.on)return{on:false};let a=V.of(cur()),mu=!!m&&z.multi;return{on:true,play:E.pl,sp:z.sp*E.dir,has:!!m,multi:mu,sync:z.sync,at:cur()<V.yOf(0,0)?-1:a.p,ps:doc&&(mu||doc.named)?doc.ps:null,n:doc?.ps.length,gap:doc?.gap,st:sent}}
  function command(a,n){if(a==='scrollon'){set(n===1);return}set(true);
   if(a==='scrollplay')play(n===1);else if(a==='scrollspeed'){if(n)go(Math.min(9,Math.abs(n)),n<0?-1:1)}else if(a==='scrollmove')move(Math.max(-1000,Math.min(1000,n)),true);else if(a==='scrolltop')reset();
   else if(a==='scrollto'){if(doc&&n>=0&&n<doc.ps.length){put(V.yOf(n,0));tell();follow()}}else if(a==='scrollmulti')text(n===1);else if(a==='scrollsync')sync(n===1)}
